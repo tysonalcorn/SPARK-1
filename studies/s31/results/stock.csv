@@ -1,0 +1,13 @@
+catalog,installed_qty,modeled_kg,historic_pack_USD,ids
+6061-T651 / 1248,2,3.12573,544.05,D31_L_inner D31_R_inner
+6061-T651 / 14480,2,0.820049,178.07,D31_L_outer D31_R_outer
+DOM 1020/1026 / mp-00068025,8,0.603466,22.00,D31_L_sleeve0 D31_L_sleeve1 D31_L_sleeve2 D31_L_sleeve3 D31_R_sleeve0 D31_R_sleeve1 D31_R_sleeve2 D31_R_sleeve3
+6061-T6511 / 7522,4,0.700949,55.01,D31_L_seat0 D31_L_seat1 D31_R_seat0 D31_R_seat1
+80/20 20-2020,2,0.579595,23.21,D31_L_post0 D31_L_post1
+80/20 20-2040,2,1.004318,34.91,D31_R_post0 D31_R_post1
+AFT BB-532220-P 12.9,8,0.875183,27.67,D31_L_main0_screw D31_L_main1_screw D31_L_main2_screw D31_L_main3_screw D31_R_main0_screw D31_R_main1_screw D31_R_main2_screw D31_R_main3_screw
+Wurth 5135012,8,0.126224,OPEN,D31_L_main0_nut D31_L_main1_nut D31_L_main2_nut D31_L_main3_nut D31_R_main0_nut D31_R_main1_nut D31_R_main2_nut D31_R_main3_nut
+Wurth 464180712,16,0.100372,OPEN,D31_L_main0_seat D31_L_main0_back D31_L_main1_seat D31_L_main1_back D31_L_main2_seat D31_L_main2_back D31_L_main3_seat D31_L_main3_back D31_R_main0_seat D31_R_main0_back D31_R_main1_seat D31_R_main1_back D31_R_main2_seat D31_R_main2_back D31_R_main3_seat D31_R_main3_back
+ASMC 0000-118351 8.8,8,0.333734,14.28,D31_L_caster00_screw D31_L_caster01_screw D31_L_caster10_screw D31_L_caster11_screw D31_R_caster00_screw D31_R_caster01_screw D31_R_caster10_screw D31_R_caster11_screw
+ASMC 0000-109298,8,0.039225,17.70,D31_L_caster00_nut D31_L_caster01_nut D31_L_caster10_nut D31_L_caster11_nut D31_R_caster00_nut D31_R_caster01_nut D31_R_caster10_nut D31_R_caster11_nut
+BelMetric WFHV8PLN,16,0.029269,OPEN,D31_L_caster00_seat D31_L_caster00_back D31_L_caster01_seat D31_L_caster01_back D31_L_caster10_seat D31_L_caster10_back D31_L_caster11_seat D31_L_caster11_back D31_R_caster00_seat D31_R_caster00_back D31_R_caster01_seat D31_R_caster01_back D31_R_caster10_seat D31_R_caster10_back D31_R_caster11_seat D31_R_caster11_back

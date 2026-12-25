@@ -1,0 +1,28 @@
+floor nom nominal Nm, ideal vertical tie N at -257 210.2338 423.006
+floor nom stress Nm, ideal vertical tie N at -257 149.9255 301.661
+floor allow25 nominal Nm, ideal vertical tie N at -257 236.4517 475.758
+floor allow25 stress Nm, ideal vertical tie N at -257 176.1434 354.413
+floor wide nominal Nm, ideal vertical tie N at -257 271.4306 546.138
+floor wide stress Nm, ideal vertical tie N at -257 211.1223 424.793
+wall area mm2, centroid mm, near pressures MPa, single-key strip MPa 15.06574 2.26055 617.05778 812.6366 1625.27319
+nominal two-key material comparison N full/strip 1706.435 1295.744
+tools blocked by solids / reservation only 18 16 historical subset USD / open 916.9 3
+alternative pairs / clashes 2436 0
+alternative pairs / clashes 551 0
+alternative pairs / clashes 1596 0
+critical clearance mm 0.0 raise pan rib-00
+critical clearance mm 0.0 raise pan rib-01
+critical clearance mm 1.0 travel lower_screw_aft_L rib-01
+critical clearance mm 1.0 travel lower_screw_aft_R rib-01
+critical clearance mm 1.0 travel lower_screw_fore_L rib-01
+critical clearance mm 1.0 travel lower_screw_fore_R rib-01
+critical clearance mm 1.0 travel service_guard J24_returnL1
+rise / head vs rib gap mm / intersection mm3 1 0.0 28.69606
+rise / head vs rib gap mm / intersection mm3 5 0.0 0
+rise / head vs rib gap mm / intersection mm3 6 1.0 0
+rise / head vs rib gap mm / intersection mm3 7 2.0 0
+rise / head vs rib gap mm / intersection mm3 8 3.0 0
+rise / guard vs return gap mm / intersection mm3 7 1.0 0
+rise / guard vs return gap mm / intersection mm3 8 0.0 0
+rise / guard vs return gap mm / intersection mm3 8.25 0.0 12.07638
+sweep comparisons per stage 50475

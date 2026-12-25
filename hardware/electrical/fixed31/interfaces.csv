@@ -1,0 +1,15 @@
+id,from,to,contact_or_signal,scope,physical_default,missing_evidence
+CH+,OEM charge positive,PP45 charge pocket,protected DC positive,200.72 mm gauge only,guarded,OEM breakout plus charge-lead short protection and polarity
+CH-,OEM charge negative,PP45 charge pocket,dedicated charge return,200.72 mm gauge only,guarded,OEM breakout plus key and return isolation
+DS+,OEM discharge positive,SB50 service pocket,protected source positive,85.72 mm gauge only,capped,OEM contact and source fault protection
+DS-,OEM discharge negative,SB50 service pocket,dedicated return,85.72 mm gauge only,capped,OEM key and polarity
+B+,SB50 vehicle mate,protected entry F0 and Q,source positive,102.55 mm local handoff only,unmated,DC interruption and fault energy and route beyond Z418
+B-,SB50 vehicle mate,Q second pole and return,dedicated return,102.55 mm local handoff only,unmated,full routing and interruption and isolation
+Q,service isolator,independent second isolator,both poles and actual contact feedback,functional only,locked open,weld and common-cause exclusion
+CHG,physical shutter,charge permissive,proof of load-free state,functional only,blocked,thermal limits and independent mechanical exclusion
+STOP,physical stop and fault controls,dual motion inhibits,monitored channels and deliberate reset,functional only,torque off,independent restraint and measured fault response
+AUX,protected supply,essential standby control,46 W total allocation at startup,functional only,absent,control inrush and safe state on lost supply
+BASE,protected supply,traction controller,stationary initialization only at 171 W maximum,functional only,physically absent,actual controller demand and separate braking and return-energy absorption
+SURVEY,protected supply,upper electronics,116 W total during 85 W base duty,functional only,absent,aggregate hardware limits and independent full sensing
+ARM,protected supply,arm,base inhibited and independent arrest,functional only,physically absent,actuator demand and restraint including total power loss
+HOST,physical cable interlock,motion inhibits,tether prevents driving and arm motion,functional only,host unplugged,physical consent and source isolation

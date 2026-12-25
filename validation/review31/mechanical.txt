@@ -1,0 +1,23 @@
+G32 interfaces / alternate count / delta g 19 2041 42.60874
+overlay, static boxes screened / intersections 1596 0
+overlay tray tool 162 -124 425.5 D31_R_post1 188.471416
+overlay tray tool 162 -124 435.5 D31_R_post1 188.471416
+overlay tray tool 191 -140 445 D31_R_inner 17.648138
+local clear, outside blocked at X Z / mm3 -35.6 777 {'T8_U2_rear_L': 53.014376, 'U24_web_L': 58.904862, 'D31_L_inner': 124.681958}
+local clear, outside blocked at X Z / mm3 -35.6 817 {'T8_U2_rear_L': 53.014376, 'U24_web_L': 58.904862, 'D31_L_inner': 124.681958}
+local clear, outside blocked at X Z / mm3 10.4 777 {'T8_U2_front_L': 53.014376, 'U24_web_L': 58.904862, 'D31_L_inner': 124.681958}
+local clear, outside blocked at X Z / mm3 10.4 817 {'T8_U2_front_L': 53.014376, 'U24_web_L': 58.904862, 'D31_L_inner': 124.681958}
+rear package sweeps, clear with rear pair absent 36
+average N m / single station N / separate torsion N 92.493 2312.325 758.6492
+actual screw witnesses / min / max mm3 17 0.41465 47.210311
+sleeve parked 0.021 radial / residual mm / overlap mm3 0.02 -0.000892 0.052689
+sleeve parked 0.1 radial / residual mm / overlap mm3 0.02 -0.079484 21.218788
+sleeve parked 0.2 radial / residual mm / overlap mm3 0.02 -0.178967 51.031099
+sleeve parked 0.25 radial / residual mm / overlap mm3 0.02 -0.228709 66.028597
+sleeve fit 0.021 radial / residual mm / overlap mm3 0.22 0.199108 0
+sleeve fit 0.1 radial / residual mm / overlap mm3 0.22 0.120516 0
+sleeve fit 0.2 radial / residual mm / overlap mm3 0.22 0.021033 0
+sleeve fit 0.25 radial / residual mm / overlap mm3 0.22 -0.028709 2.767044
+loss percent area / EI / increase percent elastic deflection at equal force 7.2871 10.5082 11.7421
+M8 tips / minimum overlap at 0.02 mm / pilot overlaps at 0.14 mm, mm3 8 1.00531 [10.164633, 10.164633, 10.164633, 10.164633]
+S31 closing 0.0625 mm seat gap requires tip overlap mm3 3.141593

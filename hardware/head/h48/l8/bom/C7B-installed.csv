@@ -1,0 +1,237 @@
+line,scope,assembly,kind,item,qty,unit,solids,cad_g,frame,block,price_basis,currency,line_amount,source_url,hold_or_inclusion,group,eye_set,mast_set,cad_ids
+B001,installed,Compute,module,"Pi 4 Model B 2 GB, Adafruit 4292",1,ea,17,47.500000,P,logic,NO STOCK,USD,80.0,https://www.adafruit.com/product/4292,"One Pi includes its sockets, GPIO rows, processor and SD socket. Storage medium unresolved. No display. Out of stock at this listing. Confirm 2 GB board. Exclude separate body Pi.",retained,0,0,H9_CP_GPIO_row_0|H9_CP_GPIO_row_1|H9_CP_Pi4B_2GB|H9_CP_Pi_AV|H9_CP_Pi_BCM2711|H9_CP_Pi_CSI|H9_CP_Pi_DSI|H9_CP_Pi_GPIO|H9_CP_Pi_HDMI0|H9_CP_Pi_HDMI1|H9_CP_Pi_LPDDR4|H9_CP_Pi_RJ45|H9_CP_Pi_SD|H9_CP_Pi_USB2|H9_CP_Pi_USB3|H9_CP_Pi_USBC|H9_CP_Pi_radio
+B002,installed,Compute,module,Pololu 5671 D42V110F5,2,ea,30,30.000000,P,logic,CONFLICT,USD,139.9,https://www.pololu.com/product/5671,Existing 5 V models only. One 12 V substitution for pitch requires independent fit and protection review.,retained,0,0,H9_CP_logic_Pololu5671|H9_CP_logic_cap_0|H9_CP_logic_cap_1|H9_CP_logic_cap_2|H9_CP_logic_cap_3|H9_CP_logic_cap_4|H9_CP_logic_cap_5|H9_CP_logic_cap_6|H9_CP_logic_choke_0|H9_CP_logic_choke_1|H9_CP_logic_driver|H9_CP_logic_pad_0|H9_CP_logic_pad_1|H9_CP_logic_pad_2|H9_CP_logic_pad_3|H9_CP_mast_Pololu5671|H9_CP_mast_cap_0|H9_CP_mast_cap_1|H9_CP_mast_cap_2|H9_CP_mast_cap_3|H9_CP_mast_cap_4|H9_CP_mast_cap_5|H9_CP_mast_cap_6|H9_CP_mast_choke_0|H9_CP_mast_choke_1|H9_CP_mast_driver|H9_CP_mast_pad_0|H9_CP_mast_pad_1|H9_CP_mast_pad_2|H9_CP_mast_pad_3
+B003,installed,Compute,module,Adafruit 3082 heatsink 15 × 15 × 15,1,ea,1,3.911000,P,logic,LIST,USD,1.95,https://www.adafruit.com/product/3082,Pi heatsink. Validate bond and thermal path.,retained,0,0,H9_CP_Adafruit3082
+B004,installed,Compute,module,Noctua NF-A4x10 5V 3-pin,1,ea,2,14.000000,P,logic,DONOR,USD,15.95,https://www.noctua.at/en/products/nf-a4x10-5v/specifications,One frame plus rotor. Check 5 V three-wire downflow and seal. F5 keeps four nuts attached.,retained,0,0,H9_CP_NF_A4x10_5V|H9_CP_fan_rotor
+B005,installed,Compute,gauge,USB-A ×2 and USB-C ×1 plug envelopes,0,ea,3,8.000000,P,logic,GEOMETRY,,,,"JU3, Pico USB and Pi power. Refer to harness rows once, no stand-alone plug buys.",retained,0,0,H9_CP_Pi_USB_A_plug0|H9_CP_Pi_USB_A_plug1|H9_CP_Pi_USB_C_plug
+B006,installed,Compute,gauge,Legacy micro-HDMI plug,0,ea,1,2.000000,P,logic,GEOMETRY,,,,No HDMI display or cable. Preserve mass of clearance gauge in CAD reconciliation only.,retained,0,0,H9_CP_Pi_microHDMI_plug
+B007,installed,Mast,module,Raspberry Pi Pico RP2040,1,ea,6,3.000000,P,mast,DONOR,USD,4.0,https://www.raspberrypi.com/products/raspberry-pi-pico/?variant=raspberry-pi-pico,One accessory Pico. CAD name includes audio in error. Stationary audio Pico is outside head.,retained,0,6,H9_Pico_BOOTSEL|H9_Pico_QSPI|H9_Pico_RP2040|H9_Pico_USB_audio_board|H9_Pico_crystal|H9_Pico_micro_B
+B008,installed,Mast,module,"Adafruit 1374, AT42QT1010",1,ea,3,1.870000,P,mast,LIST,USD,5.95,https://www.adafruit.com/product/1374,Touch module incl electrode and IC stays on head.,retained,0,3,H9_1374_AT42QT1010|H9_1374_touch_PCB|H9_1374_touch_electrode
+B009,installed,Mast,module,Adafruit 1586 24 RGB NeoPixel Ring,1,ea,25,6.500000,P,mast,LIST,USD,16.95,https://www.adafruit.com/product/1586,One 24-pixel board with populated LEDs. Travels with S5 upper. Excludes 56 eye LEDs.,retained,0,25,H9_1586_RGB_PCB|H9_Halo_LED_00|H9_Halo_LED_01|H9_Halo_LED_02|H9_Halo_LED_03|H9_Halo_LED_04|H9_Halo_LED_05|H9_Halo_LED_06|H9_Halo_LED_07|H9_Halo_LED_08|H9_Halo_LED_09|H9_Halo_LED_10|H9_Halo_LED_11|H9_Halo_LED_12|H9_Halo_LED_13|H9_Halo_LED_14|H9_Halo_LED_15|H9_Halo_LED_16|H9_Halo_LED_17|H9_Halo_LED_18|H9_Halo_LED_19|H9_Halo_LED_20|H9_Halo_LED_21|H9_Halo_LED_22|H9_Halo_LED_23
+B010,installed,Mast,module,Adafruit 1967 assembled pan/tilt kit,1,kit,8,33.000000,P,mast,NO STOCK,USD,18.95,https://www.adafruit.com/product/1967,"One two-servo pan/tilt assembly covers shoe, shaft, pivots, yoke and platform. Confirm kit contents. Out of stock at this listing. Seller 37 g versus 33 g CAD. 4 g difference already in mast reserve.",retained,0,8,H9_1967_fixed_shoe|H9_1967_pan_servo|H9_1967_pan_shaft|H9_1967_tilt_pivot_-1|H9_1967_tilt_pivot_1|H9_1967_tilt_platform|H9_1967_tilt_servo|H9_1967_yaw_yoke
+B011,installed,Mast,module,TI ISO7720FDR,1,ea,1,0.100000,P,mast,DONOR,USD,2.11,https://www.ti.com/lit/ds/symlink/iso7720.pdf,One IC on separate custom isolation board without production release.,retained,0,1,H9_ISO7720FDR
+B012,installed,Mast,mold,Flexible stem with integral tip,1,molding,2,11.152000,P,mast,LOT,USD,38.03,https://www.smooth-on.com/products/dragon-skin-30/,One molding. Price covers prior trial material lot only. Exclude tooling and approval.,retained,0,2,H9_Flexible_antenna_stem|H9_Integral_antenna_cap
+B013,installed,Optics,module,"Arducam UB0234 OV2710 M12, require no microphone",1,ea,7,16.800000,P,eye,LIST,EUR,54.95,https://www.mybotshop.de/ArduCAM-USB-Cameras-2MP-OV2710-w-M12-lens,"One USB camera including ISP, header and M12 lens stack. Require mic-free variant and measured header and optical clearance. Special order, EUR reference only.",retained,7,0,H9_IR_M12_block|H9_IR_M12_thread|H9_IR_UB0234_OV2710|H9_IR_UVC_ISP|H9_IR_UVC_header|H9_IR_lens_front|H9_IR_lens_rim
+B014,installed,Optics,module,Adafruit 4202 3 mm lamp pack,1,kit,3,1.050000,P,eye,VARIANT,USD,2.95,https://www.adafruit.com/product/4202,Three lamp solids from one pack. Three independent 1 kΩ series resistors excluded. Seller offers yellow in 25-pack. No specified amber bin. Confirm color and visibility or reselect.,retained,3,0,H9_IR_power_LED_0|H9_IR_power_LED_1|H9_IR_power_LED_2
+B015,installed,Optics,module,Adafruit 482 latching green button,1,ea,10,19.520000,P,eye,LIST,USD,4.95,https://www.adafruit.com/product/482,One illuminated latching 16 mm SPDT including tabs and nut. Confirm seal supply.,retained,0,0,H9_opticV_482_LED|H9_opticV_482_M16|H9_opticV_482_nut|H9_opticV_482_push|H9_opticV_482_rim|H9_opticV_482_tab_0|H9_opticV_482_tab_1|H9_opticV_482_tab_2|H9_opticV_482_tab_3|H9_opticV_482_tab_4
+B016,installed,Gaze,module,FEETECH FS0403-FB,2,ea,2,12.000000,P,eye,LIST,USD,29.62,https://www.pololu.com/product/3438,"One per axis. Confirm feedback, plugs, horns and retained hardware before ordering extras.",retained,2,0,H9_GV_AZ_FS0403_FB|H9_GV_EL_FS0403_FB
+B017,installed,Gaze,bearing,M0304BU,4,ea,4,1.628800,P,eye,LIST,USD,5.52,https://www.bronzebushings.com/m0304bu-steel-backed-metric-sleeve-3-id-x-5-od-x-4-oal,Four plain bearings 3 ID × 5 OD × 4 mm.,retained,4,0,H9_GV_AZ_bushing_-1|H9_GV_AZ_bushing_1|H9_GV_EL_bushing_-1|H9_GV_EL_bushing_1
+B018,installed,Optics,PCB,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,ea,1,5.394000,P,eye,UNPRICED,,,,One bare board. Population listed separately. Exclude component prices if turnkey quoted.,retained,1,0,H9_GV_FR4
+B019,installed,Optics,PCB,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,ea,1,3.838200,P,eye,UNPRICED,,,,One bare board. Population listed separately. Exclude component prices if turnkey quoted.,retained,0,0,H9_P13_FR4
+B020,installed,D1,SMT,Worldsemi WS2812B-2020-V6,56,ea,56,0.672000,P,eye,LOT,USD,4.458,https://www.lcsc.com/product-image/C52917434.html,"D1–D56 / WS2812B-2020-V6 / WS2812B-2020-V6 / amount is trial lot of 60, not placement cost.",retained,56,0,H9_GV_led_24_0|H9_GV_led_24_1|H9_GV_led_24_10|H9_GV_led_24_11|H9_GV_led_24_12|H9_GV_led_24_13|H9_GV_led_24_14|H9_GV_led_24_15|H9_GV_led_24_16|H9_GV_led_24_17|H9_GV_led_24_18|H9_GV_led_24_19|H9_GV_led_24_2|H9_GV_led_24_20|H9_GV_led_24_21|H9_GV_led_24_22|H9_GV_led_24_23|H9_GV_led_24_3|H9_GV_led_24_4|H9_GV_led_24_5|H9_GV_led_24_6|H9_GV_led_24_7|H9_GV_led_24_8|H9_GV_led_24_9|H9_GV_led_32_0|H9_GV_led_32_1|H9_GV_led_32_10|H9_GV_led_32_11|H9_GV_led_32_12|H9_GV_led_32_13|H9_GV_led_32_14|H9_GV_led_32_15|H9_GV_led_32_16|H9_GV_led_32_17|H9_GV_led_32_18|H9_GV_led_32_19|H9_GV_led_32_2|H9_GV_led_32_20|H9_GV_led_32_21|H9_GV_led_32_22|H9_GV_led_32_23|H9_GV_led_32_24|H9_GV_led_32_25|H9_GV_led_32_26|H9_GV_led_32_27|H9_GV_led_32_28|H9_GV_led_32_29|H9_GV_led_32_3|H9_GV_led_32_30|H9_GV_led_32_31|H9_GV_led_32_4|H9_GV_led_32_5|H9_GV_led_32_6|H9_GV_led_32_7|H9_GV_led_32_8|H9_GV_led_32_9
+B021,installed,D1,SMT,Samsung CL05B104KO5NNNC,56,ea,56,0.112000,P,eye,LOT,USD,0.24,https://www.lcsc.com/product-image/C1525.html,"C1–C56 / C_0402 / 100nF 16V X7R 10% / amount is trial lot of 100, not placement cost.",retained,56,0,H9_GV_irisD_C1|H9_GV_irisD_C10|H9_GV_irisD_C11|H9_GV_irisD_C12|H9_GV_irisD_C13|H9_GV_irisD_C14|H9_GV_irisD_C15|H9_GV_irisD_C16|H9_GV_irisD_C17|H9_GV_irisD_C18|H9_GV_irisD_C19|H9_GV_irisD_C2|H9_GV_irisD_C20|H9_GV_irisD_C21|H9_GV_irisD_C22|H9_GV_irisD_C23|H9_GV_irisD_C24|H9_GV_irisD_C25|H9_GV_irisD_C26|H9_GV_irisD_C27|H9_GV_irisD_C28|H9_GV_irisD_C29|H9_GV_irisD_C3|H9_GV_irisD_C30|H9_GV_irisD_C31|H9_GV_irisD_C32|H9_GV_irisD_C33|H9_GV_irisD_C34|H9_GV_irisD_C35|H9_GV_irisD_C36|H9_GV_irisD_C37|H9_GV_irisD_C38|H9_GV_irisD_C39|H9_GV_irisD_C4|H9_GV_irisD_C40|H9_GV_irisD_C41|H9_GV_irisD_C42|H9_GV_irisD_C43|H9_GV_irisD_C44|H9_GV_irisD_C45|H9_GV_irisD_C46|H9_GV_irisD_C47|H9_GV_irisD_C48|H9_GV_irisD_C49|H9_GV_irisD_C5|H9_GV_irisD_C50|H9_GV_irisD_C51|H9_GV_irisD_C52|H9_GV_irisD_C53|H9_GV_irisD_C54|H9_GV_irisD_C55|H9_GV_irisD_C56|H9_GV_irisD_C6|H9_GV_irisD_C7|H9_GV_irisD_C8|H9_GV_irisD_C9
+B022,installed,D1,SMT,UNI-ROYAL 0402WGF3300TCE,1,ea,1,0.002000,P,eye,LOT,USD,0.1,https://www.lcsc.com/product-image/C25104.html,"R1 / R_0402 / 330R 1% / amount is trial lot of 100, not placement cost.",retained,1,0,H9_GV_irisD_R1
+B023,installed,D1,SMT,UNI-ROYAL 0402WGF4702TCE,1,ea,1,0.002000,P,eye,LOT,USD,0.17,https://www.lcsc.com/product-image/C25792.html,"R2 / R_0402 / 47k 1% / amount is trial lot of 100, not placement cost.",retained,1,0,H9_GV_irisD_R2
+B024,installed,Privacy13,SMT,Texas Instruments SN74HCS74PWR,1,ea,1,0.100000,P,eye,DONOR,USD,0.45,https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS74PWR/11310663,U1 / TSSOP14 / dual Schmitt D FF,retained,0,0,H9_P13_U1
+B025,installed,Privacy13,SMT,Texas Instruments TLV803EA43DBZR,1,ea,1,0.016000,P,eye,DONOR,USD,0.56,https://www.digikey.com/en/products/detail/texas-instruments/TLV803EA43DBZR/12352264,U2 / SOT-23-3 / open drain 4.38V,retained,0,0,H9_P13_U2
+B026,installed,Privacy13,SMT,Texas Instruments TPS22918DBVR,1,ea,1,0.025000,P,eye,DONOR,USD,0.59,https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVR/5994601,U3 / SOT-23-6 / load switch,retained,0,0,H9_P13_U3
+B027,installed,Privacy13,SMT,Samsung CL10B104KO8NNNC,3,ea,3,0.024000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B104KO8NNNC/3886663,"C1,C2,C3 / 0603 / 100nF X7R 16V",retained,0,0,H9_P13_C1|H9_P13_C2|H9_P13_C3
+B028,installed,Privacy13,SMT,Samsung CL10B105KA8NNNC,1,ea,1,0.008000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10B105KA8NNNC/3886842,C4 / 0603 / 1uF X7R 25V,retained,0,0,H9_P13_C4
+B029,installed,Privacy13,SMT,TDK C1608C0G1H102J080AA,1,ea,1,0.008000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/tdk-corporation/C1608C0G1H102J080AA/513735,C5 / 0603 / 1nF C0G 50V,retained,0,0,H9_P13_C5
+B030,installed,Privacy13,SMT,Yageo RC0603FR-0710KL,1,ea,1,0.005000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880,R1 / 0603 / 10K 1%,retained,0,0,H9_P13_R1
+B031,installed,Privacy13,SMT,Yageo RC0603FR-0747KL,1,ea,1,0.005000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/yageo/RC0603FR-0747KL/727253,R2 / 0603 / 47K 1%,retained,0,0,H9_P13_R2
+B032,installed,Privacy13,SMT,Yageo RC0603FR-07100KL,1,ea,1,0.005000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889,R3 / 0603 / 100K 1%,retained,0,0,H9_P13_R3
+B033,installed,Privacy13,SMT,Yageo RC0603FR-07100RL,1,ea,1,0.005000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888,R4 / 0603 / 100R 1%,retained,0,0,H9_P13_R4
+B034,installed,Privacy13,SMT,Yageo RC0603FR-072K2L,3,ea,3,0.015000,P,eye,UNPRICED,,,https://www.digikey.com/en/products/detail/yageo/RC0603FR-072K2L/727016,"R5,R6,R7 / 0603 / 2K2 1%",retained,0,0,H9_P13_R5|H9_P13_R6|H9_P13_R7
+B035,installed,Privacy13,gauge,J1–J4 solder locations,0,ea,11,0.165000,P,eye,GEOMETRY,,,,3+4+2+2 solder tails. No eleven purchased connectors. Harness listed separately.,retained,0,0,H9_P13_J1_1|H9_P13_J1_2|H9_P13_J1_3|H9_P13_J2_1|H9_P13_J2_2|H9_P13_J2_3|H9_P13_J2_4|H9_P13_J3_1|H9_P13_J3_2|H9_P13_J4_1|H9_P13_J4_2
+B036,installed,Yaw,module,FEETECH ST-3215-C018,1,ea,1,56.000000,F,yaw,DONOR,USD,31.71,https://www.robotshop.com/products/feetech-12v-30kgcm-magnetic-encoding-servo-sts3215,"Fixed-side TTL supply and isolation. Verify exact ST-3215-C018, 25T, Ø5.9 and screw depth. No XM540.",retained,0,0,DV_yaw_ST3215
+B037,installed,Pitch,module,FEETECH ST-3215-C018,1,ea,1,56.000000,R,pitch,DONOR,USD,31.71,https://www.robotshop.com/products/feetech-12v-30kgcm-magnetic-encoding-servo-sts3215,"Rotating side, 12 V study. Require independently protected 1.50 A maximum pitch branch. Verify exact ST-3215-C018, 25T, Ø5.9 and screw depth. No XM540.",retained,0,0,DV_pitch_ST3215
+B038,installed,Pitch,bearing,SKF 6800-2RS comparator 10 × 19 × 5,2,ea,2,16.000000,R,pitch,DONOR,USD,28.36,https://www.123bearing.com/bearing-housing/deep-groove-bearing/single-row/6800-2rs-skf,Matched hinge pockets. Confirm exact SKF designation and controlled drawing.,retained,0,0,L_6800_-1|L_6800_1
+B039,installed,Yaw,bearing,SKF 626-2RS comparator 6 × 19 × 6,2,ea,2,16.000000,F,yaw,DONOR,USD,8.38,https://www.123bearing.com/bearing-housing/deep-groove-bearing/single-row/626-2rs-skf,Pinion support pair. Confirm suffix. Do not silently substitute 2RSL.,retained,0,0,DV_626_0|DV_626_1
+B040,installed,Yaw,bearing,NextPoint 6808-2RS,2,ea,2,95.300000,F,yaw,LIST,USD,17.5,https://nextpointbearing.com/products/68082rs_chrome_steel_sealed_radial_ball_bearing_40mm_x_52mm_x_7mm,"40 × 52 × 7 mm. Confirm axial loads, fit and retention.",retained,0,0,L_6808_0|L_6808_1
+B041,installed,Yaw,blank,"Mädler 17023000 HTD 3M 30T, 9 mm",1,ea,1,27.000000,D,yaw,LIST,USD,17.15,https://maedlernorthamerica.com/partshop/timing-belt-pulley-htd-3m-material-aluminium-30-teeth-for-belt-width-9mm-pn-17023000/,"Purchased pilot bore blank only. Separate drilling and captured crosspin work. Supplier PN 17023000, machining unquoted.",retained,0,0,DV_Maedler30
+B042,installed,Yaw,belt,"Mädler 17114500 420-3M-9, 140T",1,ea,1,11.340000,D,yaw,LIST,USD,10.24,https://maedlernorthamerica.com/partshop/neoprene-timing-belt-htd-3m-width-9mm-lw-420mm-140-teeth-pn-17114500/,"CAD path gauge. Tension, preload and retention open.",retained,0,0,L_HTD_420
+B043,installed,Rotary,module,"Senring EM022-24GV, bare capsule required",1,ea,2,100.000000,FR,link,QUOTE REQUIRED,,,https://www.senring.com/ethernet-slip-rings/single-channel-rj45/em022.html,One capsule with rotor. No fitted quote. Reject flanged offers pending controlled drawing. Include Ethernet and OEM leads once.,retained,0,0,J2_EM022_body|J2_EM022_rotor
+B044,installed,Optics,custom,"P6 face-down PETG cup, socket targets per controlled drawing",1,ea,1,201.483096,P,cartridge,UNPRICED,,,,"Verify entry lead, support removal, webs and insert coupon",retained,1,0,P6_cup
+B045,installed,Optics,custom,Clear PC pupil guard,1,ea,1,18.363700,P,eye,UNPRICED,,,,Optical finish and impact tests open.,retained,1,0,H9_GL_guard_PC
+B046,installed,Optics,custom,Guard retaining flange,1,ea,1,8.247100,P,eye,UNPRICED,,,,,retained,1,0,H9_GL_guard_flange
+B047,installed,Optics,custom,Internal shade,1,ea,1,3.209800,P,eye,UNPRICED,,,,,retained,1,0,H9_GL_shade
+B048,installed,Optics,custom,Opal iris diffuser,1,ea,1,6.906600,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_opal
+B049,installed,Optics,custom,Optical septum,1,ea,1,1.028400,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_septum
+B050,installed,Optics,custom,Iris light wall,1,ea,1,2.102600,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_wall
+B051,installed,Optics,custom,Pupil accent,1,ea,1,0.160000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_accent
+B052,installed,Optics,custom,Camera backing,1,ea,1,14.449000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_backing
+B053,installed,Optics,custom,Conformal gasket,1,ea,1,0.250000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_conformal_gasket
+B054,installed,Optics,custom,Shutter friction washer,1,ea,1,0.019000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_friction_washer
+B055,installed,Optics,custom,Front bezel,1,ea,1,27.817000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_front_bezel
+B056,installed,Optics,custom,Inner liner,1,ea,1,0.673000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_inner_liner
+B057,installed,Optics,custom,O12 front lip,1,ea,1,32.872000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_lip
+B058,installed,Optics,custom,Pivot shim,1,ea,1,0.010000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_pivot_shim
+B059,installed,Optics,custom,Opaque mechanical privacy disc,1,ea,1,0.476000,P,eye,UNPRICED,,,,Prove full coverage against light leakage.,retained,1,0,H9_IR_privacy_disc
+B060,installed,Optics,custom,Hood tape,1,ea,1,0.390804,P,eye,UNPRICED,,,,,retained,1,0,H9_O12_hood_tape
+B061,installed,Optics,custom,S04 visor,1,ea,1,28.779800,P,eye,UNPRICED,,,,,retained,1,0,H9_S04_visor
+B063,installed,Cheeks,custom,Passive amber accent bars,3,ea,3,0.600000,P,badge,UNPRICED,,,,Retained IDs in new cover. Qualify bond and fragment containment.,badge,0,0,H9_IR_cheek_bar0|H9_IR_cheek_bar1|H9_IR_cheek_bar2
+B065,installed,Cheeks,custom,Opposite switch cheek rim,1,ea,1,2.148000,P,shell,UNPRICED,,,,Negative Y rim only. Positive Y rim is integral to C701.,retained,0,0,H9_cheek_rim
+B066,installed,Cheeks,custom,Pushbutton shoulder seal,1,ea,1,0.090000,P,eye,UNPRICED,,,,Verify if supplied with 482,retained,0,0,H9_opticV_482_shoulder_seal
+B067,installed,Cheeks,custom,Cheek back,1,ea,1,12.518000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_back
+B068,installed,Cheeks,custom,Cheek accent bars,3,ea,3,0.030000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_bars_0|H9_opticV_bars_1|H9_opticV_bars_2
+B069,installed,Cheeks,custom,Cheek front,1,ea,1,26.787000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_front
+B070,installed,Cheeks,custom,Cheek gasket,1,ea,1,0.170000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_gasket
+B071,installed,Cheeks,custom,Privacy board standoffs,4,ea,4,3.416000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_standoff_0|H9_opticV_standoff_1|H9_opticV_standoff_2|H9_opticV_standoff_3
+B072,installed,Gaze,custom,"Servo horn, one per axis",2,ea,2,0.311000,P,eye,UNPRICED,,,,Check supplied set before separate machining,retained,2,0,H9_GV_AZ_horn|H9_GV_EL_horn
+B073,installed,Gaze,custom,Ø3 journals,4,ea,4,3.473600,P,eye,UNPRICED,,,,Two per axis. Check unequal lengths by ID.,retained,4,0,H9_GV_AZ_journal_-1|H9_GV_AZ_journal_1|H9_GV_EL_journal_-1|H9_GV_EL_journal_1
+B074,installed,Gaze,custom,Horn keepers,2,ea,2,0.128200,P,eye,UNPRICED,,,,,retained,2,0,H9_GV_AZ_keeper|H9_GV_EL_keeper
+B075,installed,Gaze,custom,Axis levers,2,ea,2,1.704400,P,eye,UNPRICED,,,,,retained,2,0,H9_GV_AZ_lever|H9_GV_EL_lever
+B076,installed,Gaze,custom,Ø3 limit pins,4,ea,4,2.008679,P,eye,UNPRICED,,,,Two per axis. Check lengths.,retained,4,0,H9_GV_AZ_limit_-1|H9_GV_AZ_limit_1|H9_GV_EL_limit_-1|H9_GV_EL_limit_1
+B077,installed,Gaze,custom,Captive link pins Ø1.6,4,ea,4,0.321000,P,eye,UNPRICED,,,,,retained,4,0,H9_GV_AZ_pin_0|H9_GV_AZ_pin_1|H9_GV_EL_pin_0|H9_GV_EL_pin_1
+B078,installed,Gaze,custom,Pushrods,2,ea,2,0.782000,P,eye,UNPRICED,,,,,retained,2,0,H9_GV_AZ_rod|H9_GV_EL_rod
+B079,installed,Gaze,custom,Thrust washers,4,ea,4,0.520200,P,eye,UNPRICED,,,,Axis-specific thickness,retained,4,0,H9_GV_AZ_thrust_-1|H9_GV_AZ_thrust_1|H9_GV_EL_thrust_-1|H9_GV_EL_thrust_1
+B080,installed,Gaze,custom,Elevation shoe bond layers,3,ea,3,0.186572,P,eye,UNPRICED,,,,,retained,3,0,H9_GV_EL_bond_0|H9_GV_EL_bond_1|H9_GV_EL_bond_2
+B081,installed,Gaze,custom,Elevation support shoes,3,ea,3,13.002061,P,eye,UNPRICED,,,,,retained,3,0,H9_GV_EL_shoe_0|H9_GV_EL_shoe_1|H9_GV_EL_shoe_2
+B082,installed,Gaze,custom,Bond pad,1,ea,1,0.695300,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_bond_pad
+B083,installed,Gaze,custom,Optics carrier,1,ea,1,22.813700,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_carrier
+B084,installed,Gaze,custom,Elevation frame,1,ea,1,24.550658,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_elevation_frame
+B085,installed,Gaze,custom,Ø5.2 × 27 iris posts,4,ea,4,4.981200,P,eye,UNPRICED,,,,,retained,4,0,H9_GV_post_0|H9_GV_post_1|H9_GV_post_2|H9_GV_post_3
+B086,installed,Gaze,custom,Sight ring,1,ea,1,17.708900,P,eye,UNPRICED,,,,,retained,1,0,H9_GV_sight_ring
+B087,installed,Compute,custom,"Pi stand-offs, 8 mm",4,ea,4,1.272000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_Pi_support_0|H9_CP_Pi_support_1|H9_CP_Pi_support_2|H9_CP_Pi_support_3
+B088,installed,Compute,custom,Fan bridge,1,ea,1,13.667000,P,logic,UNPRICED,,,,Retained with fan in F5,retained,0,0,H9_CP_bridge
+B089,installed,Compute,custom,Fan bridge posts,4,ea,4,4.268000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_bridge_post_0|H9_CP_bridge_post_1|H9_CP_bridge_post_2|H9_CP_bridge_post_3
+B090,installed,Compute,custom,Compute stack legs,4,ea,4,11.452000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_leg_0|H9_CP_leg_1|H9_CP_leg_2|H9_CP_leg_3
+B091,installed,Compute,custom,Converter spacers M2 × 6,8,ea,8,0.480000,P,logic,UNPRICED,,,,"Insulating supports, four per converter. Resolve converter variant first.",retained,0,0,H9_CP_logic_isolator_0|H9_CP_logic_isolator_1|H9_CP_logic_isolator_2|H9_CP_logic_isolator_3|H9_CP_mast_isolator_0|H9_CP_mast_isolator_1|H9_CP_mast_isolator_2|H9_CP_mast_isolator_3
+B092,installed,Compute,custom,Electronics shelf,1,ea,1,35.056000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_shelf
+B093,installed,Mast,custom,Bored L5 riser,1,ea,1,27.568000,P,mast,UNPRICED,,,,Two new crossbores. Same ID as superseded solid.,retained,0,1,H9_Antenna_riser
+B094,installed,Mast,custom,Halo carrier,1,ea,1,23.769000,P,mast,UNPRICED,,,,,retained,0,1,H9_Halo_carrier
+B095,installed,Mast,custom,Halo diffuser diaphragm,1,ea,1,4.320000,P,mast,UNPRICED,,,,,retained,0,1,H9_Halo_diffuser_diaphragm
+B096,installed,Mast,custom,Halo rim bead,1,ea,1,0.840000,P,mast,UNPRICED,,,,,retained,0,1,H9_Halo_rim_bead
+B097,installed,Mast,custom,Isolator PCB,1,ea,1,1.200000,P,mast,UNPRICED,,,,No fabrication release. Separate ISO7720FDR.,retained,0,1,H9_Mast_isolation_PCB
+B098,installed,Mast,custom,Isolator pad,1,ea,1,0.250000,P,mast,UNPRICED,,,,,retained,0,1,H9_Mast_isolator_pad
+B099,installed,Mast,custom,Touch braid,1,ea,1,0.200000,P,mast,UNPRICED,,,,,retained,0,1,H9_Mast_touch_braid
+B100,installed,Mast,custom,Touch lead stub,1,ea,1,0.320000,P,mast,UNPRICED,,,,"Include in electrode harness, avoid dual billing",retained,0,1,H9_Mast_touch_lead
+B101,installed,Mast,custom,Pico insulating spacers,4,ea,4,0.200000,P,mast,UNPRICED,,,,,retained,0,4,H9_Pico_insulator_0|H9_Pico_insulator_1|H9_Pico_insulator_2|H9_Pico_insulator_3
+B102,installed,Mast,custom,Ring adhesive tape,1,ea,1,0.400000,P,mast,UNPRICED,,,,,retained,0,1,H9_RGB_tape
+B103,installed,Mast,custom,Stem clamp,1,ea,1,3.865000,P,mast,UNPRICED,,,,,retained,0,1,H9_Stalk_flange_clamp
+B104,installed,Mast,custom,Touch insulating pad,1,ea,1,0.400000,P,mast,UNPRICED,,,,,retained,0,1,H9_Touch_insulating_pad
+B105,installed,Mount,custom,Lower stay halves,4,ea,4,64.199120,F,mount,UNPRICED,,,,"X±76 Y±111, pair with four stepped uppers",retained,0,0,B2_lower_-1_-1|B2_lower_-1_1|B2_lower_1_-1|B2_lower_1_1
+B106,installed,Mount,custom,Upper stay halves,4,ea,4,69.062716,P,mount,UNPRICED,,,,Independent support and measured closure required,retained,0,0,B2_upper_-1_-1|B2_upper_-1_1|B2_upper_1_-1|B2_upper_1_1
+B107,installed,Mount,custom,L5 base deck 174 × 328 × 8 envelope,1,ea,1,483.473258,F,mount,UNPRICED,,,,Use L3 mounting pattern. Excludes F3.,retained,0,0,L_base
+B108,installed,Mount,custom,Crown plate 300 × 296.45 × 4 envelope,1,ea,1,430.751112,P,mount,UNPRICED,,,,Six saddle screws from below,retained,0,0,L_crown_plate
+B109,installed,Mount,custom,Conical seat pieces,16,ea,16,2.778800,P,mount,UNPRICED,,,,One per Q12 station. Validate material and angle.,retained,0,0,L_seat__0_0|L_seat__0_1|L_seat__1_0|L_seat__1_1|L_seat__2_0|L_seat__2_1|L_seat__3_0|L_seat__3_1|L_seat__4_0|L_seat__4_1|L_seat__5_0|L_seat__5_1|L_seat__6_0|L_seat__6_1|L_seat__7_0|L_seat__7_1
+B110,installed,Mount,custom,P6 one-piece machined 6061 saddle with two integral pilots,1,ea,1,37.329258,P,saddle,UNPRICED,,,,Inspect both R0.20 roots. No B195 pins or repaired shoe,retained,0,0,P6_saddle
+B111,installed,Pitch,custom,Hinge bearing keeper plates,2,ea,2,2.343742,R,pitch,UNPRICED,,,,,retained,0,0,B2_keeper_-1|B2_keeper_1
+B112,installed,Pitch,custom,M4 park lock with Ø5.50 shoulder,1,ea,1,4.005420,R,pitch,UNPRICED,,,,No sole restraint credit,retained,0,0,B2_lock_-1
+B113,installed,Pitch,custom,"Hinge shim set, 3 mm gauges",4,ea,4,4.193258,P,pitch,UNPRICED,,,,,retained,0,0,B2_shim_60_-1|B2_shim_60_1|B2_shim_68_-1|B2_shim_68_1
+B114,installed,Pitch,custom,"Ø4 stop, Ø6.8 trapped head",1,ea,1,2.792175,R,pitch,UNPRICED,,,,,retained,0,0,B2_stop_-1
+B115,installed,Pitch,custom,Park lock keeper,1,ea,1,1.871072,R,pitch,UNPRICED,,,,,retained,0,0,D3_lock_keeper
+B116,installed,Pitch,custom,Stop keeper,1,ea,1,1.982069,R,pitch,UNPRICED,,,,,retained,0,0,D3_stop_keeper
+B117,installed,Pitch,custom,Pitch broached dog,1,ea,1,8.002402,P,pitch,UNPRICED,,,,Check 25T spline form,retained,0,0,DV_pitch_broached_dog
+B118,installed,Pitch,custom,Removable pitch carrier,1,ea,1,40.106066,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_carrier
+B119,installed,Pitch,custom,Pitch slide fixed half,1,ea,1,18.673379,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_fixed
+B120,installed,Pitch,custom,Slide upper pad,1,ea,1,0.123750,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_overpad
+B121,installed,Pitch,custom,Slide side pads,2,ea,2,0.336072,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_side_pad_-1|DV_slide_side_pad_1
+B122,installed,Pitch,custom,Slide strap,1,ea,1,7.611351,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_strap
+B123,installed,Pitch,custom,Slide lower pad,1,ea,1,0.685850,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_underpad
+B124,installed,Pitch,custom,Fork sides,2,ea,2,40.424930,R,pitch,UNPRICED,,,,,retained,0,0,L_fork_-1|L_fork_1
+B125,installed,Pitch,custom,Pitch lugs,2,ea,2,48.844525,P,pitch,UNPRICED,,,,,retained,0,0,L_lug_-1|L_lug_1
+B126,installed,Pitch,custom,Rotor plate,1,ea,1,144.789171,R,pitch,UNPRICED,,,,,retained,0,0,L_rotor
+B127,installed,Pitch,custom,Pitch stub shafts,2,ea,2,36.570680,P,pitch,UNPRICED,,,,,retained,0,0,L_stub_-1|L_stub_1
+B128,installed,Yaw,custom,6808 retention clips,2,ea,2,6.412550,F,yaw,UNPRICED,,,,"Groove, ears and actual part unresolved",retained,0,0,B2_6808_clip_0|B2_6808_clip_1
+B129,installed,Yaw,custom,Lower M40-class spindle nut,1,ea,1,13.101423,R,yaw,UNPRICED,,,,Locking and adjustment unqualified,retained,0,0,B2_locknut
+B130,installed,Yaw,custom,Wheel pilot,1,ea,1,13.696031,R,yaw,UNPRICED,,,,,retained,0,0,B2_pilot
+B131,installed,Yaw,custom,Pinion bearing beam,1,ea,1,75.474227,F,yaw,UNPRICED,,,,,retained,0,0,DV_bearing_beam
+B132,installed,Yaw,custom,Formed Ø2.20 crosspin,1,ea,1,0.781819,D,yaw,UNPRICED,,,,"Matched pinion, hub and shaft before forming",retained,0,0,DV_crosspin
+B133,installed,Yaw,custom,Pinion spacer,1,ea,1,0.664282,D,yaw,UNPRICED,,,,,retained,0,0,DV_inner_spacer
+B134,installed,Yaw,custom,Bearing keepers,2,ea,2,4.871255,F,yaw,UNPRICED,,,,,retained,0,0,DV_keeper_0|DV_keeper_1
+B135,installed,Yaw,custom,Pinion shaft link,1,ea,1,12.760002,D,yaw,UNPRICED,,,,,retained,0,0,DV_pinion_link
+B136,installed,Yaw,custom,Drive liners,2,ea,2,0.137808,F,yaw,UNPRICED,,,,,retained,0,0,DV_side_liner_-1|DV_side_liner_1
+B137,installed,Yaw,custom,Drive sole pads,2,ea,2,0.044880,F,yaw,UNPRICED,,,,,retained,0,0,DV_sole_pad_-1|DV_sole_pad_1
+B138,installed,Yaw,custom,Drive upper pad,1,ea,1,0.147840,F,yaw,UNPRICED,,,,,retained,0,0,DV_upper_pad
+B139,installed,Yaw,custom,Yaw broached dog,1,ea,1,8.002402,D,yaw,UNPRICED,,,,,retained,0,0,DV_yaw_broached_dog
+B140,installed,Yaw,custom,Yaw servo cheeks,2,ea,2,21.128030,F,yaw,UNPRICED,,,,,retained,0,0,DV_yaw_cheek_-1|DV_yaw_cheek_1
+B141,installed,Yaw,custom,Servo sole plate,1,ea,1,9.773805,F,yaw,UNPRICED,,,,,retained,0,0,DV_yaw_sole
+B142,installed,Yaw,custom,120T HTD 3M wheel blank,1,ea,1,121.289978,R,yaw,UNPRICED,,,,Ø114.59 pitch. Tooth form and fabrication open.,retained,0,0,L_120T_blank
+B143,installed,Yaw,custom,Bearing cup,1,ea,1,81.485558,F,yaw,UNPRICED,,,,,retained,0,0,L_cup
+B144,installed,Yaw,custom,Hollow yaw spindle Ø40/32,1,ea,1,64.421049,R,yaw,UNPRICED,,,,,retained,0,0,L_spindle
+B145,installed,Rotary,custom,Split coupling halves,2,ea,2,7.972135,R,link,UNPRICED,,,,,retained,0,0,J2_coupling_-1|J2_coupling_1
+B146,installed,Rotary,custom,Pilot cushions,2,ea,2,0.197426,R,link,UNPRICED,,,,,retained,0,0,J2_cushion_-1|J2_cushion_1
+B147,installed,Rotary,custom,M26 × 0.75 keeper,1,ea,1,4.307651,F,link,UNPRICED,,,,Thin thread root unresolved,retained,0,0,J2_keeper_M26
+B148,installed,Rotary,custom,AF7 follower posts,2,ea,2,14.499530,R,link,UNPRICED,,,,,retained,0,0,J2_pilot_-1|J2_pilot_1
+B149,installed,Rotary,custom,Rotor pads,2,ea,2,0.059186,R,link,UNPRICED,,,,,retained,0,0,J2_rotor_pad_-1|J2_rotor_pad_1
+B150,installed,Rotary,custom,Stator socket halves,2,ea,2,50.378932,F,link,UNPRICED,,,,,retained,0,0,J2_socket_-1|J2_socket_1
+B151,installed,Rotary,custom,Stator liners,2,ea,2,1.065584,F,link,UNPRICED,,,,,retained,0,0,J2_stator_pad_-1|J2_stator_pad_1
+B152,installed,Rotary,custom,Cable overwrap liners,2,ea,2,0.354230,R,link,UNPRICED,,,,,retained,0,0,J3_boot_pad_-1|J3_boot_pad_1
+B153,installed,Rotary,custom,Lower capture sectors,2,ea,2,0.134990,F,link,UNPRICED,,,,,retained,0,0,J3_lower_catch_-1|J3_lower_catch_1
+B154,installed,Rotary,custom,Saddle halves,2,ea,2,13.800609,R,link,UNPRICED,,,,,retained,0,0,J3_saddle_-1|J3_saddle_1
+B155,installed,Rotary,custom,Upper capture sectors,2,ea,2,0.222012,F,link,UNPRICED,,,,,retained,0,0,J3_upper_catch_-1|J3_upper_catch_1
+B156,installed,Shell,custom,Intake rim,1,ea,1,3.553000,P,shell,UNPRICED,,,,,retained,0,0,H9_lid_rim
+B157,installed,Shell,custom,"Retained skin sectors 3,5,7",3,ea,3,191.124000,P,shell,UNPRICED,,,,Three distinct sectors. Sector 1 replaced by C701.,retained,0,0,H9_panel_3|H9_panel_5|H9_panel_7
+B158,installed,Shell,custom,Register pins Ø4 × 5,8,ea,8,3.944000,P,shell,UNPRICED,,,,,retained,0,0,H9_register_0|H9_register_1|H9_register_2|H9_register_3|H9_register_4|H9_register_5|H9_register_6|H9_register_7
+B159,installed,Shell,custom,Crown grommet,1,ea,1,0.508000,P,shell,UNPRICED,,,,Legacy N9 ID retained. Check J3 plug passage.,retained,0,0,N9_grommet
+B160,installed,Shell,custom,R5 intake lid,1,ea,1,51.197169,P,shell,UNPRICED,,,,Replaces opticV lid,retained,0,0,R5_lid
+B161,installed,Shell,custom,"R5 tabbed sectors 2,6",2,ea,2,117.720037,P,shell,UNPRICED,,,,Two distinct files,retained,0,0,R5_panel_2|R5_panel_6
+B162,installed,Shell,custom,S5 lower rear sector,1,ea,1,52.912180,P,shell,UNPRICED,,,,,retained,0,0,S5_lower
+B163,installed,Shell,custom,S5 upper rear sector,1,ea,1,84.872192,P,shell,UNPRICED,,,,Retain halo assembly,retained,0,0,S5_upper
+B164,installed,Shell,custom,E5 fascia,1,ea,1,57.368952,P,surround,UNPRICED,,,,Replaces sector 0 and its return,retained,0,0,E5_fascia
+B165,installed,Intake,custom,Roof duct,1,ea,1,14.922000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_duct
+B166,installed,Intake,custom,Roof duct tape,1,ea,1,0.240000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_duct_tape
+B167,installed,Intake,custom,Fan seal,1,ea,1,0.080000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_fan_seal
+B168,installed,Intake,custom,Intake grille,1,ea,1,2.539000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_grille
+B169,installed,Guard,custom,Guard quadrants,4,ea,4,370.991420,F,cover,UNPRICED,,,,Four unique G3 shapes retain G2 IDs,retained,0,0,G2_panel_-1_-1|G2_panel_-1_1|G2_panel_1_-1|G2_panel_1_1
+B170,installed,Guard,custom,Captive Ø1.6 double-headed pins,16,ea,16,3.827472,F,cover,UNPRICED,,,,"Two formed per M3 screw, 16 total",retained,0,0,G2_pin_-1_-1_900_-1|G2_pin_-1_-1_900_1|G2_pin_-1_-1_954_-1|G2_pin_-1_-1_954_1|G2_pin_-1_1_900_-1|G2_pin_-1_1_900_1|G2_pin_-1_1_954_-1|G2_pin_-1_1_954_1|G2_pin_1_-1_900_-1|G2_pin_1_-1_900_1|G2_pin_1_-1_954_-1|G2_pin_1_-1_954_1|G2_pin_1_1_900_-1|G2_pin_1_1_900_1|G2_pin_1_1_954_-1|G2_pin_1_1_954_1
+B171,installed,Mount,hardware,M5 × 18 flush anchor,4,ea,4,13.152800,F,mount,UNPRICED,,,,,retained,0,0,B2_anchor_-1_-1|B2_anchor_-1_1|B2_anchor_1_-1|B2_anchor_1_1
+B172,installed,Mount,hardware,M4 × 10 flush crown,4,ea,4,4.998064,P,mount,UNPRICED,,,,,retained,0,0,B2_crown_-1_-1|B2_crown_-1_1|B2_crown_1_-1|B2_crown_1_1
+B173,installed,Mount,hardware,M3 × 10 flange socket,6,ea,6,6.686352,F,mount,UNPRICED,,,,,retained,0,0,B2_flange_0|B2_flange_120|B2_flange_180|B2_flange_240|B2_flange_300|B2_flange_60
+B174,installed,Mount,hardware,M3 × 12 flush lug,4,ea,4,3.107348,P,mount,UNPRICED,,,,,retained,0,0,B2_lug_screw_-1_26|B2_lug_screw_-1_38|B2_lug_screw_1_26|B2_lug_screw_1_38
+B175,installed,Mount,hardware,M4 × 12 splice cap,8,ea,8,19.137328,F,mount,UNPRICED,,,,Two per stay,retained,0,0,B2_splice_-1_-1_924|B2_splice_-1_-1_936|B2_splice_-1_1_924|B2_splice_-1_1_936|B2_splice_1_-1_924|B2_splice_1_-1_936|B2_splice_1_1_924|B2_splice_1_1_936
+B176,installed,Pitch,hardware,M3 × 10 flush fork,4,ea,4,2.663444,R,pitch,UNPRICED,,,,,retained,0,0,B2_fork_bolt_-1_25|B2_fork_bolt_-1_49|B2_fork_bolt_1_25|B2_fork_bolt_1_49
+B177,installed,Pitch,hardware,M2 × 6 keeper,4,ea,4,1.267108,R,pitch,UNPRICED,,,,,retained,0,0,B2_keeper_M2_24.5_-1|B2_keeper_M2_24.5_1|B2_keeper_M2_49.5_-1|B2_keeper_M2_49.5_1
+B178,installed,Pitch,hardware,M3 × 10 cross-shaft retention,2,ea,2,2.228784,P,pitch,UNPRICED,,,,,retained,0,0,B2_shaft_M3_-1|B2_shaft_M3_1
+B179,installed,Pitch,hardware,M2.5 × 12 park keeper,2,ea,2,1.483786,R,pitch,UNPRICED,,,,,retained,0,0,D3_lock_M25x12_0|D3_lock_M25x12_1
+B180,installed,Pitch,hardware,M2.5 × 10 stop keeper,2,ea,2,1.329652,R,pitch,UNPRICED,,,,,retained,0,0,D3_stop_M25x10_0|D3_stop_M25x10_1
+B181,installed,Pitch,hardware,M3 × 6 90° flat horn,1,ea,1,0.413995,P,pitch,UNPRICED,,,,Check depth against OEM before accepting,retained,0,0,DV_pitch_horn_M3x6
+B182,installed,Pitch,hardware,M3 × 6 slide mount,4,ea,4,3.569752,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_fixed_M3x6_42_104|DV_slide_fixed_M3x6_42_80|DV_slide_fixed_M3x6_8_104|DV_slide_fixed_M3x6_8_80
+B183,installed,Pitch,hardware,M3 × 8 slide lock,2,ea,2,2.006830,R,pitch,UNPRICED,,,,,retained,0,0,DV_slide_lock_M3x8_10|DV_slide_lock_M3x8_43
+B184,installed,Pitch,hardware,M2.5 × 5 strap,2,ea,2,0.884732,R,pitch,UNPRICED,,,,2 mm head gauge,retained,0,0,DV_slide_strap_M25_-1|DV_slide_strap_M25_1
+B185,installed,Yaw,hardware,M3 × 25 stack,6,ea,6,11.680302,R,yaw,UNPRICED,,,,,retained,0,0,B2_stack_150|B2_stack_210|B2_stack_270|B2_stack_30|B2_stack_330|B2_stack_90
+B186,installed,Yaw,hardware,M2.5 × 6 pinion keeper,4,ea,4,1.923596,F,yaw,UNPRICED,,,,2 mm head gauge,retained,0,0,DV_keeper_M25_0_-1|DV_keeper_M25_0_1|DV_keeper_M25_1_-1|DV_keeper_M25_1_1
+B187,installed,Yaw,hardware,M4 × 14 rail,4,ea,4,10.357832,F,yaw,UNPRICED,,,,,retained,0,0,DV_rail_M4x14_-1_-1|DV_rail_M4x14_-1_1|DV_rail_M4x14_1_-1|DV_rail_M4x14_1_1
+B188,installed,Yaw,hardware,M3 × 50 motor,4,ea,4,13.335708,F,yaw,UNPRICED,,,,,retained,0,0,DV_yaw_M3x50_-1_-1|DV_yaw_M3x50_-1_1|DV_yaw_M3x50_1_-1|DV_yaw_M3x50_1_1
+B189,installed,Yaw,hardware,M3 × 6 90° flat horn,1,ea,1,0.413995,D,yaw,UNPRICED,,,,Check against kit and OEM depth,retained,0,0,DV_yaw_horn_M3x6
+B190,installed,Rotary,hardware,M3 × 16 socket,4,ea,4,5.534352,F,link,UNPRICED,,,,,retained,0,0,J2_base_M3x16_-34_-9|J2_base_M3x16_-34_9|J2_base_M3x16_34_-9|J2_base_M3x16_34_9
+B191,installed,Rotary,hardware,M2 × 12 jaw socket,2,ea,2,0.914336,R,link,UNPRICED,,,,,retained,0,0,J2_jaw_M2x12_-1|J2_jaw_M2x12_1
+B192,installed,Rotary,hardware,M3 × 14 post,2,ea,2,2.553720,R,link,UNPRICED,,,,,retained,0,0,J3_post_M3x14_-1|J3_post_M3x14_1
+B193,installed,Rotary,hardware,M2.5 × 14 transverse saddle tie,2,ea,2,1.635202,R,link,UNPRICED,,,,,retained,0,0,J3_tie_M2p5x14_-1|J3_tie_M2p5x14_1
+B194,installed,Optics,hardware,M3 × 35 front cap,2,ea,2,5.035070,P,clamp,UNPRICED,,,,,retained,0,0,E5_M3x35_-1|E5_M3x35_1
+B196,installed,Optics,hardware,M2 × 5 camera PCB,4,ea,4,1.000000,P,eye,UNPRICED,,,,,retained,4,0,H9_IR_PCB_M2x5_0|H9_IR_PCB_M2x5_1|H9_IR_PCB_M2x5_2|H9_IR_PCB_M2x5_3
+B197,installed,Optics,hardware,M2 camera PCB insert,4,ea,4,0.520000,P,eye,UNPRICED,,,,,retained,4,0,H9_IR_PCB_insert_0|H9_IR_PCB_insert_1|H9_IR_PCB_insert_2|H9_IR_PCB_insert_3
+B198,installed,Optics,hardware,M2.5 × 12 clamp,5,ea,5,2.750000,P,eye,UNPRICED,,,,,retained,5,0,H9_IR_clamp_M2p5x12_0|H9_IR_clamp_M2p5x12_1|H9_IR_clamp_M2p5x12_2|H9_IR_clamp_M2p5x12_3|H9_IR_clamp_M2p5x12_4
+B199,installed,Optics,hardware,M2.5 clamp insert,5,ea,5,1.300000,P,eye,UNPRICED,,,,,retained,5,0,H9_IR_clamp_insert_0|H9_IR_clamp_insert_1|H9_IR_clamp_insert_2|H9_IR_clamp_insert_3|H9_IR_clamp_insert_4
+B200,installed,Optics,hardware,Ø2 × 4 shutter limit pin,2,ea,2,0.200000,P,eye,UNPRICED,,,,,retained,2,0,H9_IR_limit_pin_2x4_0|H9_IR_limit_pin_2x4_1
+B201,installed,Optics,hardware,M2 × 6 shutter pivot,1,ea,1,0.280000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_pivot_M2x6
+B202,installed,Optics,hardware,M2 pivot insert,1,ea,1,0.130000,P,eye,UNPRICED,,,,,retained,1,0,H9_IR_pivot_insert
+B203,installed,Optics,hardware,M3 × 12 underside P6 saddle,4,ea,4,4.558883,P,eye,UNPRICED,,,,Four original LCD-labeled screws. No matching old inserts.,retained,0,0,H9_LCD_M3x12_102_-1|H9_LCD_M3x12_102_1|H9_LCD_M3x12_126_-1|H9_LCD_M3x12_126_1
+B204,installed,Optics,hardware,M3 × 10 underside P6 saddle,2,ea,2,2.058000,P,shell,UNPRICED,,,,Two return screws. No return nuts.,retained,0,0,H9_return_M3x10_0|H9_return_M3x10_1
+B205,installed,Optics,hardware,"P6 M3 × 8 A2 ISO 4762, 2.5 hex, Accu SSCF-M3-8-A2",4,ea,4,3.672093,P,eye,UNPRICED,,,https://accu-components.com/us/metric-cap-head-screws/3818-SSCF-M3-8-A2,"Sort actual length, thread overlap, head envelope and drive engagement",retained,0,0,P6_M3x8_0|P6_M3x8_1|P6_M3x8_2|P6_M3x8_3
+B206,installed,Optics,hardware,M3 lip insert Ø4.6 × 5.7 gauge,4,ea,4,1.814102,P,eye,UNPRICED,,,,Separate from R5 and S5. Verify pullout and fit.,retained,4,0,H9_O12_lip_insert_0|H9_O12_lip_insert_1|H9_O12_lip_insert_2|H9_O12_lip_insert_3
+B207,installed,Cheeks,hardware,M2 × 6 Privacy PCB,4,ea,4,1.304000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_PCB_M2x6_0|H9_opticV_PCB_M2x6_1|H9_opticV_PCB_M2x6_2|H9_opticV_PCB_M2x6_3
+B208,installed,Cheeks,hardware,M2.5 clamp insert,4,ea,4,1.040000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_clamp_insert_0|H9_opticV_clamp_insert_1|H9_opticV_clamp_insert_2|H9_opticV_clamp_insert_3
+B209,installed,Cheeks,hardware,M2 standoff insert,4,ea,4,0.520000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_post_insert_0|H9_opticV_post_insert_1|H9_opticV_post_insert_2|H9_opticV_post_insert_3
+B210,installed,Cheeks,hardware,M2.5 × 12 flush retainer,4,ea,4,2.108000,P,eye,UNPRICED,,,,,retained,0,0,H9_opticV_retainer_M25x12_0|H9_opticV_retainer_M25x12_1|H9_opticV_retainer_M25x12_2|H9_opticV_retainer_M25x12_3
+B211,installed,Compute,hardware,M2.5 × 5 Pi,4,ea,4,2.020000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_Pi_base_M25x5_0|H9_CP_Pi_base_M25x5_1|H9_CP_Pi_base_M25x5_2|H9_CP_Pi_base_M25x5_3
+B212,installed,Compute,hardware,M3 × 16 fan socket,4,ea,4,5.708000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_fan_M3x16_0|H9_CP_fan_M3x16_1|H9_CP_fan_M3x16_2|H9_CP_fan_M3x16_3
+B213,installed,Compute,hardware,M3 fan nut,4,ea,4,1.440000,P,logic,UNPRICED,,,,Keep captive below bridge,retained,0,0,H9_CP_fan_nut_0|H9_CP_fan_nut_1|H9_CP_fan_nut_2|H9_CP_fan_nut_3
+B214,installed,Compute,hardware,M3 × 10 floor,4,ea,4,2.664000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_floor_M3x10_0|H9_CP_floor_M3x10_1|H9_CP_floor_M3x10_2|H9_CP_floor_M3x10_3
+B215,installed,Compute,hardware,M2 × 12 converter mount,8,ea,8,3.648000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_logic_M2x12_0|H9_CP_logic_M2x12_1|H9_CP_logic_M2x12_2|H9_CP_logic_M2x12_3|H9_CP_mast_M2x12_0|H9_CP_mast_M2x12_1|H9_CP_mast_M2x12_2|H9_CP_mast_M2x12_3
+B216,installed,Compute,hardware,M2 converter nut,8,ea,8,1.080000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_logic_nut_0|H9_CP_logic_nut_1|H9_CP_logic_nut_2|H9_CP_logic_nut_3|H9_CP_mast_nut_0|H9_CP_mast_nut_1|H9_CP_mast_nut_2|H9_CP_mast_nut_3
+B217,installed,Compute,hardware,M3 × 8 shelf,4,ea,4,3.932000,P,logic,UNPRICED,,,,,retained,0,0,H9_CP_shelf_M3x8_0|H9_CP_shelf_M3x8_1|H9_CP_shelf_M3x8_2|H9_CP_shelf_M3x8_3
+B218,installed,Mast,hardware,M3 × 6 riser,4,ea,4,3.344000,P,mast,UNPRICED,,,,,retained,0,4,H9_Antenna_M3x6_0|H9_Antenna_M3x6_1|H9_Antenna_M3x6_2|H9_Antenna_M3x6_3
+B219,installed,Mast,hardware,M1.6 kit mount nut,4,ea,4,0.320000,P,mast,UNPRICED,,,,Verify kit contents,retained,0,4,H9_Kit_M1_6_nut_0|H9_Kit_M1_6_nut_1|H9_Kit_M1_6_nut_2|H9_Kit_M1_6_nut_3
+B220,installed,Mast,hardware,M1.6 × 25 kit mount,4,ea,4,1.872000,P,mast,UNPRICED,,,,Confirm supplied hardware and tool order,retained,0,4,H9_Kit_M1_6x25_0|H9_Kit_M1_6x25_1|H9_Kit_M1_6x25_2|H9_Kit_M1_6x25_3
+B221,installed,Mast,hardware,M1.6 × 8 Pico,4,ea,4,0.800000,P,mast,UNPRICED,,,,,retained,0,4,H9_Pico_M1_6x8_0|H9_Pico_M1_6x8_1|H9_Pico_M1_6x8_2|H9_Pico_M1_6x8_3
+B222,installed,Mast,hardware,M2 × 10 stem,2,ea,2,0.800000,P,mast,UNPRICED,,,,,retained,0,2,H9_Stem_M2x10_0|H9_Stem_M2x10_1
+B223,installed,Mast,hardware,M2 stem nut,2,ea,2,0.262000,P,mast,UNPRICED,,,,,retained,0,2,H9_Stem_nut_M2_0|H9_Stem_nut_M2_1
+B224,installed,Shell,hardware,M3 skin nut,16,ea,16,5.760000,P,shell,UNPRICED,,,,,retained,0,0,H9_skin_nut_0_0|H9_skin_nut_0_1|H9_skin_nut_1_0|H9_skin_nut_1_1|H9_skin_nut_2_0|H9_skin_nut_2_1|H9_skin_nut_3_0|H9_skin_nut_3_1|H9_skin_nut_4_0|H9_skin_nut_4_1|H9_skin_nut_5_0|H9_skin_nut_5_1|H9_skin_nut_6_0|H9_skin_nut_6_1|H9_skin_nut_7_0|H9_skin_nut_7_1
+B225,installed,Shell,hardware,M3 × 12 Q12,16,ea,16,18.235520,P,shell,UNPRICED,,,,16 retained stations. Confirm head against conical seat.,retained,0,0,Q12_M3x12_0_0|Q12_M3x12_0_1|Q12_M3x12_1_0|Q12_M3x12_1_1|Q12_M3x12_2_0|Q12_M3x12_2_1|Q12_M3x12_3_0|Q12_M3x12_3_1|Q12_M3x12_4_0|Q12_M3x12_4_1|Q12_M3x12_5_0|Q12_M3x12_5_1|Q12_M3x12_6_0|Q12_M3x12_6_1|Q12_M3x12_7_0|Q12_M3x12_7_1
+B226,installed,Shell,hardware,Ø4.6 × 4.3 compression spacer,3,ea,3,0.816807,P,shell,UNPRICED,,,,Matched to S5 shoulder,retained,0,0,S5_spacer_175|S5_spacer_202|S5_spacer_229
+B227,installed,Guard,hardware,M3 × 45 Accu SSC-M3-45-A4,8,ea,8,23.772048,F,cover,UNPRICED,,,https://accu-components.com/us/metric-cap-head-screws/3074-SSC-M3-45-A4,Check 1.3 mm supplier drive depth and thread coverage. Two pins per head.,retained,0,0,G2_M3_-1_-1_900|G2_M3_-1_-1_954|G2_M3_-1_1_900|G2_M3_-1_1_954|G2_M3_1_-1_900|G2_M3_1_-1_954|G2_M3_1_1_900|G2_M3_1_1_954
+B228,installed,Gaze,hardware,M1.4 × 3 flanges,8,ea,8,0.631200,P,eye,UNPRICED,,,,Four per actuator,retained,8,0,H9_GV_AZ_M14_00|H9_GV_AZ_M14_01|H9_GV_AZ_M14_10|H9_GV_AZ_M14_11|H9_GV_EL_M14_00|H9_GV_EL_M14_01|H9_GV_EL_M14_10|H9_GV_EL_M14_11
+B229,installed,Gaze,hardware,M2 × 35 DIN 912 A2-70,4,ea,4,4.103600,P,eye,UNPRICED,,,https://3fparts.com/shop/m2-35mm-socket-head-allen-bolt-cap-screw-din-912-stainless-steel-304-a2-70,,retained,4,0,H9_GV_M2x35_0|H9_GV_M2x35_1|H9_GV_M2x35_2|H9_GV_M2x35_3
+B230,installed,Compute,hardware,M2.5 × 6 fan bridge socket,4,ea,4,2.172000,P,logic,UNPRICED,,,https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/304-Socket-Hex-Screw-M2.5x6mm.html,,retained,0,0,H9_CP_bridge_M25x6_0|H9_CP_bridge_M25x6_1|H9_CP_bridge_M25x6_2|H9_CP_bridge_M25x6_3
+B231,installed,Intake,hardware,M3 × 10 ISO 7380-2 T10 IKH PKKLK03010B,2,ea,2,2.284938,P,shell,CONSUMED,SEK,1.17,https://www.ikh.se/en/button-head-screw-m3x10mm-500pcs-10-9-iso7380-2-tx-pkklk03010b,"SEK 293 pack of 500, amount is prorated consumption for two.",retained,0,0,R5_button_2|R5_button_6
+B232,installed,Shell,hardware,ruthex RX-M3 × 5.7,9,ea,9,4.115476,P,shell,CONSUMED,EUR,0.81,https://www.ruthex.de/en/products/ruthex-gewindeeinsatz-m3-100-stuck-rx-m3x5-7-messing-gewindebuchsen,"Two R5 retaining and two pickup, three S5 retaining and two grip. Shared 100 pack benchmark. Coupon pilot required.",retained,0,0,R5_insert_2|R5_insert_6|R5_pickup_2|R5_pickup_6|S5_gripInsert_188|S5_gripInsert_216|S5_insert_175|S5_insert_202|S5_insert_229
+B233,installed,Shell,hardware,M3 × 12 S5 ISO 4762,3,ea,3,3.676105,P,shell,UNPRICED,,,https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/Stainless-Socket-Head-Cap-Screw-M3x12mm.html,,retained,0,0,S5_cap_175|S5_cap_202|S5_cap_229
+B234,installed,Shell,hardware,M3 DIN 9021 washer Ø9 × 0.8,3,ea,3,1.037411,P,shell,UNPRICED,,,https://web-ax.co.uk/tc-fixings/product/m3-a2-form-g-large-od-flat-washers-din-9021/7504,Check 3.2 mm minimum bore against spacer stack.,retained,0,0,S5_washer_175|S5_washer_202|S5_washer_229
+C701,installed,Cheeks,custom,Closed PETG sector 1 with integral receiver and rim,1,ea,1,86.557240,P,skin,UNPRICED,,,,One part. Preserve 2 mm blind web and existing anchors. Reject open C7 and K7.,skin,0,0,C7_blind_panel
+C702,installed,Cheeks,custom,PETG passive cover,1,ea,1,7.125650,P,badge,UNPRICED,,,,Three bars counted at B063. Check edge wall and shoulder seat. Use qualified offboard screw retraction only.,badge,0,0,C7_cover
+C703,installed,Cheeks,hardware,CNC Kitchen M2 × 3 brass receiver insert,4,ea,4,0.726236,P,fixed,UNPRICED,,,https://cnckitchen.store/products/heat-set-insert-m2-x-3-100-pieces,Pilot target Ø3.2 × 4.5. Require measured ligament ≥1.30 mm and intact web.,fixed,0,0,C7_insert_0|C7_insert_1|C7_insert_2|C7_insert_3
+C704,installed,Cheeks,hardware,CNC Kitchen M2 × 3 brass pickup insert,2,ea,2,0.363118,P,badge,UNPRICED,,,https://cnckitchen.store/products/heat-set-insert-m2-x-3-100-pieces,Pilot target Ø3.2 × 4.1. Only 0.9 mm back wall. Service tool excluded.,badge,0,0,C7_ear_0|C7_ear_1
+C705,installed,Cheeks,hardware,Accu SSCF-M2-8-A2-BL black M2 × 8 socket cap,4,ea,4,1.467728,P,badge,UNPRICED,,,https://accu-components.com/us/metric-cap-head-screws/152178-SSCF-M2-8-A2-BL,"1.5 hex, M2 × 0.4, head Ø3.62–3.80 × 2 max. Verify tip, locking, retention and retraction.",badge,0,0,C7_M2x8_0|C7_M2x8_1|C7_M2x8_2|C7_M2x8_3

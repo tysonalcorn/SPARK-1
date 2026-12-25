@@ -1,0 +1,41 @@
+test,study_obstruction,registered_obstructions,parts,status
+D31_L_main0_driver,no,5,P9_L_mid00_captive P9_L_mid00_keeper P9_L_rail W9_L_mid_door W9_L_tail_door,HOLD
+D31_L_main0_socket,no,1,D24_exclusion,HOLD
+D31_L_main1_driver,no,5,P9_L_mid01_captive P9_L_mid01_keeper P9_L_rail W9_L_mid_door W9_L_nose_door,HOLD
+D31_L_main1_socket,no,1,D24_exclusion,HOLD
+D31_L_main2_driver,no,2,W9_L_mid_door G25_L_tire,HOLD
+D31_L_main2_socket,no,1,D24_exclusion,HOLD
+D31_L_main3_driver,no,3,W9_L_mid_door W9_L_vent_border G25_L_tire,HOLD
+D31_L_main3_socket,no,1,D24_exclusion,HOLD
+D31_L_caster00_head,no,2,P9_L_rail W9_L_tail_door,HOLD
+D31_L_caster00_socket,no,0,,HOLD
+D31_L_caster01_head,no,2,P9_L_rail W9_L_tail_door,HOLD
+D31_L_caster01_socket,no,1,T8_L0_rear_L,HOLD
+D31_L_caster10_head,no,2,P9_L_rail W9_L_nose_door,HOLD
+D31_L_caster10_socket,no,0,,HOLD
+D31_L_caster11_head,no,4,P9_L_rail W9_L_cap W9_L_nose_door W9_L_socket,HOLD
+D31_L_caster11_socket,no,0,,HOLD
+D31_L_wheel_-45_48,no,1,D24_exclusion,HOLD
+D31_L_wheel_-45_93,no,1,D24_exclusion,HOLD
+D31_L_wheel_29_48,no,1,D24_exclusion,HOLD
+D31_L_wheel_29_93,no,1,D24_exclusion,HOLD
+D31_R_main0_driver,no,5,P9_R_mid00_captive P9_R_mid00_keeper P9_R_rail W9_R_mid_door W9_R_tail_door,HOLD
+D31_R_main0_socket,no,1,D24_exclusion,HOLD
+D31_R_main1_driver,no,5,P9_R_mid01_captive P9_R_mid01_keeper P9_R_rail W9_R_mid_door W9_R_nose_door,HOLD
+D31_R_main1_socket,no,1,D24_exclusion,HOLD
+D31_R_main2_driver,no,2,W9_R_mid_door G25_R_tire,HOLD
+D31_R_main2_socket,no,1,D24_exclusion,HOLD
+D31_R_main3_driver,no,3,W9_R_mid_door W9_R_vent_border G25_R_tire,HOLD
+D31_R_main3_socket,no,1,D24_exclusion,HOLD
+D31_R_caster00_head,no,2,P9_R_rail W9_R_tail_door,HOLD
+D31_R_caster00_socket,no,0,,HOLD
+D31_R_caster01_head,no,2,P9_R_rail W9_R_tail_door,HOLD
+D31_R_caster01_socket,no,1,T8_L0_rear_R,HOLD
+D31_R_caster10_head,no,2,P9_R_rail W9_R_nose_door,HOLD
+D31_R_caster10_socket,no,0,,HOLD
+D31_R_caster11_head,no,4,P9_R_rail W9_R_cap W9_R_nose_door W9_R_socket,HOLD
+D31_R_caster11_socket,no,0,,HOLD
+D31_R_wheel_-45_48,no,1,D24_exclusion,HOLD
+D31_R_wheel_-45_93,no,1,D24_exclusion,HOLD
+D31_R_wheel_29_48,no,1,D24_exclusion,HOLD
+D31_R_wheel_29_93,no,1,D24_exclusion,HOLD

@@ -1,0 +1,26 @@
+# Protected pack and charger decision
+
+**Keep one factory-protected 720 Wh pack low in the frame as a dimensional reference.** Routine use should require only a guarded charge connection. No removable battery, second battery, series or parallel connection, hot swap, dock, adapter or user-built high-energy pack is proposed. The robot has no approved charging route today.
+
+## US cost screen
+
+USD list prices for the specified products only. The charger is off-board. No quote, stock guarantee or order. Tax, freight, BMS documentation, local protection, metalwork, interlocks, supports, harnesses and qualification are outside these partial baskets. Runtime uses the same 176.14 W duty model and 75% usable energy for comparison. It does not account for added traction demand.
+
+| Pack and matching charger candidate | Nominal energy | Published dimensions and mass | Current | Pack + charger | Mixed h |
+|---|---:|---|---|---:|---:|
+| [Aegis ABL-024030P](https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery) · [CRG-02405P](https://www.aegisbattery.com/products/24v-5a-li-ion-battery-charger) | 720 Wh | 232 × 151 × 71 mm, 4.5 kg | 15 A nominal, 30 A maximum continuous | $419.99 + $29.99 = **$449.98** | 3.07 |
+| [Bioenno BLF-2430A](https://www.bioennopower.com/products/24v-30ah-lfp-battery-pvc-blf-2430a) · [BPC-2404A](https://www.bioennopower.com/collections/8-ac-to-dc-chargers-accessories/products/copy-of-29-2v-4a-ac-to-dc-charger-anderson-for-lifepo4-batteries-bpc-2404a) | 24 V × 30 Ah = 720 Wh | 196 × 142 × 147 mm, 7.2 kg | 30 A continuous, 720 W | $554.99 + $49.99 = **$604.98** | 3.07 |
+| [Aegis ABL-024040P](https://www.aegisbattery.com/collections/24v-lithium-batteries/products/aegis-24v-40ah-lithium-ion-battery-pack-nmc-24v-lithium-battery) · [CRG-02410M](https://www.aegisbattery.com/collections/24v-lithium-battery-chargers/products/29-4v-10a-li-ion-battery-charger-for-24v-batteries) | 960 Wh | 310 × 140 × 85 mm, 5.9 kg | 20 A nominal, 40 A maximum continuous | $559.99 + $69.99 = **$629.98** | 4.09 |
+| [Green Cubes 2440](https://greencubes.com/product/24v-industrial-swappable-battery-2440/) | 1,040 Wh | 180 × 160 × 430 mm with handle, 13 kg | 20 A continuous | Quote, receiver and charger extra | 4.43 |
+
+**First choice for packaging only.** The [Aegis pack manual pp. 3–7](https://cdn.shopify.com/s/files/1/2622/4394/files/AegisBattery-ProductManual-ABL-024030P.pdf?v=1760306572) specifies protected NMC, SB50 discharge, PP45 charge, 19.6–29.4 V nominal limits, charge at 0–45 °C and ventilation. It cautions about full-charge variance. Neither 29.4 V nor the example 12 A ceiling is a guaranteed hardware clamp. Protect the wrap from abrasion, point loading, liquids, heat and sharp parts. Preserve both OEM leads unmodified.
+
+The specified 29.4 V, 5 A CC/CV pairing gives 30/5 = 6 h ideal bulk arithmetic plus taper and the advised 30 min wait. The product listings agree on PP45 but the [charger manual p. 2](https://cdn.shopify.com/s/files/1/2622/4394/files/24V5A-P-NMC-10072019.pdf?1137=) calls the **output IEC C14**. Treat this as an unresolved factory revision conflict. The [3 A product](https://www.aegisbattery.com/products/29-4v-3a-li-ion-battery-charger-for-24v-batteries) uses a barrel interface. The 10 A product exceeds the specified 5 A. Neither resolves it. Require a single documented, traceable factory match including US mains label, safety evidence, polarity and key. No trial mating.
+
+**Alternative.** The [Bioenno manual](https://cdn.shopify.com/s/files/1/0219/0154/files/BLF-2430A_User_Manual_rev_04_24_2019.pdf?209=) identifies a protected LiFePO₄ assembly, PP45 charge, SB50 discharge and 29.2 V at 4 A. Its charger lists PP45, though a battery page section also mentions 50 A. Verify the actual combination, 110 VAC label suitability for US service and upper charge temperature. No charging below freezing. Empty-to-full arithmetic gives 7.5 h plus taper. Never interchange chargers with the NMC system. The [factory FAQ](https://www.bioennopower.com/pages/faq) explains that both connectors share one protection circuit and discourages a simultaneous load on the switching charger. Treat every exposed lead as potentially live, including on the Aegis. No surge or regenerative current credit. The Bioenno option costs $155 more, adds 2.7 kg and needs a wider cradle and different connector layout.
+
+**Larger packs.** The 960 Wh envelope meets the fore panel in the evaluated orientation, and the battery and charger pages use CRG-2410M versus CRG-02410M. The industrial cartridge has a complete OEM ecosystem but even the 386 mm height without handle exceeds this compartment. Its 30.8 V charge ceiling needs a new electrical review. Neither offers a simple swap.
+
+## Attribution
+
+Only supplier specifications, catalog comparisons and external links are included. No vendor CAD, manual pages, product images, electronics libraries, bundled code or firmware. All geometry in this study consists of original SPARK-1 clearance gauges. The CAD analysis imports [CadQuery](https://cadquery.readthedocs.io/) and uses Open CASCADE externally. Original work follows the [project MIT license](../../../LICENSE) and [third-party notices](../../../THIRD_PARTY_NOTICES.md).

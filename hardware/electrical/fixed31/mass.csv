@@ -1,0 +1,12 @@
+line,kg,basis
+Aegis_reference,4.500000,published
+metal,0.716987,parts.csv_nominal_density
+liners_and_wire_guards,0.130000,allowance
+hatch_and_local_support,0.180000,allowance
+lead_supports_and_parks,0.090000,allowance
+installed_reference,5.616987,subtotal
+same_pack_credit,-4.500000,existing_pack
+old_hardware_credit,-0.890000,scenario_only
+vehicle_public,64.337617,base_targets_nominal
+vehicle_with_credit,64.564604,scenario
+vehicle_without_hardware_credit,65.454604,carry_until_reconciled

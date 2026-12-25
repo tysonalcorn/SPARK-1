@@ -1,0 +1,46 @@
+L8 retained/head/installed 1257 801 2058
+BOM rows / head mass g / P group g 236 4480.02343 2262.65902
+narrow phase / intersections over 1e-5 mm3 118 0
+capture minimum effective mm / pitches 0.55 1.375
+tool mass g / parked screw and pin radial or axial gaps mm 97.99414 0.1 0.2
+common mm3 at screw -0.20 mm, pin +0.25 mm, gate +1 deg 0.40267 0.70048 1.60835
+straight pin, best lateral slack at rises 3.75/4.25/4.50 mm -0.12 0.38 0.13
+reverse rotation unobstructed at 4 sampled poses with cross pin removed
+yaw 1 deg, direct Boolean and shared witness volumes mm3 0 0.00418879 0.00418879
+head over 4 A / 64 10 cases ['lost_limits']
+oriented meshes 10 historical labels {'REVIEW': 8, 'PATH_ONLY': 2}
+isolated stay to shoulder at 38.5 deg mm 34.43262
+driver obstructions / one mm beyond plate posts M8 M5 8 4 2
+yaw and pitch independent .25 deg mm3 101.055571 1.864803
+planned head g, pitch count, pitch g, remaining g 4969.0234 630 2431.659 18.341
+axial cases / keeper ledger rows / expected stops 1024 482 76
+max lost limits A at 20 / 18 V 5.08894 5.71029
+EE31 static rows / overlap current min, max A 72 12.62974 19.83297
+EE31 OCV,upper,drive => current,bus,drive voltage 25.6 183.517973 170.454545 16.16532 22.28611 21.49304
+EE31 OCV,upper,drive => current,bus,drive voltage 25.6 46 171 9.40169 23.67265 22.9268
+EE31 OCV,upper,drive => current,bus,drive voltage 24 46 171 10.20493 21.90799 21.09747
+Pi W h A V 176.13609 3.06581 9.58485 24.40189
+extra5 W h A V 181.50773 2.97508 9.80059 24.37493
+extra10 W h A V 186.89126 2.88938 10.01682 24.3479
+high_R W h A V 181.22616 2.9797 9.9251 23.56535
+low_OCV W h A V 183.30122 2.94597 10.72851 21.80066
+low_corner W h A V 185.9905 2.90337 11.69267 20.003
+gross40 W h A V 225.41371 2.3956 11.5649 24.15439
+gross130 W h A V 340.19363 1.58733 16.18612 23.57674
+survey only h 2.58059
+3 h constant additional W / 10 A arm OCV at 0.205 ohm 3.5977 25.43886
+ramp cases 30 22 mF at 29.4 V, 2 A, ms / J 323.4 9.50796
+upper axial tools, 4 clear after removal, overlap with leaves in place mm3 [415.6324, 415.6324, 415.57378, 415.7784]
+charge-only opening gap mm / service obstruction mm3 3.0 4795.2
+EE31 solids / density-accounted g 29 716.9872
+bare pack lift / overhead mm 26.0 15.06 overlaps mm3 [('R28_rib', 6483.3978), ('T29_frame', 3660.902), ('rib-10', 6483.3978)]
+blocked lower straight tools 4 / clear lift and forward envelope checks 50 rear charge housing vs rail mm3 1298.07678
+return stroke / straight mm3 / curved mm3 20 0 0
+return stroke / straight mm3 / curved mm3 29 395.35449 144.67551
+return stroke / straight mm3 / curved mm3 35 0 128.95007
+S31 direct solids / tire clashes after 0.1 mm / minimum mm3 / M8 gaps / minimum mm 84 4 5.7482 8 0.0625
+reported fit hits / volume mm3 / obstructed tool paths excluding clearance reservation 10 3411.0814 18
+adverse uplift, Z mm / L0 N 147 9819.1348
+adverse uplift, Z mm / L0 N 208 8471.9197
+adverse uplift, Z mm / L0 N 315 6108.772
+dual loss, same bolt at -24 deg, tension / shear / equivalent N 1689.28729 13519.37825 23477.10494
