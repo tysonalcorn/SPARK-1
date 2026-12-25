@@ -82,42 +82,48 @@ def verify():
     assert sum(v=='S30-N03' for v in owners.values())==4
     return b,len(regs),len(prints)
 
-def render():
+def render(write=False):
+    from procure import tables,costs
     b,n,m=verify()
     v=[r for r in b if r['scope']=='Vehicle']
-    a=[r for r in v if r['cost_basis']=='ALLOW']
-    t=[r for r in v if r['extended_price']=='TBD']
+    orders,d,review=tables(b,read,write)
+    shop,poly=costs(b,read,write)
+    by=Counter(o['pricing'] for o in orders)
+    assert by['Referenced']==76 and len(orders)==193
     lines=['## Bill of materials (BOM)','',
-           '[Living BOM](BOM.csv) · [CAD crosswalk](validation/bom-occurrences.csv) · [Pricing and update rules](docs/bom.md)','',
-           f'**Parked S30 engineering estimate** · {len(b):,} lines across all scopes. Each of the {n:,} CAD records maps to one line. The {m} print candidates are linked to the same records.','',
-           '| Vehicle group | Reference USD | Reference EUR | Unpriced lines |','|---|---:|---:|---:|']
+        '[Order groups](procurement/orders.csv) · [Price inquiries](procurement/inquiries.csv) · [Workshop estimates](procurement/allowances.csv) · [Engineering register](BOM.csv) · [How to read and update](docs/bom.md)','',
+        f"**Parked S30 · ${money(cost(v))} in partial purchase references.** Of {len(orders)} potential order groups, {by['Referenced']} have catalog or historical prices, {by['Price inquiry']} have a specific part and quantity for a price inquiry, {by['Specify first']} need specification or compatibility decisions, and one has a filament estimate. No supplier contact or purchases. The complete vehicle cost remains open.",'',
+        '| Vehicle orders by owner | Reference USD | Priced groups | Price inquiries | Specify first |',
+        '|---|---:|---:|---:|---:|']
     groups=[('Frame, shell and tray',('Structure','Shell','Tray','Workshop')),
-            ('Drive and carriers · fasteners only',('Mobility',)),('Arm and gripper',('Arm',)),('Power',('Power',)),
-            ('Compute and survey',('Compute','Survey')),('Head and audio',('Head','Audio')),
-            ('Computer assist · input board only',('Workstation',))]
+            ('Drive and carriers',('Mobility',)),('Arm and gripper',('Arm',)),('Power',('Power',)),
+            ('Compute and survey',('Compute','Survey')),('Head and audio',('Head','Audio')),('Computer assist',('Workstation',))]
     assert {x['system'] for x in v}=={k for _,ss in groups for k in ss}
     for label,systems in groups:
-        part=[x for x in v if x['system'] in systems]
-        usd,eur=cost(part),cost(part,'EUR')
-        us='$'+money(usd) if usd else 'TBD'
-        eu='€'+money(eur) if eur else '—'
-        lines.append(f"| {label} | {us} | {eu} | {sum(r['extended_price']=='TBD' for r in part)} |")
-    lines += [f"| **Partial vehicle subtotal** | **${money(cost(v))}** | {('€'+money(cost(v,'EUR'))) if cost(v,'EUR') else '—'} | **{len(t)}** |",'',
-        f"Prices mix catalog references and historical comparisons. The earlier electrical worksheet overlaps this estimate. Missing drive, brake, restraint, machining, wiring and other costs prevent a complete estimate. The four M8 × 18 neck seats still need a qualified domestic fastener. The non-US pack is an excluded comparison. The external charger (${money(cost([x for x in b if x['scope']=='Charger']))}), fixtures, video experiment, spare parts, trial stock and future upgrades are separate.",'',
-        'Keep procurement and fabrication on hold. Update the register, occurrence map, this summary and both file inventories together when a design or price changes.','']
-    print(len(v),'vehicle rows,',len(t),'unknown,',cost(v),'USD,',cost(v,'EUR'),'EUR')
+        part=[x for x in orders if x['group'] in systems]
+        usd=cost(part)
+        count=Counter(o['pricing'] for o in part)
+        lines.append(f"| {label} | {('$'+money(usd)) if usd else 'TBD'} | {count['Referenced']} | {count['Price inquiry']} | {count['Specify first']} |")
+    lines.extend(['',
+        f"[Sourcing checks](procurement/sourcing/README.md) found $34.46 in comparison prices for two of those nine items. These comparisons remain outside the subtotal. **Separate allowances.** [Printing](procurement/filament/README.md) covers {m} candidates in nine estimated spools for ${money(poly)}. [Fabrication](procurement/README.md) models ${money(shop)} for selected materials and operations across 15 lots. These planning scenarios exclude unquoted work, shipping, tax and testing. The charger and test equipment have separate scopes.",'',
+        f"The {len(v)} vehicle entries include [248 review rows](procurement/review.csv). Of these, {review['MAKE']} go to fabrication, {review['PRINT']} to printing, {review['INCLUDED']} belong to other items, {review['ANNOTATION']} describe finishes, {review['OPEN_BUY']} identify possible purchases and {review['OPEN_FUNCTION']+review['OPEN_SERVICE']} require engineering or service decisions.",'',
+        f"All {len(b)} lines and {n:,} [CAD records](validation/bom-occurrences.csv) remain traceable. The [open requirements](procurement/requirements.csv) include load arrest and gripper sensing. **Procurement, fabrication and operation remain on hold.**",''])
+    print(len(orders),'order groups',by,'reference',money(cost(v)),'allowances',shop,poly)
     return '\n'.join(lines)+'\n'
+
 
 def update(write=False):
     page=ROOT/'README.md'
     text=page.read_text(encoding='utf-8')
     start=text.index('## Bill of materials (BOM)')
     stop=text.index('\n## ',start+1)+1
-    expected=text[:start]+render()+text[stop:]
+    expected=text[:start]+render(write)+text[stop:]
     inv={r['path']:r['purpose']for r in read('FILES.csv')}
     inv.update({'docs/bom.md':'BOM method and exclusions','tools/bom.py':'BOM and manifest verification',
                 'validation/bom-inputs.csv':'Electrical and mechanical proposal reconciliation',
                 'validation/bom-occurrences.csv':'Mapping of CAD and print records to the BOM'})
+    for p in ['procurement/README.md', 'procurement/allowances.csv', 'procurement/filament/README.md', 'procurement/filament/colors.csv', 'procurement/filament/crosswalk.csv', 'procurement/filament/mass.py', 'procurement/filament/meshes.csv', 'procurement/filament/prices.csv', 'procurement/filament/scenarios.csv', 'procurement/inquiries.csv', 'procurement/lots.csv', 'procurement/orders.csv', 'procurement/rates.csv', 'procurement/requirements.csv', 'procurement/review.csv', 'procurement/sourcing/README.md', 'procurement/sourcing/buy-review.csv', 'tools/procure.py']:
+        inv[p]="Procurement and estimate controls" if p.endswith(".py") else "S30 "+p.replace("/", " ").split(".")[0].replace("_"," ")
     assert not {'FILES.csv','SHA256SUMS'}&inv.keys()
     if write:
         page.write_text(expected,encoding='utf-8')

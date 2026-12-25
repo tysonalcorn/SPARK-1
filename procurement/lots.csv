@@ -1,0 +1,17 @@
+lot_id,owner_id,scope,description
+LOT-ARM,SHOP-01,Vehicle,Arm webs ring cup channel yoke gripper and cover saddles. Exclude purchased joints and printed fairings.
+LOT-BASE,SHOP-01,Vehicle,Corner cartridges split wheel carriers and rails. Support geometry fails current screening.
+LOT-POST,SHOP-01,Vehicle,Structural tabs receivers and plate work. Exclude priced post barrel and profile stock. Include post machining once as part of this quote.
+LOT-NECK,SHOP-01,Vehicle,Chassis-side neck adapter. Keep head parts and fasteners distinct.
+LOT-TRAY,SHOP-01,Vehicle,Tray yoke pan supports and retention details. Exclude cable mount and separately quoted hardware.
+LOT-CABLE,SHOP-01,Vehicle,Cradle perch saddle nest and grip details. USB cable and stow proof belong to USB-02.
+LOT-AUDIO,SHOP-01,Vehicle,Stationary acoustic housing and mounting details. Electronics and harnesses remain separate.
+LOT-COMPUTE,SHOP-01,Vehicle,Body electronics mounting trays plates isolation and support hardware. Check LOOM-04 before quoting.
+LOT-BATTERY,SHOP-01,Vehicle,Parked pack retention and guards. Exclude battery electronics and electrical mates.
+LOT-SENSOR,SHOP-01,Vehicle,Survey support seats and posts. Exclude electronics or protective sensing.
+LOT-SHELL,SHOP-01,Vehicle,Enclosure attachments and separate finish parts without an indexed print. No support credit.
+LOT-EYE,SHOP-01,Vehicle,Optical parts seals and custom eye mechanics without an indexed print. Exclude board assembly and purchased electronics.
+LOT-HEAD,SHOP-01,Vehicle,Head supports drives and seals outside eye and print groups. Verify supplied hardware first.
+LOT-BOARD,E-PCBA,Vehicle,Two custom bare boards. Assembly service separate. Exclude placed components from board-only quotes.
+LOT-LOOM,LOOM-01,Vehicle,Custom interconnects and mounting integration. Six loom groups are distinct work packages. Omit OEM cords separately covered.
+LOT-PRINT,SKIN-02,Vehicle,Print candidates owned by their mesh record. Charge common feed and rework once after slicing.

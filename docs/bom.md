@@ -6,6 +6,10 @@
 
 The [README summary](../README.md#bill-of-materials-bom) reports only the **Vehicle** scope. A price documents a comparison, including some alternative commercial parts under fit review. It confers no approval to order, machine, fit, energize or drive. Do not treat a subtotal as the cost to finish the project. The wheels, brakes, escape prevention, independent restraints, machined load paths, most hardware, electronics protection, loom, thermal design, filament, assembly, tests and landed costs remain incompletely priced. The fixed battery and installed camera envelopes have no physical validation.
 
+## Which rows need a quote?
+
+Use the [procurement guide](../procurement/README.md), [grouped orders](../procurement/orders.csv) and [review breakdown](../procurement/review.csv). The 508 vehicle lines without a dollar amount included 248 tagged Review. A detail can belong to a purchased kit, a parent drawing, a shop lot or the common filament estimate. See the `cost_disposition` and `procurement_id` fields in both the register and the CAD crosswalk. The [specific price inquiries](../procurement/inquiries.csv) are the narrow subset with sufficiently identified comparison parts. Feature and service gaps are in [requirements](../procurement/requirements.csv).
+
 ## Find a part
 
 1. Start with a part ID in CAD, or a mesh member from the print list. Find the matching row in the CAD ownership table and follow its `line_id` into the root BOM. There is exactly one mapping per CAD record. An envelope, driver gauge, circuit board component or clearance sweep is not necessarily a separate part.
@@ -29,7 +33,7 @@ The [README summary](../README.md#bill-of-materials-bom) reports only the **Vehi
 
 The **Charger** remains a $29.99 reference with disputed connector documentation. **Earlier comparison** preserves alternatives displaced or deferred at interface review. **Alternative** includes an incompatible battery and charger and a non-US minimum order of 100 M8 × 18 screws for four modeled seats. The $34 minimum is separate from domestic references and does not resolve flush-tip clearance. **Video test** holds the $577.03 partial experiment. **Fixture** and **Trial** contain separate stock, diagnostic and workshop comparisons. **Unavailable**, **Spare**, **Feed reference**, **Gauge**, **Future** and **Rejected** are excluded. No subtotal for these scopes may be added wholesale to Vehicle. A missing safety function must be resolved even when its earlier candidate is excluded.
 
-For survey planning the electrical 24-room, three-floor example demands about 582 Wh before restart overhead of 22.5–99 Wh. At 75% usable, 720 Wh nominal leaves 540 Wh, insufficient even before those restarts, safe retreat and recovery. The alternate pack price conveys no capacity, mounting or mission approval. Keep required sensing, physical consent, camera privacy, independent stop, reliable door passage and verified floor attribution in scope.
+The earlier three-floor 24-room benchmark consumes 582.21 Wh before 54 restart allowances totaling 22.5–99 Wh. The later delayed 233-minute case includes six revisits with additional door contacts, 66 restarts, longer waits and higher losses, totaling 817.79 Wh. The 720 Wh reference gives 540 Wh at an assumed 75% usable and only 432 Wh after protecting 20% of that usable amount. Both cases already include scheduled return travel. Recovery headroom is separate. Larger batteries and cold exchange require separate designs. Preserve the multi-floor target and mark inaccessible rooms honestly.
 
 ## Change control
 

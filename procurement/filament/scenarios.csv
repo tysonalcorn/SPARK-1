@@ -1,0 +1,4 @@
+case,allocation,yield_fraction,usable_fraction,coupon_per_color,g_per_coupon,h_per_coupon,runtime_multiplier,minutes_per_attempt,candidates,mesh_cm3,historical_g,historical_h,retry_g,coupon_count,coupon_g,estimated_g,candidate_h,coupon_h,overhead_h,occupied_h,minimum_spools,planned_spools,available_balance_g,material_draw_usd,whole_spools_usd,solid_g_low,solid_g_ref,solid_g_high
+history,SKIN-02,1,1,0,0,0,1,0,62,4659.9787,5736.6149,165.5271,0.0000,0,0,5736.6149,165.5271,0.0000,0.0000,165.5271,8,8,2263.3851,126.15,175.92,5778.3735,5918.1729,6057.9723
+planning,SKIN-02,0.90,0.97,1,25,0.75,1,10,62,4659.9787,5736.6149,165.5271,637.4017,4,100,6474.0166,183.9190,3.0000,12.1481,199.0671,9,9,2255.9834,142.36,197.91,5778.3735,5918.1729,6057.9723
+stress,SKIN-02,0.75,0.95,2,50,1.5,1.15,20,62,4659.9787,5736.6149,165.5271,1912.2050,8,400,8048.8199,253.8082,12.0000,30.2222,296.0304,11,11,2401.1801,176.99,241.89,5778.3735,5918.1729,6057.9723

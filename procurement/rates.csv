@@ -1,0 +1,16 @@
+lot_id,operation,setups,setup_min,cycles,cycle_min,inspect_min,rate,basis,yield_fraction,raw_usd,scope_limit
+LOT-POST,Slotted profile secondary machining,4,40,4,95,80,140,prior,1,0,Four uprights only. Existing material line STR-03 retained. Barrel work ring tabs and unconfirmed blank coverage remain open.
+LOT-BASE,Carrier halves corner seats and rail pair,3,60,10,35,75,140,metal,0.5,0,Ten prototype components. Heel design has failed its screen. Verify actual grades.
+LOT-ARM,Web pair ring channels palm and fingers,6,35,11,32,75,140,metal,0.42,0,First metal interfaces only. Actuation and restraint are separate. Saddle and finish costs remain open.
+LOT-NECK,Adapter pair,2,25,2,35,30,140,metal,0.50,0,Adapters only. Registration and hold-down verification extra.
+LOT-TRAY,Yoke supports and floor,3,25,5,24,25,115,metal,0.65,0,Support work only. Indexed meshes and tools excluded.
+LOT-CABLE,Nest and clamp trial,2,25,2,20,15,115,consumable,0.75,18,Polymer trial blanks only. Cable and connector excluded.
+LOT-AUDIO,Audio brackets,1,20,2,12,15,115,consumable,0.75,12,Polymer trial blanks only. Electronics separate.
+LOT-COMPUTE,Controller and host backing,2,25,3,22,30,115,metal,0.7,0,Three mounting operations only. No connectors or wiring.
+LOT-BATTERY,Pan two collars and keeper,3,25,4,21,30,115,metal,0.65,0,Parked S30 retention only. No service exchange.
+LOT-SENSOR,Sensor support seats,2,20,4,15,20,115,metal,0.6,0,Mounting only. No electronics or calibration.
+LOT-SHELL,Unindexed attachment details,2,25,8,12,20,115,metal,0.65,0,Eight bracket trials only. Exclude printed skin screws and paint.
+LOT-EYE,Bezel and baffle trial,2,25,4,18,25,115,consumable,0.7,35,Polymer trial blanks only. No finished optical parts or coatings.
+LOT-HEAD,Inner mounting interfaces,3,35,6,22,40,140,metal,0.55,0,Selected inner brackets only. No electronics or duty proof.
+LOT-BOARD,Mock inspection of two board patterns,2,20,2,10,15,115,consumable,1,50,Bare-board trial at 25 USD each assumed. Excludes population and electrical test.
+LOT-LOOM,Label and inspect power interface groups,1,45,26,5,30,115,consumable,0.90,104,26 preliminary interface groups at 4 USD each assumed. Full loom lengths connectors and safety cable are additional.

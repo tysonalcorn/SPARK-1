@@ -1,0 +1,29 @@
+line_id,system,category,item,needed,reason,link,evidence
+E-HAND,Arm,OPEN_FUNCTION,"Gripper drive, wrist force and contact sensors, compliant tool, position and tether proof",define_hardware,"Specify gripper drive, wrist force and contact sensing. Finger geometry alone cannot operate.",E-HAND,docs/bom.md
+STOW,Arm,OPEN_FUNCTION,Independent load retention and arrest,define_hardware,Independent retention under loss of power or control. Specify rated arrest beyond actuator brakes.,STOW,docs/bom.md
+E-H-PROT,Head,OPEN_FUNCTION,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",define_hardware,"Independent watchdog, power protection and privacy disconnect. Exclude components already on board lines.",E-H-PROT,docs/bom.md
+E-PCBA,Head,OPEN_SERVICE,"Existing D1 iris and Privacy13 fabrication, assembly and inspection",scope_service,Board assembly and inspection only. Deduct separately listed placements and bare boards from any turnkey alternative.,E-PCBA,docs/bom.md
+E-Y1,Head,OPEN_FUNCTION,TI ISO7742F and separate yaw TTL driver,define_hardware,Split the isolated logic and TTL driver. No integrated part selected.,E-Y1,https://www.ti.com/product/ISO7742F
+E-Y2,Head,OPEN_FUNCTION,"Independent absolute output angle, index and overspeed veto",define_hardware,Specify independent head absolute output position and indexing. No supplier package defined.,E-Y2,docs/bom.md
+DRV-05,Mobility,OPEN_FUNCTION,Wheel odometry and time reference,define_hardware,Two odometry channels. Determine supplied encoders before any incremental sensor order.,DRV-05,docs/bom.md
+ME-01,Mobility,OPEN_FUNCTION,Corner supports,define_hardware,"Four caster sweeps represent space only. Select rated support, restraint and braking independently.",ME-01,cad/parts.csv
+PWR-07,Power,OPEN_FUNCTION,Upper converters battery to logic and sensor rails,define_hardware,Count remaining protected converters after supervision and head voltage redesign.,PWR-07,docs/bom.md
+PWR-08,Power,OPEN_FUNCTION,Arm converter 48 V if retained,define_hardware,"Resolve arm supply voltage, peaks and dump path before choosing converter.",PWR-08,docs/bom.md
+PWR-10,Power,OPEN_FUNCTION,Secondary permissive and feedback logic,define_hardware,Independent secondary checks beyond primary stop relay.,PWR-10,docs/bom.md
+PWR-15,Power,OPEN_FUNCTION,Service disconnect and guarded charge interlock,define_hardware,"Select DC isolation, independent charge inhibit and key exchange together.",PWR-15,docs/bom.md
+PWR-16,Power,OPEN_FUNCTION,Active fault limiting and redundant monitored precharge assembly,define_hardware,Two monitored current limiting and precharge channels need architecture selection.,PWR-16,docs/bom.md
+PWR-17,Power,OPEN_FUNCTION,Bus fuses branch fuseholders and guards,define_hardware,"Allocate branches, trip curves and DC interrupt ratings before fuse and holder quantities.",PWR-17,docs/bom.md
+PWR-18,Power,OPEN_FUNCTION,Regen absorber and local isolation,define_hardware,Size dissipation from measured braking energy and fault isolation needs.,PWR-18,docs/bom.md
+PWR-19,Power,OPEN_FUNCTION,Branch gates and failsafe overvoltage protection,define_hardware,Verify independent gates. Avoid duplicating protections inside the limiting channels.,PWR-19,docs/bom.md
+CLOCK,Survey,OPEN_FUNCTION,Sync and floor identity,define_hardware,Define timing integrity and cross-floor localization. Reconcile sensors already allocated.,CLOCK,docs/bom.md
+SENS-06,Survey,OPEN_FUNCTION,Rear and flank range array,define_hardware,Derive count from occlusion and overlap tests. No safety credit.,SENS-06,https://www.pololu.com/product/3415
+SENS-07,Survey,OPEN_FUNCTION,Downward cliff array,define_hardware,"Define downward coverage and redundancy at sills, carpet and reflective surfaces.",SENS-07,docs/bom.md
+SENS-08,Survey,OPEN_FUNCTION,Perimeter contact edges and independent person protection,define_hardware,Specify contact edges and independent person protection before order sizing.,SENS-08,docs/bom.md
+SENS-09,Survey,OPEN_FUNCTION,RGB-D physical shutter state and active lamp,define_hardware,State proof and active indicator only. Printed shutter excluded from this requirement.,SENS-09,docs/bom.md
+CARRIAGE,Workshop,OPEN_SERVICE,"Freight, tax, duty and consumables",scope_service,"Freight, tax, duty and consumables require destination and supplier quotes.",CARRIAGE,docs/bom.md
+SHOP-01,Workshop,OPEN_SERVICE,"Precision stock preparation, machining, finishing and inspection",scope_service,"Coordinate stock machining, finishing and inspection once per lot. Exclude bought stock from labor estimates.",SHOP-01,docs/bom.md
+USB-01,Workstation,OPEN_FUNCTION,DP Alt Mode sink USB hub and Ethernet NIC,define_hardware,"Select one display dock with replaceable upstream cable, hub and NIC.",USB-01,docs/bom.md
+USB-02,Workstation,OPEN_FUNCTION,Self-plug cable and positive stow sensor,define_hardware,Full-feature cable plus independent stow proof. Deduplicate any included cable. The dummy is not a usable cable.,USB-02,docs/bom.md
+USB-03,Workstation,OPEN_FUNCTION,Video-only isolated receiver and independent physical disconnect,define_hardware,Hardware isolation and video-only receipt unresolved. Detached receiver experiment excluded.,USB-03,docs/bom.md
+USB-05,Workstation,OPEN_FUNCTION,HID and data opt-ins indicators and barriers,define_hardware,"Physical opt-ins, independent barriers and indicators. Exclude HID board.",USB-05,docs/bom.md
+USB-06,Workstation,OPEN_FUNCTION,Robot Ethernet export interface and patch lead,define_hardware,Robot-side Ethernet endpoint and patch only after checking dock and host interfaces.,USB-06,docs/bom.md

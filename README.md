@@ -59,24 +59,25 @@ The operator defines permitted survey areas and capture consent, can stop the mi
 
 ## Bill of materials (BOM)
 
-[Living BOM](BOM.csv) · [CAD crosswalk](validation/bom-occurrences.csv) · [Pricing and update rules](docs/bom.md)
+[Order groups](procurement/orders.csv) · [Price inquiries](procurement/inquiries.csv) · [Workshop estimates](procurement/allowances.csv) · [Engineering register](BOM.csv) · [How to read and update](docs/bom.md)
 
-**Parked S30 engineering estimate** · 712 lines across all scopes. Each of the 2,033 CAD records maps to one line. The 62 print candidates are linked to the same records.
+**Parked S30 · $5,662.66 in partial purchase references.** Of 193 potential order groups, 76 have catalog or historical prices, 9 have a specific part and quantity for a price inquiry, 107 need specification or compatibility decisions, and one has a filament estimate. No supplier contact or purchases. The complete vehicle cost remains open.
 
-| Vehicle group | Reference USD | Reference EUR | Unpriced lines |
-|---|---:|---:|---:|
-| Frame, shell and tray | $735.56 | — | 169 |
-| Drive and carriers · fasteners only | $10.62 | — | 12 |
-| Arm and gripper | $2,266.51 | — | 19 |
-| Power | $1,342.92 | — | 43 |
-| Compute and survey | $913.24 | — | 28 |
-| Head and audio | $383.86 | — | 232 |
-| Computer assist · input board only | $9.95 | — | 5 |
-| **Partial vehicle subtotal** | **$5,662.66** | — | **508** |
+| Vehicle orders by owner | Reference USD | Priced groups | Price inquiries | Specify first |
+|---|---:|---:|---:|---:|
+| Frame, shell and tray | $740.88 | 9 | 0 | 31 |
+| Drive and carriers | $10.62 | 1 | 3 | 4 |
+| Arm and gripper | $2,266.51 | 10 | 1 | 1 |
+| Power | $1,342.92 | 6 | 1 | 5 |
+| Compute and survey | $907.92 | 6 | 1 | 7 |
+| Head and audio | $383.86 | 43 | 3 | 59 |
+| Computer assist | $9.95 | 1 | 0 | 0 |
 
-Prices mix catalog references and historical comparisons. The earlier electrical worksheet overlaps this estimate. Missing drive, brake, restraint, machining, wiring and other costs prevent a complete estimate. The four M8 × 18 neck seats still need a qualified domestic fastener. The non-US pack is an excluded comparison. The external charger ($29.99), fixtures, video experiment, spare parts, trial stock and future upgrades are separate.
+[Sourcing checks](procurement/sourcing/README.md) found $34.46 in comparison prices for two of those nine items. These comparisons remain outside the subtotal. **Separate allowances.** [Printing](procurement/filament/README.md) covers 62 candidates in nine estimated spools for $197.91. [Fabrication](procurement/README.md) models $9,196.34 for selected materials and operations across 15 lots. These planning scenarios exclude unquoted work, shipping, tax and testing. The charger and test equipment have separate scopes.
 
-Keep procurement and fabrication on hold. Update the register, occurrence map, this summary and both file inventories together when a design or price changes.
+The 591 vehicle entries include [248 review rows](procurement/review.csv). Of these, 138 go to fabrication, 11 to printing, 38 belong to other items, 2 describe finishes, 51 identify possible purchases and 8 require engineering or service decisions.
+
+All 712 lines and 2,033 [CAD records](validation/bom-occurrences.csv) remain traceable. The [open requirements](procurement/requirements.csv) include load arrest and gripper sensing. **Procurement, fabrication and operation remain on hold.**
 
 ## Explore the design
 
