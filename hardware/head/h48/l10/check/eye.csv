@@ -1,0 +1,433 @@
+heading,yaw,tilt,arm,load,total,blocked,first
+0,-10,-10,fold,empty,153,0,
+0,-10,-10,fold,cube,153,0,
+0,-10,-10,fold,tall,153,0,
+0,-10,-10,ready,empty,153,11,G23_palm=4 G28_F_yoke=4 G28_W_gauge=2 H27_finger-1=1
+0,-10,-10,ready,cube,153,11,G23_palm=4 G28_F_yoke=4 G28_W_gauge=2 H27_finger-1=1
+0,-10,-10,ready,tall,153,11,G23_palm=4 G28_F_yoke=4 G28_W_gauge=2 H27_finger-1=1
+0,-10,-10,low,empty,153,14,G23_palm=2 G28_F_yoke=8 G28_W_gauge=4
+0,-10,-10,low,cube,153,14,G23_palm=2 G28_F_yoke=8 G28_W_gauge=4
+0,-10,-10,low,tall,153,14,G23_palm=2 G28_F_yoke=8 G28_W_gauge=4
+0,-10,-10,high,empty,153,7,G28_E_gauge=4 G28_F_yoke=3
+0,-10,-10,high,cube,153,7,G28_E_gauge=4 G28_F_yoke=3
+0,-10,-10,high,tall,153,7,G28_E_gauge=4 G28_F_yoke=3
+0,-10,0,fold,empty,153,0,
+0,-10,0,fold,cube,153,0,
+0,-10,0,fold,tall,153,0,
+0,-10,0,ready,empty,153,7,G23_palm=4 G28_F_yoke=1 G28_W_gauge=1 H27_finger-1=1
+0,-10,0,ready,cube,153,7,G23_palm=4 G28_F_yoke=1 G28_W_gauge=1 H27_finger-1=1
+0,-10,0,ready,tall,153,7,G23_palm=4 G28_F_yoke=1 G28_W_gauge=1 H27_finger-1=1
+0,-10,0,low,empty,153,15,G23_palm=2 G28_F_yoke=9 G28_W_gauge=3 H27_finger-1=1
+0,-10,0,low,cube,153,15,G23_palm=2 G28_F_yoke=9 G28_W_gauge=3 H27_finger-1=1
+0,-10,0,low,tall,153,15,G23_palm=2 G28_F_yoke=9 G28_W_gauge=3 H27_finger-1=1
+0,-10,0,high,empty,153,13,G28_E_gauge=3 G28_F_yoke=10
+0,-10,0,high,cube,153,13,G28_E_gauge=3 G28_F_yoke=10
+0,-10,0,high,tall,153,13,G28_E_gauge=3 G28_F_yoke=10
+0,-10,10,fold,empty,153,0,
+0,-10,10,fold,cube,153,0,
+0,-10,10,fold,tall,153,0,
+0,-10,10,ready,empty,153,7,G23_palm=5 G28_F_yoke=1 G28_W_gauge=1
+0,-10,10,ready,cube,153,7,G23_palm=5 G28_F_yoke=1 G28_W_gauge=1
+0,-10,10,ready,tall,153,7,G23_palm=5 G28_F_yoke=1 G28_W_gauge=1
+0,-10,10,low,empty,153,12,G23_palm=2 G28_F_yoke=6 G28_W_gauge=3 H27_finger-1=1
+0,-10,10,low,cube,153,12,G23_palm=2 G28_F_yoke=6 G28_W_gauge=3 H27_finger-1=1
+0,-10,10,low,tall,153,12,G23_palm=2 G28_F_yoke=6 G28_W_gauge=3 H27_finger-1=1
+0,-10,10,high,empty,153,19,G23_palm=2 G28_E_gauge=2 G28_F_yoke=14 H27_finger-1=1
+0,-10,10,high,cube,153,19,G23_palm=2 G28_E_gauge=2 G28_F_yoke=14 H27_finger-1=1
+0,-10,10,high,tall,153,19,G23_palm=2 G28_E_gauge=2 G28_F_yoke=14 H27_finger-1=1
+0,0,-10,fold,empty,153,0,
+0,0,-10,fold,cube,153,0,
+0,0,-10,fold,tall,153,0,
+0,0,-10,ready,empty,153,2,G23_palm=2
+0,0,-10,ready,cube,153,2,G23_palm=2
+0,0,-10,ready,tall,153,2,G23_palm=2
+0,0,-10,low,empty,153,5,G23_palm=3 G28_F_yoke=1 H27_finger-1=1
+0,0,-10,low,cube,153,5,G23_palm=3 G28_F_yoke=1 H27_finger-1=1
+0,0,-10,low,tall,153,5,G23_palm=3 G28_F_yoke=1 H27_finger-1=1
+0,0,-10,high,empty,153,0,
+0,0,-10,high,cube,153,0,
+0,0,-10,high,tall,153,0,
+0,0,0,fold,empty,153,0,
+0,0,0,fold,cube,153,0,
+0,0,0,fold,tall,153,0,
+0,0,0,ready,empty,153,2,G23_palm=2
+0,0,0,ready,cube,153,2,G23_palm=2
+0,0,0,ready,tall,153,2,G23_palm=2
+0,0,0,low,empty,153,4,G23_palm=4
+0,0,0,low,cube,153,4,G23_palm=4
+0,0,0,low,tall,153,4,G23_palm=4
+0,0,0,high,empty,153,0,
+0,0,0,high,cube,153,0,
+0,0,0,high,tall,153,0,
+0,0,10,fold,empty,153,0,
+0,0,10,fold,cube,153,0,
+0,0,10,fold,tall,153,0,
+0,0,10,ready,empty,153,1,G23_palm=1
+0,0,10,ready,cube,153,1,G23_palm=1
+0,0,10,ready,tall,153,1,G23_palm=1
+0,0,10,low,empty,153,4,G23_palm=4
+0,0,10,low,cube,153,4,G23_palm=4
+0,0,10,low,tall,153,4,G23_palm=4
+0,0,10,high,empty,153,2,G23_palm=1 G28_F_yoke=1
+0,0,10,high,cube,153,2,G23_palm=1 G28_F_yoke=1
+0,0,10,high,tall,153,2,G23_palm=1 G28_F_yoke=1
+0,10,-10,fold,empty,153,0,
+0,10,-10,fold,cube,153,0,
+0,10,-10,fold,tall,153,0,
+0,10,-10,ready,empty,153,0,
+0,10,-10,ready,cube,153,0,
+0,10,-10,ready,tall,153,0,
+0,10,-10,low,empty,153,0,
+0,10,-10,low,cube,153,0,
+0,10,-10,low,tall,153,0,
+0,10,-10,high,empty,153,0,
+0,10,-10,high,cube,153,0,
+0,10,-10,high,tall,153,0,
+0,10,0,fold,empty,153,0,
+0,10,0,fold,cube,153,0,
+0,10,0,fold,tall,153,0,
+0,10,0,ready,empty,153,0,
+0,10,0,ready,cube,153,0,
+0,10,0,ready,tall,153,0,
+0,10,0,low,empty,153,0,
+0,10,0,low,cube,153,0,
+0,10,0,low,tall,153,0,
+0,10,0,high,empty,153,0,
+0,10,0,high,cube,153,0,
+0,10,0,high,tall,153,0,
+0,10,10,fold,empty,153,0,
+0,10,10,fold,cube,153,0,
+0,10,10,fold,tall,153,0,
+0,10,10,ready,empty,153,0,
+0,10,10,ready,cube,153,0,
+0,10,10,ready,tall,153,0,
+0,10,10,low,empty,153,0,
+0,10,10,low,cube,153,0,
+0,10,10,low,tall,153,0,
+0,10,10,high,empty,153,0,
+0,10,10,high,cube,153,0,
+0,10,10,high,tall,153,0,
+90,-10,-10,fold,empty,153,0,
+90,-10,-10,fold,cube,153,0,
+90,-10,-10,fold,tall,153,0,
+90,-10,-10,ready,empty,153,0,
+90,-10,-10,ready,cube,153,0,
+90,-10,-10,ready,tall,153,0,
+90,-10,-10,low,empty,153,0,
+90,-10,-10,low,cube,153,0,
+90,-10,-10,low,tall,153,0,
+90,-10,-10,high,empty,153,0,
+90,-10,-10,high,cube,153,0,
+90,-10,-10,high,tall,153,0,
+90,-10,0,fold,empty,153,0,
+90,-10,0,fold,cube,153,0,
+90,-10,0,fold,tall,153,0,
+90,-10,0,ready,empty,153,0,
+90,-10,0,ready,cube,153,0,
+90,-10,0,ready,tall,153,0,
+90,-10,0,low,empty,153,0,
+90,-10,0,low,cube,153,0,
+90,-10,0,low,tall,153,0,
+90,-10,0,high,empty,153,0,
+90,-10,0,high,cube,153,0,
+90,-10,0,high,tall,153,0,
+90,-10,10,fold,empty,153,0,
+90,-10,10,fold,cube,153,0,
+90,-10,10,fold,tall,153,0,
+90,-10,10,ready,empty,153,0,
+90,-10,10,ready,cube,153,0,
+90,-10,10,ready,tall,153,0,
+90,-10,10,low,empty,153,0,
+90,-10,10,low,cube,153,0,
+90,-10,10,low,tall,153,0,
+90,-10,10,high,empty,153,0,
+90,-10,10,high,cube,153,0,
+90,-10,10,high,tall,153,0,
+90,0,-10,fold,empty,153,0,
+90,0,-10,fold,cube,153,0,
+90,0,-10,fold,tall,153,0,
+90,0,-10,ready,empty,153,0,
+90,0,-10,ready,cube,153,0,
+90,0,-10,ready,tall,153,0,
+90,0,-10,low,empty,153,0,
+90,0,-10,low,cube,153,0,
+90,0,-10,low,tall,153,0,
+90,0,-10,high,empty,153,0,
+90,0,-10,high,cube,153,0,
+90,0,-10,high,tall,153,0,
+90,0,0,fold,empty,153,0,
+90,0,0,fold,cube,153,0,
+90,0,0,fold,tall,153,0,
+90,0,0,ready,empty,153,0,
+90,0,0,ready,cube,153,0,
+90,0,0,ready,tall,153,0,
+90,0,0,low,empty,153,0,
+90,0,0,low,cube,153,0,
+90,0,0,low,tall,153,0,
+90,0,0,high,empty,153,0,
+90,0,0,high,cube,153,0,
+90,0,0,high,tall,153,0,
+90,0,10,fold,empty,153,0,
+90,0,10,fold,cube,153,0,
+90,0,10,fold,tall,153,0,
+90,0,10,ready,empty,153,0,
+90,0,10,ready,cube,153,0,
+90,0,10,ready,tall,153,0,
+90,0,10,low,empty,153,0,
+90,0,10,low,cube,153,0,
+90,0,10,low,tall,153,0,
+90,0,10,high,empty,153,0,
+90,0,10,high,cube,153,0,
+90,0,10,high,tall,153,0,
+90,10,-10,fold,empty,153,0,
+90,10,-10,fold,cube,153,0,
+90,10,-10,fold,tall,153,0,
+90,10,-10,ready,empty,153,0,
+90,10,-10,ready,cube,153,0,
+90,10,-10,ready,tall,153,0,
+90,10,-10,low,empty,153,0,
+90,10,-10,low,cube,153,0,
+90,10,-10,low,tall,153,0,
+90,10,-10,high,empty,153,0,
+90,10,-10,high,cube,153,0,
+90,10,-10,high,tall,153,0,
+90,10,0,fold,empty,153,0,
+90,10,0,fold,cube,153,0,
+90,10,0,fold,tall,153,0,
+90,10,0,ready,empty,153,0,
+90,10,0,ready,cube,153,0,
+90,10,0,ready,tall,153,0,
+90,10,0,low,empty,153,0,
+90,10,0,low,cube,153,0,
+90,10,0,low,tall,153,0,
+90,10,0,high,empty,153,0,
+90,10,0,high,cube,153,0,
+90,10,0,high,tall,153,0,
+90,10,10,fold,empty,153,0,
+90,10,10,fold,cube,153,0,
+90,10,10,fold,tall,153,0,
+90,10,10,ready,empty,153,0,
+90,10,10,ready,cube,153,0,
+90,10,10,ready,tall,153,0,
+90,10,10,low,empty,153,0,
+90,10,10,low,cube,153,0,
+90,10,10,low,tall,153,0,
+90,10,10,high,empty,153,0,
+90,10,10,high,cube,153,0,
+90,10,10,high,tall,153,0,
+180,-10,-10,fold,empty,153,0,
+180,-10,-10,fold,cube,153,0,
+180,-10,-10,fold,tall,153,0,
+180,-10,-10,ready,empty,153,0,
+180,-10,-10,ready,cube,153,0,
+180,-10,-10,ready,tall,153,0,
+180,-10,-10,low,empty,153,0,
+180,-10,-10,low,cube,153,0,
+180,-10,-10,low,tall,153,0,
+180,-10,-10,high,empty,153,0,
+180,-10,-10,high,cube,153,0,
+180,-10,-10,high,tall,153,0,
+180,-10,0,fold,empty,153,0,
+180,-10,0,fold,cube,153,0,
+180,-10,0,fold,tall,153,0,
+180,-10,0,ready,empty,153,0,
+180,-10,0,ready,cube,153,0,
+180,-10,0,ready,tall,153,0,
+180,-10,0,low,empty,153,0,
+180,-10,0,low,cube,153,0,
+180,-10,0,low,tall,153,0,
+180,-10,0,high,empty,153,0,
+180,-10,0,high,cube,153,0,
+180,-10,0,high,tall,153,0,
+180,-10,10,fold,empty,153,0,
+180,-10,10,fold,cube,153,0,
+180,-10,10,fold,tall,153,0,
+180,-10,10,ready,empty,153,0,
+180,-10,10,ready,cube,153,0,
+180,-10,10,ready,tall,153,0,
+180,-10,10,low,empty,153,0,
+180,-10,10,low,cube,153,0,
+180,-10,10,low,tall,153,0,
+180,-10,10,high,empty,153,0,
+180,-10,10,high,cube,153,0,
+180,-10,10,high,tall,153,0,
+180,0,-10,fold,empty,153,0,
+180,0,-10,fold,cube,153,0,
+180,0,-10,fold,tall,153,0,
+180,0,-10,ready,empty,153,0,
+180,0,-10,ready,cube,153,0,
+180,0,-10,ready,tall,153,0,
+180,0,-10,low,empty,153,0,
+180,0,-10,low,cube,153,0,
+180,0,-10,low,tall,153,0,
+180,0,-10,high,empty,153,0,
+180,0,-10,high,cube,153,0,
+180,0,-10,high,tall,153,0,
+180,0,0,fold,empty,153,0,
+180,0,0,fold,cube,153,0,
+180,0,0,fold,tall,153,0,
+180,0,0,ready,empty,153,0,
+180,0,0,ready,cube,153,0,
+180,0,0,ready,tall,153,0,
+180,0,0,low,empty,153,0,
+180,0,0,low,cube,153,0,
+180,0,0,low,tall,153,0,
+180,0,0,high,empty,153,0,
+180,0,0,high,cube,153,0,
+180,0,0,high,tall,153,0,
+180,0,10,fold,empty,153,0,
+180,0,10,fold,cube,153,0,
+180,0,10,fold,tall,153,0,
+180,0,10,ready,empty,153,0,
+180,0,10,ready,cube,153,0,
+180,0,10,ready,tall,153,0,
+180,0,10,low,empty,153,0,
+180,0,10,low,cube,153,0,
+180,0,10,low,tall,153,0,
+180,0,10,high,empty,153,0,
+180,0,10,high,cube,153,0,
+180,0,10,high,tall,153,0,
+180,10,-10,fold,empty,153,0,
+180,10,-10,fold,cube,153,0,
+180,10,-10,fold,tall,153,0,
+180,10,-10,ready,empty,153,0,
+180,10,-10,ready,cube,153,0,
+180,10,-10,ready,tall,153,0,
+180,10,-10,low,empty,153,0,
+180,10,-10,low,cube,153,0,
+180,10,-10,low,tall,153,0,
+180,10,-10,high,empty,153,0,
+180,10,-10,high,cube,153,0,
+180,10,-10,high,tall,153,0,
+180,10,0,fold,empty,153,0,
+180,10,0,fold,cube,153,0,
+180,10,0,fold,tall,153,0,
+180,10,0,ready,empty,153,0,
+180,10,0,ready,cube,153,0,
+180,10,0,ready,tall,153,0,
+180,10,0,low,empty,153,0,
+180,10,0,low,cube,153,0,
+180,10,0,low,tall,153,0,
+180,10,0,high,empty,153,0,
+180,10,0,high,cube,153,0,
+180,10,0,high,tall,153,0,
+180,10,10,fold,empty,153,0,
+180,10,10,fold,cube,153,0,
+180,10,10,fold,tall,153,0,
+180,10,10,ready,empty,153,0,
+180,10,10,ready,cube,153,0,
+180,10,10,ready,tall,153,0,
+180,10,10,low,empty,153,0,
+180,10,10,low,cube,153,0,
+180,10,10,low,tall,153,0,
+180,10,10,high,empty,153,0,
+180,10,10,high,cube,153,0,
+180,10,10,high,tall,153,0,
+270,-10,-10,fold,empty,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,fold,cube,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,fold,tall,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,ready,empty,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,ready,cube,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,ready,tall,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,low,empty,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,low,cube,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,low,tall,153,33,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=1
+270,-10,-10,high,empty,153,43,G28_R_cup=8 G28_U_channel=5 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=4 V25_saddle_157=3
+270,-10,-10,high,cube,153,43,G28_R_cup=8 G28_U_channel=5 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=4 V25_saddle_157=3
+270,-10,-10,high,tall,153,43,G28_R_cup=8 G28_U_channel=5 R9_aft_cap=11 R9_fore_cap=12 V25_prox_shell=4 V25_saddle_157=3
+270,-10,0,fold,empty,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,fold,cube,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,fold,tall,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,ready,empty,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,ready,cube,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,ready,tall,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,low,empty,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,low,cube,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,low,tall,153,18,G28_R_cup=3 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1
+270,-10,0,high,empty,153,30,G28_R_cup=3 G28_U_channel=6 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1 V25_prox_shell=2 V25_saddle_157=4
+270,-10,0,high,cube,153,30,G28_R_cup=3 G28_U_channel=6 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1 V25_prox_shell=2 V25_saddle_157=4
+270,-10,0,high,tall,153,30,G28_R_cup=3 G28_U_channel=6 R9_aft_band=1 R9_aft_cap=5 R9_aft_line=1 R9_fore_band=2 R9_fore_cap=5 R9_fore_line=1 V25_prox_shell=2 V25_saddle_157=4
+270,-10,10,fold,empty,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,fold,cube,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,fold,tall,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,ready,empty,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,ready,cube,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,ready,tall,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,low,empty,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,low,cube,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,low,tall,153,6,R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3
+270,-10,10,high,empty,153,13,G28_U_channel=2 R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3 V25_dist_shell=1 V25_prox_shell=3 V25_saddle_157=1
+270,-10,10,high,cube,153,13,G28_U_channel=2 R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3 V25_dist_shell=1 V25_prox_shell=3 V25_saddle_157=1
+270,-10,10,high,tall,153,13,G28_U_channel=2 R9_aft_band=1 R9_aft_cap=2 R9_fore_cap=3 V25_dist_shell=1 V25_prox_shell=3 V25_saddle_157=1
+270,0,-10,fold,empty,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,fold,cube,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,fold,tall,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,ready,empty,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,ready,cube,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,ready,tall,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,low,empty,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,low,cube,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,low,tall,153,31,G28_R_cup=8 G28_U_channel=1 R9_aft_cap=12 R9_fore_cap=9 V25_prox_shell=1
+270,0,-10,high,empty,153,46,G28_R_cup=8 G28_U_channel=10 R9_aft_cap=12 R9_fore_cap=9 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_157=2
+270,0,-10,high,cube,153,46,G28_R_cup=8 G28_U_channel=10 R9_aft_cap=12 R9_fore_cap=9 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_157=2
+270,0,-10,high,tall,153,46,G28_R_cup=8 G28_U_channel=10 R9_aft_cap=12 R9_fore_cap=9 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_157=2
+270,0,0,fold,empty,153,18,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7
+270,0,0,fold,cube,153,18,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7
+270,0,0,fold,tall,153,18,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7
+270,0,0,ready,empty,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,ready,cube,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,ready,tall,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,low,empty,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,low,cube,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,low,tall,153,19,G28_R_cup=3 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_prox_shell=1
+270,0,0,high,empty,153,34,G28_R_cup=3 G28_U_channel=10 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_dist_shell=2 V25_prox_shell=2 V25_saddle_157=2
+270,0,0,high,cube,153,34,G28_R_cup=3 G28_U_channel=10 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_dist_shell=2 V25_prox_shell=2 V25_saddle_157=2
+270,0,0,high,tall,153,34,G28_R_cup=3 G28_U_channel=10 R9_aft_cap=6 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=7 V25_dist_shell=2 V25_prox_shell=2 V25_saddle_157=2
+270,0,10,fold,empty,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,fold,cube,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,fold,tall,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,ready,empty,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,ready,cube,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,ready,tall,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,low,empty,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,low,cube,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,low,tall,153,6,R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2
+270,0,10,high,empty,153,19,G28_U_channel=9 R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2 V25_dist_shell=1 V25_prox_shell=2 V25_saddle_157=1
+270,0,10,high,cube,153,19,G28_U_channel=9 R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2 V25_dist_shell=1 V25_prox_shell=2 V25_saddle_157=1
+270,0,10,high,tall,153,19,G28_U_channel=9 R9_aft_cap=2 R9_aft_line=1 R9_fore_band=1 R9_fore_cap=2 V25_dist_shell=1 V25_prox_shell=2 V25_saddle_157=1
+270,10,-10,fold,empty,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,fold,cube,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,fold,tall,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,ready,empty,153,35,G28_F_yoke=2 G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,ready,cube,153,35,G28_F_yoke=2 G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,ready,tall,153,35,G28_F_yoke=2 G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,low,empty,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,low,cube,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,low,tall,153,33,G28_R_cup=9 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11
+270,10,-10,high,empty,153,49,G28_F_yoke=2 G28_R_cup=9 G28_U_channel=8 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_250=1
+270,10,-10,high,cube,153,49,G28_F_yoke=2 G28_R_cup=9 G28_U_channel=8 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_250=1
+270,10,-10,high,tall,153,49,G28_F_yoke=2 G28_R_cup=9 G28_U_channel=8 R9_aft_band=1 R9_aft_cap=12 R9_fore_cap=11 V25_dist_shell=3 V25_prox_shell=2 V25_saddle_250=1
+270,10,0,fold,empty,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,fold,cube,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,fold,tall,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,ready,empty,153,21,G28_F_yoke=2 G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,ready,cube,153,21,G28_F_yoke=2 G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,ready,tall,153,21,G28_F_yoke=2 G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,low,empty,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,low,cube,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,low,tall,153,19,G28_R_cup=3 R9_aft_cap=7 R9_fore_cap=9
+270,10,0,high,empty,153,36,G28_F_yoke=2 G28_R_cup=3 G28_U_channel=8 R9_aft_cap=7 R9_fore_cap=9 V25_dist_shell=5 V25_prox_shell=1 V25_saddle_250=1
+270,10,0,high,cube,153,36,G28_F_yoke=2 G28_R_cup=3 G28_U_channel=8 R9_aft_cap=7 R9_fore_cap=9 V25_dist_shell=5 V25_prox_shell=1 V25_saddle_250=1
+270,10,0,high,tall,153,36,G28_F_yoke=2 G28_R_cup=3 G28_U_channel=8 R9_aft_cap=7 R9_fore_cap=9 V25_dist_shell=5 V25_prox_shell=1 V25_saddle_250=1
+270,10,10,fold,empty,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,fold,cube,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,fold,tall,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,ready,empty,153,7,G28_F_yoke=2 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,ready,cube,153,7,G28_F_yoke=2 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,ready,tall,153,7,G28_F_yoke=2 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,low,empty,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,low,cube,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,low,tall,153,5,R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1
+270,10,10,high,empty,153,22,G28_F_yoke=2 G28_U_channel=9 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1 V25_dist_shell=1 V25_prox_shell=1 V25_saddle_157=3 V25_saddle_250=1
+270,10,10,high,cube,153,22,G28_F_yoke=2 G28_U_channel=9 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1 V25_dist_shell=1 V25_prox_shell=1 V25_saddle_157=3 V25_saddle_250=1
+270,10,10,high,tall,153,22,G28_F_yoke=2 G28_U_channel=9 R9_aft_cap=2 R9_fore_cap=2 R9_fore_line=1 V25_dist_shell=1 V25_prox_shell=1 V25_saddle_157=3 V25_saddle_250=1

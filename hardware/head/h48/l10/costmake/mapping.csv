@@ -1,0 +1,121 @@
+line_id,item,quantity,unit,make_buy,batch,cad_ids,proxy_g,model_mm3,charge,release
+S30-B018,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,ea,Fabricate,FR4,H9_GV_FR4,5.394,2544.69,included in batch only,0
+S30-B019,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,ea,Fabricate,FR4,H9_P13_FR4,3.8382,1858.4639,included in batch only,0
+S30-B045,Clear PC pupil guard,1,ea,Fabricate,PC,H9_GL_guard_PC,18.3637,15303.1008,included in batch only,0
+S30-B046,Guard retaining flange,1,ea,Fabricate,plate,H9_GL_guard_flange,8.2471,3054.4966,included in batch only,0
+S30-B047,Internal shade,1,ea,Fabricate,black,H9_GL_shade,3.2098,2815.621,included in batch only,0
+S30-B048,Opal iris diffuser,1,ea,Fabricate,optical,H9_GV_opal,6.9066,5755.4606,included in batch only,0
+S30-B049,Optical septum,1,ea,Fabricate,black,H9_GV_septum,1.0284,902.1456,included in batch only,0
+S30-B050,Iris light wall,1,ea,Fabricate,black,H9_GV_wall,2.1026,1844.3701,included in batch only,0
+S30-B051,Pupil accent,1,ea,Fabricate,optical,H9_IR_accent,0.16,88.5234,included in batch only,0
+S30-B052,Camera backing,1,ea,Fabricate,PETG,H9_IR_backing,14.449,11376.871,included in batch only,0
+S30-B053,Conformal gasket,1,ea,Fabricate,soft,H9_IR_conformal_gasket,0.25,211.3116,included in batch only,0
+S30-B054,Shutter friction washer,1,ea,Fabricate,optical,H9_IR_friction_washer,0.019,8.0865,included in batch only,0
+S30-B055,Front bezel,1,ea,Fabricate,PETG,H9_IR_front_bezel,27.817,21902.8144,included in batch only,0
+S30-B056,Inner liner,1,ea,Fabricate,soft,H9_IR_inner_liner,0.673,600.8362,included in batch only,0
+S30-B057,O12 front lip,1,ea,Fabricate,PETG,H9_IR_lip,32.872,25883.8019,included in batch only,0
+S30-B058,Pivot shim,1,ea,Fabricate,optical,H9_IR_pivot_shim,0.01,1.8661,included in batch only,0
+S30-B059,Opaque mechanical privacy disc,1,ea,Fabricate,optical,H9_IR_privacy_disc,0.476,166.4426,included in batch only,0
+S30-B060,Hood tape,1,ea,Fabricate,bond,H9_O12_hood_tape,0.3908,355.2762,included in batch only,0
+S30-B061,S04 visor,1,ea,Fabricate,PETG,H9_S04_visor,28.7798,22661.2719,included in batch only,0
+S30-B063,Passive amber accent bars,3,ea,Fabricate,optical,H9_IR_cheek_bar0|H9_IR_cheek_bar1|H9_IR_cheek_bar2,0.6,385.8908,included in batch only,0
+S30-B065,Opposite switch cheek rim,1,ea,Fabricate,PETG,H9_cheek_rim,2.148,1691.4168,included in batch only,0
+S30-B066,Pushbutton shoulder seal,1,ea,Fabricate,kit,H9_opticV_482_shoulder_seal,0.09,14.5047,included in batch only,0
+S30-B067,Cheek back,1,ea,Fabricate,PETG,H9_opticV_back,12.518,9856.5759,included in batch only,0
+S30-B068,Cheek accent bars,3,ea,Fabricate,optical,H9_opticV_bars_0|H9_opticV_bars_1|H9_opticV_bars_2,0.03,8.7402,included in batch only,0
+S30-B069,Cheek front,1,ea,Fabricate,PETG,H9_opticV_front,26.787,21091.813,included in batch only,0
+S30-B070,Cheek gasket,1,ea,Fabricate,soft,H9_opticV_gasket,0.17,175.6348,included in batch only,0
+S30-B071,Privacy board standoffs,4,ea,Fabricate,plate,H9_opticV_standoff_0|H9_opticV_standoff_1|H9_opticV_standoff_2|H9_opticV_standoff_3,3.416,1265.4335,included in batch only,0
+S30-B072,"Servo horn, one per axis",2,ea,Fabricate,kit,H9_GV_AZ_horn|H9_GV_EL_horn,0.311,222.1222,included in batch only,0
+S30-B073,Ø3 journals,4,ea,Fabricate,pins,H9_GV_AZ_journal_-1|H9_GV_AZ_journal_1|H9_GV_EL_journal_-1|H9_GV_EL_journal_1,3.4736,442.4933,included in batch only,0
+S30-B074,Horn keepers,2,ea,Fabricate,pins,H9_GV_AZ_keeper|H9_GV_EL_keeper,0.1282,16.3426,included in batch only,0
+S30-B075,Axis levers,2,ea,Fabricate,plate,H9_GV_AZ_lever|H9_GV_EL_lever,1.7044,631.2655,included in batch only,0
+S30-B076,Ø3 limit pins,4,ea,Fabricate,pins,H9_GV_AZ_limit_-1|H9_GV_AZ_limit_1|H9_GV_EL_limit_-1|H9_GV_EL_limit_1,2.00868,255.8827,included in batch only,0
+S30-B077,Captive link pins Ø1.6,4,ea,Fabricate,pins,H9_GV_AZ_pin_0|H9_GV_AZ_pin_1|H9_GV_EL_pin_0|H9_GV_EL_pin_1,0.321,40.891,included in batch only,0
+S30-B078,Pushrods,2,ea,Fabricate,plate,H9_GV_AZ_rod|H9_GV_EL_rod,0.782,289.6505,included in batch only,0
+S30-B079,Thrust washers,4,ea,Fabricate,soft,H9_GV_AZ_thrust_-1|H9_GV_AZ_thrust_1|H9_GV_EL_thrust_-1|H9_GV_EL_thrust_1,0.5202,371.5044,included in batch only,0
+S30-B080,Elevation shoe bond layers,3,ea,Fabricate,bond,H9_GV_EL_bond_0|H9_GV_EL_bond_1|H9_GV_EL_bond_2,0.18657,166.5248,included in batch only,0
+S30-B081,Elevation support shoes,3,ea,Fabricate,bar,H9_GV_EL_shoe_0|H9_GV_EL_shoe_1|H9_GV_EL_shoe_2,13.00206,4815.5836,included in batch only,0
+S30-B082,Bond pad,1,ea,Fabricate,bond,H9_GV_bond_pad,0.6953,609.9559,included in batch only,0
+S30-B083,Optics carrier,1,ea,Fabricate,plate,H9_GV_carrier,22.8137,8449.5334,included in batch only,0
+S30-B084,Elevation frame,1,ea,Fabricate,bar,H9_GV_elevation_frame,24.55066,9092.8363,included in batch only,0
+S30-B085,Ø5.2 × 27 iris posts,4,ea,Fabricate,plate,H9_GV_post_0|H9_GV_post_1|H9_GV_post_2|H9_GV_post_3,4.9812,1844.9003,included in batch only,0
+S30-B086,Sight ring,1,ea,Fabricate,plate,H9_GV_sight_ring,17.7089,6558.8392,included in batch only,0
+S30-B087,"Pi stand-offs, 8 mm",4,ea,Fabricate,plate,H9_CP_Pi_support_0|H9_CP_Pi_support_1|H9_CP_Pi_support_2|H9_CP_Pi_support_3,1.272,471.2389,included in batch only,0
+S30-B088,Fan bridge,1,ea,Fabricate,plate,H9_CP_bridge,13.667,5061.6975,included in batch only,0
+S30-B089,Fan bridge posts,4,ea,Fabricate,plate,H9_CP_bridge_post_0|H9_CP_bridge_post_1|H9_CP_bridge_post_2|H9_CP_bridge_post_3,4.268,1580.6138,included in batch only,0
+S30-B090,Compute stack legs,4,ea,Fabricate,plate,H9_CP_leg_0|H9_CP_leg_1|H9_CP_leg_2|H9_CP_leg_3,11.452,4241.1501,included in batch only,0
+S30-B091,Converter spacers M2 × 6,8,ea,Fabricate,soft,H9_CP_logic_isolator_0|H9_CP_logic_isolator_1|H9_CP_logic_isolator_2|H9_CP_logic_isolator_3|H9_CP_mast_isolator_0|H9_CP_mast_isolator_1|H9_CP_mast_isolator_2|H9_CP_mast_isolator_3,0.48,407.1504,included in batch only,0
+S30-B092,Electronics shelf,1,ea,Fabricate,plate,H9_CP_shelf,35.056,12983.6496,included in batch only,0
+S30-B094,Halo carrier,1,ea,Fabricate,PETG,H9_Halo_carrier,23.769,18716.0286,included in batch only,0
+S30-B095,Halo diffuser diaphragm,1,ea,Fabricate,optical,H9_Halo_diffuser_diaphragm,4.32,3999.8308,included in batch only,0
+S30-B096,Halo rim bead,1,ea,Fabricate,optical,H9_Halo_rim_bead,0.84,777.5532,included in batch only,0
+S30-B097,Isolator PCB,1,ea,Fabricate,FR4,H9_Mast_isolation_PCB,1.2,624.2265,included in batch only,0
+S30-B098,Isolator pad,1,ea,Fabricate,soft,H9_Mast_isolator_pad,0.25,295.3699,included in batch only,0
+S30-B099,Touch braid,1,ea,Fabricate,loom,H9_Mast_touch_braid,0.2,129.0252,included in batch only,0
+S30-B100,Touch lead stub,1,ea,Fabricate,loom,H9_Mast_touch_lead,0.32,116.8908,included in batch only,0
+S30-B101,Pico insulating spacers,4,ea,Fabricate,soft,H9_Pico_insulator_0|H9_Pico_insulator_1|H9_Pico_insulator_2|H9_Pico_insulator_3,0.2,145.7699,included in batch only,0
+S30-B102,Ring adhesive tape,1,ea,Fabricate,bond,H9_RGB_tape,0.4,512.4315,included in batch only,0
+S30-B103,Stem clamp,1,ea,Fabricate,PETG,H9_Stalk_flange_clamp,3.865,3043.1096,included in batch only,0
+S30-B104,Touch insulating pad,1,ea,Fabricate,soft,H9_Touch_insulating_pad,0.4,612.0,included in batch only,0
+S30-B105,Lower stay halves,4,ea,Fabricate,bar,B2_lower_-1_-1|B2_lower_-1_1|B2_lower_1_-1|B2_lower_1_1,64.19912,23777.4516,included in batch only,0
+S30-B106,Upper stay halves,4,ea,Fabricate,bar,B2_upper_-1_-1|B2_upper_-1_1|B2_upper_1_-1|B2_upper_1_1,69.06272,25578.7844,included in batch only,0
+S30-B107,L5 base deck 174 × 328 × 8 envelope,1,ea,Fabricate,plate,L_base,483.47326,179064.1696,included in batch only,0
+S30-B108,Crown plate 300 × 296.45 × 4 envelope,1,ea,Fabricate,plate,L_crown_plate,430.75111,159537.4488,included in batch only,0
+S30-B109,Conical seat pieces,16,ea,Fabricate,plate,L_seat__0_0|L_seat__0_1|L_seat__1_0|L_seat__1_1|L_seat__2_0|L_seat__2_1|L_seat__3_0|L_seat__3_1|L_seat__4_0|L_seat__4_1|L_seat__5_0|L_seat__5_1|L_seat__6_0|L_seat__6_1|L_seat__7_0|L_seat__7_1,2.7788,1029.1858,included in batch only,0
+S30-B111,Hinge bearing keeper plates,2,ea,Fabricate,plate,B2_keeper_-1|B2_keeper_1,2.34374,868.0524,included in batch only,0
+S30-B112,M4 park lock with Ø5.50 shoulder,1,ea,Fabricate,pins,B2_lock_-1,4.00542,510.2446,included in batch only,0
+S30-B113,"Hinge shim set, 3 mm gauges",4,ea,Fabricate,pins,B2_shim_60_-1|B2_shim_60_1|B2_shim_68_-1|B2_shim_68_1,4.19326,534.1729,included in batch only,0
+S30-B114,"Ø4 stop, Ø6.8 trapped head",1,ea,Fabricate,pins,B2_stop_-1,2.79217,355.6911,included in batch only,0
+S30-B115,Park lock keeper,1,ea,Fabricate,plate,D3_lock_keeper,1.87107,692.9896,included in batch only,0
+S30-B116,Stop keeper,1,ea,Fabricate,plate,D3_stop_keeper,1.98207,734.0995,included in batch only,0
+S30-B117,Pitch broached dog,1,ea,Fabricate,lathe,DV_pitch_broached_dog,8.0024,1019.4142,included in batch only,0
+S30-B118,Removable pitch carrier,1,ea,Fabricate,bar,DV_slide_carrier,40.10607,14854.0986,included in batch only,0
+S30-B119,Pitch slide fixed half,1,ea,Fabricate,plate,DV_slide_fixed,18.67338,6916.0664,included in batch only,0
+S30-B120,Slide upper pad,1,ea,Fabricate,soft,DV_slide_overpad,0.12375,112.5,included in batch only,0
+S30-B121,Slide side pads,2,ea,Fabricate,soft,DV_slide_side_pad_-1|DV_slide_side_pad_1,0.33607,305.52,included in batch only,0
+S30-B122,Slide strap,1,ea,Fabricate,form,DV_slide_strap,7.61135,969.5989,included in batch only,0
+S30-B123,Slide lower pad,1,ea,Fabricate,soft,DV_slide_underpad,0.68585,623.5,included in batch only,0
+S30-B124,Fork sides,2,ea,Fabricate,plate,L_fork_-1|L_fork_1,40.42493,14972.1962,included in batch only,0
+S30-B125,Pitch lugs,2,ea,Fabricate,plate,L_lug_-1|L_lug_1,48.84452,18090.5646,included in batch only,0
+S30-B126,Rotor plate,1,ea,Fabricate,plate,L_rotor,144.78917,53625.6191,included in batch only,0
+S30-B127,Pitch stub shafts,2,ea,Fabricate,lathe,L_stub_-1|L_stub_1,36.57068,4658.6853,included in batch only,0
+S30-B128,6808 retention clips,2,ea,Fabricate,form,B2_6808_clip_0|B2_6808_clip_1,6.41255,816.8854,included in batch only,0
+S30-B129,Lower M40-class spindle nut,1,ea,Fabricate,lathe,B2_locknut,13.10142,1668.9711,included in batch only,0
+S30-B130,Wheel pilot,1,ea,Fabricate,plate,B2_pilot,13.69603,5072.604,included in batch only,0
+S30-B131,Pinion bearing beam,1,ea,Fabricate,bar,DV_bearing_beam,75.47423,27953.4173,included in batch only,0
+S30-B132,Formed Ø2.20 crosspin,1,ea,Fabricate,pins,DV_crosspin,0.78182,99.5948,included in batch only,0
+S30-B133,Pinion spacer,1,ea,Fabricate,pins,DV_inner_spacer,0.66428,84.6219,included in batch only,0
+S30-B134,Bearing keepers,2,ea,Fabricate,form,DV_keeper_0|DV_keeper_1,4.87125,620.5421,included in batch only,0
+S30-B135,Pinion shaft link,1,ea,Fabricate,lathe,DV_pinion_link,12.76,1625.478,included in batch only,0
+S30-B136,Drive liners,2,ea,Fabricate,soft,DV_side_liner_-1|DV_side_liner_1,0.13781,125.28,included in batch only,0
+S30-B137,Drive sole pads,2,ea,Fabricate,soft,DV_sole_pad_-1|DV_sole_pad_1,0.04488,40.8,included in batch only,0
+S30-B138,Drive upper pad,1,ea,Fabricate,soft,DV_upper_pad,0.14784,134.4,included in batch only,0
+S30-B139,Yaw broached dog,1,ea,Fabricate,lathe,DV_yaw_broached_dog,8.0024,1019.4142,included in batch only,0
+S30-B140,Yaw servo cheeks,2,ea,Fabricate,plate,DV_yaw_cheek_-1|DV_yaw_cheek_1,21.12803,7825.1963,included in batch only,0
+S30-B141,Servo sole plate,1,ea,Fabricate,plate,DV_yaw_sole,9.7738,3619.9277,included in batch only,0
+S30-B142,120T HTD 3M wheel blank,1,ea,Fabricate,plate,L_120T_blank,121.28998,44922.2141,included in batch only,0
+S30-B143,Bearing cup,1,ea,Fabricate,bar,L_cup,81.48556,30179.8364,included in batch only,0
+S30-B144,Hollow yaw spindle Ø40/32,1,ea,Fabricate,bar,L_spindle,64.42105,23859.648,included in batch only,0
+S30-B145,Split coupling halves,2,ea,Fabricate,plate,J2_coupling_-1|J2_coupling_1,7.97213,2952.6426,included in batch only,0
+S30-B146,Pilot cushions,2,ea,Fabricate,soft,J2_cushion_-1|J2_cushion_1,0.19743,173.1803,included in batch only,0
+S30-B147,M26 × 0.75 keeper,1,ea,Fabricate,plate,J2_keeper_M26,4.30765,1595.4264,included in batch only,0
+S30-B148,AF7 follower posts,2,ea,Fabricate,pins,J2_pilot_-1|J2_pilot_1,14.49953,1847.0738,included in batch only,0
+S30-B149,Rotor pads,2,ea,Fabricate,soft,J2_rotor_pad_-1|J2_rotor_pad_1,0.05919,51.9183,included in batch only,0
+S30-B150,Stator socket halves,2,ea,Fabricate,bar,J2_socket_-1|J2_socket_1,50.37893,18658.864,included in batch only,0
+S30-B151,Stator liners,2,ea,Fabricate,soft,J2_stator_pad_-1|J2_stator_pad_1,1.06558,934.7225,included in batch only,0
+S30-B152,Cable overwrap liners,2,ea,Fabricate,soft,J3_boot_pad_-1|J3_boot_pad_1,0.35423,295.1917,included in batch only,0
+S30-B153,Lower capture sectors,2,ea,Fabricate,soft,J3_lower_catch_-1|J3_lower_catch_1,0.13499,112.4914,included in batch only,0
+S30-B154,Saddle halves,2,ea,Fabricate,plate,J3_saddle_-1|J3_saddle_1,13.80061,5111.3365,included in batch only,0
+S30-B155,Upper capture sectors,2,ea,Fabricate,soft,J3_upper_catch_-1|J3_upper_catch_1,0.22201,185.0097,included in batch only,0
+S30-B156,Intake rim,1,ea,Fabricate,PETG,H9_lid_rim,3.553,2797.5763,included in batch only,0
+S30-B157,"Retained skin sectors 3,5,7",3,ea,Fabricate,PETG,H9_panel_3|H9_panel_5|H9_panel_7,191.124,150490.6456,included in batch only,0
+S30-B158,Register pins Ø4 × 5,8,ea,Fabricate,pins,H9_register_0|H9_register_1|H9_register_2|H9_register_3|H9_register_4|H9_register_5|H9_register_6|H9_register_7,3.944,502.6548,included in batch only,0
+S30-B159,Crown grommet,1,ea,Fabricate,soft,N9_grommet,0.508,461.8141,included in batch only,0
+S30-B165,Roof duct,1,ea,Fabricate,PETG,H9_opticV_duct,14.922,11749.3628,included in batch only,0
+S30-B166,Roof duct tape,1,ea,Fabricate,bond,H9_opticV_duct_tape,0.24,354.6732,included in batch only,0
+S30-B167,Fan seal,1,ea,Fabricate,soft,H9_opticV_fan_seal,0.08,152.3987,included in batch only,0
+S30-B168,Intake grille,1,ea,Fabricate,PETG,H9_opticV_grille,2.539,1999.2843,included in batch only,0
+S30-B169,Guard quadrants,4,ea,Fabricate,PETG,G2_panel_-1_-1|G2_panel_-1_1|G2_panel_1_-1|G2_panel_1_1,370.99142,292119.2279,included in batch only,0
+S30-B170,Captive Ø1.6 double-headed pins,16,ea,Fabricate,pins,G2_pin_-1_-1_900_-1|G2_pin_-1_-1_900_1|G2_pin_-1_-1_954_-1|G2_pin_-1_-1_954_1|G2_pin_-1_1_900_-1|G2_pin_-1_1_900_1|G2_pin_-1_1_954_-1|G2_pin_-1_1_954_1|G2_pin_1_-1_900_-1|G2_pin_1_-1_900_1|G2_pin_1_-1_954_-1|G2_pin_1_-1_954_1|G2_pin_1_1_900_-1|G2_pin_1_1_900_1|G2_pin_1_1_954_-1|G2_pin_1_1_954_1,3.82747,487.5752,included in batch only,0
+S30-N01,Neck plate with pilots,2,ea,Fabricate,F3,U24_neck1|U24_neck-1,448.86346,166245.7248,included in batch only,0

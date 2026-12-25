@@ -1,0 +1,35 @@
+id,group,target,reference,installed_ea,order_unit,orders,USD_per_order,USD_extended,date,boundary,source
+EE34-01,candidate,PWR-13,Omron P7SA-10F,4,ea,4,52.84,211.36,2026-12-25,4 pole family. Check clips access rating and rail,https://www.digikey.com/en/products/detail/omron-automation-and-safety/P7SA-10F/2123085
+EE34-02,candidate,PWR-14,Fuji AR22VQR-12R,1,ea,1,41.50,41.50,2026-12-25,split 1 of 2. Dual NC stop control only,https://www.automationdirect.com/adc/shopping/catalog/pushbuttons_-z-_switches_-z-_indicators/emergency_stop_pushbuttons/ar22vqr-12r
+EE34-03,candidate,PWR-14,GCX3104,1,ea,1,5.75,5.75,2026-12-25,split 2 of 2. Separate momentary reset. Panel and enclosure excluded,https://www.automationdirect.com/adc/shopping/catalog/pushbuttons_-z-_switches_-z-_indicators/pushbuttons/gcx3104
+EE34-04,candidate,SENS-05,Adafruit 4754 BNO085,1,ea,1,29.50,29.50,2026-12-25,rechecked quantity one. Body only,https://www.adafruit.com/product/4754
+EE34-05,candidate,E-J2-C,WAGO 221-412,8,ea,8,0.62,4.96,2026-12-25,indexed single. Captive separate retention essential,https://www.digikey.com/en/products/detail/wago-corporation/221-412/13175703
+EE34-06,candidate,E-H-SD,Raspberry Pi A2 32 GB Adafruit 6010,1,ea,1,13.69,13.69,2026-12-25,head boot only. Endurance TBD,https://www.adafruit.com/product/6010
+EE34-07,candidate,E-CAM-R,Yageo MFR-25FRE52-1K,3,100 ea lot,1,2.68,2.68,2026-12-25,indexed 100 tier for 97 surplus. 1/4 W and lead spacing to verify. Not MOQ,https://www.digikey.com/en/products/detail/yageo/MFR-25FRE52-1K/9138344
+EE34-08,unit-only,SENS-06,Pololu 3415,TBD,ea,TBD,22.95,TBD,2026-12-25,21.11 at 5. Coverage quantity open,https://www.pololu.com/product/3415
+EE34-09,hold,PWR-06,Traco TEP 100-2415-CM,1,ea,1,223.10,223.10,2026-12-25,non-US listing unavailable. Exclude,https://www.tme.eu/en/details/tep100-2415-cm/dc-dc-converters/traco-power/tep-100-2415-cm/
+EE34-10,reject,USB-01,Plugable USBC-7IN1E,1,ea,1,39.95,39.95,2026-12-25,captive lead and missing separate grants. Exclude,https://plugable.com/products/usbc-7in1e
+EE34-11,current,PWR-01,Aegis ABL-024030P,1,ea,1,419.99,419.99,2026-12-25,exactly one installed. Factory tails included,https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery
+EE34-12,current,PWR-03,Aegis CRG-02405P,0,ea,1,29.99,29.99,2026-12-25,external only. conflicting output connector. charging held,https://www.aegisbattery.com/products/24v-5a-li-ion-battery-charger
+EE34-13,spare-regular,PWR-01,Aegis ABL-024030P,0,ea,1,419.99,419.99,2026-12-25,one offboard spare. Replace this row with spare-delayed if needed,https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery
+EE34-14,spare-delayed,PWR-01,Aegis ABL-024030P,0,ea,2,419.99,839.98,2026-12-25,two offboard spares total. Avoid also adding spare-regular,https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery
+EE34-15,cold carrier,PWR-05,A30 enclosure with strain relief and caps,1,ea,3,TBD,TBD,2026-12-25,one per battery in three-pack case. Detailed safety evidence TBD,https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery
+EE34-16,cold transfer,PWR-15,mechanical support isolation key and monitored retention,1,set,1,TBD,TBD,2026-12-25,one support set. Qualification open,README.md
+EE34-17,fixed-alt,PWR-01,LiTime Group 24 60Ah Bluetooth waterproof 20A kit,1,kit,1,560.98,560.98,2026-12-25,replaces PWR-01 and PWR-03. Promotional. Includes offboard charger,https://www.litime.com/products/24v-60ah-trolling-motor-battery-with-bluetooth
+EE34-18,fixed-alt,PWR-05,two ties pan liner two bars guards and secure leads,1,set,1,TBD,TBD,2026-12-25,LT60 exclusive. Production design TBD,parts.csv
+EE34-19,REX-alt,PWR-01,REX Swap24-1000,1,ea,1,TBD,TBD,2026-12-25,one active. Housing depth TBD,https://rexbattery.com/products/rex-robotics/
+EE34-20,REX-alt,PWR-01,REX Swap24-1000,0,ea,1,TBD,TBD,2026-12-25,offboard spare,https://rexbattery.com/products/rex-robotics/
+EE34-21,REX-alt,PWR-03,Swap24 Dock,0,station,1,TBD,TBD,2026-12-25,external only,https://rexbattery.com/products/rex-robotics/
+EE34-22,REX-alt,PWR-05,Swap24 reference bay,1,set,1,TBD,TBD,2026-12-25,approved BMS and latch needed,https://rexbattery.com/products/rex-robotics/
+EE34-23,reject,PWR-01,SWIB-2440,1,ea,1,TBD,TBD,2026-12-25,oversize and incompatible charge limits,https://greencubes.com/wp-content/uploads/2025/11/GCT_DS_Insustrial-SWIB_refresh.pdf#page=2
+EE34-24,reject,PWR-01,Global Industrial 812554,1,ea,1,765.00,765.00,2026-12-25,AC dock not DC,https://www.globalindustrial.com/p/lithium-iron-phosphate-battery-691wh
+EE34-25,reject,PWR-03,Global Industrial 812547,0,ea,1,499.95,499.95,2026-12-25,external only,https://www.globalindustrial.com/p/single-charging-station-for-hot-swappable-lifepo4-battery
+EE34-26,reject,PWR-05,Global Industrial 812548,1,ea,1,469.95,469.95,2026-12-25,incompatible output,https://www.globalindustrial.com/p/single-docking-station-for-hot-swappable-lifepo4-battery
+EE34-27,A60-alt,PWR-01,ABL-024060P,1,ea,1,819.99,819.99,2026-12-25,EE33 stock comparison only. Replaces A30. Different connector,https://www.aegisbattery.com/products/aegis-24v-60ah-lithium-ion-battery-pack-nmc-24v-lithium-battery
+EE34-28,A60-alt,PWR-03,CRG-02410M,0,ea,1,69.99,69.99,2026-12-25,EE33 charger spelling conflict. Replaces 5A. Hold,https://www.aegisbattery.com/products/29-4v-10a-li-ion-battery-charger-for-24v-batteries
+EE34-29,hold,PWR-19,TPS2553-1,2,ea,2,TBD,TBD,2026-12-25,LED branch protection study only. Verify assembly and thermal,https://www.ti.com/lit/ds/symlink/tps2553-1.pdf
+EE34-30,hold,PWR-19,TPS259474L,1,ea,1,TBD,TBD,2026-12-25,Pitch supply cutoff study only,https://www.ti.com/lit/ds/symlink/tps25947.pdf
+EE34-31,hold,PWR-16,ADM1270,TBD,ea,TBD,TBD,TBD,2026-12-25,Active limit candidate not a qualified assembly,https://www.analog.com/media/en/technical-documentation/data-sheets/ADM1270.pdf
+EE34-32,hold,PWR-16,HSC10018RJ,2,ea,2,TBD,TBD,2026-12-25,Precharge case per path only. Never substitute for a breaker,https://www.te.com/en/product-1625999-9.html
+EE34-33,mate-only,PWR-05,Powerwerx SB50-10-GRY,1,kit,1,5.82,5.82,2026-12-25,Body half with contacts only if matched to actual factory key and gauge. Not a complete harness,https://powerwerx.com/anderson-sb50-connector-kit-10-awg-gray
+EE34-34,spare-stress,PWR-01,Aegis ABL-024030P,0,ea,3,419.99,1259.97,2026-12-25,Three offboard spares total for four-start sensitivity. Replaces both other spare rows. Fourth cassette needed,https://www.aegisbattery.com/products/aegis-24v-30ah-lithium-ion-battery-pack-nmc-24v-lithium-battery

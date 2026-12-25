@@ -1,0 +1,56 @@
+case,hits,overlap,count
+F body plus,,0,0
+F-21.5_-21.5 driver,,0,0
+F-21.5_21.5 driver,,0,0
+F21.5_-21.5 driver,,0,0
+F21.5_21.5 driver,,0,0
+F pigtail R16,,0,0
+R body plus,,0,0
+R-21.5_-21.5 driver,,0,0
+R-21.5_21.5 driver,,0,0
+R21.5_-21.5 driver,,0,0
+R21.5_21.5 driver,,0,0
+R pigtail R16,,0,0
+depth plus,,0,0
+USB pull 6.14,,0,0
+USB access 6.14 -44.51,,0,0
+USB access 6.14 -29.51,,0,0
+USB R30 6.14,,0,0
+USB pull 14.26,,0,0
+USB access 14.26 -44.51,,0,0
+USB access 14.26 -29.51,,0,0
+USB R30 14.26,,0,0
+D4 closed -47.5,E25_back_P|Fit_S9_dark0|Fit_T8_U1_front_R|S9_lip0_3|S9_slot0_3,259.89405,5
+D4 loose -47.5,,0,0
+D4 closed 47.5,E25_back_P|Fit_S9_dark1|Fit_T8_U1_front_L|S9_lip1_3|S9_slot1_3,259.89405,5
+D4 loose 47.5,,0,0
+cap tool -70,,0,0
+cap tool 70,,0,0
+cap withdrawal,,0,0
+front socket -63 659,,0,0
+bridge before -63 659,,0,0
+front socket -63 683,,0,0
+bridge before -63 683,,0,0
+front socket 63 659,,0,0
+bridge before 63 659,,0,0
+front socket 63 683,,0,0
+bridge before 63 683,,0,0
+root closed -125 658,Fit_T8_U1_front_R,183.03875,1
+root pre-skin -125 658,,0,0
+root closed -125 684,Fit_T8_U1_front_R,183.03875,1
+root pre-skin -125 684,,0,0
+root closed 125 658,Fit_T8_U1_front_L,183.03975,1
+root pre-skin 125 658,,0,0
+root closed 125 684,Fit_T8_U1_front_L,183.03975,1
+root pre-skin 125 684,,0,0
+rear socket -30 660,,0,0
+rear socket 30 660,,0,0
+rear socket -30 678,,0,0
+rear socket 30 678,,0,0
+mic -94,,0,0
+mic 94,,0,0
+EE33 UD33,,0,0
+EE33 terminal,,0,0
+S32 low bay,,0,0
+forward exchange,,0,0
+aft exchange,,0,0

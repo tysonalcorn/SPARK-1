@@ -1,0 +1,19 @@
+line,category,study,part,quantity,unit,make_buy,price,source,exclusion
+X01,alternative,Pitch voltage,Pololu 5677,1,board,Buy,TBD,https://www.pololu.com/product/5677/specs,Replace one B002 if compatible. Confirm actual model suffix and rating.
+X02,proposal,Rotary cutoff,TI TPS26632,2,channel,Buy,TBD,https://www.ti.com/lit/ds/symlink/tps2663.pdf,Coordinate with body distribution. Requires independent sensing latches reverse devices and control.
+X03,alternative,Fixed current monitor,TI INA301A3,2,channel,Buy,TBD,https://www.ti.com/lit/ds/symlink/ina301.pdf,Alternate to EE32 monitor. One per 3 mOhm shunt. Do not count both.
+X04,proposal,Stationary series bank,ITG DHP106095S-101MHF,4,choke,Buy,TBD,https://www.digikey.de/en/products/detail/itg-electronics-inc/DHP106095S-101MHF/13629049,Conditional only. Clamp and thermal hardware unresolved.
+X05,proposal,Detachable feed source,Amphenol ATM06-2S,1,housing,Buy,TBD,https://www.amphenol-sine.com/atm06-2s-2-way-plug-female-comparable-to-pn-dtm06-2s_p_309.html,Park excludes the complete feed pigtail.
+X06,proposal,Detachable feed ring,Amphenol ATM04-2P,1,housing,Buy,TBD,https://www.amphenol-sine.com/ATM04-2P-2-Way-Receptacle-Male-Comparable-to-PN-DTM04-2P_p_369.html,Confirm connector location and contact map.
+X07,proposal,Detachable feed details,AWM-2S and AWM-2P,1,pair,Buy,TBD,hardware/head/h48/l9/power/README.md,Two sockets and two pins seals caps wire and actual terminal selection pending.
+X08,alternative,Pitch bearing,NSK 6800DD,2,bearing,Buy,TBD,hardware/head/h48/l9/restraint/README.md,Comparison only against B038. Abutment conflict.
+X09,alternative,Pinion bearing,NSK 626DD,2,bearing,Buy,TBD,hardware/head/h48/l9/restraint/README.md,Comparison only against B039. Abutment conflict.
+X10,alternative,Yaw bearing,NSK 6808DD,2,bearing,Buy,TBD,hardware/head/h48/l9/restraint/README.md,Comparison only against B040. Abutment conflict.
+X11,fixture,Cheek review,T8,1,study,Fabricate,TBD,hardware/head/h48/l9/keeper/README.md,Overlapping states. Positive support and lock failure proof missing.
+X12,fixture,Independent support and reaction,Qualified bidirectional stand and fragment enclosure,TBD,set,Fabricate,TBD,hardware/head/h48/l9/restraint/README.md,Required even before cover access. No qualified design.
+X13,fixture,Neck tooling,Tohnichi QL5N-MH or QL2N-MH,TBD,tool,Buy,TBD,hardware/head/h48/l9/access.md,Select only after torque requirement and drive fit are proven.
+X14,fixture,Neck tooling,Wera 8740 A AF4 and AF5,1,pair,Buy,TBD,hardware/head/h48/l9/access.md,Prove socket OD depth reaction and actual ratchet travel.
+X15,fixture,Inspection,Positive driver carriers and load and profile metrology,TBD,set,Buy and fabricate,TBD,hardware/head/h48/l9/access.md,No instrument or holder rating assigned.
+X16,fixture,Trial articles,N9 paired metal and polymer coupons,TBD,lot,Fabricate,TBD,hardware/head/h48/l9/cad/coupons.csv,Three receiver hole trials plus common cover sample. Replicate count and process pending.
+X17,open,Forward and floor coverage,Independent protective devices and localization tracks,TBD,set,Review,TBD,hardware/head/h48/l9/survey/README.md,Confirm drive team allocations before adding any items to DRV-05.
+X18,open,Spare parts,Maintenance and replacement stock,TBD,set,Review,TBD,hardware/head/h48/l9/bom/README.md,No spares allowance. Leftover pack contents are not an approved spare stock.

@@ -1,0 +1,11 @@
+name,layers,grams,part_g,support_g,brim_g,seconds,min_edge,min_prime_line_gap,interface_watch,state
+C7_blind_panel__up,759,113.1823,75.9592,36.6799,0.5127,15643.536,58.407,68.9282,receiver inserts 0 / outer seat 0 / inside recess 199 / adjacent to floor 25 / behind membrane 0,REVIEW
+C7_cover__aft,25,5.4102,5.1055,0,0.2742,699.812,100.817,117.7411,ears 0 / retention 0,PATH_ONLY
+P6_cup__face,426,169.5663,166.5921,2.161,0.7827,15587.29,52.767,55.3593,pilot 0 / clamp 293 / service inserts 0 / saddle 0,REVIEW
+E5_fascia__up,759,113.0019,54.3113,58.016,0.6441,17544.764,35.075,46.5883,aperture 803 / toe relief 0,REVIEW
+R5_panel_2__up,759,96.5386,55.6688,40.2861,0.5532,14034.378,57.619,73.9744,insert 53 / tab underside 301,REVIEW
+R5_panel_6__up,759,97.5795,55.6804,41.2982,0.5704,14166.155,55.403,62.1847,insert 52 / tab underside 279,REVIEW
+S5_upper__up,683,124.5733,83.5362,40.4082,0.5984,16002.565,32.795,38.6388,radial inserts 48,REVIEW
+S5_lower__up,156,38.1483,36.567,0.8073,0.7435,4306.213,34.422,51.673,radial inserts 0,REVIEW
+R5_lid__flip,42,40.3852,37.0457,2.4189,0.8901,4802.967,48.535,49.2856,pickup 0 / duct 403,REVIEW
+H9_Antenna_riser__up,120,22.4784,22.0306,0,0.4173,2667.074,92.565,108.4799,cross pins 0 / feet 0,PATH_ONLY

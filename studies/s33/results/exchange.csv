@@ -1,0 +1,197 @@
+id,source_line,basis,delta_kg
+T9_L1_leaf_0_M3,S-T9_L0_rear_L_0_M3,no credit for withdrawn details,0
+T9_L1_leaf_1_M3,S-T9_L0_rear_L_0_M3,no credit for withdrawn details,0
+T9_L1_leaf_2_M3,S-T9_L0_rear_L_0_M3,no credit for withdrawn details,0
+T9_L1_leaf_3_M3,S-T9_L0_rear_L_0_M3,no credit for withdrawn details,0
+B24_way_L,S-B24_way_L,no credit for withdrawn details,0
+B24_way_R,S-B24_way_L,no credit for withdrawn details,0
+B24_lock_L,S-B24_lock_L,no credit for withdrawn details,0
+B24_lock_R,S-B24_lock_L,no credit for withdrawn details,0
+B24_gate,S-B24_gate,no credit for withdrawn details,0
+B24_ABL_024030P,PWR-01,A30 nominal,-4.5
+B24_liner,S-B24_liner,no credit for withdrawn details,0
+B24_tail_pad,S-B24_tail_pad,no credit for withdrawn details,0
+B24_nose_pad,S-B24_nose_pad,no credit for withdrawn details,0
+B24_crown_A,S-B24_crown_A,no credit for withdrawn details,0
+B24_side_AL,S-B24_side_AL,no credit for withdrawn details,0
+B24_M3x8_AL,S-B24_M3x8_AL,no credit for withdrawn details,0
+B24_side_AR,S-B24_side_AL,no credit for withdrawn details,0
+B24_M3x8_AR,S-B24_M3x8_AL,no credit for withdrawn details,0
+B24_collar_A,S-B24_collar_A,no credit for withdrawn details,0
+B24_crown_B,S-B24_crown_A,no credit for withdrawn details,0
+B24_side_BL,S-B24_side_AL,no credit for withdrawn details,0
+B24_M3x8_BL,S-B24_M3x8_AL,no credit for withdrawn details,0
+B24_side_BR,S-B24_side_AL,no credit for withdrawn details,0
+B24_M3x8_BR,S-B24_M3x8_AL,no credit for withdrawn details,0
+B24_collar_B,S-B24_collar_A,no credit for withdrawn details,0
+B24_pan,S-B24_pan,no credit for withdrawn details,0
+B24_M3x40_0_265,S-B24_M3x40_0_265,no credit for withdrawn details,0
+B24_M3x40_0_356,S-B24_M3x40_0_265,no credit for withdrawn details,0
+B24_M3x40_1_265,S-B24_M3x40_0_265,no credit for withdrawn details,0
+B24_M3x40_1_356,S-B24_M3x40_0_265,no credit for withdrawn details,0
+B24_garage,S-B24_garage,no credit for withdrawn details,0
+B24_guard,S-B24_guard,no credit for withdrawn details,0
+B24_PP45,S-B24_PP45,no credit for withdrawn details,0
+B24_PP45_cap,S-B24_PP45_cap,no credit for withdrawn details,0
+B24_PP45_black,S-B24_PP45_black,no credit for withdrawn details,0
+B24_PP45_red,S-B24_PP45_red,no credit for withdrawn details,0
+B24_SB50,E-SB,no credit for withdrawn details,0
+B24_SB50_cap,S-B24_SB50_cap,no credit for withdrawn details,0
+B24_SB50_black,E-SB,no credit for withdrawn details,0
+B24_SB50_red,E-SB,no credit for withdrawn details,0
+T9_rear_R0_bolt,FR-026,no credit for withdrawn details,0
+J24_rearR0,FR-036,no credit for withdrawn details,0
+T9_rear_R1_bolt,FR-026,no credit for withdrawn details,0
+J24_rearR1,FR-036,no credit for withdrawn details,0
+J24_returnR0,FR-029,no credit for withdrawn details,0
+J24_returnR1,FR-030,no credit for withdrawn details,0
+T9_rear_L0_bolt,FR-026,no credit for withdrawn details,0
+J24_rearL0,FR-008,no credit for withdrawn details,0
+T9_rear_L1_bolt,FR-026,no credit for withdrawn details,0
+J24_rearL1,FR-008,no credit for withdrawn details,0
+J24_returnL0,FR-027,no credit for withdrawn details,0
+J24_returnL1,FR-028,no credit for withdrawn details,0
+G25_L_back_cartridge,ME-03,volume proxy x 2.7,-0.189586
+G25_L_front_cartridge,ME-03,volume proxy x 2.7,-0.189586
+G25_R_back_cartridge,ME-03,volume proxy x 2.7,-0.189586
+G25_R_front_cartridge,ME-03,volume proxy x 2.7,-0.189586
+G25_L_fore_M8_0,ME-05,volume proxy x 7.85,-0.016227
+G25_L_fore_M8_1,ME-05,volume proxy x 7.85,-0.016227
+G25_L_aft_M8_0,ME-05,volume proxy x 7.85,-0.016227
+G25_L_aft_M8_1,ME-05,volume proxy x 7.85,-0.016227
+G25_R_fore_M8_0,ME-05,volume proxy x 7.85,-0.016227
+G25_R_fore_M8_1,ME-05,volume proxy x 7.85,-0.016227
+G25_R_aft_M8_0,ME-05,volume proxy x 7.85,-0.016227
+G25_R_aft_M8_1,ME-05,volume proxy x 7.85,-0.016227
+G30_L_fore_M6_0,ME-07,volume proxy x 7.85,-0.009848
+G30_L_fore_M6_1,ME-07,volume proxy x 7.85,-0.009848
+G30_L_fore_carrier,ME-06,volume proxy x 2.7,-0.159808
+G30_L_aft_M6_0,ME-07,volume proxy x 7.85,-0.009848
+G30_L_aft_M6_1,ME-07,volume proxy x 7.85,-0.009848
+G30_L_aft_carrier,ME-06,volume proxy x 2.7,-0.159808
+G30_R_fore_M6_0,ME-07,volume proxy x 7.85,-0.009848
+G30_R_fore_M6_1,ME-07,volume proxy x 7.85,-0.009848
+G30_R_fore_carrier,ME-06,volume proxy x 2.7,-0.159808
+G30_R_aft_M6_0,ME-07,volume proxy x 7.85,-0.009848
+G30_R_aft_M6_1,ME-07,volume proxy x 7.85,-0.009848
+G30_R_aft_carrier,ME-06,volume proxy x 2.7,-0.159808
+K29_bolt_L0,ME-09,volume proxy x 7.85,-0.033882
+K29_nut_L0,ME-10,volume proxy x 7.85,-0.006035
+K29_low_L0,ME-11,volume proxy x 7.85,-0.001829
+K29_top_L0,ME-11,volume proxy x 7.85,-0.001829
+K29_bolt_L1,ME-09,volume proxy x 7.85,-0.033882
+K29_nut_L1,ME-10,volume proxy x 7.85,-0.006035
+K29_low_L1,ME-11,volume proxy x 7.85,-0.001829
+K29_top_L1,ME-11,volume proxy x 7.85,-0.001829
+K29_rail_L,ME-08,volume proxy x 2.7,-0.595183
+K29_bolt_R0,ME-09,volume proxy x 7.85,-0.033882
+K29_nut_R0,ME-10,volume proxy x 7.85,-0.006035
+K29_low_R0,ME-11,volume proxy x 7.85,-0.001829
+K29_top_R0,ME-11,volume proxy x 7.85,-0.001829
+K29_bolt_R1,ME-09,volume proxy x 7.85,-0.033882
+K29_nut_R1,ME-10,volume proxy x 7.85,-0.006035
+K29_low_R1,ME-11,volume proxy x 7.85,-0.001829
+K29_top_R1,ME-11,volume proxy x 7.85,-0.001829
+K29_rail_R,ME-08,volume proxy x 2.7,-0.595183
+C30_crossmember,FR-012,published exchange mass,-1.391662
+C30_post_L0,STR-03,published exchange mass,-0.340565
+C30_post_L1,STR-03,published exchange mass,-0.339121
+C30_post_R0,STR-03,published exchange mass,-0.748703
+C30_post_R1,STR-03,published exchange mass,-0.743757
+C30_barrel_L00,STR-04,published exchange mass,-0.021427
+C30_washer_L00,FR-002,published exchange mass,-0.001768
+C30_M8_L00,STR-05,published exchange mass,-0.021517
+C30_barrel_L10,STR-04,published exchange mass,-0.021427
+C30_washer_L10,FR-002,published exchange mass,-0.001768
+C30_M8_L10,STR-05,published exchange mass,-0.021517
+C30_barrel_R00,STR-04,published exchange mass,-0.021427
+C30_washer_R00,FR-002,published exchange mass,-0.001768
+C30_M8_R00,STR-05,published exchange mass,-0.021517
+C30_barrel_R01,STR-04,published exchange mass,-0.021427
+C30_washer_R01,FR-002,published exchange mass,-0.001768
+C30_M8_R01,STR-05,published exchange mass,-0.021517
+C30_barrel_R10,STR-04,published exchange mass,-0.021427
+C30_washer_R10,FR-002,published exchange mass,-0.001768
+C30_M8_R10,STR-05,published exchange mass,-0.021517
+C30_barrel_R11,STR-04,published exchange mass,-0.021427
+C30_washer_R11,FR-002,published exchange mass,-0.001768
+C30_M8_R11,STR-05,published exchange mass,-0.021517
+tie-1,alternative,7075-T651,0.368702
+tie1,alternative,7075-T651,0.368702
+tiebolt_L_-1,alternative,M8x40 ISO 4762 12.9 envelope,0.022541
+tiebolt_L_1,alternative,M8x40 ISO 4762 12.9 envelope,0.022541
+stemdisc_L_back,alternative,13 x 24 x 2.5 hardened washer gauge,0.006273
+stemnut_L_back,alternative,M12 nut 18 across flats gauge,0.013148
+podbolt_L_back_-1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+podbolt_L_back_1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+pod_L_back,alternative,7075-T651,0.204209
+stemdisc_L_front,alternative,13 x 24 x 2.5 hardened washer gauge,0.006273
+stemnut_L_front,alternative,M12 nut 18 across flats gauge,0.013148
+podbolt_L_front_-1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+podbolt_L_front_1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+pod_L_front,alternative,7075-T651,0.204209
+forkbolt_L_fore_0,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+forkbolt_L_fore_1,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+fork_L_fore,alternative,7075-T651,0.365852
+wheelbolt_L_fore_0,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+wheelbolt_L_fore_1,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+forkbolt_L_aft_0,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+forkbolt_L_aft_1,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+fork_L_aft,alternative,7075-T651,0.365852
+wheelbolt_L_aft_0,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+wheelbolt_L_aft_1,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+portal_L,alternative,7075-T651,1.491848
+tiebolt_R_-1,alternative,M8x40 ISO 4762 12.9 envelope,0.022541
+tiebolt_R_1,alternative,M8x40 ISO 4762 12.9 envelope,0.022541
+stemdisc_R_back,alternative,13 x 24 x 2.5 hardened washer gauge,0.006273
+stemnut_R_back,alternative,M12 nut 18 across flats gauge,0.013148
+podbolt_R_back_-1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+podbolt_R_back_1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+pod_R_back,alternative,7075-T651,0.204209
+stemdisc_R_front,alternative,13 x 24 x 2.5 hardened washer gauge,0.006273
+stemnut_R_front,alternative,M12 nut 18 across flats gauge,0.013148
+podbolt_R_front_-1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+podbolt_R_front_1,alternative,M8x30 ISO 4762 12.9 envelope,0.018595
+pod_R_front,alternative,7075-T651,0.204209
+forkbolt_R_fore_0,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+forkbolt_R_fore_1,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+fork_R_fore,alternative,7075-T651,0.365852
+wheelbolt_R_fore_0,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+wheelbolt_R_fore_1,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+forkbolt_R_aft_0,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+forkbolt_R_aft_1,alternative,M10x40 ISO 4762 12.9 envelope,0.037899
+fork_R_aft,alternative,7075-T651,0.365852
+wheelbolt_R_aft_0,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+wheelbolt_R_aft_1,alternative,M8x20 ISO 4762 8.8 envelope,0.014649
+portal_R,alternative,7075-T651,2.323712
+trim_J24_rearL0,alternative,Panel tab estimate,0.021185
+trim_T9_rear_L0_bolt,alternative,Steel screw gauge,0.002652
+trim_J24_returnL0,alternative,Panel tab estimate,0.019039
+trim_T9_L1_leaf_0_M3,alternative,Steel screw gauge,0.000483
+trim_J24_rearL1,alternative,Panel tab estimate,0.021185
+trim_T9_rear_L1_bolt,alternative,Steel screw gauge,0.002652
+trim_J24_returnL1,alternative,Panel tab estimate,0.020368
+trim_T9_L1_leaf_1_M3,alternative,Steel screw gauge,0.000565
+archbolt_L_-1,alternative,M5x10 seat gauge,0.003413
+archbolt_L_1,alternative,M5x10 seat gauge,0.003413
+runner_L,alternative,7075-T651,0.193408
+gate_L,alternative,7075-T651,0.017265
+gatebolt_L,alternative,M5x16 seat gauge,0.004338
+trim_J24_rearR0,alternative,Panel tab estimate,0.019387
+trim_T9_rear_R0_bolt,alternative,Steel screw gauge,0.002652
+trim_J24_returnR0,alternative,Panel tab estimate,0.017465
+trim_T9_L1_leaf_2_M3,alternative,Steel screw gauge,0.000483
+trim_J24_rearR1,alternative,Panel tab estimate,0.019387
+trim_T9_rear_R1_bolt,alternative,Steel screw gauge,0.002652
+trim_J24_returnR1,alternative,Panel tab estimate,0.018795
+trim_T9_L1_leaf_3_M3,alternative,Steel screw gauge,0.000565
+archbolt_R_-1,alternative,M5x10 seat gauge,0.003413
+archbolt_R_1,alternative,M5x10 seat gauge,0.003413
+runner_R,alternative,7075-T651,0.193408
+gate_R,alternative,7075-T651,0.017265
+gatebolt_R,alternative,M5x16 seat gauge,0.004338
+arch_-1,alternative,7075-T651,0.321926
+liner_-1,alternative,Insulating pad envelope,0.042187
+arch_1,alternative,7075-T651,0.321926
+liner_1,alternative,Insulating pad envelope,0.042187
+A60_case,alternative,ABL-024060P envelope only,9.2

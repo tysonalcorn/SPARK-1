@@ -1,0 +1,18 @@
+qty,item,reference,usd_line_planning,notes
+4,Adafruit 3421 SPH0645,https://www.adafruit.com/product/3421,27.80,See ../interfaces/README.md for port mapping
+1,Raspberry Pi Pico RP2040,https://www.raspberrypi.com/products/raspberry-pi-pico/,4.00,Headerless and dedicated to stationary audio
+1,TE 1825264-2 4PDT,https://www.te.com/en/product-1825264-2.html,5.36,Shorting switch. Confirm drawing and pin numbering
+1,TI SN74LVC2G17DBVR,https://www.ti.com/product/SN74LVC2G17,0.25,Two clock channels on switched rail
+1,Adafruit 3006 MAX98357A,https://www.adafruit.com/product/3006,5.95,Insulated amplifier pad required
+1,Adafruit 3968 speaker,https://www.adafruit.com/product/3968,4.95,40 mm nominal 4 ohm 5 W
+1,Kingbright L-934LID,https://www.farnell.com/datasheets/67045.pdf,0.09,Red diffused lamp on switched rail
+2,80/20 75-3422 sets,https://8020.net/75-3422.html,,M8x16 button and slide nut. Confirm extrusion suitability
+1,Aluminium saddle,AD_Front_saddle,,Custom machined part 6 mm back and 4 mm shelf and baffle
+3,M2.5x8 socket screws,AD_Speaker_M2.5x8_*,,Speaker rim clamp
+4,M1.6x8 screws with insulating spacers,AD_Pico_*,,4 mm spacers
+1,Perforated stainless guard,AD_Speaker_guard,,Diameter 46 x 0.6. Deburr and retain
+1,Printed retainer and rear chamber,AD_Speaker_*,,Two printed parts
+1,Soft component set,AD_Seal_* and AD_* pads,,Four port seals plus guard bond and speaker gaskets and gland and amplifier pad and switch pad and lamp sleeve
+1,Custom switch carrier PCB,AD_Mute_4PDT_solder_carrier,,Fit gauge only. Verify routes footprint and connector placement
+1,Passive and harness set,../interfaces/README.md,,820 ohm lamp series + 10k bleeder + two 100k biases + 100 nF bypass + clock damping trials + amplifier disable interface + protection + USB and keyed leads and relief. No routed harness supplied
+1,Updated trim and shell set,S30 trim already in ../../../../../cad/parts.csv,,Four U2 and four apron pieces. Reposition one existing slash. Retain eight T9 screw and clip sets and associated pilot shoes

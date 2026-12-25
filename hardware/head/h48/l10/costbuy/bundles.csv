@@ -1,0 +1,85 @@
+bundle_id,line_ids,mpn,required_qty,unit,pack_qty,orders,remaining,pack_price_usd,order_usd,source_url
+H-E-CAM-R,E-CAM-R,Adafruit 4294,3,ea,25,1,22,0.75,0.75,https://www.adafruit.com/product/4294
+H-E-H-SD,E-H-SD,SC1628,1,ea,1,1,0,19.95,19.95,https://www.pishop.us/product/raspberry-pi-sd-card-32gb/
+H-E-HL12,E-HL12|S30-B011,ISO7720FDR,2,ea,1,2,0,2.11,4.22,https://www.digikey.com/en/products/detail/texas-instruments/ISO7720FDR/7173735
+H-E-HL23,E-HL23,TPS2553DBVR-1,2,ea,1,2,0,1.363,2.726,https://www.ti.com/product/TPS2553-1/part-details/TPS2553DBVR-1
+H-E-HL24,E-HL24,TPS22917DBVR,2,ea,1,2,0,0.537,1.074,https://www.ti.com/product/TPS22917/part-details/TPS22917DBVR
+H-E-HL25,E-HL25,TXU0101DBVR,2,ea,1,2,0,0.692,1.384,https://www.ti.com/product/TXU0101/part-details/TXU0101DBVR
+H-E-HL5,E-HL5,TI ISO7731FDBQR,1,ea,1,1,0,2.5,2.5,https://www.digikey.com/en/products/detail/texas-instruments/ISO7731FDBQR/7732358
+H-E-HL6,E-HL6,TI SN74AHCT1G126DBVR,2,ea,1,2,0,0.13,0.26,https://www.digikey.com/en/products/base-product/texas-instruments/296/74AHCT1G126/12861
+H-E-J2-C,E-J2-C,221-412,8,ea,1,8,0,0.62,4.96,https://www.digikey.com/en/products/detail/wago-corporation/221-412/13175703
+H-E-PCBA,E-PCBA,D1 + Privacy13 assembly service,2,board,TBD,TBD,TBD,TBD,TBD,../../l8/bom/placements.csv
+H-E-Y-PICO,E-Y-PICO|S30-B007,Adafruit 4864,2,ea,1,2,0,4,8,https://www.adafruit.com/product/4864
+H-E-Y0,E-Y0,StarTech UUSBHAUB1 305 mm,1,ea,1,1,0,10.24,10.24,https://www.startech.com/en-us/products/uusbhaub1
+H-E-Y1,E-Y1,TI ISO7742F and separate yaw TTL driver,1,ea,TBD,TBD,TBD,TBD,TBD,https://www.ti.com/product/ISO7742F
+H-S30-B001,S30-B001,SC0193,1,ea,1,1,0,67.5,67.5,https://www.pishop.us/product/raspberry-pi-4-model-b-2gb/
+H-S30-B003,S30-B003,Adafruit 3082,1,ea,1,1,0,1.95,1.95,https://www.adafruit.com/product/3082
+H-S30-B004,S30-B004,NF-A4x10 5V,1,ea,1,1,0,15.95,15.95,https://www.newegg.com/p/13K-001X-000E3?Item=9SIAADY8KE0366
+H-S30-B008,S30-B008,Adafruit 1374,1,ea,1,1,0,5.95,5.95,https://www.adafruit.com/product/1374
+H-S30-B009,S30-B009,Adafruit 1586,1,ea,1,1,0,16.95,16.95,https://www.adafruit.com/product/1586
+H-S30-B013,S30-B013,UB0234,1,ea,1,1,0,34.99,34.99,https://www.arducam.com/arducam-2mp-wide-angle-usb2-0-camera-board-with-m12-lens-1-2-7-cmos-ov2710-uvc-usb-webcam-without-microphone-for-computer-laptop-android-device-and-raspberry-pi.html
+H-S30-B014,S30-B014,Adafruit 4202,3,yellow lamp,5,1,2,2.95,2.95,https://www.adafruit.com/product/4202
+H-S30-B015,S30-B015,Adafruit 482,1,ea,1,1,0,4.95,4.95,https://www.adafruit.com/product/482
+H-S30-B016,S30-B016,FS0403-FB,2,ea,1,2,0,14.81,29.62,https://www.pololu.com/product/3438
+H-S30-B017,S30-B017,M0304BU,4,ea,1,4,0,1.38,5.52,https://www.bronzebushings.com/m0304bu-steel-backed-metric-sleeve-3-id-x-5-od-x-4-oal
+H-S30-B020,S30-B020,WS2812B-2020-V6,56,ea,5,12,4,0.3715,4.4580,https://www.lcsc.com/product-image/C52917434.html
+H-S30-B021,S30-B021,CL05B104KO5NNNC,56,ea,100,1,44,0.24,0.24,https://www.lcsc.com/product-image/C1525.html
+H-S30-B022,S30-B022,0402WGF3300TCE,1,ea,100,1,99,0.1,0.1,https://www.lcsc.com/product-image/C25104.html
+H-S30-B023,S30-B023,0402WGF4702TCE,1,ea,100,1,99,0.17,0.17,https://www.lcsc.com/product-image/C25792.html
+H-S30-B024,S30-B024,SN74HCS74PWR,1,ea,1,1,0,0.3351,0.3351,https://www.lcsc.com/product-image/C2866652.html
+H-S30-B025,S30-B025,TLV803EA43DBZR,1,ea,1,1,0,0.5633,0.5633,https://www.lcsc.com/product-image/C2864501.html
+H-S30-B026,S30-B026,TPS22918DBVR,1,ea,5,1,4,1.7215,1.7215,https://www.lcsc.com/product-image/C131941.html
+H-S30-B027,S30-B027,CL10B104KO8NNNC,3,ea,20,1,17,0.128,0.128,https://www.lcsc.com/product-image/C66501.html
+H-S30-B028,S30-B028,CL10B105KA8NNNC,1,ea,10,1,9,0.083,0.083,https://www.lcsc.com/product-image/C29936.html
+H-S30-B029,S30-B029,C1608C0G1H102J080AA,1,ea,1,1,0,0.15,0.15,https://www.digikey.com/en/products/detail/tdk-corporation/C1608C0G1H102J080AA/513735
+H-S30-B030,S30-B030,RC0603FR-0710KL,1,ea,100,1,99,0.17,0.17,https://www.lcsc.com/product-image/C98220.html
+H-S30-B031,S30-B031,RC0603FR-0747KL,1,ea,100,1,99,0.22,0.22,https://www.lcsc.com/product-image/C105579.html
+H-S30-B032,S30-B032,RC0603FR-07100KL,1,ea,100,1,99,0.18,0.18,https://www.lcsc.com/product-image/C14675.html
+H-S30-B033,S30-B033,RC0603FR-07100RL,1,ea,100,1,99,0.21,0.21,https://www.lcsc.com/product-image/C105588.html
+H-S30-B034,S30-B034,RC0603FR-072K2L,3,ea,100,1,97,0.16,0.16,https://www.lcsc.com/product-image/C114662.html
+H-S30-B036,S30-B036|S30-B037,ST-3215-C018,2,ea,1,2,0,31.71,63.42,https://www.robotshop.com/products/feetech-12v-30kgcm-magnetic-encoding-servo-sts3215
+H-S30-B038,S30-B038,6800-2RS-SKF,2,ea,1,2,0,14.00,28.00,https://www.123bearing.com/bearing-housing/deep-groove-bearing/single-row/6800-2rs-skf
+H-S30-B039,S30-B039,626-2RS-SKF,2,ea,1,2,0,4.18,8.36,https://www.123bearing.com/bearing-housing/deep-groove-bearing/single-row/626-2rs-skf
+H-S30-B040,S30-B040,6808-2RS,2,ea,1,2,0,8.75,17.50,https://nextpointbearing.com/products/68082rs_chrome_steel_sealed_radial_ball_bearing_40mm_x_52mm_x_7mm
+H-S30-B041,S30-B041,17023000,1,ea,1,1,0,17.15,17.15,https://maedlernorthamerica.com/partshop/timing-belt-pulley-htd-3m-material-aluminium-30-teeth-for-belt-width-9mm-pn-17023000/
+H-S30-B042,S30-B042,17114500,1,ea,1,1,0,10.24,10.24,https://maedlernorthamerica.com/partshop/neoprene-timing-belt-htd-3m-width-9mm-lw-420mm-140-teeth-pn-17114500/
+H-S30-B043,S30-B043,EM022-24GV,1,ea,TBD,TBD,TBD,TBD,TBD,https://www.senring.com/ethernet-slip-rings/single-channel-rj45/em022.html
+H-S30-B171,S30-B171,SSK-M5-18-A2-BL,4,ea,1,4,0,1.46,5.84,https://accu-components.com/us/countersunk-socket-head-screws/153279-SSK-M5-18-A2-BL
+H-S30-B172,S30-B172,SSK-M4-10-10.9-Z,4,ea,1,4,0,0.66,2.64,https://accu-components.com/us/countersunk-socket-head-screws/495098-SSK-M4-10-10-9-Z
+H-S30-B173,S30-B173|S30-B178,Bolt Depot 22470,8,ea,1,8,0,0.12,0.96,https://boltdepot.com/Product-Details?product=22470
+H-S30-B174,S30-B174,SSK-M3-12-10.9-Z,4,ea,1,4,0,0.53,2.12,https://accu-components.com/us/countersunk-socket-head-screws/495096-SSK-M3-12-10-9-Z
+H-S30-B175,S30-B175,Bolt Depot 6394,8,ea,1,8,0,0.09,0.72,https://boltdepot.com/Product-Details?product=6394
+H-S30-B176,S30-B176|S30-B214,Bolt Depot 7214,8,ea,1,8,0,0.07,0.56,https://boltdepot.com/Product-Details?product=7214
+H-S30-B177,S30-B177|S30-B201|S30-B207,Bolt Depot 6363,9,ea,1,9,0,0.10,0.90,https://boltdepot.com/Product-Details?product=6363
+H-S30-B179,S30-B179,Bolt Depot 6373,2,ea,1,2,0,0.12,0.24,https://boltdepot.com/Product-Details?product=6373
+H-S30-B180,S30-B180,Bolt Depot 6372,2,ea,1,2,0,0.10,0.20,https://boltdepot.com/Product-Details?product=6372
+H-S30-B181,S30-B181|S30-B189,Bolt Depot 7212,2,ea,1,2,0,0.06,0.12,https://boltdepot.com/Product-Details?product=7212
+H-S30-B182,S30-B182|S30-B218,Bolt Depot 6378,8,ea,1,8,0,0.05,0.40,https://boltdepot.com/Product-Details?product=6378
+H-S30-B183,S30-B183|S30-B217,Bolt Depot 6379,6,ea,1,6,0,0.06,0.36,https://boltdepot.com/Product-Details?product=6379
+H-S30-B184,S30-B184|S30-B211,Bolt Depot 6369,6,ea,1,6,0,0.09,0.54,https://boltdepot.com/Product-Details?product=6369
+H-S30-B185,S30-B185,Bolt Depot 22474,6,ea,1,6,0,0.18,1.08,https://boltdepot.com/Product-Details?product=22474
+H-S30-B186,S30-B186|S30-B230,Bolt Depot 6370,8,ea,1,8,0,0.09,0.72,https://boltdepot.com/Product-Details?product=6370
+H-S30-B187,S30-B187,Bolt Depot 6395,4,ea,1,4,0,0.09,0.36,https://boltdepot.com/Product-Details?product=6395
+H-S30-B188,S30-B188,Bolt Depot 6389,4,ea,1,4,0,0.26,1.04,https://boltdepot.com/Product-Details?product=6389
+H-S30-B190,S30-B190|S30-B212,Bolt Depot 6382,8,ea,1,8,0,0.06,0.48,https://boltdepot.com/Product-Details?product=6382
+H-S30-B191,S30-B191|S30-B215,Bolt Depot 6366,10,ea,1,10,0,0.13,1.30,https://boltdepot.com/Product-Details?product=6366
+H-S30-B192,S30-B192,Bolt Depot 24894,2,ea,1,2,0,0.12,0.24,https://boltdepot.com/Product-Details?product=24894
+H-S30-B193,S30-B193,Bolt Depot 18865,2,ea,1,2,0,0.14,0.28,https://boltdepot.com/Product-Details?product=18865
+H-S30-B196,S30-B196,Bolt Depot 6362,4,ea,1,4,0,0.09,0.36,https://boltdepot.com/Product-Details?product=6362
+H-S30-B197,S30-B197|S30-B202|S30-B209,CNC Kitchen 4262391010013,9,ea,100,1,91,10.74,10.74,https://www.3djake.com/cnc-kitchen/threaded-inserts-m2-standard
+H-S30-B198,S30-B198|S30-B210,SSK-M2.5-12-A2-BL,9,ea,1,9,0,1.96,17.64,https://accu-components.com/us/countersunk-socket-head-screws/153230-SSK-M2-5-12-A2-BL
+H-S30-B199,S30-B199|S30-B208,"CNC Kitchen TC-M2,5x4",9,ea,100,1,91,10.68,10.68,https://www.3djake.com/cnc-kitchen/threaded-inserts-m25-standard
+H-S30-B200,S30-B200,HDP-2-4-A1,2,ea,1,TBD,TBD,TBD,TBD,https://accu-components.com/us/dowel-pins/72611-HDP-2-4-A1
+H-S30-B203,S30-B203|S30-B225,Bolt Depot 6381,20,ea,1,20,0,0.06,1.20,https://boltdepot.com/Product-Details?product=6381
+H-S30-B204,S30-B204,Bolt Depot 6380,2,ea,1,2,0,0.06,0.12,https://boltdepot.com/Product-Details?product=6380
+H-S30-B206,S30-B206,ruthex GE-M3x57-001,4,ea,100,1,96,8.01,8.01,https://www.3djake.com/ruthex/threaded-insert-m3-100-pieces
+H-S30-B213,S30-B213|S30-B224,Bolt Depot 4773,20,ea,1,20,0,0.07,1.40,https://boltdepot.com/Product-Details?product=4773
+H-S30-B216,S30-B216|S30-B223,Bolt Depot 7362,10,ea,1,10,0,0.07,0.70,https://boltdepot.com/Product-Details?product=7362
+H-S30-B219,S30-B219,HPN-M1.6-A4,4,ea,1,4,0,1.85,7.40,https://accu-components.com/us/hexagon-nuts/7901-HPN-M1-6-A4
+H-S30-B220,S30-B220,3F-00125-569,4,ea,1,TBD,TBD,TBD,TBD,https://3fparts.com/shop/m16-x-25mm-socket-head-allen-bolt-cap-screw-din-912-stainless-steel-304-a2-70
+H-S30-B221,S30-B221,SSCF-M1.6-8-A4-BL,4,ea,1,4,0,1.87,7.48,https://accu-components.com/us/metric-cap-head-screws/152293-SSCF-M1-6-8-A4-BL
+H-S30-B222,S30-B222,Bolt Depot 6365,2,ea,1,2,0,0.12,0.24,https://boltdepot.com/Product-Details?product=6365
+H-S30-B227,S30-B227,Bolt Depot 22478,8,ea,1,8,0,0.33,2.64,https://boltdepot.com/Product-Details?product=22478
+H-S30-B228,S30-B228,DIN 912 A2 M1.4x3,8,ea,1,TBD,TBD,TBD,TBD,https://shscrewtool.com/product/m1-4x3-socket-head-cap-screw-din912-a2/
+H-S30-B229,S30-B229,3F-00125-030-1999,4,ea,1,TBD,TBD,TBD,TBD,https://3fparts.com/shop/m2-35mm-socket-head-allen-bolt-cap-screw-din-912-stainless-steel-304-a2-70
+H-S30-N02,S30-N02|S30-N04,Bolt Depot 6522,10,ea,1,10,0,0.14,1.40,https://boltdepot.com/Product-Details?product=6522

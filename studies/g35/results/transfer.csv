@@ -1,0 +1,94 @@
+stage,id,conflicts,count,mm3,release
+seated,A30,,0,0,0
+seated,clampbolt_-1_-10,,0,0,0
+seated,clampbolt_-1_10,,0,0,0
+seated,cap_-1,,0,0,0
+seated,clampbolt_1_-10,,0,0,0
+seated,clampbolt_1_10,,0,0,0
+seated,cap_1,,0,0,0
+seated,bolt_fore_-88_263,,0,0,0
+seated,nut_fore_-88_263,,0,0,0
+seated,bolt_fore_-88_303,,0,0,0
+seated,nut_fore_-88_303,,0,0,0
+seated,bolt_fore_88_263,,0,0,0
+seated,nut_fore_88_263,,0,0,0
+seated,bolt_fore_88_303,,0,0,0
+seated,nut_fore_88_303,,0,0,0
+seated,bolt_rear_-88_263,,0,0,0
+seated,nut_rear_-88_263,,0,0,0
+seated,bolt_rear_-88_303,,0,0,0
+seated,nut_rear_-88_303,,0,0,0
+seated,bolt_rear_88_263,,0,0,0
+seated,nut_rear_88_263,,0,0,0
+seated,bolt_rear_88_303,,0,0,0
+seated,nut_rear_88_303,,0,0,0
+seated,floor,,0,0,0
+seated,drawbar,,0,0,0
+seated,lead_-1,,0,0,0
+seated,face_-1,,0,0,0
+seated,lead_1,,0,0,0
+seated,face_1,,0,0,0
+seated,hood,,0,0,0
+seated,isolation,,0,0,0
+seated,arch_-1,,0,0,0
+seated,liner_-1,,0,0,0
+seated,arch_1,,0,0,0
+seated,liner_1,,0,0,0
+seated,stop_front_-1,,0,0,0
+seated,stop_back_-1,,0,0,0
+seated,stop_front_1,,0,0,0
+seated,stop_back_1,,0,0,0
+service dock,slender landing,,0,0,0
+handoff,support,,0,0,0
+handoff,fork,,0,0,0
+handoff,pin,,0,0,0
+handoff,keeper,,0,0,0
+handoff,keeper_nut,,0,0,0
+draw bound,A30,,0,0,0
+draw bound,clampbolt_-1_-10,,0,0,0
+draw bound,clampbolt_-1_10,,0,0,0
+draw bound,cap_-1,,0,0,0
+draw bound,clampbolt_1_-10,,0,0,0
+draw bound,clampbolt_1_10,,0,0,0
+draw bound,cap_1,,0,0,0
+draw bound,bolt_fore_-88_263,,0,0,0
+draw bound,nut_fore_-88_263,,0,0,0
+draw bound,bolt_fore_-88_303,,0,0,0
+draw bound,nut_fore_-88_303,,0,0,0
+draw bound,bolt_fore_88_263,,0,0,0
+draw bound,nut_fore_88_263,,0,0,0
+draw bound,bolt_fore_88_303,,0,0,0
+draw bound,nut_fore_88_303,,0,0,0
+draw bound,bolt_rear_-88_263,,0,0,0
+draw bound,nut_rear_-88_263,,0,0,0
+draw bound,bolt_rear_-88_303,,0,0,0
+draw bound,nut_rear_-88_303,,0,0,0
+draw bound,bolt_rear_88_263,,0,0,0
+draw bound,nut_rear_88_263,,0,0,0
+draw bound,bolt_rear_88_303,,0,0,0
+draw bound,nut_rear_88_303,,0,0,0
+draw bound,floor,,0,0,0
+draw bound,drawbar,,0,0,0
+draw bound,lead_-1,,0,0,0
+draw bound,face_-1,,0,0,0
+draw bound,lead_1,,0,0,0
+draw bound,face_1,,0,0,0
+draw bound,hood,,0,0,0
+draw bound,isolation,,0,0,0
+draw bound,pin,,0,0,0
+draw bound,keeper,,0,0,0
+draw bound,keeper_nut,,0,0,0
+draw bound,fork,,0,0,0
+gate bit,gatebolt_R,,0,0,0
+gate removal,-60,,0,0,0
+gate bit,gatebolt_L,,0,0,0
+gate removal,60,,0,0,0
+keeper tool,stem,,0,0,0
+keeper tool,driver,,0,0,0
+keeper tool,socket,,0,0,0
+isolated housing straight,45,,0,0,0
+hypothetical boot plus 3,45,,0,0,0
+isolated housing straight,-45,,0,0,0
+hypothetical boot plus 3,-45,,0,0,0
+pin entry,stem,,0,0,0
+pin entry,head,,0,0,0

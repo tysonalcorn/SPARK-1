@@ -1,0 +1,72 @@
+family,route,lines,cad_records,piece_positions,line_ids
+Arm,Custom manufacture,9,11,11,ME-23 ME-24 ME-25 ME-26 ME-27 ME-28 ME-29 ME-30 ME-31
+Arm,Detail review,3,27,see units,ME-34 ME-36 ME-37
+Arm,Functional hold,2,0,see units,E-HAND STOW
+Arm,Hardware definition,1,8,8,ME-38
+Arm,Print pool,3,5,5,ME-32 ME-33 ME-35
+Arm,Purchase review,1,8,8,ME-16
+Audio,Detail review,1,1,1,S-J24_audio
+Audio,Hardware definition,2,4,4,S-J24_sound-1_M5x10 S-J24_sound-1_nut
+Audio compartment,Detail review,15,22,22,S-AD_Amp_clamp_-1 S-AD_Amp_insulating_pad S-AD_Front_saddle S-AD_Guard_bond S-AD_Lamp_sleeve S-AD_Mute_4PDT_solder_carrier S-AD_Mute_bond_pad S-AD_Pico_insulator_0 S-AD_Seal_0 S-AD_Speaker_back_cup S-AD_Speaker_guard S-AD_Speaker_rear_seal S-AD_Speaker_retainer S-AD_Speaker_seal S-AD_Speaker_wire_gland
+Audio compartment,Hardware definition,3,9,9,S-AD_Pico_M1.6x8_0 S-AD_Speaker_M2.5x8_0 S-AD_bolt-46
+Battery compartment,Connector scope,5,5,5,S-B24_PP45 S-B24_PP45_black S-B24_PP45_cap S-B24_PP45_red S-B24_SB50_cap
+Battery compartment,Detail review,12,19,19,S-B24_collar_A S-B24_crown_A S-B24_garage S-B24_gate S-B24_guard S-B24_liner S-B24_lock_L S-B24_nose_pad S-B24_pan S-B24_side_AL S-B24_tail_pad S-B24_way_L
+Battery compartment,Hardware definition,3,12,12,S-B24_M3x8_AL S-B24_M5x10_L0 S-B24_nut_L0
+Bumper and nose,Detail review,11,30,30,S-S9_brow0 S-S9_bumper0 S-S9_dark0 S-S9_indicator0 S-S9_lip0_0 S-S9_lip1_0 S-S9_shadow0 S-S9_slash0 S-S9_slot0_0 S-S9_slot1_0 S-S9_stripe0
+Bumper and nose,Print pool,2,2,2,S-S9_cap0 S-S9_cap1
+Captive shell attachment,Detail review,2,64,64,S-T9_L0_rear_L_0_clip S-T9_L1_front_L_0_tab
+Captive shell attachment,Hardware definition,1,40,40,S-T9_L0_rear_L_0_M3
+Compute bay,Detail review,6,16,16,S-C24F_ear_R546 S-C24F_index_R546 S-C24S_bridge S-C24S_sleeve_R657 S-C24_base8_0 S-C24_tray
+Compute bay,Hardware definition,8,28,28,S-C24F_washer_R546 S-C24S_M5x25_R657 S-C24S_M5x35_L657 S-C24S_back_M4x16_stem0 S-C24S_washer_R657 S-C24_M4x10_R546 S-C24_base_M25x6_0 S-C24_washer_R546
+Eye cheek and privacy optics,Head manufacture,19,26,26,S30-B045 S30-B046 S30-B047 S30-B048 S30-B049 S30-B050 S30-B051 S30-B053 S30-B054 S30-B056 S30-B058 S30-B059 S30-B060 S30-B063 S30-B065 S30-B066 S30-B068 S30-B070 S30-B071
+Eye cheek and privacy optics,Print pool,6,6,6,S30-B052 S30-B055 S30-B057 S30-B061 S30-B067 S30-B069
+Eye mechanism,Head manufacture,15,38,38,S30-B072 S30-B073 S30-B074 S30-B075 S30-B076 S30-B077 S30-B078 S30-B079 S30-B080 S30-B081 S30-B082 S30-B083 S30-B084 S30-B085 S30-B086
+Head,Conditional pack reuse,3,10,10,S30-B185 S30-B192 S30-B193
+Head,Functional hold,3,0,see units,E-H-PROT E-H-TAIL E-Y2
+Head,Head manufacture,1,2,2,S30-N01
+Head,Joint quote,2,8,8,S30-B173 S30-B178
+Head,Kit scope open,2,8,8,S30-B219 S30-B220
+Head,PCB scope,3,2,see units,E-PCBA S30-B018 S30-B019
+Head,Purchase review,58,228,240,E-CAM-R E-H-SD E-J2-C E-Y1 S30-B038 S30-B039 S30-B043 S30-B171 S30-B172 S30-B174 S30-B175 S30-B176 S30-B177 S30-B179 S30-B180 S30-B181 S30-B182 S30-B183 S30-B184 S30-B186 S30-B187 S30-B188 S30-B189 S30-B190 S30-B191 S30-B196 S30-B197 S30-B198 S30-B199 S30-B200 S30-B201 S30-B202 S30-B203 S30-B204 S30-B206 S30-B207 S30-B208 S30-B209 S30-B210 S30-B211 S30-B212 S30-B213 S30-B214 S30-B215 S30-B216 S30-B217 S30-B218 S30-B221 S30-B222 S30-B223 S30-B224 S30-B225 S30-B227 S30-B228 S30-B229 S30-B230 S30-N02 S30-N04
+Head duct and outer enclosure,Head manufacture,7,32,32,S30-B156 S30-B158 S30-B159 S30-B166 S30-B167 S30-B169 S30-B170
+Head duct and outer enclosure,Print pool,3,5,5,S30-B157 S30-B165 S30-B168
+Head electronics mount and halo,Head manufacture,16,35,35,S30-B087 S30-B088 S30-B089 S30-B090 S30-B091 S30-B092 S30-B094 S30-B095 S30-B096 S30-B098 S30-B099 S30-B100 S30-B101 S30-B102 S30-B103 S30-B104
+Head electronics mount and halo,PCB scope,1,1,1,S30-B097
+Legacy head envelope check,Detail review,3,3,see units,S30-X01 S30-X03 S30-X04
+Legacy head envelope check,Hardware definition,11,11,see units,S30-X02 S30-X06 S30-X07 S30-X08 S30-X09 S30-X10 S30-X11 S30-X12 S30-X13 S30-X21 S30-X22
+Legacy head envelope check,Print pool,8,8,see units,S30-X05 S30-X14 S30-X15 S30-X16 S30-X17 S30-X18 S30-X19 S30-X20
+Mobility,Custom manufacture,3,10,10,ME-03 ME-06 ME-08
+Mobility,Detail review,1,8,8,ME-05
+Mobility,Functional hold,1,8,see units,ME-01
+Mobility,Hardware definition,3,16,16,ME-09 ME-10 ME-11
+Mobility,Purchase review,4,14,see units,DRV-05 E-MOTOR E-X1 E-X2
+Power,Package quote,8,0,see units,LOOM-01 LOOM-02 LOOM-03 LOOM-04 LOOM-05 LOOM-06 PWR-05 PWR-16
+Power,Purchase review,10,0,see units,PWR-06 PWR-07 PWR-08 PWR-10 PWR-13 PWR-14 PWR-15 PWR-17 PWR-18 PWR-19
+Power mounting,Detail review,5,7,7,S-E25_back_A S-E25_back_P S-E25_hat_KX S-E25_hat_P S-E25_spine
+Sensor surround,Detail review,4,4,4,S-D14_L_accent S-D14_L_fascia S-D14_R_accent S-D14_R_fascia
+Shell,Detail review,2,8,8,S-G9_L_cap0 S-G9_L_spacer0
+Shell,Print pool,20,20,20,S-IO14_S_skin_L S-IO14_S_skin_R S-T8_L0_rear_L S-T8_L0_rear_R S-T8_L1_front_L S-T8_L1_front_R S-T8_L1_leaf S-T8_L1_rear_L S-T8_L1_rear_R S-T8_U0_front_L S-T8_U0_front_R S-T8_U0_rear_L S-T8_U0_rear_R S-T8_U1_front_L S-T8_U1_front_R S-T8_U2_front_L S-T8_U2_front_R S-T8_U2_rear_L S-T8_U2_rear_R S-TR_hatch
+Shell,Scope control,1,0,see units,SKIN-02
+Stay crown and pitch,Head manufacture,22,51,51,S30-B105 S30-B106 S30-B107 S30-B108 S30-B109 S30-B111 S30-B112 S30-B113 S30-B114 S30-B115 S30-B116 S30-B117 S30-B118 S30-B119 S30-B120 S30-B121 S30-B122 S30-B123 S30-B124 S30-B125 S30-B126 S30-B127
+Structural frame and tabs,Conditional co-nest,1,1,1,FR-012
+Structural frame and tabs,Custom manufacture,20,59,59,FR-008 FR-009 FR-011 FR-025 FR-027 FR-028 FR-029 FR-030 FR-031 FR-032 FR-033 FR-034 FR-036 FR-037 FR-038 FR-039 FR-041 FR-042 FR-045 FR-047
+Structural frame and tabs,Detail review,1,2,2,FR-035
+Structural frame and tabs,Hardware definition,6,76,76,FR-002 FR-010 FR-016 FR-022 FR-026 FR-040
+Structural frame and tabs,Interface hold,2,100,100,FR-015 FR-046
+Structural frame and tabs,Stock covered,4,12,12,FR-004 FR-005 FR-006 FR-007
+Survey,Detail review,5,18,18,S-IO14_S_back0 S-IO14_S_camheadL S-IO14_S_head0 S-IO14_S_post0 S-IO14_S_seat0
+Survey,Functional hold,1,0,see units,CLOCK
+Survey,Print pool,2,2,2,S-IO14_S_shutter S-IO14_S_yoke
+Survey,Purchase review,6,0,see units,SENS-04 SENS-05 SENS-06 SENS-07 SENS-08 SENS-09
+Tray and cable stow,Custom manufacture,21,43,43,FR-048 FR-049 FR-050 FR-051 FR-054 FR-058 FR-059 FR-072 FR-074 FR-079 FR-080 FR-081 FR-082 FR-083 FR-084 FR-085 FR-086 FR-087 FR-088 FR-089 FR-090
+Tray and cable stow,Detail review,1,1,1,FR-077
+Tray and cable stow,Hardware definition,17,77,77,FR-053 FR-055 FR-056 FR-060 FR-061 FR-062 FR-063 FR-064 FR-065 FR-066 FR-067 FR-069 FR-070 FR-071 FR-073 FR-075 FR-078
+Tray and cable stow,Interface hold,1,6,6,FR-068
+Wheel cover retention,Detail review,7,44,44,S-P9_L_back0 S-P9_L_hex0 S-P9_L_inner0 S-P9_L_lid0 S-P9_L_outer0 S-P9_L_rail S-P9_L_stop0
+Wheel cover retention,Hardware definition,18,48,48,S-P9_L_mid00_captive S-P9_L_mid00_keeper S-P9_L_mid10_captive S-P9_L_mid10_keeper S-P9_L_mid11_captive S-P9_L_mid11_keeper S-P9_L_nose00_captive S-P9_L_nose00_keeper S-P9_L_nose10_captive S-P9_L_nose10_keeper S-P9_L_nose11_captive S-P9_L_nose11_keeper S-P9_L_tail00_captive S-P9_L_tail00_keeper S-P9_L_tail10_captive S-P9_L_tail10_keeper S-P9_L_tail11_captive S-P9_L_tail11_keeper
+Wheel pod detail,Detail review,11,22,22,S-W9_L_flash S-W9_L_halo S-W9_L_heel_flash S-W9_L_heel_tab S-W9_L_hub S-W9_L_mid_sweep S-W9_L_nose_flash S-W9_L_nose_sweep S-W9_L_socket S-W9_L_tail_sweep S-W9_L_vent_border
+Wheel pod detail,Print pool,14,14,14,S-W9_L_cap S-W9_L_mid_crown S-W9_L_mid_door S-W9_L_nose_crown S-W9_L_nose_door S-W9_L_tail_crown S-W9_L_tail_door S-W9_R_cap S-W9_R_mid_crown S-W9_R_mid_door S-W9_R_nose_crown S-W9_R_nose_door S-W9_R_tail_crown S-W9_R_tail_door
+Workshop,Scope control,2,0,see units,CARRIAGE SHOP-01
+Workstation,Package quote,1,0,see units,USB-02
+Workstation,Purchase review,4,0,see units,USB-01 USB-03 USB-05 USB-06
+Yaw drive and rotary retention,Head manufacture,28,43,43,S30-B128 S30-B129 S30-B130 S30-B131 S30-B132 S30-B133 S30-B134 S30-B135 S30-B136 S30-B137 S30-B138 S30-B139 S30-B140 S30-B141 S30-B142 S30-B143 S30-B144 S30-B145 S30-B146 S30-B147 S30-B148 S30-B149 S30-B150 S30-B151 S30-B152 S30-B153 S30-B154 S30-B155

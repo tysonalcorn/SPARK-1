@@ -1,0 +1,10 @@
+case,kept,closest,distance_capped_12_mm,hits,conflicts,release
+narrow_0_0,1989,rib-10,6.0,0,,0
+narrow_0_500,1988,TR_hatch,6.0,0,,0
+narrow_2_0,1989,rib-10,4.0,0,,0
+narrow_2_500,1988,TR_hatch,4.0,0,,0
+wing_0_0,1989,J24_returnL0,4.0,0,,0
+wing_0_500,1988,J24_returnL0,4.0,0,,0
+wing_2_0,1989,J24_returnL0,2.0,0,,0
+wing_2_500,1988,J24_returnL0,2.0,0,,0
+wide_without_changes,1988,T9_L1_leaf_0_M3,0.0,6,J24_returnL0 J24_returnR0 T9_L1_leaf_0_M3 T9_L1_leaf_0_clip T9_L1_leaf_2_M3 T9_L1_leaf_2_clip,0

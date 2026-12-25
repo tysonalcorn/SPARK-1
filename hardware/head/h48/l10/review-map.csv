@@ -1,0 +1,26 @@
+line_id,quantity,unit,cad_id,kind,group,volume_mm3,notes
+E-H-PROT,TBD,set,,Unallocated,,,Independent protector design absent. Require EE channel allocation and a separated proof fixture.
+E-H-TAIL,TBD,set,,Unallocated,,,"No qualified cable lengths, terminations, connector-lock or heat-spreader assignment."
+E-Y2,TBD,set,,Unallocated,,,"No independent output sensor, index comparator or overspeed implementation allocated."
+S30-X01,1,occurrence,H9_Antenna_riser,Print allowance,PETG-navy,21707.2880791,Stationary appearance or support trial. No optics or structural credit.
+S30-X02,1,occurrence,H9_IR_cheek_backnut,Print allowance,PETG-navy,5036.9385206,Stationary appearance or support trial. No optics or structural credit.
+S30-X03,1,occurrence,H9_IR_cheek_reflector,Print allowance,PETG-navy,29025.1849358,Stationary appearance or support trial. No optics or structural credit.
+S30-X04,1,occurrence,H9_IR_cheek_rim,Print allowance,PETG-navy,1691.4168457,Stationary appearance or support trial. No optics or structural credit.
+S30-X05,1,occurrence,H9_LCD_cup,Print allowance,PETG-navy,159804.2252559,Legacy cup name denotes physical iris support. No display purchase or illumination board here.
+S30-X06,1,occurrence,H9_LCD_ring_M3x10_0,Additional purchase,socket,131.050196,Four cap gauges. Screen Ø5.68 max against Ø5.4 gauge. Merge with B204 offer.
+S30-X07,1,occurrence,H9_LCD_ring_M3x10_1,Additional purchase,socket,131.050196,Four cap gauges. Screen Ø5.68 max against Ø5.4 gauge. Merge with B204 offer.
+S30-X08,1,occurrence,H9_LCD_ring_M3x10_2,Additional purchase,socket,131.050196,Four cap gauges. Screen Ø5.68 max against Ø5.4 gauge. Merge with B204 offer.
+S30-X09,1,occurrence,H9_LCD_ring_M3x10_3,Additional purchase,socket,131.050196,Four cap gauges. Screen Ø5.68 max against Ø5.4 gauge. Merge with B204 offer.
+S30-X10,1,occurrence,H9_O12_shoe_insert_0,Existing pack,insert,53.35593,"Four shoe inserts in addition to the four lip positions. Shared B206 pack, not the same occurrences."
+S30-X11,1,occurrence,H9_O12_shoe_insert_1,Existing pack,insert,53.35593,"Four shoe inserts in addition to the four lip positions. Shared B206 pack, not the same occurrences."
+S30-X12,1,occurrence,H9_O12_shoe_insert_2,Existing pack,insert,53.35593,"Four shoe inserts in addition to the four lip positions. Shared B206 pack, not the same occurrences."
+S30-X13,1,occurrence,H9_O12_shoe_insert_3,Existing pack,insert,53.35593,"Four shoe inserts in addition to the four lip positions. Shared B206 pack, not the same occurrences."
+S30-X14,1,occurrence,H9_opticV_lid,Print allowance,PETG-ivory,40116.2230491,Stationary appearance or support trial. No optics or structural credit.
+S30-X15,1,occurrence,H9_panel_0_return,Print allowance,PETG-ivory,7309.9944037,Stationary appearance or support trial. No optics or structural credit.
+S30-X16,1,occurrence,H9_panel_0_slotted,Print allowance,PETG-ivory,46075.1386333,Stationary appearance or support trial. No optics or structural credit.
+S30-X17,1,occurrence,H9_panel_1,Print allowance,PETG-ivory,49596.5625429,Stationary appearance or support trial. No optics or structural credit.
+S30-X18,1,occurrence,H9_panel_2,Print allowance,PETG-ivory,44459.8652544,Stationary appearance or support trial. No optics or structural credit.
+S30-X19,1,occurrence,H9_panel_4,Print allowance,PETG-ivory,87853.9835726,Stationary appearance or support trial. No optics or structural credit.
+S30-X20,1,occurrence,H9_panel_6,Print allowance,PETG-ivory,44459.8655017,Stationary appearance or support trial. No optics or structural credit.
+S30-X21,1,occurrence,H9_return_nut_0,Additional purchase,hex,45.8919565,"M3 hex in two 5.50 AF × 2.4 pockets. Verify flats, finish, locking and tool engagement."
+S30-X22,1,occurrence,H9_return_nut_1,Additional purchase,hex,45.8919565,"M3 hex in two 5.50 AF × 2.4 pockets. Verify flats, finish, locking and tool engagement."

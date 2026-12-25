@@ -1,0 +1,9 @@
+fastener,x,y,tip_Z,seat_Z,plain_gauge_overlap_mm,coarse_pitch_mm,gross_pitches,tip_inset_mm,tool_diameter,pilot_radial_mm,extra_along_y,approach_obstructions,one_mm_beyond_plate_hits
+U24_neck-1-1_M8x18,-62,-136,865.0,883.0,10.0,1.25,8.0,0.0,6,0.65,0.0,G2_panel_-1_-1,C30_post_R0
+U24_neck-1-1_backup_M5x16,-49,-136,867.0,883.0,8.0,0.8,10.0,2.0,5.0,,,G2_panel_-1_-1,C30_post_R0
+U24_neck-11_M8x18,-62,138,865.0,883.0,10.0,1.25,8.0,0.0,6,0.65,0.8,G2_panel_-1_1,C30_post_L0
+U24_neck-11_backup_M5x16,-49,138,867.0,883.0,8.0,0.8,10.0,2.0,5.0,,,G2_panel_-1_1,-
+U24_neck1-1_M8x18,62,-136,865.0,883.0,10.0,1.25,8.0,0.0,6,0.95,0.0,G2_panel_1_-1,C30_post_R1
+U24_neck1-1_backup_M5x16,49,-136,867.0,883.0,8.0,0.8,10.0,2.0,5.0,,,G2_panel_1_-1,C30_post_R1
+U24_neck11_M8x18,62,138,865.0,883.0,10.0,1.25,8.0,0.0,6,0.95,0.0,G2_panel_1_1,C30_post_L1
+U24_neck11_backup_M5x16,49,138,867.0,883.0,8.0,0.8,10.0,2.0,5.0,,,G2_panel_1_1,-

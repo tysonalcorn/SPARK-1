@@ -1,0 +1,29 @@
+# Head bill of materials • detail for integration
+
+**Preliminary, incomplete and unqualified.** Use [S30.csv](S30.csv) for the published geometry and [L9.csv](L9.csv) only for the alternative. Select a single version. Each uses the first fourteen columns of the [root BOM](../../../../../BOM.csv). These study tables retain the original category names. Use the canonical register for current scope and price decisions. The [common body detail](BODY.csv) is a separate reference for stationary audio, sensors and surrounding interfaces. The public rollups remain unchanged. No stock, supplier substitution, machining, purchasing or assembly release follows.
+
+## Proposed summary for the baseline maintainer
+
+The S30 head and neck register covers **792 CAD occurrences in 242 rows**. Only 36 rows have USD estimates. Their allocated value is **$465.98**, or **$540.52** when buying the quoted pack sizes. The stationary audio and sensor study has a separate 10-line **$565.15** reference, including the two body sensor candidates. These partial figures include unresolved compatibility, availability and undated price observations. They must not be combined with other robot or stock totals.
+
+| Scope | Occurrences | Detail rows | Priced rows | Allocated | Whole offers |
+|---|---:|---:|---:|---:|---:|
+| S30 head and neck | 792 | 242 | 36 | USD 465.9782 | USD 540.5189 |
+| L9 replacement, USD portion | 857 | 245 | 36 | USD 465.9782 | USD 540.5189 |
+| L9 additional currencies, same register | — | — | 4 | EUR 1.5283, GBP 2.96, SEK 1.172 | EUR 8.99, GBP 2.96, SEK 293 |
+| Shared BODY reference | 128 | 41 | 10 | USD 565.15 | USD 565.15 |
+
+**Price basis.** Review date 2026-12-25 UTC. Listed snapshots include cached pages. A blank reference date means the actual price date is unknown. Only 29 of the 36 USD head rows have a dated price, totaling USD 411.8606 allocated. UK cap and Swedish fastener amounts are undated. Keep currencies separate, use exact decimal calculations before rounding, check tax basis per offer and exclude shipping, landed costs and substitution risk. A blank cost means **TBD**, never zero. Stock and quantities require fresh confirmation.
+
+## Trace and exclusions
+
+- [Coverage](coverage.csv) gives each line's parent rollup and exact CAD IDs separated by vertical bars. Choose one scope first. S30 includes all 776 L3 IDs across head and shell and all 16 F3 IDs. 754 L3 IDs match 216 intact later groups by identifier, bounds and volume within 0.01 mm and 0.01 mm³. That is a correspondence screen. The remaining 22 S30-only X rows are unresolved occurrences. A label containing LCD does not authorize purchasing a display. Four F3 rows group two plates, six anchors and four pairs of deck screws.
+- L9 starts with 801 installed L8 IDs plus 16 F3, subtracts 12 replacements and adds 52. Nine extra inserts already in the L8 upper shell and eight new neck inserts draw **one** 100-piece pack. The [stock ledger](stock.csv) groups identical priced offers before rounding up. This includes two ST-3215-C018 servos and 56 iris LEDs from 60. Both versions use four M8 caps from a 100 minimum. Prorated lines do not represent required cash outlay.
+- [Electronics and eye](eye-prices.csv), [transmission](mech-prices.csv) and [neck](neck-prices.csv) are inputs. Their individual whole-pack columns are stand-alone comparisons. Use stock.csv for combined head demand. BODY uses [audio.csv](audio.csv) for exact sources, stock units and four additional gaps. [Audio and sensor review](audio.md) identifies interfaces shared with other owners. BA36–41 are shell cross-references. D455 and C1 remain body gauges, priced once as sensor candidates. Exclude duplicative electrical, structure and skin lines during project consolidation.
+- B005, B006 and B035 are zero-buy gauges for plugs and board locations. D1 and Privacy13 are unpriced bare boards. Their 114 and 15 [placements](../../l8/bom/placements.csv) are included once. A turnkey quote would supersede those component amounts. Do not count mast pixels separately from the populated 24-pixel ring. Three independent pupil indicators use five yellow lamps from one mixed pack as the allocation basis. Color and visibility remain open. Require the microphone-free UB0234, separate lamp supply and physical shutter. Verify actual header, optical entrance pupil and hinge flex.
+- The prices include two modeled 5 V boards even though the 12 V pitch feed is unresolved. B010 was listed out of stock. B038–040 cannot inherit other bearing ratings. B041 is only a pulley blank. B043 is one EM022-24GV with factory Ethernet and DC leads, quote required. B171 and B177 exceed modeled head diameters. Never use prices as evidence of fit.
+- [Additional proposals and tools](excluded.csv), [16 unplaced items and 15 route studies](../../l8/bom/gaps.csv), loose stock, alternate suppliers, spares, trials and workshop equipment stay separate. Verify actual harness lengths, board revisions, manufacturing yield, assembly labor, consumables, heat and safety hardware before cost release. IDs like B044 are project references. They denote no vendor SKU. Supplier links identify dimensional or price candidates only.
+
+## Maintaining the register
+
+Run [ledger.py](ledger.py) in a scratch checkout per [replay](../replay.md). It verifies the public BOM against its checkout checksum, checks rollups, counts each occurrence once per scope, validates priced quantities and pools stock. On a baseline change, reconcile the CAD register and lines, review every changed ID and replace the input pin deliberately. Resolve role ownership and conflicts before promoting a single scope. Update the canonical register, README summary, inventory and checksums together. Never append all detail to existing aggregate costs. This branch provides candidate rows only.

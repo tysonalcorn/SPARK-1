@@ -1,0 +1,7 @@
+yaw_deg,raw_common_mm3,in_lower,in_upper,lower_distance_mm,upper_distance_mm,sphere_bound_mm3,verdict
+0,0,1,0,1.0,1.0,0,touch
+0.01,4.05523284,1,0,1.0,0.9799299,0,interference
+0.04,16.15883733,1,0,1.0,0.9197331,0,interference
+0.1,40.08664493,1,0,1.0,0.7994015,0,interference
+0.5,195.93083228,1,1,1.0,0.0006958,0,interference
+1,0,1,1,1.0,0.4735545,0.00418879,interference

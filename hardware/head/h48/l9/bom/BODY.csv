@@ -1,0 +1,42 @@
+line_id,system,item,part_reference,quantity,unit,make_buy,status,basis_or_open_issue,evidence,currency,unit_price,extended_price,reference_date
+BODY-BA01,Audio,Adafruit 3421 SPH0645LM4H,3421,4,board,Buy,catalog candidate,Two stereo pairs. One MEMS and one PCB gauge each.,https://www.adafruit.com/product/3421,USD,6.950,27.800,2026-12-25
+BODY-BA02,Audio,Raspberry Pi Pico RP2040,4864,1,headerless board,Buy,catalog candidate,Dedicated stationary audio unit. Exclude rotor Pico.,https://www.adafruit.com/product/4864,USD,4.000,4.000,2026-12-25
+BODY-BA03,Audio,TE ALCOSWITCH 1825264-2,1825264-2,1,4PDT switch,Buy,catalog candidate,Case plus key and 12 pin gauges. Low level only. Verify shorting transition.,https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825264-2/1202298,USD,5.360,5.360,2026-12-25
+BODY-BA04,Audio,Texas Instruments SN74LVC2G17DBVR,SN74LVC2G17DBVR,1,IC,Buy,catalog candidate,1 to 99 bracket. Cut quantity only. Confirm MOQ. Clock buffers only.,https://www.ti.com/product/SN74LVC2G17/part-details/SN74LVC2G17DBVR,USD,1.534,1.534,2026-12-25
+BODY-BA05,Audio,Adafruit 3006 MAX98357A,3006,1,module,Buy,catalog candidate,Includes two screw terminal clamps. Verify clearance and board insulation.,https://www.adafruit.com/product/3006,USD,5.950,5.950,2026-12-25
+BODY-BA06,Audio,Adafruit 3968,3968,1,driver,Buy,catalog candidate,40 mm 4 ohm 5 W. Terminals part of driver.,https://www.adafruit.com/product/3968,USD,4.950,4.950,2026-12-25
+BODY-BA07,Audio,Kingbright L-934LID,L-934LID,1,LED,Buy,catalog candidate,Red 3 mm low current live lamp. Check visibility and open circuit failure.,https://www.newark.com/kingbright/l-934lid/led-3mm-red-3mcd-625nm/dp/96K2564,USD,0.336,0.336,2026-12-25
+BODY-BA08,Audio,80/20 13-8316,13-8316,2,M8 x 16 screw,Buy,catalog candidate,Custom quantity. Verify minimum and tapped J24 interface. Exclude previous kit.,https://8020.net/13-8316.html,USD,0.610,1.220,2026-12-25
+BODY-BA09,Survey,RealSense D455 999WCT,82635DSD455,1,camera,Buy,catalog candidate,Single D455 listing. Gauge only. Verify exact hardware revision and cable contents.,https://www.digikey.com/en/products/detail/intel-realsense/82635DSD455/12429610,USD,445.000,445.000,2026-12-25
+BODY-BA10,Survey,SLAMTEC RPLIDAR C1,DFR1138,1,scanner,Buy,catalog candidate,DFR1138 kit includes one USB adapter and one Type-C cable. Neither accessory is modeled. Confirm C1M1.,https://www.dfrobot.com/product-2803.html,USD,69.000,69.000,2026-12-25
+BODY-BA11,Audio,Aluminium front saddle,TBD,1,part,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA12,Audio,M2.5 x 8 speaker rim screws,TBD,3,screw,Buy,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA13,Audio,M1.6 x 8 Pico screws,TBD,4,screw,Buy,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA14,Audio,Pico 4 mm insulating spacers,TBD,4,spacer,Buy,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA15,Audio,Perforated speaker guard,TBD,1,disc,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA16,Audio,Speaker back chamber,TBD,1,cup,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA17,Audio,Speaker retainer,TBD,1,part,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA18,Audio,Switch PCB,TBD,1,board,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA19,Audio,Microphone seals,TBD,4,seal,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA20,Audio,Speaker perimeter seals,TBD,2,different seals,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA21,Audio,Speaker lead gland,TBD,1,part,Review,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA22,Audio,Amplifier insulating pad,TBD,1,pad,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA23,Audio,Switch bond pad,TBD,1,pad,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA24,Audio,Guard bond,TBD,1,layer,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA25,Audio,Lamp sleeve,TBD,1,sleeve,Review,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA26,Audio,Audio support,TBD,1,plate,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA27,Audio,Audio support M5 x 10,TBD,2,screw,Buy,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA28,Audio,Audio support M5 nut,TBD,2,nut,Buy,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA29,Survey,Sensor support,TBD,1,yoke,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA30,Survey,Depth camera shutter,TBD,1,part,Fabricate,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA31,Survey,Depth mounting positions,TBD,2,fastener,Buy,detail open,Heads only. Check OEM threads and lengths.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA32,Survey,Sensor carrier forward positions,TBD,4,fastener,Buy,detail open,Heads only. Shanks and retention unresolved.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA33,Survey,Sensor carrier standoffs,TBD,4,post,Review,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA34,Survey,Sensor carrier seats,TBD,4,seat,Review,detail open,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA35,Survey,Sensor back M4 x 16,TBD,4,fastener,Buy,detail open,Four heads and four stems share YZ centers with touching X faces. Verify threads.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA36,Shell,Sensor skins,TBD,2,panel,Fabricate,body reference,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA37,Shell,U2 port panels,TBD,4,panel,Fabricate,body reference,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA38,Shell,U2 M3 attachments,TBD,8,screw,Buy,body reference,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA39,Shell,U2 clips,TBD,8,clip,Review,body reference,Body allocation only. Source or process and installed fit open.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA40,Shell,U2 tab features,TBD,4,feature,Review,body reference,Check if integral. No independent purchase.,hardware/head/h48/l9/bom/audio.csv,,,,
+BODY-BA41,Shell,Trim slashes,TBD,2,trim,Review,body reference,Existing pair. Identify actual moved trim in body drawings.,hardware/head/h48/l9/bom/audio.csv,,,,

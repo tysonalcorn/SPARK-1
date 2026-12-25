@@ -1,0 +1,57 @@
+line_id,item,quantity,unit,reference_sku,cad_head_mm,catalog_max_head_mm,excess_diameter_mm,restriction,status
+S30-B171,M5 × 18 flush anchor,4,ea,TBD,,,,"Accu M5 × 18 ISO 10642 may reach Ø11.2 vs Ø10 CAD. Reject as drop-in. Require controlled head profile, full seat and anchor proof. Price and stock TBD.",Hold
+S30-B172,M4 × 10 flush crown,4,ea,13258,8.0,8.96,0.96,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Also different grade or finish.,Hold
+S30-B173,M3 × 10 flange socket,6,ea,22470,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold
+S30-B174,M3 × 12 flush lug,4,ea,13252,6.0,6.72,0.72,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Also different grade or finish.,Hold
+S30-B175,M4 × 12 splice cap,8,ea,TBD,,,,"Accu M4 × 12 splice cap. Max Ø7 × 4, pitch 0.7. Verify preload, dissimilar-metal contact, retained thread and stay proof. Price and stock TBD.",Hold
+S30-B176,M3 × 10 flush fork,4,ea,13251,6.0,6.72,0.72,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Also different grade or finish.,Hold
+S30-B177,M2 × 6 keeper,4,ea,TBD,,,,Accu M2 × 6 DIN 912 keeper may reach Ø3.8 vs Ø3.7 CAD. Reject as drop-in pending clearance and tool check. Price and stock TBD.,Hold
+S30-B178,M3 × 10 cross-shaft retention,2,ea,22470,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold
+S30-B179,M2.5 × 12 park keeper,2,ea,22460,4.5,4.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold
+S30-B180,M2.5 × 10 stop keeper,2,ea,22459,4.5,4.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold
+S30-B181,M3 × 6 90° flat horn,1,ea,13249,6.0,6.72,0.72,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Check OEM horn kit first.,Hold
+S30-B182,M3 × 6 slide mount,4,ea,6378,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B183,M3 × 8 slide lock,2,ea,6379,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B184,M2.5 × 5 strap,2,ea,TBD,,,,2 mm head gauge,Hold
+S30-B185,M3 × 25 stack,6,ea,BB-532016-P,,,,"Conditional reuse. Verify tool, grade, runout, grip and thread depth.",Hold
+S30-B186,M2.5 × 6 pinion keeper,4,ea,TBD,,,,2 mm head gauge,Hold
+S30-B187,M4 × 14 rail,4,ea,6395,7.0,7.22,0.22,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B188,M3 × 50 motor,4,ea,22479,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B189,M3 × 6 90° flat horn,1,ea,13249,6.0,6.72,0.72,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Check OEM horn kit first.,Hold
+S30-B190,M3 × 16 socket,4,ea,6382,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B191,M2 × 12 jaw socket,2,ea,22450,3.8,3.98,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B192,M3 × 14 post,2,ea,BB-532011-P,,,,"Conditional reuse. Verify tool, grade, runout, grip and thread depth.",Hold
+S30-B193,M2.5 × 14 transverse saddle tie,2,ea,BB-532039-P,,,,"Conditional reuse. Verify tool, grade, runout, grip and thread depth.",Hold
+S30-B196,M2 × 5 camera PCB,4,ea,6362,3.8,3.98,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B197,M2 camera PCB insert,4,ea,M2 x 3,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B198,M2.5 × 12 clamp,5,ea,TBD,,,,Drawing or purchased specification pending.,Hold
+S30-B199,M2.5 clamp insert,5,ea,M2.5 x 4,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B200,Ø2 × 4 shutter limit pin,2,ea,TBD,,,,Drawing or purchased specification pending.,Hold
+S30-B201,M2 × 6 shutter pivot,1,ea,6363,3.8,3.98,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B202,M2 pivot insert,1,ea,M2 x 3,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B203,M3 × 12 underside P6 saddle,4,ea,6381,5.4,5.68,0.28,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B204,M3 × 10 underside P6 saddle,2,ea,22470,5.4,5.68,0.28,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B206,M3 lip insert Ø4.6 × 5.7 gauge,4,ea,M3 x 5.7,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B207,M2 × 6 Privacy PCB,4,ea,6363,3.8,3.98,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B208,M2.5 clamp insert,4,ea,M2.5 x 4,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B209,M2 standoff insert,4,ea,M2 x 3,,,,"Check OD, pilot, boss, pull-out and thermal cycling on printed coupons.",Hold
+S30-B210,M2.5 × 12 flush retainer,4,ea,TBD,,,,Drawing or purchased specification pending.,Hold
+S30-B211,M2.5 × 5 Pi,4,ea,6369,4.5,4.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B212,M3 × 16 fan socket,4,ea,6382,5.4,5.68,0.28,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B213,M3 fan nut,4,ea,4773,,,,"Check nut locking, engagement, trap and wrench.",Hold
+S30-B214,M3 × 10 floor,4,ea,13251,6.0,6.72,0.72,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B215,M2 × 12 converter mount,8,ea,22450,3.6,3.98,0.38,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B216,M2 converter nut,8,ea,7362,,,,"Check nut locking, engagement, trap and wrench.",Hold
+S30-B217,M3 × 8 shelf,4,ea,6379,5.4,5.68,0.28,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B218,M3 × 6 riser,4,ea,6378,5.58,5.68,0.1,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B219,M1.6 kit mount nut,4,ea,TBD,,,,Verify kit contents,Hold
+S30-B220,M1.6 × 25 kit mount,4,ea,TBD,,,,Confirm supplied hardware and tool order,Hold
+S30-B221,M1.6 × 8 Pico,4,ea,TBD,,,,Drawing or purchased specification pending.,Hold
+S30-B222,M2 × 10 stem,2,ea,22449,3.72,3.98,0.26,Catalog maximum exceeds nominal CAD head. Check actual recess and tool.,Hold
+S30-B223,M2 stem nut,2,ea,7362,,,,"Check nut locking, engagement, trap and wrench.",Hold
+S30-B224,M3 skin nut,16,ea,4773,,,,"Check nut locking, engagement, trap and wrench.",Hold
+S30-B225,M3 × 12 Q12,16,ea,TBD,,,,16 retained stations. Confirm head against conical seat.,Hold
+S30-B227,M3 × 45 Accu SSC-M3-45-A4,8,ea,22478,5.5,5.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold
+S30-B228,M1.4 × 3 flanges,8,ea,TBD,,,,Four per actuator,Hold
+S30-B229,M2 × 35 DIN 912 A2-70,4,ea,TBD,,,,Drawing or purchased specification pending.,Hold
+S30-B230,M2.5 × 6 fan bridge socket,4,ea,6370,4.5,4.68,0.18,Catalog maximum exceeds nominal CAD head. Check actual recess and tool. Alternative supplier only.,Hold

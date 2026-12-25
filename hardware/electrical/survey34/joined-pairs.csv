@@ -1,0 +1,16 @@
+stage,id,other,distance_mm,interference_mm3,release
+draw,floor,liner_-1,0.0,0,0
+draw,floor,liner_1,0.0,0,0
+draw,floor,stop_back_-1,0.0,0,0
+draw,floor,stop_back_1,0.0,0,0
+draw,floor,support,0.0,0,0
+front_approach,face_1_10,drawbar,0.0,3540.0,0
+park_closed,face_1_10,drawbar,0.0,3540.0,0
+front_approach,face_1_15,drawbar,0.0,8253.0,0
+park_closed,face_1_15,drawbar,0.0,8253.0,0
+front_approach,face_-1_10,drawbar,0.0,0,0
+park_closed,face_-1_10,drawbar,0.0,0,0
+front_approach,face_-1_15,drawbar,0.0,6000.0,0
+park_closed,face_-1_15,drawbar,0.0,6000.0,0
+service,bed,rib-01,0.0,0,0
+service,bed,floor,0.0,0,0

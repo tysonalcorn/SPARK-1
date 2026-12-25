@@ -1,0 +1,8 @@
+line_id,item,pcs,operation,setup_min,work_min_each,inspection_min_each,total_min,low_75_USD,mid_100_USD,high_150_USD
+STR-03,Four solid-ended slotted uprights,4,Four uprights from plate. Mill profiles slots pilots and cross holes,180,120,25,760,950.00,1266.67,1900.00
+STR-04,Six steel cross barrels,6,Turn barrels and cross drill threads,60,20,5,210,262.50,350.00,525.00
+FR-012,Lower deck crossmember,1,Mill deck pockets and bores with two face setups,120,150,30,300,375.00,500.00,750.00
+FR-004,Horizontal slotted beam,3,Cut profile and deburr,10,4,2,28,35.00,46.67,70.00
+FR-005,Horizontal slotted beam,3,Cut profile and deburr,10,4,2,28,35.00,46.67,70.00
+FR-006,Horizontal slotted rib,5,Cut profile and deburr,10,4,2,40,50.00,66.67,100.00
+FR-007,Horizontal slotted rib with pin bores,1,Cut deburr and drill rib pin bores,25,12,6,43,53.75,71.67,107.50

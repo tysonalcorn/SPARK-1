@@ -1,0 +1,20 @@
+route,vehicle_lines,unpriced,cad_records,print_records
+Catalog or pack,79,0,473,0
+Conditional co-nest,1,1,1,0
+Conditional pack reuse,3,3,10,0
+Connector scope,5,5,5,0
+Custom manufacture,53,53,123,0
+Detail review,90,90,296,0
+Functional hold,7,7,8,0
+Hardware definition,73,73,329,0
+Head manufacture,108,108,227,0
+Interface hold,3,3,106,0
+Joint quote,2,2,8,0
+Kit scope open,2,2,8,0
+PCB scope,4,4,3,0
+Package quote,9,9,0,0
+Print pool,58,58,62,62
+Purchase review,83,83,250,0
+Scope control,3,3,0,0
+Stock covered,4,4,12,0
+Stock or supplier cut,4,0,10,0

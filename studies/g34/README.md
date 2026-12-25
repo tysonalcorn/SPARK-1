@@ -1,0 +1,27 @@
+# SPARK-1 · What can the arm do at a doorway?
+
+**Engineering study G34 · Parked CAD only.** Keep the useful fixed tray. Moving the initial stance buys more space than stripping off the tray, and neither gives this arm a way to carry a lever through a full opening. The current stationary reach is a better geometric match for an ordinary elevator button or a normal wall plate at an already powered door.
+
+![The original tray hits a 7 degree pull. A shifted stance clears it through 18 degrees. At a separate powered entrance the folded robot would need room for two turns.](results/door-plan.svg)
+
+The picture uses plan bounds of the registered body. The lever sits over half a meter above the tray, so their projections can overlap without contact. The [door views](results/doors.zip), [finger and lever](results/grip.zip) and [control views](results/controls.zip) contain original STEP and BREP inspection geometry. [Checks and reproduction](checks.md) explains the inputs, assumption limits and failure cases.
+
+## Decisions for the next design
+
+| Question | Digital evidence | Decision |
+|---|---|---|
+| Can the tray get out of the way? | The [first obstruction](results/stow.csv) is the pan just past 6.507°. Even omitting the whole 46-piece assembly exposes a wheel pod at 9.642°. A slide or tilt jams the existing mount. | Keep the bolted tray. No in-service stow or fastener changes. |
+| Could the robot start further back? | A 230 mm setback and 115 mm shift toward the hinge before contact gives at least 66.68 mm between the parked assembly and the leaf through 18°. The moving-arm clearance bound falls to 23.16 mm. The open hand withdraws 85 mm without pulling the lever. | Useful for an externally positioned mock. No positive grip or latch release demonstrated. |
+| Would another heading solve the swing? | At **any fixed heading**, touching this lever at 0°, 45° and 90° requires at least 112.31 mm of lateral contact span. [Both fingers together cover only 38 mm.](results/strip.csv) | A stationary planar hand cannot follow the full swing. A future independent lateral axis or a separately qualified coordinated mechanism would need at least 74.31 mm more span under these assumptions. No release for driving under arm load. |
+| Can the fingers reach ordinary controls? | A staged unfold avoids the wall at 1,067, 1,219.2 and 1,371.6 mm in [296 sampled positions](results/reach.csv). A 3 mm press ends 9 mm short of the backing. | Prioritize the isolated, unpowered face gauges. Measure neighboring controls, approach, force, compliance and stopping first. |
+| Can a building's existing powered entrance help? | A candidate [clear route](results/route.csv) for a 900 mm opening takes at least **96.36 seconds after folding** at the comparison crawl and turn rates. Only 3.80 mm of modeled lateral reserve remains over the study allowance at 88°. | Available time, verified opening, floor transitions, people and fault recovery can each rule out the route. No assumed dwell. |
+| Can the battery covers move? | The [separate cassette study](results/travel.csv) finds straight cover paths with three skins omitted. The original charge approach still touches the frame. A 36 × 30 mm gauge gives 3 mm nominal. | Preserve the closed barriers. Support, positive retention, charging compatibility and safe isolation stay open. |
+
+## Before any operation
+
+1. **Structure and rolling gear come first.** The heel connection exceeds the conditional screw proof comparison. Wheel pilot, thread seating, braking after a single fault, support reactions, grip and sill performance remain unresolved. The base may not be used as a test stand. See the [parked evidence](../../docs/evidence.md) and [assembly limits](../../docs/assembly.md).
+2. **Independent support is essential.** A separately reviewed workshop fixture must restrain the chassis, arm, tray and any test masses through loss of power or a failed connection. Prove anchors, falls, stops, tool access, electrical isolation and safe recovery with inert surrogates before considering any loaded work. The [576 stationary load cases](results/reactions.csv) all retain the hold.
+3. **Keep each passage conditional.** The survey goal includes authorized rooms across multiple floors. Only ordinary unlocked hardware and normal call or floor buttons are in scope. The operator sets permitted areas and consent, can stop the survey and approves export. Require independent confirmation of opening, a clear route, sufficient time and a safe recovery before committing. People have priority. Never defeat a latch, closer, lock or safety device, hold a door with the robot, impede egress, or use emergency controls. Verify natural closure and relatching after passage. If uncertain, stay clear and report the missed room or floor.
+4. **Track evidence by location.** A future system must distinguish an authorized floor arrival from an unverified one, preserve navigation and energy reserve for return, link captures to the right room, check coverage and flag incomplete areas. The geometry here cannot establish any of these functions.
+
+No new installed part is proposed. The [five fixture definitions](increment.csv) are unpriced details within the existing workshop mock allowance. Quantities count reusable reference envelopes, never purchases or repeated CAD appearances. They exclude a working closer, actuators, supports, measurement instrumentation and guarding. No firmware, application, fabrication or physical trial is included.

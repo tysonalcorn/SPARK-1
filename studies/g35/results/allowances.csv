@@ -1,0 +1,14 @@
+group,operation,pieces,setup_min,operation_min_each,inspection_min,total_min,low_USD,middle_USD,high_USD,rough_mm,basis,allocated_material_USD,status
+common,Four 4 mm web returns G35-J1 to J4,4,45,22,18,151,188.75,251.67,377.5,140 x 48 x 18,7075,74.94,unquoted comparison
+common,One shield G35-SK pending fresh slice,1,15,0,12,27,33.75,45.0,67.5,TBD,print,TBD,unquoted comparison
+swap bay,Two replacement arches G35-A,2,60,55,20,190,237.5,316.67,475.0,225 x 112 x 24,7075,140.52,unquoted comparison
+swap bay,Guide pads and stops G35-G FA RA,6,20,6,10,66,82.5,110.0,165.0,TBD,unknown,TBD,unquoted comparison
+one cartridge,G35-S1 base two bends,1,25,24,10,59,73.75,98.33,147.5,430 x 195 x 2,sheet,10.35,unquoted comparison
+one cartridge,G35-S2 hood flanges and lead relief,1,30,36,12,78,97.5,130.0,195.0,285 x 360 x 2,sheet,12.66,unquoted comparison
+one cartridge,G35-S3 drawbar manifold,1,75,150,25,250,312.5,416.67,625.0,193 x 85 x 98,billet,135.65,unquoted comparison
+one cartridge,G35-S4 split caps,2,25,10,5,50,62.5,83.33,125.0,34 x 22 x 10,billet,1.26,unquoted comparison
+one cartridge,G35-S5 pack insulation and closure,1,15,20,10,45,56.25,75.0,112.5,TBD,unknown,TBD,unquoted comparison
+fixed bay,Replacement arches,2,60,55,20,190,237.5,316.67,475.0,225 x 169 x 24,7075,212.04,unquoted comparison
+fixed bay,Two new runners,2,50,42,15,149,186.25,248.33,372.5,267 x 60 x 28,billet,75.69,unquoted comparison
+fixed bay,Two keyed gates,2,50,34,18,136,170.0,226.67,340.0,60 x 28 x 18,7075,9.37,unquoted comparison
+fixed bay,Revised liners,2,20,15,10,60,75.0,100.0,150.0,TBD,unknown,TBD,unquoted comparison

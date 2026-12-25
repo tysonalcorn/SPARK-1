@@ -1,0 +1,160 @@
+group,name,checked,hits,total_overlap_mm3,colliders,release
+installed,T8_L1_leaf,1994,0,0,,0
+installed,J24_returnL0,1994,0,0,,0
+installed,J24_returnL1,1994,0,0,,0
+installed,J24_returnR0,1994,0,0,,0
+installed,J24_returnR1,1994,0,0,,0
+installed,T9_L1_leaf_0_M3,1994,0,0,,0
+installed,T9_L1_leaf_0_clip,1994,0,0,,0
+installed,T9_L1_leaf_1_M3,1994,0,0,,0
+installed,T9_L1_leaf_1_clip,1994,0,0,,0
+installed,T9_L1_leaf_2_M3,1994,0,0,,0
+installed,T9_L1_leaf_2_clip,1994,0,0,,0
+installed,T9_L1_leaf_3_M3,1994,0,0,,0
+installed,T9_L1_leaf_3_clip,1994,0,0,,0
+installed,runner_L,1994,0,0,,0
+installed,gate_L,1994,0,0,,0
+installed,arch_1,1994,0,0,,0
+installed,liner_1,1994,0,0,,0
+installed,runner_R,1994,0,0,,0
+installed,gate_R,1994,0,0,,0
+installed,arch_-1,1994,0,0,,0
+installed,liner_-1,1994,0,0,,0
+S33 seat,0,1994,0,0,,0
+S33 axial,0,1981,4,2908.495596,trim_J24_returnL0 trim_J24_returnL1 trim_J24_returnR0 trim_J24_returnR1,0
+S33 seat,2,1994,4,45969.6,liner_-1 liner_1 runner_L runner_R,0
+S33 axial,2,1981,8,49486.879436,liner_-1 liner_1 runner_L runner_R trim_J24_returnL0 trim_J24_returnL1 trim_J24_returnR0 trim_J24_returnR1,0
+S33 seat,2.2,1994,6,52100.16,gate_L gate_R liner_-1 liner_1 runner_L runner_R,0
+S33 axial,2.2,1981,8,55349.99782,liner_-1 liner_1 runner_L runner_R trim_J24_returnL0 trim_J24_returnL1 trim_J24_returnR0 trim_J24_returnR1,0
+offset_only seat,0,1994,0,0,,0
+offset_only axial,0,1981,0,0,,0
+offset_only seat,2,1994,4,45969.6,liner_-1 liner_1 runner_L runner_R,0
+offset_only axial,2,1981,4,45969.6,liner_-1 liner_1 runner_L runner_R,0
+offset_only seat,2.2,1994,6,52100.16,gate_L gate_R liner_-1 liner_1 runner_L runner_R,0
+offset_only axial,2.2,1981,4,51771.84,liner_-1 liner_1 runner_L runner_R,0
+bay seat,0,1994,0,0,,0
+bay axial,0,1981,0,0,,0
+bay seat,2,1994,0,0,,0
+bay axial,2,1981,0,0,,0
+bay seat,2.2,1994,2,1620.16,liner_-1 liner_1,0
+bay axial,2.2,1981,2,1620.16,liner_-1 liner_1,0
+clearance,front reserve,1995,0,0,,0
+clearance,reserve exit,1986,0,0,,0
+leaf tool,T9_L1_leaf_0_M3,1994,0,0,,0
+leaf tool,T9_L1_leaf_1_M3,1994,0,0,,0
+leaf tool,T9_L1_leaf_2_M3,1994,0,0,,0
+leaf tool,T9_L1_leaf_3_M3,1994,0,0,,0
+gate tool,gatebolt_L,1985,0,0,,0
+gate tool,gatebolt_R,1985,0,0,,0
+cover draw 0.1,T8_L1_leaf,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 0.1,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 2,T8_L1_leaf,1986,0,0,,0
+cover draw 2,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 2,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 2,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 2,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 2,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 2,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 2,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 2,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 4,T8_L1_leaf,1986,0,0,,0
+cover draw 4,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 4,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 4,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 4,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 4,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 4,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 4,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 4,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 6,T8_L1_leaf,1986,0,0,,0
+cover draw 6,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 6,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 6,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 6,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 6,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 6,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 6,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 6,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 8,T8_L1_leaf,1986,0,0,,0
+cover draw 8,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 8,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 8,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 8,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 8,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 8,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 8,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 8,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 20,T8_L1_leaf,1986,0,0,,0
+cover draw 20,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 20,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 20,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 20,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 20,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 20,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 20,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 20,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 30,T8_L1_leaf,1986,0,0,,0
+cover draw 30,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 30,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 30,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 30,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 30,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 30,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 30,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 30,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 42,T8_L1_leaf,1986,0,0,,0
+cover draw 42,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 42,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 42,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 42,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 42,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 42,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 42,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 42,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 51,T8_L1_leaf,1986,0,0,,0
+cover draw 51,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 51,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 51,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 51,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 51,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 51,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 51,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 51,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 60,T8_L1_leaf,1986,0,0,,0
+cover draw 60,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 60,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 60,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 60,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 60,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 60,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 60,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 60,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 80,T8_L1_leaf,1986,0,0,,0
+cover draw 80,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 80,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 80,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 80,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 80,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 80,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 80,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 80,T9_L1_leaf_3_clip,1986,0,0,,0
+cover draw 140,T8_L1_leaf,1986,0,0,,0
+cover draw 140,T9_L1_leaf_0_M3,1986,0,0,,0
+cover draw 140,T9_L1_leaf_0_clip,1986,0,0,,0
+cover draw 140,T9_L1_leaf_1_M3,1986,0,0,,0
+cover draw 140,T9_L1_leaf_1_clip,1986,0,0,,0
+cover draw 140,T9_L1_leaf_2_M3,1986,0,0,,0
+cover draw 140,T9_L1_leaf_2_clip,1986,0,0,,0
+cover draw 140,T9_L1_leaf_3_M3,1986,0,0,,0
+cover draw 140,T9_L1_leaf_3_clip,1986,0,0,,0
+gate foot,gate_L,1982,0,0,,0
+gate lip,gate_L,1982,0,0,,0
+gate foot,gate_R,1982,0,0,,0
+gate lip,gate_R,1982,0,0,,0

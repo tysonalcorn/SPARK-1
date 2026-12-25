@@ -1,0 +1,20 @@
+port,test,closed_guard,skins_on,grow_each_side_mm,nearest_excluding_seat,gap_mm,overlap_mm3,conflicts
+charge,plug,True,False,0.0,J24_returnL0,0.0,5460.0,charge_guard=5460.0
+charge,extract,False,True,0.0,T8_L1_leaf,0.0,2105.83741,T8_L1_leaf=2105.83741
+charge,extract,False,False,0.0,J24_returnL0,3.0,0,
+charge,plug,False,False,0.0,J24_returnL0,0.0,0,
+charge,compact,False,False,0.0,J24_returnL0,3.0,0,
+charge,extract,False,False,1.2,J24_returnL0,1.8,0,
+charge,plug,False,False,1.2,J24_returnL0,0.0,136.32,J24_returnL0=136.32
+charge,compact,False,False,1.2,J24_returnL0,1.8,0,
+charge,extract,False,False,3.2,J24_returnL0,0.0,13.12,J24_returnL0=13.12
+charge,plug,False,False,3.2,J24_returnL0,0.0,846.72,J24_returnL0=414.72 separator=432.0
+charge,compact,False,False,3.2,J24_returnL0,0.0,21.12,J24_returnL0=21.12
+service,plug,True,False,0.0,service_guard,0.0,8372.0,service_guard=8372.0
+service,extract,False,True,0.0,T8_L1_leaf,0.0,3229.2,T8_L1_leaf=3229.2
+service,extract,False,False,0.0,separator,6.0,0,
+service,plug,False,False,0.0,post_fore_L,4.0,0,
+service,extract,False,False,1.2,separator,4.8,0,
+service,plug,False,False,1.2,post_fore_L,2.8,0,
+service,extract,False,False,3.2,separator,2.8,0,
+service,plug,False,False,3.2,post_fore_L,0.8,0,

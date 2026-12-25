@@ -1,0 +1,253 @@
+sensor,dz,slope,arm,load,blocked,angles
+F,0,0,fold,empty,103,129-231
+F,0,0,fold,cube,103,129-231
+F,0,0,fold,tall,148,129-231 260-304
+F,0,0,ready,empty,103,129-231
+F,0,0,ready,cube,103,129-231
+F,0,0,ready,tall,148,129-231 260-304
+F,0,0,low,empty,103,129-231
+F,0,0,low,cube,103,129-231
+F,0,0,low,tall,148,129-231 260-304
+F,0,0,high,empty,103,129-231
+F,0,0,high,cube,103,129-231
+F,0,0,high,tall,148,129-231 260-304
+R,0,0,fold,empty,107,0-53 307-359
+R,0,0,fold,cube,107,0-53 307-359
+R,0,0,fold,tall,107,0-53 307-359
+R,0,0,ready,empty,107,0-53 307-359
+R,0,0,ready,cube,107,0-53 307-359
+R,0,0,ready,tall,107,0-53 307-359
+R,0,0,low,empty,107,0-53 307-359
+R,0,0,low,cube,107,0-53 307-359
+R,0,0,low,tall,107,0-53 307-359
+R,0,0,high,empty,107,0-53 307-359
+R,0,0,high,cube,107,0-53 307-359
+R,0,0,high,tall,107,0-53 307-359
+joint_direction,0,0,fold,empty,0,
+joint_direction,0,0,fold,cube,0,
+joint_direction,0,0,fold,tall,0,
+joint_direction,0,0,ready,empty,0,
+joint_direction,0,0,ready,cube,0,
+joint_direction,0,0,ready,tall,0,
+joint_direction,0,0,low,empty,0,
+joint_direction,0,0,low,cube,0,
+joint_direction,0,0,low,tall,0,
+joint_direction,0,0,high,empty,0,
+joint_direction,0,0,high,cube,0,
+joint_direction,0,0,high,tall,0,
+F,-2,-1.5,fold,empty,103,129-231
+F,-2,-1.5,fold,cube,103,129-231
+F,-2,-1.5,fold,tall,148,129-231 260-304
+F,-2,-1.5,ready,empty,103,129-231
+F,-2,-1.5,ready,cube,103,129-231
+F,-2,-1.5,ready,tall,148,129-231 260-304
+F,-2,-1.5,low,empty,103,129-231
+F,-2,-1.5,low,cube,103,129-231
+F,-2,-1.5,low,tall,148,129-231 260-304
+F,-2,-1.5,high,empty,103,129-231
+F,-2,-1.5,high,cube,103,129-231
+F,-2,-1.5,high,tall,148,129-231 260-304
+R,-2,-1.5,fold,empty,107,0-53 307-359
+R,-2,-1.5,fold,cube,107,0-53 307-359
+R,-2,-1.5,fold,tall,107,0-53 307-359
+R,-2,-1.5,ready,empty,107,0-53 307-359
+R,-2,-1.5,ready,cube,107,0-53 307-359
+R,-2,-1.5,ready,tall,107,0-53 307-359
+R,-2,-1.5,low,empty,107,0-53 307-359
+R,-2,-1.5,low,cube,107,0-53 307-359
+R,-2,-1.5,low,tall,107,0-53 307-359
+R,-2,-1.5,high,empty,107,0-53 307-359
+R,-2,-1.5,high,cube,107,0-53 307-359
+R,-2,-1.5,high,tall,107,0-53 307-359
+joint_direction,-2,-1.5,fold,empty,0,
+joint_direction,-2,-1.5,fold,cube,0,
+joint_direction,-2,-1.5,fold,tall,0,
+joint_direction,-2,-1.5,ready,empty,0,
+joint_direction,-2,-1.5,ready,cube,0,
+joint_direction,-2,-1.5,ready,tall,0,
+joint_direction,-2,-1.5,low,empty,0,
+joint_direction,-2,-1.5,low,cube,0,
+joint_direction,-2,-1.5,low,tall,0,
+joint_direction,-2,-1.5,high,empty,0,
+joint_direction,-2,-1.5,high,cube,0,
+joint_direction,-2,-1.5,high,tall,0,
+F,-2,1.5,fold,empty,103,129-231
+F,-2,1.5,fold,cube,103,129-231
+F,-2,1.5,fold,tall,148,129-231 260-304
+F,-2,1.5,ready,empty,103,129-231
+F,-2,1.5,ready,cube,103,129-231
+F,-2,1.5,ready,tall,148,129-231 260-304
+F,-2,1.5,low,empty,103,129-231
+F,-2,1.5,low,cube,103,129-231
+F,-2,1.5,low,tall,148,129-231 260-304
+F,-2,1.5,high,empty,103,129-231
+F,-2,1.5,high,cube,103,129-231
+F,-2,1.5,high,tall,148,129-231 260-304
+R,-2,1.5,fold,empty,107,0-53 307-359
+R,-2,1.5,fold,cube,107,0-53 307-359
+R,-2,1.5,fold,tall,107,0-53 307-359
+R,-2,1.5,ready,empty,107,0-53 307-359
+R,-2,1.5,ready,cube,107,0-53 307-359
+R,-2,1.5,ready,tall,107,0-53 307-359
+R,-2,1.5,low,empty,107,0-53 307-359
+R,-2,1.5,low,cube,107,0-53 307-359
+R,-2,1.5,low,tall,107,0-53 307-359
+R,-2,1.5,high,empty,107,0-53 307-359
+R,-2,1.5,high,cube,107,0-53 307-359
+R,-2,1.5,high,tall,107,0-53 307-359
+joint_direction,-2,1.5,fold,empty,0,
+joint_direction,-2,1.5,fold,cube,0,
+joint_direction,-2,1.5,fold,tall,0,
+joint_direction,-2,1.5,ready,empty,0,
+joint_direction,-2,1.5,ready,cube,0,
+joint_direction,-2,1.5,ready,tall,0,
+joint_direction,-2,1.5,low,empty,0,
+joint_direction,-2,1.5,low,cube,0,
+joint_direction,-2,1.5,low,tall,0,
+joint_direction,-2,1.5,high,empty,0,
+joint_direction,-2,1.5,high,cube,0,
+joint_direction,-2,1.5,high,tall,0,
+F,2,-1.5,fold,empty,103,129-231
+F,2,-1.5,fold,cube,103,129-231
+F,2,-1.5,fold,tall,148,129-231 260-304
+F,2,-1.5,ready,empty,103,129-231
+F,2,-1.5,ready,cube,103,129-231
+F,2,-1.5,ready,tall,148,129-231 260-304
+F,2,-1.5,low,empty,103,129-231
+F,2,-1.5,low,cube,103,129-231
+F,2,-1.5,low,tall,148,129-231 260-304
+F,2,-1.5,high,empty,103,129-231
+F,2,-1.5,high,cube,103,129-231
+F,2,-1.5,high,tall,148,129-231 260-304
+R,2,-1.5,fold,empty,107,0-53 307-359
+R,2,-1.5,fold,cube,107,0-53 307-359
+R,2,-1.5,fold,tall,107,0-53 307-359
+R,2,-1.5,ready,empty,107,0-53 307-359
+R,2,-1.5,ready,cube,107,0-53 307-359
+R,2,-1.5,ready,tall,107,0-53 307-359
+R,2,-1.5,low,empty,107,0-53 307-359
+R,2,-1.5,low,cube,107,0-53 307-359
+R,2,-1.5,low,tall,107,0-53 307-359
+R,2,-1.5,high,empty,107,0-53 307-359
+R,2,-1.5,high,cube,107,0-53 307-359
+R,2,-1.5,high,tall,107,0-53 307-359
+joint_direction,2,-1.5,fold,empty,0,
+joint_direction,2,-1.5,fold,cube,0,
+joint_direction,2,-1.5,fold,tall,0,
+joint_direction,2,-1.5,ready,empty,0,
+joint_direction,2,-1.5,ready,cube,0,
+joint_direction,2,-1.5,ready,tall,0,
+joint_direction,2,-1.5,low,empty,0,
+joint_direction,2,-1.5,low,cube,0,
+joint_direction,2,-1.5,low,tall,0,
+joint_direction,2,-1.5,high,empty,0,
+joint_direction,2,-1.5,high,cube,0,
+joint_direction,2,-1.5,high,tall,0,
+F,2,1.5,fold,empty,103,129-231
+F,2,1.5,fold,cube,103,129-231
+F,2,1.5,fold,tall,148,129-231 260-304
+F,2,1.5,ready,empty,103,129-231
+F,2,1.5,ready,cube,103,129-231
+F,2,1.5,ready,tall,148,129-231 260-304
+F,2,1.5,low,empty,103,129-231
+F,2,1.5,low,cube,103,129-231
+F,2,1.5,low,tall,148,129-231 260-304
+F,2,1.5,high,empty,103,129-231
+F,2,1.5,high,cube,103,129-231
+F,2,1.5,high,tall,148,129-231 260-304
+R,2,1.5,fold,empty,107,0-53 307-359
+R,2,1.5,fold,cube,107,0-53 307-359
+R,2,1.5,fold,tall,107,0-53 307-359
+R,2,1.5,ready,empty,107,0-53 307-359
+R,2,1.5,ready,cube,107,0-53 307-359
+R,2,1.5,ready,tall,107,0-53 307-359
+R,2,1.5,low,empty,107,0-53 307-359
+R,2,1.5,low,cube,107,0-53 307-359
+R,2,1.5,low,tall,107,0-53 307-359
+R,2,1.5,high,empty,107,0-53 307-359
+R,2,1.5,high,cube,107,0-53 307-359
+R,2,1.5,high,tall,107,0-53 307-359
+joint_direction,2,1.5,fold,empty,0,
+joint_direction,2,1.5,fold,cube,0,
+joint_direction,2,1.5,fold,tall,0,
+joint_direction,2,1.5,ready,empty,0,
+joint_direction,2,1.5,ready,cube,0,
+joint_direction,2,1.5,ready,tall,0,
+joint_direction,2,1.5,low,empty,0,
+joint_direction,2,1.5,low,cube,0,
+joint_direction,2,1.5,low,tall,0,
+joint_direction,2,1.5,high,empty,0,
+joint_direction,2,1.5,high,cube,0,
+joint_direction,2,1.5,high,tall,0,
+F,-6.9,-1.5,fold,empty,103,129-231
+F,-6.9,-1.5,fold,cube,103,129-231
+F,-6.9,-1.5,fold,tall,148,129-231 260-304
+F,-6.9,-1.5,ready,empty,103,129-231
+F,-6.9,-1.5,ready,cube,103,129-231
+F,-6.9,-1.5,ready,tall,148,129-231 260-304
+F,-6.9,-1.5,low,empty,103,129-231
+F,-6.9,-1.5,low,cube,103,129-231
+F,-6.9,-1.5,low,tall,148,129-231 260-304
+F,-6.9,-1.5,high,empty,103,129-231
+F,-6.9,-1.5,high,cube,103,129-231
+F,-6.9,-1.5,high,tall,148,129-231 260-304
+R,-6.9,-1.5,fold,empty,107,0-53 307-359
+R,-6.9,-1.5,fold,cube,107,0-53 307-359
+R,-6.9,-1.5,fold,tall,107,0-53 307-359
+R,-6.9,-1.5,ready,empty,107,0-53 307-359
+R,-6.9,-1.5,ready,cube,107,0-53 307-359
+R,-6.9,-1.5,ready,tall,107,0-53 307-359
+R,-6.9,-1.5,low,empty,107,0-53 307-359
+R,-6.9,-1.5,low,cube,107,0-53 307-359
+R,-6.9,-1.5,low,tall,107,0-53 307-359
+R,-6.9,-1.5,high,empty,107,0-53 307-359
+R,-6.9,-1.5,high,cube,107,0-53 307-359
+R,-6.9,-1.5,high,tall,107,0-53 307-359
+joint_direction,-6.9,-1.5,fold,empty,0,
+joint_direction,-6.9,-1.5,fold,cube,0,
+joint_direction,-6.9,-1.5,fold,tall,0,
+joint_direction,-6.9,-1.5,ready,empty,0,
+joint_direction,-6.9,-1.5,ready,cube,0,
+joint_direction,-6.9,-1.5,ready,tall,0,
+joint_direction,-6.9,-1.5,low,empty,0,
+joint_direction,-6.9,-1.5,low,cube,0,
+joint_direction,-6.9,-1.5,low,tall,0,
+joint_direction,-6.9,-1.5,high,empty,0,
+joint_direction,-6.9,-1.5,high,cube,0,
+joint_direction,-6.9,-1.5,high,tall,0,
+F,11.7,1.5,fold,empty,103,129-231
+F,11.7,1.5,fold,cube,103,129-231
+F,11.7,1.5,fold,tall,148,129-231 260-304
+F,11.7,1.5,ready,empty,103,129-231
+F,11.7,1.5,ready,cube,103,129-231
+F,11.7,1.5,ready,tall,148,129-231 260-304
+F,11.7,1.5,low,empty,103,129-231
+F,11.7,1.5,low,cube,103,129-231
+F,11.7,1.5,low,tall,148,129-231 260-304
+F,11.7,1.5,high,empty,103,129-231
+F,11.7,1.5,high,cube,103,129-231
+F,11.7,1.5,high,tall,148,129-231 260-304
+R,11.7,1.5,fold,empty,107,0-53 307-359
+R,11.7,1.5,fold,cube,107,0-53 307-359
+R,11.7,1.5,fold,tall,107,0-53 307-359
+R,11.7,1.5,ready,empty,107,0-53 307-359
+R,11.7,1.5,ready,cube,107,0-53 307-359
+R,11.7,1.5,ready,tall,107,0-53 307-359
+R,11.7,1.5,low,empty,107,0-53 307-359
+R,11.7,1.5,low,cube,107,0-53 307-359
+R,11.7,1.5,low,tall,107,0-53 307-359
+R,11.7,1.5,high,empty,107,0-53 307-359
+R,11.7,1.5,high,cube,107,0-53 307-359
+R,11.7,1.5,high,tall,107,0-53 307-359
+joint_direction,11.7,1.5,fold,empty,0,
+joint_direction,11.7,1.5,fold,cube,0,
+joint_direction,11.7,1.5,fold,tall,0,
+joint_direction,11.7,1.5,ready,empty,0,
+joint_direction,11.7,1.5,ready,cube,0,
+joint_direction,11.7,1.5,ready,tall,0,
+joint_direction,11.7,1.5,low,empty,0,
+joint_direction,11.7,1.5,low,cube,0,
+joint_direction,11.7,1.5,low,tall,0,
+joint_direction,11.7,1.5,high,empty,0,
+joint_direction,11.7,1.5,high,cube,0,
+joint_direction,11.7,1.5,high,tall,0,

@@ -1,0 +1,6 @@
+line_id,piece,x,y,z,dx,dy,dz,unit,material_reference,status
+STR-03,1,5,5,0,667,24,24,mm,STR-03,Nested concept only
+STR-03,2,5,32,0,667,24,24,mm,STR-03,Nested concept only
+STR-03,3,5,59,0,667,44,24,mm,STR-03,Nested concept only
+STR-03,4,5,106,0,667,44,24,mm,STR-03,Nested concept only
+FR-012,1,675,5,0,224,274,20,mm,STR-03,Nested concept only

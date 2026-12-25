@@ -1,0 +1,592 @@
+line_id,system,item,make_buy,installed,unit,cad_records,ownership,mesh_records,route,reference,existing_extension,currency,action
+E-G-E,Arm,Leadshine HJ2-70F101D24-BK-EC,Buy,1,ea,1,Matched count,0,Catalog or pack,E-G-E,729.000,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-G-S,Arm,Leadshine HJ2-80F101D24-BK-EC,Buy,1,ea,1,Matched count,0,Catalog or pack,E-G-S,799.000,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-G-W,Arm,Leadshine HJ2-52H101D24-BK-EC,Buy,1,ea,1,Matched count,0,Catalog or pack,E-G-W,669.000,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HAND,Arm,"Gripper drive, wrist force and contact sensors, compliant tool, position and tether proof",Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+ME-13,Arm,M3x30 mm nominal hardware,Buy,12,ea,12,Matched count,0,Catalog or pack,ME-13,10.50,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-14,Arm,M3x25 mm nominal hardware,Buy,16,ea,16,Matched count,0,Catalog or pack,ME-14,9.33,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-16,Arm,M3x28 mm nominal hardware,Buy,8,ea,8,Matched count,0,Purchase review,ME-16,TBD,,"Resolve model, qualified source, pack size and quote."
+ME-17,Arm,M3x22 mm nominal hardware,Buy,8,ea,8,Matched count,0,Catalog or pack,ME-17,8.83,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-19,Arm,M2.5x14 mm nominal hardware,Buy,8,ea,8,Matched count,0,Catalog or pack,ME-19,8.77,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-20,Arm,M2.5x16 mm nominal hardware,Buy,12,ea,12,Matched count,0,Catalog or pack,ME-20,9.40,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-21,Arm,M3x35 mm nominal hardware,Buy,4,ea,4,Matched count,0,Catalog or pack,ME-21,15.85,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-22,Arm,M3x14 mm nominal hardware,Buy,8,ea,8,Matched count,0,Catalog or pack,ME-22,6.83,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-23,Arm,Root webs,Review,2,each,2,Matched count,0,Custom manufacture,ME-23,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-24,Arm,Root ring,Review,1,each,1,Matched count,0,Custom manufacture,ME-24,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-25,Arm,Root cup,Review,1,each,1,Matched count,0,Custom manufacture,ME-25,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-26,Arm,Upper link,Review,1,each,1,Matched count,0,Custom manufacture,ME-26,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-27,Arm,Forearm,Review,1,each,1,Matched count,0,Custom manufacture,ME-27,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-28,Arm,Wrist interface,Review,1,each,1,Matched count,0,Custom manufacture,ME-28,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-29,Arm,Gripper bridge,Review,1,each,1,Matched count,0,Custom manufacture,ME-29,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-30,Arm,Gripper palm,Review,1,each,1,Matched count,0,Custom manufacture,ME-30,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-31,Arm,Gripper fingers,Review,2,each,2,Matched count,0,Custom manufacture,ME-31,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-32,Arm,Shoulder cover,Review,2,each,2,Matched count,2,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+ME-33,Arm,Shoulder shield,Review,1,each,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+ME-34,Arm,Shoulder trim,Review,11,detail,11,Matched count,0,Detail review,ME-34,TBD,,"Group with its module. Confirm material, process and integration before costing."
+ME-35,Arm,Link fairings,Review,2,each,2,Matched count,2,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+ME-36,Arm,Fairing finish,Review,13,detail,13,Matched count,0,Detail review,ME-36,TBD,,"Group with its module. Confirm material, process and integration before costing."
+ME-37,Arm,Fairing saddles,Review,3,each,3,Matched count,0,Detail review,ME-37,TBD,,"Group with its module. Confirm material, process and integration before costing."
+ME-38,Arm,Fairing screws,Review,8,each,8,Matched count,0,Hardware definition,ME-38,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+STOW,Arm,Independent load retention and arrest,Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+AUD-01,Audio,Adafruit MEMS mic,Buy,4,ea,8,Grouped geometry,0,Catalog or pack,AUD-01,27.80,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-02,Audio,Adafruit 40 mm speaker,Buy,1,ea,5,Grouped geometry,0,Catalog or pack,AUD-02,4.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-03,Audio,Raspberry Pi Pico for fixed audio,Buy,1,ea,6,Grouped geometry,0,Catalog or pack,AUD-03,4.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-04,Audio,Physical mute,Buy,1,ea,14,Grouped geometry,0,Catalog or pack,AUD-04,5.36,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-05,Audio,Clock buffer,Buy,1,ea,1,Matched count,0,Catalog or pack,AUD-05,1.534,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-06,Audio,Adafruit MAX98357A,Buy,1,ea,3,Grouped geometry,0,Catalog or pack,AUD-06,5.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+AUD-07,Audio,Switched indicator,Buy,1,ea,1,Matched count,0,Catalog or pack,AUD-07,0.336,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S-AD_Amp_clamp_-1,Audio,Amp clamp,Review,2,ea,2,Matched count,0,Detail review,S-AD_Amp_clamp_-1,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Amp_insulating_pad,Audio,Amp insulating pad,Review,1,ea,1,Matched count,0,Detail review,S-AD_Amp_insulating_pad,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Front_saddle,Audio,Front saddle,Review,1,ea,1,Matched count,0,Detail review,S-AD_Front_saddle,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Guard_bond,Audio,Guard bond,Review,1,ea,1,Matched count,0,Detail review,S-AD_Guard_bond,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Lamp_sleeve,Audio,Lamp sleeve,Review,1,ea,1,Matched count,0,Detail review,S-AD_Lamp_sleeve,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Mute_4PDT_solder_carrier,Audio,Mute 4PDT solder carrier,Review,1,ea,1,Matched count,0,Detail review,S-AD_Mute_4PDT_solder_carrier,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Mute_bond_pad,Audio,Mute bond pad,Review,1,ea,1,Matched count,0,Detail review,S-AD_Mute_bond_pad,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Pico_M1.6x8_0,Audio,Pico M1.6x8,Review,4,ea,4,Matched count,0,Hardware definition,S-AD_Pico_M1.6x8_0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-AD_Pico_insulator_0,Audio,Pico insulator,Review,4,ea,4,Matched count,0,Detail review,S-AD_Pico_insulator_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Seal_0,Audio,Seal,Review,4,ea,4,Matched count,0,Detail review,S-AD_Seal_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_M2.5x8_0,Audio,Speaker M2.5x8,Review,3,ea,3,Matched count,0,Hardware definition,S-AD_Speaker_M2.5x8_0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-AD_Speaker_back_cup,Audio,Speaker back cup,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_back_cup,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_guard,Audio,Speaker guard,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_guard,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_rear_seal,Audio,Speaker rear seal,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_rear_seal,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_retainer,Audio,Speaker retainer,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_retainer,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_seal,Audio,Speaker seal,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_seal,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_Speaker_wire_gland,Audio,Speaker wire gland,Review,1,ea,1,Matched count,0,Detail review,S-AD_Speaker_wire_gland,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-AD_bolt-46,Audio,bolt,Review,2,ea,2,Matched count,0,Hardware definition,S-AD_bolt-46,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-J24_audio,Audio,audio,Review,1,ea,1,Matched count,0,Detail review,S-J24_audio,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-J24_sound-1_M5x10,Audio,sound M5x10,Review,2,ea,2,Matched count,0,Hardware definition,S-J24_sound-1_M5x10,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-J24_sound-1_nut,Audio,sound nut,Review,2,ea,2,Matched count,0,Hardware definition,S-J24_sound-1_nut,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+COMP-01,Compute,Raspberry Pi 5 8GB,Buy,1,ea,2,Grouped geometry,0,Catalog or pack,COMP-01,175.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+COMP-03,Compute,Raspberry Pi Active Cooler,Buy,1,ea,1,Matched count,0,Catalog or pack,COMP-03,5.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+COMP-05,Compute,Raspberry Pi standard M.2 HAT+,Buy,1,kit,11,Grouped geometry,0,Catalog or pack,COMP-05,12.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+COMP-06,Compute,Raspberry Pi 1TB NVMe,Buy,1,ea,1,Matched count,0,Catalog or pack,COMP-06,145.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S-C24F_14122_R546,Compute,14122,Buy,4,ea,4,Matched count,0,Catalog or pack,14122,1.48,USD,Consolidate 30 + 4 + 4 pieces. Exclude FR-015 and FR-068.
+S-C24F_M5x12_R546,Compute,M5x12,Buy,4,ea,4,Matched count,0,Catalog or pack,S-C24F_M5x12_R546,2.36,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S-C24F_ear_R546,Compute,ear,Review,4,ea,4,Matched count,0,Detail review,S-C24F_ear_R546,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24F_index_R546,Compute,index,Review,2,ea,2,Matched count,0,Detail review,S-C24F_index_R546,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24F_washer_R546,Compute,washer,Review,4,ea,4,Matched count,0,Hardware definition,S-C24F_washer_R546,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24S_14122_R657,Compute,14122,Buy,4,ea,4,Matched count,0,Catalog or pack,14122,1.48,USD,Consolidate 30 + 4 + 4 pieces. Exclude FR-015 and FR-068.
+S-C24S_M5x25_R657,Compute,M5x25,Review,2,ea,2,Matched count,0,Hardware definition,S-C24S_M5x25_R657,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24S_M5x35_L657,Compute,M5x35,Review,2,ea,2,Matched count,0,Hardware definition,S-C24S_M5x35_L657,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24S_back_M4x16_stem0,Compute,back M4x16,Review,4,ea,4,Matched count,0,Hardware definition,S-C24S_back_M4x16_stem0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24S_bridge,Compute,bridge,Review,1,ea,1,Matched count,0,Detail review,S-C24S_bridge,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24S_sleeve_R657,Compute,sleeve,Review,4,ea,4,Matched count,0,Detail review,S-C24S_sleeve_R657,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24S_washer_R657,Compute,washer,Review,4,ea,4,Matched count,0,Hardware definition,S-C24S_washer_R657,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24_M4x10_R546,Compute,M4x10,Review,4,ea,4,Matched count,0,Hardware definition,S-C24_M4x10_R546,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24_base8_0,Compute,base8,Review,4,ea,4,Matched count,0,Detail review,S-C24_base8_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24_base_M25x6_0,Compute,base M25x6,Review,4,ea,4,Matched count,0,Hardware definition,S-C24_base_M25x6_0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-C24_tray,Compute,tray,Review,1,ea,1,Matched count,0,Detail review,S-C24_tray,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-C24_washer_R546,Compute,washer,Review,4,ea,4,Matched count,0,Hardware definition,S-C24_washer_R546,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+E-CAM-R,Head,1 kΩ resistors for independent amber lamp branches,Buy,3,ea,0,No owned CAD,0,Purchase review,E-CAM-R,TBD,,"Resolve model, qualified source, pack size and quote."
+E-H-PROT,Head,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+E-H-SD,Head,Pi 4B local boot medium,Buy,1,ea,0,No owned CAD,0,Purchase review,E-H-SD,TBD,,"Resolve model, qualified source, pack size and quote."
+E-H-TAIL,Head,"High-flex JU3, head USB-C source, servo adapters, shrouds, latches and thermals",Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+E-HL12,Head,TI ISO7720FDR second pair,Buy,1,ea,0,No owned CAD,0,Catalog or pack,E-HL12,2.110,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HL23,Head,TPS2553DBVR-1,Buy,2,ea,0,No owned CAD,0,Catalog or pack,E-HL23,2.726,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HL24,Head,TPS22917DBVR,Buy,2,ea,0,No owned CAD,0,Catalog or pack,E-HL24,1.074,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HL25,Head,TXU0101DBVR,Buy,2,ea,0,No owned CAD,0,Catalog or pack,E-HL25,1.384,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HL5,Head,TI ISO7731FDBQR,Buy,1,ea,0,No owned CAD,0,Catalog or pack,E-HL5,2.500,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-HL6,Head,TI SN74AHCT1G126DBVR,Buy,2,ea,0,No owned CAD,0,Catalog or pack,E-HL6,0.260,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-J2-C,Head,WAGO 221-412 individual retained service splices candidate only,Buy,8,ea,0,No owned CAD,0,Purchase review,E-J2-C,TBD,,"Resolve model, qualified source, pack size and quote."
+E-PCBA,Head,"Existing D1 iris and Privacy13 fabrication, assembly and inspection",Buy,2,board,0,No owned CAD,0,PCB scope,E-PCBA,TBD,,Bare boards separate from placements. E-PCBA assembly only covers B018 and B019.
+E-Y-PICO,Head,"RP2040 Pico non-radio, Stationary yaw",Buy,1,ea,0,No owned CAD,0,Catalog or pack,E-Y-PICO,4.000,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-Y0,Head,StarTech UUSBHAUB1 305 mm,Buy,1,ea,0,No owned CAD,0,Catalog or pack,E-Y0,10.240,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+E-Y1,Head,TI ISO7742F and separate yaw TTL driver,Buy,1,ea,0,No owned CAD,0,Purchase review,E-Y1,TBD,,"Resolve model, qualified source, pack size and quote."
+E-Y2,Head,"Independent absolute output angle, index and overspeed veto",Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+S30-B001,Head,"Head Raspberry Pi 4B, 2 GB. PiShop 2GB-9003 comparison",Buy,1,ea,17,Grouped geometry,0,Catalog or pack,S30-B001,67.50,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B003,Head,Adafruit 3082 heatsink 15 × 15 × 15,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B003,1.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B004,Head,Noctua NF-A4x10 5V 3-pin,Buy,1,ea,2,Grouped geometry,0,Catalog or pack,S30-B004,15.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B007,Head,Raspberry Pi Pico RP2040,Buy,1,ea,6,Grouped geometry,0,Catalog or pack,S30-B007,4.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B008,Head,"Adafruit 1374, AT42QT1010",Buy,1,ea,3,Grouped geometry,0,Catalog or pack,S30-B008,5.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B009,Head,Adafruit 1586 24 RGB NeoPixel Ring,Buy,1,ea,25,Grouped geometry,0,Catalog or pack,S30-B009,16.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B011,Head,TI ISO7720FDR,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B011,2.11,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B013,Head,"Arducam UB0234 OV2710 M12, require no microphone",Buy,1,ea,7,Grouped geometry,0,Catalog or pack,S30-B013,34.99,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B014,Head,Adafruit 4202 3 mm lamp pack,Buy,3,yellow lamp,3,Matched count,0,Catalog or pack,S30-B014,2.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B015,Head,Adafruit 482 latching green button,Buy,1,ea,10,Grouped geometry,0,Catalog or pack,S30-B015,4.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B016,Head,FEETECH FS0403-FB,Buy,2,ea,2,Matched count,0,Catalog or pack,S30-B016,29.62,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B017,Head,M0304BU,Buy,4,ea,4,Matched count,0,Catalog or pack,S30-B017,5.52,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B018,Head,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",Fabricate,1,ea,1,Matched count,0,PCB scope,S30-B018,TBD,,Bare boards separate from placements. E-PCBA assembly only covers B018 and B019.
+S30-B019,Head,"Privacy13 FR4, 36 × 33 × 1.6 mm",Fabricate,1,ea,1,Matched count,0,PCB scope,S30-B019,TBD,,Bare boards separate from placements. E-PCBA assembly only covers B018 and B019.
+S30-B020,Head,Worldsemi WS2812B-2020-V6,Buy,56,ea,56,Matched count,0,Catalog or pack,S30-B020,4.4580,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B021,Head,Samsung CL05B104KO5NNNC,Buy,56,ea,56,Matched count,0,Catalog or pack,S30-B021,0.2400,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B022,Head,UNI-ROYAL 0402WGF3300TCE,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B022,0.1000,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B023,Head,UNI-ROYAL 0402WGF4702TCE,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B023,0.1700,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B024,Head,Texas Instruments SN74HCS74PWR,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B024,0.3351,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B025,Head,Texas Instruments TLV803EA43DBZR,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B025,0.5633,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B026,Head,Texas Instruments TPS22918DBVR,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B026,1.7215,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B027,Head,Samsung CL10B104KO8NNNC,Buy,3,ea,3,Matched count,0,Catalog or pack,S30-B027,0.1280,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B028,Head,Samsung CL10B105KA8NNNC,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B028,0.0830,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B029,Head,TDK C1608C0G1H102J080AA,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B029,0.15,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B030,Head,Yageo RC0603FR-0710KL,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B030,0.1700,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B031,Head,Yageo RC0603FR-0747KL,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B031,0.2200,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B032,Head,Yageo RC0603FR-07100KL,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B032,0.1800,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B033,Head,Yageo RC0603FR-07100RL,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B033,0.2100,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B034,Head,Yageo RC0603FR-072K2L,Buy,3,ea,3,Matched count,0,Catalog or pack,S30-B034,0.1600,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B036,Head,FEETECH ST-3215-C018,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B036,31.71,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B037,Head,FEETECH ST-3215-C018,Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B037,31.71,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B038,Head,SKF 6800-2RS comparator 10 × 19 × 5,Buy,2,ea,2,Matched count,0,Purchase review,S30-B038,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B039,Head,SKF 626-2RS comparator 6 × 19 × 6,Buy,2,ea,2,Matched count,0,Purchase review,S30-B039,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B040,Head,NextPoint 6808-2RS,Buy,2,ea,2,Matched count,0,Catalog or pack,S30-B040,17.50,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B041,Head,"Mädler 17023000 HTD 3M 30T, 9 mm",Buy and machine,1,ea,1,Matched count,0,Catalog or pack,S30-B041,17.15,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B042,Head,"Mädler 17114500 420-3M-9, 140T",Buy,1,ea,1,Matched count,0,Catalog or pack,S30-B042,10.24,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S30-B043,Head,"Senring EM022-24GV, bare capsule required",Buy,1,ea,2,Grouped geometry,0,Purchase review,S30-B043,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B045,Head,Clear PC pupil guard,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B045,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B046,Head,Guard retaining flange,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B046,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B047,Head,Internal shade,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B047,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B048,Head,Opal iris diffuser,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B048,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B049,Head,Optical septum,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B049,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B050,Head,Iris light wall,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B050,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B051,Head,Pupil accent,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B051,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B052,Head,Camera backing,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK05,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B053,Head,Conformal gasket,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B053,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B054,Head,Shutter friction washer,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B054,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B055,Head,Front bezel,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK05,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B056,Head,Inner liner,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B056,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B057,Head,O12 front lip,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B058,Head,Pivot shim,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B058,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B059,Head,Opaque mechanical privacy disc,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B059,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B060,Head,Hood tape,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B060,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B061,Head,S04 visor,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B063,Head,Passive amber accent bars,Fabricate,3,ea,3,Matched count,0,Head manufacture,S30-B063,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B065,Head,Opposite switch cheek rim,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B065,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B066,Head,Pushbutton shoulder seal,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B066,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B067,Head,Cheek back,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK05,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B068,Head,Cheek accent bars,Fabricate,3,ea,3,Matched count,0,Head manufacture,S30-B068,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B069,Head,Cheek front,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B070,Head,Cheek gasket,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B070,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B071,Head,Privacy board standoffs,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B071,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B072,Head,"Servo horn, one per axis",Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B072,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B073,Head,Ø3 journals,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B073,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B074,Head,Horn keepers,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B074,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B075,Head,Axis levers,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B075,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B076,Head,Ø3 limit pins,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B076,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B077,Head,Captive link pins Ø1.6,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B077,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B078,Head,Pushrods,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B078,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B079,Head,Thrust washers,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B079,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B080,Head,Elevation shoe bond layers,Fabricate,3,ea,3,Matched count,0,Head manufacture,S30-B080,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B081,Head,Elevation support shoes,Fabricate,3,ea,3,Matched count,0,Head manufacture,S30-B081,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B082,Head,Bond pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B082,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B083,Head,Optics carrier,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B083,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B084,Head,Elevation frame,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B084,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B085,Head,Ø5.2 × 27 iris posts,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B085,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B086,Head,Sight ring,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B086,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B087,Head,"Pi stand-offs, 8 mm",Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B087,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B088,Head,Fan bridge,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B088,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B089,Head,Fan bridge posts,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B089,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B090,Head,Compute stack legs,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B090,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B091,Head,Converter spacers M2 × 6,Fabricate,8,ea,8,Matched count,0,Head manufacture,S30-B091,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B092,Head,Electronics shelf,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B092,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B094,Head,Halo carrier,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B094,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B095,Head,Halo diffuser diaphragm,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B095,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B096,Head,Halo rim bead,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B096,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B097,Head,Isolator PCB,Fabricate,1,ea,1,Matched count,0,PCB scope,S30-B097,TBD,,Bare boards separate from placements. E-PCBA assembly only covers B018 and B019.
+S30-B098,Head,Isolator pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B098,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B099,Head,Touch braid,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B099,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B100,Head,Touch lead stub,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B100,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B101,Head,Pico insulating spacers,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B101,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B102,Head,Ring adhesive tape,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B102,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B103,Head,Stem clamp,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B103,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B104,Head,Touch insulating pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B104,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B105,Head,Lower stay halves,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B105,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B106,Head,Upper stay halves,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B106,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B107,Head,L5 base deck 174 × 328 × 8 envelope,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B107,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B108,Head,Crown plate 300 × 296.45 × 4 envelope,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B108,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B109,Head,Conical seat pieces,Fabricate,16,ea,16,Matched count,0,Head manufacture,S30-B109,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B111,Head,Hinge bearing keeper plates,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B111,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B112,Head,M4 park lock with Ø5.50 shoulder,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B112,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B113,Head,"Hinge shim set, 3 mm gauges",Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B113,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B114,Head,"Ø4 stop, Ø6.8 trapped head",Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B114,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B115,Head,Park lock keeper,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B115,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B116,Head,Stop keeper,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B116,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B117,Head,Pitch broached dog,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B117,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B118,Head,Removable pitch carrier,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B118,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B119,Head,Pitch slide fixed half,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B119,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B120,Head,Slide upper pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B120,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B121,Head,Slide side pads,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B121,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B122,Head,Slide strap,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B122,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B123,Head,Slide lower pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B123,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B124,Head,Fork sides,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B124,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B125,Head,Pitch lugs,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B125,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B126,Head,Rotor plate,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B126,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B127,Head,Pitch stub shafts,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B127,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B128,Head,6808 retention clips,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B128,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B129,Head,Lower M40-class spindle nut,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B129,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B130,Head,Wheel pilot,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B130,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B131,Head,Pinion bearing beam,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B131,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B132,Head,Formed Ø2.20 crosspin,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B132,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B133,Head,Pinion spacer,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B133,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B134,Head,Bearing keepers,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B134,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B135,Head,Pinion shaft link,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B135,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B136,Head,Drive liners,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B136,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B137,Head,Drive sole pads,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B137,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B138,Head,Drive upper pad,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B138,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B139,Head,Yaw broached dog,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B139,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B140,Head,Yaw servo cheeks,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B140,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B141,Head,Servo sole plate,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B141,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B142,Head,120T HTD 3M wheel blank,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B142,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B143,Head,Bearing cup,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B143,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B144,Head,Hollow yaw spindle Ø40/32,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B144,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B145,Head,Split coupling halves,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B145,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B146,Head,Pilot cushions,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B146,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B147,Head,M26 × 0.75 keeper,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B147,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B148,Head,AF7 follower posts,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B148,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B149,Head,Rotor pads,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B149,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B150,Head,Stator socket halves,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B150,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B151,Head,Stator liners,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B151,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B152,Head,Cable overwrap liners,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B152,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B153,Head,Lower capture sectors,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B153,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B154,Head,Saddle halves,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B154,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B155,Head,Upper capture sectors,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-B155,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B156,Head,Intake rim,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B156,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B157,Head,"Retained skin sectors 3,5,7",Fabricate,3,ea,3,Matched count,3,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B158,Head,Register pins Ø4 × 5,Fabricate,8,ea,8,Matched count,0,Head manufacture,S30-B158,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B159,Head,Crown grommet,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B159,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B165,Head,Roof duct,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B166,Head,Roof duct tape,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B166,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B167,Head,Fan seal,Fabricate,1,ea,1,Matched count,0,Head manufacture,S30-B167,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B168,Head,Intake grille,Fabricate,1,ea,1,Matched count,1,Print pool,ME-SK08,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-B169,Head,Guard quadrants,Fabricate,4,ea,4,Matched count,0,Head manufacture,S30-B169,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B170,Head,Captive Ø1.6 double-headed pins,Fabricate,16,ea,16,Matched count,0,Head manufacture,S30-B170,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-B171,Head,M5 × 18 flush anchor,Buy,4,ea,4,Matched count,0,Purchase review,S30-B171,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B172,Head,M4 × 10 flush crown,Buy,4,ea,4,Matched count,0,Purchase review,S30-B172,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B173,Head,M3 × 10 flange socket,Buy,6,ea,6,Matched count,0,Joint quote,S30-B173 S30-B178,TBD,,Compare one M3 x 10 DIN 912 lot for eight. Verify geometry and retention.
+S30-B174,Head,M3 × 12 flush lug,Buy,4,ea,4,Matched count,0,Purchase review,S30-B174,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B175,Head,M4 × 12 splice cap,Buy,8,ea,8,Matched count,0,Purchase review,S30-B175,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B176,Head,M3 × 10 flush fork,Buy,4,ea,4,Matched count,0,Purchase review,S30-B176,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B177,Head,M2 × 6 keeper,Buy,4,ea,4,Matched count,0,Purchase review,S30-B177,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B178,Head,M3 × 10 cross-shaft retention,Buy,2,ea,2,Matched count,0,Joint quote,S30-B173 S30-B178,TBD,,Compare one M3 x 10 DIN 912 lot for eight. Verify geometry and retention.
+S30-B179,Head,M2.5 × 12 park keeper,Buy,2,ea,2,Matched count,0,Purchase review,S30-B179,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B180,Head,M2.5 × 10 stop keeper,Buy,2,ea,2,Matched count,0,Purchase review,S30-B180,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B181,Head,M3 × 6 90° flat horn,Buy,1,ea,1,Matched count,0,Purchase review,S30-B181,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B182,Head,M3 × 6 slide mount,Buy,4,ea,4,Matched count,0,Purchase review,S30-B182,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B183,Head,M3 × 8 slide lock,Buy,2,ea,2,Matched count,0,Purchase review,S30-B183,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B184,Head,M2.5 × 5 strap,Buy,2,ea,2,Matched count,0,Purchase review,S30-B184,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B185,Head,M3 × 25 stack,Buy,6,ea,6,Matched count,0,Conditional pack reuse,ME-14,TBD,,"Dimension match only. Verify head, class, material, grip and thread before reuse."
+S30-B186,Head,M2.5 × 6 pinion keeper,Buy,4,ea,4,Matched count,0,Purchase review,S30-B186,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B187,Head,M4 × 14 rail,Buy,4,ea,4,Matched count,0,Purchase review,S30-B187,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B188,Head,M3 × 50 motor,Buy,4,ea,4,Matched count,0,Purchase review,S30-B188,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B189,Head,M3 × 6 90° flat horn,Buy,1,ea,1,Matched count,0,Purchase review,S30-B189,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B190,Head,M3 × 16 socket,Buy,4,ea,4,Matched count,0,Purchase review,S30-B190,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B191,Head,M2 × 12 jaw socket,Buy,2,ea,2,Matched count,0,Purchase review,S30-B191,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B192,Head,M3 × 14 post,Buy,2,ea,2,Matched count,0,Conditional pack reuse,ME-22,TBD,,"Dimension match only. Verify head, class, material, grip and thread before reuse."
+S30-B193,Head,M2.5 × 14 transverse saddle tie,Buy,2,ea,2,Matched count,0,Conditional pack reuse,ME-19,TBD,,"Dimension match only. Verify head, class, material, grip and thread before reuse."
+S30-B196,Head,M2 × 5 camera PCB,Buy,4,ea,4,Matched count,0,Purchase review,S30-B196,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B197,Head,M2 camera PCB insert,Buy,4,ea,4,Matched count,0,Purchase review,S30-B197,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B198,Head,M2.5 × 12 clamp,Buy,5,ea,5,Matched count,0,Purchase review,S30-B198,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B199,Head,M2.5 clamp insert,Buy,5,ea,5,Matched count,0,Purchase review,S30-B199,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B200,Head,Ø2 × 4 shutter limit pin,Buy,2,ea,2,Matched count,0,Purchase review,S30-B200,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B201,Head,M2 × 6 shutter pivot,Buy,1,ea,1,Matched count,0,Purchase review,S30-B201,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B202,Head,M2 pivot insert,Buy,1,ea,1,Matched count,0,Purchase review,S30-B202,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B203,Head,M3 × 12 underside P6 saddle,Buy,4,ea,4,Matched count,0,Purchase review,S30-B203,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B204,Head,M3 × 10 underside P6 saddle,Buy,2,ea,2,Matched count,0,Purchase review,S30-B204,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B206,Head,M3 lip insert Ø4.6 × 5.7 gauge,Buy,4,ea,4,Matched count,0,Purchase review,S30-B206,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B207,Head,M2 × 6 Privacy PCB,Buy,4,ea,4,Matched count,0,Purchase review,S30-B207,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B208,Head,M2.5 clamp insert,Buy,4,ea,4,Matched count,0,Purchase review,S30-B208,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B209,Head,M2 standoff insert,Buy,4,ea,4,Matched count,0,Purchase review,S30-B209,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B210,Head,M2.5 × 12 flush retainer,Buy,4,ea,4,Matched count,0,Purchase review,S30-B210,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B211,Head,M2.5 × 5 Pi,Buy,4,ea,4,Matched count,0,Purchase review,S30-B211,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B212,Head,M3 × 16 fan socket,Buy,4,ea,4,Matched count,0,Purchase review,S30-B212,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B213,Head,M3 fan nut,Buy,4,ea,4,Matched count,0,Purchase review,S30-B213,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B214,Head,M3 × 10 floor,Buy,4,ea,4,Matched count,0,Purchase review,S30-B214,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B215,Head,M2 × 12 converter mount,Buy,8,ea,8,Matched count,0,Purchase review,S30-B215,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B216,Head,M2 converter nut,Buy,8,ea,8,Matched count,0,Purchase review,S30-B216,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B217,Head,M3 × 8 shelf,Buy,4,ea,4,Matched count,0,Purchase review,S30-B217,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B218,Head,M3 × 6 riser,Buy,4,ea,4,Matched count,0,Purchase review,S30-B218,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B219,Head,M1.6 kit mount nut,Buy,4,ea,4,Matched count,0,Kit scope open,TBD,TBD,,Confirm supplied kit contents before separate purchase.
+S30-B220,Head,M1.6 × 25 kit mount,Buy,4,ea,4,Matched count,0,Kit scope open,TBD,TBD,,Confirm supplied kit contents before separate purchase.
+S30-B221,Head,M1.6 × 8 Pico,Buy,4,ea,4,Matched count,0,Purchase review,S30-B221,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B222,Head,M2 × 10 stem,Buy,2,ea,2,Matched count,0,Purchase review,S30-B222,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B223,Head,M2 stem nut,Buy,2,ea,2,Matched count,0,Purchase review,S30-B223,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B224,Head,M3 skin nut,Buy,16,ea,16,Matched count,0,Purchase review,S30-B224,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B225,Head,M3 × 12 Q12,Buy,16,ea,16,Matched count,0,Purchase review,S30-B225,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B227,Head,M3 × 45 Accu SSC-M3-45-A4,Buy,8,ea,8,Matched count,0,Purchase review,S30-B227,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B228,Head,M1.4 × 3 flanges,Buy,8,ea,8,Matched count,0,Purchase review,S30-B228,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B229,Head,M2 × 35 DIN 912 A2-70,Buy,4,ea,4,Matched count,0,Purchase review,S30-B229,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-B230,Head,M2.5 × 6 fan bridge socket,Buy,4,ea,4,Matched count,0,Purchase review,S30-B230,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-N01,Head,Neck plate with pilots,Fabricate,2,ea,2,Matched count,0,Head manufacture,S30-N01,TBD,,Review material and operations as a family. Drawing or buy alternative needed.
+S30-N02,Head,Retained plate anchor M5 x 16,Buy,6,ea,6,Matched count,0,Purchase review,S30-N02,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-N04,Head,M5 x 16 backup,Buy,4,ea,4,Matched count,0,Purchase review,S30-N04,TBD,,"Resolve model, qualified source, pack size and quote."
+S30-X01,Head,H9_Antenna_riser,Review,1,occurrence,1,Matched count,0,Detail review,S30-X01,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S30-X02,Head,H9_IR_cheek_backnut,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X02,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X03,Head,H9_IR_cheek_reflector,Review,1,occurrence,1,Matched count,0,Detail review,S30-X03,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S30-X04,Head,H9_IR_cheek_rim,Review,1,occurrence,1,Matched count,0,Detail review,S30-X04,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S30-X05,Head,H9_LCD_cup,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X06,Head,H9_LCD_ring_M3x10_0,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X06,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X07,Head,H9_LCD_ring_M3x10_1,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X07,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X08,Head,H9_LCD_ring_M3x10_2,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X08,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X09,Head,H9_LCD_ring_M3x10_3,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X09,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X10,Head,H9_O12_shoe_insert_0,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X10,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X11,Head,H9_O12_shoe_insert_1,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X11,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X12,Head,H9_O12_shoe_insert_2,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X12,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X13,Head,H9_O12_shoe_insert_3,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X13,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X14,Head,H9_opticV_lid,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X15,Head,H9_panel_0_return,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X16,Head,H9_panel_0_slotted,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X17,Head,H9_panel_1,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X18,Head,H9_panel_2,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X19,Head,H9_panel_4,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X20,Head,H9_panel_6,Review,1,occurrence,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S30-X21,Head,H9_return_nut_0,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X21,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S30-X22,Head,H9_return_nut_1,Review,1,occurrence,1,Matched count,0,Hardware definition,S30-X22,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+DRV-05,Mobility,Wheel odometry and time reference,Buy,2,channels,0,No owned CAD,0,Purchase review,DRV-05,TBD,,"Resolve model, qualified source, pack size and quote."
+E-MOTOR,Mobility,Nanotec WD14030-4226-50-E3,Buy,2,ea,14,Grouped geometry,0,Purchase review,E-MOTOR,TBD,,"Resolve model, qualified source, pack size and quote."
+E-X1,Mobility,Nanotec ZK-M12-4-2M-1-LFF,Buy,2,ea,0,No owned CAD,0,Purchase review,E-X1,TBD,,"Resolve model, qualified source, pack size and quote."
+E-X2,Mobility,Nanotec ZK-M12-12-2M-1-AFF,Buy,2,ea,0,No owned CAD,0,Purchase review,E-X2,TBD,,"Resolve model, qualified source, pack size and quote."
+ME-01,Mobility,Corner supports,Review,4,station,8,Grouped geometry,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+ME-03,Mobility,Caster cartridge,Review,4,each,4,Matched count,0,Custom manufacture,ME-03,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-05,Mobility,Wheel face,Review,8,each,8,Matched count,0,Detail review,ME-05,TBD,,"Group with its module. Confirm material, process and integration before costing."
+ME-06,Mobility,Split carrier,Review,4,each,4,Matched count,0,Custom manufacture,ME-06,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-07,Mobility,M6x30 mm nominal hardware,Buy,8,ea,8,Matched count,0,Catalog or pack,ME-07,10.62,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+ME-08,Mobility,Rail,Review,2,each,2,Matched count,0,Custom manufacture,ME-08,TBD,,"Compare machining by assembly. Confirm material, tolerances and qualification."
+ME-09,Mobility,Rail through-bolt,Review,4,each,4,Matched count,0,Hardware definition,ME-09,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+ME-10,Mobility,Rail nut,Review,4,each,4,Matched count,0,Hardware definition,ME-10,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+ME-11,Mobility,Rail washers,Review,8,each,8,Matched count,0,Hardware definition,ME-11,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+LOOM-01,Power,Power and control harnesses,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-01,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+LOOM-02,Power,Survey and camera interconnects,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-02,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+LOOM-03,Power,Fixed side rotary breakout,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-03,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+LOOM-04,Power,Support plates thermal interfaces and routing guards,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-04,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+LOOM-05,Power,Arm and base feedback and independent arrest harness,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-05,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+LOOM-06,Power,Keyed audio links and lamp wiring,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,LOOM-06,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+PWR-01,Power,Aegis NMC battery,Buy,1,ea,1,Matched count,0,Catalog or pack,PWR-01,419.99,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+PWR-04,Power,Drive supply,Buy,1,ea,0,No owned CAD,0,Catalog or pack,PWR-04,149.01,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+PWR-05,Power,Pack body mate fuse tails caps and guards,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,PWR-05,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+PWR-06,Power,Supervision supply,Buy,1,ea,0,No owned CAD,0,Purchase review,PWR-06,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-07,Power,Upper converters battery to logic and sensor rails,Buy,TBD,ea,0,No owned CAD,0,Purchase review,PWR-07,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-08,Power,Arm converter 48 V if retained,Buy,1,assembly,0,No owned CAD,0,Purchase review,PWR-08,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-09,Power,Stop safety relay,Buy,1,ea,0,No owned CAD,0,Catalog or pack,PWR-09,272.99,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+PWR-10,Power,Secondary permissive and feedback logic,Buy,1,set,0,No owned CAD,0,Purchase review,PWR-10,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-11,Power,Master contactor,Buy,2,ea,2,Matched count,0,Catalog or pack,PWR-11,256.86,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+PWR-12,Power,Forcibly guided pilot,Buy,4,ea,4,Matched count,0,Catalog or pack,PWR-12,226.20,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+PWR-13,Power,Relay socket,Buy,4,ea,0,No owned CAD,0,Purchase review,PWR-13,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-14,Power,Latching E-stop with two monitored NC contacts and separate reset,Buy,1,set,0,No owned CAD,0,Purchase review,PWR-14,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-15,Power,Service disconnect and guarded charge interlock,Buy,1,set,0,No owned CAD,0,Purchase review,PWR-15,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-16,Power,Active fault limiting and redundant monitored precharge assembly,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,PWR-16,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+PWR-17,Power,Bus fuses branch fuseholders and guards,Buy,TBD,set,0,No owned CAD,0,Purchase review,PWR-17,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-18,Power,Regen absorber and local isolation,Buy,TBD,set,0,No owned CAD,0,Purchase review,PWR-18,TBD,,"Resolve model, qualified source, pack size and quote."
+PWR-19,Power,Branch gates and failsafe overvoltage protection,Buy,1,set,0,No owned CAD,0,Purchase review,PWR-19,TBD,,"Resolve model, qualified source, pack size and quote."
+S-B24_M3x40_0_265,Power,M3x40 mm nominal hardware,Buy,4,ea,4,Matched count,0,Catalog or pack,S-B24_M3x40_0_265,17.87,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+S-B24_M3x8_AL,Power,M3x8,Review,4,ea,4,Matched count,0,Hardware definition,S-B24_M3x8_AL,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-B24_M5x10_L0,Power,M5x10,Review,4,ea,4,Matched count,0,Hardware definition,S-B24_M5x10_L0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-B24_PP45,Power,PP45,Review,1,ea,1,Matched count,0,Connector scope,PWR-01 PWR-05,TBD,,"Confirm factory harness, mating contacts and guards. Never charge each shape."
+S-B24_PP45_black,Power,PP45 black,Review,1,ea,1,Matched count,0,Connector scope,PWR-01 PWR-05,TBD,,"Confirm factory harness, mating contacts and guards. Never charge each shape."
+S-B24_PP45_cap,Power,PP45 cap,Review,1,ea,1,Matched count,0,Connector scope,PWR-01 PWR-05,TBD,,"Confirm factory harness, mating contacts and guards. Never charge each shape."
+S-B24_PP45_red,Power,PP45 red,Review,1,ea,1,Matched count,0,Connector scope,PWR-01 PWR-05,TBD,,"Confirm factory harness, mating contacts and guards. Never charge each shape."
+S-B24_SB50_cap,Power,SB50 cap,Review,1,ea,1,Matched count,0,Connector scope,PWR-01 PWR-05,TBD,,"Confirm factory harness, mating contacts and guards. Never charge each shape."
+S-B24_collar_A,Power,collar,Review,2,ea,2,Matched count,0,Detail review,S-B24_collar_A,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_crown_A,Power,crown,Review,2,ea,2,Matched count,0,Detail review,S-B24_crown_A,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_garage,Power,garage,Review,1,ea,1,Matched count,0,Detail review,S-B24_garage,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_gate,Power,gate,Review,1,ea,1,Matched count,0,Detail review,S-B24_gate,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_guard,Power,guard,Review,1,ea,1,Matched count,0,Detail review,S-B24_guard,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_liner,Power,liner,Review,1,ea,1,Matched count,0,Detail review,S-B24_liner,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_lock_L,Power,lock,Review,2,ea,2,Matched count,0,Detail review,S-B24_lock_L,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_nose_pad,Power,nose pad,Review,1,ea,1,Matched count,0,Detail review,S-B24_nose_pad,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_nut_L0,Power,nut,Review,4,ea,4,Matched count,0,Hardware definition,S-B24_nut_L0,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-B24_pan,Power,pan,Review,1,ea,1,Matched count,0,Detail review,S-B24_pan,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_side_AL,Power,side,Review,4,ea,4,Matched count,0,Detail review,S-B24_side_AL,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_tail_pad,Power,tail pad,Review,1,ea,1,Matched count,0,Detail review,S-B24_tail_pad,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-B24_way_L,Power,way,Review,2,ea,2,Matched count,0,Detail review,S-B24_way_L,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-E25_back_A,Power,back,Review,2,ea,2,Matched count,0,Detail review,S-E25_back_A,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-E25_back_P,Power,back P,Review,1,ea,1,Matched count,0,Detail review,S-E25_back_P,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-E25_hat_KX,Power,hat,Review,2,ea,2,Matched count,0,Detail review,S-E25_hat_KX,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-E25_hat_P,Power,hat P,Review,1,ea,1,Matched count,0,Detail review,S-E25_hat_P,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-E25_spine,Power,spine,Review,1,ea,1,Matched count,0,Detail review,S-E25_spine,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-D14_L_accent,Shell,L accent,Review,1,ea,1,Matched count,0,Detail review,S-D14_L_accent,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-D14_L_fascia,Shell,L fascia,Review,1,ea,1,Matched count,0,Detail review,S-D14_L_fascia,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-D14_R_accent,Shell,R accent,Review,1,ea,1,Matched count,0,Detail review,S-D14_R_accent,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-D14_R_fascia,Shell,R fascia,Review,1,ea,1,Matched count,0,Detail review,S-D14_R_fascia,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-G9_L_cap0,Shell,cap,Review,4,ea,4,Matched count,0,Detail review,S-G9_L_cap0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-G9_L_spacer0,Shell,spacer,Review,4,ea,4,Matched count,0,Detail review,S-G9_L_spacer0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_skin_L,Shell,Mesh IO14 S skin L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-IO14_S_skin_R,Shell,Mesh IO14 S skin R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-P9_L_back0,Shell,back,Review,8,ea,8,Matched count,0,Detail review,S-P9_L_back0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_hex0,Shell,hex,Review,6,ea,6,Matched count,0,Detail review,S-P9_L_hex0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_inner0,Shell,inner,Review,6,ea,6,Matched count,0,Detail review,S-P9_L_inner0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_lid0,Shell,lid,Review,8,ea,8,Matched count,0,Detail review,S-P9_L_lid0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_mid00_captive,Shell,mid0 captive,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_mid00_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_mid00_keeper,Shell,mid0 keeper,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_mid00_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_mid10_captive,Shell,mid captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_mid10_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_mid10_keeper,Shell,mid keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_mid10_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_mid11_captive,Shell,mid1 captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_mid11_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_mid11_keeper,Shell,mid1 keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_mid11_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose00_captive,Shell,nose0 captive,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_nose00_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose00_keeper,Shell,nose0 keeper,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_nose00_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose10_captive,Shell,nose captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_nose10_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose10_keeper,Shell,nose keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_nose10_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose11_captive,Shell,nose1 captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_nose11_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_nose11_keeper,Shell,nose1 keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_nose11_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_outer0,Shell,outer,Review,6,ea,6,Matched count,0,Detail review,S-P9_L_outer0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_rail,Shell,rail,Review,2,ea,2,Matched count,0,Detail review,S-P9_L_rail,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_stop0,Shell,stop,Review,8,ea,8,Matched count,0,Detail review,S-P9_L_stop0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-P9_L_tail00_captive,Shell,tail0 captive,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_tail00_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_tail00_keeper,Shell,tail0 keeper,Review,4,ea,4,Matched count,0,Hardware definition,S-P9_L_tail00_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_tail10_captive,Shell,tail captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_tail10_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_tail10_keeper,Shell,tail keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_tail10_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_tail11_captive,Shell,tail1 captive,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_tail11_captive,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-P9_L_tail11_keeper,Shell,tail1 keeper,Review,2,ea,2,Matched count,0,Hardware definition,S-P9_L_tail11_keeper,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-S9_brow0,Shell,brow,Review,2,ea,2,Matched count,0,Detail review,S-S9_brow0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_bumper0,Shell,bumper,Review,2,ea,2,Matched count,0,Detail review,S-S9_bumper0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_cap0,Shell,Mesh S9 cap0,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-S9_cap1,Shell,Mesh S9 cap1,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-S9_dark0,Shell,dark,Review,2,ea,2,Matched count,0,Detail review,S-S9_dark0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_indicator0,Shell,indicator,Review,2,ea,2,Matched count,0,Detail review,S-S9_indicator0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_lip0_0,Shell,lip0,Review,4,ea,4,Matched count,0,Detail review,S-S9_lip0_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_lip1_0,Shell,lip1,Review,4,ea,4,Matched count,0,Detail review,S-S9_lip1_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_shadow0,Shell,shadow,Review,2,ea,2,Matched count,0,Detail review,S-S9_shadow0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_slash0,Shell,slash,Review,2,ea,2,Matched count,0,Detail review,S-S9_slash0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_slot0_0,Shell,slot0,Review,4,ea,4,Matched count,0,Detail review,S-S9_slot0_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_slot1_0,Shell,slot1,Review,4,ea,4,Matched count,0,Detail review,S-S9_slot1_0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-S9_stripe0,Shell,stripe,Review,2,ea,2,Matched count,0,Detail review,S-S9_stripe0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-T8_L0_rear_L,Shell,Mesh T8 L0 rear L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L0_rear_R,Shell,Mesh T8 L0 rear R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L1_front_L,Shell,Mesh T8 L1 front L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L1_front_R,Shell,Mesh T8 L1 front R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L1_leaf,Shell,Mesh T8 L1 leaf,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L1_rear_L,Shell,Mesh T8 L1 rear L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_L1_rear_R,Shell,Mesh T8 L1 rear R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U0_front_L,Shell,Mesh T8 U0 front L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U0_front_R,Shell,Mesh T8 U0 front R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U0_rear_L,Shell,Mesh T8 U0 rear L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U0_rear_R,Shell,Mesh T8 U0 rear R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U1_front_L,Shell,Mesh T8 U1 front L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U1_front_R,Shell,Mesh T8 U1 front R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U2_front_L,Shell,Mesh T8 U2 front L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U2_front_R,Shell,Mesh T8 U2 front R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U2_rear_L,Shell,Mesh T8 U2 rear L,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T8_U2_rear_R,Shell,Mesh T8 U2 rear R,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-T9_L0_rear_L_0_M3,Shell,M3,Review,40,ea,40,Matched count,0,Hardware definition,S-T9_L0_rear_L_0_M3,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+S-T9_L0_rear_L_0_clip,Shell,clip,Review,40,ea,40,Matched count,0,Detail review,S-T9_L0_rear_L_0_clip,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-T9_L1_front_L_0_tab,Shell,tab,Review,24,ea,24,Matched count,0,Detail review,S-T9_L1_front_L_0_tab,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-TR_hatch,Shell,Mesh TR hatch,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_cap,Shell,Mesh W9 L cap,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_flash,Shell,flash,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_flash,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_halo,Shell,halo,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_halo,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_heel_flash,Shell,heel flash,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_heel_flash,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_heel_tab,Shell,heel tab,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_heel_tab,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_hub,Shell,hub,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_hub,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_mid_crown,Shell,Mesh W9 L mid crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_mid_door,Shell,Mesh W9 L mid door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_mid_sweep,Shell,mid sweep,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_mid_sweep,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_nose_crown,Shell,Mesh W9 L nose crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_nose_door,Shell,Mesh W9 L nose door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_nose_flash,Shell,nose flash,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_nose_flash,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_nose_sweep,Shell,nose sweep,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_nose_sweep,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_socket,Shell,socket,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_socket,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_tail_crown,Shell,Mesh W9 L tail crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_tail_door,Shell,Mesh W9 L tail door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_L_tail_sweep,Shell,tail sweep,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_tail_sweep,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_L_vent_border,Shell,vent border,Review,2,ea,2,Matched count,0,Detail review,S-W9_L_vent_border,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-W9_R_cap,Shell,Mesh W9 R cap,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK07,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_mid_crown,Shell,Mesh W9 R mid crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_mid_door,Shell,Mesh W9 R mid door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_nose_crown,Shell,Mesh W9 R nose crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_nose_door,Shell,Mesh W9 R nose door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_tail_crown,Shell,Mesh W9 R tail crown,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-W9_R_tail_door,Shell,Mesh W9 R tail door,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK06,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+SKIN-02,Shell,"Filament, coupons and reprints",Review,TBD,kg,0,No owned CAD,0,Scope control,print-cost.csv,TBD,,Feed pool owner. Coupons and finish still open.
+FR-002,Structure,Custom annular washer,Review,6,ea,6,Matched count,0,Hardware definition,FR-002,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-004,Structure,Horizontal slotted beam,Review,3,ea,3,Matched count,0,Stock covered,ME-ST01,TBD,,Existing 2 m stock. See operation allowance for secondary cutting.
+FR-005,Structure,Horizontal slotted beam,Review,3,ea,3,Matched count,0,Stock covered,ME-ST01,TBD,,Existing 2 m stock. See operation allowance for secondary cutting.
+FR-006,Structure,Horizontal slotted rib,Review,5,ea,5,Matched count,0,Stock covered,ME-ST01,TBD,,Existing 2 m stock. See operation allowance for secondary cutting.
+FR-007,Structure,Horizontal slotted rib with pin bores,Review,1,ea,1,Matched count,0,Stock covered,ME-ST01,TBD,,Existing 2 m stock. See operation allowance for secondary cutting.
+FR-008,Structure,Left rear brackets,Review,2,ea,2,Matched count,0,Custom manufacture,FR-008,TBD,,Select a section and process before estimating blanks or time.
+FR-009,Structure,Left structural web,Review,1,ea,1,Matched count,0,Custom manufacture,FR-009,TBD,,Select a section and process before estimating blanks or time.
+FR-010,Structure,Locating and tip washer,Review,16,ea,16,Matched count,0,Hardware definition,FR-010,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-011,Structure,Long backing tab,Review,4,ea,4,Matched count,0,Custom manufacture,FR-011,TBD,,Select a section and process before estimating blanks or time.
+FR-012,Structure,Lower deck crossmember,Review,1,ea,1,Matched count,0,Conditional co-nest,STR-03,TBD,,"One possible shared plate. Material, nesting and process unconfirmed."
+FR-015,Structure,"M5 x 0.8 slide-in T-nut, 9 x 9 x 3 mm",Buy,76,ea,76,Matched count,0,Interface hold,TBD,TBD,,Supplier or geometric mismatch. No purchase or naming by appearance.
+FR-016,Structure,M5 x 10 mm frame fastener,Review,12,ea,12,Matched count,0,Hardware definition,FR-016,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-017,Structure,M5 x 12 mm button head socket screw,Buy,4,ea,4,Matched count,0,Catalog or pack,FR-017,2.36,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+FR-019,Structure,M5 x 16 mm button head socket screw,Buy,12,ea,12,Matched count,0,Catalog or pack,FR-019,7.20,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+FR-021,Structure,M5 x 8 mm button head socket screw,Buy,48,ea,48,Matched count,0,Catalog or pack,FR-021,25.44,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+FR-022,Structure,M5 x 8 mm post fastener,Review,26,ea,26,Matched count,0,Hardware definition,FR-022,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-025,Structure,Rear strip,Review,2,ea,2,Matched count,0,Custom manufacture,FR-025,TBD,,Select a section and process before estimating blanks or time.
+FR-026,Structure,Rear strip bolt,Review,4,ea,4,Matched count,0,Hardware definition,FR-026,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-027,Structure,Return tab returnL0,Review,1,ea,1,Matched count,0,Custom manufacture,FR-027,TBD,,Select a section and process before estimating blanks or time.
+FR-028,Structure,Return tab returnL1,Review,1,ea,1,Matched count,0,Custom manufacture,FR-028,TBD,,Select a section and process before estimating blanks or time.
+FR-029,Structure,Return tab returnR0,Review,1,ea,1,Matched count,0,Custom manufacture,FR-029,TBD,,Select a section and process before estimating blanks or time.
+FR-030,Structure,Return tab returnR1,Review,1,ea,1,Matched count,0,Custom manufacture,FR-030,TBD,,Select a section and process before estimating blanks or time.
+FR-031,Structure,Return tab returnR2,Review,1,ea,1,Matched count,0,Custom manufacture,FR-031,TBD,,Select a section and process before estimating blanks or time.
+FR-032,Structure,Return tab returnR3,Review,1,ea,1,Matched count,0,Custom manufacture,FR-032,TBD,,Select a section and process before estimating blanks or time.
+FR-033,Structure,Return tab returnR4,Review,1,ea,1,Matched count,0,Custom manufacture,FR-033,TBD,,Select a section and process before estimating blanks or time.
+FR-034,Structure,Return tab returnR5,Review,1,ea,1,Matched count,0,Custom manufacture,FR-034,TBD,,Select a section and process before estimating blanks or time.
+FR-035,Structure,Rib pin,Review,2,ea,2,Matched count,0,Detail review,FR-035,TBD,,"Group with its module. Confirm material, process and integration before costing."
+FR-036,Structure,Right rear brackets,Review,2,ea,2,Matched count,0,Custom manufacture,FR-036,TBD,,Select a section and process before estimating blanks or time.
+FR-037,Structure,Right structural web,Review,1,ea,1,Matched count,0,Custom manufacture,FR-037,TBD,,Select a section and process before estimating blanks or time.
+FR-038,Structure,Short backing tab,Review,20,ea,20,Matched count,0,Custom manufacture,FR-038,TBD,,Select a section and process before estimating blanks or time.
+FR-039,Structure,Shortened receiver,Review,2,ea,2,Matched count,0,Custom manufacture,FR-039,TBD,,Select a section and process before estimating blanks or time.
+FR-040,Structure,Shoulder nut,Review,12,ea,12,Matched count,0,Hardware definition,FR-040,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-041,Structure,"Shouldered locating hardware, long",Review,4,ea,4,Matched count,0,Custom manufacture,FR-041,TBD,,Select a section and process before estimating blanks or time.
+FR-042,Structure,"Shouldered locating hardware, short",Review,8,ea,8,Matched count,0,Custom manufacture,FR-042,TBD,,Select a section and process before estimating blanks or time.
+FR-045,Structure,Standard rib receiver,Review,4,ea,4,Matched count,0,Custom manufacture,FR-045,TBD,,Select a section and process before estimating blanks or time.
+FR-046,Structure,Two-hole gusset,Review,24,ea,24,Matched count,0,Interface hold,TBD,TBD,,Supplier or geometric mismatch. No purchase or naming by appearance.
+FR-047,Structure,Upper tie,Review,1,ea,1,Matched count,0,Custom manufacture,FR-047,TBD,,Select a section and process before estimating blanks or time.
+ME-ST01,Structure,20 mm square profile stock,Buy,1944,mm,0,No owned CAD,0,Stock or supplier cut,ME-ST01,26.20,USD,Raw material or supplier cut only. Finish work separate.
+ME-ST02,Structure,One 2 m supplier cut,Buy,1,cut,0,No owned CAD,0,Stock or supplier cut,ME-ST02,3.00,USD,Raw material or supplier cut only. Finish work separate.
+ME-ST03,Structure,M5 x 0.8 slide-in T-nuts,Buy,30,each,30,Matched count,0,Catalog or pack,14122,11.10,USD,Consolidate 30 + 4 + 4 pieces. Exclude FR-015 and FR-068.
+STR-03,Structure,Four solid-ended slotted uprights,Stock + machine,4,ea,4,Matched count,0,Stock or supplier cut,STR-03,621.66,USD,Raw material or supplier cut only. Finish work separate.
+STR-04,Structure,Six steel cross barrels,Stock + machine,6,ea,6,Matched count,0,Stock or supplier cut,STR-04,18.43,USD,Raw material or supplier cut only. Finish work separate.
+STR-05,Structure,Six lower through screws,Buy,6,ea,6,Matched count,0,Catalog or pack,STR-05,20.17,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+CLOCK,Survey,Sync and floor identity,Review,TBD,set,0,No owned CAD,0,Functional hold,TBD,TBD,,Define hardware first. No price per graphic or clearance volume.
+S-IO14_S_back0,Survey,S back,Review,4,ea,4,Matched count,0,Detail review,S-IO14_S_back0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_camheadL,Survey,S camhead,Review,2,ea,2,Matched count,0,Detail review,S-IO14_S_camheadL,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_head0,Survey,S head,Review,4,ea,4,Matched count,0,Detail review,S-IO14_S_head0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_post0,Survey,S post,Review,4,ea,4,Matched count,0,Detail review,S-IO14_S_post0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_seat0,Survey,S seat,Review,4,ea,4,Matched count,0,Detail review,S-IO14_S_seat0,TBD,,"Group with its module. Confirm material, process and integration before costing."
+S-IO14_S_shutter,Survey,Mesh IO14 S shutter,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK08,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+S-IO14_S_yoke,Survey,Mesh IO14 S yoke,Print candidate,1,ea,1,Matched count,1,Print pool,ME-SK08,TBD,,One feed pool across all meshes. No extra fabricated purchase.
+SENS-01,Survey,RealSense D455 RGB-D,Buy,1,ea,1,Matched count,0,Catalog or pack,SENS-01,499.00,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+SENS-02,Survey,SLAMTEC RPLIDAR C1,Buy,1,ea,1,Matched count,0,Catalog or pack,SENS-02,71.92,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+SENS-04,Survey,C1 interface and isolated power loom,Buy,1,set,0,No owned CAD,0,Purchase review,SENS-04,TBD,,"Resolve model, qualified source, pack size and quote."
+SENS-05,Survey,Fixed inertial reference,Buy,1,ea,0,No owned CAD,0,Purchase review,SENS-05,TBD,,"Resolve model, qualified source, pack size and quote."
+SENS-06,Survey,Rear and flank range array,Buy,TBD,ea,0,No owned CAD,0,Purchase review,SENS-06,TBD,,"Resolve model, qualified source, pack size and quote."
+SENS-07,Survey,Downward cliff array,Buy,TBD,ea,0,No owned CAD,0,Purchase review,SENS-07,TBD,,"Resolve model, qualified source, pack size and quote."
+SENS-08,Survey,Perimeter contact edges and independent person protection,Buy,TBD,set,0,No owned CAD,0,Purchase review,SENS-08,TBD,,"Resolve model, qualified source, pack size and quote."
+SENS-09,Survey,RGB-D physical shutter state and active lamp,Buy,1,set,0,No owned CAD,0,Purchase review,SENS-09,TBD,,"Resolve model, qualified source, pack size and quote."
+FR-048,Tray,Cable cap,Review,1,ea,1,Matched count,0,Custom manufacture,FR-048,TBD,,Select a section and process before estimating blanks or time.
+FR-049,Tray,Cable perch,Review,1,ea,1,Matched count,0,Custom manufacture,FR-049,TBD,,Select a section and process before estimating blanks or time.
+FR-050,Tray,Cable rack spacer,Review,4,ea,4,Matched count,0,Custom manufacture,FR-050,TBD,,Select a section and process before estimating blanks or time.
+FR-051,Tray,Cable saddle,Review,1,ea,1,Matched count,0,Custom manufacture,FR-051,TBD,,Select a section and process before estimating blanks or time.
+FR-053,Tray,Captive tray nut,Review,6,ea,6,Matched count,0,Hardware definition,FR-053,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-054,Tray,Gripper nest,Review,1,ea,1,Matched count,0,Custom manufacture,FR-054,TBD,,Select a section and process before estimating blanks or time.
+FR-055,Tray,Hand fastener sleeve,Review,4,ea,4,Matched count,0,Hardware definition,FR-055,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-056,Tray,Hand fastener washer,Review,4,ea,4,Matched count,0,Hardware definition,FR-056,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-058,Tray,Keeper,Review,2,ea,2,Matched count,0,Custom manufacture,FR-058,TBD,,Select a section and process before estimating blanks or time.
+FR-059,Tray,Key sleeve,Review,1,ea,1,Matched count,0,Custom manufacture,FR-059,TBD,,Select a section and process before estimating blanks or time.
+FR-060,Tray,M2 x 12 mm lid fastener,Review,2,ea,2,Matched count,0,Hardware definition,FR-060,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-061,Tray,M3 clip and rack fastener,Review,6,ea,6,Matched count,0,Hardware definition,FR-061,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-062,Tray,M3 rack nut,Review,6,ea,6,Matched count,0,Hardware definition,FR-062,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-063,Tray,M3 x 20 mm keeper fastener,Review,6,ea,6,Matched count,0,Hardware definition,FR-063,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-064,Tray,M4 hand fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-064,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-065,Tray,M4 rear fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-065,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-066,Tray,M4 x 10 mm flush fastener,Review,6,ea,6,Matched count,0,Hardware definition,FR-066,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-067,Tray,M4 x 16 mm keeper and cover fastener,Review,6,ea,6,Matched count,0,Hardware definition,FR-067,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-068,Tray,"M5 x 0.8 slide-in T-nut, 9 x 9 x 3 mm",Buy,6,ea,6,Matched count,0,Interface hold,TBD,TBD,,Supplier or geometric mismatch. No purchase or naming by appearance.
+FR-069,Tray,M5 x 10 mm deck and stop fastener,Review,6,ea,6,Matched count,0,Hardware definition,FR-069,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-070,Tray,M5 x 20 mm root fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-070,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-071,Tray,M5 x 30 mm tie fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-071,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-072,Tray,M5 x 40 mm left tie,Review,2,ea,2,Matched count,0,Custom manufacture,FR-072,TBD,,Select a section and process before estimating blanks or time.
+FR-073,Tray,M5 x 55 mm rack fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-073,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-074,Tray,M5 x 60 mm right tie,Review,2,ea,2,Matched count,0,Custom manufacture,FR-074,TBD,,Select a section and process before estimating blanks or time.
+FR-075,Tray,M6 x 100 mm beam fastener,Review,4,ea,4,Matched count,0,Hardware definition,FR-075,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-077,Tray,Parking pin,Review,1,ea,1,Matched count,0,Detail review,FR-077,TBD,,"Group with its module. Confirm material, process and integration before costing."
+FR-078,Tray,Pin nut,Review,1,ea,1,Matched count,0,Hardware definition,FR-078,TBD,,Confirm purchased size or captive assembly. No source or stock allocation assumed.
+FR-079,Tray,Seat pad,Review,4,ea,4,Matched count,0,Custom manufacture,FR-079,TBD,,Select a section and process before estimating blanks or time.
+FR-080,Tray,Side beam,Review,2,ea,2,Matched count,0,Custom manufacture,FR-080,TBD,,Select a section and process before estimating blanks or time.
+FR-081,Tray,Standoff,Review,4,ea,4,Matched count,0,Custom manufacture,FR-081,TBD,,Select a section and process before estimating blanks or time.
+FR-082,Tray,Support beam,Review,4,ea,4,Matched count,0,Custom manufacture,FR-082,TBD,,Select a section and process before estimating blanks or time.
+FR-083,Tray,Tie bar,Review,2,ea,2,Matched count,0,Custom manufacture,FR-083,TBD,,Select a section and process before estimating blanks or time.
+FR-084,Tray,Tie cover,Review,2,ea,2,Matched count,0,Custom manufacture,FR-084,TBD,,Select a section and process before estimating blanks or time.
+FR-085,Tray,Tie ring,Review,4,ea,4,Matched count,0,Custom manufacture,FR-085,TBD,,Select a section and process before estimating blanks or time.
+FR-086,Tray,Transfer key,Review,1,ea,1,Matched count,0,Custom manufacture,FR-086,TBD,,Select a section and process before estimating blanks or time.
+FR-087,Tray,Tray frame,Review,1,ea,1,Matched count,0,Custom manufacture,FR-087,TBD,,Select a section and process before estimating blanks or time.
+FR-088,Tray,Tray pan,Review,1,ea,1,Matched count,0,Custom manufacture,FR-088,TBD,,Select a section and process before estimating blanks or time.
+FR-089,Tray,Tray stringer,Review,2,ea,2,Matched count,0,Custom manufacture,FR-089,TBD,,Select a section and process before estimating blanks or time.
+FR-090,Tray,Tray yoke,Review,1,ea,1,Matched count,0,Custom manufacture,FR-090,TBD,,Select a section and process before estimating blanks or time.
+CARRIAGE,Workshop,"Freight, tax, duty and consumables",Review,TBD,lot,0,No owned CAD,0,Scope control,TBD,TBD,,Do not add an umbrella amount over itemized work.
+SHOP-01,Workshop,"Precision stock preparation, machining, finishing and inspection",Review,TBD,service,0,No owned CAD,0,Scope control,operation-cost.csv,TBD,,Do not add an umbrella amount over itemized work.
+USB-01,Workstation,DP Alt Mode sink USB hub and Ethernet NIC,Buy,1,assembly,0,No owned CAD,0,Purchase review,USB-01,TBD,,"Resolve model, qualified source, pack size and quote."
+USB-02,Workstation,Self-plug cable and positive stow sensor,Buy / fabricate,1,set,0,No owned CAD,0,Package quote,USB-02,TBD,,"Require itemized wiring or assembly quote, net of separately priced components."
+USB-03,Workstation,Video-only isolated receiver and independent physical disconnect,Buy,1,set,0,No owned CAD,0,Purchase review,USB-03,TBD,,"Resolve model, qualified source, pack size and quote."
+USB-04,Workstation,HID microcontroller,Buy,1,ea,0,No owned CAD,0,Catalog or pack,USB-04,9.95,USD,"Retain existing price once. Verify grade, fit and included kit parts."
+USB-05,Workstation,HID and data opt-ins indicators and barriers,Buy,1,set,0,No owned CAD,0,Purchase review,USB-05,TBD,,"Resolve model, qualified source, pack size and quote."
+USB-06,Workstation,Robot Ethernet export interface and patch lead,Buy,1,set,0,No owned CAD,0,Purchase review,USB-06,TBD,,"Resolve model, qualified source, pack size and quote."

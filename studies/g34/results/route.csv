@@ -1,0 +1,8 @@
+end_state,axle_x,axle_y,heading_deg,leaf_lower_mm,travel_mm,turn_deg,disposition
+press_and_fold,-470.0,-800.0,0,61.4615,0.0,0.0,NO RELEASE
+back_clear,-1520.0,-800.0,0,61.4615,1050.0,0.0,NO RELEASE
+turn_in,-1520.0,-800.0,90,126.3099,0.0,90.0,NO RELEASE
+lateral_via_forward,-1520.0,-18.15,90,126.3099,781.85,0.0,NO RELEASE
+turn_out,-1520.0,-18.15,0,126.3099,0.0,90.0,NO RELEASE
+pass_open,1350.0,-18.15,0,85.15,2870.0,0.0,NO RELEASE
+clear_to_close,1350.0,-18.15,0,195.4615,0.0,0.0,NO RELEASE
