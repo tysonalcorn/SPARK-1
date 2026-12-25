@@ -1,0 +1,15 @@
+test,value,reference,ratio,condition
+axial proof N,9500,35500,0.2676,bolt alone
+axial plus all shear MPa,433.7214,970,0.4471,6.4 root before eccentric bending
+washer MPa,72.7259,468.8,0.1551,flat full seating on ring
+barrel thread shear MPa,114.5433,418.0016,0.274,eight full mm nominal thread proxy
+post net MPa,98.5477,468.8,0.2102,diametral bore plus corner allowance
+post bearing MPa,70.3704,468.8,0.1501,9 effective across both sides
+bottom tear MPa,138.8889,270.6618,0.5131,3.8 minimum root wedge proxy
+reverse ligament MPa,361.4916,270.6618,1.3356,counterfactual full split toward slot
+upright end pressure,46.3719,468.8,0.0989,reversal face seated
+ring roof shear,20.2325,270.6618,0.0748,punch perimeter only
+hollow pilot combined,251.881,468.8,0.5373,tip force before root concentration
+pilot bearing,87.9232,468.8,0.1875,4.8 effective engagement
+outer deck edge,231.9182,270.6618,0.8569,ideal two strip path
+outer deck short contact,371.0692,270.6618,1.371,3 effective engagement

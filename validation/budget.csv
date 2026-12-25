@@ -1,0 +1,19 @@
+tier,base,scope,previous,change_kg,total_kg,more_fall_arrest,support
+nom,nominal,incomplete,62.16471,0.82290744,62.98761744,OPEN,external excluded
+nom,nominal,base targets,63.51471,0.82290744,64.33761744,OPEN,external excluded
+nom,nominal,no BUS room,64.384733,0.82290744,65.20764044,OPEN,external excluded
+nom,stress,incomplete,65.437869,0.82290744,66.26077644,OPEN,external excluded
+nom,stress,base targets,67.637869,0.82290744,68.46077644,OPEN,external excluded
+nom,stress,no BUS room,68.700405,0.82290744,69.52331244,OPEN,external excluded
+allow25,nominal,incomplete,64.795531,0.82290744,65.61843844,OPEN,external excluded
+allow25,nominal,base targets,66.145531,0.82290744,66.96843844,OPEN,external excluded
+allow25,nominal,no BUS room,67.015554,0.82290744,67.83846144,OPEN,external excluded
+allow25,stress,incomplete,68.06869,0.82290744,68.89159744,OPEN,external excluded
+allow25,stress,base targets,70.26869,0.82290744,71.09159744,OPEN,external excluded
+allow25,stress,no BUS room,71.331226,0.82290744,72.15413344,OPEN,external excluded
+wide,nominal,incomplete,67.940847,1.21121736,69.15206436,OPEN,external excluded
+wide,nominal,base targets,69.290847,1.21121736,70.50206436,OPEN,external excluded
+wide,nominal,no BUS room,70.16087,1.21121736,71.37208736,OPEN,external excluded
+wide,stress,incomplete,71.214006,1.21121736,72.42522336,OPEN,external excluded
+wide,stress,base targets,73.414006,1.21121736,74.62522336,OPEN,external excluded
+wide,stress,no BUS room,74.476542,1.21121736,75.68775936,OPEN,external excluded

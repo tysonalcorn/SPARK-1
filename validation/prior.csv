@@ -1,0 +1,19 @@
+tier,base,scope,previous_kg,upper_model_kg,base_model_kg,no_negative_reserve_kg,stopping_allowance,connector_allowance,overflow_kg,new_kg,further_arm_arrest
+nom,nominal,incomplete,61.82607425,46.001539,16.163172,0.0,0,0,0,62.16471,OPEN
+nom,nominal,base targets,63.17607425,46.001539,16.163172,0.0,1.25,0.1,0,63.51471,OPEN
+nom,nominal,no BUS room,64.04609725,46.001539,16.163172,0.0,1.25,0.1,0.870023,64.384733,OPEN
+nom,stress,incomplete,65.07515825,46.001539,19.43633,0.0,0,0,0,65.437869,OPEN
+nom,stress,base targets,67.27515825,46.001539,19.43633,0.0,2.0,0.2,0,67.637869,OPEN
+nom,stress,no BUS room,68.33769425,46.001539,19.43633,0.0,2.0,0.2,1.062536,68.700405,OPEN
+allow25,nominal,incomplete,64.45689545,48.63236,16.163172,0.0,0,0,0,64.795531,OPEN
+allow25,nominal,base targets,65.80689545,48.63236,16.163172,0.0,1.25,0.1,0,66.145531,OPEN
+allow25,nominal,no BUS room,66.67691845,48.63236,16.163172,0.0,1.25,0.1,0.870023,67.015554,OPEN
+allow25,stress,incomplete,67.70597945,48.63236,19.43633,0.0,0,0,0,68.06869,OPEN
+allow25,stress,base targets,69.90597945,48.63236,19.43633,0.0,2.0,0.2,0,70.26869,OPEN
+allow25,stress,no BUS room,70.96851545,48.63236,19.43633,0.0,2.0,0.2,1.062536,71.331226,OPEN
+wide,nominal,incomplete,67.60221097,51.763389,16.163172,0.014286,0,0,0,67.940847,OPEN
+wide,nominal,base targets,68.95221097,51.763389,16.163172,0.014286,1.25,0.1,0,69.290847,OPEN
+wide,nominal,no BUS room,69.82223397,51.763389,16.163172,0.014286,1.25,0.1,0.870023,70.16087,OPEN
+wide,stress,incomplete,70.85129497,51.763389,19.43633,0.014286,0,0,0,71.214006,OPEN
+wide,stress,base targets,73.05129497,51.763389,19.43633,0.014286,2.0,0.2,0,73.414006,OPEN
+wide,stress,no BUS room,74.11383097,51.763389,19.43633,0.014286,2.0,0.2,1.062536,74.476542,OPEN

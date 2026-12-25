@@ -1,0 +1,59 @@
+test,tested,in_stage,later_hits
+L00 barrel sweep,5,,U24_web_L
+L00 barrel clock,3,,
+L00 head and washer,4,,G30_L_aft_M6_1 G30_L_aft_carrier K29_rail_L
+L00 entering shank,8,,G30_L_aft_carrier K29_rail_L
+L00 AF6,4,,G30_L_aft_carrier K29_rail_L
+L00 deep socket,2,,T8_L0_rear_L
+L00 handle below,3,,G25_L_back_sweep T8_L0_rear_L
+L10 barrel sweep,5,,U24_web_L
+L10 barrel clock,3,,
+L10 head and washer,2,,K29_rail_L
+L10 entering shank,6,,K29_rail_L
+L10 AF6,2,,K29_rail_L
+L10 deep socket,1,,G25_L_front_sweep
+L10 handle below,1,,G25_L_front_sweep
+R00 barrel sweep,4,,U24_web_R
+R00 barrel clock,3,,
+R00 head and washer,3,,K29_rail_R
+R00 entering shank,6,,K29_rail_R
+R00 AF6,2,,K29_rail_R
+R00 deep socket,2,,T8_L0_rear_R
+R00 handle below,2,,G25_R_back_sweep T8_L0_rear_R
+R01 barrel sweep,4,,U24_web_R
+R01 barrel clock,3,,
+R01 head and washer,5,,G30_R_aft_M6_0 G30_R_aft_M6_1 G30_R_aft_carrier K29_rail_R
+R01 entering shank,8,,G30_R_aft_M6_1 G30_R_aft_carrier K29_rail_R
+R01 AF6,4,,G30_R_aft_M6_1 G30_R_aft_carrier K29_rail_R
+R01 deep socket,2,,
+R01 handle below,3,,G25_R_back_sweep T8_L0_rear_R
+R10 barrel sweep,4,,U24_web_R
+R10 barrel clock,3,,
+R10 head and washer,1,,K29_rail_R
+R10 entering shank,5,,K29_rail_R
+R10 AF6,1,,K29_rail_R
+R10 deep socket,2,,
+R10 handle below,2,,G25_R_front_sweep
+R11 barrel sweep,4,,U24_web_R
+R11 barrel clock,3,,
+R11 head and washer,2,,G25_R_front_sweep K29_rail_R
+R11 entering shank,6,,G25_R_front_sweep K29_rail_R
+R11 AF6,2,,G25_R_front_sweep K29_rail_R
+R11 deep socket,1,,G25_R_front_sweep
+R11 handle below,2,,D14_R_fascia G25_R_front_sweep
+K29_bolt_L0 lower tool,1,,
+K29_bolt_L0 upper tool,0,,
+K29_bolt_L0 wrench 65,0,,
+K29_bolt_L0 wrench 274,0,,
+K29_bolt_L1 lower tool,1,,
+K29_bolt_L1 upper tool,0,,
+K29_bolt_L1 wrench 65,0,,
+K29_bolt_L1 wrench 274,0,,
+K29_bolt_R0 lower tool,1,,
+K29_bolt_R0 upper tool,0,,
+K29_bolt_R0 wrench 65,0,,
+K29_bolt_R0 wrench 274,0,,
+K29_bolt_R1 lower tool,1,,
+K29_bolt_R1 upper tool,0,,
+K29_bolt_R1 wrench 65,0,,
+K29_bolt_R1 wrench 274,0,,
