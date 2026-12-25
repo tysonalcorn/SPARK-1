@@ -40,10 +40,20 @@ The target printer is a **Flashforge Creator 5 Pro** with a nominal 256 Ã— 256 Ã
 | Role | Goal |
 |---|---|
 | Companion | Carry small items indoors, respond to a voice and turn toward the next task. |
-| Site survey | With permission, use depth sensing and lidar to map a room and document clearances. Give the operator control over capture and export. |
+| Site survey | Autonomously navigate an authorized multi-floor building, use ordinary elevators, open unlocked doors to permitted rooms and capture a consistent floor-by-floor 3D survey using depth sensing, lidar and cameras. In the future, SPARK-1 itself should plan, trigger and verify capture, with the operator setting the survey scope and controlling access and export. |
 | Workstation assistant | Connect, remove and stow a short USB-C cable for display, keyboard and mouse assistance on a compatible, owner-authorized computer. Keep controls and data export off until physically enabled. Prevent driving while connected. |
 
-Ordinary elevator buttons and authorized passage through unlocked doors are longer-term goals. Reaching a handle is only the first step. SPARK-1 must also disengage, leave the route clear and let the door close and latch normally. Neither task has been validated.
+### Site survey benchmark
+
+The target is a complete survey mission across multiple floors of a building, not a single-room scan. Starting from an authorized survey area, SPARK-1 should:
+
+1. Navigate corridors and map its position on each floor, avoiding people and obstacles.
+2. Use ordinary elevator call and floor-selection buttons to travel between floors, maintaining its location across the transition.
+3. Open unlocked doors only where access is authorized, enter and scan accessible rooms, then exit without obstructing the doorway or preventing normal closure and latching.
+4. Plan and initiate its own captures, check coverage and data quality, revisit missed areas where permitted, and assemble a floor-by-floor map, room-linked imagery and 3D survey data for export.
+5. Report rooms or areas it could not safely or lawfully access instead of attempting to bypass access controls.
+
+The operator defines permitted survey areas and capture consent, can stop the mission, and approves export. Autonomous capture and building navigation are future software goals; elevator use, door manipulation, localization, collision avoidance, and survey completeness must be independently validated before real missions.
 
 ## Explore the design
 
@@ -60,7 +70,7 @@ Review [assembly dependencies](docs/assembly.md), [structural evidence](docs/evi
 
 1. Resolve the structural and safety issues above, starting with how the frame carries wheel and arm loads.
 2. Check each module in a guarded fixture before considering integrated trials.
-3. Develop Raspberry Pi software for motion, perception, speech and operator controls. Keep the emergency stop independent of application software.
+3. Develop Raspberry Pi software for motion, perception, speech and operator controls, progressing toward autonomous multi-floor navigation, room access, capture planning and coverage verification. Keep the emergency stop independent of application software.
 
 The current tools support engineering review. Robot control and companion applications are still planned.
 
