@@ -59,23 +59,24 @@ The operator defines permitted survey areas and capture consent, can stop the mi
 
 ## Bill of materials (BOM)
 
-[**Download the living bill of materials (CSV)**](BOM.csv) · [CAD occurrence register](cad/parts.csv) · [Print candidates](print/index.csv)
+[Living BOM](BOM.csv) · [CAD crosswalk](validation/bom-occurrences.csv) · [Pricing and update rules](docs/bom.md)
 
-| System | Current design quantities and scope | Current cost evidence |
-|---|---|---|
-| Structure | Aluminum chassis, 1 crossmember assembly, machined joints, fasteners and T-nuts | $660.26 historical stock comparison; incomplete |
-| Mobility | 2 drive wheel assemblies, 4 auxiliary caster positions, 4 wheel carriers; drive/brakes and safety sensors | TBD |
-| Utility arm and tray | 1 articulated arm, 1 gripper, 1 tray assembly, arrest and sensing | TBD |
-| Power | 1 representative 720 Wh battery pack, 1 charger, retention, DC protection and harnesses | TBD |
-| Compute and survey | 1 Raspberry Pi 5 main computer, head compute, 1 depth-camera candidate, lidar, storage and capture sensors | TBD; Thor and additional 3D scanner are options |
-| Head and audio | 1 articulated head, independent camera/eye, 56 modeled iris LED positions, 1 antenna, 4 modeled body mic positions and speaker | TBD |
-| Computer interface | 1 USB-C host-assist assembly and 1 cable/stowage interface | TBD |
-| Printed shell and build | 62 geometry-only mesh candidates, filament, panel mounting and outside machining | TBD |
-| Test and qualification | Guarded fixtures and validation equipment, separate from installed robot | TBD |
+**Parked S30 engineering estimate** · 712 lines across all scopes. Each of the 2,033 CAD records maps to one line. The 62 print candidates are linked to the same records.
 
-**BOM status:** Initial engineering register for the parked S30 snapshot; 40 tracked line items, of which 3 are priced historical stock items. The documented $660.26 stock comparison is **not** a complete robot cost or a purchase authorization. Quantities shown for modeled assemblies or LED positions describe design intent rather than a qualified ordering quantity. Blank quantities or prices mean unresolved, not zero. Parts selected for rejected studies, optional upgrades, consumables, fixture costs, shipping, tax and machining must be reconciled separately.
+| Vehicle group | Reference USD | Reference EUR | Unpriced lines |
+|---|---:|---:|---:|
+| Frame, shell and tray | $735.56 | — | 169 |
+| Drive and carriers · fasteners only | $10.62 | — | 12 |
+| Arm and gripper | $2,266.51 | — | 19 |
+| Power | $1,342.92 | — | 43 |
+| Compute and survey | $913.24 | — | 28 |
+| Head and audio | $383.86 | — | 232 |
+| Computer assist · input board only | $9.95 | — | 5 |
+| **Partial vehicle subtotal** | **$5,662.66** | — | **508** |
 
-**Maintenance:** `BOM.csv` is the canonical living register. Each design update must reconcile installed quantities and individual part numbers to the affected CAD/print revision; refresh vendor references and quote dates, unit and extended costs; separate purchased packs from installed quantities and optional/validation costs; and carry unresolved items explicitly. Update this summary and the repository's file inventory and checksums in the same reviewed commit. Do not silently count CAD solids as purchased parts or sum overlapping estimates. The BOM is not released for procurement or fabrication.
+Prices mix catalog references and historical comparisons. The earlier electrical worksheet overlaps this estimate. Missing drive, brake, restraint, machining, wiring and other costs prevent a complete estimate. The four M8 × 18 neck seats still need a qualified domestic fastener. The non-US pack is an excluded comparison. The external charger ($29.99), fixtures, video experiment, spare parts, trial stock and future upgrades are separate.
+
+Keep procurement and fabrication on hold. Update the register, occurrence map, this summary and both file inventories together when a design or price changes.
 
 ## Explore the design
 
