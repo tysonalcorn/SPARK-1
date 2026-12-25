@@ -9,7 +9,7 @@
 > [!IMPORTANT]
 > **Engineering preview only.** The complete robot has not been built or physically qualified. The frame and wheel carriers fail critical load cases. Braking, arm support after power loss, battery retention, electrical protection and guarding remain unresolved. Do not use these files to fabricate, assemble, lift, energize or operate a robot.
 
-[Explore the CAD](#explore-the-design) · [Planned uses](#planned-uses) · [Roadmap](#roadmap) · [Contributing](#contributing)
+[Explore the CAD](#explore-the-design) · [BOM](#bill-of-materials-bom) · [Planned uses](#planned-uses) · [Roadmap](#roadmap) · [Contributing](#contributing)
 
 ## What it takes to move a small box
 
@@ -54,6 +54,26 @@ The target is a complete survey mission across multiple floors of a building, no
 5. Report rooms or areas it could not safely or lawfully access instead of attempting to bypass access controls.
 
 The operator defines permitted survey areas and capture consent, can stop the mission, and approves export. Autonomous capture and building navigation are future software goals; elevator use, door manipulation, localization, collision avoidance, and survey completeness must be independently validated before real missions.
+
+## Bill of materials (BOM)
+
+[**Download the living bill of materials (CSV)**](BOM.csv) · [CAD occurrence register](cad/parts.csv) · [Print candidates](print/index.csv)
+
+| System | Current design quantities and scope | Current cost evidence |
+|---|---|---|
+| Structure | Aluminum chassis, 1 crossmember assembly, machined joints, fasteners and T-nuts | $660.26 historical stock comparison; incomplete |
+| Mobility | 2 drive wheel assemblies, 4 auxiliary caster positions, 4 wheel carriers; drive/brakes and safety sensors | TBD |
+| Utility arm and tray | 1 articulated arm, 1 gripper, 1 tray assembly, arrest and sensing | TBD |
+| Power | 1 representative 720 Wh battery pack, 1 charger, retention, DC protection and harnesses | TBD |
+| Compute and survey | 1 Raspberry Pi 5 main computer, head compute, 1 depth-camera candidate, lidar, storage and capture sensors | TBD; Thor and additional 3D scanner are options |
+| Head and audio | 1 articulated head, independent camera/eye, 56 modeled iris LED positions, 1 antenna, 4 modeled body mic positions and speaker | TBD |
+| Computer interface | 1 USB-C host-assist assembly and 1 cable/stowage interface | TBD |
+| Printed shell and build | 62 geometry-only mesh candidates, filament, panel mounting and outside machining | TBD |
+| Test and qualification | Guarded fixtures and validation equipment, separate from installed robot | TBD |
+
+**BOM status:** Initial engineering register for the parked S30 snapshot; 40 tracked line items, of which 3 are priced historical stock items. The documented $660.26 stock comparison is **not** a complete robot cost or a purchase authorization. Quantities shown for modeled assemblies or LED positions describe design intent rather than a qualified ordering quantity. Blank quantities or prices mean unresolved, not zero. Parts selected for rejected studies, optional upgrades, consumables, fixture costs, shipping, tax and machining must be reconciled separately.
+
+**Maintenance:** `BOM.csv` is the canonical living register. Each design update must reconcile installed quantities and individual part numbers to the affected CAD/print revision; refresh vendor references and quote dates, unit and extended costs; separate purchased packs from installed quantities and optional/validation costs; and carry unresolved items explicitly. Update this summary and the repository's file inventory and checksums in the same reviewed commit. Do not silently count CAD solids as purchased parts or sum overlapping estimates. The BOM is not released for procurement or fabrication.
 
 ## Explore the design
 
