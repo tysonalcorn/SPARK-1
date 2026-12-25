@@ -1,0 +1,49 @@
+G35_row0,tier,base,credit,original_hw_allow_kg,EE34_kg,ref_kg,ref_y,release
+2,nom,nominal,geometric,0.0,70.013855,67.998279,-31.804531,0
+3,nom,nominal,geometric,0.5,70.513855,68.498279,-31.572376,0
+6,nom,nominal,geometric,0.0,70.013855,67.998279,-22.352977,0
+7,nom,nominal,geometric,0.5,70.513855,68.498279,-22.189812,0
+10,nom,nominal,ledger only,0.0,72.984704,70.969128,-31.310375,0
+11,nom,nominal,ledger only,0.5,73.484704,71.469128,-31.091327,0
+14,nom,nominal,ledger only,0.0,72.984704,70.969128,-20.580039,0
+15,nom,nominal,ledger only,0.5,73.484704,71.469128,-20.43606,0
+18,nom,stress,geometric,0.0,74.137014,72.121438,-31.129668,0
+19,nom,stress,geometric,0.5,74.637014,72.621438,-30.91534,0
+22,nom,stress,geometric,0.0,74.137014,72.121438,-19.93167,0
+23,nom,stress,geometric,0.5,74.637014,72.621438,-19.79444,0
+26,nom,stress,ledger only,0.0,77.107863,75.092287,-30.689346,0
+27,nom,stress,ledger only,0.5,77.607863,75.592287,-30.486353,0
+30,nom,stress,ledger only,0.0,77.107863,75.092287,-18.351874,0
+31,nom,stress,ledger only,0.5,77.607863,75.592287,-18.230486,0
+34,allow25,nominal,geometric,0.0,72.644676,70.6291,-31.86851,0
+35,allow25,nominal,geometric,0.5,73.144676,71.1291,-31.644491,0
+38,allow25,nominal,geometric,0.0,72.644676,70.6291,-22.76902,0
+39,allow25,nominal,geometric,0.5,73.144676,71.1291,-22.608966,0
+42,allow25,nominal,ledger only,0.0,75.615525,73.599949,-31.389442,0
+43,allow25,nominal,ledger only,0.5,76.115525,74.099949,-31.177638,0
+46,allow25,nominal,ledger only,0.0,75.615525,73.599949,-21.042651,0
+47,allow25,nominal,ledger only,0.5,76.115525,74.099949,-20.900663,0
+50,allow25,stress,geometric,0.0,76.767835,74.752259,-31.213872,0
+51,allow25,stress,geometric,0.5,77.267835,75.252259,-31.006477,0
+54,allow25,stress,geometric,0.0,76.767835,74.752259,-20.409977,0
+55,allow25,stress,geometric,0.5,77.267835,75.252259,-20.274366,0
+58,allow25,stress,ledger only,0.0,79.738684,77.723108,-30.78524,0
+59,allow25,stress,ledger only,0.5,80.238684,78.223108,-30.588461,0
+62,allow25,stress,ledger only,0.0,79.738684,77.723108,-18.865372,0
+63,allow25,stress,ledger only,0.5,80.238684,78.223108,-18.744785,0
+66,wide,nominal,geometric,0.0,76.178302,74.162726,-31.065624,0
+67,wide,nominal,geometric,0.5,76.678302,74.662726,-30.857585,0
+70,wide,nominal,geometric,0.0,76.178302,74.162726,-22.429708,0
+71,wide,nominal,geometric,0.5,76.678302,74.662726,-22.279501,0
+74,wide,nominal,ledger only,0.0,79.149151,77.133575,-30.639422,0
+75,wide,nominal,ledger only,0.5,79.649151,77.633575,-30.442088,0
+78,wide,nominal,ledger only,0.0,79.149151,77.133575,-20.795499,0
+79,wide,nominal,ledger only,0.5,79.649151,77.633575,-20.661565,0
+82,wide,stress,geometric,0.0,80.301461,78.285885,-30.482817,0
+83,wide,stress,geometric,0.5,80.801461,78.785885,-30.289363,0
+86,wide,stress,geometric,0.0,80.301461,78.285885,-20.195017,0
+87,wide,stress,geometric,0.5,80.801461,78.785885,-20.066853,0
+90,wide,stress,ledger only,0.0,83.27231,81.256734,-30.099556,0
+91,wide,stress,ledger only,0.5,83.77231,81.756734,-29.915476,0
+94,wide,stress,ledger only,0.0,83.27231,81.256734,-18.725438,0
+95,wide,stress,ledger only,0.5,83.77231,81.756734,-18.610919,0

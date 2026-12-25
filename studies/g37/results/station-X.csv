@@ -1,0 +1,153 @@
+stage,id,against,hits,mm3,conflicts,gap_mm,nearest,release
+replacement mounts,arch_-1,2174,0,0,,,,0
+replacement mounts,arch_1,2174,0,0,,,,0
+replacement mounts,cage_L,2174,0,0,,,,0
+replacement mounts,cage_R,2174,0,0,,,,0
+replacement mounts,liner_-1,2174,0,0,,,,0
+replacement mounts,liner_1,2174,0,0,,,,0
+replacement mounts,runner_L,2174,0,0,,,,0
+replacement mounts,runner_R,2174,0,0,,,,0
+carrier,bar,14,0,0,,,,0
+carrier,coupler_-1_290,14,0,0,,,,0
+carrier,coupler_-1_315,14,0,0,,,,0
+carrier,coupler_1_290,14,0,0,,,,0
+carrier,coupler_1_315,14,0,0,,,,0
+carrier,lid,14,0,0,,,,0
+carrier,lid_-1_-97,14,0,0,,,,0
+carrier,lid_-1_140,14,0,0,,,,0
+carrier,lid_1_-97,14,0,0,,,,0
+carrier,lid_1_140,14,0,0,,,,0
+carrier,padded,14,0,0,,,,0
+carrier,strain_-1,14,0,0,,,,0
+carrier,strain_1,14,0,0,,,,0
+carrier,tray,14,0,0,,,,0
+parked gate,gate_L,2194,0,0,,,,0
+parked gate,gate_R,2194,0,0,,,,0
+parked gate,gatebolt_L,2194,0,0,,,,0
+parked gate,gatebolt_R,2194,0,0,,,,0
+parked gate,stop_front_-1,2194,0,0,,,,0
+parked gate,stop_front_1,2194,0,0,,,,0
+closed aperture,bar,2194,0,0,,,,0
+closed aperture,coupler_-1_290,2194,0,0,,,,0
+closed aperture,coupler_-1_315,2194,0,0,,,,0
+closed aperture,coupler_1_290,2194,0,0,,,,0
+closed aperture,coupler_1_315,2194,0,0,,,,0
+closed aperture,lid,2194,0,0,,,,0
+closed aperture,lid_-1_-97,2194,0,0,,,,0
+closed aperture,lid_-1_140,2194,0,0,,,,0
+closed aperture,lid_1_-97,2194,0,0,,,,0
+closed aperture,lid_1_140,2194,0,0,,,,0
+closed aperture,padded,2194,0,0,,,,0
+closed aperture,strain_-1,2194,0,0,,,,0
+closed aperture,strain_1,2194,0,0,,,,0
+closed aperture,tray,2194,0,0,,,,0
+inside socket 0.5,driver_R,2202,1,5.08938,gatebolt_R,,,0
+outside gate head,driver_R,2202,0,0,,,,0
+gate screw withdrawal,M5_R,2202,0,0,,,,0
+foot exit,gate_R,2196,0,0,,,,0
+inside socket 0.5,driver_L,2202,1,5.08938,gatebolt_L,,,0
+outside gate head,driver_L,2202,0,0,,,,0
+gate screw withdrawal,M5_L,2202,0,0,,,,0
+foot exit,gate_L,2196,0,0,,,,0
+pin entry,head,2199,0,0,,,,0
+pin entry,stem,2199,0,0,,,,0
+keeper,drive,2200,0,0,,,,0
+keeper,socket,2200,0,0,,,,0
+seated,SLW_slider,2196,0,0,,,,0
+seated,bar,2196,0,0,,,,0
+seated,coupler_-1_290,2196,0,0,,,,0
+seated,coupler_-1_315,2196,0,0,,,,0
+seated,coupler_1_290,2196,0,0,,,,0
+seated,coupler_1_315,2196,0,0,,,,0
+seated,fork_tip,2196,0,0,,,,0
+seated,keeper,2196,0,0,,,,0
+seated,keeper_nut,2196,0,0,,,,0
+seated,lid,2196,0,0,,,,0
+seated,lid_-1_-97,2196,0,0,,,,0
+seated,lid_-1_140,2196,0,0,,,,0
+seated,lid_1_-97,2196,0,0,,,,0
+seated,lid_1_140,2196,0,0,,,,0
+seated,padded,2196,0,0,,,,0
+seated,pin,2196,0,0,,,,0
+seated,serpentine,2196,0,0,,,,0
+seated,strain_-1,2196,0,0,,,,0
+seated,strain_1,2196,0,0,,,,0
+seated,tow_224,2196,0,0,,,,0
+seated,tow_244,2196,0,0,,,,0
+seated,tray,2196,0,0,,,,0
+overlap,SLW_slider,2193,0,0,,,,0
+overlap,bar,2193,0,0,,,,0
+overlap,coupler_-1_290,2193,0,0,,,,0
+overlap,coupler_-1_315,2193,0,0,,,,0
+overlap,coupler_1_290,2193,0,0,,,,0
+overlap,coupler_1_315,2193,0,0,,,,0
+overlap,fork_tip,2193,0,0,,,,0
+overlap,keeper,2193,0,0,,,,0
+overlap,keeper_nut,2193,0,0,,,,0
+overlap,lid,2193,0,0,,,,0
+overlap,lid_-1_-97,2193,0,0,,,,0
+overlap,lid_-1_140,2193,0,0,,,,0
+overlap,lid_1_-97,2193,0,0,,,,0
+overlap,lid_1_140,2193,0,0,,,,0
+overlap,padded,2193,0,0,,,,0
+overlap,pin,2193,0,0,,,,0
+overlap,serpentine,2193,0,0,,,,0
+overlap,strain_-1,2193,0,0,,,,0
+overlap,strain_1,2193,0,0,,,,0
+overlap,tow_224,2193,0,0,,,,0
+overlap,tow_244,2193,0,0,,,,0
+overlap,tray,2193,0,0,,,,0
+received,SLW_slider,2196,0,0,,,,0
+received,bar,2196,0,0,,,,0
+received,coupler_-1_290,2196,0,0,,,,0
+received,coupler_-1_315,2196,0,0,,,,0
+received,coupler_1_290,2196,0,0,,,,0
+received,coupler_1_315,2196,0,0,,,,0
+received,fork_tip,2196,0,0,,,,0
+received,keeper,2196,0,0,,,,0
+received,keeper_nut,2196,0,0,,,,0
+received,lid,2196,0,0,,,,0
+received,lid_-1_-97,2196,0,0,,,,0
+received,lid_-1_140,2196,0,0,,,,0
+received,lid_1_-97,2196,0,0,,,,0
+received,lid_1_140,2196,0,0,,,,0
+received,padded,2196,0,0,,,,0
+received,pin,2196,0,0,,,,0
+received,serpentine,2196,0,0,,,,0
+received,strain_-1,2196,0,0,,,,0
+received,strain_1,2196,0,0,,,,0
+received,tow_224,2196,0,0,,,,0
+received,tow_244,2196,0,0,,,,0
+received,tray,2196,0,0,,,,0
+old forward stops at 405,SLW_slider,4,0,0,,,,0
+old forward stops at 405,bar,4,0,0,,,,0
+old forward stops at 405,coupler_-1_290,4,0,0,,,,0
+old forward stops at 405,coupler_-1_315,4,0,0,,,,0
+old forward stops at 405,coupler_1_290,4,0,0,,,,0
+old forward stops at 405,coupler_1_315,4,0,0,,,,0
+old forward stops at 405,fork_tip,4,0,0,,,,0
+old forward stops at 405,keeper,4,0,0,,,,0
+old forward stops at 405,keeper_nut,4,0,0,,,,0
+old forward stops at 405,lid,4,0,0,,,,0
+old forward stops at 405,lid_-1_-97,4,0,0,,,,0
+old forward stops at 405,lid_-1_140,4,0,0,,,,0
+old forward stops at 405,lid_1_-97,4,0,0,,,,0
+old forward stops at 405,lid_1_140,4,0,0,,,,0
+old forward stops at 405,padded,4,4,8304.014782,front_-1_spacer front_-1_shank front_1_spacer front_1_shank,,,0
+old forward stops at 405,pin,4,0,0,,,,0
+old forward stops at 405,serpentine,4,0,0,,,,0
+old forward stops at 405,strain_-1,4,0,0,,,,0
+old forward stops at 405,strain_1,4,0,0,,,,0
+old forward stops at 405,tow_224,4,0,0,,,,0
+old forward stops at 405,tow_244,4,0,0,,,,0
+old forward stops at 405,tray,4,4,589.83402,front_-1_spacer front_-1_shank front_1_spacer front_1_shank,,,0
+axial envelope,tray,2174,0,0,,,,0
+axial envelope,lid,2174,0,0,,,,0
+axial envelope,padded,2174,0,0,,,,0
+axial envelope,strain_1,2174,0,0,,,,0
+axial envelope,strain_-1,2174,0,0,,,,0
+axial envelope,bar,2174,0,0,,,,0
+axial envelope,coupler_1_290,2174,0,0,,,,0
+axial envelope,coupler_-1_290,2174,0,0,,,,0
+axial envelope,lid_1_-97,2174,0,0,,,,0
+axial envelope,lid_-1_-97,2174,0,0,,,,0

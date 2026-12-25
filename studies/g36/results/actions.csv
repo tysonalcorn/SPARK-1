@@ -1,0 +1,305 @@
+stage,id,hits,obstructions,volume_mm3,challenge,release
+vehicle,heel_M4_R_101,0,,0,0,0
+vehicle,heel_M4_R_85,0,,0,0,0
+vehicle,runner_R,0,,0,0,0
+vehicle,heel_R,0,,0,0,0
+vehicle,heel_M4_L_101,0,,0,0,0
+vehicle,heel_M4_L_85,0,,0,0,0
+vehicle,runner_L,0,,0,0,0
+vehicle,heel_L,0,,0,0,0
+vehicle,liner_M4_-1_-1,0,,0,0,0
+vehicle,liner_M4_-1_1,0,,0,0,0
+vehicle,arch_-1,0,,0,0,0
+vehicle,liner_-1,0,,0,0,0
+vehicle,liner_M4_1_-1,0,,0,0,0
+vehicle,liner_M4_1_1,0,,0,0,0
+vehicle,arch_1,0,,0,0,0
+vehicle,liner_1,0,,0,0,0
+bench tool,heel_M4_R_101,0,,0,0,0
+bench fastener path,heel_M4_R_101,0,,0,0,0
+bench tool,heel_M4_R_85,0,,0,0,0
+bench fastener path,heel_M4_R_85,0,,0,0,0
+bench tool,heel_M4_L_101,0,,0,0,0
+bench fastener path,heel_M4_L_101,0,,0,0,0
+bench tool,heel_M4_L_85,0,,0,0,0
+bench fastener path,heel_M4_L_85,0,,0,0,0
+bench tool,liner_M4_-1_-1,0,,0,0,0
+bench fastener path,liner_M4_-1_-1,0,,0,0,0
+bench tool,liner_M4_-1_1,0,,0,0,0
+bench fastener path,liner_M4_-1_1,0,,0,0,0
+bench tool,liner_M4_1_-1,0,,0,0,0
+bench fastener path,liner_M4_1_-1,0,,0,0,0
+bench tool,liner_M4_1_1,0,,0,0,0
+bench fastener path,liner_M4_1_1,0,,0,0,0
+bench tool,bed_M6_-23_329,0,,0,0,0
+bench fastener path,bed_M6_-23_329,0,,0,0,0
+bench tool,bed_M6_23_329,0,,0,0,0
+bench fastener path,bed_M6_23_329,0,,0,0,0
+bench tool,bed_M6_-23_399,0,,0,0,0
+bench fastener path,bed_M6_-23_399,0,,0,0,0
+bench tool,bed_M6_23_399,0,,0,0,0
+bench fastener path,bed_M6_23_399,0,,0,0,0
+bench tool,bed_M6_-23_467,0,,0,0,0
+bench fastener path,bed_M6_-23_467,0,,0,0,0
+bench tool,bed_M6_23_467,0,,0,0,0
+bench fastener path,bed_M6_23_467,0,,0,0,0
+bench tool,bed_M6_-23_557,0,,0,0,0
+bench fastener path,bed_M6_-23_557,0,,0,0,0
+bench tool,bed_M6_23_557,0,,0,0,0
+bench fastener path,bed_M6_23_557,0,,0,0,0
+bench tool,cage_M8_R_337,0,,0,0,0
+bench fastener path,cage_M8_R_337,0,,0,0,0
+bench tool,cage_M8_R_543,0,,0,0,0
+bench fastener path,cage_M8_R_543,0,,0,0,0
+bench tool,cage_M8_L_337,0,,0,0,0
+bench fastener path,cage_M8_L_337,0,,0,0,0
+bench tool,cage_M8_L_543,0,,0,0,0
+bench fastener path,cage_M8_L_543,0,,0,0,0
+docked,bed_M6_-23_329,0,,0,0,0
+docked,bed_M6_23_329,0,,0,0,0
+docked,bed_M6_-23_399,0,,0,0,0
+docked,bed_M6_23_399,0,,0,0,0
+docked,bed_M6_-23_467,0,,0,0,0
+docked,bed_M6_23_467,0,,0,0,0
+docked,bed_M6_-23_557,0,,0,0,0
+docked,bed_M6_23_557,0,,0,0,0
+docked,bed_A,0,,0,0,0
+docked,datum_A,0,,0,0,0
+docked,cage_M8_R_337,0,,0,0,0
+docked,cage_M8_R_543,0,,0,0,0
+docked,cage_R,0,,0,0,0
+docked,datum_CR,0,,0,0,0
+docked,cage_M8_L_337,0,,0,0,0
+docked,cage_M8_L_543,0,,0,0,0
+docked,cage_L,0,,0,0,0
+docked,datum_CL,0,,0,0,0
+docked,fork,0,,0,0,0
+docked,pin,0,,0,0,0
+docked,keeper,0,,0,0,0
+docked,keeper_nut,0,,0,0,0
+dock sweep,bed_M6_-23_329,0,,0,0,0
+dock sweep,bed_M6_23_329,0,,0,0,0
+dock sweep,bed_M6_-23_399,0,,0,0,0
+dock sweep,bed_M6_23_399,0,,0,0,0
+dock sweep,bed_M6_-23_467,0,,0,0,0
+dock sweep,bed_M6_23_467,0,,0,0,0
+dock sweep,bed_M6_-23_557,0,,0,0,0
+dock sweep,bed_M6_23_557,0,,0,0,0
+dock sweep,bed_A,0,,0,0,0
+dock sweep,datum_A,0,,0,0,0
+dock sweep,cage_M8_R_337,0,,0,0,0
+dock sweep,cage_M8_R_543,0,,0,0,0
+dock sweep,cage_Rfootnose,0,,0,0,0
+dock sweep,cage_Rwall,0,,0,0,0
+dock sweep,cage_Rboss,0,,0,0,0
+dock sweep,cage_Rlip,0,,0,0,0
+dock sweep,cage_Rfoot,0,,0,0,0
+dock sweep,cage_Rend,0,,0,0,0
+dock sweep,datum_CR,0,,0,0,0
+dock sweep,cage_M8_L_337,0,,0,0,0
+dock sweep,cage_M8_L_543,0,,0,0,0
+dock sweep,cage_Lfootnose,0,,0,0,0
+dock sweep,cage_Lwall,0,,0,0,0
+dock sweep,cage_Lboss,0,,0,0,0
+dock sweep,cage_Llip,0,,0,0,0
+dock sweep,cage_Lfoot,0,,0,0,0
+dock sweep,cage_Lend,0,,0,0,0
+dock sweep,datum_CL,0,,0,0,0
+405 mm travel bound,A30,0,,0,0,0
+405 mm travel bound,clampbolt_-1_-10,0,,0,0,0
+405 mm travel bound,clampbolt_-1_10,0,,0,0,0
+405 mm travel bound,cap_-1,0,,0,0,0
+405 mm travel bound,clampbolt_1_-10,0,,0,0,0
+405 mm travel bound,clampbolt_1_10,0,,0,0,0
+405 mm travel bound,cap_1,0,,0,0,0
+405 mm travel bound,bolt_fore_-88_263,0,,0,0,0
+405 mm travel bound,nut_fore_-88_263,0,,0,0,0
+405 mm travel bound,bolt_fore_-88_303,0,,0,0,0
+405 mm travel bound,nut_fore_-88_303,0,,0,0,0
+405 mm travel bound,bolt_fore_88_263,0,,0,0,0
+405 mm travel bound,nut_fore_88_263,0,,0,0,0
+405 mm travel bound,bolt_fore_88_303,0,,0,0,0
+405 mm travel bound,nut_fore_88_303,0,,0,0,0
+405 mm travel bound,bolt_rear_-88_263,0,,0,0,0
+405 mm travel bound,nut_rear_-88_263,0,,0,0,0
+405 mm travel bound,bolt_rear_-88_303,0,,0,0,0
+405 mm travel bound,nut_rear_-88_303,0,,0,0,0
+405 mm travel bound,bolt_rear_88_263,0,,0,0,0
+405 mm travel bound,nut_rear_88_263,0,,0,0,0
+405 mm travel bound,bolt_rear_88_303,0,,0,0,0
+405 mm travel bound,nut_rear_88_303,0,,0,0,0
+405 mm travel bound,floor,0,,0,0,0
+405 mm split bound,drawbar0,0,,0,0,0
+405 mm split bound,drawbar1,0,,0,0,0
+405 mm split bound,drawbar2,0,,0,0,0
+coarse box false alarm,drawbar,2,cage_L cage_R,154682.0,1,0
+405 mm travel bound,lead_-1,0,,0,0,0
+405 mm travel bound,face_-1,0,,0,0,0
+405 mm travel bound,lead_1,0,,0,0,0
+405 mm travel bound,face_1,0,,0,0,0
+405 mm travel bound,hood,0,,0,0,0
+405 mm travel bound,isolation,0,,0,0,0
+405 mm travel bound,fork,0,,0,0,0
+405 mm travel bound,pin,0,,0,0,0
+405 mm travel bound,keeper,0,,0,0,0
+405 mm travel bound,keeper_nut,0,,0,0,0
+gate bit,gatebolt_L,0,,0,0,0
+gate removal,L,0,,0,0,0
+gate drop,L,0,,0,0,0
+gate pass,L,0,,0,0,0
+gate grip gauge,L,0,,0,0,0
+gate gripped drop,L,0,,0,0,0
+gate bit,gatebolt_R,0,,0,0,0
+gate removal,R,0,,0,0,0
+gate drop,R,0,,0,0,0
+gate pass,R,0,,0,0,0
+gate grip gauge,R,0,,0,0,0
+gate gripped drop,R,0,,0,0,0
+cross stop,lock_M8_R,0,,0,0,0
+stop socket,lock_M8_R,0,,0,0,0
+stop head path,lock_M8_R,0,,0,0,0
+stop shank,lock_M8_R,0,,0,0,0
+early cross lock,R,1,lock_M8_R,284.971227,1,0
+rollback challenge,R,1,lock_M8_R,65.276893,1,0
+overrun challenge,R,1,cage_R,377.0,1,0
+cross stop,lock_M8_L,0,,0,0,0
+stop socket,lock_M8_L,0,,0,0,0
+stop head path,lock_M8_L,0,,0,0,0
+stop shank,lock_M8_L,0,,0,0,0
+early cross lock,L,1,lock_M8_L,284.971227,1,0
+rollback challenge,L,1,lock_M8_L,65.276893,1,0
+overrun challenge,L,1,cage_L,377.0,1,0
+keeper tool,stem,0,,0,0,0
+keeper tool,driver,0,,0,0,0
+keeper tool,socket,0,,0,0,0
+extended transverse tool,driver,0,,0,0,0
+extended transverse tool,socket,0,,0,0,0
+pin entry,stem,0,,0,0,0
+pin entry,head,0,,0,0,0
+boot reserve,-45,0,,0,0,0
+boot reserve,45,0,,0,0,0
+docked cover challenge,T8_L1_leaf,8,bed_A cage_L cage_M8_L_337 cage_M8_R_337 cage_R datum_A datum_CL datum_CR,42723.397947,1,0
+docked cover challenge,T9_L1_leaf_0_M3,0,,0,1,0
+docked cover challenge,T9_L1_leaf_0_clip,0,,0,1,0
+docked cover challenge,T9_L1_leaf_1_M3,0,,0,1,0
+docked cover challenge,T9_L1_leaf_1_clip,0,,0,1,0
+docked cover challenge,T9_L1_leaf_2_M3,0,,0,1,0
+docked cover challenge,T9_L1_leaf_2_clip,0,,0,1,0
+docked cover challenge,T9_L1_leaf_3_M3,0,,0,1,0
+docked cover challenge,T9_L1_leaf_3_clip,0,,0,1,0
+key displacement challenge,liner_-1,2,liner_M4_-1_-1 liner_M4_-1_1,9.738892,1,0
+key displacement challenge,liner_-1,2,liner_M4_-1_-1 liner_M4_-1_1,9.738892,1,0
+key displacement challenge,liner_1,2,liner_M4_1_-1 liner_M4_1_1,9.738892,1,0
+key displacement challenge,liner_1,2,liner_M4_1_-1 liner_M4_1_1,9.738892,1,0
+bench high 0.1,bed_A,0,,0,0,0
+bench high 0.1,cage_L,0,,0,0,0
+bench high 0.1,cage_R,0,,0,0,0
+bench high 0.6,bed_A,1,floor,2160.0,1,0
+bench high 0.6,cage_L,1,floor,74.2,1,0
+bench high 0.6,cage_R,1,floor,74.2,1,0
+prior high challenge,support,1,floor,792.0,1,0
+cage end low 0.2,A30,0,,0,0,0
+cage end low 0.2,clampbolt_-1_-10,0,,0,0,0
+cage end low 0.2,clampbolt_-1_10,0,,0,0,0
+cage end low 0.2,cap_-1,0,,0,0,0
+cage end low 0.2,clampbolt_1_-10,0,,0,0,0
+cage end low 0.2,clampbolt_1_10,0,,0,0,0
+cage end low 0.2,cap_1,0,,0,0,0
+cage end low 0.2,bolt_fore_-88_263,0,,0,0,0
+cage end low 0.2,nut_fore_-88_263,0,,0,0,0
+cage end low 0.2,bolt_fore_-88_303,0,,0,0,0
+cage end low 0.2,nut_fore_-88_303,0,,0,0,0
+cage end low 0.2,bolt_fore_88_263,0,,0,0,0
+cage end low 0.2,nut_fore_88_263,0,,0,0,0
+cage end low 0.2,bolt_fore_88_303,0,,0,0,0
+cage end low 0.2,nut_fore_88_303,0,,0,0,0
+cage end low 0.2,bolt_rear_-88_263,0,,0,0,0
+cage end low 0.2,nut_rear_-88_263,0,,0,0,0
+cage end low 0.2,bolt_rear_-88_303,0,,0,0,0
+cage end low 0.2,nut_rear_-88_303,0,,0,0,0
+cage end low 0.2,bolt_rear_88_263,0,,0,0,0
+cage end low 0.2,nut_rear_88_263,0,,0,0,0
+cage end low 0.2,bolt_rear_88_303,0,,0,0,0
+cage end low 0.2,nut_rear_88_303,0,,0,0,0
+cage end low 0.2,floor,0,,0,0,0
+cage end low 0.2,drawbar,0,,0,0,0
+cage end low 0.2,lead_-1,0,,0,0,0
+cage end low 0.2,face_-1,0,,0,0,0
+cage end low 0.2,lead_1,0,,0,0,0
+cage end low 0.2,face_1,0,,0,0,0
+cage end low 0.2,hood,0,,0,0,0
+cage end low 0.2,isolation,0,,0,0,0
+cage end low 0.2,fork,0,,0,0,0
+cage end low 0.2,pin,0,,0,0,0
+cage end low 0.2,keeper,0,,0,0,0
+cage end low 0.2,keeper_nut,0,,0,0,0
+cage end low 0.6,A30,0,,0,1,0
+cage low datum,A30,0,,0,0,0
+cage end low 0.6,clampbolt_-1_-10,0,,0,1,0
+cage low datum,clampbolt_-1_-10,0,,0,0,0
+cage end low 0.6,clampbolt_-1_10,0,,0,1,0
+cage low datum,clampbolt_-1_10,0,,0,0,0
+cage end low 0.6,cap_-1,0,,0,1,0
+cage low datum,cap_-1,0,,0,0,0
+cage end low 0.6,clampbolt_1_-10,0,,0,1,0
+cage low datum,clampbolt_1_-10,0,,0,0,0
+cage end low 0.6,clampbolt_1_10,0,,0,1,0
+cage low datum,clampbolt_1_10,0,,0,0,0
+cage end low 0.6,cap_1,0,,0,1,0
+cage low datum,cap_1,0,,0,0,0
+cage end low 0.6,bolt_fore_-88_263,0,,0,1,0
+cage low datum,bolt_fore_-88_263,0,,0,0,0
+cage end low 0.6,nut_fore_-88_263,0,,0,1,0
+cage low datum,nut_fore_-88_263,0,,0,0,0
+cage end low 0.6,bolt_fore_-88_303,0,,0,1,0
+cage low datum,bolt_fore_-88_303,0,,0,0,0
+cage end low 0.6,nut_fore_-88_303,0,,0,1,0
+cage low datum,nut_fore_-88_303,0,,0,0,0
+cage end low 0.6,bolt_fore_88_263,0,,0,1,0
+cage low datum,bolt_fore_88_263,0,,0,0,0
+cage end low 0.6,nut_fore_88_263,0,,0,1,0
+cage low datum,nut_fore_88_263,0,,0,0,0
+cage end low 0.6,bolt_fore_88_303,0,,0,1,0
+cage low datum,bolt_fore_88_303,0,,0,0,0
+cage end low 0.6,nut_fore_88_303,0,,0,1,0
+cage low datum,nut_fore_88_303,0,,0,0,0
+cage end low 0.6,bolt_rear_-88_263,0,,0,1,0
+cage low datum,bolt_rear_-88_263,0,,0,0,0
+cage end low 0.6,nut_rear_-88_263,0,,0,1,0
+cage low datum,nut_rear_-88_263,0,,0,0,0
+cage end low 0.6,bolt_rear_-88_303,0,,0,1,0
+cage low datum,bolt_rear_-88_303,0,,0,0,0
+cage end low 0.6,nut_rear_-88_303,0,,0,1,0
+cage low datum,nut_rear_-88_303,0,,0,0,0
+cage end low 0.6,bolt_rear_88_263,0,,0,1,0
+cage low datum,bolt_rear_88_263,0,,0,0,0
+cage end low 0.6,nut_rear_88_263,0,,0,1,0
+cage low datum,nut_rear_88_263,0,,0,0,0
+cage end low 0.6,bolt_rear_88_303,0,,0,1,0
+cage low datum,bolt_rear_88_303,0,,0,0,0
+cage end low 0.6,nut_rear_88_303,0,,0,1,0
+cage low datum,nut_rear_88_303,0,,0,0,0
+cage end low 0.6,floor,2,cage_L cage_R,700.0,1,0
+cage low datum,floor,0,,0,0,0
+cage end low 0.6,drawbar,0,,0,1,0
+cage low datum,drawbar,0,,0,0,0
+cage end low 0.6,lead_-1,0,,0,1,0
+cage low datum,lead_-1,0,,0,0,0
+cage end low 0.6,face_-1,0,,0,1,0
+cage low datum,face_-1,0,,0,0,0
+cage end low 0.6,lead_1,0,,0,1,0
+cage low datum,lead_1,0,,0,0,0
+cage end low 0.6,face_1,0,,0,1,0
+cage low datum,face_1,0,,0,0,0
+cage end low 0.6,hood,0,,0,1,0
+cage low datum,hood,0,,0,0,0
+cage end low 0.6,isolation,0,,0,1,0
+cage low datum,isolation,0,,0,0,0
+cage end low 0.6,fork,0,,0,1,0
+cage low datum,fork,0,,0,0,0
+cage end low 0.6,pin,0,,0,1,0
+cage low datum,pin,0,,0,0,0
+cage end low 0.6,keeper,0,,0,1,0
+cage low datum,keeper,0,,0,0,0
+cage end low 0.6,keeper_nut,0,,0,1,0
+cage low datum,keeper_nut,0,,0,0,0

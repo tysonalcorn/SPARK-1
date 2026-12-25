@@ -1,0 +1,100 @@
+item,kg,x,y,z,reason,release
+tie-1,-0.3687023,-61.94196,-0.0,200.0,S33 retired,0
+tie1,-0.3687023,61.94196,0.0,200.0,S33 retired,0
+fork_L_fore,-0.3658517,21.14162,169.62351,128.66668,S33 retired,0
+wheelbolt_L_fore_0,-0.0146489,29.0,201.75758,48.0,S33 retired,0
+wheelbolt_L_fore_1,-0.0146489,29.0,201.75758,93.0,S33 retired,0
+fork_L_aft,-0.3658517,-37.14162,169.62351,128.66668,S33 retired,0
+wheelbolt_L_aft_0,-0.0146489,-45.0,201.75758,48.0,S33 retired,0
+wheelbolt_L_aft_1,-0.0146489,-45.0,201.75758,93.0,S33 retired,0
+fork_R_fore,-0.3658517,21.14162,-169.62351,128.66668,S33 retired,0
+wheelbolt_R_fore_0,-0.0146489,29.0,-201.75758,48.0,S33 retired,0
+wheelbolt_R_fore_1,-0.0146489,29.0,-201.75758,93.0,S33 retired,0
+fork_R_aft,-0.3658517,-37.14162,-169.62351,128.66668,S33 retired,0
+wheelbolt_R_aft_0,-0.0146489,-45.0,-201.75758,48.0,S33 retired,0
+wheelbolt_R_aft_1,-0.0146489,-45.0,-201.75758,93.0,S33 retired,0
+archbolt_L_-1,-0.0034135,-28.0,60.0,234.51666,S33 retired,0
+archbolt_L_1,-0.0034135,28.0,60.0,234.51666,S33 retired,0
+runner_L,-0.193408,0.03375,59.82007,234.71456,S33 retired,0
+gate_L,-0.017265,140.23152,60.0,252.23795,S33 retired,0
+gatebolt_L,-0.0043383,133.9288,60.0,233.5,S33 retired,0
+archbolt_R_-1,-0.0034135,-28.0,-60.0,234.51666,S33 retired,0
+archbolt_R_1,-0.0034135,28.0,-60.0,234.51666,S33 retired,0
+runner_R,-0.193408,0.03375,-59.82007,234.71456,S33 retired,0
+gate_R,-0.017265,140.23152,-60.0,252.23795,S33 retired,0
+gatebolt_R,-0.0043383,133.9288,-60.0,233.5,S33 retired,0
+arch_-1,-0.3219259,-28.0,0.0,321.16248,S33 retired,0
+liner_-1,-0.0421875,-28.0,0.0,315.51595,S33 retired,0
+arch_1,-0.3219259,28.0,0.0,321.16248,S33 retired,0
+liner_1,-0.0421875,28.0,0.0,315.51595,S33 retired,0
+A60_case,-9.2,10.0,0.0,321.12,S33 retired,0
+bush_-1_R,0.0051118,-62.0,-60.0,220.0,installed proxy,0
+seat_-1_R,0.0095545,-62.0,-60.0,219.7052,installed proxy,0
+bush_-1_L,0.0051118,-62.0,60.0,220.0,installed proxy,0
+seat_-1_L,0.0095545,-62.0,60.0,219.7052,installed proxy,0
+tie-1,0.3667955,-61.9417,-0.0,199.9896,installed proxy,0
+bush_1_R,0.0051118,62.0,-60.0,220.0,installed proxy,0
+seat_1_R,0.0095545,62.0,-60.0,219.7052,installed proxy,0
+bush_1_L,0.0051118,62.0,60.0,220.0,installed proxy,0
+seat_1_L,0.0095545,62.0,60.0,219.7052,installed proxy,0
+tie1,0.3667955,61.9417,-0.0,199.9896,installed proxy,0
+column_-30_-1,0.0383595,-30.0,-94.5,315.175,installed proxy,0
+hoopbolt_-30_-1,0.043141,-30.0,-94.5,315.2076,installed proxy,0
+washer_-30_-1,0.0010164,-30.0,-94.5,231.2,installed proxy,0
+nut_-30_-1,0.0027473,-30.0,-94.5,227.4,installed proxy,0
+sidepad_-30_-1,0.0056222,-30.0,-86.825,316.0,installed proxy,0
+column_-30_1,0.0383595,-30.0,94.5,315.175,installed proxy,0
+hoopbolt_-30_1,0.043141,-30.0,94.5,315.2076,installed proxy,0
+washer_-30_1,0.0010164,-30.0,94.5,231.2,installed proxy,0
+nut_-30_1,0.0027473,-30.0,94.5,227.4,installed proxy,0
+sidepad_-30_1,0.0056222,-30.0,86.825,316.0,installed proxy,0
+bridge_-30,0.0885364,-30.0,-0.0,395.175,installed proxy,0
+padtop_-30,0.0104832,-30.0,-0.0,390.0,installed proxy,0
+column_30_-1,0.0383595,30.0,-94.5,315.175,installed proxy,0
+hoopbolt_30_-1,0.043141,30.0,-94.5,315.2076,installed proxy,0
+washer_30_-1,0.0010164,30.0,-94.5,231.2,installed proxy,0
+nut_30_-1,0.0027473,30.0,-94.5,227.4,installed proxy,0
+sidepad_30_-1,0.0056222,30.0,-86.825,316.0,installed proxy,0
+column_30_1,0.0383595,30.0,94.5,315.175,installed proxy,0
+hoopbolt_30_1,0.043141,30.0,94.5,315.2076,installed proxy,0
+washer_30_1,0.0010164,30.0,94.5,231.2,installed proxy,0
+nut_30_1,0.0027473,30.0,94.5,227.4,installed proxy,0
+sidepad_30_1,0.0056222,30.0,86.825,316.0,installed proxy,0
+bridge_30,0.0885364,30.0,0.0,395.175,installed proxy,0
+padtop_30,0.0104832,30.0,-0.0,390.0,installed proxy,0
+endbolt_aft-36,0.0028576,-103.175,-36.0,234.5231,installed proxy,0
+endnut_aft-36,0.0014048,-103.175,-36.0,229.5,installed proxy,0
+endbolt_aft36,0.0028576,-103.175,36.0,234.5231,installed proxy,0
+endnut_aft36,0.0014048,-103.175,36.0,229.5,installed proxy,0
+angle_aft,0.045755,-109.7724,-0.0,245.9595,installed proxy,0
+endliner_aft,0.004835,-112.5,0.0,252.875,installed proxy,0
+endbolt_fore-36,0.0028576,181.175,-36.0,234.5231,installed proxy,0
+endnut_fore-36,0.0014048,181.175,-36.0,229.5,installed proxy,0
+endbolt_fore36,0.0028576,181.175,36.0,234.5231,installed proxy,0
+endnut_fore36,0.0014048,181.175,36.0,229.5,installed proxy,0
+angle_fore,0.045755,187.7724,-0.0,245.9595,installed proxy,0
+endliner_fore,0.004835,190.5,0.0,252.875,installed proxy,0
+mattress,0.1604515,38.5,0.0,241.175,installed proxy,0
+tail_insulator,0.0037838,-100.5,0.0,242.7625,installed proxy,0
+nose_insulator,0.003964,178.0,0.0,242.7625,installed proxy,0
+pan36,0.9449961,38.0257,-0.0,235.1719,installed proxy,0
+N40,11.1,39.0,-0.0,316.0,installed proxy,0
+N40_keepout,0.0,221.0,0.0,318.0,clearance volume only,0
+S36_apron,0.3882899,213.0971,-0.0,306.4956,installed proxy,0
+T8_L1_leaf,-0.1513058,182.34,0.0,302.5,"G35 change at bbox center, leaf credit only",0
+J24_returnL0,0.0076526,138.13595,118.75,259.0,"G35 change at bbox center, leaf credit only",0
+J24_returnL1,0.0066107,139.0496,118.75,374.0,"G35 change at bbox center, leaf credit only",0
+J24_returnR0,0.0076526,143.13595,-118.75,259.0,"G35 change at bbox center, leaf credit only",0
+J24_returnR1,0.0066107,144.0496,-118.75,374.0,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_0_M3,8.2e-05,203.7719,110.0,259.0,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_0_clip,0.0,206.5669,110.0,258.9371,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_1_M3,0.0,205.5992,110.0,374.0,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_1_clip,-0.0,208.3942,110.0,373.9371,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_2_M3,8.2e-05,203.7719,-110.0,259.0,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_2_clip,0.0,206.5669,-110.0,258.9371,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_3_M3,0.0,205.5992,-110.0,374.0,"G35 change at bbox center, leaf credit only",0
+T9_L1_leaf_3_clip,-0.0,208.3942,-110.0,373.9371,"G35 change at bbox center, leaf credit only",0
+G37 yoke -1,0.530022,-8,-165,105,"incl 5 M6 per side, proxy location",0
+G37 yoke 1,0.530022,-8,165,105,"incl 5 M6 per side, proxy location",0
+L10 bridge allowance,0.184,155,0,600,assigned no head relief,0
+F12 and stay change,0.2703457,0,0,765,"added provision, never add a second head",0

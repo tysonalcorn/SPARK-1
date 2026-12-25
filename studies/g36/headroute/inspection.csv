@@ -1,0 +1,91 @@
+stage,probes,targets,booleans,intersections,gap_mm,probe,part,release
+lower reserve except landing,2,2126,2,2,0.0,inner,tie1,0
+lower reserve to sensors,2,65,0,0,244.5,inner,CF-21.5_21.5,0
+lower reserve to S33,2,66,1,1,0.0,inner,tie1,0
+dock reserve to exposed vehicle,1,2122,0,0,41.0,body,D14_R_accent,0
+dock reserve to S33,1,66,0,0,134.0,body,portal_L,0
+dock reserve to sensor and neck,1,65,0,0,131.76423,body,CF21.5_-21.5,0
+dock reserve to tray,1,135,0,0,51.0,body,T26_tie_M5x30_1_1,0
+stepped reserve except landing,2,2126,0,0,1.0,inner,S9_cap1,0
+stepped reserve to S33,2,66,0,0,4.0,inner,runner_R,0
+sensor and neck to retained body,65,2066,214,0,,,,0
+sensor and neck to retained S33,65,66,18,0,0.0,F-125_658nut,portal_R,0
+sensor and neck to empty tray,65,135,0,0,19.46326,Front,H8_L0_hand_M4,0
+sensor and neck to seated G35,65,58,0,0,91.2083,CF-21.5_-21.5,T8_L1_leaf,0
+seated G35 to entire assembly,58,2131,360,0,,,,0
+cover 140 bound to sensor and neck,9,65,0,0,89.5,T8_L1_leaf,CF-21.5_21.5,0
+cover 140 bound to tray,9,135,0,0,13.53006,T8_L1_leaf,T26_tie_M5x30_0_1,0
+cover 140 bound to prospective dock,9,1,5,5,0.0,T8_L1_leaf,body,0
+cover 12 offsets to retained body,108,2122,77,0,,,,0
+shop handoff to entire assembly,5,2127,23,0,,,,0
+support approach,1,2122,0,0,,,,0
+draw 405 bound to retained body,35,2086,80,0,,,,0
+draw 405 bound to sensor and neck,35,65,0,0,111.76901,clampbolt_-1_10,CF21.5_-21.5,0
+draw 405 bound to tray,35,135,0,0,31.10064,clampbolt_-1_-10,T29_frame,0
+draw 405 bound to S33,35,62,16,0,3.5,floor,runner_L,0
+transfer end to sensor and neck,36,65,0,0,158.23657,hood,CF21.5_-21.5,0
+transfer end to retained body,35,2086,0,0,,,,0
+lower reserve to moving bound,2,35,0,0,1.0,inner,floor,0
+legacy front plenum,1,65,0,0,89.5,plenum,CF-21.5_21.5,0
+vertical pack envelope,1,65,13,9,0.0,A30 vertical,N-63_683post,0
+isolated plug plus 3,2,2125,2,0,,,,0
+plug bound to sensor and neck,2,65,0,0,111.5522,boot_45,CF-21.5_21.5,0
+plug bound to dock,2,1,2,2,0.0,boot_45,body,0
+gate bit gatebolt_R,1,2127,2,0,,,,0
+gate bit gatebolt_L,1,2127,2,0,,,,0
+gate removal,2,2086,2,0,,,,0
+keeper access,3,2125,5,0,,,,0
+pin entry,2,2124,4,0,,,,0
+panel tool,4,2131,4,0,,,,0
+raised step to pinned body except landing,2,2126,0,0,4.0,inner,gate_L,0
+raised step to draw,2,35,0,0,4.0,inner,floor,0
+raised step axial approach,2,2122,0,0,4.0,tongue,gate_L,0
+cover 140 through 520 withdrawal,9,2122,0,0,13.53006,T8_L1_leaf,T26_tie_M5x30_1_1,0
+cover at 140 to dock,9,1,5,5,0.0,T8_L1_leaf,body,0
+cover at 520 to dock,9,1,0,0,23.0,T8_L1_leaf,body,0
+isolate plugs before docking,2,2120,2,0,,,,0
+panel tool to dock,4,1,2,2,0.0,T9_L1_leaf_0_M3,body,0
+gate removal to dock,2,1,0,0,6.0,-60,body,0
+G36 assembled changes,16,2141,122,0,,,,0
+G36 docked hardware,18,2136,29,0,,,,0
+G36 dock to tray,18,135,0,0,73.30118,cage_R,T26_tie_M5x30_1_1,0
+G36 dock to neck and sensors,18,65,0,0,154.5639,cage_L,Front,0
+G36 receiver,77,2095,117,0,,,,0
+G36 loss at 185,65,2095,125,0,,,,0
+G36 coarse gate R,1,2144,2,1,,,,0
+G36 gate sectors R,4,2144,6,0,,,,0
+G36 gate screw extraction R,2,2149,3,0,,,,0
+G36 gate pilot drift R 0.05,2,1,2,0,,,,0
+G36 gate pilot drift R 0.1,2,1,2,2,,,,0
+G36 gate pilot drift R 0.2,2,1,2,2,,,,0
+G36 gate pilot drift R 0.25,2,1,2,2,,,,0
+G36 gate pilot drift R 0.3,2,1,2,2,,,,0
+G36 coarse gate L,1,2144,2,1,,,,0
+G36 gate sectors L,4,2144,6,0,,,,0
+G36 gate screw extraction L,2,2149,3,0,,,,0
+G36 gate pilot drift L 0.05,2,1,2,0,,,,0
+G36 gate pilot drift L 0.1,2,1,2,2,,,,0
+G36 gate pilot drift L 0.2,2,1,2,2,,,,0
+G36 gate pilot drift L 0.25,2,1,2,2,,,,0
+G36 gate pilot drift L 0.3,2,1,2,2,,,,0
+G36 yaw 75 0 0,1,2113,10,0,,,,0
+G36 yaw 75 0.2 0.1,1,2113,10,0,,,,0
+G36 yaw 75 0.2 0.2,1,2113,10,0,,,,0
+G36 yaw 75 0.2 -0.2,1,2113,10,1,,,,0
+G36 yaw 75 0.2 -0.3,1,2113,10,2,,,,0
+G36 yaw 75 -0.2 0.3,1,2113,10,2,,,,0
+G36 yaw 185 0 0,1,2113,4,0,,,,0
+G36 yaw 185 0.2 0.1,1,2113,4,0,,,,0
+G36 yaw 185 0.2 0.2,1,2113,4,0,,,,0
+G36 yaw 185 0.2 -0.2,1,2113,4,0,,,,0
+G36 yaw 185 0.2 -0.3,1,2113,4,0,,,,0
+G36 yaw 185 -0.2 0.3,1,2113,4,0,,,,0
+G36 MW250 tire,2,2107,0,0,8.0,-1,W9_R_mid_door,0
+G36 MW250 tire to dock,2,18,0,0,180.37953,-1,cage_R,0
+G36 MW250 tire to extraction,2,35,0,0,184.92498,-1,floor,0
+G36 MW250 body,2,2107,2,0,9.91566,1,T8_L0_rear_L,0
+G36 MW250 body to dock,2,18,0,0,149.50569,-1,cage_R,0
+G36 MW250 body to extraction,2,35,0,0,149.4699,-1,floor,0
+G36 MW250 tail,2,2107,2,0,8.91812,-1,T8_L0_rear_R,0
+G36 MW250 tail to dock,2,18,0,0,145.54021,-1,cage_R,0
+G36 MW250 tail to extraction,2,35,0,0,143.63582,-1,floor,0

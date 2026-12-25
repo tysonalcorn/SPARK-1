@@ -1,0 +1,6 @@
+zone,hits,other,mm3,distance,nearest
+core,0,,0,0.2,P12_flange
+adapter,4,N9_fixed_-1_-1 N9_fixed_-1_1 N9_fixed_1_-1 N9_fixed_1_1,3915.43371,0.0,N9_fixed_-1_-1
+heads,0,,0,4.2,J2_socket_-1
+hot_core,1,P12_flange,284.29843,0.0,P12_flange
+hot_adapter,4,N9_fixed_-1_-1 N9_fixed_-1_1 N9_fixed_1_-1 N9_fixed_1_1,4060.95069,0.0,N9_fixed_-1_-1

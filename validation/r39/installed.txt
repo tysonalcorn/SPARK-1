@@ -1,0 +1,32 @@
+S36 installed records, G37 bounds + volumes matched 2233 20
+SB50 lateral_25 {} 3.75
+PP45 lateral_25 {} 23.6
+SB50 lateral_30 {'S36_apron': 1395.225} 0.0
+PP45 lateral_30 {} 18.8
+DT21 transverse_tolerance_0 {} 2.4
+DT21 transverse_tolerance_2 {} 0.4
+DT21 transverse_tolerance_4 {'S36_apron': 18668.04578} 0.0
+DT21 rail_reserve {} 0.65
+DT21 forward_guard_4 {} 11.7047
+DT21 rise_15 {} 10.0
+DT21 front_service_40 {'S36_apron': 14560.0} 0.0
+raised_E2D height_40 {} 4.0
+raised_E2D height_55 {} 4.0
+raised_E2D height_60 {'E25_back_A': 424.0, 'E25_back_B': 424.0} 0.0
+tray plate {} 2.0
+wire aft {} 15.42
+wire toward_tray {} 9.4868
+wire side {'U24_LA_M5x8_465': 39.26991, 'U24_LA_14122_465': 92.04757, 'portal_L': 4232.22183} 0.0
+drawer withdraw {'CR-21.5_-21.5': 75.22018, 'CR-21.5_21.5': 75.22018, 'CR21.5_-21.5': 75.22018, 'CR21.5_21.5': 75.22018, 'LaserR': 30835.06018, 'Aft': 41396.41594} 0.0
+DT21 rise15_through_apron_off {} 6.0
+All 37 EE36 interface records matched
+lead vs SB50 lateral_0 [167.3371, 167.3371, 167.3371, 167.3371]
+lead vs SB50 lateral_25 [167.3371, 167.3371, 167.3371, 167.3371]
+lead vs PP45 lateral_0 [430.7343, 430.7343, 430.7343, 430.7343]
+lead vs PP45 lateral_25 [430.7343, 430.7343, 430.7343, 430.7343]
+SB50 under ({'rib-01': 2975.87303, 'tie1': 7518.42}, 0.0)
+PP45 under ({'rib-01': 514.70405, 'tie1': 672.672}, 0.0)
+preserving UA impacts controller ({'E25_UA': 328444.08}, 0.0)
+DT21 vs rail 0 0 apron clearance when registered 2.3999999999999773
+DT21 vs rail 2 44400.0 apron clearance when registered 0.0
+DT21 vs rail 4 88800.0 apron clearance when registered 0.0

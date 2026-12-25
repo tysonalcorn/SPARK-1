@@ -1,0 +1,45 @@
+batch,raw_usd,machine_h,paid_h,machine_usd,labor_usd,extra_burden_usd,external_usd,gap
+plate,747.23,20.0,32.66667,900.0,922.83,322.99,0,"Thin plate warp, tooling and 120T tooth finishing TBD"
+bar,439.7,12.22222,22.22222,550.0,627.78,219.72,0,"Form cutters, bearing bores, web distortion TBD"
+pins,55.29,5.55556,12.33333,194.44,348.42,121.95,0,"Gauge only. Formable grades for rivets, grinding and temper TBD"
+lathe,89.97,4.44444,10.38889,155.56,293.49,102.72,0,"Spline broach, jaws, spindle thread and actual alloy TBD"
+form,0.0,1.66667,4.77778,58.33,134.97,47.24,0,"Stock gauge, spring temper and forming tooling TBD"
+F3,159.05,3.33333,6.55556,150.0,185.19,64.82,0,"Baseline assumed alloy. Qualification, taps and inspection fixtures TBD"
+PETG,37.98,61.77567,11.17691,61.78,315.75,110.51,0,"No actual slice. Colors, coupon, supports and printer suitability TBD"
+PC,37.3,1.33333,4.5,20.0,127.12,44.49,0,"Forming stock only. Optical tooling, haze, impact and certification TBD"
+FR4,12.24,0.0,0.0,0.0,0.0,0.0,0,B019 and B097 conditional targets. B018 1 mm TBD. No PCBA labor or placement
+optical,0.0,1.17647,5.52941,17.65,156.21,54.67,0,"Materials, mold, optical process and finishing TBD"
+black,0.0,1.17647,3.05882,17.65,86.41,30.24,0,"Opaque material, coating and light leakage control TBD"
+soft,0.0,1.76471,6.11765,26.47,172.82,60.49,0,"Separate hardness, pitch, thickness, molding and stock TBD"
+bond,0.0,0.0,0.0,0.0,0.0,0.0,0,Process features only. Include in future joint qualification and assembly
+kit,0.0,0.0,0.0,0.0,0.0,0.0,0,Confirm kit contents before assigning additional cost
+loom,0.0,0.0,0.0,0.0,0.0,0.0,0,Carry only in harness quote. No separate labor or stock charge
+Review PETG,18.99,55.732,2.266667,55.73,86.45,0,0,Paid time includes 35% burden. Shared third spool.
+AUD-01,0.0,0.0,0.4,0.0,18.0,0,0,Listed in stock. Verify four-board lot and opposite SEL settings.
+AUD-02,0.0,0.0,0.083333,0.0,3.75,0,0,Listed in stock. 4 ohm 5 W speaker. No common speaker return.
+AUD-03,0.0,0.0,0.133333,0.0,6.0,0,0,Headerless option listed in stock. Dedicated body audio only.
+AUD-04,0.0,0.0,0.1,0.0,4.5,0,0,Indexed stock. Low-level 4PDT. Transition behavior and redundant inhibition unresolved.
+AUD-05,0.0,0.0,0.083333,0.0,3.75,0,0,TI 1 to 99 tier. Confirm carrier and single cut MOQ. Two clocks only.
+AUD-06,0.0,0.0,0.1,0.0,4.5,0,0,Listed in stock. Includes terminal and clamps. Check heat and isolation.
+AUD-07,0.0,0.0,0.066667,0.0,3.0,0,0,Newark single tier from UK stock. Supervise indication and actual power independently.
+S-AD_Amp_clamp_-1,0.0,0.0,0.0,0.0,0.0,0,0,Terminal block includes two clamping positions. No second purchase.
+S-AD_Amp_insulating_pad,3.0,0.0,0.05,0.0,2.25,0,0,One 20 x 20 x 2 coupon for 16 x 14 pad. Verify puncture insulation and amplifier thermal path.
+S-AD_Front_saddle,60.96,2.333333,4.0,81.666667,180.0,0,0,Conditional pooled supplier minimum. Check tool reach and internal corners before quoting.
+S-AD_Guard_bond,3.0,0.0,0.083333,0.0,3.75,0,0,One 50 x 50 coupon yields one OD46 ring. Confirm peel and independent guard retention.
+S-AD_Lamp_sleeve,2.0,0.0,0.083333,0.0,3.75,0,0,Single 10 x 10 x 3 blank for 6.2 OD. Check lens light path and insulation.
+S-AD_Mute_4PDT_solder_carrier,2.24,0.0,0.2,0.0,9.0,0,0,One projected 3-copy lot. Price sensitivity only until actual routing DFM and minimum known.
+S-AD_Mute_bond_pad,1.0,0.0,0.05,0.0,2.25,0,0,20 x 15 x 0.6 coupon yields one 17 x 11 outline. Validate peel and actuator loads.
+S-AD_Pico_M1.6x8_0,0.0,0.0,0.066667,0.0,3.0,0,0,US four-piece tier. Check 3 mm head against 2.98 gauge and 3 mm nominal insertion. Separate from S30-B221.
+S-AD_Pico_insulator_0,2.0,0.166667,0.333333,5.833333,15.0,0,0,One 6 mm diameter x 50 rod offcut. Turn OD3.9 bore 1.9 x 4. Four pieces plus kerfs and grip. Verify insulation.
+S-AD_Seal_0,4.0,0.0,0.166667,0.0,7.5,0,0,25 x 35 coupon for four 9 x 14 blanks. Family reference only. Determine free gauge to reach 1.2 installed while leaving ports clear.
+S-AD_Speaker_M2.5x8_0,0.0,0.0,0.066667,0.0,3.0,0,0,One pack shown. Three used seven spare. Verify head diameter height drive pitch and thread engagement.
+S-AD_Speaker_back_cup,0.35,1.0,0.166667,2.0,7.5,0,0,Budget 14 g. Confirm shell thickness acoustic seal support access and print orientation.
+S-AD_Speaker_guard,5.0,0.0,0.133333,0.0,6.0,0,27,One 60 x 60 x 0.6 sheet blank yields one OD46 disc. Includes outsourced pattern and edge cutting allowance. Deburr and prove retention.
+S-AD_Speaker_rear_seal,3.0,0.0,0.083333,0.0,3.75,0,0,50 x 50 coupon yields one OD41.2 seal. Check 0.5 compressed stack.
+S-AD_Speaker_retainer,0.1,0.3,0.1,0.6,4.5,0,0,Budget 4 g. Verify flatness rim preload and screwdriver clearance.
+S-AD_Speaker_seal,3.0,0.0,0.083333,0.0,3.75,0,0,50 x 50 coupon yields one OD40 seal. Check 0.7 compressed stack separately.
+S-AD_Speaker_wire_gland,4.0,0.0,0.166667,0.0,7.5,0,0,One 20 x 8 x 5 elastomer coupon for 16 x 5.2 x 3.37 gland. No strain relief credit without pull proof.
+S-AD_bolt-46,0.0,0.0,0.05,0.0,2.25,0,0,M8 x 1.25 x 16 bare button head. Confirm tapped support. Exclude kit nut.
+S-J24_audio,10.6,0.166667,0.666667,5.833333,30.0,0,0,Pooled cut. One 12.7 x 24 x 152.4 strip. Verify counterbores and M8 thread engagement.
+S-J24_sound-1_M5x10,0.0,0.0,0.05,0.0,2.25,0,0,Check head 9.32 x 2.63 vs 9.2 x 2.75 gauge. Separate screw and nut.
+S-J24_sound-1_nut,0.0,0.0,0.033333,0.0,1.5,0,0,9 x 9 x 3 M5 x 0.8. Verify slide-in access and slot load. Additional to named positions.

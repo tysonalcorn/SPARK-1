@@ -1,0 +1,41 @@
+fault,variant,stations,unsupported,no_surface,least_mm,release
+baseline,static,1624,0,0,82.3164966,0
+baseline,guarded,1624,0,0,59.6186731,0
+baseline,side_pull,1624,0,0,59.6186731,0
+baseline,high_snag,1624,0,0,30.274067,0
+bed,static,1624,0,0,74.7402873,0
+bed,guarded,1624,0,0,51.6186731,0
+bed,side_pull,1624,0,0,51.6186731,0
+bed,high_snag,1624,0,0,30.274067,0
+both cages,static,1624,0,0,32.3164966,0
+both cages,guarded,1624,0,0,23.9730432,0
+both cages,side_pull,1624,0,0,15.0581336,0
+both cages,high_snag,1624,1079,0,-19.725933,0
+left,static,1624,0,0,32.3164966,0
+left,guarded,1624,0,0,23.9730432,0
+left,side_pull,1624,0,0,15.0581336,0
+left,high_snag,1624,1079,0,-19.725933,0
+right,static,1624,0,0,37.0,0
+right,guarded,1624,0,0,28.3829532,0
+right,side_pull,1624,0,0,18.7132415,0
+right,high_snag,1624,1052,0,-19.0159012,0
+rear,static,1624,0,0,26.7402873,0
+rear,guarded,1624,0,0,3.6186731,0
+rear,side_pull,1624,0,0,3.6186731,0
+rear,high_snag,1624,0,0,3.6186731,0
+front,static,1624,0,0,55.7402873,0
+front,guarded,1624,0,0,32.6186731,0
+front,side_pull,1624,0,0,32.6186731,0
+front,high_snag,1624,0,0,14.9087803,0
+heel,static,1624,0,0,51.7402873,0
+heel,guarded,1624,0,0,28.6186731,0
+heel,side_pull,1624,0,0,28.6186731,0
+heel,high_snag,1624,0,0,28.6186731,0
+bed without vehicle contact,static,1624,72,0,-31.2597127,0
+bed without vehicle contact,guarded,1624,158,0,-54.3813269,0
+bed without vehicle contact,side_pull,1624,158,0,-54.3813269,0
+bed without vehicle contact,high_snag,1624,1624,0,-54.3813269,0
+common bench,static,1624,1603,1052,-154.1147319,0
+common bench,guarded,1624,1624,1052,-174.0972884,0
+common bench,side_pull,1624,1624,1052,-174.0972884,0
+common bench,high_snag,1624,1624,1052,-174.0972884,0

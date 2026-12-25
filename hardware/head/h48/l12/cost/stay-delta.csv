@@ -1,0 +1,12 @@
+line,item,installed_qty_delta,usd_per_order_unit,purchase_delta_usd,internal_process_delta_usd,external_process_delta_usd,basis,source,cad_ids
+S30-B105,Lower stay halves,-4,process,0,-133.74929,-184.88424,removed,code.csv,B2_lower_-1_-1|B2_lower_-1_1|B2_lower_1_-1|B2_lower_1_1
+S30-B106,Upper stay halves,-4,process,0,-134.16793,-185.30006,removed,code.csv,B2_upper_-1_-1|B2_upper_-1_1|B2_upper_1_-1|B2_upper_1_1
+S30-B109,Conical seat pieces,-16,process,0,-91.7249,-126.03614,removed,code.csv,L_seat__0_0|L_seat__0_1|L_seat__1_0|L_seat__1_1|L_seat__2_0|L_seat__2_1|L_seat__3_0|L_seat__3_1|L_seat__4_0|L_seat__4_1|L_seat__5_0|L_seat__5_1|L_seat__6_0|L_seat__6_1|L_seat__7_0|L_seat__7_1
+S30-B171,SSK-M5-18-A2-BL,-4,1.46,-5.84,0,0,removed,../../l10/head-offers.csv,B2_anchor_-1_-1|B2_anchor_-1_1|B2_anchor_1_-1|B2_anchor_1_1
+S30-B172,SSK-M4-10-10.9-Z,-4,0.66,-2.64,0,0,removed,../../l10/head-offers.csv,B2_crown_-1_-1|B2_crown_-1_1|B2_crown_1_-1|B2_crown_1_1
+S30-B175,Bolt Depot 6394,-8,0.09,-0.72,0,0,removed,../../l10/head-offers.csv,B2_splice_-1_-1_924|B2_splice_-1_-1_936|B2_splice_-1_1_924|B2_splice_-1_1_936|B2_splice_1_-1_924|B2_splice_1_-1_936|B2_splice_1_1_924|B2_splice_1_1_936
+S30-B225,Bolt Depot 6381,-16,0.06,-0.96,0,0,removed,../../l10/head-offers.csv,Q12_M3x12_0_0|Q12_M3x12_0_1|Q12_M3x12_1_0|Q12_M3x12_1_1|Q12_M3x12_2_0|Q12_M3x12_2_1|Q12_M3x12_3_0|Q12_M3x12_3_1|Q12_M3x12_4_0|Q12_M3x12_4_1|Q12_M3x12_5_0|Q12_M3x12_5_1|Q12_M3x12_6_0|Q12_M3x12_6_1|Q12_M3x12_7_0|Q12_M3x12_7_1
+H12_strut,Online Metals 1113,4,9.12,9.12,178.4375,213.333333,One 24 in lot plus machining,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-square-bar-6061-t6511-extruded/pid/1113,H12_bar_-1_-1|H12_bar_-1_1|H12_bar_1_-1|H12_bar_1_1
+H12_top,SSK-M4-12-10.9-Z,4,TBD,TBD,0,0,Unknown pack and price,https://accu-components.com/us/countersunk-socket-head-screws/495099-SSK-M4-12-10-9-Z,H12_top_-1_-1|H12_top_-1_1|H12_top_1_-1|H12_top_1_1
+H12_foot,SSK-M5-16-10.9-Z,4,TBD,TBD,0,0,Unknown pack and price,https://accu-components.com/us/countersunk-socket-head-screws/495106-SSK-M5-16-10-9-Z,H12_foot_-1_-1|H12_foot_-1_1|H12_foot_1_-1|H12_foot_1_1
+H12_cap,Bolt Depot 6380,16,0.06,0.96,0,0,Increment from 6 to 22 pieces,https://boltdepot.com/Product-Details?product=6380,H12_M3_0_0|H12_M3_0_1|H12_M3_1_0|H12_M3_1_1|H12_M3_2_0|H12_M3_2_1|H12_M3_3_0|H12_M3_3_1|H12_M3_4_0|H12_M3_4_1|H12_M3_5_0|H12_M3_5_1|H12_M3_6_0|H12_M3_6_1|H12_M3_7_0|H12_M3_7_1

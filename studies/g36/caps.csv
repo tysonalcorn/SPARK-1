@@ -1,0 +1,5 @@
+scenario,vendor,sku,diameter_mm,pitch_mm,length_under_head_mm,required_ea,order_unit,ea_per_unit,units,unit_USD,ext_USD,class,finish,standard,full_thread,hex_AF_mm,head_d_min_mm,head_d_max_mm,head_h_min_mm,head_h_max_mm,source_day,source_URL
+G36,Bolt Depot,6507,4,0.7,12,8,each,1,8,0.13,1.04,12.9,black oxide,DIN 912/ISO 4762,yes,3,6.78,7.22,3.82,4.00,2026-12-25,https://boltdepot.com/Product-Details?product=6507
+G36,Bolt Depot,6542,6,1.0,30,8,each,1,8,0.22,1.76,12.9,black oxide,DIN 912/ISO 4762,yes,5,9.78,10.22,5.70,6.00,2026-12-25,https://boltdepot.com/Product-Details?product=6542
+G36,Bolt Depot,6563,8,1.25,30,2,each,1,2,0.36,0.72,12.9,black oxide,DIN 912/ISO 4762,yes,6,12.73,13.27,7.64,8.00,2026-12-25,https://boltdepot.com/Product-Details?product=6563
+G36,Bolt Depot,6565,8,1.25,40,4,each,1,4,0.42,1.68,12.9,black oxide,DIN 912/ISO 4762,no,6,12.73,13.27,7.64,8.00,2026-12-25,https://boltdepot.com/Product-Details?product=6565

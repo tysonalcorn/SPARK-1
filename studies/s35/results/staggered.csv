@@ -1,0 +1,74 @@
+mode,item,hits,release
+candidate,J11_N,,0
+candidate,J11_N0_fix0,,0
+candidate,J11_N0_fix1,,0
+candidate,J11_N0_pcb,,0
+candidate,J11_N0_tof,,0
+candidate,J11_N1_fix0,,0
+candidate,J11_N1_fix1,,0
+candidate,J11_N1_pcb,,0
+candidate,J11_N1_tof,,0
+candidate,J11_N2_fix0,,0
+candidate,J11_N2_fix1,,0
+candidate,J11_N2_pcb,,0
+candidate,J11_N2_tof,,0
+candidate,J11_shelf0,,0
+candidate,J11_shelf1,,0
+candidate,J11_shelf,,0
+driver 1.70,-16,T8_L1_leaf=22.698007,0
+leaf off 1.70,-16,,0
+driver 2.75,-16,T8_L1_leaf=59.395736,0
+leaf off 2.75,-16,,0
+driver 3.50,-16,T8_L1_leaf=96.211275,0
+leaf off 3.50,-16,,0
+driver 4.50,-16,T8_L1_leaf=159.043128 T28_keeper_R=0.017354 J11_N0_fix0=2.501816 J11_N0_fix1=2.501816,0
+leaf off 4.50,-16,T28_keeper_R=0.017354 J11_N0_fix0=2.501816 J11_N0_fix1=2.501816,0
+material missing z495,-16,,0
+material missing z496,-16,,0
+material missing z497,-16,,0
+material missing z498,-16,,0
+driver 1.70,16,T8_L1_leaf=22.698007,0
+leaf off 1.70,16,,0
+driver 2.75,16,T8_L1_leaf=59.395736,0
+leaf off 2.75,16,,0
+driver 3.50,16,T8_L1_leaf=96.211275,0
+leaf off 3.50,16,,0
+driver 4.50,16,T8_L1_leaf=159.043128 T28_keeper_L=0.017354,0
+leaf off 4.50,16,T28_keeper_L=0.017354,0
+material missing z495,16,,0
+material missing z496,16,,0
+material missing z497,16,,0
+material missing z498,16,,0
+M2 straight,J11_N0_fix0,,0
+M2 straight,J11_N0_fix1,,0
+M2 straight,J11_N1_fix0,,0
+M2 straight,J11_N1_fix1,,0
+M2 straight,J11_N2_fix0,,0
+M2 straight,J11_N2_fix1,,0
+wire slot,-22,,0
+wire slot,0,,0
+wire slot,22,,0
+pupil,-6.410023 -1.50 478,,0
+pupil,-6.410023 1.50 478,,0
+pupil,-6.350000 -1.50 478,,0
+pupil,-6.350000 1.50 478,,0
+pupil,6.350000 -1.50 478,,0
+pupil,6.350000 1.50 478,,0
+pupil,6.410023 -1.50 478,,0
+pupil,6.410023 1.50 478,,0
+pupil,-6.410023 -1.50 473,,0
+pupil,-6.410023 1.50 473,,0
+pupil,-6.350000 -1.50 473,,0
+pupil,-6.350000 1.50 473,,0
+pupil,6.350000 -1.50 473,,0
+pupil,6.350000 1.50 473,,0
+pupil,6.410023 -1.50 473,,0
+pupil,6.410023 1.50 473,,0
+pupil,-6.410023 -1.50 483,,0
+pupil,-6.410023 1.50 483,,0
+pupil,-6.350000 -1.50 483,,0
+pupil,-6.350000 1.50 483,,0
+pupil,6.350000 -1.50 483,,0
+pupil,6.350000 1.50 483,,0
+pupil,6.410023 -1.50 483,,0
+pupil,6.410023 1.50 483,,0

@@ -1,0 +1,42 @@
+# One parked S30 head and fixed audio
+
+**Planning comparison, USD, reviewed 2026-12-25 UTC.** Conditional estimates for one unit. No RFQ, purchase, fabrication, installation or motion approval. These partials already contain canonical vehicle prices. Never add them to a vehicle rollup.
+
+**First compare material supply with the shop.** If the shop accepts equivalent customer stock and the landed savings survive freight, the nominal saving is $617.03 before considering owner work. The much smaller owner advantage can disappear with printer costs, supervision, rejected panels or a shop handoff fee.
+
+| [Mutually exclusive plans](scenarios.csv) | USD partial | Paid hours | Owner active hours |
+|---|---:|---:|---:|
+| [L10-F](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/procurement.md), pooled materials | 9,560.22 | 129.19 | — |
+| L10-F with separate audio minimum | 9,677.26 | 129.19 | — |
+| Same work, joint NOX cuts | 8,943.19 | 129.19 | — |
+| Joint cuts, separate finish lots and revised skin time, paid | 9,048.81 | 130.13 | — |
+| Same finish lots, nine owner panels | 8,901.18 | 127.03 | 3.10 |
+| Owner panels with one spare spool | 8,920.17 | 127.03 | 3.10 |
+
+## Buy once
+
+- [Orders](orders.csv) covers 85 head offer groups and 13 fixed audio carry, buy or bundled entries. Use order cost once. Allocated piece value and surplus only describe pack economics. Head groups include $487.4029 cash assumptions versus $455.5433 allocated. Audio includes $49.93 carried and $11.06 additional. Of this head total, $209.2904 spans groups with commercial or historical allowances including mixed groups, $261.6525 is solely canonical reference and $16.46 covers remaining listing and additional purchase groups. Read the basis field and [line-level classifications](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/order-index.csv) before relying on a number. Commercial and historical allowances lack firm offers. Seven groups lack a USD amount, including two foreign comparisons. Review fasteners already share their assigned lots.
+- [Stock](stock.csv) lists **alternative** lots. Burn means the reserved footprint or cut including waste, valued pro rata. No residual credit. Follow the [blank schedule](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/costmake/blanks.csv) for individual reservations. Keep the pin, lathe and F3 lots. Substitute only the ½ × 12 × 48 in 6061-T651 plate ($377.51) and 4 × 4 × 24 in 6061-T6511 square ($192.76). Add 6 in lengths of 3 × 4 and ½ × 5½ in flat bar for audio ($60.57 and $10.62). The $641.46 basket exceeds the $180 minimum. NOX links in the table may open a default length. Select the stated length when comparing. Confirm certificates, saw tolerances, grade, delivery and shop acceptance. The separate audio scenario preserves the original L10-F prices. The refreshed 18 in standalone saddle alternative in stock.csv is informational.
+- [Paid process](process.csv) separates labor and equipment occupancy, which overlap. [Head assumptions](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/costmake/README.md) use $28.25/h plus 35% and separate machine cost. Review PETG includes burden in labor, 136 minutes, $55.73 machine and one $18.99 spool after pooling. Fractional [review charges](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/review-groups.csv) are superseded. [Audio](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/costaudio/README.md) uses $45/h labor, $35/h machining and $2/h printing. Speaker guard stock carries $5 with $27 outsourced. Replace overlapping charges when seeking a loaded shop quote. A zero is an excluded or unresolved amount unless explicitly bundled.
+
+## Owner scope and stop conditions
+
+[Only nine detached cosmetic panels](shell.csv) qualify for this comparison, pending confirmation that they have no guarding, restraint, load or privacy function. Keep qualified providers responsible for machining, bearings, stops and independent retention, protective quadrants, mast, optical parts, audio, controls, loom, PCBA and final installation. Leave the machine isolated. No home lifting or in-place trial. If any panel has a safety function, lacks a validated file or fails inspection, retain the paid route and reassess.
+
+1. Match the exact revision and mesh to [the print register](../../../../../print/index.csv). Historical figures are comparisons only. Require an approved material and printer profile, fresh oriented capacity and support checks, coupon and dimensional review, visible finish match and acceptance by the installer. No fresh slice or trial here.
+2. Keep original shop setups. Remove 44.64 proxy printer hours at 18 g/h, plus 3/19 of core finish hours adjusted for yield, 4% core panel attendance and six eight-minute review operations. Both revised plans replace this with 817.19 g historical feed divided by 85% yield, **961.40 g and 39.18 machine hours**, 20 minutes setup, eight minutes per panel and 4% active attendance. Seven spools replace three pooled test-color spools and the $0.45 audio allocation. Shop ink, gray, orange, ivory and navy are provisional finish groups. Ivory for the detached panels is a separate lot. PETG HF pricing only proxies PETG Pro. Below 81.72% yield budget a second panel spool.
+3. Owner assumes an existing suitable machine, 250 W at $0.20/kWh plus $0.20/h wear. Paid case uses $1/h machine and loaded labor. The $147.63 difference values owner time at zero. Break-even is $47.61 per active hour or about $3.63/h if all running time plus handling is reserved. Follow required supervision. Core shop time sensitivity alone is about ±$1,676 for ±25%, far larger than the owner saving.
+
+## Independent studies
+
+[Options](options.csv) stays separate. Choose at most one assembly-service sensitivity ($68.16 or $135.70), excluding substrates and parts. Require DFM, inspected assembly and independent privacy checks.
+
+- [K10](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/neck/BOM.csv) replaces F3. Signed batch difference **+$410.68** includes K05 once, conditional on 30.4 mm of suitable pin-bar remnant. 4140 is a price proxy. Certified 42CrMo4 +QT, washer hardness, preload and arrest proof remain open. Alternative M8 lots ($247.40/400 Aspen or $34/100 Bossard, four required), coupons and qualification are excluded.
+- [Survey](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/survey-delta.csv) is **$2,896.59 gross** before credits, with $74.90 listed purchases. SN10 and SN17 reuse existing sensors. Retire prior rear yoke and replaced trim before computing any vehicle delta. SN21, alternative SN22 and SN23 remain open. Reserve a 272 × 50 mm bridge from the 90.4 mm end strip and 376 mm of an 18 in round for eight turned pieces. Allow one hour bridge and ten minutes per turned piece before 90% yield, plus setup and inspection. SN12 and SN20 consume compatible shop remnants at 18 g/h. Independent stock would require three more spools.
+- SN18 and SN19 share one $839.24 127 × 304.8 × 304.8 mm plate, about 31.9 kg. Industrial handling only. Reserve 160 × 248 and 88 × 192 mm footprints side by side. Estimate roughing from reserved volume less [CAD volume](https://github.com/tysonalcorn/SPARK-1/blob/7637ac60ade4de3295843c39e505424480a096f1/hardware/head/h48/l10/design/change.csv) at 10 cm³/min plus one hour finishing each, divided by 0.90. Allow three hours setup, 80% attendance and one hour inspection per carrier. Require CAM, reach, fixturing, distortion and retention review. Reject stock and special tooling excluded.
+
+Unpriced protection, sensor and overspeed chain, rotary interface, terminated harnesses, independent mute, optical process, assembly, qualification, design, freight, taxes and commercial margin remain open. No complete robot cost follows.
+
+## Reproduce
+
+Run `python3 -B compare.py` here to byte-check six tables against sibling L10-F and S30 data. Add `--bom /path/to/BOM.csv` for the pinned 712-row register check, including the original 21 fields of 288 Head and Audio entries. The 279 Vehicle rows cover 807 CAD records. Only `--write` regenerates these CSVs.

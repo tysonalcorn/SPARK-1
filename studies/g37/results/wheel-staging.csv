@@ -1,0 +1,59 @@
+stage,id,against,hits,mm3,conflicts,gap_mm,nearest,release
+mounted,M6_L_0,2155,0,0,,,,0
+mounted,M6_L_1,2155,0,0,,,,0
+mounted,M6_L_2,2155,0,0,,,,0
+mounted,M6_L_3,2155,0,0,,,,0
+mounted,M6_L_4,2155,0,0,,,,0
+mounted,M6_R_0,2155,0,0,,,,0
+mounted,M6_R_1,2155,0,0,,,,0
+mounted,M6_R_2,2155,0,0,,,,0
+mounted,M6_R_3,2155,0,0,,,,0
+mounted,M6_R_4,2155,0,0,,,,0
+mounted,hub_L,2155,0,0,,,,0
+mounted,hub_R,2155,0,0,,,,0
+mounted,ports_L,2155,0,0,,,,0
+mounted,ports_R,2155,0,0,,,,0
+mounted,rotor_L,2155,0,0,,,,0
+mounted,rotor_R,2155,0,0,,,,0
+mounted,tire_L,2155,0,0,,,,0
+mounted,tire_R,2155,0,0,,,,0
+mounted,yoke_L,2155,0,0,,,,0
+mounted,yoke_R,2155,0,0,,,,0
+to removable rear skin,yoke_L,2,0,0,,1.0,T8_L0_rear_L,0
+to removable rear skin,yoke_R,2,0,0,,1.0,T8_L0_rear_R,0
+portal driver,forkbolt_R_aft_0,33,0,0,,,,0
+portal screw,forkbolt_R_aft_0,33,0,0,,,,0
+portal driver,forkbolt_R_aft_1,33,0,0,,,,0
+portal screw,forkbolt_R_aft_1,33,0,0,,,,0
+portal driver,forkbolt_R_fore_0,33,0,0,,,,0
+portal screw,forkbolt_R_fore_0,33,0,0,,,,0
+portal driver,forkbolt_R_fore_1,33,0,0,,,,0
+portal screw,forkbolt_R_fore_1,33,0,0,,,,0
+loose wheel driver,M6_R_0,19,0,0,,,,0
+loose wheel screw,M6_R_0,19,0,0,,,,0
+loose wheel driver,M6_R_1,19,0,0,,,,0
+loose wheel screw,M6_R_1,19,0,0,,,,0
+loose wheel driver,M6_R_2,19,0,0,,,,0
+loose wheel screw,M6_R_2,19,0,0,,,,0
+loose wheel driver,M6_R_3,19,0,0,,,,0
+loose wheel screw,M6_R_3,19,0,0,,,,0
+loose wheel driver,M6_R_4,19,0,0,,,,0
+loose wheel screw,M6_R_4,19,0,0,,,,0
+portal driver,forkbolt_L_aft_0,33,0,0,,,,0
+portal screw,forkbolt_L_aft_0,33,0,0,,,,0
+portal driver,forkbolt_L_aft_1,33,0,0,,,,0
+portal screw,forkbolt_L_aft_1,33,0,0,,,,0
+portal driver,forkbolt_L_fore_0,33,0,0,,,,0
+portal screw,forkbolt_L_fore_0,33,0,0,,,,0
+portal driver,forkbolt_L_fore_1,33,0,0,,,,0
+portal screw,forkbolt_L_fore_1,33,0,0,,,,0
+loose wheel driver,M6_L_0,19,0,0,,,,0
+loose wheel screw,M6_L_0,19,0,0,,,,0
+loose wheel driver,M6_L_1,19,0,0,,,,0
+loose wheel screw,M6_L_1,19,0,0,,,,0
+loose wheel driver,M6_L_2,19,0,0,,,,0
+loose wheel screw,M6_L_2,19,0,0,,,,0
+loose wheel driver,M6_L_3,19,0,0,,,,0
+loose wheel screw,M6_L_3,19,0,0,,,,0
+loose wheel driver,M6_L_4,19,0,0,,,,0
+loose wheel screw,M6_L_4,19,0,0,,,,0

@@ -1,0 +1,24 @@
+lot,unit,count,units_per_lot,reserved,balance,cash_usd,burned_usd,residual_usd,reference,note
+plate-1,mm2,1,371612.16,257821.091708,113791.068292,747.23,518.421287,228.808713,https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651-domestic/pid/24273,Rectangle sum. End strip 90.4 mm. Other gaps may be unusable.
+bar-1,mm,1,609.6,562.8502,46.7498,439.7,405.979713,33.720287,https://www.onlinemetals.com/en/buy/aluminum/4-aluminum-square-bar-6061-t6511-extruded/pid/12866,Full cross section including facing and kerf.
+F3-1,mm,1,609.6,596.0,13.6,159.05,155.50164,3.54836,https://www.onlinemetals.com/en/buy/aluminum/1-5-x-3-aluminum-rectangle-bar-6061-t6511-extruded/pid/7020,Full cross section including facing and kerf.
+pins-1,mm,1,304.8,294.78,10.02,18.43,17.824132,0.605868,https://www.onlinemetals.com/en/buy/alloy-steel/0-625-alloy-steel-round-bar-4140-cold-finished-heat-treated/pid/mp-00002456,Full cross section including facing and kerf.
+pins-2,mm,1,304.8,289.8,15.0,18.43,17.523012,0.906988,https://www.onlinemetals.com/en/buy/alloy-steel/0-625-alloy-steel-round-bar-4140-cold-finished-heat-treated/pid/mp-00002456,Full cross section including facing and kerf.
+pins-3,mm,1,304.8,199.4,105.4,18.43,12.056896,6.373104,https://www.onlinemetals.com/en/buy/alloy-steel/0-625-alloy-steel-round-bar-4140-cold-finished-heat-treated/pid/mp-00002456,Full cross section including facing and kerf.
+lathe-1,mm,1,304.8,147.1,157.7,89.97,43.420561,46.549439,https://www.onlinemetals.com/en/buy/alloy-steel/2-000-alloy-steel-round-bar-4140-cold-finished-heat-treated/pid/mp-00002444,Full cross section including facing and kerf.
+NOX-plate-1,mm2,1,371612.16,257821.091708,113791.068292,377.51,261.912959,115.597041,https://noxmetals.com/products/6061-t651-plate-0-5x12x48-inch?compliance=dfars,Alternate only. Replaces corresponding whole lot.
+NOX-bar-1,mm,1,609.6,562.8502,46.7498,192.76,177.97737,14.78263,https://noxmetals.com/products/6061-t6511-flat-bar-4x4x12-inch,Alternate only. Replaces corresponding whole lot.
+NOX-audio-saddle,mm,1,152.4,152.4,0.0,60.57,60.57,0.0,https://noxmetals.com/products/6061-t6511-flat-bar-3x4x12-inch,3 × 4 in. Single six-inch cut.
+NOX-audio-strip,mm,1,139.7,27,112.7,10.62,2.052541,8.567459,https://noxmetals.com/products/6061-t6511-flat-bar-0-5x5-5x12-inch,Width used includes 24 mm + 3 kerf. Four future strips possible.
+NOX-audio-saddle-alone,mm,1,457.2,152.4,304.8,176.86,58.953333,117.906667,https://noxmetals.com/products/6061-t6511-flat-bar-3x4x12-inch,Standalone alternative only. 18 in price to clear minimum with strip.
+B045 forming,mm2,1,371612.16,25600,346012.16,37.3,2.569561,34.730439,https://www.homedepot.com/p/308668846,160 mm square trial blank for 113.1 mm projected diameter. Verify fixture land and thinning. No optical or guard approval.
+B019,boards,1,3,1,2,9.21,3.07,6.14,https://docs.oshpark.com/services/two-layer/,Conditional 1.6 mm prototype. B018 excluded.
+B097,boards,1,3,1,2,3.03,1.01,2.02,https://docs.oshpark.com/services/two-layer/,Conditional 1.6 mm prototype.
+Audio mute,boards,1,3,1,2,2.24,0.746667,1.493333,https://docs.oshpark.com/services/two-layer/,Inside audio allowance. Routing unresolved.
+L10 pooled head,g,3,1000,2115.143088,884.856912,56.97,40.166567,16.803433,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Single test color price proxy. No audio.
+shop ink,g,1,1000,137.957353,862.042647,18.99,2.61981,16.37019,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Separate finish allowance. Confirm actual resin and color.
+shop ivory,g,1,1000,74.922946,925.077054,18.99,1.422787,17.567213,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Separate finish allowance. Confirm actual resin and color.
+shop navy,g,2,1000,1104.137997,895.862003,37.98,20.967581,17.012419,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Separate finish allowance. Confirm actual resin and color.
+shop orange,g,1,1000,5.683824,994.316176,18.99,0.107936,18.882064,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Separate finish allowance. Confirm actual resin and color.
+shop steel gray,g,1,1000,6.892647,993.107353,18.99,0.130891,18.859109,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Separate finish allowance. Confirm actual resin and color.
+shell ivory,g,1,1000,961.398706,38.601294,18.99,18.256961,0.733039,https://us.store.bambulab.com/products/petg-hf?id=654943233990885389,Historical PETG Pro demand at comparison price only.

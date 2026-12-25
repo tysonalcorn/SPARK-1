@@ -1,0 +1,21 @@
+treatment,scope,internal_usd,external_usd
+retained,buys,446.3329,446.3329
+retained,carry,1460.90819,1460.90819
+retained,family setup,398.62919,483.5625
+retained,minimum lots,600.47,600.47
+retained,process PETG,199.00655,199.00655
+retained,process bar,416.28449,546.60385
+retained,process form,43.65579,62.22222
+retained,process lathe,187.45344,240.26592
+retained,process pins,304.89187,423.41744
+retained,process plate,1211.39401,1639.86333
+conditional,excess lots,229.0,229.0
+released,buys,110.46,110.46
+released,process PETG,96.88729,96.88729
+released,process bar,460.68349,594.09565
+released,process form,118.98564,168.88888
+released,process lathe,213.66745,282.44459
+released,process pins,155.31182,213.69274
+released,process plate,445.09348,598.97075
+released,process stays,178.4375,213.333333
+released,rail,969.74,969.74

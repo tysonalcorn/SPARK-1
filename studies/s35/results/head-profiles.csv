@@ -1,0 +1,244 @@
+line,id,part,size_mm,path,axis,thickness_mm,edges,inner_loops,difference_mm3,release
+S30-B105,B2_lower_-1_-1,Lower stay halves,12.0000 12.0000 57.0000,keep unresolved,,,,,,0
+S30-B106,B2_upper_-1_-1,Upper stay halves,12.0000 12.0000 60.7000,keep unresolved,,,,,,0
+S30-B105,B2_lower_-1_1,Lower stay halves,12.0000 12.0000 57.0000,keep unresolved,,,,,,0
+S30-B106,B2_upper_-1_1,Upper stay halves,12.0000 12.0000 60.7000,keep unresolved,,,,,,0
+S30-B105,B2_lower_1_-1,Lower stay halves,12.0000 12.0000 57.0000,keep unresolved,,,,,,0
+S30-B106,B2_upper_1_-1,Upper stay halves,12.0000 12.0000 60.7000,keep unresolved,,,,,,0
+S30-B105,B2_lower_1_1,Lower stay halves,12.0000 12.0000 57.0000,keep unresolved,,,,,,0
+S30-B106,B2_upper_1_1,Upper stay halves,12.0000 12.0000 60.7000,keep unresolved,,,,,,0
+S30-B129,B2_locknut,Lower M40-class spindle nut,45.0000 45.0000 5.0000,ring geometry,Z,5.0,2,1,0.0,0
+S30-B128,B2_6808_clip_0,6808 retention clips,53.6000 53.5580 1.1000,thin profile,Z,1.1,4,0,0.0,0
+S30-B128,B2_6808_clip_1,6808 retention clips,53.6000 53.5580 1.1000,thin profile,Z,1.1,4,0,0.0,0
+S30-B143,L_cup,Bearing cup,78.0000 78.0000 34.0000,keep unresolved,,,,,,0
+S30-B130,B2_pilot,Wheel pilot,52.0000 52.0000 4.0000,inspect section,Z,4.0,8,7,0.0,0
+S30-B142,L_120T_blank,120T HTD 3M wheel blank,114.5916 114.5916 11.0000,keep unresolved,,,,,,0
+S30-B144,L_spindle,Hollow yaw spindle Ø40/32,62.0000 62.0000 41.5000,keep unresolved,,,,,,0
+S30-B111,B2_keeper_-1,Hinge bearing keeper plates,30.0000 1.9500 21.7000,thin profile,Y,1.95,11,3,0.0,0
+S30-B113,B2_shim_60_-1,"Hinge shim set, 3 mm gauges",12.8000 3.0000 12.8000,ring geometry,Y,3.0,2,1,0.0,0
+S30-B113,B2_shim_68_-1,"Hinge shim set, 3 mm gauges",12.8000 2.5000 12.8000,ring geometry,Y,2.5,2,1,0.0,0
+S30-B127,L_stub_-1,Pitch stub shafts,19.5000 25.0000 19.5000,keep unresolved,,,,,,0
+S30-B111,B2_keeper_1,Hinge bearing keeper plates,30.0000 1.9500 21.7000,thin profile,Y,1.95,11,3,0.0,0
+S30-B113,B2_shim_60_1,"Hinge shim set, 3 mm gauges",12.8000 3.0000 12.8000,ring geometry,Y,3.0,2,1,0.0,0
+S30-B113,B2_shim_68_1,"Hinge shim set, 3 mm gauges",12.8000 2.5000 12.8000,ring geometry,Y,2.5,2,1,0.0,0
+S30-B124,L_fork_1,Fork sides,32.0000 8.0000 37.0000,keep unresolved,,,,,,0
+S30-B125,L_lug_1,Pitch lugs,26.0000 10.0000 36.7000,keep unresolved,,,,,,0
+S30-B133,DV_inner_spacer,Pinion spacer,8.7000 8.7000 2.8000,ring geometry,Z,2.8,2,1,0.0,0
+S30-B134,DV_keeper_0,Bearing keepers,36.0000 22.0000 1.0000,thin profile,Z,1.0,11,3,0.0,0
+S30-B134,DV_keeper_1,Bearing keepers,36.0000 22.0000 1.5000,thin profile,Z,1.5,11,3,0.0,0
+S30-B131,DV_bearing_beam,Pinion bearing beam,138.0000 42.0000 20.8000,keep unresolved,,,,,,0
+S30-B140,DV_yaw_cheek_-1,Yaw servo cheeks,7.4000 25.5000 40.5000,keep unresolved,,,,,,0
+S30-B136,DV_side_liner_-1,Drive liners,0.4350 6.0000 24.0000,thin profile,X,0.435,4,0,0.0,0
+S30-B140,DV_yaw_cheek_1,Yaw servo cheeks,7.4000 25.5000 40.5000,keep unresolved,,,,,,0
+S30-B136,DV_side_liner_1,Drive liners,0.4350 6.0000 24.0000,thin profile,X,0.435,4,0,0.0,0
+S30-B141,DV_yaw_sole,Servo sole plate,40.4000 50.6000 10.5000,keep unresolved,,,,,,0
+S30-B137,DV_sole_pad_-1,Drive sole pads,4.0000 17.0000 0.3000,thin profile,Z,0.3,4,0,0.0,0
+S30-B137,DV_sole_pad_1,Drive sole pads,4.0000 17.0000 0.3000,thin profile,Z,0.3,4,0,0.0,0
+S30-B138,DV_upper_pad,Drive upper pad,24.0000 14.0000 0.4000,thin profile,Z,0.4,4,0,0.0,0
+S30-B119,DV_slide_fixed,Pitch slide fixed half,49.0000 36.0000 6.0000,keep unresolved,,,,,,0
+S30-B121,DV_slide_side_pad_-1,Slide side pads,0.3350 24.0000 19.0000,thin profile,X,0.335,4,0,0.0,0
+S30-B121,DV_slide_side_pad_1,Slide side pads,0.3350 24.0000 19.0000,thin profile,X,0.335,4,0,0.0,0
+S30-B123,DV_slide_underpad,Slide lower pad,43.0000 29.0000 0.5000,thin profile,Z,0.5,4,0,0.0,0
+S30-B120,DV_slide_overpad,Slide upper pad,45.0000 10.0000 0.2500,thin profile,Z,0.25,4,0,0.0,0
+S30-B122,DV_slide_strap,Slide strap,54.5000 10.0000 29.3650,keep unresolved,,,,,,0
+S30-B118,DV_slide_carrier,Removable pitch carrier,52.5000 40.0000 35.4000,keep unresolved,,,,,,0
+S30-B147,J2_keeper_M26,M26 × 0.75 keeper,29.2000 29.2000 11.5000,ring geometry,Z,11.5,2,1,0.0,0
+S30-B151,J2_stator_pad_-1,Stator liners,22.9965 11.3000 26.7500,inspect section,Z,26.75,4,0,0.0,0
+S30-B151,J2_stator_pad_1,Stator liners,22.9965 11.3000 26.7500,inspect section,Z,26.75,4,0,0.0,0
+S30-B108,L_crown_plate,Crown plate 300 × 296.45 × 4 envelope,300.0000 296.4524 4.0000,keep unresolved,,,,,,0
+S30-B126,L_rotor,Rotor plate,105.0000 202.0000 4.0000,keep unresolved,,,,,,0
+S30-B109,L_seat__0_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__0_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__1_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__1_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__2_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__2_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__3_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__3_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__4_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__4_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__5_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__5_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__6_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__6_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__7_0,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B109,L_seat__7_1,Conical seat pieces,7.2000 7.2000 2.0000,ring geometry,Z,2.0,2,1,0.0,0
+S30-B158,H9_register_0,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B158,H9_register_1,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B158,H9_register_2,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B158,H9_register_3,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B157,H9_panel_3,"Retained skin sectors 3,5,7",146.2441 147.7845 151.9000,keep unresolved,,,,,,0
+S30-B158,H9_register_4,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B158,H9_register_5,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B157,H9_panel_5,"Retained skin sectors 3,5,7",74.7272 110.1165 151.9000,keep unresolved,,,,,,0
+S30-B158,H9_register_6,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B158,H9_register_7,Register pins Ø4 × 5,4.0000 4.0000 5.0000,pin geometry,Z,5.0,1,0,0.0,0
+S30-B157,H9_panel_7,"Retained skin sectors 3,5,7",123.9744 128.2417 151.9000,keep unresolved,,,,,,0
+S30-B156,H9_lid_rim,Intake rim,77.4000 77.4000 1.5000,keep unresolved,,,,,,0
+S30-B065,H9_cheek_rim,Opposite switch cheek rim,36.8348 35.6995 49.0000,keep unresolved,,,,,,0
+S30-B104,H9_Touch_insulating_pad,Touch insulating pad,17.0000 24.0000 1.5000,thin profile,Z,1.5,4,0,0.0,0
+S30-B101,H9_Pico_insulator_0,Pico insulating spacers,3.9000 3.9000 4.0000,ring geometry,Z,4.0,2,1,0.0,0
+S30-B101,H9_Pico_insulator_1,Pico insulating spacers,3.9000 3.9000 4.0000,ring geometry,Z,4.0,2,1,0.0,0
+S30-B101,H9_Pico_insulator_2,Pico insulating spacers,3.9000 3.9000 4.0000,ring geometry,Z,4.0,2,1,0.0,0
+S30-B101,H9_Pico_insulator_3,Pico insulating spacers,3.9000 3.9000 4.0000,ring geometry,Z,4.0,2,1,0.0,0
+S30-B098,H9_Mast_isolator_pad,Isolator pad,19.0000 13.0000 1.2000,thin profile,Z,1.2,8,0,0.0,0
+S30-B097,H9_Mast_isolation_PCB,Isolator PCB,23.0000 17.0000 1.6000,thin profile,Z,1.6,8,0,0.0,0
+S30-B103,H9_Stalk_flange_clamp,Stem clamp,34.0000 23.0000 5.0000,keep unresolved,,,,,,0
+S30-B012,H9_Flexible_antenna_stem,Flexible stem with integral tip,18.0000 18.0000 131.0000,keep unresolved,,,,,,0
+S30-B012,H9_Integral_antenna_cap,Flexible stem with integral tip,11.0000 11.0000 12.5000,keep unresolved,,,,,,0
+S30-B100,H9_Mast_touch_lead,Touch lead stub,1.1000 1.1000 123.0000,pin geometry,Z,123.0,1,0,0.0,0
+S30-B099,H9_Mast_touch_braid,Touch braid,3.7000 3.7000 12.0000,pin geometry,Z,12.0,1,0,0.0,0
+S30-B094,H9_Halo_carrier,Halo carrier,71.0000 71.0000 48.7071,keep unresolved,,,,,,0
+S30-B102,H9_RGB_tape,Ring adhesive tape,64.3514 64.6000 0.5000,thin profile,Z,0.5,4,0,0.0,0
+S30-B095,H9_Halo_diffuser_diaphragm,Halo diffuser diaphragm,56.9161 57.0000 29.1860,keep unresolved,,,,,,0
+S30-B096,H9_Halo_rim_bead,Halo rim bead,56.9161 57.0000 28.5510,keep unresolved,,,,,,0
+S30-B090,H9_CP_leg_0,Compute stack legs,6.0000 6.0000 50.0000,ring geometry,Z,50.0,2,1,0.0,0
+S30-B090,H9_CP_leg_1,Compute stack legs,6.0000 6.0000 50.0000,ring geometry,Z,50.0,2,1,0.0,0
+S30-B090,H9_CP_leg_2,Compute stack legs,6.0000 6.0000 50.0000,ring geometry,Z,50.0,2,1,0.0,0
+S30-B090,H9_CP_leg_3,Compute stack legs,6.0000 6.0000 50.0000,ring geometry,Z,50.0,2,1,0.0,0
+S30-B091,H9_CP_mast_isolator_0,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_mast_isolator_1,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_mast_isolator_2,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_mast_isolator_3,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_logic_isolator_0,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_logic_isolator_1,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_logic_isolator_2,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B091,H9_CP_logic_isolator_3,Converter spacers M2 × 6,3.9000 3.9000 6.0000,ring geometry,Z,6.0,2,1,0.0,0
+S30-B087,H9_CP_Pi_support_0,"Pi stand-offs, 8 mm",5.0000 5.0000 8.0000,ring geometry,Z,8.0,2,1,0.0,0
+S30-B089,H9_CP_bridge_post_0,Fan bridge posts,5.0000 5.0000 30.0000,keep unresolved,,,,,,0
+S30-B087,H9_CP_Pi_support_1,"Pi stand-offs, 8 mm",5.0000 5.0000 8.0000,ring geometry,Z,8.0,2,1,0.0,0
+S30-B089,H9_CP_bridge_post_1,Fan bridge posts,5.0000 5.0000 30.0000,keep unresolved,,,,,,0
+S30-B087,H9_CP_Pi_support_2,"Pi stand-offs, 8 mm",5.0000 5.0000 8.0000,ring geometry,Z,8.0,2,1,0.0,0
+S30-B089,H9_CP_bridge_post_2,Fan bridge posts,5.0000 5.0000 30.0000,keep unresolved,,,,,,0
+S30-B087,H9_CP_Pi_support_3,"Pi stand-offs, 8 mm",5.0000 5.0000 8.0000,ring geometry,Z,8.0,2,1,0.0,0
+S30-B089,H9_CP_bridge_post_3,Fan bridge posts,5.0000 5.0000 30.0000,keep unresolved,,,,,,0
+S30-B092,H9_CP_shelf,Electronics shelf,92.0000 72.0000 2.0000,thin profile,Z,2.0,40,18,0.0,0
+S30-B088,H9_CP_bridge,Fan bridge,66.0000 56.0000 2.0000,thin profile,Z,2.0,17,9,0.0,0
+S30-B159,N9_grommet,Crown grommet,26.0000 26.0000 4.0000,ring geometry,Z,4.0,2,1,0.0,0
+S30-B063,H9_IR_cheek_bar0,Passive amber accent bars,4.3982 4.3686 14.7000,keep unresolved,,,,,,0
+S30-B063,H9_IR_cheek_bar1,Passive amber accent bars,4.3982 4.3686 14.7000,keep unresolved,,,,,,0
+S30-B063,H9_IR_cheek_bar2,Passive amber accent bars,4.3982 4.3686 14.7000,keep unresolved,,,,,,0
+S30-B070,H9_opticV_gasket,Cheek gasket,36.9516 35.8371 49.7000,keep unresolved,,,,,,0
+S30-B066,H9_opticV_482_shoulder_seal,Pushbutton shoulder seal,13.1565 12.7197 18.0000,keep unresolved,,,,,,0
+S30-B068,H9_opticV_bars_0,Cheek accent bars,1.6843 1.6386 6.0000,keep unresolved,,,,,,0
+S30-B068,H9_opticV_bars_1,Cheek accent bars,1.6843 1.6386 6.0000,keep unresolved,,,,,,0
+S30-B068,H9_opticV_bars_2,Cheek accent bars,1.6843 1.6386 6.0000,keep unresolved,,,,,,0
+S30-B071,H9_opticV_standoff_0,Privacy board standoffs,21.0936 21.6798 4.5000,keep unresolved,,,,,,0
+S30-B071,H9_opticV_standoff_1,Privacy board standoffs,21.0936 21.6798 4.5000,keep unresolved,,,,,,0
+S30-B071,H9_opticV_standoff_2,Privacy board standoffs,21.0936 21.6798 4.5000,keep unresolved,,,,,,0
+S30-B071,H9_opticV_standoff_3,Privacy board standoffs,21.0936 21.6798 4.5000,keep unresolved,,,,,,0
+S30-B069,H9_opticV_front,Cheek front,44.8150 44.1115 50.0000,keep unresolved,,,,,,0
+S30-B067,H9_opticV_back,Cheek back,44.5759 43.6998 49.6000,keep unresolved,,,,,,0
+S30-B168,H9_opticV_grille,Intake grille,59.2000 59.2000 1.5000,keep unresolved,,,,,,0
+S30-B165,H9_opticV_duct,Roof duct,65.0000 64.0000 51.5000,keep unresolved,,,,,,0
+S30-B166,H9_opticV_duct_tape,Roof duct tape,63.6000 63.6000 0.4000,ring geometry,Z,0.4,2,1,0.0,0
+S30-B167,H9_opticV_fan_seal,Fan seal,39.4000 39.4000 1.4000,ring geometry,Z,1.4,2,1,0.0,0
+S30-B045,H9_GL_guard_PC,Clear PC pupil guard,8.5603 113.1000 113.1000,keep unresolved,,,,,,0
+S30-B046,H9_GL_guard_flange,Guard retaining flange,3.1433 113.8000 113.8000,keep unresolved,,,,,,0
+S30-B047,H9_GL_shade,Internal shade,4.7000 113.6000 113.6000,keep unresolved,,,,,,0
+S30-B072,H9_GV_AZ_horn,"Servo horn, one per axis",5.8000 10.5500 4.9000,keep unresolved,,,,,,0
+S30-B073,H9_GV_AZ_journal_-1,Ø3 journals,3.0000 3.0000 18.0000,pin geometry,Z,18.0,1,0,0.0,0
+S30-B073,H9_GV_AZ_journal_1,Ø3 journals,3.0000 3.0000 18.0000,pin geometry,Z,18.0,1,0,0.0,0
+S30-B074,H9_GV_AZ_keeper,Horn keepers,3.4000 3.4000 0.9000,pin geometry,Z,0.9,1,0,0.0,0
+S30-B075,H9_GV_AZ_lever,Axis levers,4.8000 35.8000 2.0000,thin profile,Z,2.0,6,2,0.0,0
+S30-B077,H9_GV_AZ_pin_0,Captive link pins Ø1.6,2.6000 2.6000 4.3000,keep unresolved,,,,,,0
+S30-B077,H9_GV_AZ_pin_1,Captive link pins Ø1.6,2.6000 2.6000 3.9000,keep unresolved,,,,,,0
+S30-B078,H9_GV_AZ_rod,Pushrods,36.5000 3.5000 1.2000,thin profile,Z,1.2,6,2,0.0,0
+S30-B079,H9_GV_AZ_thrust_-1,Thrust washers,6.2000 6.2000 7.5500,ring geometry,Z,7.55,2,1,0.0,0
+S30-B079,H9_GV_AZ_thrust_1,Thrust washers,6.2000 6.2000 5.5500,ring geometry,Z,5.55,2,1,0.0,0
+S30-B080,H9_GV_EL_bond_1,Elevation shoe bond layers,14.0000 0.6123 12.0000,keep unresolved,,,,,,0
+S30-B080,H9_GV_EL_bond_2,Elevation shoe bond layers,29.3000 1.1453 2.0000,inspect section,X,29.3,4,0,0.0,0
+S30-B072,H9_GV_EL_horn,"Servo horn, one per axis",5.8000 4.9000 10.5500,keep unresolved,,,,,,0
+S30-B073,H9_GV_EL_journal_-1,Ø3 journals,3.0000 13.3000 3.0000,pin geometry,Y,13.3,1,0,0.0,0
+S30-B073,H9_GV_EL_journal_1,Ø3 journals,3.0000 13.3000 3.0000,pin geometry,Y,13.3,1,0,0.0,0
+S30-B074,H9_GV_EL_keeper,Horn keepers,3.4000 0.9000 3.4000,pin geometry,Y,0.9,1,0,0.0,0
+S30-B075,H9_GV_EL_lever,Axis levers,4.8000 2.0000 35.8000,thin profile,Y,2.0,6,2,0.0,0
+S30-B077,H9_GV_EL_pin_0,Captive link pins Ø1.6,2.6000 4.3000 2.6000,keep unresolved,,,,,,0
+S30-B077,H9_GV_EL_pin_1,Captive link pins Ø1.6,2.6000 3.9000 2.6000,keep unresolved,,,,,,0
+S30-B078,H9_GV_EL_rod,Pushrods,36.5000 1.2000 3.5000,thin profile,Y,1.2,6,2,0.0,0
+S30-B081,H9_GV_EL_shoe_1,Elevation support shoes,14.0000 7.3000 12.0000,keep unresolved,,,,,,0
+S30-B081,H9_GV_EL_shoe_2,Elevation support shoes,29.3000 16.6502 17.0000,keep unresolved,,,,,,0
+S30-B079,H9_GV_EL_thrust_-1,Thrust washers,6.2000 2.5500 6.2000,ring geometry,Y,2.55,2,1,0.0,0
+S30-B079,H9_GV_EL_thrust_1,Thrust washers,6.2000 0.5500 6.2000,ring geometry,Y,0.55,2,1,0.0,0
+S30-B018,H9_GV_FR4,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1.0000 77.3000 77.3000,ring geometry,X,1.0,2,1,0.0,0
+S30-B082,H9_GV_bond_pad,Bond pad,0.2500 76.8000 76.8000,inspect section,X,0.25,3,2,0.0,0
+S30-B083,H9_GV_carrier,Optics carrier,2.4000 79.8000 79.8000,keep unresolved,,,,,,0
+S30-B048,H9_GV_opal,Opal iris diffuser,2.0000 79.8000 79.8000,ring geometry,X,2.0,2,1,0.0,0
+S30-B085,H9_GV_post_0,Ø5.2 × 27 iris posts,27.0000 5.2000 5.2000,ring geometry,X,27.0,2,1,0.0,0
+S30-B085,H9_GV_post_1,Ø5.2 × 27 iris posts,27.0000 5.2000 5.2000,ring geometry,X,27.0,2,1,0.0,0
+S30-B085,H9_GV_post_2,Ø5.2 × 27 iris posts,27.0000 5.2000 5.2000,ring geometry,X,27.0,2,1,0.0,0
+S30-B085,H9_GV_post_3,Ø5.2 × 27 iris posts,27.0000 5.2000 5.2000,ring geometry,X,27.0,2,1,0.0,0
+S30-B049,H9_GV_septum,Optical septum,5.8500 66.2000 66.2000,ring geometry,X,5.85,2,1,0.0,0
+S30-B086,H9_GV_sight_ring,Sight ring,6.0000 66.0000 66.0000,keep unresolved,,,,,,0
+S30-B050,H9_GV_wall,Iris light wall,7.1000 79.8000 79.8000,ring geometry,X,7.1,2,1,0.0,0
+S30-B051,H9_IR_accent,Pupil accent,0.5500 45.7000 45.7000,ring geometry,X,0.55,2,1,0.0,0
+S30-B052,H9_IR_backing,Camera backing,13.9800 49.8000 49.8000,keep unresolved,,,,,,0
+S30-B053,H9_IR_conformal_gasket,Conformal gasket,0.4500 49.6400 49.6400,ring geometry,X,0.45,2,1,0.0,0
+S30-B054,H9_IR_friction_washer,Shutter friction washer,0.6500 4.5000 4.5000,ring geometry,X,0.65,2,1,0.0,0
+S30-B055,H9_IR_front_bezel,Front bezel,18.6500 49.8000 49.8000,keep unresolved,,,,,,0
+S30-B056,H9_IR_inner_liner,Inner liner,9.7500 52.0000 52.0000,ring geometry,X,9.75,2,1,0.0,0
+S30-B057,H9_IR_lip,O12 front lip,6.0000 133.4000 133.4000,keep unresolved,,,,,,0
+S30-B058,H9_IR_pivot_shim,Pivot shim,0.1500 4.5000 4.5000,ring geometry,X,0.15,2,1,0.0,0
+S30-B059,H9_IR_privacy_disc,Opaque mechanical privacy disc,0.7000 22.2930 16.7000,thin profile,X,0.7,5,1,0.0,0
+S30-B061,H9_S04_visor,S04 visor,19.8514 143.4863 57.3457,keep unresolved,,,,,,0
+S30-B081,H9_GV_EL_shoe_0,Elevation support shoes,18.0000 7.3000 20.0000,keep unresolved,,,,,,0
+S30-B080,H9_GV_EL_bond_0,Elevation shoe bond layers,18.0000 2.0211 20.0000,keep unresolved,,,,,,0
+S30-B084,H9_GV_elevation_frame,Elevation frame,51.5000 95.0000 95.0000,keep unresolved,,,,,,0
+S30-B076,H9_GV_AZ_limit_-1,Ø3 limit pins,3.0000 3.0000 10.8000,pin geometry,Z,10.8,1,0,0.0,0
+S30-B076,H9_GV_AZ_limit_1,Ø3 limit pins,3.0000 3.0000 10.8000,pin geometry,Z,10.8,1,0,0.0,0
+S30-B076,H9_GV_EL_limit_-1,Ø3 limit pins,3.0000 7.3000 3.0000,pin geometry,Y,7.3,1,0,0.0,0
+S30-B076,H9_GV_EL_limit_1,Ø3 limit pins,3.0000 7.3000 3.0000,pin geometry,Y,7.3,1,0,0.0,0
+S30-B060,H9_O12_hood_tape,Hood tape,7.0000 127.7981 46.9429,inspect section,X,7.0,4,0,0.0,0
+S30-B019,H9_P13_FR4,"Privacy13 FR4, 36 × 33 × 1.6 mm",27.0077 26.1586 33.0000,keep unresolved,,,,,,0
+S30-B107,L_base,L5 base deck 174 × 328 × 8 envelope,174.0000 328.0000 8.0000,keep unresolved,,,,,,0
+S30-B117,DV_pitch_broached_dog,Pitch broached dog,18.2000 8.5000 18.2000,keep unresolved,,,,,,0
+S30-B139,DV_yaw_broached_dog,Yaw broached dog,18.2000 18.2000 8.5000,keep unresolved,,,,,,0
+S30-B127,L_stub_1,Pitch stub shafts,19.5000 25.0000 19.5000,keep unresolved,,,,,,0
+S30-B132,DV_crosspin,Formed Ø2.20 crosspin,19.0000 4.4000 4.4000,keep unresolved,,,,,,0
+S30-B135,DV_pinion_link,Pinion shaft link,18.3000 18.3000 39.1000,keep unresolved,,,,,,0
+S30-B125,L_lug_-1,Pitch lugs,26.0000 10.0000 48.4000,keep unresolved,,,,,,0
+S30-B112,B2_lock_-1,M4 park lock with Ø5.50 shoulder,7.0000 23.0000 7.0000,keep unresolved,,,,,,0
+S30-B114,B2_stop_-1,"Ø4 stop, Ø6.8 trapped head",6.8000 24.1800 6.8000,keep unresolved,,,,,,0
+S30-B116,D3_stop_keeper,Stop keeper,21.2000 5.0000 9.0000,keep unresolved,,,,,,0
+S30-B115,D3_lock_keeper,Park lock keeper,18.2000 6.5500 10.1000,keep unresolved,,,,,,0
+S30-B124,L_fork_-1,Fork sides,32.0000 8.0000 44.0000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_1_900_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_1_900_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_1_954_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_1_954_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B169,G2_panel_1_1,Guard quadrants,157.6498 157.6498 85.8000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_1_900_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_1_900_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_1_954_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_1_954_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B169,G2_panel_-1_1,Guard quadrants,163.8998 157.6498 85.8000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_-1_900_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_-1_900_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_-1_954_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_1_-1_954_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B169,G2_panel_1_-1,Guard quadrants,157.6498 163.8998 85.8000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_-1_900_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_-1_900_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_-1_954_1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B170,G2_pin_-1_-1_954_-1,Captive Ø1.6 double-headed pins,2.7000 12.2000 2.7000,keep unresolved,,,,,,0
+S30-B169,G2_panel_-1_-1,Guard quadrants,163.8998 163.8998 85.8000,keep unresolved,,,,,,0
+S30-B150,J2_socket_-1,Stator socket halves,78.0000 13.6000 66.8000,keep unresolved,,,,,,0
+S30-B153,J3_lower_catch_-1,Lower capture sectors,22.2486 7.5000 0.8000,keep unresolved,,,,,,0
+S30-B155,J3_upper_catch_-1,Upper capture sectors,23.9967 11.8000 0.8000,keep unresolved,,,,,,0
+S30-B145,J2_coupling_-1,Split coupling halves,58.0000 6.8000 5.2000,keep unresolved,,,,,,0
+S30-B149,J2_rotor_pad_-1,Rotor pads,8.5907 4.1000 5.2000,inspect section,Z,5.2,4,0,0.0,0
+S30-B148,J2_pilot_-1,AF7 follower posts,9.0000 9.0000 29.4000,keep unresolved,,,,,,0
+S30-B146,J2_cushion_-1,Pilot cushions,6.0000 6.0000 7.0000,ring geometry,Z,7.0,2,1,0.0,0
+S30-B154,J3_saddle_-1,Saddle halves,41.5000 13.5000 8.0000,keep unresolved,,,,,,0
+S30-B152,J3_boot_pad_-1,Cable overwrap liners,12.9938 6.3000 8.0000,inspect section,Z,8.0,4,0,0.0,0
+S30-B150,J2_socket_1,Stator socket halves,78.0000 13.6000 66.8000,keep unresolved,,,,,,0
+S30-B153,J3_lower_catch_1,Lower capture sectors,22.2486 7.5000 0.8000,keep unresolved,,,,,,0
+S30-B155,J3_upper_catch_1,Upper capture sectors,23.9967 11.8000 0.8000,keep unresolved,,,,,,0
+S30-B145,J2_coupling_1,Split coupling halves,58.0000 6.8000 5.2000,keep unresolved,,,,,,0
+S30-B149,J2_rotor_pad_1,Rotor pads,8.5907 4.1000 5.2000,inspect section,Z,5.2,4,0,0.0,0
+S30-B148,J2_pilot_1,AF7 follower posts,9.0000 9.0000 29.4000,keep unresolved,,,,,,0
+S30-B146,J2_cushion_1,Pilot cushions,6.0000 6.0000 7.0000,ring geometry,Z,7.0,2,1,0.0,0
+S30-B154,J3_saddle_1,Saddle halves,41.5000 13.5000 8.0000,keep unresolved,,,,,,0
+S30-B152,J3_boot_pad_1,Cable overwrap liners,12.9938 6.3000 8.0000,inspect section,Z,8.0,4,0,0.0,0
+S30-N01,U24_neck-1,Neck plate with pilots,36.0000 292.0000 14.5000,keep unresolved,,,,,,0
+S30-N01,U24_neck1,Neck plate with pilots,36.0000 292.0000 14.5000,keep unresolved,,,,,,0

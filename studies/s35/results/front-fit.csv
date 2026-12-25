@@ -1,0 +1,61 @@
+X,item,kind,missing_land_mm3,hits,release
+194,J11_N,station fit,,,0
+194,J11_N0_fix0,station fit,,,0
+194,J11_N0_fix1,station fit,,,0
+194,J11_N0_pcb,station fit,,,0
+194,J11_N0_tof,station fit,,,0
+194,J11_N1_fix0,station fit,,,0
+194,J11_N1_fix1,station fit,,,0
+194,J11_N1_pcb,station fit,,,0
+194,J11_N1_tof,station fit,,,0
+194,J11_N2_fix0,station fit,,,0
+194,J11_N2_fix1,station fit,,,0
+194,J11_N2_pcb,station fit,,,0
+194,J11_N2_tof,station fit,,,0
+194,J11_shelf0,station fit,,,0
+194,J11_shelf1,station fit,,,0
+194,J11_shelf,station fit,,,0
+194,-14,thread land,5.561617,void 5.561617 mm3,0
+194,-14,driver gauge,,,0
+194,14,thread land,5.561617,void 5.561617 mm3,0
+194,14,driver gauge,,,0
+189,J11_N,station fit,,,0
+189,J11_N0_fix0,station fit,,,0
+189,J11_N0_fix1,station fit,,,0
+189,J11_N0_pcb,station fit,,,0
+189,J11_N0_tof,station fit,,,0
+189,J11_N1_fix0,station fit,,,0
+189,J11_N1_fix1,station fit,,,0
+189,J11_N1_pcb,station fit,,,0
+189,J11_N1_tof,station fit,,,0
+189,J11_N2_fix0,station fit,,,0
+189,J11_N2_fix1,station fit,,,0
+189,J11_N2_pcb,station fit,,,0
+189,J11_N2_tof,station fit,,,0
+189,J11_shelf0,station fit,,,0
+189,J11_shelf1,station fit,,,0
+189,J11_shelf,station fit,,,0
+189,-14,thread land,5.561617,void 5.561617 mm3,0
+189,-14,driver gauge,,T29_yoke=408.564125,0
+189,14,thread land,5.561617,void 5.561617 mm3,0
+189,14,driver gauge,,T29_yoke=408.564125,0
+185,J11_N,station fit,,,0
+185,J11_N0_fix0,station fit,,,0
+185,J11_N0_fix1,station fit,,,0
+185,J11_N0_pcb,station fit,,,0
+185,J11_N0_tof,station fit,,,0
+185,J11_N1_fix0,station fit,,,0
+185,J11_N1_fix1,station fit,,,0
+185,J11_N1_pcb,station fit,,,0
+185,J11_N1_tof,station fit,,,0
+185,J11_N2_fix0,station fit,,,0
+185,J11_N2_fix1,station fit,,,0
+185,J11_N2_pcb,station fit,,,0
+185,J11_N2_tof,station fit,,,0
+185,J11_shelf0,station fit,,,0
+185,J11_shelf1,station fit,,,0
+185,J11_shelf,station fit,,,0
+185,-14,thread land,5.561617,void 5.561617 mm3,0
+185,-14,driver gauge,,T29_yoke=408.564125,0
+185,14,thread land,5.561617,void 5.561617 mm3,0
+185,14,driver gauge,,T29_yoke=408.564125,0

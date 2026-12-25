@@ -1,0 +1,21 @@
+stage,id,against,hits,mm3,conflicts,gap_mm,nearest,release
+axial assembly,axial_keep,10,0,0,,,,0
+axial assembly,barrel_cap,10,0,0,,,,0
+axial assembly,collar,10,0,0,,,,0
+axial assembly,cotter,10,0,0,,,,0
+axial assembly,cross_up,10,0,0,,,,0
+axial assembly,follower,10,0,0,,,,0
+axial assembly,park_up,10,0,0,,,,0
+axial assembly,portal,10,0,0,,,,0
+axial assembly,serpentine,10,0,0,,,,0
+axial assembly,stage_boundary,10,0,0,,,,0
+seat -8 lift 0,follower,1,0,0,,1.0,axial_keep,0
+seat -8 lift 1,follower,1,0,0,,0.0,axial_keep,0
+seat -8 lift 4.1,follower,1,1,231.513351,axial_keep,0.0,axial_keep,0
+seat -8 lift 6,follower,1,1,395.140722,axial_keep,0.0,axial_keep,0
+seat 8 lift 0,follower,1,0,0,,1.0,axial_keep,0
+seat 8 lift 1,follower,1,0,0,,0.0,axial_keep,0
+seat 8 lift 4.1,follower,1,1,231.513351,axial_keep,0.0,axial_keep,0
+seat 8 lift 6,follower,1,1,395.140722,axial_keep,0.0,axial_keep,0
+rail keep removal,shaft,128,0,0,,,,0
+cotter removal,leg,129,0,0,,,,0

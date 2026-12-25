@@ -1,0 +1,20 @@
+key,against,booleans,hits,detail,release
+tray,parked except UA and terminal keepout,2,0,[],0
+controller,parked except UA and terminal keepout,2,0,[],0
+aft,parked except UA and terminal keepout,2,0,[],0
+front,parked except UA and terminal keepout,0,0,[],0
+SB50,parked except UA and terminal keepout,1,0,[],0
+PP45,parked except UA and terminal keepout,1,0,[],0
+height60,parked except UA and terminal keepout,4,2,"[('E25_back_A', 424.0), ('E25_back_B', 424.0)]",0
+rear_extraction,parked except UA and terminal keepout,6,6,"[('CR-21.5_-21.5', 75.220178), ('CR-21.5_21.5', 75.220178), ('CR21.5_-21.5', 75.220178), ('CR21.5_21.5', 75.220178), ('LaserR', 30835.060184), ('Aft', 41396.415945)]",0
+lateral30,parked except UA and terminal keepout,1,1,"[('S36_apron', 1395.225)]",0
+tray,other overlay gauges,0,0,[],0
+controller,other overlay gauges,0,0,[],0
+aft,other overlay gauges,0,0,[],0
+front,other overlay gauges,0,0,[],0
+SB50,other overlay gauges,0,0,[],0
+PP45,other overlay gauges,0,0,[],0
+tail0,other overlay gauges,2,2,"[('SB50', 167.337097), ('PP45', 430.734268)]",0
+tail1,other overlay gauges,2,2,"[('SB50', 167.337097), ('PP45', 430.734268)]",0
+tail2,other overlay gauges,2,2,"[('SB50', 167.337097), ('PP45', 430.734268)]",0
+tail3,other overlay gauges,2,2,"[('SB50', 167.337097), ('PP45', 430.734268)]",0

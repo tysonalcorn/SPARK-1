@@ -1,0 +1,29 @@
+critical bounds deg 6.291967603888657 6.41002332524223
+azimuth 6.25 pole 290.2169014666959 32.66006245558937 front mm 49.51542622642715 stress deg 8.869077266063409 rear witness (-40, 12.621849986966543, 533.8) True
+azimuth 6.3 pole 290.1882866365539 32.92029332731358 front mm 49.66602838680442 stress deg 9.025056293053233 rear witness (-40, 12.723095582170082, 533.8) True
+azimuth 6.35 pole 290.1594447230601 33.180499128802346 front mm 49.81736499015794 stress deg 9.181013845652437 rear witness (-40, 12.824347665852935, 533.8) True
+azimuth -6.35 pole 290.1594447230601 -33.180499128802346 front mm 49.81736499015794 stress deg 9.181013845652437 rear witness (-40, -12.824347665852935, 533.8) True
+azimuth 6.4 pole 290.1303757481789 33.44067966189764 front mm 49.969429248797766 stress deg 9.336948611059823 rear witness (-40, 12.9256062901189, 533.8) True
+113 supplied dual misses: number of in-field stations -> targets {1: 113}
+Floor rows 24 rays per table 2320
+9deg full lateral halfwidth per aperture 26.986417623310263 both-aperture gap around |Y|=201 3.0271647533794734
+outer shared Y limit under same test 253.48641762331027
+Stop rows 24 F and A net mm 57.293039283028314 41.293039283028314
+reverse maximum delay ms 170.0732499731403
+reverse reserve mm, study and 1deg steeper below horizontal with 3 mm lower/backset 1.0073249973140221 -0.18967347354096376
+serial 300ms reverse reserve -12.992675002685978
+trailing cone shift from 1 deg mounting 2.7650560477866897
+face_1 mm inflation 6 gap 1.05 mm3 0
+face_1 mm inflation 7.05 gap 0.0 mm3 0
+face_1 mm inflation 10 gap 0.0 mm3 3540.0
+face_1 mm inflation 15 gap 0.0 mm3 8253.0
+face_-1 mm inflation 6 gap 4.0 mm3 0
+face_-1 mm inflation 10 gap 0.0 mm3 0
+face_-1 mm inflation 10 gap 0.0 mm3 0
+face_-1 mm inflation 15 gap 0.0 mm3 6000.0
+gate train stop_front_-1 nominal gap 0.0 mm3 at 1mm hypothetical displacement 465.0
+gate train stop_front_1 nominal gap 0.0 mm3 at 1mm hypothetical displacement 465.0
+gate train gate_L nominal gap 4.0 mm3 at 1mm hypothetical displacement 0
+gate train gate_R nominal gap 4.0 mm3 at 1mm hypothetical displacement 0
+tabulated draw boxes 35 minima with and without skins 39.2283 87.0014
+Digital sensitivities only. No power, motion, transfer or release.

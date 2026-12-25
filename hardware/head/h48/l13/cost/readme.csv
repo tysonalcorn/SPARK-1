@@ -1,0 +1,18 @@
+topic,note
+L13 as drawn,Use scenario.csv and quote-gates.csv. New parts retain the M26 and four catches. Only one scenario applies. All totals exclude new fastener charges.
+Build sequence,"Run split.py then scenarios.py with --h48 PATH_TO_H48. Use --write only to refresh CSVs. Earlier split rows are a cost bridge, not extra charges."
+New work,operation.csv shows the replacement processing. lots.csv and nest.csv price and locate stock. asdrawn.csv uses the 1000 g CAD motor allocation instead of the 770 g listing.
+Scope,One L12 parked reference with fixed audio. USD digital estimate reviewed 2026-12-25. All release holds remain.
+Reproduce,Run python3 -B split.py --h48 PATH_TO_H48. Only --write regenerates these CSV files.
+parts.csv,"823 L12 records. Retain upper, pitch and rotary. Carry B126 old rotor as a proxy. Replace the rest. Verify interface.csv before design freeze."
+interface.csv,Select the retained M26 keeper and four catches for the L13 drawing. This adds B147 once. B153 and B155 stay within soft-material allowances. No lower or upper catches included twice.
+split.csv,Only the numeric rows sum into the selected L12 partial. Open prices excluded. Stock under conditional stays paid in hold cases. Preserve every family setup.
+stock.csv,Separate whole-lot sensitivity from L12 blank reservations. Final mounting stock and any changes to B126 must be re-nested. Never add the L12 stay savings a second time.
+summary.csv,"Break-even and savings thresholds in USD for the entire replacement, including the drive pair. No fee changes. The K10 and K05 allowance is retired once."
+net.csv,"Pair prices included once before remaining budgets. Optional process proxies use former B107 base, B150 socket and B169 PETG guard estimates, without stock costs. These are not prices for revised geometry."
+targets.csv,"Illustrative costs of complete replacement, including the commercial pair and all new allowances. Compare within one rate basis."
+drive.csv,"Reference listings omit shipping, tax and supplier-region surcharges. Verify 8 mm D shaft engagement and motor flange, axial and combined loading, net masses and lead space. Resolve vendor 8 Nm inertia-label ambiguity."
+Critical,"Reprice new frame, independent restraint and arrest, guard, rotary stator clamp, mount and adapter machining, output sensing, protected power, harness and inspection. No motion permitted."
+Retained,"Upper optics, privacy, array, controls and positive pitch checks remain. Keep B117 broaching, B127 stubs, B122 forming, B148 pilot posts, B154 saddle, B108 crown and moving cable checks. All conventional shop work remains paid."
+Unresolved,"EM022-24GV, camera and LED services, N9 additions, protection, cable stock and assembly still incomplete. Pair motor feedback does not establish absolute head angle. No qualification, duty or cost compliance inferred."
+Evidence,"l12/cost/parked.csv, audit.csv, code.csv, l10/head-offers.csv, l10/costmake/blanks.csv and l11/home/stock.csv. All paths relative to hardware/head/h48."

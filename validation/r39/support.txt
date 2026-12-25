@@ -1,0 +1,15 @@
+B unsupported (0, 0, 0, 3.2505336865787875) 25N (0, 0, 406, -0.3708558039899046) 20N at 121 (0, 0, 406, -13.563060376775852)
+B max Fx (56mm), max h (20N) 24.487964764690823 68.5663013411343
+Conditional linear 0.6/1.5 catch N, 1kN max gap mm 749.4351437284497 1135.8008548922955 1.1378651033241152
+B blade and left (262, 406, 406, -77.9918094842789)
+X unsupported (0, 0, 0, 33.510618327649624) 25N (0, 0, 0, 30.09857032340177) 20N at 121 (0, 0, 0, 17.668966879356013)
+X blade and left (262, 406, 406, -64.18413538758371)
+X2 unsupported (0, 0, 0, 33.9709543856083) 25N (0, 0, 0, 30.608347185963872) 20N at 121 (0, 0, 0, 18.358849530116295)
+X2 blade and left (262, 406, 406, -63.859875784450004)
+Support records verified 24360
+Missing tension stud, ratio, reaction N, set/residual mm -1 1 [ 2455.6339   419.9045  -775.8936 -1073.1369] 0.077877 0.041858
+Missing tension stud, ratio, reaction N, set/residual mm -1 0.5 [ 2524.8887   350.6497  -845.1483 -1003.8821] 0.128618 -0.008883
+Missing tension stud, ratio, reaction N, set/residual mm 0 1 [ 2455.6339   419.9045  -775.8936 -1073.1369] 0.077877 0.041858
+Missing tension stud, ratio, reaction N, set/residual mm 1 1 [ 2455.6339   419.9045  -775.8936 -1073.1369] 0.077877 0.041858
+Missing tension stud, ratio, reaction N, set/residual mm 2 1 [ 1679.7404  1195.7981    -0.     -1849.0305] 0.118276 0.001459
+Missing tension stud, ratio, reaction N, set/residual mm 3 1 [ 3528.7708  -653.2324 -1849.0305    -0.    ] 0.165828 -0.046094

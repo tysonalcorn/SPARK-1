@@ -1,0 +1,77 @@
+stage,id,hits,names,vol
+motor,input_0,0,,0
+late,input_0,0,,0
+motor,input_1,0,,0
+late,input_1,0,,0
+motor,input_2,0,,0
+late,input_2,0,,0
+motor,input_3,0,,0
+late,input_3,0,,0
+stage,case_0,0,,0
+late,case_0,3,H9_Pico_USB_audio_board L_crown_plate U13_platform,202.75283
+stage,case_1,0,,0
+late,case_1,2,L_crown_plate U13_platform,173.20322
+stage,case_2,0,,0
+late,case_2,2,L_crown_plate U13_platform,241.52564
+stage,case_3,0,,0
+late,case_3,2,L_crown_plate U13_platform,241.52564
+sleeve,socket_0,0,,0
+late,socket_0,0,,0
+sleeve,socket_1,0,,0
+late,socket_1,0,,0
+sleeve,socket_2,0,,0
+late,socket_2,0,,0
+sleeve,socket_3,0,,0
+late,socket_3,0,,0
+base,rib_-1_-41,0,,0
+late,rib_-1_-41,2,L_crown_plate U13_platform,41.61543
+base,rib_-1_-16,0,,0
+late,rib_-1_-16,1,L_crown_plate,37.98073
+base,rib_-1_16,0,,0
+late,rib_-1_16,1,L_crown_plate,31.66725
+base,rib_-1_41,0,,0
+late,rib_-1_41,2,L_crown_plate U13_platform,41.61543
+base,rib_1_-41,0,,0
+late,rib_1_-41,1,U13_platform,9.94817
+base,rib_1_-16,0,,0
+late,rib_1_-16,0,,0
+base,rib_1_16,0,,0
+late,rib_1_16,0,,0
+base,rib_1_41,0,,0
+late,rib_1_41,1,U13_platform,9.94817
+top,output_0,0,,0
+late,output_0,3,H9_CP_logic_Pololu5671 H9_CP_logic_cap_5 L_crown_plate,131.39338
+top,output_1,0,,0
+late,output_1,1,L_crown_plate,19.84701
+top,output_2,0,,0
+late,output_2,3,H9_CP_mast_Pololu5671 H9_CP_mast_cap_4 L_crown_plate,105.87579
+top,output_3,0,,0
+late,output_3,3,H9_CP_mast_Pololu5671 H9_CP_mast_cap_5 L_crown_plate,105.87579
+top,output_4,0,,0
+late,output_4,1,L_crown_plate,19.84701
+top,output_5,0,,0
+late,output_5,3,H9_CP_logic_Pololu5671 H9_CP_logic_cap_4 L_crown_plate,131.39338
+hold,park_0,0,,0
+late,park_0,2,H9_Pico_USB_audio_board L_crown_plate,35.20496
+hold,park_1,0,,0
+late,park_1,1,L_crown_plate,31.66725
+hold,park_2,0,,0
+late,park_2,0,,0
+hold,park_3,0,,0
+late,park_3,0,,0
+skin,cover_0_0,0,,0
+late,cover_0_0,2,H9_Pico_USB_audio_board L_crown_plate,32.55034
+skin,cover_0_1,0,,0
+late,cover_0_1,3,H9_Antenna_M3x6_2 H9_Antenna_riser L_crown_plate,93.7388
+skin,cover_1_0,0,,0
+late,cover_1_0,1,L_crown_plate,19.84701
+skin,cover_1_1,0,,0
+late,cover_1_1,1,L_crown_plate,19.84701
+skin,cover_2_0,0,,0
+late,cover_2_0,6,B2_shim_60_-1 L_6800_-1 L_crown_plate L_fork_-1 L_stub_-1 U13_platform,324.56294
+skin,cover_2_1,0,,0
+late,cover_2_1,0,,0
+skin,cover_3_0,0,,0
+late,cover_3_0,6,B2_shim_60_1 L_6800_1 L_crown_plate L_fork_1 L_stub_1 U13_platform,288.33488
+skin,cover_3_1,0,,0
+late,cover_3_1,0,,0

@@ -1,0 +1,133 @@
+code,line,group,item,qty,batch,route,reserved_cm3,saw_blank_cm3,net_cm3,program_min,setup_min,rough_min,feature_min,finish_min,extra_check_min,machine_h,paid_h,repeat_usd,code_setup_usd,delete_usd,external_rate_usd,cad_ids
+B018,S30-B018,substrates,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,FR4,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_FR4
+B019,S30-B019,substrates,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,FR4,Carried as batch only,,,,,,,,,,,,,,,,H9_P13_FR4
+B045,S30-B045,remaining PC,Clear PC pupil guard,1,PC,Carried as batch only,,,,,,,,,,,,,,,,H9_GL_guard_PC
+B046,S30-B046,remaining plate,Guard retaining flange,1,plate,Thin annulus,176.23587,176.23587,3.0545,18,10,17.31814,8.0,5,7,0.63552,1.01709,42.0901,25.2975,67.3876,89.83075,H9_GL_guard_flange
+B047,S30-B047,remaining black,Internal shade,1,black,Carried as batch only,,,,,,,,,,,,,,,,H9_GL_shade
+B048,S30-B048,remaining optical,Opal iris diffuser,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_opal
+B049,S30-B049,remaining black,Optical septum,1,black,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_septum
+B050,S30-B050,remaining black,Iris light wall,1,black,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_wall
+B051,S30-B051,remaining optical,Pupil accent,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_accent
+B052,S30-B052,remaining PETG,Camera backing,1,PETG,Shop print,0,0,11.37687,0,0,0,70.8266,8,0,1.18044,0.18055,8.06621,0.0,8.06621,8.06621,H9_IR_backing
+B053,S30-B053,remaining soft,Conformal gasket,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_conformal_gasket
+B054,S30-B054,remaining optical,Shutter friction washer,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_friction_washer
+B055,S30-B055,remaining PETG,Front bezel,1,PETG,Shop print,0,0,21.90281,0,0,0,136.35576,8,0,2.2726,0.22424,10.82444,0.0,10.82444,10.82444,H9_IR_front_bezel
+B056,S30-B056,remaining soft,Inner liner,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_inner_liner
+B057,S30-B057,remaining PETG,O12 front lip,1,PETG,Shop print,0,0,25.8838,0,0,0,161.13935,8,0,2.68566,0.24076,11.86762,0.0,11.86762,11.86762,H9_IR_lip
+B058,S30-B058,remaining optical,Pivot shim,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_pivot_shim
+B059,S30-B059,remaining optical,Opaque mechanical privacy disc,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_privacy_disc
+B060,S30-B060,remaining bond,Hood tape,1,bond,Carried as batch only,,,,,,,,,,,,,,,,H9_O12_hood_tape
+B061,S30-B061,remaining PETG,S04 visor,1,PETG,Shop print,0,0,22.66127,0,0,0,141.07753,8,0,2.35129,0.22739,11.02319,0.0,11.02319,11.02319,H9_S04_visor
+B063,S30-B063,remaining optical,Passive amber accent bars,3,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_IR_cheek_bar0|H9_IR_cheek_bar1|H9_IR_cheek_bar2
+B065,S30-B065,cosmetic candidates,Opposite switch cheek rim,1,PETG,Shop print,0,0,1.69142,0,0,0,10.5299,8,0,0.1755,0.14035,5.52822,0.0,5.52822,5.52822,H9_cheek_rim
+B066,S30-B066,remaining kit,Pushbutton shoulder seal,1,kit,Carried as batch only,,,,,,,,,,,,,,,,H9_opticV_482_shoulder_seal
+B067,S30-B067,remaining PETG,Cheek back,1,PETG,Shop print,0,0,9.85658,0,0,0,61.36202,8,0,1.0227,0.17424,7.66783,0.0,7.66783,7.66783,H9_opticV_back
+B068,S30-B068,remaining optical,Cheek accent bars,3,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_opticV_bars_0|H9_opticV_bars_1|H9_opticV_bars_2
+B069,S30-B069,remaining PETG,Cheek front,1,PETG,Shop print,0,0,21.09181,0,0,0,131.30688,8,0,2.18845,0.22087,10.61193,0.0,10.61193,10.61193,H9_opticV_front
+B070,S30-B070,remaining soft,Cheek gasket,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_opticV_gasket
+B071,S30-B071,privacy posts,Privacy board standoffs,4,plate,Board post,32.73545,32.73545,1.26543,8,5,3.147,12.0,8,0,0.36383,0.56116,25.7608,12.01313,37.77393,49.73195,H9_opticV_standoff_0|H9_opticV_standoff_1|H9_opticV_standoff_2|H9_opticV_standoff_3
+B072,S30-B072,remaining kit,"Servo horn, one per axis",2,kit,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_AZ_horn|H9_GV_EL_horn
+B073,S30-B073,remaining pins,Ø3 journals,4,pins,Turned gauges,17.14096,17.14096,0.44249,8,7,5.56616,8.0,6.0,0,0.36789,0.58721,21.65337,13.61771,35.27108,47.25855,H9_GV_AZ_journal_-1|H9_GV_AZ_journal_1|H9_GV_EL_journal_-1|H9_GV_EL_journal_1
+B074,S30-B074,remaining pins,Horn keepers,2,pins,Turned gauges,3.72113,3.72113,0.01634,8,7,1.23493,4.0,3.0,0,0.21361,0.3928,8.83921,13.61771,22.45692,31.52074,H9_GV_AZ_keeper|H9_GV_EL_keeper
+B075,S30-B075,remaining plate,Axis levers,2,plate,Small profile,8.8961,8.8961,0.63127,10,5,0.82648,8.0,6,0,0.24679,0.47553,15.9565,13.28438,29.24087,41.009,H9_GV_AZ_lever|H9_GV_EL_lever
+B076,S30-B076,remaining pins,Ø3 limit pins,4,pins,Turned gauges,11.91554,11.91554,0.25588,8,7,3.88655,8.0,6.0,0,0.33679,0.55922,19.49714,13.61771,33.11485,44.92577,H9_GV_AZ_limit_-1|H9_GV_AZ_limit_1|H9_GV_EL_limit_-1|H9_GV_EL_limit_1
+B077,S30-B077,remaining pins,Captive link pins Ø1.6,4,pins,Turned gauges,7.99648,7.99648,0.04089,8,7,2.65186,8.0,6.0,0,0.31392,0.53864,17.91207,13.61771,31.52978,43.21092,H9_GV_AZ_pin_0|H9_GV_AZ_pin_1|H9_GV_EL_pin_0|H9_GV_EL_pin_1
+B078,S30-B078,remaining plate,Pushrods,2,plate,Small profile,7.71525,7.71525,0.28965,10,5,0.74256,8.0,6,0,0.24523,0.47444,15.84507,13.28438,29.12944,40.89244,H9_GV_AZ_rod|H9_GV_EL_rod
+B079,S30-B079,remaining soft,Thrust washers,4,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_AZ_thrust_-1|H9_GV_AZ_thrust_1|H9_GV_EL_thrust_-1|H9_GV_EL_thrust_1
+B080,S30-B080,remaining bond,Elevation shoe bond layers,3,bond,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_EL_bond_0|H9_GV_EL_bond_1|H9_GV_EL_bond_2
+B081,S30-B081,remaining bar,Elevation support shoes,3,bar,Three dissimilar shoes,508.38814,32.55645,4.81558,32,18,2.77409,21.0,15,9,0.74026,1.62999,50.1941,45.28125,95.47535,134.18623,H9_GV_EL_shoe_0|H9_GV_EL_shoe_1|H9_GV_EL_shoe_2
+B082,S30-B082,remaining bond,Bond pad,1,bond,Carried as batch only,,,,,,,,,,,,,,,,H9_GV_bond_pad
+B083,S30-B083,remaining plate,Optics carrier,1,plate,Thin annulus,89.18499,89.18499,8.44953,18,10,8.07355,8.0,5,7,0.46432,0.89725,29.81598,25.2975,55.11348,76.99104,H9_GV_carrier
+B084,S30-B084,remaining bar,Elevation frame,1,bar,Deep thin frame,593.5472,590.042,9.09284,45,25,58.09492,35.0,15,25,2.14065,3.28659,158.42772,63.24375,221.67147,279.85405,H9_GV_elevation_frame
+B085,S30-B085,iris posts,Ø5.2 × 27 iris posts,4,plate,Board post,14.48816,14.48816,1.8449,8,5,1.26433,12.0,8,0,0.32897,0.53676,23.26116,12.01313,35.27428,47.11712,H9_GV_post_0|H9_GV_post_1|H9_GV_post_2|H9_GV_post_3
+B086,S30-B086,remaining plate,Sight ring,1,plate,Thin annulus,62.23,62.23,6.55884,18,10,5.56712,8.0,5,7,0.41791,0.86476,26.48817,25.2975,51.78567,73.50988,H9_GV_sight_ring
+B087,S30-B087,board posts,"Pi stand-offs, 8 mm",4,plate,Board post,5.4864,5.4864,0.47124,8,5,0.50152,12.0,8,0,0.31484,0.52687,22.24837,12.01313,34.26149,46.05766,H9_CP_Pi_support_0|H9_CP_Pi_support_1|H9_CP_Pi_support_2|H9_CP_Pi_support_3
+B088,S30-B088,bridge shelf,Fan bridge,1,plate,Thin shelf,53.34,53.34,5.0617,15,8,4.82783,6.0,4,6,0.33385,0.70888,21.4387,20.61937,42.05808,60.17754,H9_CP_bridge
+B089,S30-B089,board posts,Fan bridge posts,4,plate,Board post,15.5448,15.5448,1.58061,8,5,1.39642,12.0,8,0,0.33142,0.53847,23.43654,12.01313,35.44966,47.30058,H9_CP_bridge_post_0|H9_CP_bridge_post_1|H9_CP_bridge_post_2|H9_CP_bridge_post_3
+B090,S30-B090,board posts,Compute stack legs,4,plate,Board post,27.432,27.432,4.24115,8,5,2.31908,12.0,8,0,0.3485,0.55043,24.66157,12.01313,36.67469,48.58206,H9_CP_leg_0|H9_CP_leg_1|H9_CP_leg_2|H9_CP_leg_3
+B091,S30-B091,board spacers,Converter spacers M2 × 6,8,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_CP_logic_isolator_0|H9_CP_logic_isolator_1|H9_CP_logic_isolator_2|H9_CP_logic_isolator_3|H9_CP_mast_isolator_0|H9_CP_mast_isolator_1|H9_CP_mast_isolator_2|H9_CP_mast_isolator_3
+B092,S30-B092,bridge shelf,Electronics shelf,1,plate,Thin shelf,92.6592,92.6592,12.98365,15,8,7.96756,6.0,4,6,0.39199,0.74958,25.60734,20.61937,46.22671,64.53827,H9_CP_shelf
+B094,S30-B094,remaining PETG,Halo carrier,1,PETG,Shop print,0,0,18.71603,0,0,0,116.51645,8,0,1.94194,0.21101,9.98937,0.0,9.98937,9.98937,H9_Halo_carrier
+B095,S30-B095,remaining optical,Halo diffuser diaphragm,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_Halo_diffuser_diaphragm
+B096,S30-B096,remaining optical,Halo rim bead,1,optical,Carried as batch only,,,,,,,,,,,,,,,,H9_Halo_rim_bead
+B097,S30-B097,substrates,Isolator PCB,1,FR4,Carried as batch only,,,,,,,,,,,,,,,,H9_Mast_isolation_PCB
+B098,S30-B098,remaining soft,Isolator pad,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_Mast_isolator_pad
+B099,S30-B099,remaining loom,Touch braid,1,loom,Carried as batch only,,,,,,,,,,,,,,,,H9_Mast_touch_braid
+B100,S30-B100,remaining loom,Touch lead stub,1,loom,Carried as batch only,,,,,,,,,,,,,,,,H9_Mast_touch_lead
+B101,S30-B101,board spacers,Pico insulating spacers,4,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_Pico_insulator_0|H9_Pico_insulator_1|H9_Pico_insulator_2|H9_Pico_insulator_3
+B102,S30-B102,remaining bond,Ring adhesive tape,1,bond,Carried as batch only,,,,,,,,,,,,,,,,H9_RGB_tape
+B103,S30-B103,remaining PETG,Stem clamp,1,PETG,Shop print,0,0,3.04311,0,0,0,18.94485,8,0,0.31575,0.14596,5.88242,0.0,5.88242,5.88242,H9_Stalk_flange_clamp
+B104,S30-B104,remaining soft,Touch insulating pad,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_Touch_insulating_pad
+B105,S30-B105,stays,Lower stay halves,4,bar,Mirrored stay,743.22432,82.944,23.77745,30,14,5.91665,40.0,24,20,1.08364,2.22839,95.28179,38.4675,133.74929,184.88424,B2_lower_-1_-1|B2_lower_-1_1|B2_lower_1_-1|B2_lower_1_1
+B106,S30-B106,stays,Upper stay halves,4,bar,Mirrored stay,743.22432,87.7392,25.57878,30,14,6.21604,40.0,24,20,1.08919,2.23283,95.70043,38.4675,134.16793,185.30006,B2_upper_-1_-1|B2_upper_-1_1|B2_upper_1_-1|B2_upper_1_1
+B107,S30-B107,decks,L5 base deck 174 × 328 × 8 envelope,1,plate,Base web,750.5192,750.5192,179.06417,40,18,57.1455,30.0,15,15,1.91381,2.65189,136.89131,50.36625,187.25756,241.86875,L_base
+B108,S30-B108,decks,Crown plate 300 × 296.45 × 4 envelope,1,plate,Crown web,1159.98663,1159.98663,159.53745,45,25,100.04492,35.0,15,25,2.9175,3.65799,207.55026,63.24375,270.79401,338.11794,L_crown_plate
+B109,S30-B109,seats,Conical seat pieces,16,plate,Matched seat,25.48941,25.48941,1.02919,15,10,2.44602,32.0,32,0,0.80456,1.45578,68.33427,23.39062,91.7249,126.03614,L_seat__0_0|L_seat__0_1|L_seat__1_0|L_seat__1_1|L_seat__2_0|L_seat__2_1|L_seat__3_0|L_seat__3_1|L_seat__4_0|L_seat__4_1|L_seat__5_0|L_seat__5_1|L_seat__6_0|L_seat__6_1|L_seat__7_0|L_seat__7_1
+B111,S30-B111,remaining plate,Hinge bearing keeper plates,2,plate,Small profile,22.19452,22.19452,0.86805,10,5,2.13265,8.0,6,0,0.27097,0.49246,17.6907,13.28438,30.97507,42.82312,B2_keeper_-1|B2_keeper_1
+B112,S30-B112,remaining pins,M4 park lock with Ø5.50 shoulder,1,pins,Shoulder or stop,5.74005,5.74005,0.51024,12,8,1.74327,5.0,3,2,0.25821,0.53831,12.18808,17.37917,29.56724,43.31009,B2_lock_-1
+B113,S30-B113,remaining pins,"Hinge shim set, 3 mm gauges",4,pins,Turned gauges,6.92764,6.92764,0.53417,8,7,2.13116,8.0,6.0,0,0.30428,0.52996,17.24361,13.61771,30.86131,42.48772,B2_shim_60_-1|B2_shim_60_1|B2_shim_68_-1|B2_shim_68_1
+B114,S30-B114,remaining pins,"Ø4 stop, Ø6.8 trapped head",1,pins,Shoulder or stop,5.97361,5.97361,0.35569,12,8,1.87264,5.0,3,2,0.2606,0.54047,12.35416,17.37917,29.73333,43.48978,B2_stop_-1
+B115,S30-B115,remaining plate,Park lock keeper,1,plate,Small profile,3.97535,3.97535,0.69299,10,5,0.32824,4.0,3,0,0.16349,0.36166,7.86539,13.28438,21.14976,30.59477,D3_lock_keeper
+B116,S30-B116,remaining plate,Stop keeper,1,plate,Small profile,4.16052,4.16052,0.7341,10,5,0.34264,4.0,3,0,0.16375,0.36185,7.88451,13.28438,21.16889,30.61478,D3_stop_keeper
+B117,S30-B117,remaining lathe,Pitch broached dog,1,lathe,Dog blank,29.38903,29.38903,1.01941,15,10,9.45654,9.0,5,3,0.50845,0.9066,30.6475,21.72396,52.37146,70.49519,DV_pitch_broached_dog
+B118,S30-B118,remaining bar,Removable pitch carrier,1,bar,Bored carrier,427.35398,113.3118,14.8541,30,20,9.84577,18.0,9,10,0.849,1.59772,52.35642,46.78125,99.13767,132.56357,DV_slide_carrier
+B119,S30-B119,remaining plate,Pitch slide fixed half,1,plate,Fork or slide,26.924,26.924,6.91607,18,10,2.00079,8.0,5,3,0.35187,0.74445,18.92814,25.2975,44.22564,63.0011,DV_slide_fixed
+B120,S30-B120,remaining soft,Slide upper pad,1,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_slide_overpad
+B121,S30-B121,remaining soft,Slide side pads,2,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_slide_side_pad_-1|DV_slide_side_pad_1
+B122,S30-B122,remaining form,Slide strap,1,form,Formed blank,0,0,0.9696,15,15,0,7,5,4,0.37963,0.7963,15.83704,27.81875,43.65579,62.22222,DV_slide_strap
+B123,S30-B123,remaining soft,Slide lower pad,1,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_slide_underpad
+B124,S30-B124,remaining plate,Fork sides,2,plate,Fork or slide,40.6908,40.6908,14.9722,18,10,2.57186,16.0,10,6,0.51059,1.00371,35.95801,25.2975,61.25551,86.01647,L_fork_-1|L_fork_1
+B125,S30-B125,remaining plate,Pitch lugs,2,plate,Fork or slide,35.4711,35.4711,18.09056,18,10,1.73805,16.0,10,6,0.49515,0.9929,34.85096,25.2975,60.14846,84.85841,L_lug_-1|L_lug_1
+B126,S30-B126,remaining plate,Rotor plate,1,plate,Thin rotor,285.1658,285.1658,53.62562,30,15,23.15402,18.0,9,15,1.01211,1.72792,71.59053,39.85313,111.44366,151.74169,L_rotor
+B127,S30-B127,remaining lathe,Pitch stub shafts,2,lathe,Turned critical,125.66345,125.66345,4.65869,20,15,40.33492,24.0,14,10,1.44139,2.21917,104.0851,30.99687,135.08198,169.77073,L_stub_-1|L_stub_1
+B128,S30-B128,yaw centre,6808 retention clips,2,form,Formed blank,0,0,0.81689,15,15,0,14,10,8,0.50926,1.09259,31.67407,27.81875,59.49282,84.44444,B2_6808_clip_0|B2_6808_clip_1
+B129,S30-B129,yaw centre,Lower M40-class spindle nut,1,lathe,Turned critical,22.29513,22.29513,1.66897,20,15,6.87539,12.0,7,5,0.59954,1.1551,34.03979,30.99687,65.03666,89.96581,B2_locknut
+B130,S30-B130,yaw centre,Wheel pilot,1,plate,Thin annulus,39.8272,39.8272,5.0726,18,10,3.47546,8.0,5,7,0.37918,0.83764,23.71106,25.2975,49.00856,70.6048,B2_pilot
+B131,S30-B131,pinion,Pinion bearing beam,1,bar,Bored carrier,1486.44864,189.1008,27.95342,30,20,16.11474,18.0,9,10,0.96509,1.69059,61.12253,46.78125,107.90378,141.27047,DV_bearing_beam
+B132,S30-B132,pinion,Formed Ø2.20 crosspin,1,pins,Shoulder or stop,4.94832,4.94832,0.09959,12,8,1.61624,5.0,3,2,0.25586,0.5362,12.025,17.37917,29.40417,43.13367,DV_crosspin
+B133,S30-B133,pinion,Pinion spacer,1,pins,Turned gauges,1.74181,1.74181,0.08462,8,7,0.5524,2.0,1.5,0,0.16393,0.32032,4.33607,13.61771,17.95378,25.71166,DV_inner_spacer
+B134,S30-B134,pinion,Bearing keepers,2,form,Formed blank,0,0,0.62054,15,15,0,14,10,8,0.50926,1.09259,31.67407,27.81875,59.49282,84.44444,DV_keeper_0|DV_keeper_1
+B135,S30-B135,pinion,Pinion shaft link,1,lathe,Turned critical,91.41003,91.41003,1.62548,20,15,29.92818,12.0,7,5,1.02645,1.582,65.26245,30.99687,96.25933,121.98359,DV_pinion_link
+B136,S30-B136,remaining soft,Drive liners,2,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_side_liner_-1|DV_side_liner_1
+B137,S30-B137,remaining soft,Drive sole pads,2,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_sole_pad_-1|DV_sole_pad_1
+B138,S30-B138,remaining soft,Drive upper pad,1,soft,Carried as batch only,,,,,,,,,,,,,,,,DV_upper_pad
+B139,S30-B139,pinion,Yaw broached dog,1,lathe,Dog blank,29.38903,29.38903,1.01941,15,10,9.45654,9.0,5,3,0.50845,0.9066,30.6475,21.72396,52.37146,70.49519,DV_yaw_broached_dog
+B140,S30-B140,pinion,Yaw servo cheeks,2,plate,Small profile,33.34385,33.34385,7.8252,10,5,2.55187,8.0,6,0,0.27874,0.49789,18.2473,13.28438,31.53167,43.40537,DV_yaw_cheek_-1|DV_yaw_cheek_1
+B141,S30-B141,pinion,Servo sole plate,1,plate,Small profile,30.78785,30.78785,3.61993,10,5,2.71679,4.0,3,0,0.20772,0.39263,11.03669,13.28438,24.32107,33.91221,DV_yaw_sole
+B142,S30-B142,yaw centre,120T HTD 3M wheel blank,1,plate,Wheel blank,178.61239,178.61239,44.92221,30,20,13.36902,22.0,10,8,0.98832,1.62515,59.67224,46.78125,106.45349,141.62364,L_120T_blank
+B143,S30-B143,yaw centre,Bearing cup,1,bar,Bored carrier,412.9024,285.6,30.17984,30,20,25.54202,18.0,9,10,1.13967,1.83025,74.305,46.78125,121.08625,154.36391,L_cup
+B144,S30-B144,yaw centre,Hollow yaw spindle Ø40/32,1,bar,Bored carrier,490.3216,222.87,23.85965,30,20,19.90104,18.0,9,10,1.0352,1.74668,66.41703,46.78125,113.19828,146.52922,L_spindle
+B145,S30-B145,remaining plate,Split coupling halves,2,plate,Fork or slide,17.00784,17.00784,2.95264,18,10,1.40552,16.0,10,6,0.48899,0.98859,34.40945,25.2975,59.70695,84.39656,J2_coupling_-1|J2_coupling_1
+B146,S30-B146,remaining soft,Pilot cushions,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J2_cushion_-1|J2_cushion_1
+B147,S30-B147,remaining plate,M26 × 0.75 keeper,1,plate,Threaded keeper,13.99845,13.99845,1.59543,20,10,1.2403,9.0,6,3,0.3563,0.79941,19.95238,26.56875,46.52113,67.55598,J2_keeper_M26
+B148,S30-B148,remaining pins,AF7 follower posts,2,pins,Shoulder or stop,14.01363,14.01363,1.84707,12,8,4.05552,10.0,6,4,0.39362,0.75278,25.1066,17.37917,42.48576,60.41044,J2_pilot_-1|J2_pilot_1
+B149,S30-B149,remaining soft,Rotor pads,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J2_rotor_pad_-1|J2_rotor_pad_1
+B150,S30-B150,remaining bar,Stator socket halves,2,bar,Stator halves,404.64435,242.5696,18.65886,25,15,22.39107,24.0,14,10,1.10909,1.79839,81.82018,36.675,118.49518,151.93205,J2_socket_-1|J2_socket_1
+B151,S30-B151,remaining soft,Stator liners,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J2_stator_pad_-1|J2_stator_pad_1
+B152,S30-B152,remaining soft,Cable overwrap liners,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J3_boot_pad_-1|J3_boot_pad_1
+B153,S30-B153,remaining soft,Lower capture sectors,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J3_lower_catch_-1|J3_lower_catch_1
+B154,S30-B154,remaining plate,Saddle halves,2,plate,Small profile,20.22475,20.22475,5.11134,10,5,1.51134,8.0,6,0,0.25947,0.48441,16.86579,13.28438,30.15016,41.9602,J3_saddle_-1|J3_saddle_1
+B155,S30-B155,remaining soft,Upper capture sectors,2,soft,Carried as batch only,,,,,,,,,,,,,,,,J3_upper_catch_-1|J3_upper_catch_1
+B156,S30-B156,cosmetic candidates,Intake rim,1,PETG,Shop print,0,0,2.79758,0,0,0,17.41628,8,0,0.29027,0.14494,5.81808,0.0,5.81808,5.81808,H9_lid_rim
+B157,S30-B157,owner panels,"Retained skin sectors 3,5,7",3,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_3|H9_panel_5|H9_panel_7
+B158,S30-B158,remaining pins,Register pins Ø4 × 5,8,pins,Turned gauges,17.41807,17.41807,0.50265,8,7,5.63847,16.0,12.0,0,0.51738,0.83286,36.25389,13.61771,49.8716,66.80343,H9_register_0|H9_register_1|H9_register_2|H9_register_3|H9_register_4|H9_register_5|H9_register_6|H9_register_7
+B159,S30-B159,remaining soft,Crown grommet,1,soft,Carried as batch only,,,,,,,,,,,,,,,,N9_grommet
+B165,S30-B165,remaining PETG,Roof duct,1,PETG,Shop print,0,0,11.74936,0,0,0,73.14554,8,0,1.21909,0.1821,8.16382,0.0,8.16382,8.16382,H9_opticV_duct
+B166,S30-B166,remaining bond,Roof duct tape,1,bond,Carried as batch only,,,,,,,,,,,,,,,,H9_opticV_duct_tape
+B167,S30-B167,remaining soft,Fan seal,1,soft,Carried as batch only,,,,,,,,,,,,,,,,H9_opticV_fan_seal
+B168,S30-B168,remaining PETG,Intake grille,1,PETG,Shop print,0,0,1.99928,0,0,0,12.44652,8,0,0.20744,0.14163,5.60889,0.0,5.60889,5.60889,H9_opticV_grille
+B169,S30-B169,guard shell,Guard quadrants,4,PETG,Shop print,0,0,292.11923,0,0,0,1818.58539,32,0,30.30976,1.74572,96.88729,0.0,96.88729,96.88729,G2_panel_-1_-1|G2_panel_-1_1|G2_panel_1_-1|G2_panel_1_1
+B170,S30-B170,guard pins,Captive Ø1.6 double-headed pins,16,pins,Headed gauge,57.63798,57.63798,0.48758,12,10,19.05013,32.0,32,0,1.11204,1.81009,88.13679,19.81708,107.95387,144.84741,G2_pin_-1_-1_900_-1|G2_pin_-1_-1_900_1|G2_pin_-1_-1_954_-1|G2_pin_-1_-1_954_1|G2_pin_-1_1_900_-1|G2_pin_-1_1_900_1|G2_pin_-1_1_954_-1|G2_pin_-1_1_954_1|G2_pin_1_-1_900_-1|G2_pin_1_-1_900_1|G2_pin_1_-1_954_-1|G2_pin_1_-1_954_1|G2_pin_1_1_900_-1|G2_pin_1_1_900_1|G2_pin_1_1_954_-1|G2_pin_1_1_954_1
+N01,S30-N01,remaining F3,Neck plate with pilots,2,F3,F3 pair,1730.31912,525.374,166.24572,45,25,35.91283,44.0,24,24,1.89653,3.23945,145.64477,63.24375,208.88852,272.6567,U24_neck1|U24_neck-1
+X01,S30-X01,remaining PETG,H9_Antenna_riser,1,PETG,Shop print,0,0,21.70729,0,0,0,135.13851,8,0,2.25231,0.22343,10.77321,0.0,10.77321,10.77321,H9_Antenna_riser
+X02,S30-X02,remaining PETG,H9_IR_cheek_backnut,1,PETG,Shop print,0,0,5.03694,0,0,0,31.35741,8,0,0.52262,0.15424,6.40489,0.0,6.40489,6.40489,H9_IR_cheek_backnut
+X03,S30-X03,remaining PETG,H9_IR_cheek_reflector,1,PETG,Shop print,0,0,29.02518,0,0,0,180.696,8,0,3.0116,0.2538,12.6908,0.0,12.6908,12.6908,H9_IR_cheek_reflector
+X04,S30-X04,remaining PETG,H9_IR_cheek_rim,1,PETG,Shop print,0,0,1.69142,0,0,0,10.5299,8,0,0.1755,0.14035,5.52822,0.0,5.52822,5.52822,H9_IR_cheek_rim
+X05,S30-X05,remaining PETG,H9_LCD_cup,1,PETG,Shop print,0,0,159.80423,0,0,0,994.85964,8,0,16.58099,0.79657,46.9603,0.0,46.9603,46.9603,H9_LCD_cup
+X14,S30-X14,remaining PETG,H9_opticV_lid,1,PETG,Shop print,0,0,40.11622,0,0,0,249.74315,8,0,4.16239,0.29983,15.59711,0.0,15.59711,15.59711,H9_opticV_lid
+X15,S30-X15,owner panels,H9_panel_0_return,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_0_return
+X16,S30-X16,owner panels,H9_panel_0_slotted,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_0_slotted
+X17,S30-X17,owner panels,H9_panel_1,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_1
+X18,S30-X18,owner panels,H9_panel_2,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_2
+X19,S30-X19,owner panels,H9_panel_4,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_4
+X20,S30-X20,owner panels,H9_panel_6,1,owner,Carried as batch only,,,,,,,,,,,,,,,,H9_panel_6

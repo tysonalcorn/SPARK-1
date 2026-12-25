@@ -1,0 +1,37 @@
+load,fault,checks,unsupported,missing_contact,min_mm,station,payload,release
+no perturbation,all,1624,0,0,84.339188,0,G35+lead,0
+guided,all,1624,0,0,65.618673,34,G35,0
+side upset,all,1624,0,0,65.618673,34,G35,0
+snag,all,1624,0,0,31.614116,0,G35+lead,0
+no perturbation,primary off,1624,0,0,77.7402873,146,G35,0
+guided,primary off,1624,0,0,54.618673,146,G35,0
+side upset,primary off,1624,0,0,54.618673,146,G35,0
+snag,primary off,1624,0,0,31.614116,0,G35+lead,0
+no perturbation,common bench lost,1624,0,0,34.3164966,146,G35+lead,0
+guided,common bench lost,1624,0,0,25.9730432,146,G35+lead,0
+side upset,common bench lost,1624,0,0,17.0581337,146,G35+lead,0
+snag,common bench lost,1624,1211,0,-17.7259329,146,G35+lead,0
+no perturbation,left catch lost,1624,0,0,34.3164966,146,G35+lead,0
+guided,left catch lost,1624,0,0,25.9730432,146,G35+lead,0
+side upset,left catch lost,1624,0,0,17.0581337,146,G35+lead,0
+snag,left catch lost,1624,1211,0,-17.7259329,146,G35+lead,0
+no perturbation,right catch lost,1624,0,0,39.0,146,G35,0
+guided,right catch lost,1624,0,0,30.3829532,146,G35,0
+side upset,right catch lost,1624,0,0,20.7132416,146,G35,0
+snag,right catch lost,1624,1096,0,-17.0159012,146,G35,0
+no perturbation,front lip lost,1624,0,0,62.7402873,90,G35,0
+guided,front lip lost,1624,0,0,39.618673,90,G35,0
+side upset,front lip lost,1624,0,0,37.5209361,90,G35,0
+snag,front lip lost,1624,3,0,-1.7327414,90,G35,0
+no perturbation,rear lip lost,1624,0,0,32.7402873,34,G35,0
+guided,rear lip lost,1624,0,0,9.618673,34,G35,0
+side upset,rear lip lost,1624,0,0,9.618673,34,G35,0
+snag,rear lip lost,1624,14,0,-12.8288718,34,G35,0
+no perturbation,both paths lost,1624,1597,1040,-154.1147319,145,fixture+lead,0
+guided,both paths lost,1624,1624,1040,-174.0972884,145,fixture+lead,0
+side upset,both paths lost,1624,1624,1040,-174.0972884,145,fixture+lead,0
+snag,both paths lost,1624,1624,1040,-192.7706399,145,fixture+lead,0
+no perturbation,common bench and front lip lost,1624,0,0,34.3164966,90,G35+lead,0
+guided,common bench and front lip lost,1624,0,0,23.3990499,90,G35+lead,0
+side upset,common bench and front lip lost,1624,0,0,14.6929726,90,G35+lead,0
+snag,common bench and front lip lost,1624,1435,0,-25.6179362,90,G35,0

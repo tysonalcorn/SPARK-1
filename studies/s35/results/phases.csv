@@ -1,0 +1,305 @@
+case,scenario,phase,seconds,source_W,Wh,release
+0,regular A,boot,180,150,7.5,0
+0,regular A,localize,300,127.6243767,10.6353647,0
+0,regular A,corridors,720,255.8671954,51.1734391,0
+0,regular A,permitted door contacts,720,261.86868,52.373736,0
+0,regular A,door waits,140,127.6243767,4.9631702,0
+0,regular A,room capture,1800,255.8671954,127.9335977,0
+0,regular A,coverage and compute,720,127.6243767,25.5248753,0
+0,regular A,elevator approach,60,255.8671954,4.2644533,0
+0,regular A,ordinary buttons,40,261.86868,2.909652,0
+0,regular A,wait and elevator,120,127.6243767,4.2541459,0
+0,regular A,exit localization,60,255.8671954,4.2644533,0
+0,regular A,revisits,360,255.8671954,25.5867195,0
+0,regular A,repeat doors,120,261.86868,8.728956,0
+0,regular A,grant restarts,300,150,12.5,0
+0,regular A,unexpected wait,0,127.6243767,0.0,0
+0,regular A,planned retreat,480,255.8671954,34.1156261,0
+0,regular A,review,300,127.6243767,10.6353647,0
+0,regular A,opt-in export at 60 MBps,0,60,0.0,0
+0,regular A,isolate,120,60,2.0,0
+0,regular B,boot,180,150,7.5,0
+0,regular B,localize,300,127.6243767,10.6353647,0
+0,regular B,corridors,720,255.8671954,51.1734391,0
+0,regular B,permitted door contacts,720,261.86868,52.373736,0
+0,regular B,door waits,130,127.6243767,4.608658,0
+0,regular B,room capture,1800,255.8671954,127.9335977,0
+0,regular B,coverage and compute,720,127.6243767,25.5248753,0
+0,regular B,elevator approach,120,255.8671954,8.5289065,0
+0,regular B,ordinary buttons,80,261.86868,5.819304,0
+0,regular B,wait and elevator,240,127.6243767,8.5082918,0
+0,regular B,exit localization,120,255.8671954,8.5289065,0
+0,regular B,revisits,180,255.8671954,12.7933598,0
+0,regular B,repeat doors,60,261.86868,4.364478,0
+0,regular B,grant restarts,300,150,12.5,0
+0,regular B,unexpected wait,0,127.6243767,0.0,0
+0,regular B,planned retreat,480,255.8671954,34.1156261,0
+0,regular B,review,300,127.6243767,10.6353647,0
+0,regular B,opt-in export at 60 MBps,0,60,0.0,0
+0,regular B,isolate,120,60,2.0,0
+0,delayed A,boot,180,150,7.5,0
+0,delayed A,localize,300,127.6243767,10.6353647,0
+0,delayed A,corridors,480,255.8671954,34.1156261,0
+0,delayed A,permitted door contacts,480,261.86868,34.915824,0
+0,delayed A,door waits,100,127.6243767,3.5451216,0
+0,delayed A,room capture,1200,255.8671954,85.2890651,0
+0,delayed A,coverage and compute,480,127.6243767,17.0165836,0
+0,delayed A,elevator approach,0,255.8671954,0.0,0
+0,delayed A,ordinary buttons,0,261.86868,0.0,0
+0,delayed A,wait and elevator,0,127.6243767,0.0,0
+0,delayed A,exit localization,0,255.8671954,0.0,0
+0,delayed A,revisits,360,255.8671954,25.5867195,0
+0,delayed A,repeat doors,120,261.86868,8.728956,0
+0,delayed A,grant restarts,600,220,36.6666667,0
+0,delayed A,unexpected wait,0,127.6243767,0.0,0
+0,delayed A,planned retreat,480,255.8671954,34.1156261,0
+0,delayed A,review,300,127.6243767,10.6353647,0
+0,delayed A,opt-in export at 60 MBps,0,60,0.0,0
+0,delayed A,isolate,120,60,2.0,0
+0,delayed B or C,boot,180,150,7.5,0
+0,delayed B or C,localize,300,127.6243767,10.6353647,0
+0,delayed B or C,corridors,480,255.8671954,34.1156261,0
+0,delayed B or C,permitted door contacts,480,261.86868,34.915824,0
+0,delayed B or C,door waits,100,127.6243767,3.5451216,0
+0,delayed B or C,room capture,1200,255.8671954,85.2890651,0
+0,delayed B or C,coverage and compute,480,127.6243767,17.0165836,0
+0,delayed B or C,elevator approach,120,255.8671954,8.5289065,0
+0,delayed B or C,ordinary buttons,80,261.86868,5.819304,0
+0,delayed B or C,wait and elevator,720,127.6243767,25.5248753,0
+0,delayed B or C,exit localization,120,255.8671954,8.5289065,0
+0,delayed B or C,revisits,360,255.8671954,25.5867195,0
+0,delayed B or C,repeat doors,120,261.86868,8.728956,0
+0,delayed B or C,grant restarts,720,220,44.0,0
+0,delayed B or C,unexpected wait,0,127.6243767,0.0,0
+0,delayed B or C,planned retreat,480,255.8671954,34.1156261,0
+0,delayed B or C,review,300,127.6243767,10.6353647,0
+0,delayed B or C,opt-in export at 60 MBps,0,60,0.0,0
+0,delayed B or C,isolate,120,60,2.0,0
+0,delayed B or C plus 30 min,boot,180,150,7.5,0
+0,delayed B or C plus 30 min,localize,300,127.6243767,10.6353647,0
+0,delayed B or C plus 30 min,corridors,480,255.8671954,34.1156261,0
+0,delayed B or C plus 30 min,permitted door contacts,480,261.86868,34.915824,0
+0,delayed B or C plus 30 min,door waits,100,127.6243767,3.5451216,0
+0,delayed B or C plus 30 min,room capture,1200,255.8671954,85.2890651,0
+0,delayed B or C plus 30 min,coverage and compute,480,127.6243767,17.0165836,0
+0,delayed B or C plus 30 min,elevator approach,120,255.8671954,8.5289065,0
+0,delayed B or C plus 30 min,ordinary buttons,80,261.86868,5.819304,0
+0,delayed B or C plus 30 min,wait and elevator,720,127.6243767,25.5248753,0
+0,delayed B or C plus 30 min,exit localization,120,255.8671954,8.5289065,0
+0,delayed B or C plus 30 min,revisits,360,255.8671954,25.5867195,0
+0,delayed B or C plus 30 min,repeat doors,120,261.86868,8.728956,0
+0,delayed B or C plus 30 min,grant restarts,720,220,44.0,0
+0,delayed B or C plus 30 min,unexpected wait,1800,127.6243767,63.8121883,0
+0,delayed B or C plus 30 min,planned retreat,480,255.8671954,34.1156261,0
+0,delayed B or C plus 30 min,review,300,127.6243767,10.6353647,0
+0,delayed B or C plus 30 min,opt-in export at 60 MBps,0,60,0.0,0
+0,delayed B or C plus 30 min,isolate,120,60,2.0,0
+0,delayed B or C plus 30 min and export,boot,180,150,7.5,0
+0,delayed B or C plus 30 min and export,localize,300,127.6243767,10.6353647,0
+0,delayed B or C plus 30 min and export,corridors,480,255.8671954,34.1156261,0
+0,delayed B or C plus 30 min and export,permitted door contacts,480,261.86868,34.915824,0
+0,delayed B or C plus 30 min and export,door waits,100,127.6243767,3.5451216,0
+0,delayed B or C plus 30 min and export,room capture,1200,255.8671954,85.2890651,0
+0,delayed B or C plus 30 min and export,coverage and compute,480,127.6243767,17.0165836,0
+0,delayed B or C plus 30 min and export,elevator approach,120,255.8671954,8.5289065,0
+0,delayed B or C plus 30 min and export,ordinary buttons,80,261.86868,5.819304,0
+0,delayed B or C plus 30 min and export,wait and elevator,720,127.6243767,25.5248753,0
+0,delayed B or C plus 30 min and export,exit localization,120,255.8671954,8.5289065,0
+0,delayed B or C plus 30 min and export,revisits,360,255.8671954,25.5867195,0
+0,delayed B or C plus 30 min and export,repeat doors,120,261.86868,8.728956,0
+0,delayed B or C plus 30 min and export,grant restarts,720,220,44.0,0
+0,delayed B or C plus 30 min and export,unexpected wait,1800,127.6243767,63.8121883,0
+0,delayed B or C plus 30 min and export,planned retreat,480,255.8671954,34.1156261,0
+0,delayed B or C plus 30 min and export,review,300,127.6243767,10.6353647,0
+0,delayed B or C plus 30 min and export,opt-in export at 60 MBps,961.95384,60,16.032564,0
+0,delayed B or C plus 30 min and export,isolate,120,60,2.0,0
+0,delayed B or C six revisits,boot,180,150,7.5,0
+0,delayed B or C six revisits,localize,300,127.6243767,10.6353647,0
+0,delayed B or C six revisits,corridors,480,255.8671954,34.1156261,0
+0,delayed B or C six revisits,permitted door contacts,480,261.86868,34.915824,0
+0,delayed B or C six revisits,door waits,140,127.6243767,4.9631702,0
+0,delayed B or C six revisits,room capture,1200,255.8671954,85.2890651,0
+0,delayed B or C six revisits,coverage and compute,480,127.6243767,17.0165836,0
+0,delayed B or C six revisits,elevator approach,120,255.8671954,8.5289065,0
+0,delayed B or C six revisits,ordinary buttons,80,261.86868,5.819304,0
+0,delayed B or C six revisits,wait and elevator,720,127.6243767,25.5248753,0
+0,delayed B or C six revisits,exit localization,120,255.8671954,8.5289065,0
+0,delayed B or C six revisits,revisits,1080,255.8671954,76.7601586,0
+0,delayed B or C six revisits,repeat doors,360,261.86868,26.186868,0
+0,delayed B or C six revisits,grant restarts,960,220,58.6666667,0
+0,delayed B or C six revisits,unexpected wait,0,127.6243767,0.0,0
+0,delayed B or C six revisits,planned retreat,480,255.8671954,34.1156261,0
+0,delayed B or C six revisits,review,300,127.6243767,10.6353647,0
+0,delayed B or C six revisits,opt-in export at 60 MBps,0,60,0.0,0
+0,delayed B or C six revisits,isolate,120,60,2.0,0
+0,one start delayed 24 rooms,boot,180,150,7.5,0
+0,one start delayed 24 rooms,localize,300,127.6243767,10.6353647,0
+0,one start delayed 24 rooms,corridors,1440,255.8671954,102.3468782,0
+0,one start delayed 24 rooms,permitted door contacts,1440,261.86868,104.747472,0
+0,one start delayed 24 rooms,door waits,300,127.6243767,10.6353647,0
+0,one start delayed 24 rooms,room capture,3600,255.8671954,255.8671954,0
+0,one start delayed 24 rooms,coverage and compute,1440,127.6243767,51.0497507,0
+0,one start delayed 24 rooms,elevator approach,180,255.8671954,12.7933598,0
+0,one start delayed 24 rooms,ordinary buttons,120,261.86868,8.728956,0
+0,one start delayed 24 rooms,wait and elevator,1080,127.6243767,38.287313,0
+0,one start delayed 24 rooms,exit localization,180,255.8671954,12.7933598,0
+0,one start delayed 24 rooms,revisits,1080,255.8671954,76.7601586,0
+0,one start delayed 24 rooms,repeat doors,360,261.86868,26.186868,0
+0,one start delayed 24 rooms,grant restarts,1980,220,121.0,0
+0,one start delayed 24 rooms,unexpected wait,0,127.6243767,0.0,0
+0,one start delayed 24 rooms,planned retreat,480,255.8671954,34.1156261,0
+0,one start delayed 24 rooms,review,300,127.6243767,10.6353647,0
+0,one start delayed 24 rooms,opt-in export at 60 MBps,0,60,0.0,0
+0,one start delayed 24 rooms,isolate,120,60,2.0,0
+47,regular A,boot,180,150,7.5,0
+47,regular A,localize,300,127.6243767,10.6353647,0
+47,regular A,corridors,720,282.9258375,56.5851675,0
+47,regular A,permitted door contacts,720,261.86868,52.373736,0
+47,regular A,door waits,140,127.6243767,4.9631702,0
+47,regular A,room capture,1800,282.9258375,141.4629188,0
+47,regular A,coverage and compute,720,127.6243767,25.5248753,0
+47,regular A,elevator approach,60,282.9258375,4.7154306,0
+47,regular A,ordinary buttons,40,261.86868,2.909652,0
+47,regular A,wait and elevator,120,127.6243767,4.2541459,0
+47,regular A,exit localization,60,282.9258375,4.7154306,0
+47,regular A,revisits,360,282.9258375,28.2925838,0
+47,regular A,repeat doors,120,261.86868,8.728956,0
+47,regular A,grant restarts,300,150,12.5,0
+47,regular A,unexpected wait,0,127.6243767,0.0,0
+47,regular A,planned retreat,480,282.9258375,37.723445,0
+47,regular A,review,300,127.6243767,10.6353647,0
+47,regular A,opt-in export at 60 MBps,0,60,0.0,0
+47,regular A,isolate,120,60,2.0,0
+47,regular B,boot,180,150,7.5,0
+47,regular B,localize,300,127.6243767,10.6353647,0
+47,regular B,corridors,720,282.9258375,56.5851675,0
+47,regular B,permitted door contacts,720,261.86868,52.373736,0
+47,regular B,door waits,130,127.6243767,4.608658,0
+47,regular B,room capture,1800,282.9258375,141.4629188,0
+47,regular B,coverage and compute,720,127.6243767,25.5248753,0
+47,regular B,elevator approach,120,282.9258375,9.4308613,0
+47,regular B,ordinary buttons,80,261.86868,5.819304,0
+47,regular B,wait and elevator,240,127.6243767,8.5082918,0
+47,regular B,exit localization,120,282.9258375,9.4308613,0
+47,regular B,revisits,180,282.9258375,14.1462919,0
+47,regular B,repeat doors,60,261.86868,4.364478,0
+47,regular B,grant restarts,300,150,12.5,0
+47,regular B,unexpected wait,0,127.6243767,0.0,0
+47,regular B,planned retreat,480,282.9258375,37.723445,0
+47,regular B,review,300,127.6243767,10.6353647,0
+47,regular B,opt-in export at 60 MBps,0,60,0.0,0
+47,regular B,isolate,120,60,2.0,0
+47,delayed A,boot,180,150,7.5,0
+47,delayed A,localize,300,127.6243767,10.6353647,0
+47,delayed A,corridors,480,282.9258375,37.723445,0
+47,delayed A,permitted door contacts,480,261.86868,34.915824,0
+47,delayed A,door waits,100,127.6243767,3.5451216,0
+47,delayed A,room capture,1200,282.9258375,94.3086125,0
+47,delayed A,coverage and compute,480,127.6243767,17.0165836,0
+47,delayed A,elevator approach,0,282.9258375,0.0,0
+47,delayed A,ordinary buttons,0,261.86868,0.0,0
+47,delayed A,wait and elevator,0,127.6243767,0.0,0
+47,delayed A,exit localization,0,282.9258375,0.0,0
+47,delayed A,revisits,360,282.9258375,28.2925838,0
+47,delayed A,repeat doors,120,261.86868,8.728956,0
+47,delayed A,grant restarts,600,220,36.6666667,0
+47,delayed A,unexpected wait,0,127.6243767,0.0,0
+47,delayed A,planned retreat,480,282.9258375,37.723445,0
+47,delayed A,review,300,127.6243767,10.6353647,0
+47,delayed A,opt-in export at 60 MBps,0,60,0.0,0
+47,delayed A,isolate,120,60,2.0,0
+47,delayed B or C,boot,180,150,7.5,0
+47,delayed B or C,localize,300,127.6243767,10.6353647,0
+47,delayed B or C,corridors,480,282.9258375,37.723445,0
+47,delayed B or C,permitted door contacts,480,261.86868,34.915824,0
+47,delayed B or C,door waits,100,127.6243767,3.5451216,0
+47,delayed B or C,room capture,1200,282.9258375,94.3086125,0
+47,delayed B or C,coverage and compute,480,127.6243767,17.0165836,0
+47,delayed B or C,elevator approach,120,282.9258375,9.4308613,0
+47,delayed B or C,ordinary buttons,80,261.86868,5.819304,0
+47,delayed B or C,wait and elevator,720,127.6243767,25.5248753,0
+47,delayed B or C,exit localization,120,282.9258375,9.4308613,0
+47,delayed B or C,revisits,360,282.9258375,28.2925838,0
+47,delayed B or C,repeat doors,120,261.86868,8.728956,0
+47,delayed B or C,grant restarts,720,220,44.0,0
+47,delayed B or C,unexpected wait,0,127.6243767,0.0,0
+47,delayed B or C,planned retreat,480,282.9258375,37.723445,0
+47,delayed B or C,review,300,127.6243767,10.6353647,0
+47,delayed B or C,opt-in export at 60 MBps,0,60,0.0,0
+47,delayed B or C,isolate,120,60,2.0,0
+47,delayed B or C plus 30 min,boot,180,150,7.5,0
+47,delayed B or C plus 30 min,localize,300,127.6243767,10.6353647,0
+47,delayed B or C plus 30 min,corridors,480,282.9258375,37.723445,0
+47,delayed B or C plus 30 min,permitted door contacts,480,261.86868,34.915824,0
+47,delayed B or C plus 30 min,door waits,100,127.6243767,3.5451216,0
+47,delayed B or C plus 30 min,room capture,1200,282.9258375,94.3086125,0
+47,delayed B or C plus 30 min,coverage and compute,480,127.6243767,17.0165836,0
+47,delayed B or C plus 30 min,elevator approach,120,282.9258375,9.4308613,0
+47,delayed B or C plus 30 min,ordinary buttons,80,261.86868,5.819304,0
+47,delayed B or C plus 30 min,wait and elevator,720,127.6243767,25.5248753,0
+47,delayed B or C plus 30 min,exit localization,120,282.9258375,9.4308613,0
+47,delayed B or C plus 30 min,revisits,360,282.9258375,28.2925838,0
+47,delayed B or C plus 30 min,repeat doors,120,261.86868,8.728956,0
+47,delayed B or C plus 30 min,grant restarts,720,220,44.0,0
+47,delayed B or C plus 30 min,unexpected wait,1800,127.6243767,63.8121883,0
+47,delayed B or C plus 30 min,planned retreat,480,282.9258375,37.723445,0
+47,delayed B or C plus 30 min,review,300,127.6243767,10.6353647,0
+47,delayed B or C plus 30 min,opt-in export at 60 MBps,0,60,0.0,0
+47,delayed B or C plus 30 min,isolate,120,60,2.0,0
+47,delayed B or C plus 30 min and export,boot,180,150,7.5,0
+47,delayed B or C plus 30 min and export,localize,300,127.6243767,10.6353647,0
+47,delayed B or C plus 30 min and export,corridors,480,282.9258375,37.723445,0
+47,delayed B or C plus 30 min and export,permitted door contacts,480,261.86868,34.915824,0
+47,delayed B or C plus 30 min and export,door waits,100,127.6243767,3.5451216,0
+47,delayed B or C plus 30 min and export,room capture,1200,282.9258375,94.3086125,0
+47,delayed B or C plus 30 min and export,coverage and compute,480,127.6243767,17.0165836,0
+47,delayed B or C plus 30 min and export,elevator approach,120,282.9258375,9.4308613,0
+47,delayed B or C plus 30 min and export,ordinary buttons,80,261.86868,5.819304,0
+47,delayed B or C plus 30 min and export,wait and elevator,720,127.6243767,25.5248753,0
+47,delayed B or C plus 30 min and export,exit localization,120,282.9258375,9.4308613,0
+47,delayed B or C plus 30 min and export,revisits,360,282.9258375,28.2925838,0
+47,delayed B or C plus 30 min and export,repeat doors,120,261.86868,8.728956,0
+47,delayed B or C plus 30 min and export,grant restarts,720,220,44.0,0
+47,delayed B or C plus 30 min and export,unexpected wait,1800,127.6243767,63.8121883,0
+47,delayed B or C plus 30 min and export,planned retreat,480,282.9258375,37.723445,0
+47,delayed B or C plus 30 min and export,review,300,127.6243767,10.6353647,0
+47,delayed B or C plus 30 min and export,opt-in export at 60 MBps,961.95384,60,16.032564,0
+47,delayed B or C plus 30 min and export,isolate,120,60,2.0,0
+47,delayed B or C six revisits,boot,180,150,7.5,0
+47,delayed B or C six revisits,localize,300,127.6243767,10.6353647,0
+47,delayed B or C six revisits,corridors,480,282.9258375,37.723445,0
+47,delayed B or C six revisits,permitted door contacts,480,261.86868,34.915824,0
+47,delayed B or C six revisits,door waits,140,127.6243767,4.9631702,0
+47,delayed B or C six revisits,room capture,1200,282.9258375,94.3086125,0
+47,delayed B or C six revisits,coverage and compute,480,127.6243767,17.0165836,0
+47,delayed B or C six revisits,elevator approach,120,282.9258375,9.4308613,0
+47,delayed B or C six revisits,ordinary buttons,80,261.86868,5.819304,0
+47,delayed B or C six revisits,wait and elevator,720,127.6243767,25.5248753,0
+47,delayed B or C six revisits,exit localization,120,282.9258375,9.4308613,0
+47,delayed B or C six revisits,revisits,1080,282.9258375,84.8777513,0
+47,delayed B or C six revisits,repeat doors,360,261.86868,26.186868,0
+47,delayed B or C six revisits,grant restarts,960,220,58.6666667,0
+47,delayed B or C six revisits,unexpected wait,0,127.6243767,0.0,0
+47,delayed B or C six revisits,planned retreat,480,282.9258375,37.723445,0
+47,delayed B or C six revisits,review,300,127.6243767,10.6353647,0
+47,delayed B or C six revisits,opt-in export at 60 MBps,0,60,0.0,0
+47,delayed B or C six revisits,isolate,120,60,2.0,0
+47,one start delayed 24 rooms,boot,180,150,7.5,0
+47,one start delayed 24 rooms,localize,300,127.6243767,10.6353647,0
+47,one start delayed 24 rooms,corridors,1440,282.9258375,113.170335,0
+47,one start delayed 24 rooms,permitted door contacts,1440,261.86868,104.747472,0
+47,one start delayed 24 rooms,door waits,300,127.6243767,10.6353647,0
+47,one start delayed 24 rooms,room capture,3600,282.9258375,282.9258375,0
+47,one start delayed 24 rooms,coverage and compute,1440,127.6243767,51.0497507,0
+47,one start delayed 24 rooms,elevator approach,180,282.9258375,14.1462919,0
+47,one start delayed 24 rooms,ordinary buttons,120,261.86868,8.728956,0
+47,one start delayed 24 rooms,wait and elevator,1080,127.6243767,38.287313,0
+47,one start delayed 24 rooms,exit localization,180,282.9258375,14.1462919,0
+47,one start delayed 24 rooms,revisits,1080,282.9258375,84.8777513,0
+47,one start delayed 24 rooms,repeat doors,360,261.86868,26.186868,0
+47,one start delayed 24 rooms,grant restarts,1980,220,121.0,0
+47,one start delayed 24 rooms,unexpected wait,0,127.6243767,0.0,0
+47,one start delayed 24 rooms,planned retreat,480,282.9258375,37.723445,0
+47,one start delayed 24 rooms,review,300,127.6243767,10.6353647,0
+47,one start delayed 24 rooms,opt-in export at 60 MBps,0,60,0.0,0
+47,one start delayed 24 rooms,isolate,120,60,2.0,0

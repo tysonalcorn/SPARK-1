@@ -1,0 +1,41 @@
+plus,profile,assumption,n,low,high,negative,release
+0.0,regularA,included,48,39.174258,61.868905,0,0
+0.0,regularA,one return,48,25.108061,49.059576,0,0
+0.0,regularA,all crossings,48,-46.521933,-16.170002,48,0
+0.0,regularA,all routes,48,-157.752501,-117.461693,48,0
+0.0,regularB,included,48,41.120793,63.424153,0,0
+0.0,regularB,one return,48,27.054596,50.614825,0,0
+0.0,regularB,all crossings,48,-38.454241,-9.040546,48,0
+0.0,regularB,all routes,48,-141.739768,-103.097115,48,0
+0.0,delayA,included,48,102.943387,121.867179,0,0
+0.0,delayA,one return,48,87.845355,108.216429,0,0
+0.0,delayA,all crossings,48,37.241609,62.463509,0,0
+0.0,delayA,all routes,48,-48.036931,-14.640313,48,0
+0.0,delayBC,included,48,45.464661,66.190719,0,0
+0.0,delayBC,one return,48,30.36663,52.53997,0,0
+0.0,delayBC,all crossings,48,-20.237116,6.78705,36,0
+0.0,delayBC,all routes,48,-105.515656,-70.316772,48,0
+0.0,delayBC30_export,included,48,-34.380091,-13.654033,48,0
+0.0,delayBC30_export,one return,48,-49.478123,-27.304782,48,0
+0.0,delayBC30_export,all crossings,48,-100.081868,-73.057702,48,0
+0.0,delayBC30_export,all routes,48,-185.360409,-150.161525,48,0
+4.0,regularA,included,48,32.502686,55.310777,0,0
+4.0,regularA,one return,48,18.067006,42.138248,0,0
+4.0,regularA,all crossings,48,-55.444525,-24.940874,48,0
+4.0,regularA,all routes,48,-169.596836,-129.104626,48,0
+4.0,regularB,included,48,34.564249,56.979097,0,0
+4.0,regularB,one return,48,20.128569,43.806568,0,0
+4.0,regularB,all crossings,48,-47.101018,-17.540293,48,0
+4.0,regularB,all routes,48,-153.099593,-114.263777,48,0
+4.0,delayA,included,48,97.342207,116.418901,0,0
+4.0,delayA,one return,48,81.815799,102.35147,0,0
+4.0,delayA,all crossings,48,29.776277,55.201967,0,0
+4.0,delayA,all routes,48,-57.921867,-24.255407,48,0
+4.0,delayBC,included,48,39.330036,60.223558,0,0
+4.0,delayBC,one return,48,23.803628,46.156127,0,0
+4.0,delayBC,all crossings,48,-28.235894,-0.993376,48,0
+4.0,delayBC,all routes,48,-115.934038,-80.45075,48,0
+4.0,delayBC30_export,included,48,-40.514717,-19.621194,48,0
+4.0,delayBC30_export,one return,48,-56.041124,-33.688625,48,0
+4.0,delayBC30_export,all crossings,48,-108.080647,-80.838128,48,0
+4.0,delayBC30_export,all routes,48,-195.77879,-160.295502,48,0

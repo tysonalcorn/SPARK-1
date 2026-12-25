@@ -1,0 +1,17 @@
+S36 a9ec1acecfba6a4a33579df09c4cc31b50d629f9f064c3d3b66ff06c4b7ac91d all blobs 56 carrier/registration 55 13 mass kg 14.2755443 2.7754244000000003
+DT21 total increase per axis mm, base seated z256, rail clash, apron gap, apron clash 0 0 2.3999999999999773 0
+DT21 total increase per axis mm, base seated z256, rail clash, apron gap, apron clash 2.4 0 0.0 0
+DT21 total increase per axis mm, base seated z256, rail clash, apron gap, apron clash 4 0 0.0 8652.800000000121
+DT21 total increase per axis mm, base seated z256, rail clash, apron gap, apron clash 8 0 0.0 16038.8191704371
+need positive uplift, worst hook N, sole N 68 2342.3785520324677 2999.1882205058923
+30 both 351.0535533749999 (97.17292360053025, 1.3203674555648908)
+30 lost forward 702.1071067499998 (194.3458472010605, 2.6407349111297815)
+30 lost rear 351.0535533749999 (97.17292360053025, 1.3203674555648908)
+108 both 163.28072249999997 (45.19670865140942, 0.6141243979371585)
+108 lost forward 702.1071067499998 (194.3458472010605, 2.6407349111297815)
+108 lost rear 708.472287457627 (196.10775279255614, 2.6646753537612304)
+One bridge left X, deck resultant 10 mm inboard, bridge load N, stress MPa / deflection mm -30 -80.0 777.2162390999998 (215.13633318070885, 2.9232321341808745)
+One bridge left X, deck resultant 10 mm inboard, bridge load N, stress MPa / deflection mm 108 157.0 786.4132757142855 (217.68210697413517, 2.957823630881008)
+Nominal installed contact spans [('mattress', (-90.0, -85.0, 238.35, 167.0, 85.0, 244.0)), ('padtop_30', (18.0, -84.0, 388.0, 42.0, 84.0, 392.0)), ('N40', (-111.0, -85.5, 244.0, 189.0, 85.5, 388.0))]
+X39 at edge on 6mm uniform strip. N/mm2, eccentricity couple Nm 0.32396968749999994 2.939053004999999
+Uninstalled trial delta kg mm, X mm at 73.922-95.180 kg 22.965204110234826 0.3106680570092101 0.24128182507075882

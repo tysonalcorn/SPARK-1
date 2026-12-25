@@ -1,0 +1,22 @@
+id,hits,others,mm3
+P12_outer_0,0,,0
+P12_outer_1,0,,0
+P12_outer_2,0,,0
+P12_outer_3,0,,0
+P12_outer_4,0,,0
+P12_outer_5,0,,0
+P12_outer_6,0,,0
+P12_outer_7,0,,0
+P12_inner_0,2,N9_fixed_1_-1 N9_fixed_1_1,16.91455
+P12_inner_1,1,N9_fixed_1_1,20.10619
+P12_inner_2,2,N9_fixed_-1_1 N9_fixed_1_1,16.91455
+P12_inner_3,1,N9_fixed_-1_1,20.10619
+P12_inner_4,2,N9_fixed_-1_-1 N9_fixed_-1_1,16.91455
+P12_inner_5,1,N9_fixed_-1_-1,20.10619
+P12_inner_6,2,N9_fixed_-1_-1 N9_fixed_1_-1,16.91455
+P12_inner_7,1,N9_fixed_1_-1,20.10619
+P12_flange,0,,0
+P12_turn,0,,0
+P12_base,0,,0
+P12_seat,0,,0
+P12_boss,4,N9_fixed_-1_-1 N9_fixed_-1_1 N9_fixed_1_-1 N9_fixed_1_1,3717.40116

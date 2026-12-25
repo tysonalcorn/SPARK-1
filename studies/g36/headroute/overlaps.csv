@@ -1,0 +1,50 @@
+stage,probe,part,common_mm3
+lower reserve except landing,inner,rib-01,14949.30402
+lower reserve except landing,inner,tie1,24640.0
+lower reserve to S33,inner,tie1,24640.0
+cover 140 bound to prospective dock,T8_L1_leaf,body,1576170.886107
+cover 140 bound to prospective dock,T9_L1_leaf_0_M3,body,1413.789466
+cover 140 bound to prospective dock,T9_L1_leaf_0_clip,body,1127.866271
+cover 140 bound to prospective dock,T9_L1_leaf_2_M3,body,1413.789466
+cover 140 bound to prospective dock,T9_L1_leaf_2_clip,body,1127.866271
+vertical pack envelope,A30 vertical,N-63_659post,3691.214288
+vertical pack envelope,A30 vertical,N-63_659in,339.411513
+vertical pack envelope,A30 vertical,N-63_683post,3691.214288
+vertical pack envelope,A30 vertical,N-63_683in,339.411513
+vertical pack envelope,A30 vertical,N63_659post,3691.214288
+vertical pack envelope,A30 vertical,N63_659in,339.411513
+vertical pack envelope,A30 vertical,N63_683post,3691.214288
+vertical pack envelope,A30 vertical,N63_683in,339.411513
+vertical pack envelope,A30 vertical,Bridge,30965.359241
+plug bound to dock,boot_45,body,3668.175
+plug bound to dock,boot_-45,body,1170.0
+cover at 140 to dock,T8_L1_leaf,body,149147.08246
+cover at 140 to dock,T9_L1_leaf_0_M3,body,71.953825
+cover at 140 to dock,T9_L1_leaf_0_clip,body,8.047536
+cover at 140 to dock,T9_L1_leaf_2_M3,body,71.953825
+cover at 140 to dock,T9_L1_leaf_2_clip,body,8.047536
+panel tool to dock,T9_L1_leaf_0_M3,body,199.842494
+panel tool to dock,T9_L1_leaf_2_M3,body,199.842494
+G36 coarse gate R,comparison,runner_R,211.702535
+G36 gate pilot drift R 0.1,-68,runner_R,0.152645
+G36 gate pilot drift R 0.1,-52,runner_R,0.152645
+G36 gate pilot drift R 0.2,-68,runner_R,1.62193
+G36 gate pilot drift R 0.2,-52,runner_R,1.62193
+G36 gate pilot drift R 0.25,-68,runner_R,2.457524
+G36 gate pilot drift R 0.25,-52,runner_R,2.457524
+G36 gate pilot drift R 0.3,-68,runner_R,3.312811
+G36 gate pilot drift R 0.3,-52,runner_R,3.312811
+G36 coarse gate L,comparison,runner_L,211.702535
+G36 gate pilot drift L 0.1,52,runner_L,0.152645
+G36 gate pilot drift L 0.1,68,runner_L,0.152645
+G36 gate pilot drift L 0.2,52,runner_L,1.62193
+G36 gate pilot drift L 0.2,68,runner_L,1.62193
+G36 gate pilot drift L 0.25,52,runner_L,2.457524
+G36 gate pilot drift L 0.25,68,runner_L,2.457524
+G36 gate pilot drift L 0.3,52,runner_L,3.312811
+G36 gate pilot drift L 0.3,68,runner_L,3.312811
+G36 yaw 75 0.2 -0.2,floor,liner_-1,8.175765
+G36 yaw 75 0.2 -0.3,floor,liner_-1,47.381058
+G36 yaw 75 0.2 -0.3,floor,liner_1,10.777592
+G36 yaw 75 -0.2 0.3,floor,liner_-1,47.381058
+G36 yaw 75 -0.2 0.3,floor,liner_1,10.777592

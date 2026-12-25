@@ -1,0 +1,19 @@
+item,notes
+Scope,One parked L13 comparison. USD references 2026-12-25. No release. Only scenario.csv contains full new processing. Choose one row.
+Calculation,"Start with interface.csv retained M26 and four catches, pair included. Reverse old B126 once, then add stock change, all new metal work, guard and adverse reserve. New fasteners and incremental electrical, qualification, freight, taxes and assembly charges excluded."
+References,"L12 grouped basis at l12/cost/process.py. New register l13/results/new.csv. L12 shared setups remain paid. No credits for yaw controls, pitch, active eye, guard engineering or PCB simplification."
+Nested case,First-lot before purchase. Replace L12 lot sizes only where nest.csv supports the cut. Net stock change is $51.10 added less $229.00 downsizing. Keeping original lots increases this case by $229.00.
+Held cases,Hold existing stock and add only $51.10. Joint NOX order assumes the $180 minimum met. Small independent cut orders need separate minimum and freight checks.
+Stock choices,"Half-inch plate 12 x 36 in, 4 in square bar 12 in and two 12 in small steel rods. Keep one 12 in large turning lot. One shared navy PETG spool after nesting."
+Bridge,"NOX 6061-T651 five-eighths inch plate 8 x 8 in $48.07. L12 half-inch nominal has no cleanup to 12.7 mm. Reserve 156 x 142 x 15.875. Verify rib bearing, pocket webs, thread engagement, setup tooling and flatness."
+Platform,"Use shared 12.7 plate. Finished 4 mm web with new swept width. Recheck post-machining warp, recesses, head lands, bearing registration, fastening and dynamic clearance."
+Clamp,"Two distinct split halves from 4 in square bar. Charge full cut lengths but saw-trim before roughing. Verify paired concentricity, liner compression, M26 keeper, strain relief and rotor rub."
+Pad,"One 76 x 76 x 22.1 trim from shared bar. Final OD70 ID34 x 16.1, six diameter 4.5 holes at radius 31.25. Outer ligament only 1.50 mm nominal. Require bolt support, coaxiality and fatigue review."
+Park tubes,"One NOX 6061-T6511 diameter 0.75 in solid rod 12 in $3.03. Four cuts at 54.3 mm include 6 mm total facing and kerf per part. Finish OD12 ID5.6 x 48.3. Inspect matched lengths, parallel faces, bearing, buckling and retention."
+Guard,"Use net CAD grams times 1.25 / yield, 18 g/h, 8 min per piece plus 4 percent attendance. Count $1/h machine and $38.1375/h paid attendance. Fit, actual slice, support removal, creep, pinch and retention proof still open."
+Base process,"CAM and setup once per group. Roughing from blank minus CAD volume at 10 cubic cm/min. Add feature minutes, divide repeat and finish time by 0.90. Internal labor $38.1375/h plus machine $45/h except tube $35/h. Run attendance 70,70,80,90,100 percent in operation.csv order."
+External,Replace new metal cost with Illinois Tech comparison $85/h offline programming plus $75/h machine occupancy and nonoverlapping manual finishing. No additional labor stack. Source https://www.iit.edu/machine-shop/about
+High case,"Only new manufacturing changes from external held. 1.5 times program, setup, features and finishing, 2 times inspection, 7 cubic cm/min, 80 percent metal yield. Print at 14 g/h and 75 percent yield, 12 min per piece and 8 percent attendance. Additional 25 percent contingency only on new processing for special fixtures, metrology or minimum charges. Replace reserve with actual quote."
+Inspection,"Nominal metrology minutes by group before yield. Platform 15, bridge 15, saddle pair 10, pad 8 and tubes 12. Machining rows do not include new fastener purchase or final installation."
+Controls,"Keep all hold points. Verify unit mass, bus stability, driver and output feedback, slip ring length and current, cable drag, independent arrest and guarded service before any physical decision."
+Replay,Run python3 -B split.py then python3 -B scenarios.py using --h48 PATH_TO_H48 for both if necessary. Only --write regenerates the associated CSV files.

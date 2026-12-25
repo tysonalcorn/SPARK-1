@@ -1,0 +1,20 @@
+decision,replace_or_rescope,item,quantity,unit,source_as_of_2026_12_25,USD_reference,disposition
+reference,PWR-01,ABL-048040P NMC pack only,1,ea,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,839.99,Includes BMS. One pack only. Inert mass envelope until independently qualified
+reference,PWR-03,CRG-4810M 54.6 V 10 A comparison,1,ea,https://www.aegisbattery.com/collections/48v-lithium-battery-chargers/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,89.99,Separate offboard comparison. Confirm exact variant and interface
+comparison,E-MOTOR|E-X1|E-X2,eWheel S GA-05 i30 48 V 140x44,2,ea,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=7,TBD,New feedback and brake leads needed. G37-25 wheel gauges only
+comparison,PWR-04,111111111-0 E-2D-F3,1,ea,https://b-drives.com/en/drive-controller/,TBD,Controller and 48 V conversion changes unresolved. No bay or install credit
+comparison,ME-05,31312620 M6x20 class 12.9,10,ea,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312620.htm,2.20,G37-29 lot total replaces earlier wheel screws. Verify grip seating thread and grade first
+design,LOT-BASE,G37 handed yokes,2,ea,results/installed.csv,TBD,Replaces fork halves. Machining plus independent wheel retention remains open
+design,LOT-POST|STR-03,S33 portals 20 mm and two lower ties,1,set,results/sequence.csv,TBD,CNC profile and certified stock. Retained upper T-slot. Exclude old substituted rails and feet
+design,LOT-BATTERY,Flat pan profile in 6.35 mm aluminum and eight clearance holes,1,ea,results/module-inventory.csv,TBD,Four more holes for end angles. Profile and countersinks are shop scope
+design,LOT-BATTERY,25.4 x 6.35 flat cut to 206,2,ea,results/hardware.csv,TBD,Two holes per bridge. Actual bend and edge quality to validate
+design,LOT-BATTERY,25.4 x 25.4 x 3.175 angle cut to 114,2,ea,results/hardware.csv,TBD,Internal radius and countersink ligament unapproved
+design,LOT-BATTERY,12.7 OD x 6.6 ID precision spacer 153.65 mm,4,ea,results/hardware.csv,TBD,End squareness requires verification. Do not stack spacers
+design,LOT-BATTERY,12 OD x 6.6 ID spacer 24 mm,4,ea,results/hardware.csv,TBD,Modify two lower rails and spot tap ties on fixture
+design,LOT-BATTERY,Fixed pack fasteners,24,ea,results/module-inventory.csv,TBD,4 M6x40 + 4 M6x180 + 4 M6 nuts + 4 washers + 4 M5x16 + 4 M5 nuts. Gauges only
+design,LOT-BATTERY,Liners and edge insulation,1,set,results/hardware.csv,TBD,Proxies only. Flame creep retention and compression unqualified
+design,PWR-05|PWR-15|PWR-18,Protected mates locks insulation fuse contactors emergency disconnect shunt and stop,1,set,results/pigtail.csv,TBD,No reuse credit and no connector assembly
+design,LOT-ARM,Upper links grip and restraint,1,set,results/installed.csv,TBD,Existing arm retained with safety holds. No new cost
+design,skin,Apron and panel replacements,5,mesh,results/skin.csv,TBD,Substitute material and tool time after actual slicing only
+separate,fixture,Bench supports and load restraint,1,set,results/fixtures.csv,TBD,Gauges only. Independently rated foundations and anti-tip support missing
+separate,L12,Head with K10 and fixed sensing stations,1,set,results/sequence.csv,TBD,Overlap with body and sensor lines. No additive quote

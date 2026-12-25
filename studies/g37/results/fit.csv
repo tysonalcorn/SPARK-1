@@ -1,0 +1,152 @@
+stage,id,against,hits,mm3,conflicts,gap_mm,nearest,release
+docked,SLW_rail,2220,0,0,,,,0
+docked,SLW_rotary,2220,0,0,,,,0
+docked,SLW_slider,2220,0,0,,,,0
+docked,SLW_support,2220,0,0,,,,0
+docked,barrel_cap,2220,0,0,,,,0
+docked,bridge_M10_-60,2220,0,0,,,,0
+docked,bridge_M10_60,2220,0,0,,,,0
+docked,cage_L,2220,0,0,,,,0
+docked,cage_M8_L_337,2220,0,0,,,,0
+docked,cage_M8_L_543,2220,0,0,,,,0
+docked,cage_M8_R_337,2220,0,0,,,,0
+docked,cage_M8_R_543,2220,0,0,,,,0
+docked,cage_R,2220,0,0,,,,0
+docked,cap_L,2220,0,0,,,,0
+docked,cap_R,2220,0,0,,,,0
+docked,cross_up,2220,0,0,,,,0
+docked,fixture_L,2220,0,0,,,,0
+docked,fixture_R,2220,0,0,,,,0
+docked,follower,2220,0,0,,,,0
+docked,fork_tip,2220,0,0,,,,0
+docked,front_-1_shank,2220,0,0,,,,0
+docked,front_-1_spacer,2220,0,0,,,,0
+docked,front_1_shank,2220,0,0,,,,0
+docked,front_1_spacer,2220,0,0,,,,0
+docked,front_saddle,2220,0,0,,,,0
+docked,ground,2220,0,0,,,,0
+docked,keeper,2220,0,0,,,,0
+docked,keeper_nut,2220,0,0,,,,0
+docked,lock_-1,2220,0,0,,,,0
+docked,lock_1,2220,0,0,,,,0
+docked,mount_334_-161,2220,0,0,,,,0
+docked,mount_334_-86,2220,0,0,,,,0
+docked,mount_334_161,2220,0,0,,,,0
+docked,mount_334_86,2220,0,0,,,,0
+docked,mount_559_-161,2220,0,0,,,,0
+docked,mount_559_-86,2220,0,0,,,,0
+docked,mount_559_161,2220,0,0,,,,0
+docked,mount_559_86,2220,0,0,,,,0
+docked,nut_350,2220,0,0,,,,0
+docked,nut_530,2220,0,0,,,,0
+docked,park_up,2220,0,0,,,,0
+docked,pillar_350,2220,0,0,,,,0
+docked,pillar_530,2220,0,0,,,,0
+docked,pin,2220,0,0,,,,0
+docked,portal,2220,0,0,,,,0
+docked,rest,2220,0,0,,,,0
+docked,riser_L_363,2220,0,0,,,,0
+docked,riser_L_519,2220,0,0,,,,0
+docked,riser_R_363,2220,0,0,,,,0
+docked,riser_R_519,2220,0,0,,,,0
+docked,serpentine,2220,0,0,,,,0
+docked,sole_L,2220,0,0,,,,0
+docked,sole_R,2220,0,0,,,,0
+docked,span_350,2220,0,0,,,,0
+docked,span_530,2220,0,0,,,,0
+docked,stage_boundary,2220,0,0,,,,0
+docked,stud_363_-101,2220,0,0,,,,0
+docked,stud_363_-123,2220,0,0,,,,0
+docked,stud_363_101,2220,0,0,,,,0
+docked,stud_363_123,2220,0,0,,,,0
+docked,stud_519_-101,2220,0,0,,,,0
+docked,stud_519_-123,2220,0,0,,,,0
+docked,stud_519_101,2220,0,0,,,,0
+docked,stud_519_123,2220,0,0,,,,0
+docked,tongue,2220,0,0,,,,0
+docked,tow_224,2220,0,0,,,,0
+docked,tow_244,2220,0,0,,,,0
+docked,washer_350,2220,0,0,,,,0
+docked,washer_530,2220,0,0,,,,0
+tool before draw mechanism,channel_-1,2163,0,0,,2.236068,C30_receiver_1,0
+tool before draw mechanism,channel_1,2163,0,0,,2.828427,front_saddle,0
+tool before draw mechanism,handle_-1,2163,0,0,,37.1,rest,0
+tool before draw mechanism,handle_1,2163,0,0,,37.1,rest,0
+tool before draw mechanism,lock_-1,2163,0,0,,4.5,S9_cap0,0
+tool before draw mechanism,lock_1,2163,0,0,,4.5,S9_cap1,0
+upper clearance,dock,2152,0,0,,300.617391,TR_pan,0
+gate exit,R,68,0,0,,,,0
+wrist off,R,68,0,0,,,,0
+gate draw,R,68,0,0,,,,0
+gate exit,L,68,0,0,,,,0
+wrist off,L,68,0,0,,,,0
+gate draw,L,68,0,0,,,,0
+base anchor tool,mount_334_-86,60,2,2597.270386,cap_R cage_R,0.0,cage_R,0
+base anchor head,mount_334_-86,60,2,7139.913624,cap_R cage_R,,,0
+base anchor tool,mount_334_-161,60,0,0,,10.02248,sole_R,0
+base anchor head,mount_334_-161,60,0,0,,,,0
+base anchor tool,mount_559_-86,60,2,7548.347579,cap_R cage_R,0.0,cage_R,0
+base anchor head,mount_559_-86,60,2,18323.555874,cap_R cage_R,,,0
+base anchor tool,mount_559_-161,60,0,0,,10.02248,sole_R,0
+base anchor head,mount_559_-161,60,0,0,,,,0
+riser before channel,stud_363_-101,52,0,0,,0.5,cap_R,0
+riser before channel,stud_363_-123,52,0,0,,0.5,cap_R,0
+riser before channel,stud_519_-101,52,0,0,,0.5,cap_R,0
+riser before channel,stud_519_-123,52,0,0,,0.5,cap_R,0
+channel tool,337,60,0,0,,0.1,cage_M8_R_337,0
+channel tool,543,60,0,0,,0.1,cage_M8_R_543,0
+base anchor tool,mount_334_86,60,2,2597.270386,cap_L cage_L,0.0,cage_L,0
+base anchor head,mount_334_86,60,2,7139.913624,cap_L cage_L,,,0
+base anchor tool,mount_334_161,60,0,0,,10.02248,sole_L,0
+base anchor head,mount_334_161,60,0,0,,,,0
+base anchor tool,mount_559_86,60,2,7548.347579,cap_L cage_L,0.0,cage_L,0
+base anchor head,mount_559_86,60,2,18323.555874,cap_L cage_L,,,0
+base anchor tool,mount_559_161,60,0,0,,10.02248,sole_L,0
+base anchor head,mount_559_161,60,0,0,,,,0
+riser before channel,stud_363_101,52,0,0,,0.5,cap_L,0
+riser before channel,stud_363_123,52,0,0,,0.5,cap_L,0
+riser before channel,stud_519_101,52,0,0,,0.5,cap_L,0
+riser before channel,stud_519_123,52,0,0,,0.5,cap_L,0
+channel tool,337,60,0,0,,0.1,cage_M8_L_337,0
+channel tool,543,60,0,0,,0.1,cage_M8_L_543,0
+feet first before cap,mount_334_-86,2164,0,0,,,,0
+feet wrist before cap,mount_334_-86,2164,0,0,,,,0
+feet first before cap,mount_334_-161,2164,0,0,,,,0
+feet wrist before cap,mount_334_-161,2164,0,0,,,,0
+feet first before cap,mount_559_-86,2164,0,0,,,,0
+feet wrist before cap,mount_559_-86,2164,0,0,,,,0
+feet first before cap,mount_559_-161,2164,0,0,,,,0
+feet wrist before cap,mount_559_-161,2164,0,0,,,,0
+post before cage,stud_363_-101,2203,0,0,,,,0
+post wrist before cage,stud_363_-101,2203,0,0,,,,0
+post before cage,stud_363_-123,2203,0,0,,,,0
+post wrist before cage,stud_363_-123,2203,0,0,,,,0
+post before cage,stud_519_-101,2203,0,0,,,,0
+post wrist before cage,stud_519_-101,2203,0,0,,,,0
+post before cage,stud_519_-123,2203,0,0,,,,0
+post wrist before cage,stud_519_-123,2203,0,0,,,,0
+feet first before cap,mount_334_86,2164,0,0,,,,0
+feet wrist before cap,mount_334_86,2164,0,0,,,,0
+feet first before cap,mount_334_161,2164,0,0,,,,0
+feet wrist before cap,mount_334_161,2164,0,0,,,,0
+feet first before cap,mount_559_86,2164,0,0,,,,0
+feet wrist before cap,mount_559_86,2164,0,0,,,,0
+feet first before cap,mount_559_161,2164,0,0,,,,0
+feet wrist before cap,mount_559_161,2164,0,0,,,,0
+post before cage,stud_363_101,2203,0,0,,,,0
+post wrist before cage,stud_363_101,2203,0,0,,,,0
+post before cage,stud_363_123,2203,0,0,,,,0
+post wrist before cage,stud_363_123,2203,0,0,,,,0
+post before cage,stud_519_101,2203,0,0,,,,0
+post wrist before cage,stud_519_101,2203,0,0,,,,0
+post before cage,stud_519_123,2203,0,0,,,,0
+post wrist before cage,stud_519_123,2203,0,0,,,,0
+guide axial sweep,SLW_slider,2174,0,0,,,,0
+guide axial sweep,fork_tip,2174,0,0,,,,0
+guide axial sweep,keeper,2174,0,0,,,,0
+guide axial sweep,keeper_nut,2174,0,0,,,,0
+guide axial sweep,pin,2174,0,0,,,,0
+guide axial sweep,serpentine,2174,0,0,,,,0
+guide axial sweep,tow_224,2174,0,0,,,,0
+guide axial sweep,tow_244,2174,0,0,,,,0
+primary blade bottom to rest,tongue,10,0,0,,0.1,rest,0

@@ -1,0 +1,94 @@
+stage,id,conflicts,count,mm3,z_above,nearest_above,to_changes_capped_200,near_change,hardware_capped_200,near_hardware,release
+seated,arch_-1,,0,0,59.0,J11_SL_panel,,,,,0
+seated,liner_-1,,0,0,67.0,J11_SL_panel,,,,,0
+seated,arch_1,,0,0,268.35,Fit_T8_U1_front_L,,,,,0
+seated,liner_1,,0,0,276.35,Fit_T8_U1_front_L,,,,,0
+seated,A30,,0,0,76.34,J11_SL_panel,,,,,0
+seated,clampbolt_-1_-10,,0,0,233.35,Fit_T8_U1_front_R,,,,,0
+seated,clampbolt_-1_10,,0,0,233.35,Fit_T8_U1_front_R,,,,,0
+seated,cap_-1,,0,0,237.35,Fit_T8_U1_front_R,,,,,0
+seated,clampbolt_1_-10,,0,0,233.35,Fit_T8_U1_front_L,,,,,0
+seated,clampbolt_1_10,,0,0,233.35,Fit_T8_U1_front_L,,,,,0
+seated,cap_1,,0,0,237.35,Fit_T8_U1_front_L,,,,,0
+seated,bolt_fore_-88_263,,0,0,347.85,Fit_T8_U1_front_R,,,,,0
+seated,nut_fore_-88_263,,0,0,347.25,Fit_T8_U1_front_R,,,,,0
+seated,bolt_fore_-88_303,,0,0,307.85,Fit_T8_U1_front_R,,,,,0
+seated,nut_fore_-88_303,,0,0,307.25,Fit_T8_U1_front_R,,,,,0
+seated,bolt_fore_88_263,,0,0,347.85,Fit_T8_U1_front_L,,,,,0
+seated,nut_fore_88_263,,0,0,347.25,Fit_T8_U1_front_L,,,,,0
+seated,bolt_fore_88_303,,0,0,307.85,Fit_T8_U1_front_L,,,,,0
+seated,nut_fore_88_303,,0,0,307.25,Fit_T8_U1_front_L,,,,,0
+seated,bolt_rear_-88_263,,0,0,138.5,J11_SR_panel,,,,,0
+seated,nut_rear_-88_263,,0,0,137.9,J11_SR_panel,,,,,0
+seated,bolt_rear_-88_303,,0,0,98.5,J11_SR_panel,,,,,0
+seated,nut_rear_-88_303,,0,0,97.9,J11_SR_panel,,,,,0
+seated,bolt_rear_88_263,,0,0,138.5,J11_SL_panel,,,,,0
+seated,nut_rear_88_263,,0,0,137.9,J11_SL_panel,,,,,0
+seated,bolt_rear_88_303,,0,0,98.5,J11_SL_panel,,,,,0
+seated,nut_rear_88_303,,0,0,97.9,J11_SL_panel,,,,,0
+seated,floor,,0,0,72.0,J11_SL_panel,,,,,0
+seated,drawbar,,0,0,125.0,J11_shelf,,,,,0
+seated,lead_-1,,0,0,240.35,Fit_T8_U1_front_R,,,,,0
+seated,face_-1,,0,0,239.35,Fit_T8_U1_front_R,,,,,0
+seated,lead_1,,0,0,240.35,Fit_T8_U1_front_L,,,,,0
+seated,face_1,,0,0,90.05,J11_N,,,,,0
+seated,hood,,0,0,70.0,J11_SL_panel,,,,,0
+seated,isolation,,0,0,72.0,J11_SL_panel,,,,,0
+seated,stop_front_-1,,0,0,333.35,Fit_T8_U1_front_R,,,,,0
+seated,stop_back_-1,,0,0,124.0,J11_SR_panel,,,,,0
+seated,stop_front_1,,0,0,333.35,Fit_T8_U1_front_L,,,,,0
+seated,stop_back_1,,0,0,124.0,J11_SL_panel,,,,,0
+service dock,slender landing,,0,0,219.0,J11_N,,,,,0
+handoff,support,,0,0,219.0,J11_N,,,,,0
+handoff,fork,,0,0,146.0,J11_N,,,,,0
+handoff,pin,,0,0,290.35,Fit_T8_U1_front_L,,,,,0
+handoff,keeper,,0,0,362.25,Fit_S9_lip0_0,,,,,0
+handoff,keeper_nut,,0,0,351.8,Fit_S9_slot1_0,,,,,0
+draw bound,A30,,0,0,76.34,J11_SL_panel,83.6695,J11_TL_panel,123.8114,J11_FL,0
+draw bound,clampbolt_-1_-10,,0,0,114.0,J11_shelf,58.3776,J11_TR_panel,89.3826,J11_N,0
+draw bound,clampbolt_-1_10,,0,0,114.0,J11_shelf,77.0492,J11_TR_panel,87.0014,J11_N,0
+draw bound,cap_-1,,0,0,91.0,J11_N,58.8094,J11_TR_panel,91.0,J11_N,0
+draw bound,clampbolt_1_-10,,0,0,114.0,J11_shelf,77.0492,J11_TL_panel,87.0014,J11_N,0
+draw bound,clampbolt_1_10,,0,0,114.0,J11_shelf,58.3776,J11_TL_panel,89.3826,J11_N,0
+draw bound,cap_1,,0,0,91.0,J11_N,58.8094,J11_TL_panel,91.0,J11_N,0
+draw bound,bolt_fore_-88_263,,0,0,347.85,Fit_T8_U1_front_R,117.8064,J11_FR,117.8064,J11_FR,0
+draw bound,nut_fore_-88_263,,0,0,347.25,Fit_T8_U1_front_R,116.9632,J11_FR,116.9632,J11_FR,0
+draw bound,bolt_fore_-88_303,,0,0,307.85,Fit_T8_U1_front_R,100.5532,J11_TR_panel,151.141,J11_FR,0
+draw bound,nut_fore_-88_303,,0,0,307.25,Fit_T8_U1_front_R,99.8459,J11_TR_panel,150.3251,J11_FR,0
+draw bound,bolt_fore_88_263,,0,0,347.85,Fit_T8_U1_front_L,117.8064,J11_FL,117.8064,J11_FL,0
+draw bound,nut_fore_88_263,,0,0,347.25,Fit_T8_U1_front_L,116.9632,J11_FL,116.9632,J11_FL,0
+draw bound,bolt_fore_88_303,,0,0,307.85,Fit_T8_U1_front_L,100.5532,J11_TL_panel,151.141,J11_FL,0
+draw bound,nut_fore_88_303,,0,0,307.25,Fit_T8_U1_front_L,99.8459,J11_TL_panel,150.3251,J11_FL,0
+draw bound,bolt_rear_-88_263,,0,0,138.5,J11_SR_panel,117.8064,J11_FR,117.8064,J11_FR,0
+draw bound,nut_rear_-88_263,,0,0,137.9,J11_SR_panel,116.9632,J11_FR,116.9632,J11_FR,0
+draw bound,bolt_rear_-88_303,,0,0,98.5,J11_SR_panel,100.5532,J11_TR_panel,151.141,J11_FR,0
+draw bound,nut_rear_-88_303,,0,0,97.9,J11_SR_panel,99.8459,J11_TR_panel,150.3251,J11_FR,0
+draw bound,bolt_rear_88_263,,0,0,138.5,J11_SL_panel,117.8064,J11_FL,117.8064,J11_FL,0
+draw bound,nut_rear_88_263,,0,0,137.9,J11_SL_panel,116.9632,J11_FL,116.9632,J11_FL,0
+draw bound,bolt_rear_88_303,,0,0,98.5,J11_SL_panel,100.5532,J11_TL_panel,151.141,J11_FL,0
+draw bound,nut_rear_88_303,,0,0,97.9,J11_SL_panel,99.8459,J11_TL_panel,150.3251,J11_FL,0
+draw bound,floor,,0,0,72.0,J11_SL_panel,74.1475,J11_TL_panel,108.1387,J11_FL,0
+draw bound,drawbar,,0,0,98.0,J11_N,39.2283,J11_TL_panel,98.0,J11_N,0
+draw bound,lead_-1,,0,0,121.0,J11_shelf,69.9592,J11_TR_panel,94.5304,J11_N,0
+draw bound,face_-1,,0,0,120.0,J11_shelf,64.1616,J11_TR_panel,93.086,J11_N,0
+draw bound,lead_1,,0,0,121.0,J11_shelf,69.9592,J11_TL_panel,94.5304,J11_N,0
+draw bound,face_1,,0,0,90.05,J11_N,56.1159,J11_TL_panel,90.05,J11_N,0
+draw bound,hood,,0,0,70.0,J11_SL_panel,72.207,J11_TL_panel,109.6551,J11_FL,0
+draw bound,isolation,,0,0,72.0,J11_SL_panel,78.4757,J11_TL_panel,118.8423,J11_FL,0
+draw bound,fork,,0,0,146.0,J11_N,128.9723,J11_TL_panel,146.0,J11_N,0
+draw bound,pin,,0,0,144.0,J11_N,132.3875,J11_TL_panel,144.0,J11_N,0
+draw bound,keeper,,0,0,182.25,J11_N,155.801,J11_TL_panel,182.25,J11_N,0
+draw bound,keeper_nut,,0,0,181.8,J11_N,157.3991,J11_TL_panel,181.8,J11_N,0
+gate bit,gatebolt_R,,0,0,258.5,J11_shelf,,,,,0
+gate removal,-60,,0,0,213.0,J11_shelf,,,,,0
+gate bit,gatebolt_L,,0,0,258.5,J11_shelf,,,,,0
+gate removal,60,,0,0,213.0,J11_shelf,,,,,0
+keeper tool,stem,,0,0,363.5,Fit_S9_lip0_0,,,,,0
+keeper tool,driver,,0,0,362.0,Fit_S9_lip0_0,,,,,0
+keeper tool,socket,,0,0,336.75,Fit_S9_dark1,,,,,0
+isolated housing straight,45,,0,0,90.05,J11_N,,,,,0
+hypothetical boot plus 3,45,,0,0,87.05,J11_N,,,,,0
+isolated housing straight,-45,,0,0,120.0,J11_shelf,,,,,0
+hypothetical boot plus 3,-45,,0,0,117.0,J11_shelf,,,,,0
+pin entry,stem,,0,0,252.0,Fit_S9_slot0_0,,,,,0
+pin entry,head,,0,0,224.35,Fit_T8_U1_front_L,,,,,0

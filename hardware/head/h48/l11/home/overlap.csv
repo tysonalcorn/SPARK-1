@@ -1,0 +1,280 @@
+line,system,canonical_class,canonical_group,register_owner,study_group,action,cad_records
+AUD-01,Audio,PRICED_BUY,AUD-01,Referenced,audio-CARRY,reconcile_existing,8
+AUD-02,Audio,PRICED_BUY,AUD-02,Referenced,audio-CARRY,reconcile_existing,5
+AUD-03,Audio,PRICED_BUY,AUD-03,Referenced,audio-CARRY,reconcile_existing,6
+AUD-04,Audio,PRICED_BUY,AUD-04,Referenced,audio-CARRY,reconcile_existing,14
+AUD-05,Audio,PRICED_BUY,AUD-05,Referenced,audio-CARRY,reconcile_existing,1
+AUD-06,Audio,PRICED_BUY,AUD-06,Referenced,audio-CARRY,reconcile_existing,3
+AUD-07,Audio,PRICED_BUY,AUD-07,Referenced,audio-CARRY,reconcile_existing,1
+S-AD_Amp_clamp_-1,Audio,MAKE,LOT-AUDIO,,audio-BUNDLE,reconcile_existing,2
+S-AD_Amp_insulating_pad,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Front_saddle,Audio,MAKE,LOT-AUDIO,,audio-STOCK,reconcile_existing,1
+S-AD_Guard_bond,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Lamp_sleeve,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Mute_4PDT_solder_carrier,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Mute_bond_pad,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Pico_M1.6x8_0,Audio,INCLUDED,S30-B221,Specify first,audio-BUY,reconcile_existing,4
+S-AD_Pico_insulator_0,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,4
+S-AD_Seal_0,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,4
+S-AD_Speaker_M2.5x8_0,Audio,OPEN_BUY,S-AD_Speaker_M2.5x8_0,Specify first,audio-BUY,reconcile_existing,3
+S-AD_Speaker_back_cup,Audio,MAKE,LOT-AUDIO,,audio-PRINT,reconcile_existing,1
+S-AD_Speaker_guard,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Speaker_rear_seal,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Speaker_retainer,Audio,MAKE,LOT-AUDIO,,audio-PRINT,reconcile_existing,1
+S-AD_Speaker_seal,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_Speaker_wire_gland,Audio,MAKE,LOT-AUDIO,,audio-ALLOW,reconcile_existing,1
+S-AD_bolt-46,Audio,OPEN_BUY,S-AD_bolt-46,Specify first,audio-BUY,reconcile_existing,2
+S-J24_audio,Audio,MAKE,LOT-AUDIO,,audio-STOCK,reconcile_existing,1
+S-J24_sound-1_M5x10,Audio,INCLUDED,FR-016,Specify first,audio-BUY,reconcile_existing,2
+S-J24_sound-1_nut,Audio,INCLUDED,FR-015,Specify first,audio-BUY,reconcile_existing,2
+E-CAM-R,Head,OPEN_BUY,E-CAM-R,Specify first,H-E-CAM-R,reconcile_existing,0
+E-H-PROT,Head,OPEN_FUNCTION,E-H-PROT,,,reconcile_existing,0
+E-H-SD,Head,OPEN_BUY,E-H-SD,Specify first,H-E-H-SD,reconcile_existing,0
+E-H-TAIL,Head,MAKE,LOT-LOOM,,,reconcile_existing,0
+E-HL12,Head,INCLUDED,S30-B011,Referenced,H-E-HL12,reconcile_existing,0
+E-HL23,Head,PRICED_BUY,E-HL23,Referenced,H-E-HL23,reconcile_existing,0
+E-HL24,Head,PRICED_BUY,E-HL24,Referenced,H-E-HL24,reconcile_existing,0
+E-HL25,Head,PRICED_BUY,E-HL25,Referenced,H-E-HL25,reconcile_existing,0
+E-HL5,Head,PRICED_BUY,E-HL5,Referenced,H-E-HL5,reconcile_existing,0
+E-HL6,Head,PRICED_BUY,E-HL6,Referenced,H-E-HL6,reconcile_existing,0
+E-J2-C,Head,OPEN_BUY,E-J2-C,Price inquiry,H-E-J2-C,reconcile_existing,0
+E-PCBA,Head,OPEN_SERVICE,E-PCBA,,H-E-PCBA,reconcile_existing,0
+E-Y-PICO,Head,INCLUDED,AUD-03,Referenced,H-E-Y-PICO,reconcile_existing,0
+E-Y0,Head,PRICED_BUY,E-Y0,Referenced,H-E-Y0,reconcile_existing,0
+E-Y1,Head,OPEN_FUNCTION,E-Y1,,H-E-Y1,reconcile_existing,0
+E-Y2,Head,OPEN_FUNCTION,E-Y2,,,reconcile_existing,0
+S30-B001,Head,PRICED_BUY,S30-B001,Referenced,H-S30-B001,reconcile_existing,17
+S30-B003,Head,PRICED_BUY,S30-B003,Referenced,H-S30-B003,reconcile_existing,1
+S30-B004,Head,PRICED_BUY,S30-B004,Referenced,H-S30-B004,reconcile_existing,2
+S30-B007,Head,INCLUDED,AUD-03,Referenced,H-E-Y-PICO,reconcile_existing,6
+S30-B008,Head,PRICED_BUY,S30-B008,Referenced,H-S30-B008,reconcile_existing,3
+S30-B009,Head,PRICED_BUY,S30-B009,Referenced,H-S30-B009,reconcile_existing,25
+S30-B011,Head,PRICED_BUY,S30-B011,Referenced,H-E-HL12,reconcile_existing,1
+S30-B013,Head,PRICED_BUY,S30-B013,Referenced,H-S30-B013,reconcile_existing,7
+S30-B014,Head,PRICED_BUY,S30-B014,Referenced,H-S30-B014,reconcile_existing,3
+S30-B015,Head,PRICED_BUY,S30-B015,Referenced,H-S30-B015,reconcile_existing,10
+S30-B016,Head,PRICED_BUY,S30-B016,Referenced,H-S30-B016,reconcile_existing,2
+S30-B017,Head,PRICED_BUY,S30-B017,Referenced,H-S30-B017,reconcile_existing,4
+S30-B018,Head,MAKE,LOT-BOARD,,FR4,reconcile_existing,1
+S30-B019,Head,MAKE,LOT-BOARD,,FR4,reconcile_existing,1
+S30-B020,Head,PRICED_BUY,S30-B020,Referenced,H-S30-B020,reconcile_existing,56
+S30-B021,Head,PRICED_BUY,S30-B021,Referenced,H-S30-B021,reconcile_existing,56
+S30-B022,Head,PRICED_BUY,S30-B022,Referenced,H-S30-B022,reconcile_existing,1
+S30-B023,Head,PRICED_BUY,S30-B023,Referenced,H-S30-B023,reconcile_existing,1
+S30-B024,Head,PRICED_BUY,S30-B024,Referenced,H-S30-B024,reconcile_existing,1
+S30-B025,Head,PRICED_BUY,S30-B025,Referenced,H-S30-B025,reconcile_existing,1
+S30-B026,Head,PRICED_BUY,S30-B026,Referenced,H-S30-B026,reconcile_existing,1
+S30-B027,Head,PRICED_BUY,S30-B027,Referenced,H-S30-B027,reconcile_existing,3
+S30-B028,Head,PRICED_BUY,S30-B028,Referenced,H-S30-B028,reconcile_existing,1
+S30-B029,Head,PRICED_BUY,S30-B029,Referenced,H-S30-B029,reconcile_existing,1
+S30-B030,Head,PRICED_BUY,S30-B030,Referenced,H-S30-B030,reconcile_existing,1
+S30-B031,Head,PRICED_BUY,S30-B031,Referenced,H-S30-B031,reconcile_existing,1
+S30-B032,Head,PRICED_BUY,S30-B032,Referenced,H-S30-B032,reconcile_existing,1
+S30-B033,Head,PRICED_BUY,S30-B033,Referenced,H-S30-B033,reconcile_existing,1
+S30-B034,Head,PRICED_BUY,S30-B034,Referenced,H-S30-B034,reconcile_existing,3
+S30-B036,Head,PRICED_BUY,S30-B036,Referenced,H-S30-B036,reconcile_existing,1
+S30-B037,Head,INCLUDED,S30-B036,Referenced,H-S30-B036,reconcile_existing,1
+S30-B038,Head,OPEN_BUY,S30-B038,Specify first,H-S30-B038,reconcile_existing,2
+S30-B039,Head,OPEN_BUY,S30-B039,Specify first,H-S30-B039,reconcile_existing,2
+S30-B040,Head,PRICED_BUY,S30-B040,Referenced,H-S30-B040,reconcile_existing,2
+S30-B041,Head,PRICED_BUY,S30-B041,Referenced,H-S30-B041,reconcile_existing,1
+S30-B042,Head,PRICED_BUY,S30-B042,Referenced,H-S30-B042,reconcile_existing,1
+S30-B043,Head,OPEN_BUY,S30-B043,Price inquiry,H-S30-B043,reconcile_existing,2
+S30-B045,Head,MAKE,LOT-EYE,,PC,reconcile_existing,1
+S30-B046,Head,MAKE,LOT-EYE,,plate,reconcile_existing,1
+S30-B047,Head,MAKE,LOT-EYE,,black,reconcile_existing,1
+S30-B048,Head,MAKE,LOT-EYE,,optical,reconcile_existing,1
+S30-B049,Head,MAKE,LOT-EYE,,black,reconcile_existing,1
+S30-B050,Head,MAKE,LOT-EYE,,black,reconcile_existing,1
+S30-B051,Head,MAKE,LOT-EYE,,optical,reconcile_existing,1
+S30-B052,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B053,Head,MAKE,LOT-EYE,,soft,reconcile_existing,1
+S30-B054,Head,MAKE,LOT-EYE,,optical,reconcile_existing,1
+S30-B055,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B056,Head,MAKE,LOT-EYE,,soft,reconcile_existing,1
+S30-B057,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B058,Head,MAKE,LOT-EYE,,optical,reconcile_existing,1
+S30-B059,Head,MAKE,LOT-EYE,,optical,reconcile_existing,1
+S30-B060,Head,MAKE,LOT-EYE,,bond,reconcile_existing,1
+S30-B061,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B063,Head,MAKE,LOT-EYE,,optical,reconcile_existing,3
+S30-B065,Head,MAKE,LOT-EYE,,PETG,reconcile_existing,1
+S30-B066,Head,MAKE,LOT-EYE,,kit,reconcile_existing,1
+S30-B067,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B068,Head,MAKE,LOT-EYE,,optical,reconcile_existing,3
+S30-B069,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B070,Head,MAKE,LOT-EYE,,soft,reconcile_existing,1
+S30-B071,Head,MAKE,LOT-EYE,,plate,reconcile_existing,4
+S30-B072,Head,MAKE,LOT-EYE,,kit,reconcile_existing,2
+S30-B073,Head,MAKE,LOT-EYE,,pins,reconcile_existing,4
+S30-B074,Head,MAKE,LOT-EYE,,pins,reconcile_existing,2
+S30-B075,Head,MAKE,LOT-EYE,,plate,reconcile_existing,2
+S30-B076,Head,MAKE,LOT-EYE,,pins,reconcile_existing,4
+S30-B077,Head,MAKE,LOT-EYE,,pins,reconcile_existing,4
+S30-B078,Head,MAKE,LOT-EYE,,plate,reconcile_existing,2
+S30-B079,Head,MAKE,LOT-EYE,,soft,reconcile_existing,4
+S30-B080,Head,MAKE,LOT-EYE,,bond,reconcile_existing,3
+S30-B081,Head,MAKE,LOT-EYE,,bar,reconcile_existing,3
+S30-B082,Head,MAKE,LOT-EYE,,bond,reconcile_existing,1
+S30-B083,Head,MAKE,LOT-EYE,,plate,reconcile_existing,1
+S30-B084,Head,MAKE,LOT-EYE,,bar,reconcile_existing,1
+S30-B085,Head,MAKE,LOT-EYE,,plate,reconcile_existing,4
+S30-B086,Head,MAKE,LOT-EYE,,plate,reconcile_existing,1
+S30-B087,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,4
+S30-B088,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B089,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,4
+S30-B090,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,4
+S30-B091,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,8
+S30-B092,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B094,Head,MAKE,LOT-HEAD,,PETG,reconcile_existing,1
+S30-B095,Head,MAKE,LOT-HEAD,,optical,reconcile_existing,1
+S30-B096,Head,MAKE,LOT-HEAD,,optical,reconcile_existing,1
+S30-B097,Head,MAKE,LOT-HEAD,,FR4,reconcile_existing,1
+S30-B098,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B099,Head,MAKE,LOT-HEAD,,loom,reconcile_existing,1
+S30-B100,Head,INCLUDED,E-H-TAIL,,loom,reconcile_existing,1
+S30-B101,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,4
+S30-B102,Head,MAKE,LOT-HEAD,,bond,reconcile_existing,1
+S30-B103,Head,MAKE,LOT-HEAD,,PETG,reconcile_existing,1
+S30-B104,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B105,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,4
+S30-B106,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,4
+S30-B107,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B108,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B109,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,16
+S30-B111,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B112,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,1
+S30-B113,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,4
+S30-B114,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,1
+S30-B115,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B116,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B117,Head,MAKE,LOT-HEAD,,lathe,reconcile_existing,1
+S30-B118,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,1
+S30-B119,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B120,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B121,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B122,Head,MAKE,LOT-HEAD,,form,reconcile_existing,1
+S30-B123,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B124,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B125,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B126,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B127,Head,MAKE,LOT-HEAD,,lathe,reconcile_existing,2
+S30-B128,Head,MAKE,LOT-HEAD,,form,reconcile_existing,2
+S30-B129,Head,MAKE,LOT-HEAD,,lathe,reconcile_existing,1
+S30-B130,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B131,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,1
+S30-B132,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,1
+S30-B133,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,1
+S30-B134,Head,MAKE,LOT-HEAD,,form,reconcile_existing,2
+S30-B135,Head,MAKE,LOT-HEAD,,lathe,reconcile_existing,1
+S30-B136,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B137,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B138,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B139,Head,MAKE,LOT-HEAD,,lathe,reconcile_existing,1
+S30-B140,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B141,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B142,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B143,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,1
+S30-B144,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,1
+S30-B145,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B146,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B147,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,1
+S30-B148,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,2
+S30-B149,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B150,Head,MAKE,LOT-HEAD,,bar,reconcile_existing,2
+S30-B151,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B152,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B153,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B154,Head,MAKE,LOT-HEAD,,plate,reconcile_existing,2
+S30-B155,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,2
+S30-B156,Head,MAKE,LOT-HEAD,,PETG,reconcile_existing,1
+S30-B157,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,3
+S30-B158,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,8
+S30-B159,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B165,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B166,Head,MAKE,LOT-HEAD,,bond,reconcile_existing,1
+S30-B167,Head,MAKE,LOT-HEAD,,soft,reconcile_existing,1
+S30-B168,Head,PRINT,LOT-PRINT,,PETG,reconcile_existing,1
+S30-B169,Head,MAKE,LOT-HEAD,,PETG,reconcile_existing,4
+S30-B170,Head,MAKE,LOT-HEAD,,pins,reconcile_existing,16
+S30-B171,Head,OPEN_BUY,S30-B171,Specify first,H-S30-B171,reconcile_existing,4
+S30-B172,Head,OPEN_BUY,S30-B172,Specify first,H-S30-B172,reconcile_existing,4
+S30-B173,Head,OPEN_BUY,S30-B173,Specify first,H-S30-B173,reconcile_existing,6
+S30-B174,Head,OPEN_BUY,S30-B174,Specify first,H-S30-B174,reconcile_existing,4
+S30-B175,Head,OPEN_BUY,S30-B175,Specify first,H-S30-B175,reconcile_existing,8
+S30-B176,Head,OPEN_BUY,S30-B176,Specify first,H-S30-B176,reconcile_existing,4
+S30-B177,Head,OPEN_BUY,S30-B177,Specify first,H-S30-B177,reconcile_existing,4
+S30-B178,Head,INCLUDED,S30-B173,Specify first,H-S30-B173,reconcile_existing,2
+S30-B179,Head,OPEN_BUY,S30-B179,Specify first,H-S30-B179,reconcile_existing,2
+S30-B180,Head,OPEN_BUY,S30-B180,Specify first,H-S30-B180,reconcile_existing,2
+S30-B181,Head,OPEN_BUY,S30-B181,Specify first,H-S30-B181,reconcile_existing,1
+S30-B182,Head,OPEN_BUY,S30-B182,Specify first,H-S30-B182,reconcile_existing,4
+S30-B183,Head,OPEN_BUY,S30-B183,Specify first,H-S30-B183,reconcile_existing,2
+S30-B184,Head,OPEN_BUY,S30-B184,Specify first,H-S30-B184,reconcile_existing,2
+S30-B185,Head,INCLUDED,ME-14,Referenced,H-S30-B185,reconcile_existing,6
+S30-B186,Head,OPEN_BUY,S30-B186,Specify first,H-S30-B186,reconcile_existing,4
+S30-B187,Head,OPEN_BUY,S30-B187,Specify first,H-S30-B187,reconcile_existing,4
+S30-B188,Head,OPEN_BUY,S30-B188,Specify first,H-S30-B188,reconcile_existing,4
+S30-B189,Head,INCLUDED,S30-B181,Specify first,H-S30-B181,reconcile_existing,1
+S30-B190,Head,OPEN_BUY,S30-B190,Specify first,H-S30-B190,reconcile_existing,4
+S30-B191,Head,OPEN_BUY,S30-B191,Specify first,H-S30-B191,reconcile_existing,2
+S30-B192,Head,INCLUDED,ME-22,Referenced,H-S30-B192,reconcile_existing,2
+S30-B193,Head,INCLUDED,ME-19,Referenced,H-S30-B193,reconcile_existing,2
+S30-B196,Head,OPEN_BUY,S30-B196,Specify first,H-S30-B196,reconcile_existing,4
+S30-B197,Head,OPEN_BUY,S30-B197,Specify first,H-S30-B197,reconcile_existing,4
+S30-B198,Head,OPEN_BUY,S30-B198,Specify first,H-S30-B198,reconcile_existing,5
+S30-B199,Head,OPEN_BUY,S30-B199,Specify first,H-S30-B199,reconcile_existing,5
+S30-B200,Head,OPEN_BUY,S30-B200,Specify first,H-S30-B200,reconcile_existing,2
+S30-B201,Head,OPEN_BUY,S30-B201,Specify first,H-S30-B177,reconcile_existing,1
+S30-B202,Head,OPEN_BUY,S30-B202,Specify first,H-S30-B197,reconcile_existing,1
+S30-B203,Head,OPEN_BUY,S30-B203,Specify first,H-S30-B203,reconcile_existing,4
+S30-B204,Head,OPEN_BUY,S30-B204,Specify first,H-S30-B204,reconcile_existing,2
+S30-B206,Head,OPEN_BUY,S30-B206,Specify first,H-S30-B206,reconcile_existing,4
+S30-B207,Head,OPEN_BUY,S30-B207,Specify first,H-S30-B177,reconcile_existing,4
+S30-B208,Head,INCLUDED,S30-B199,Specify first,H-S30-B199,reconcile_existing,4
+S30-B209,Head,INCLUDED,S30-B197,Specify first,H-S30-B197,reconcile_existing,4
+S30-B210,Head,OPEN_BUY,S30-B210,Specify first,H-S30-B198,reconcile_existing,4
+S30-B211,Head,OPEN_BUY,S30-B211,Specify first,H-S30-B184,reconcile_existing,4
+S30-B212,Head,OPEN_BUY,S30-B212,Specify first,H-S30-B190,reconcile_existing,4
+S30-B213,Head,OPEN_BUY,S30-B213,Specify first,H-S30-B213,reconcile_existing,4
+S30-B214,Head,OPEN_BUY,S30-B214,Specify first,H-S30-B176,reconcile_existing,4
+S30-B215,Head,OPEN_BUY,S30-B215,Specify first,H-S30-B191,reconcile_existing,8
+S30-B216,Head,OPEN_BUY,S30-B216,Specify first,H-S30-B216,reconcile_existing,8
+S30-B217,Head,OPEN_BUY,S30-B217,Specify first,H-S30-B183,reconcile_existing,4
+S30-B218,Head,OPEN_BUY,S30-B218,Specify first,H-S30-B182,reconcile_existing,4
+S30-B219,Head,OPEN_BUY,S30-B219,Specify first,H-S30-B219,reconcile_existing,4
+S30-B220,Head,OPEN_BUY,S30-B220,Specify first,H-S30-B220,reconcile_existing,4
+S30-B221,Head,OPEN_BUY,S30-B221,Specify first,H-S30-B221,reconcile_existing,4
+S30-B222,Head,OPEN_BUY,S30-B222,Specify first,H-S30-B222,reconcile_existing,2
+S30-B223,Head,OPEN_BUY,S30-B223,Specify first,H-S30-B216,reconcile_existing,2
+S30-B224,Head,OPEN_BUY,S30-B224,Specify first,H-S30-B213,reconcile_existing,16
+S30-B225,Head,OPEN_BUY,S30-B225,Specify first,H-S30-B203,reconcile_existing,16
+S30-B227,Head,OPEN_BUY,S30-B227,Specify first,H-S30-B227,reconcile_existing,8
+S30-B228,Head,OPEN_BUY,S30-B228,Specify first,H-S30-B228,reconcile_existing,8
+S30-B229,Head,OPEN_BUY,S30-B229,Specify first,H-S30-B229,reconcile_existing,4
+S30-B230,Head,OPEN_BUY,S30-B230,Specify first,H-S30-B186,reconcile_existing,4
+S30-N01,Head,MAKE,LOT-NECK,,F3,reconcile_existing,2
+S30-N02,Head,OPEN_BUY,S30-N02,Specify first,H-S30-N02,reconcile_existing,6
+S30-N04,Head,OPEN_BUY,S30-N04,Price inquiry,H-S30-N02,reconcile_existing,4
+S30-X01,Head,MAKE,LOT-HEAD,,PETG-navy,reconcile_existing,1
+S30-X02,Head,MAKE,LOT-EYE,,PETG-navy,reconcile_existing,1
+S30-X03,Head,MAKE,LOT-EYE,,PETG-navy,reconcile_existing,1
+S30-X04,Head,MAKE,LOT-EYE,,PETG-navy,reconcile_existing,1
+S30-X05,Head,PRINT,LOT-PRINT,,PETG-navy,reconcile_existing,1
+S30-X06,Head,OPEN_BUY,S30-X06,Specify first,H-S30-B204,reconcile_existing,1
+S30-X07,Head,INCLUDED,S30-X06,Specify first,H-S30-B204,reconcile_existing,1
+S30-X08,Head,INCLUDED,S30-X06,Specify first,H-S30-B204,reconcile_existing,1
+S30-X09,Head,INCLUDED,S30-X06,Specify first,H-S30-B204,reconcile_existing,1
+S30-X10,Head,OPEN_BUY,S30-X10,Specify first,H-S30-B206,reconcile_existing,1
+S30-X11,Head,INCLUDED,S30-X10,Specify first,H-S30-B206,reconcile_existing,1
+S30-X12,Head,INCLUDED,S30-X10,Specify first,H-S30-B206,reconcile_existing,1
+S30-X13,Head,INCLUDED,S30-X10,Specify first,H-S30-B206,reconcile_existing,1
+S30-X14,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X15,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X16,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X17,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X18,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X19,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X20,Head,PRINT,LOT-PRINT,,PETG-ivory,reconcile_existing,1
+S30-X21,Head,OPEN_BUY,S30-X21,Specify first,H-Hex,reconcile_existing,1
+S30-X22,Head,INCLUDED,S30-X21,Specify first,H-Hex,reconcile_existing,1

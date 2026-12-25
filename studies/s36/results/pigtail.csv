@@ -1,0 +1,13 @@
+lane,radius_mm,length_mm,min_bend_mm,nearest,distance,obstructions,qualified
+-15,3.0,288.861,26,pan36,0.4425,,0
+-15,4.0,288.861,26,pan36,0.0,pan36|S36_apron,0
+-15,5.0,288.861,26,angle_fore,0.0,angle_fore|pan36|S36_apron,0
+-5,3.0,288.861,26,pan36,0.4425,,0
+-5,4.0,288.861,26,pan36,0.0,pan36|S36_apron,0
+-5,5.0,288.861,26,angle_fore,0.0,angle_fore|pan36|S36_apron,0
++5,3.0,288.861,26,pan36,0.4425,,0
++5,4.0,288.861,26,pan36,0.0,pan36|S36_apron,0
++5,5.0,288.861,26,angle_fore,0.0,angle_fore|pan36|S36_apron,0
++15,3.0,288.861,26,pan36,0.4425,,0
++15,4.0,288.861,26,pan36,0.0,pan36|S36_apron,0
++15,5.0,288.861,26,angle_fore,0.0,angle_fore|pan36|S36_apron,0

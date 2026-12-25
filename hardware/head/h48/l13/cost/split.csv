@@ -1,0 +1,201 @@
+treatment,account,code,description,internal_usd,external_usd,note
+retained,process plate,B046,Guard retaining flange,67.3876,89.83075,
+retained,process PETG,B052,Camera backing,8.06621,8.06621,
+retained,process PETG,B055,Front bezel,10.82444,10.82444,
+retained,process PETG,B057,O12 front lip,11.86762,11.86762,
+retained,process PETG,B061,S04 visor,11.02319,11.02319,
+retained,process PETG,B065,Opposite switch cheek rim,5.52822,5.52822,
+retained,process PETG,B067,Cheek back,7.66783,7.66783,
+retained,process PETG,B069,Cheek front,10.61193,10.61193,
+retained,process plate,B071,Privacy board standoffs,37.77393,49.73195,
+retained,process pins,B073,Ø3 journals,35.27108,47.25855,
+retained,process pins,B074,Horn keepers,22.45692,31.52074,
+retained,process plate,B075,Axis levers,29.24087,41.009,
+retained,process pins,B076,Ø3 limit pins,33.11485,44.92577,
+retained,process pins,B077,Captive link pins Ø1.6,31.52978,43.21092,
+retained,process plate,B078,Pushrods,29.12944,40.89244,
+retained,process bar,B081,Elevation support shoes,95.47535,134.18623,
+retained,process plate,B083,Optics carrier,55.11348,76.99104,
+retained,process bar,B084,Elevation frame,221.67147,279.85405,
+retained,process plate,B085,Ø5.2 × 27 iris posts,35.27428,47.11712,
+retained,process plate,B086,Sight ring,51.78567,73.50988,
+retained,process plate,B087,"Pi stand-offs, 8 mm",34.26149,46.05766,
+retained,process plate,B088,Fan bridge,42.05808,60.17754,
+retained,process plate,B089,Fan bridge posts,35.44966,47.30058,
+retained,process plate,B090,Compute stack legs,36.67469,48.58206,
+retained,process plate,B092,Electronics shelf,46.22671,64.53827,
+retained,process PETG,B094,Halo carrier,9.98937,9.98937,
+retained,process PETG,B103,Stem clamp,5.88242,5.88242,
+released,process plate,B107,L5 base deck 174 × 328 × 8 envelope,187.25756,241.86875,
+retained,process plate,B108,Crown plate 300 × 296.45 × 4 envelope,270.79401,338.11794,
+retained,process plate,B111,Hinge bearing keeper plates,30.97507,42.82312,
+retained,process pins,B112,M4 park lock with Ø5.50 shoulder,29.56724,43.31009,
+retained,process pins,B113,"Hinge shim set, 3 mm gauges",30.86131,42.48772,
+retained,process pins,B114,"Ø4 stop, Ø6.8 trapped head",29.73333,43.48978,
+retained,process plate,B115,Park lock keeper,21.14976,30.59477,
+retained,process plate,B116,Stop keeper,21.16889,30.61478,
+retained,process lathe,B117,Pitch broached dog,52.37146,70.49519,
+retained,process bar,B118,Removable pitch carrier,99.13767,132.56357,
+retained,process plate,B119,Pitch slide fixed half,44.22564,63.0011,
+retained,process form,B122,Slide strap,43.65579,62.22222,
+retained,process plate,B124,Fork sides,61.25551,86.01647,
+retained,process plate,B125,Pitch lugs,60.14846,84.85841,
+retained,process plate,B126,Rotor plate,111.44366,151.74169,New rotor carries the old process allowance. Recheck with new blank and CAM.
+retained,process lathe,B127,Pitch stub shafts,135.08198,169.77073,
+released,process form,B128,6808 retention clips,59.49282,84.44444,
+released,process lathe,B129,Lower M40-class spindle nut,65.03666,89.96581,
+released,process plate,B130,Wheel pilot,49.00856,70.6048,
+released,process bar,B131,Pinion bearing beam,107.90378,141.27047,
+released,process pins,B132,Formed Ø2.20 crosspin,29.40417,43.13367,
+released,process pins,B133,Pinion spacer,17.95378,25.71166,
+released,process form,B134,Bearing keepers,59.49282,84.44444,
+released,process lathe,B135,Pinion shaft link,96.25933,121.98359,
+released,process lathe,B139,Yaw broached dog,52.37146,70.49519,
+released,process plate,B140,Yaw servo cheeks,31.53167,43.40537,
+released,process plate,B141,Servo sole plate,24.32107,33.91221,
+released,process plate,B142,120T HTD 3M wheel blank,106.45349,141.62364,
+released,process bar,B143,Bearing cup,121.08625,154.36391,
+released,process bar,B144,Hollow yaw spindle Ø40/32,113.19828,146.52922,
+retained,process plate,B145,Split coupling halves,59.70695,84.39656,
+released,process plate,B147,M26 × 0.75 keeper,46.52113,67.55598,
+retained,process pins,B148,AF7 follower posts,42.48576,60.41044,
+released,process bar,B150,Stator socket halves,118.49518,151.93205,
+retained,process plate,B154,Saddle halves,30.15016,41.9602,
+retained,process PETG,B156,Intake rim,5.81808,5.81808,
+retained,process pins,B158,Register pins Ø4 × 5,49.8716,66.80343,
+retained,process PETG,B165,Roof duct,8.16382,8.16382,
+retained,process PETG,B168,Intake grille,5.60889,5.60889,
+released,process PETG,B169,Guard quadrants,96.88729,96.88729,B169 legacy G2 print allowance only. N9 additions not priced.
+released,process pins,B170,Captive Ø1.6 double-headed pins,107.95387,144.84741,
+retained,process PETG,X01,H9_Antenna_riser,10.77321,10.77321,
+retained,process PETG,X02,H9_IR_cheek_backnut,6.40489,6.40489,
+retained,process PETG,X03,H9_IR_cheek_reflector,12.6908,12.6908,
+retained,process PETG,X04,H9_IR_cheek_rim,5.52822,5.52822,
+retained,process PETG,X05,H9_LCD_cup,46.9603,46.9603,
+retained,process PETG,X14,H9_opticV_lid,15.59711,15.59711,
+retained,family setup,plate,Shop preparation,81.4219,98.75001,"Retained across upper, pitch or rotary rebuild."
+retained,family setup,bar,Shop preparation,81.42188,98.75,"Retained across upper, pitch or rotary rebuild."
+retained,family setup,pins,Shop preparation,55.37604,72.08332,"Retained across upper, pitch or rotary rebuild."
+retained,family setup,lathe,Shop preparation,55.37604,72.08334,"Retained across upper, pitch or rotary rebuild."
+retained,family setup,form,Shop preparation,61.47084,78.33334,"Retained across upper, pitch or rotary rebuild."
+retained,carry,PC,Original allocation,228.91,228.91,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,FR4,Original allocation,12.24,12.24,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,optical,Original allocation,228.53,228.53,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,black,Original allocation,134.3,134.3,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,soft,Original allocation,259.78,259.78,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,bond,Original allocation,0.0,0.0,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,kit,Original allocation,0.0,0.0,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,loom,Original allocation,0.0,0.0,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,family setup,PETG,Shop preparation,63.56249,63.56249,"Retained across upper, pitch or rotary rebuild."
+retained,carry,owner,Original allocation,28.78486,28.78486,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,carry,audio,Original allocation,568.36333,568.36333,"No credit for shared, unpriced or mixed upper/lower tasks."
+retained,buys,audio,Fixed audio purchases,60.99,60.99,Remaining audio costs in carry.
+retained,buys,E-CAM-R,Adafruit 4294,0.75,0.75,supplier listing
+retained,buys,E-H-SD,SC1628,19.95,19.95,commercial allowance
+retained,buys,E-HL12|B011,ISO7720FDR,4.22,4.22,historical allowance
+retained,buys,E-HL23,TPS2553DBVR-1,2.726,2.726,historical allowance
+retained,buys,E-HL24,TPS22917DBVR,1.074,1.074,historical allowance
+retained,buys,E-HL25,TXU0101DBVR,1.384,1.384,historical allowance
+retained,buys,E-HL5,TI ISO7731FDBQR,2.5,2.5,historical allowance
+retained,buys,E-HL6,TI SN74AHCT1G126DBVR,0.26,0.26,historical allowance
+retained,buys,E-J2-C,221-412,4.96,4.96,supplier listing
+open,buys,E-PCBA,D1 + Privacy13 assembly service,TBD,TBD,No USD offer credited
+retained,buys,E-Y-PICO|B007,Adafruit 4864,8.0,8.0,canonical reference|historical allowance
+retained,buys,E-Y0,StarTech UUSBHAUB1 305 mm,10.24,10.24,canonical reference
+open,buys,E-Y1,TI ISO7742F and separate yaw TTL driver,TBD,TBD,No USD offer credited
+retained,buys,B001,SC0193,67.5,67.5,canonical reference
+retained,buys,B003,Adafruit 3082,1.95,1.95,canonical reference
+retained,buys,B004,NF-A4x10 5V,15.95,15.95,historical allowance
+retained,buys,B008,Adafruit 1374,5.95,5.95,canonical reference
+retained,buys,B009,Adafruit 1586,16.95,16.95,canonical reference
+retained,buys,B013,UB0234,34.99,34.99,historical allowance
+retained,buys,B014,Adafruit 4202,2.95,2.95,canonical reference
+retained,buys,B015,Adafruit 482,4.95,4.95,canonical reference
+retained,buys,B016,FS0403-FB,29.62,29.62,canonical reference
+retained,buys,B017,M0304BU,5.52,5.52,canonical reference
+retained,buys,B020,WS2812B-2020-V6,4.458,4.458,canonical reference
+retained,buys,B021,CL05B104KO5NNNC,0.24,0.24,canonical reference
+retained,buys,B022,0402WGF3300TCE,0.1,0.1,canonical reference
+retained,buys,B023,0402WGF4702TCE,0.17,0.17,canonical reference
+retained,buys,B024,SN74HCS74PWR,0.3351,0.3351,historical allowance
+retained,buys,B025,TLV803EA43DBZR,0.5633,0.5633,historical allowance
+retained,buys,B026,TPS22918DBVR,1.7215,1.7215,canonical reference
+retained,buys,B027,CL10B104KO8NNNC,0.128,0.128,historical allowance
+retained,buys,B028,CL10B105KA8NNNC,0.083,0.083,canonical reference
+retained,buys,B029,C1608C0G1H102J080AA,0.15,0.15,historical allowance
+retained,buys,B030,RC0603FR-0710KL,0.17,0.17,canonical reference
+retained,buys,B031,RC0603FR-0747KL,0.22,0.22,canonical reference
+retained,buys,B032,RC0603FR-07100KL,0.18,0.18,canonical reference
+retained,buys,B033,RC0603FR-07100RL,0.21,0.21,canonical reference
+retained,buys,B034,RC0603FR-072K2L,0.16,0.16,canonical reference
+retained,buys,B037,ST-3215-C018,31.71,31.71,canonical reference
+released,buys,B036,ST-3215-C018,31.71,31.71,canonical reference
+retained,buys,B038,6800-2RS-SKF,28.0,28.0,commercial allowance
+released,buys,B039,626-2RS-SKF,8.36,8.36,commercial allowance
+released,buys,B040,6808-2RS,17.5,17.5,canonical reference
+released,buys,B041,17023000,17.15,17.15,canonical reference
+released,buys,B042,17114500,10.24,10.24,canonical reference
+open,buys,B043,EM022-24GV,TBD,TBD,No USD offer credited
+retained,buys,B178,Bolt Depot 22470,0.24,0.24,commercial allowance
+released,buys,B173,Bolt Depot 22470,0.72,0.72,commercial allowance
+retained,buys,B174,SSK-M3-12-10.9-Z,2.12,2.12,commercial allowance
+retained,buys,B176|B214,Bolt Depot 7214,0.56,0.56,commercial allowance
+retained,buys,B177|B201|B207,Bolt Depot 6363,0.9,0.9,commercial allowance
+retained,buys,B179,Bolt Depot 6373,0.24,0.24,commercial allowance
+retained,buys,B180,Bolt Depot 6372,0.2,0.2,commercial allowance
+retained,buys,B181,Bolt Depot 7212,0.06,0.06,commercial allowance
+released,buys,B189,Bolt Depot 7212,0.06,0.06,commercial allowance
+retained,buys,B182|B218,Bolt Depot 6378,0.4,0.4,commercial allowance
+retained,buys,B183|B217,Bolt Depot 6379,0.36,0.36,commercial allowance
+retained,buys,B184|B211,Bolt Depot 6369,0.54,0.54,commercial allowance
+released,buys,B185,Bolt Depot 22474,1.08,1.08,commercial allowance
+retained,buys,B230,Bolt Depot 6370,0.36,0.36,commercial allowance
+released,buys,B186,Bolt Depot 6370,0.36,0.36,commercial allowance
+released,buys,B187,Bolt Depot 6395,0.36,0.36,commercial allowance
+released,buys,B188,Bolt Depot 6389,1.04,1.04,commercial allowance
+retained,buys,B212,Bolt Depot 6382,0.24,0.24,commercial allowance
+released,buys,B190,Bolt Depot 6382,0.24,0.24,commercial allowance
+retained,buys,B191|B215,Bolt Depot 6366,1.3,1.3,commercial allowance
+retained,buys,B192,Bolt Depot 24894,0.24,0.24,commercial allowance
+retained,buys,B193,Bolt Depot 18865,0.28,0.28,commercial allowance
+retained,buys,B196,Bolt Depot 6362,0.36,0.36,commercial allowance
+retained,buys,B197|B202|B209,CNC Kitchen 4262391010013,10.74,10.74,commercial allowance
+retained,buys,B198|B210,SSK-M2.5-12-A2-BL,17.64,17.64,commercial allowance
+retained,buys,B199|B208,"CNC Kitchen TC-M2,5x4",10.68,10.68,commercial allowance
+open,buys,B200,HDP-2-4-A1,TBD,TBD,No USD offer credited
+retained,buys,B203,Bolt Depot 6381,0.24,0.24,commercial allowance
+retained,buys,B204|X06|X07|X08|X09,Bolt Depot 6380,0.36,0.36,Additional purchase|commercial allowance
+retained,buys,B206|X10|X11|X12|X13,ruthex GE-M3x57-001,8.01,8.01,Existing pack|supplier listing
+retained,buys,B213|B224,Bolt Depot 4773,1.4,1.4,commercial allowance
+retained,buys,B216|B223,Bolt Depot 7362,0.7,0.7,commercial allowance
+retained,buys,B219,HPN-M1.6-A4,7.4,7.4,commercial allowance
+open,buys,B220,3F-00125-569,TBD,TBD,No USD offer credited
+retained,buys,B221,SSCF-M1.6-8-A4-BL,7.48,7.48,commercial allowance
+retained,buys,B222,Bolt Depot 6365,0.24,0.24,commercial allowance
+released,buys,B227,Bolt Depot 22478,2.64,2.64,commercial allowance
+open,buys,B228,DIN 912 A2 M1.4x3,TBD,TBD,No USD offer credited
+open,buys,B229,3F-00125-030-1999,TBD,TBD,No USD offer credited
+released,buys,N02|N04,Bolt Depot 6522,1.4,1.4,commercial allowance
+retained,buys,X21|X22,Bolt Depot 4783,0.1,0.1,Additional purchase
+retained,buys,H12_M3,Sixteen extra 6380 for crown,0.96,0.96,
+released,buys,H12_top+foot,Eight unknown screws,8.48,8.48,Prior allowance only.
+released,buys,H12_bar,Stay bar material,9.12,9.12,
+released,process stays,H12_bar,Four stays,178.4375,213.333333,
+released,rail,K10,4140 HT 2 x 24 in cost comparison only,819.8,819.8,Carried proxy. Replace lower restraint and proof.
+released,rail,K05,300 HV relief washer trial,149.94,149.94,Carried proxy. Replace lower restraint and proof.
+open,unallocated,E-H-PROT,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",TBD,TBD,Reprice in new system
+open,unallocated,E-H-TAIL,"High-flex JU3, head USB-C source, servo adapters, shrouds, latches and thermals",TBD,TBD,Reprice in new system
+open,unallocated,E-Y2,"Independent absolute output angle, index and overspeed veto",TBD,TBD,Reprice in new system
+open,new mount,H13,"Stator retention, frame, adapter, stops, guard, wire management, proof",TBD,TBD,Retained B126 is the old rotor process allowance only.
+retained,minimum lots,plate,Plate 12 by 36 inches replacing 12 by 48 in. Shelf length in mm.,283.68,283.68,
+conditional,excess lots,plate,Plate 12 by 36 inches replacing 12 by 48 in. Shelf length in mm.,93.83,93.83,
+retained,minimum lots,bar,Square 4 in by 12 in replacing 24 in. Demanded length in mm.,95.01,95.01,
+conditional,excess lots,bar,Square 4 in by 12 in replacing 24 in. Demanded length in mm.,97.75,97.75,
+retained,minimum lots,pins,"Two 12 in rods. Recheck rod layouts, grades and bar feeds.",36.86,36.86,
+conditional,excess lots,pins,"Two 12 in rods. Recheck rod layouts, grades and bar feeds.",18.43,18.43,
+retained,minimum lots,lathe,Keep the large turning lot for pitch dog and stubs.,89.97,89.97,
+conditional,excess lots,lathe,Keep the large turning lot for pitch dog and stubs.,0.0,0.0,
+retained,minimum lots,PETG,Remaining navy g under 1 kg. Other shop spools held. No new guard charged here.,94.95,94.95,
+conditional,excess lots,PETG,Remaining navy g under 1 kg. Other shop spools held. No new guard charged here.,18.99,18.99,
+retained,minimum lots,form,Sheet stock unpriced upstream. No credit.,0,0,
+conditional,excess lots,form,Sheet stock unpriced upstream. No credit.,0.0,0.0,

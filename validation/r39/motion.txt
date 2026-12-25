@@ -1,0 +1,22 @@
+Envelope and minimum crossing times length, door s, sill s, full transfer inc turns s 630.0 42.35128379379139 12.166666666666666 96.78086666666667
+Yaw, Yopt, surplus, surplus-10/15 2 -35.40874482172451 13.38012428309716 3.3801242830971603 -1.6198757169028397
+error, min opening angle with latest centering, fixed at Yopt88 10 87.56744600317842 87.78378441806284
+error, min opening angle with latest centering, fixed at Yopt88 15 88.20712413778695 other side already fails
+Yaw, Yopt, surplus, surplus-10/15 5 -34.562648915769145 1.6808775034215273 -8.319122496578473 -13.319122496578473
+error, min opening angle with latest centering, fixed at Yopt88 10 89.06261401919414 other side already fails
+error, min opening angle with latest centering, fixed at Yopt88 15 89.70003898001247 other side already fails
+Mass cases/min/max/max lateral 72 73.9217284 95.1801834 38.1175236
+Cold proxy torque Nm 32.14621538461539
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.05 80.0 5.371441764705864 24.70650432 20.130678299827537 0.7603578552184461
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.08 80.0 -11.934411176470618 26.56322352 22.291343950773182 0.8820447453235754
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.05 90.0 8.817871985294104 26.135367359999996 22.647013087305982 0.7603578552184461
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.08 90.0 -10.651212573529428 28.140926459999996 25.077761944619837 0.8820447453235752
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.05 100.0 12.26430220588233 27.5642304 25.16334787478442 0.7603578552184461
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.08 100.0 -9.368013970588251 29.718629399999998 27.864179938466478 0.8820447453235752
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.05 110.0 15.710732426470543 28.993093439999996 27.679682662262866 0.7603578552184461
+Offset m, kg, light grip surplus N, single-line yaw Nm, torque Nm and curb mu 0.08 110.0 -8.084815367647096 31.29633234 30.65059793231313 0.8820447453235754
+Driven axle fraction interval, offset, minimum kg, min grip, max torque 0.05 80 0.6608760981818761 0.8895066924400817
+Driven axle fraction interval, offset, minimum kg, min grip, max torque 0.05 73.9217284 0.6741718301811713 0.8895066924400817
+Driven axle fraction interval, offset, minimum kg, min grip, max torque 0.08 80 0.7869265183499433 0.7634562722720145
+Driven axle fraction interval, offset, minimum kg, min grip, max torque 0.08 73.9217284 0.8002222503492386 0.7634562722720145
+110 kg, .90 fraction, 50 mm torque 32.393534890742615

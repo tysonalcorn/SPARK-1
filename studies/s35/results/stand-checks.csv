@@ -1,0 +1,371 @@
+stage,key,screened,tested,hits,detail,release
+sensor other,J11_N0_fix0,2059,0,0,,0
+sensor internal,J11_N0_fix0,101,2,0,,0
+sensor other,J11_N0_fix1,2059,0,0,,0
+sensor internal,J11_N0_fix1,100,2,0,,0
+sensor other,J11_N0_pcb,2059,0,0,,0
+sensor internal,J11_N0_pcb,99,0,0,,0
+sensor other,J11_N0_tof,2059,0,0,,0
+sensor internal,J11_N0_tof,98,0,0,,0
+sensor other,J11_N1_fix0,2059,0,0,,0
+sensor internal,J11_N1_fix0,97,2,0,,0
+sensor other,J11_N1_fix1,2059,0,0,,0
+sensor internal,J11_N1_fix1,96,2,0,,0
+sensor other,J11_N1_pcb,2059,0,0,,0
+sensor internal,J11_N1_pcb,95,0,0,,0
+sensor other,J11_N1_tof,2059,0,0,,0
+sensor internal,J11_N1_tof,94,0,0,,0
+sensor other,J11_N2_fix0,2059,0,0,,0
+sensor internal,J11_N2_fix0,93,2,0,,0
+sensor other,J11_N2_fix1,2059,0,0,,0
+sensor internal,J11_N2_fix1,92,2,0,,0
+sensor other,J11_N2_pcb,2059,0,0,,0
+sensor internal,J11_N2_pcb,91,0,0,,0
+sensor other,J11_N2_tof,2059,0,0,,0
+sensor internal,J11_N2_tof,90,0,0,,0
+sensor other,J11_SL_fix0,2059,0,0,,0
+sensor internal,J11_SL_fix0,89,2,0,,0
+sensor other,J11_SL_fix1,2059,0,0,,0
+sensor internal,J11_SL_fix1,88,2,0,,0
+sensor other,J11_SL_pcb,2059,0,0,,0
+sensor internal,J11_SL_pcb,87,0,0,,0
+sensor other,J11_SL_tof,2059,0,0,,0
+sensor internal,J11_SL_tof,86,0,0,,0
+sensor other,J11_TL_fix0,2059,0,0,,0
+sensor internal,J11_TL_fix0,85,2,0,,0
+sensor other,J11_TL_fix1,2059,0,0,,0
+sensor internal,J11_TL_fix1,84,2,0,,0
+sensor other,J11_TL_pcb,2059,0,0,,0
+sensor internal,J11_TL_pcb,83,0,0,,0
+sensor other,J11_TL_tof,2059,0,0,,0
+sensor internal,J11_TL_tof,82,0,0,,0
+sensor other,J11_FL174_fix0,2059,0,0,,0
+sensor internal,J11_FL174_fix0,81,2,0,,0
+sensor other,J11_FL174_fix1,2059,0,0,,0
+sensor internal,J11_FL174_fix1,80,2,0,,0
+sensor other,J11_FL174_pcb,2059,0,0,,0
+sensor internal,J11_FL174_pcb,79,2,0,,0
+sensor other,J11_FL174_tof,2059,0,0,,0
+sensor internal,J11_FL174_tof,78,1,0,,0
+sensor other,J11_FL228_fix0,2059,0,0,,0
+sensor internal,J11_FL228_fix0,77,2,0,,0
+sensor other,J11_FL228_fix1,2059,0,0,,0
+sensor internal,J11_FL228_fix1,76,2,0,,0
+sensor other,J11_FL228_pcb,2059,0,0,,0
+sensor internal,J11_FL228_pcb,75,2,0,,0
+sensor other,J11_FL228_tof,2059,0,0,,0
+sensor internal,J11_FL228_tof,74,1,0,,0
+sensor other,J11_AL174_fix0,2059,0,0,,0
+sensor internal,J11_AL174_fix0,73,2,0,,0
+sensor other,J11_AL174_fix1,2059,0,0,,0
+sensor internal,J11_AL174_fix1,72,2,0,,0
+sensor other,J11_AL174_pcb,2059,0,0,,0
+sensor internal,J11_AL174_pcb,71,2,0,,0
+sensor other,J11_AL174_tof,2059,0,0,,0
+sensor internal,J11_AL174_tof,70,1,0,,0
+sensor other,J11_AL228_fix0,2059,0,0,,0
+sensor internal,J11_AL228_fix0,69,2,0,,0
+sensor other,J11_AL228_fix1,2059,0,0,,0
+sensor internal,J11_AL228_fix1,68,2,0,,0
+sensor other,J11_AL228_pcb,2059,0,0,,0
+sensor internal,J11_AL228_pcb,67,2,0,,0
+sensor other,J11_AL228_tof,2059,0,0,,0
+sensor internal,J11_AL228_tof,66,1,0,,0
+sensor other,J11_SR_fix0,2059,0,0,,0
+sensor internal,J11_SR_fix0,65,2,0,,0
+sensor other,J11_SR_fix1,2059,0,0,,0
+sensor internal,J11_SR_fix1,64,2,0,,0
+sensor other,J11_SR_pcb,2059,0,0,,0
+sensor internal,J11_SR_pcb,63,0,0,,0
+sensor other,J11_SR_tof,2059,0,0,,0
+sensor internal,J11_SR_tof,62,0,0,,0
+sensor other,J11_TR_fix0,2059,0,0,,0
+sensor internal,J11_TR_fix0,61,2,0,,0
+sensor other,J11_TR_fix1,2059,0,0,,0
+sensor internal,J11_TR_fix1,60,2,0,,0
+sensor other,J11_TR_pcb,2059,0,0,,0
+sensor internal,J11_TR_pcb,59,0,0,,0
+sensor other,J11_TR_tof,2059,0,0,,0
+sensor internal,J11_TR_tof,58,0,0,,0
+sensor other,J11_FR174_fix0,2059,0,0,,0
+sensor internal,J11_FR174_fix0,57,2,0,,0
+sensor other,J11_FR174_fix1,2059,0,0,,0
+sensor internal,J11_FR174_fix1,56,2,0,,0
+sensor other,J11_FR174_pcb,2059,0,0,,0
+sensor internal,J11_FR174_pcb,55,2,0,,0
+sensor other,J11_FR174_tof,2059,0,0,,0
+sensor internal,J11_FR174_tof,54,1,0,,0
+sensor other,J11_FR228_fix0,2059,0,0,,0
+sensor internal,J11_FR228_fix0,53,2,0,,0
+sensor other,J11_FR228_fix1,2059,0,0,,0
+sensor internal,J11_FR228_fix1,52,2,0,,0
+sensor other,J11_FR228_pcb,2059,0,0,,0
+sensor internal,J11_FR228_pcb,51,2,0,,0
+sensor other,J11_FR228_tof,2059,0,0,,0
+sensor internal,J11_FR228_tof,50,1,0,,0
+sensor other,J11_AR174_fix0,2059,0,0,,0
+sensor internal,J11_AR174_fix0,49,2,0,,0
+sensor other,J11_AR174_fix1,2059,0,0,,0
+sensor internal,J11_AR174_fix1,48,2,0,,0
+sensor other,J11_AR174_pcb,2059,0,0,,0
+sensor internal,J11_AR174_pcb,47,2,0,,0
+sensor other,J11_AR174_tof,2059,0,0,,0
+sensor internal,J11_AR174_tof,46,1,0,,0
+sensor other,J11_AR228_fix0,2059,0,0,,0
+sensor internal,J11_AR228_fix0,45,2,0,,0
+sensor other,J11_AR228_fix1,2059,0,0,,0
+sensor internal,J11_AR228_fix1,44,2,0,,0
+sensor other,J11_AR228_pcb,2059,0,0,,0
+sensor internal,J11_AR228_pcb,43,2,0,,0
+sensor other,J11_AR228_tof,2059,0,0,,0
+sensor internal,J11_AR228_tof,42,1,0,,0
+sensor other,J11_shelf0,2059,0,0,,0
+sensor internal,J11_shelf0,41,2,0,,0
+sensor other,J11_shelf1,2059,0,0,,0
+sensor internal,J11_shelf1,40,2,0,,0
+sensor other,J11_N,2059,0,0,,0
+sensor internal,J11_N,39,0,0,,0
+sensor other,J11_shelf,2059,15,0,,0
+sensor internal,J11_shelf,38,0,0,,0
+sensor other,J11_SL_skin0,2059,0,0,,0
+sensor internal,J11_SL_skin0,37,3,0,,0
+sensor other,J11_SL_skin0_nut,2059,0,0,,0
+sensor internal,J11_SL_skin0_nut,36,1,0,,0
+sensor other,J11_SL_skin1,2059,0,0,,0
+sensor internal,J11_SL_skin1,35,3,0,,0
+sensor other,J11_SL_skin1_nut,2059,0,0,,0
+sensor internal,J11_SL_skin1_nut,34,1,0,,0
+sensor other,J11_SL,2059,0,0,,0
+sensor internal,J11_SL,33,0,0,,0
+sensor other,J11_SL_panel,2059,51,0,,0
+sensor internal,J11_SL_panel,32,0,0,,0
+sensor other,J11_TL_skin0,2059,0,0,,0
+sensor internal,J11_TL_skin0,31,3,0,,0
+sensor other,J11_TL_skin0_nut,2059,0,0,,0
+sensor internal,J11_TL_skin0_nut,30,1,0,,0
+sensor other,J11_TL_skin1,2059,0,0,,0
+sensor internal,J11_TL_skin1,29,3,0,,0
+sensor other,J11_TL_skin1_nut,2059,0,0,,0
+sensor internal,J11_TL_skin1_nut,28,1,0,,0
+sensor other,J11_TL,2059,0,0,,0
+sensor internal,J11_TL,27,0,0,,0
+sensor other,J11_TL_panel,2059,38,0,,0
+sensor internal,J11_TL_panel,26,0,0,,0
+sensor other,J11_FL_rail0,2059,0,0,,0
+sensor internal,J11_FL_rail0,25,2,0,,0
+sensor other,J11_FL_rail1,2059,0,0,,0
+sensor internal,J11_FL_rail1,24,2,0,,0
+sensor other,J11_FL,2059,2,0,,0
+sensor internal,J11_FL,23,1,0,,0
+sensor other,J11_AL_rail0,2059,0,0,,0
+sensor internal,J11_AL_rail0,22,2,0,,0
+sensor other,J11_AL_rail1,2059,0,0,,0
+sensor internal,J11_AL_rail1,21,2,0,,0
+sensor other,J11_AL,2059,6,0,,0
+sensor internal,J11_AL,20,1,0,,0
+sensor other,J11_P9L,2059,38,0,,0
+sensor internal,J11_P9L,19,0,0,,0
+sensor other,J11_SR_skin0,2059,0,0,,0
+sensor internal,J11_SR_skin0,18,3,0,,0
+sensor other,J11_SR_skin0_nut,2059,0,0,,0
+sensor internal,J11_SR_skin0_nut,17,1,0,,0
+sensor other,J11_SR_skin1,2059,0,0,,0
+sensor internal,J11_SR_skin1,16,3,0,,0
+sensor other,J11_SR_skin1_nut,2059,0,0,,0
+sensor internal,J11_SR_skin1_nut,15,1,0,,0
+sensor other,J11_SR,2059,0,0,,0
+sensor internal,J11_SR,14,0,0,,0
+sensor other,J11_SR_panel,2059,62,0,,0
+sensor internal,J11_SR_panel,13,0,0,,0
+sensor other,J11_TR_skin0,2059,0,0,,0
+sensor internal,J11_TR_skin0,12,3,0,,0
+sensor other,J11_TR_skin0_nut,2059,0,0,,0
+sensor internal,J11_TR_skin0_nut,11,1,0,,0
+sensor other,J11_TR_skin1,2059,0,0,,0
+sensor internal,J11_TR_skin1,10,3,0,,0
+sensor other,J11_TR_skin1_nut,2059,0,0,,0
+sensor internal,J11_TR_skin1_nut,9,1,0,,0
+sensor other,J11_TR,2059,0,0,,0
+sensor internal,J11_TR,8,0,0,,0
+sensor other,J11_TR_panel,2059,46,0,,0
+sensor internal,J11_TR_panel,7,0,0,,0
+sensor other,J11_FR_rail0,2059,0,0,,0
+sensor internal,J11_FR_rail0,6,2,0,,0
+sensor other,J11_FR_rail1,2059,0,0,,0
+sensor internal,J11_FR_rail1,5,2,0,,0
+sensor other,J11_FR,2059,2,0,,0
+sensor internal,J11_FR,4,1,0,,0
+sensor other,J11_AR_rail0,2059,0,0,,0
+sensor internal,J11_AR_rail0,3,2,0,,0
+sensor other,J11_AR_rail1,2059,0,0,,0
+sensor internal,J11_AR_rail1,2,2,0,,0
+sensor other,J11_AR,2059,6,0,,0
+sensor internal,J11_AR,1,1,0,,0
+sensor other,J11_P9R,2059,38,0,,0
+sensor internal,J11_P9R,0,0,0,,0
+installed stands,tube_363_-101,2198,3,0,,0
+installed stands,stud_363_-101,2197,3,0,,0
+installed stands,tube_363_-123,2196,3,0,,0
+installed stands,stud_363_-123,2195,3,0,,0
+installed stands,tube_519_-101,2194,3,0,,0
+installed stands,stud_519_-101,2193,3,0,,0
+installed stands,tube_519_-123,2192,3,0,,0
+installed stands,stud_519_-123,2191,3,0,,0
+installed stands,mount_334_-86,2190,2,0,,0
+installed stands,mount_334_-161,2189,2,0,,0
+installed stands,mount_559_-86,2188,2,0,,0
+installed stands,mount_559_-161,2187,2,0,,0
+installed stands,cap_R,2186,2,0,,0
+installed stands,sole_R,2185,0,0,,0
+installed stands,fixture_R,2184,0,0,,0
+installed stands,tube_363_101,2183,3,0,,0
+installed stands,stud_363_101,2182,3,0,,0
+installed stands,tube_363_123,2181,3,0,,0
+installed stands,stud_363_123,2180,3,0,,0
+installed stands,tube_519_101,2179,3,0,,0
+installed stands,stud_519_101,2178,3,0,,0
+installed stands,tube_519_123,2177,3,0,,0
+installed stands,stud_519_123,2176,3,0,,0
+installed stands,mount_334_86,2175,2,0,,0
+installed stands,mount_334_161,2174,2,0,,0
+installed stands,mount_559_86,2173,2,0,,0
+installed stands,mount_559_161,2172,2,0,,0
+installed stands,cap_L,2171,2,0,,0
+installed stands,sole_L,2170,0,0,,0
+installed stands,fixture_L,2169,0,0,,0
+before rails,363_-101,30,1,0,,0
+before rails,363_-123,30,1,0,,0
+before rails,519_-101,30,1,0,,0
+before rails,519_-123,30,1,0,,0
+anchor pull,334_-86,2199,0,0,,0
+anchor wrist,334_-86,2199,2,0,,0
+anchor pull,334_-161,2199,0,0,,0
+anchor wrist,334_-161,2199,0,0,,0
+anchor pull,559_-86,2199,0,0,,0
+anchor wrist,559_-86,2199,0,0,,0
+anchor pull,559_-161,2199,0,0,,0
+anchor wrist,559_-161,2199,0,0,,0
+before rails,363_101,30,1,0,,0
+before rails,363_123,30,1,0,,0
+before rails,519_101,30,1,0,,0
+before rails,519_123,30,1,0,,0
+anchor pull,334_86,2199,0,0,,0
+anchor wrist,334_86,2199,2,0,,0
+anchor pull,334_161,2199,0,0,,0
+anchor wrist,334_161,2199,0,0,,0
+anchor pull,559_86,2199,0,0,,0
+anchor wrist,559_86,2199,0,0,,0
+anchor pull,559_161,2199,0,0,,0
+anchor wrist,559_161,2199,0,0,,0
+extra 405 bound,A30,132,0,0,,0
+extra 405 bound,bolt_fore_-88_263,132,0,0,,0
+extra 405 bound,bolt_fore_-88_303,132,0,0,,0
+extra 405 bound,bolt_fore_88_263,132,0,0,,0
+extra 405 bound,bolt_fore_88_303,132,0,0,,0
+extra 405 bound,bolt_rear_-88_263,132,0,0,,0
+extra 405 bound,bolt_rear_-88_303,132,0,0,,0
+extra 405 bound,bolt_rear_88_263,132,0,0,,0
+extra 405 bound,bolt_rear_88_303,132,0,0,,0
+extra 405 bound,cap_-1,132,0,0,,0
+extra 405 bound,cap_1,132,0,0,,0
+extra 405 bound,clampbolt_-1_-10,132,0,0,,0
+extra 405 bound,clampbolt_-1_10,132,0,0,,0
+extra 405 bound,clampbolt_1_-10,132,0,0,,0
+extra 405 bound,clampbolt_1_10,132,0,0,,0
+extra 405 bound,drawbar,132,0,0,,0
+extra 405 bound,face_-1,132,0,0,,0
+extra 405 bound,face_1,132,0,0,,0
+extra 405 bound,floor,132,0,0,,0
+extra 405 bound,fork,132,0,0,,0
+extra 405 bound,hood,132,0,0,,0
+extra 405 bound,isolation,132,0,0,,0
+extra 405 bound,keeper,132,0,0,,0
+extra 405 bound,keeper_nut,132,0,0,,0
+extra 405 bound,lead_-1,132,0,0,,0
+extra 405 bound,lead_1,132,0,0,,0
+extra 405 bound,nut_fore_-88_263,132,0,0,,0
+extra 405 bound,nut_fore_-88_303,132,0,0,,0
+extra 405 bound,nut_fore_88_263,132,0,0,,0
+extra 405 bound,nut_fore_88_303,132,0,0,,0
+extra 405 bound,nut_rear_-88_263,132,0,0,,0
+extra 405 bound,nut_rear_-88_303,132,0,0,,0
+extra 405 bound,nut_rear_88_263,132,0,0,,0
+extra 405 bound,nut_rear_88_303,132,0,0,,0
+extra 405 bound,pin,132,0,0,,0
+docked additions,cage_M8_R_337,102,0,0,,0
+docked additions,cage_M8_R_543,102,0,0,,0
+docked additions,cage_R,102,0,0,,0
+docked additions,cage_M8_L_337,102,0,0,,0
+docked additions,cage_M8_L_543,102,0,0,,0
+docked additions,cage_L,102,0,0,,0
+docked additions,lock_-1,102,0,0,,0
+docked additions,lock_1,102,0,0,,0
+docked additions,front_-1_spacer,102,0,0,,0
+docked additions,front_-1_shank,102,0,0,,0
+docked additions,front_1_spacer,102,0,0,,0
+docked additions,front_1_shank,102,0,0,,0
+docked additions,tongue,102,0,0,,0
+docked additions,lock_M8_R,102,0,0,,0
+docked additions,lock_M8_L,102,0,0,,0
+installation corridor,tube_363_-101,2152,0,0,,0
+installation corridor,stud_363_-101,2152,0,0,,0
+thread slots,stud_363_-101,2,1,0,,0
+3mm lateral error,stud_363_-101,2,1,1,fixture_R=464.000000,0
+installation corridor,tube_363_-123,2152,0,0,,0
+installation corridor,stud_363_-123,2152,0,0,,0
+thread slots,stud_363_-123,2,1,0,,0
+3mm lateral error,stud_363_-123,2,1,1,fixture_R=464.000000,0
+installation corridor,tube_519_-101,2152,0,0,,0
+installation corridor,stud_519_-101,2152,0,0,,0
+thread slots,stud_519_-101,2,1,0,,0
+3mm lateral error,stud_519_-101,2,1,1,fixture_R=152.000000,0
+installation corridor,tube_519_-123,2152,0,0,,0
+installation corridor,stud_519_-123,2152,0,0,,0
+thread slots,stud_519_-123,2,1,0,,0
+3mm lateral error,stud_519_-123,2,1,1,fixture_R=152.000000,0
+installation corridor,mount_334_-86,2152,0,0,,0
+installation corridor,mount_334_-161,2152,0,0,,0
+installation corridor,mount_559_-86,2152,0,0,,0
+installation corridor,mount_559_-161,2152,0,0,,0
+installation corridor,cap_R,2152,0,0,,0
+installation corridor,sole_R,2152,0,0,,0
+installation corridor,tube_363_101,2152,0,0,,0
+installation corridor,stud_363_101,2152,0,0,,0
+thread slots,stud_363_101,2,1,0,,0
+3mm lateral error,stud_363_101,2,1,1,fixture_L=464.000000,0
+installation corridor,tube_363_123,2152,0,0,,0
+installation corridor,stud_363_123,2152,0,0,,0
+thread slots,stud_363_123,2,1,0,,0
+3mm lateral error,stud_363_123,2,1,1,fixture_L=464.000000,0
+installation corridor,tube_519_101,2152,0,0,,0
+installation corridor,stud_519_101,2152,0,0,,0
+thread slots,stud_519_101,2,1,0,,0
+3mm lateral error,stud_519_101,2,1,1,fixture_L=152.000000,0
+installation corridor,tube_519_123,2152,0,0,,0
+installation corridor,stud_519_123,2152,0,0,,0
+thread slots,stud_519_123,2,1,0,,0
+3mm lateral error,stud_519_123,2,1,1,fixture_L=152.000000,0
+installation corridor,mount_334_86,2152,0,0,,0
+installation corridor,mount_334_161,2152,0,0,,0
+installation corridor,mount_559_86,2152,0,0,,0
+installation corridor,mount_559_161,2152,0,0,,0
+installation corridor,cap_L,2152,0,0,,0
+installation corridor,sole_L,2152,0,0,,0
+installation corridor,cage_M8_R_337,2152,0,0,,0
+installation corridor,cage_M8_R_543,2152,0,0,,0
+installation corridor,cage_R,2152,15,14,A30=35560.963422 J24_returnR0=8938.717101 J24_returnR0_M5x10=267.480546 T8_L1_front_R=7181.096885 bolt_fore_-88_263=279.601746 bolt_fore_-88_303=354.999970 drawbar=5574.574123 floor=7226.382749 gate_R=1347.384229 hood=11767.382749 isolation=20896.036578 nut_fore_-88_263=201.219009 nut_fore_-88_303=201.219009 runner_R=2645.927973,0
+split cage,cage_Rtoe,2152,0,0,,0
+split cage,cage_Rwall,2152,0,0,,0
+split cage,cage_Rrib,2152,0,0,,0
+split cage,cage_Rlip,2152,1,0,,0
+split cage,cage_Rfoot,2152,0,0,,0
+split cage,cage_Rend,2152,0,0,,0
+installation corridor,cage_M8_L_337,2152,0,0,,0
+installation corridor,cage_M8_L_543,2152,0,0,,0
+installation corridor,cage_L,2152,14,13,A30=35560.963422 J24_returnL0=7688.228153 T8_L1_front_L=7181.096885 bolt_fore_88_263=279.601746 bolt_fore_88_303=354.999970 drawbar=5574.574123 floor=7226.382749 gate_L=1347.384229 hood=11767.382749 isolation=20896.036578 nut_fore_88_263=201.219009 nut_fore_88_303=201.219009 runner_L=2645.927973,0
+split cage,cage_Ltoe,2152,0,0,,0
+split cage,cage_Lwall,2152,0,0,,0
+split cage,cage_Lrib,2152,0,0,,0
+split cage,cage_Llip,2152,1,0,,0
+split cage,cage_Lfoot,2152,0,0,,0
+split cage,cage_Lend,2152,0,0,,0
