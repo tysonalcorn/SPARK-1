@@ -1,0 +1,60 @@
+line_id,system,item,action,release
+E-HAND,Arm,"Gripper drive, wrist force and contact sensors, compliant tool, position and tether proof",ME-30 grip allowance only. Remaining contact and tool scope open,0
+STOW,Arm,Independent load retention and arrest,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+E-CAM-R,Head,1 kΩ resistors for independent amber lamp branches,Check against L21 hardware and lead allocation before adding,0
+E-H-PROT,Head,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",Check against L21 hardware and lead allocation before adding,0
+E-H-SD,Head,Pi 4B local boot medium,Check against L21 hardware and lead allocation before adding,0
+E-H-TAIL,Head,"High-flex JU3, head USB-C source, servo adapters, shrouds, latches and thermals",Check against L21 hardware and lead allocation before adding,0
+E-HL12,Head,TI ISO7720FDR second pair,Check against L21 hardware and lead allocation before adding,0
+E-HL23,Head,TPS2553DBVR-1,Check against L21 hardware and lead allocation before adding,0
+E-HL24,Head,TPS22917DBVR,Check against L21 hardware and lead allocation before adding,0
+E-HL25,Head,TXU0101DBVR,Check against L21 hardware and lead allocation before adding,0
+E-HL5,Head,TI ISO7731FDBQR,Check against L21 hardware and lead allocation before adding,0
+E-HL6,Head,TI SN74AHCT1G126DBVR,Check against L21 hardware and lead allocation before adding,0
+E-J2-C,Head,WAGO 221-412 individual retained service splices candidate only,Check against L21 hardware and lead allocation before adding,0
+E-PCBA,Head,"Existing D1 iris and Privacy13 fabrication, assembly and inspection",Check against L21 hardware and lead allocation before adding,0
+E-Y-PICO,Head,"RP2040 Pico non-radio, Stationary yaw",Check against L21 hardware and lead allocation before adding,0
+E-Y0,Head,StarTech UUSBHAUB1 305 mm,Check against L21 hardware and lead allocation before adding,0
+E-Y1,Head,TI ISO7742F and separate yaw TTL driver,Check against L21 hardware and lead allocation before adding,0
+E-Y2,Head,"Independent absolute output angle, index and overspeed veto",Check against L21 hardware and lead allocation before adding,0
+DRV-05,Mobility,Wheel odometry and time reference,Reconcile with replacement base supply and sensor inventory,0
+E-X1,Mobility,Nanotec ZK-M12-4-2M-1-LFF,Reconcile with replacement base supply and sensor inventory,0
+E-X2,Mobility,Nanotec ZK-M12-12-2M-1-AFF,Reconcile with replacement base supply and sensor inventory,0
+LOOM-01,Power,Power and control harnesses,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+LOOM-02,Power,Survey and camera interconnects,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+LOOM-03,Power,Fixed side rotary breakout,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+LOOM-04,Power,Support plates thermal interfaces and routing guards,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+LOOM-05,Power,Arm and base feedback and independent arrest harness,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+LOOM-06,Power,Keyed audio links and lamp wiring,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-04,Power,Drive supply,Reconcile with replacement base supply and sensor inventory,0
+PWR-05,Power,Pack body mate fuse tails caps and guards,Retire S30 battery and housing set before replacement,0
+PWR-06,Power,Supervision supply,E-UB or E-UL-US overlap. Reassign actual converter first,0
+PWR-07,Power,Upper converters battery to logic and sensor rails,E-UB E-UL-US E-UM overlap,0
+PWR-08,Power,Arm converter 48 V if retained,E-UA overlap,0
+PWR-09,Power,Stop safety relay,E-SR first device,0
+PWR-10,Power,Secondary permissive and feedback logic,E-SR second device. New logic unresolved,0
+PWR-13,Power,Relay socket,PWR-12 includes four provisional sockets,0
+PWR-14,Power,Latching E-stop with two monitored NC contacts and separate reset,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-15,Power,Service disconnect and guarded charge interlock,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-16,Power,Active fault limiting and redundant monitored precharge assembly,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-17,Power,Bus fuses branch fuseholders and guards,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-18,Power,Regen absorber and local isolation,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+PWR-19,Power,Branch gates and failsafe overvoltage protection,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SKIN-02,Shell,"Filament, coupons and reprints",Mesh material included. Do not add feed or offcuts,0
+ME-ST01,Structure,20 mm square profile stock,FR-004 to FR-007 already include shaped members,0
+ME-ST02,Structure,One 2 m supplier cut,Offboard service,0
+CLOCK,Survey,Sync and floor identity,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-04,Survey,C1 interface and isolated power loom,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-05,Survey,Fixed inertial reference,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-06,Survey,Rear and flank range array,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-07,Survey,Downward cliff array,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-08,Survey,Perimeter contact edges and independent person protection,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+SENS-09,Survey,RGB-D physical shutter state and active lamp,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+CARRIAGE,Workshop,"Freight, tax, duty and consumables",Offboard cost,0
+SHOP-01,Workshop,"Precision stock preparation, machining, finishing and inspection",Offboard service,0
+USB-01,Workstation,DP Alt Mode sink USB hub and Ethernet NIC,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+USB-02,Workstation,Self-plug cable and positive stow sensor,Charge complete kit including leads once. Four gauge-only IDs excluded,0
+USB-03,Workstation,Video-only isolated receiver and independent physical disconnect,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+USB-04,Workstation,HID microcontroller,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+USB-05,Workstation,HID and data opt-ins indicators and barriers,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0
+USB-06,Workstation,Robot Ethernet export interface and patch lead,Unbudgeted in this occurrence subtotal. Allocate independently and remove overlaps,0

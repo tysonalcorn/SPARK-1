@@ -1,0 +1,721 @@
+assembly,probe,member,category,mm3
+L21-integration,EE44 seat,985-T8_L1_front_L,08-shell,1720.44
+L21-integration,EE44 seat,988-T8_L1_rear_L,08-shell,21312.20068
+L21-integration,EE44 seat,989-T8_L1_rear_R,08-shell,8435.127801
+L21-integration,EE44 seat,990-T8_U0_front_L,08-shell,8602.2
+L21-integration,EE44 seat,991-T8_U0_rear_L,08-shell,107098.568307
+L21-integration,EE44 seat,1044-T9_U0_rear_L_0_M3,08-shell,71.953825
+L21-integration,EE44 seat,1045-T9_U0_rear_L_0_clip,08-shell,8.047536
+L21-integration,EE44 seat,1046-T9_U0_rear_L_0_tab,08-shell,6403.318595
+L21-integration,EE44 seat,1142-beam-R1,01-frame,910.968426
+L21-integration,EE44 seat,1143-beam-L1,01-frame,12910.762563
+L21-integration,EE44 seat,1144-rib-10,01-frame,39072.044598
+L21-integration,EE44 seat,1202-rib-10_R_gusset,01-frame,1647.337662
+L21-integration,EE44 seat,1203-rib-10_R_rail_M5,01-frame,283.534848
+L21-integration,EE44 seat,1204-rib-10_R_rail_nut,01-frame,184.095138
+L21-integration,EE44 seat,1205-rib-10_R_wall_M5,01-frame,283.534848
+L21-integration,EE44 seat,1206-rib-10_R_wall_nut,01-frame,184.095138
+L21-integration,EE44 seat,1207-rib-10_R_receiver,01-frame,9468.822111
+L21-integration,EE44 seat,1208-rib-10_R_bridge_M5_0,01-frame,342.43971
+L21-integration,EE44 seat,1210-rib-10_R_bridge_M5_1,01-frame,342.43971
+L21-integration,EE44 seat,1212-beam-L1_0_gusset,01-frame,1647.337662
+L21-integration,EE44 seat,1213-beam-L1_0_rail_M5,01-frame,283.534848
+L21-integration,EE44 seat,1214-beam-L1_0_rail_nut,01-frame,184.095138
+L21-integration,EE44 seat,1215-beam-L1_0_wall_M5,01-frame,283.534848
+L21-integration,EE44 seat,1216-beam-L1_0_wall_nut,01-frame,184.095138
+L21-integration,EE44 seat,1217-rib-10_L_gusset,01-frame,1647.337662
+L21-integration,EE44 seat,1218-rib-10_L_rail_M5,01-frame,283.534848
+L21-integration,EE44 seat,1219-rib-10_L_rail_nut,01-frame,184.095138
+L21-integration,EE44 seat,1220-rib-10_L_wall_M5,01-frame,283.534848
+L21-integration,EE44 seat,1221-rib-10_L_wall_nut,01-frame,184.095138
+L21-integration,EE44 seat,1349-U24_LA_M5x8_395,01-frame,326.385408
+L21-integration,EE44 seat,1350-U24_LA_14122_395,01-frame,184.095138
+L21-integration,EE44 seat,1351-U24_LA_M5x8_465,01-frame,326.385408
+L21-integration,EE44 seat,1352-U24_LA_14122_465,01-frame,184.095138
+L21-integration,EE44 seat,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.28643
+L21-integration,EE44 seat,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.49446
+L21-integration,EE44 seat,1409-U24_web_L,01-frame,30732.508655
+L21-integration,EE44 seat,1499-C24F_ear_R546,04-systems,1745.649556
+L21-integration,EE44 seat,1508-C24F_ear_L546,04-systems,1776.499112
+L21-integration,EE44 seat,1546-C24_tray,04-systems,1131.633671
+L21-integration,EE44 seat,1612-T9_rear_R,01-frame,2392.086316
+L21-integration,EE44 seat,1619-T9_rear_R1_bolt,01-frame,388.118149
+L21-integration,EE44 seat,1620-J24_rearR1,01-frame,5094.469035
+L21-integration,EE44 seat,1639-T9_rear_L,01-frame,2392.086316
+L21-integration,EE44 seat,1644-J24_rearL1_M5x10,01-frame,365.655316
+L21-integration,EE44 seat,1645-J24_rearL1_nut,01-frame,184.095138
+L21-integration,EE44 seat,1646-T9_rear_L1_bolt,01-frame,388.118149
+L21-integration,EE44 seat,1647-J24_rearL1,01-frame,6572.457983
+L21-integration,EE44 seat,1683-T8_U0_rear_R,08-shell,42170.686279
+L21-integration,EE44 seat,1736-E25_UA,04-systems,472787.468
+L21-integration,EE44 seat,1737-E25_UB,04-systems,41514.0
+L21-integration,EE44 seat,1738-E25_UL,04-systems,41514.0
+L21-integration,EE44 seat,1739-E25_back_A,04-systems,9153.735856
+L21-integration,EE44 seat,1740-E25_US,04-systems,5610.0
+L21-integration,EE44 seat,1741-E25_UM,04-systems,7252.0
+L21-integration,EE44 seat,1742-E25_back_B,04-systems,9175.507093
+L21-integration,EE44 seat,2012-C30_post_L0,01-frame,30121.385289
+L21-integration,EE44 seat,2014-C30_post_R0,01-frame,4032.567012
+L21-integration,EE44 withdrawal,985-T8_L1_front_L,08-shell,1720.44
+L21-integration,EE44 withdrawal,988-T8_L1_rear_L,08-shell,21312.20068
+L21-integration,EE44 withdrawal,989-T8_L1_rear_R,08-shell,8435.127801
+L21-integration,EE44 withdrawal,990-T8_U0_front_L,08-shell,8602.2
+L21-integration,EE44 withdrawal,991-T8_U0_rear_L,08-shell,107098.568307
+L21-integration,EE44 withdrawal,1044-T9_U0_rear_L_0_M3,08-shell,71.953825
+L21-integration,EE44 withdrawal,1045-T9_U0_rear_L_0_clip,08-shell,8.047536
+L21-integration,EE44 withdrawal,1046-T9_U0_rear_L_0_tab,08-shell,6403.318595
+L21-integration,EE44 withdrawal,1142-beam-R1,01-frame,910.968426
+L21-integration,EE44 withdrawal,1143-beam-L1,01-frame,12910.762563
+L21-integration,EE44 withdrawal,1144-rib-10,01-frame,39072.044598
+L21-integration,EE44 withdrawal,1202-rib-10_R_gusset,01-frame,1647.337662
+L21-integration,EE44 withdrawal,1203-rib-10_R_rail_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1204-rib-10_R_rail_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1205-rib-10_R_wall_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1206-rib-10_R_wall_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1207-rib-10_R_receiver,01-frame,9468.822111
+L21-integration,EE44 withdrawal,1208-rib-10_R_bridge_M5_0,01-frame,342.43971
+L21-integration,EE44 withdrawal,1210-rib-10_R_bridge_M5_1,01-frame,342.43971
+L21-integration,EE44 withdrawal,1212-beam-L1_0_gusset,01-frame,1647.337662
+L21-integration,EE44 withdrawal,1213-beam-L1_0_rail_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1214-beam-L1_0_rail_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1215-beam-L1_0_wall_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1216-beam-L1_0_wall_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1217-rib-10_L_gusset,01-frame,1647.337662
+L21-integration,EE44 withdrawal,1218-rib-10_L_rail_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1219-rib-10_L_rail_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1220-rib-10_L_wall_M5,01-frame,283.534848
+L21-integration,EE44 withdrawal,1221-rib-10_L_wall_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1349-U24_LA_M5x8_395,01-frame,326.385408
+L21-integration,EE44 withdrawal,1350-U24_LA_14122_395,01-frame,184.095138
+L21-integration,EE44 withdrawal,1351-U24_LA_M5x8_465,01-frame,326.385408
+L21-integration,EE44 withdrawal,1352-U24_LA_14122_465,01-frame,184.095138
+L21-integration,EE44 withdrawal,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.28643
+L21-integration,EE44 withdrawal,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.49446
+L21-integration,EE44 withdrawal,1409-U24_web_L,01-frame,30732.508655
+L21-integration,EE44 withdrawal,1499-C24F_ear_R546,04-systems,1745.649556
+L21-integration,EE44 withdrawal,1508-C24F_ear_L546,04-systems,1776.499112
+L21-integration,EE44 withdrawal,1546-C24_tray,04-systems,1131.633671
+L21-integration,EE44 withdrawal,1612-T9_rear_R,01-frame,2392.086316
+L21-integration,EE44 withdrawal,1619-T9_rear_R1_bolt,01-frame,388.118149
+L21-integration,EE44 withdrawal,1620-J24_rearR1,01-frame,5094.469035
+L21-integration,EE44 withdrawal,1639-T9_rear_L,01-frame,2392.086316
+L21-integration,EE44 withdrawal,1644-J24_rearL1_M5x10,01-frame,365.655316
+L21-integration,EE44 withdrawal,1645-J24_rearL1_nut,01-frame,184.095138
+L21-integration,EE44 withdrawal,1646-T9_rear_L1_bolt,01-frame,388.118149
+L21-integration,EE44 withdrawal,1647-J24_rearL1,01-frame,6572.457983
+L21-integration,EE44 withdrawal,1683-T8_U0_rear_R,08-shell,42170.686279
+L21-integration,EE44 withdrawal,1736-E25_UA,04-systems,472787.468
+L21-integration,EE44 withdrawal,1737-E25_UB,04-systems,41514.0
+L21-integration,EE44 withdrawal,1738-E25_UL,04-systems,41514.0
+L21-integration,EE44 withdrawal,1739-E25_back_A,04-systems,9153.735856
+L21-integration,EE44 withdrawal,1740-E25_US,04-systems,5610.0
+L21-integration,EE44 withdrawal,1741-E25_UM,04-systems,7252.0
+L21-integration,EE44 withdrawal,1742-E25_back_B,04-systems,9175.507093
+L21-integration,EE44 withdrawal,2012-C30_post_L0,01-frame,30121.385289
+L21-integration,EE44 withdrawal,2014-C30_post_R0,01-frame,4032.567012
+joint,EE44 seat,985-T8_L1_front_L,08-shell,1720.44
+joint,EE44 seat,988-T8_L1_rear_L,08-shell,21312.20068
+joint,EE44 seat,989-T8_L1_rear_R,08-shell,8435.127801
+joint,EE44 seat,990-T8_U0_front_L,08-shell,8602.2
+joint,EE44 seat,991-T8_U0_rear_L,08-shell,107098.568307
+joint,EE44 seat,1044-T9_U0_rear_L_0_M3,08-shell,71.953825
+joint,EE44 seat,1045-T9_U0_rear_L_0_clip,08-shell,8.047536
+joint,EE44 seat,1046-T9_U0_rear_L_0_tab,08-shell,6403.318595
+joint,EE44 seat,1142-beam-R1,01-frame,910.968426
+joint,EE44 seat,1143-beam-L1,01-frame,12910.762563
+joint,EE44 seat,1144-rib-10,01-frame,39072.044598
+joint,EE44 seat,1202-rib-10_R_gusset,01-frame,1647.337662
+joint,EE44 seat,1203-rib-10_R_rail_M5,01-frame,283.534848
+joint,EE44 seat,1204-rib-10_R_rail_nut,01-frame,184.095138
+joint,EE44 seat,1205-rib-10_R_wall_M5,01-frame,283.534848
+joint,EE44 seat,1206-rib-10_R_wall_nut,01-frame,184.095138
+joint,EE44 seat,1207-rib-10_R_receiver,01-frame,9468.822111
+joint,EE44 seat,1208-rib-10_R_bridge_M5_0,01-frame,342.43971
+joint,EE44 seat,1210-rib-10_R_bridge_M5_1,01-frame,342.43971
+joint,EE44 seat,1212-beam-L1_0_gusset,01-frame,1647.337662
+joint,EE44 seat,1213-beam-L1_0_rail_M5,01-frame,283.534848
+joint,EE44 seat,1214-beam-L1_0_rail_nut,01-frame,184.095138
+joint,EE44 seat,1215-beam-L1_0_wall_M5,01-frame,283.534848
+joint,EE44 seat,1216-beam-L1_0_wall_nut,01-frame,184.095138
+joint,EE44 seat,1217-rib-10_L_gusset,01-frame,1647.337662
+joint,EE44 seat,1218-rib-10_L_rail_M5,01-frame,283.534848
+joint,EE44 seat,1219-rib-10_L_rail_nut,01-frame,184.095138
+joint,EE44 seat,1220-rib-10_L_wall_M5,01-frame,283.534848
+joint,EE44 seat,1221-rib-10_L_wall_nut,01-frame,184.095138
+joint,EE44 seat,1349-U24_LA_M5x8_395,01-frame,326.385408
+joint,EE44 seat,1350-U24_LA_14122_395,01-frame,184.095138
+joint,EE44 seat,1351-U24_LA_M5x8_465,01-frame,326.385408
+joint,EE44 seat,1352-U24_LA_14122_465,01-frame,184.095138
+joint,EE44 seat,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.28643
+joint,EE44 seat,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.49446
+joint,EE44 seat,1409-U24_web_L,01-frame,30732.508655
+joint,EE44 seat,1499-C24F_ear_R546,04-systems,1745.649556
+joint,EE44 seat,1508-C24F_ear_L546,04-systems,1776.499112
+joint,EE44 seat,1546-C24_tray,04-systems,1131.633671
+joint,EE44 seat,1612-T9_rear_R,01-frame,2392.086316
+joint,EE44 seat,1619-T9_rear_R1_bolt,01-frame,388.118149
+joint,EE44 seat,1620-J24_rearR1,01-frame,5094.469035
+joint,EE44 seat,1639-T9_rear_L,01-frame,2392.086316
+joint,EE44 seat,1644-J24_rearL1_M5x10,01-frame,365.655316
+joint,EE44 seat,1645-J24_rearL1_nut,01-frame,184.095138
+joint,EE44 seat,1646-T9_rear_L1_bolt,01-frame,388.118149
+joint,EE44 seat,1647-J24_rearL1,01-frame,6572.457983
+joint,EE44 seat,1683-T8_U0_rear_R,08-shell,42170.686279
+joint,EE44 seat,1736-E25_UA,04-systems,472787.468
+joint,EE44 seat,1737-E25_UB,04-systems,41514.0
+joint,EE44 seat,1738-E25_UL,04-systems,41514.0
+joint,EE44 seat,1739-E25_back_A,04-systems,9153.735856
+joint,EE44 seat,1740-E25_US,04-systems,5610.0
+joint,EE44 seat,1741-E25_UM,04-systems,7252.0
+joint,EE44 seat,1742-E25_back_B,04-systems,9175.507093
+joint,EE44 seat,2012-C30_post_L0,01-frame,30121.385289
+joint,EE44 seat,2014-C30_post_R0,01-frame,4032.567012
+joint,EE44 withdrawal,985-T8_L1_front_L,08-shell,1720.44
+joint,EE44 withdrawal,988-T8_L1_rear_L,08-shell,21312.20068
+joint,EE44 withdrawal,989-T8_L1_rear_R,08-shell,8435.127801
+joint,EE44 withdrawal,990-T8_U0_front_L,08-shell,8602.2
+joint,EE44 withdrawal,991-T8_U0_rear_L,08-shell,107098.568307
+joint,EE44 withdrawal,1044-T9_U0_rear_L_0_M3,08-shell,71.953825
+joint,EE44 withdrawal,1045-T9_U0_rear_L_0_clip,08-shell,8.047536
+joint,EE44 withdrawal,1046-T9_U0_rear_L_0_tab,08-shell,6403.318595
+joint,EE44 withdrawal,1142-beam-R1,01-frame,910.968426
+joint,EE44 withdrawal,1143-beam-L1,01-frame,12910.762563
+joint,EE44 withdrawal,1144-rib-10,01-frame,39072.044598
+joint,EE44 withdrawal,1202-rib-10_R_gusset,01-frame,1647.337662
+joint,EE44 withdrawal,1203-rib-10_R_rail_M5,01-frame,283.534848
+joint,EE44 withdrawal,1204-rib-10_R_rail_nut,01-frame,184.095138
+joint,EE44 withdrawal,1205-rib-10_R_wall_M5,01-frame,283.534848
+joint,EE44 withdrawal,1206-rib-10_R_wall_nut,01-frame,184.095138
+joint,EE44 withdrawal,1207-rib-10_R_receiver,01-frame,9468.822111
+joint,EE44 withdrawal,1208-rib-10_R_bridge_M5_0,01-frame,342.43971
+joint,EE44 withdrawal,1210-rib-10_R_bridge_M5_1,01-frame,342.43971
+joint,EE44 withdrawal,1212-beam-L1_0_gusset,01-frame,1647.337662
+joint,EE44 withdrawal,1213-beam-L1_0_rail_M5,01-frame,283.534848
+joint,EE44 withdrawal,1214-beam-L1_0_rail_nut,01-frame,184.095138
+joint,EE44 withdrawal,1215-beam-L1_0_wall_M5,01-frame,283.534848
+joint,EE44 withdrawal,1216-beam-L1_0_wall_nut,01-frame,184.095138
+joint,EE44 withdrawal,1217-rib-10_L_gusset,01-frame,1647.337662
+joint,EE44 withdrawal,1218-rib-10_L_rail_M5,01-frame,283.534848
+joint,EE44 withdrawal,1219-rib-10_L_rail_nut,01-frame,184.095138
+joint,EE44 withdrawal,1220-rib-10_L_wall_M5,01-frame,283.534848
+joint,EE44 withdrawal,1221-rib-10_L_wall_nut,01-frame,184.095138
+joint,EE44 withdrawal,1349-U24_LA_M5x8_395,01-frame,326.385408
+joint,EE44 withdrawal,1350-U24_LA_14122_395,01-frame,184.095138
+joint,EE44 withdrawal,1351-U24_LA_M5x8_465,01-frame,326.385408
+joint,EE44 withdrawal,1352-U24_LA_14122_465,01-frame,184.095138
+joint,EE44 withdrawal,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.28643
+joint,EE44 withdrawal,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.49446
+joint,EE44 withdrawal,1409-U24_web_L,01-frame,30732.508655
+joint,EE44 withdrawal,1499-C24F_ear_R546,04-systems,1745.649556
+joint,EE44 withdrawal,1508-C24F_ear_L546,04-systems,1776.499112
+joint,EE44 withdrawal,1546-C24_tray,04-systems,1131.633671
+joint,EE44 withdrawal,1612-T9_rear_R,01-frame,2392.086316
+joint,EE44 withdrawal,1619-T9_rear_R1_bolt,01-frame,388.118149
+joint,EE44 withdrawal,1620-J24_rearR1,01-frame,5094.469035
+joint,EE44 withdrawal,1639-T9_rear_L,01-frame,2392.086316
+joint,EE44 withdrawal,1644-J24_rearL1_M5x10,01-frame,365.655316
+joint,EE44 withdrawal,1645-J24_rearL1_nut,01-frame,184.095138
+joint,EE44 withdrawal,1646-T9_rear_L1_bolt,01-frame,388.118149
+joint,EE44 withdrawal,1647-J24_rearL1,01-frame,6572.457983
+joint,EE44 withdrawal,1683-T8_U0_rear_R,08-shell,42170.686279
+joint,EE44 withdrawal,1736-E25_UA,04-systems,472787.468
+joint,EE44 withdrawal,1737-E25_UB,04-systems,41514.0
+joint,EE44 withdrawal,1738-E25_UL,04-systems,41514.0
+joint,EE44 withdrawal,1739-E25_back_A,04-systems,9153.735856
+joint,EE44 withdrawal,1740-E25_US,04-systems,5610.0
+joint,EE44 withdrawal,1741-E25_UM,04-systems,7252.0
+joint,EE44 withdrawal,1742-E25_back_B,04-systems,9175.507093
+joint,EE44 withdrawal,2012-C30_post_L0,01-frame,30121.385289
+joint,EE44 withdrawal,2014-C30_post_R0,01-frame,4032.567012
+joint,raised N40 bare,1100-TR_hatch,08-shell,49386.945143
+joint,raised N40 bare,1144-rib-10,01-frame,29049.215766
+joint,raised N40 bare,1576-J24_deck-71_M5x10,05-tray,365.655316
+joint,raised N40 bare,1577-J24_deck-71_nut,05-tray,184.095138
+joint,raised N40 bare,1578-J24_deck-37_M5x10,05-tray,365.655316
+joint,raised N40 bare,1579-J24_deck-37_nut,05-tray,184.095138
+joint,raised N40 bare,1580-J24_deck37_M5x10,05-tray,365.655316
+joint,raised N40 bare,1581-J24_deck37_nut,05-tray,184.095138
+joint,raised N40 bare,1582-J24_deck71_M5x10,05-tray,365.655316
+joint,raised N40 bare,1583-J24_deck71_nut,05-tray,184.095138
+joint,raised N40 bare,1584-J24_stop-54_M5x10,05-tray,365.655316
+joint,raised N40 bare,1585-J24_stop-54_nut,05-tray,184.095138
+joint,raised N40 bare,1586-J24_stop54_M5x10,05-tray,365.655316
+joint,raised N40 bare,1587-J24_stop54_nut,05-tray,184.095138
+joint,raised N40 bare,1588-H8_R0_back_M4,05-tray,329.867229
+joint,raised N40 bare,1589-H8_R0_hand_M4,05-tray,2695.486497
+joint,raised N40 bare,1590-H8_R0_sleeve,05-tray,48.094014
+joint,raised N40 bare,1591-H8_R0_washer,05-tray,138.732732
+joint,raised N40 bare,1592-H8_R0_standoff,05-tray,7155.912551
+joint,raised N40 bare,1593-H8_R0_pad,05-tray,117.331574
+joint,raised N40 bare,1600-H8_L0_back_M4,05-tray,329.867229
+joint,raised N40 bare,1601-H8_L0_hand_M4,05-tray,2695.486497
+joint,raised N40 bare,1602-H8_L0_sleeve,05-tray,48.094014
+joint,raised N40 bare,1603-H8_L0_washer,05-tray,138.732732
+joint,raised N40 bare,1604-H8_L0_standoff,05-tray,7155.912551
+joint,raised N40 bare,1605-H8_L0_pad,05-tray,117.331574
+joint,raised N40 bare,1736-E25_UA,04-systems,599441.016
+joint,raised N40 bare,1739-E25_back_A,04-systems,342.0
+joint,raised N40 bare,1742-E25_back_B,04-systems,342.0
+joint,raised N40 bare,1860-T28_beam0,05-tray,11736.738826
+joint,raised N40 bare,1861-T28_M6x100_0,05-tray,3233.720381
+joint,raised N40 bare,1862-T28_beam1,05-tray,11736.738826
+joint,raised N40 bare,1863-T28_M6x100_1,05-tray,3233.720381
+joint,raised N40 bare,1864-T28_beam2,05-tray,11736.738826
+joint,raised N40 bare,1865-T28_M6x100_2,05-tray,3233.720381
+joint,raised N40 bare,1866-T28_beam3,05-tray,11736.738826
+joint,raised N40 bare,1867-T28_M6x100_3,05-tray,3233.720381
+joint,raised N40 bare,1868-T28_M4x16_R448,05-tray,339.411513
+joint,raised N40 bare,1869-T28_M4x16_R458,05-tray,339.411513
+joint,raised N40 bare,1870-T28_keeper_R,05-tray,5675.03951
+joint,raised N40 bare,1871-T28_M4x16_L448,05-tray,339.411513
+joint,raised N40 bare,1872-T28_M4x16_L458,05-tray,339.411513
+joint,raised N40 bare,1873-T28_keeper_L,05-tray,5675.03951
+joint,raised N40 bare,1962-R28_rib,01-frame,29049.215766
+joint,raised N40 bare,2007-T29_frame,05-tray,162633.869987
+joint,raised N40 bare,2008-T29_yoke,05-tray,84429.264668
+joint,raised N40 forward bare,1100-TR_hatch,08-shell,49386.945143
+joint,raised N40 forward bare,1144-rib-10,01-frame,29049.215766
+joint,raised N40 forward bare,1576-J24_deck-71_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1577-J24_deck-71_nut,05-tray,184.095138
+joint,raised N40 forward bare,1578-J24_deck-37_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1579-J24_deck-37_nut,05-tray,184.095138
+joint,raised N40 forward bare,1580-J24_deck37_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1581-J24_deck37_nut,05-tray,184.095138
+joint,raised N40 forward bare,1582-J24_deck71_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1583-J24_deck71_nut,05-tray,184.095138
+joint,raised N40 forward bare,1584-J24_stop-54_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1585-J24_stop-54_nut,05-tray,184.095138
+joint,raised N40 forward bare,1586-J24_stop54_M5x10,05-tray,365.655316
+joint,raised N40 forward bare,1587-J24_stop54_nut,05-tray,184.095138
+joint,raised N40 forward bare,1588-H8_R0_back_M4,05-tray,329.867229
+joint,raised N40 forward bare,1589-H8_R0_hand_M4,05-tray,2695.486497
+joint,raised N40 forward bare,1590-H8_R0_sleeve,05-tray,48.094014
+joint,raised N40 forward bare,1591-H8_R0_washer,05-tray,138.732732
+joint,raised N40 forward bare,1592-H8_R0_standoff,05-tray,7155.912551
+joint,raised N40 forward bare,1593-H8_R0_pad,05-tray,117.331574
+joint,raised N40 forward bare,1600-H8_L0_back_M4,05-tray,329.867229
+joint,raised N40 forward bare,1601-H8_L0_hand_M4,05-tray,2695.486497
+joint,raised N40 forward bare,1602-H8_L0_sleeve,05-tray,48.094014
+joint,raised N40 forward bare,1603-H8_L0_washer,05-tray,138.732732
+joint,raised N40 forward bare,1604-H8_L0_standoff,05-tray,7155.912551
+joint,raised N40 forward bare,1605-H8_L0_pad,05-tray,117.331574
+joint,raised N40 forward bare,1736-E25_UA,04-systems,599441.016
+joint,raised N40 forward bare,1739-E25_back_A,04-systems,342.0
+joint,raised N40 forward bare,1742-E25_back_B,04-systems,342.0
+joint,raised N40 forward bare,1860-T28_beam0,05-tray,11736.738826
+joint,raised N40 forward bare,1861-T28_M6x100_0,05-tray,3233.720381
+joint,raised N40 forward bare,1862-T28_beam1,05-tray,11736.738826
+joint,raised N40 forward bare,1863-T28_M6x100_1,05-tray,3233.720381
+joint,raised N40 forward bare,1864-T28_beam2,05-tray,11736.738826
+joint,raised N40 forward bare,1865-T28_M6x100_2,05-tray,3233.720381
+joint,raised N40 forward bare,1866-T28_beam3,05-tray,11736.738826
+joint,raised N40 forward bare,1867-T28_M6x100_3,05-tray,3233.720381
+joint,raised N40 forward bare,1868-T28_M4x16_R448,05-tray,339.411513
+joint,raised N40 forward bare,1869-T28_M4x16_R458,05-tray,339.411513
+joint,raised N40 forward bare,1870-T28_keeper_R,05-tray,5675.03951
+joint,raised N40 forward bare,1871-T28_M4x16_L448,05-tray,339.411513
+joint,raised N40 forward bare,1872-T28_M4x16_L458,05-tray,339.411513
+joint,raised N40 forward bare,1873-T28_keeper_L,05-tray,5675.03951
+joint,raised N40 forward bare,1962-R28_rib,01-frame,29049.215766
+joint,raised N40 forward bare,2007-T29_frame,05-tray,162633.869987
+joint,raised N40 forward bare,2008-T29_yoke,05-tray,84429.264668
+joint,raised B60 bare,1100-TR_hatch,08-shell,53453.145143
+joint,raised B60 bare,1144-rib-10,01-frame,29728.729585
+joint,raised B60 bare,1202-rib-10_R_gusset,01-frame,21.46875
+joint,raised B60 bare,1227-rib-11_R_gusset,01-frame,21.46875
+joint,raised B60 bare,1576-J24_deck-71_M5x10,05-tray,365.655316
+joint,raised B60 bare,1577-J24_deck-71_nut,05-tray,184.095138
+joint,raised B60 bare,1578-J24_deck-37_M5x10,05-tray,365.655316
+joint,raised B60 bare,1579-J24_deck-37_nut,05-tray,184.095138
+joint,raised B60 bare,1580-J24_deck37_M5x10,05-tray,365.655316
+joint,raised B60 bare,1581-J24_deck37_nut,05-tray,184.095138
+joint,raised B60 bare,1582-J24_deck71_M5x10,05-tray,365.655316
+joint,raised B60 bare,1583-J24_deck71_nut,05-tray,184.095138
+joint,raised B60 bare,1584-J24_stop-54_M5x10,05-tray,365.655316
+joint,raised B60 bare,1585-J24_stop-54_nut,05-tray,184.095138
+joint,raised B60 bare,1586-J24_stop54_M5x10,05-tray,365.655316
+joint,raised B60 bare,1587-J24_stop54_nut,05-tray,184.095138
+joint,raised B60 bare,1588-H8_R0_back_M4,05-tray,329.867229
+joint,raised B60 bare,1589-H8_R0_hand_M4,05-tray,2695.486497
+joint,raised B60 bare,1590-H8_R0_sleeve,05-tray,48.094014
+joint,raised B60 bare,1591-H8_R0_washer,05-tray,138.732732
+joint,raised B60 bare,1592-H8_R0_standoff,05-tray,7155.912551
+joint,raised B60 bare,1593-H8_R0_pad,05-tray,117.331574
+joint,raised B60 bare,1600-H8_L0_back_M4,05-tray,329.867229
+joint,raised B60 bare,1601-H8_L0_hand_M4,05-tray,2695.486497
+joint,raised B60 bare,1602-H8_L0_sleeve,05-tray,48.094014
+joint,raised B60 bare,1603-H8_L0_washer,05-tray,138.732732
+joint,raised B60 bare,1604-H8_L0_standoff,05-tray,7155.912551
+joint,raised B60 bare,1605-H8_L0_pad,05-tray,117.331574
+joint,raised B60 bare,1736-E25_UA,04-systems,599441.016
+joint,raised B60 bare,1737-E25_UB,04-systems,3307.8
+joint,raised B60 bare,1738-E25_UL,04-systems,3307.8
+joint,raised B60 bare,1739-E25_back_A,04-systems,2449.364271
+joint,raised B60 bare,1740-E25_US,04-systems,3307.8
+joint,raised B60 bare,1741-E25_UM,04-systems,10183.425
+joint,raised B60 bare,1742-E25_back_B,04-systems,2424.505218
+joint,raised B60 bare,1860-T28_beam0,05-tray,11736.738826
+joint,raised B60 bare,1861-T28_M6x100_0,05-tray,3233.720381
+joint,raised B60 bare,1862-T28_beam1,05-tray,11736.738826
+joint,raised B60 bare,1863-T28_M6x100_1,05-tray,3233.720381
+joint,raised B60 bare,1864-T28_beam2,05-tray,11736.738826
+joint,raised B60 bare,1865-T28_M6x100_2,05-tray,3233.720381
+joint,raised B60 bare,1866-T28_beam3,05-tray,11736.738826
+joint,raised B60 bare,1867-T28_M6x100_3,05-tray,3233.720381
+joint,raised B60 bare,1868-T28_M4x16_R448,05-tray,339.411513
+joint,raised B60 bare,1869-T28_M4x16_R458,05-tray,339.411513
+joint,raised B60 bare,1870-T28_keeper_R,05-tray,5675.03951
+joint,raised B60 bare,1871-T28_M4x16_L448,05-tray,339.411513
+joint,raised B60 bare,1872-T28_M4x16_L458,05-tray,339.411513
+joint,raised B60 bare,1873-T28_keeper_L,05-tray,5675.03951
+joint,raised B60 bare,1962-R28_rib,01-frame,29728.729585
+joint,raised B60 bare,2007-T29_frame,05-tray,163929.869987
+joint,raised B60 bare,2008-T29_yoke,05-tray,85329.264668
+joint,raised B60 forward bare,1100-TR_hatch,08-shell,53453.145143
+joint,raised B60 forward bare,1144-rib-10,01-frame,29728.729585
+joint,raised B60 forward bare,1202-rib-10_R_gusset,01-frame,21.46875
+joint,raised B60 forward bare,1227-rib-11_R_gusset,01-frame,21.46875
+joint,raised B60 forward bare,1576-J24_deck-71_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1577-J24_deck-71_nut,05-tray,184.095138
+joint,raised B60 forward bare,1578-J24_deck-37_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1579-J24_deck-37_nut,05-tray,184.095138
+joint,raised B60 forward bare,1580-J24_deck37_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1581-J24_deck37_nut,05-tray,184.095138
+joint,raised B60 forward bare,1582-J24_deck71_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1583-J24_deck71_nut,05-tray,184.095138
+joint,raised B60 forward bare,1584-J24_stop-54_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1585-J24_stop-54_nut,05-tray,184.095138
+joint,raised B60 forward bare,1586-J24_stop54_M5x10,05-tray,365.655316
+joint,raised B60 forward bare,1587-J24_stop54_nut,05-tray,184.095138
+joint,raised B60 forward bare,1588-H8_R0_back_M4,05-tray,329.867229
+joint,raised B60 forward bare,1589-H8_R0_hand_M4,05-tray,2695.486497
+joint,raised B60 forward bare,1590-H8_R0_sleeve,05-tray,48.094014
+joint,raised B60 forward bare,1591-H8_R0_washer,05-tray,138.732732
+joint,raised B60 forward bare,1592-H8_R0_standoff,05-tray,7155.912551
+joint,raised B60 forward bare,1593-H8_R0_pad,05-tray,117.331574
+joint,raised B60 forward bare,1600-H8_L0_back_M4,05-tray,329.867229
+joint,raised B60 forward bare,1601-H8_L0_hand_M4,05-tray,2695.486497
+joint,raised B60 forward bare,1602-H8_L0_sleeve,05-tray,48.094014
+joint,raised B60 forward bare,1603-H8_L0_washer,05-tray,138.732732
+joint,raised B60 forward bare,1604-H8_L0_standoff,05-tray,7155.912551
+joint,raised B60 forward bare,1605-H8_L0_pad,05-tray,117.331574
+joint,raised B60 forward bare,1736-E25_UA,04-systems,599441.016
+joint,raised B60 forward bare,1737-E25_UB,04-systems,3307.8
+joint,raised B60 forward bare,1738-E25_UL,04-systems,3307.8
+joint,raised B60 forward bare,1739-E25_back_A,04-systems,2449.364271
+joint,raised B60 forward bare,1740-E25_US,04-systems,3307.8
+joint,raised B60 forward bare,1741-E25_UM,04-systems,10183.425
+joint,raised B60 forward bare,1742-E25_back_B,04-systems,2424.505218
+joint,raised B60 forward bare,1860-T28_beam0,05-tray,11736.738826
+joint,raised B60 forward bare,1861-T28_M6x100_0,05-tray,3233.720381
+joint,raised B60 forward bare,1862-T28_beam1,05-tray,11736.738826
+joint,raised B60 forward bare,1863-T28_M6x100_1,05-tray,3233.720381
+joint,raised B60 forward bare,1864-T28_beam2,05-tray,11736.738826
+joint,raised B60 forward bare,1865-T28_M6x100_2,05-tray,3233.720381
+joint,raised B60 forward bare,1866-T28_beam3,05-tray,11736.738826
+joint,raised B60 forward bare,1867-T28_M6x100_3,05-tray,3233.720381
+joint,raised B60 forward bare,1868-T28_M4x16_R448,05-tray,339.411513
+joint,raised B60 forward bare,1869-T28_M4x16_R458,05-tray,339.411513
+joint,raised B60 forward bare,1870-T28_keeper_R,05-tray,5675.03951
+joint,raised B60 forward bare,1871-T28_M4x16_L448,05-tray,339.411513
+joint,raised B60 forward bare,1872-T28_M4x16_L458,05-tray,339.411513
+joint,raised B60 forward bare,1873-T28_keeper_L,05-tray,5675.03951
+joint,raised B60 forward bare,1962-R28_rib,01-frame,29728.729585
+joint,raised B60 forward bare,2007-T29_frame,05-tray,163929.869987
+joint,raised B60 forward bare,2008-T29_yoke,05-tray,85329.264668
+joint,OEM envelope only,844-G9_L_cap0,08-shell,9.817477
+joint,OEM envelope only,845-G9_L_cap1,08-shell,9.817477
+joint,OEM envelope only,848-G9_R_cap0,08-shell,9.817477
+joint,OEM envelope only,849-G9_R_cap1,08-shell,9.817477
+joint,OEM envelope only,877-P9_L_back1,08-shell,31.911678
+joint,OEM envelope only,878-P9_L_back2,08-shell,31.911678
+joint,OEM envelope only,879-P9_L_back3,08-shell,31.911678
+joint,OEM envelope only,880-P9_L_hex0,08-shell,12574.383287
+joint,OEM envelope only,881-P9_L_hex1,08-shell,12574.383287
+joint,OEM envelope only,882-P9_L_hex2,08-shell,12574.383287
+joint,OEM envelope only,883-P9_L_inner0,08-shell,324.453835
+joint,OEM envelope only,884-P9_L_inner1,08-shell,324.453835
+joint,OEM envelope only,885-P9_L_inner2,08-shell,324.453835
+joint,OEM envelope only,886-P9_L_lid0,08-shell,30.71953
+joint,OEM envelope only,887-P9_L_lid1,08-shell,30.71953
+joint,OEM envelope only,888-P9_L_lid2,08-shell,30.71953
+joint,OEM envelope only,889-P9_L_lid3,08-shell,30.71953
+joint,OEM envelope only,890-P9_L_mid00_captive,08-shell,88.527604
+joint,OEM envelope only,891-P9_L_mid00_keeper,08-shell,6.274342
+joint,OEM envelope only,892-P9_L_mid01_captive,08-shell,88.527604
+joint,OEM envelope only,893-P9_L_mid01_keeper,08-shell,6.274342
+joint,OEM envelope only,894-P9_L_mid10_captive,08-shell,88.527604
+joint,OEM envelope only,895-P9_L_mid10_keeper,08-shell,6.274342
+joint,OEM envelope only,896-P9_L_mid11_captive,08-shell,88.527604
+joint,OEM envelope only,897-P9_L_mid11_keeper,08-shell,6.274342
+joint,OEM envelope only,898-P9_L_nose00_captive,08-shell,88.527604
+joint,OEM envelope only,899-P9_L_nose00_keeper,08-shell,6.274342
+joint,OEM envelope only,902-P9_L_nose10_captive,08-shell,88.527604
+joint,OEM envelope only,903-P9_L_nose10_keeper,08-shell,6.274342
+joint,OEM envelope only,906-P9_L_outer0,08-shell,324.453835
+joint,OEM envelope only,907-P9_L_outer1,08-shell,324.453835
+joint,OEM envelope only,908-P9_L_outer2,08-shell,324.453835
+joint,OEM envelope only,909-P9_L_rail,08-shell,118466.161297
+joint,OEM envelope only,914-P9_L_tail00_captive,08-shell,88.527604
+joint,OEM envelope only,915-P9_L_tail00_keeper,08-shell,6.274342
+joint,OEM envelope only,916-P9_L_tail01_captive,08-shell,88.527604
+joint,OEM envelope only,917-P9_L_tail01_keeper,08-shell,6.274342
+joint,OEM envelope only,918-P9_L_tail10_captive,08-shell,88.527604
+joint,OEM envelope only,919-P9_L_tail10_keeper,08-shell,6.274342
+joint,OEM envelope only,920-P9_L_tail11_captive,08-shell,88.527604
+joint,OEM envelope only,921-P9_L_tail11_keeper,08-shell,6.274342
+joint,OEM envelope only,923-P9_R_back1,08-shell,31.911678
+joint,OEM envelope only,924-P9_R_back2,08-shell,31.911678
+joint,OEM envelope only,925-P9_R_back3,08-shell,31.911678
+joint,OEM envelope only,926-P9_R_hex0,08-shell,12574.383287
+joint,OEM envelope only,927-P9_R_hex1,08-shell,12574.383287
+joint,OEM envelope only,928-P9_R_hex2,08-shell,12574.383287
+joint,OEM envelope only,929-P9_R_inner0,08-shell,324.453835
+joint,OEM envelope only,930-P9_R_inner1,08-shell,324.453835
+joint,OEM envelope only,931-P9_R_inner2,08-shell,324.453835
+joint,OEM envelope only,932-P9_R_lid0,08-shell,30.71953
+joint,OEM envelope only,933-P9_R_lid1,08-shell,30.71953
+joint,OEM envelope only,934-P9_R_lid2,08-shell,30.71953
+joint,OEM envelope only,935-P9_R_lid3,08-shell,30.71953
+joint,OEM envelope only,936-P9_R_mid00_captive,08-shell,88.527604
+joint,OEM envelope only,937-P9_R_mid00_keeper,08-shell,6.274342
+joint,OEM envelope only,938-P9_R_mid01_captive,08-shell,88.527604
+joint,OEM envelope only,939-P9_R_mid01_keeper,08-shell,6.274342
+joint,OEM envelope only,940-P9_R_mid10_captive,08-shell,88.527604
+joint,OEM envelope only,941-P9_R_mid10_keeper,08-shell,6.274342
+joint,OEM envelope only,942-P9_R_mid11_captive,08-shell,88.527604
+joint,OEM envelope only,943-P9_R_mid11_keeper,08-shell,6.274342
+joint,OEM envelope only,944-P9_R_nose00_captive,08-shell,88.527604
+joint,OEM envelope only,945-P9_R_nose00_keeper,08-shell,6.274342
+joint,OEM envelope only,948-P9_R_nose10_captive,08-shell,88.527604
+joint,OEM envelope only,949-P9_R_nose10_keeper,08-shell,6.274342
+joint,OEM envelope only,952-P9_R_outer0,08-shell,324.453835
+joint,OEM envelope only,953-P9_R_outer1,08-shell,324.453835
+joint,OEM envelope only,954-P9_R_outer2,08-shell,324.453835
+joint,OEM envelope only,955-P9_R_rail,08-shell,118466.161297
+joint,OEM envelope only,960-P9_R_tail00_captive,08-shell,88.527604
+joint,OEM envelope only,961-P9_R_tail00_keeper,08-shell,6.274342
+joint,OEM envelope only,962-P9_R_tail01_captive,08-shell,88.527604
+joint,OEM envelope only,963-P9_R_tail01_keeper,08-shell,6.274342
+joint,OEM envelope only,964-P9_R_tail10_captive,08-shell,88.527604
+joint,OEM envelope only,965-P9_R_tail10_keeper,08-shell,6.274342
+joint,OEM envelope only,966-P9_R_tail11_captive,08-shell,88.527604
+joint,OEM envelope only,967-P9_R_tail11_keeper,08-shell,6.274342
+joint,OEM envelope only,981-S9_cap0,08-shell,51662.4
+joint,OEM envelope only,982-S9_cap1,08-shell,51662.4
+joint,OEM envelope only,985-T8_L1_front_L,08-shell,56998.594969
+joint,OEM envelope only,986-T8_L1_front_R,08-shell,56998.588811
+joint,OEM envelope only,988-T8_L1_rear_L,08-shell,107602.219815
+joint,OEM envelope only,989-T8_L1_rear_R,08-shell,107602.347438
+joint,OEM envelope only,996-T9_L0_rear_L_0_M3,08-shell,71.953825
+joint,OEM envelope only,997-T9_L0_rear_L_0_clip,08-shell,8.047536
+joint,OEM envelope only,998-T9_L0_rear_L_1_M3,08-shell,71.953825
+joint,OEM envelope only,999-T9_L0_rear_L_1_clip,08-shell,8.047536
+joint,OEM envelope only,1000-T9_L0_rear_R_0_M3,08-shell,71.953825
+joint,OEM envelope only,1001-T9_L0_rear_R_0_clip,08-shell,8.047536
+joint,OEM envelope only,1002-T9_L0_rear_R_1_M3,08-shell,71.953825
+joint,OEM envelope only,1003-T9_L0_rear_R_1_clip,08-shell,8.047536
+joint,OEM envelope only,1004-T9_L1_front_L_0_M3,08-shell,71.953825
+joint,OEM envelope only,1005-T9_L1_front_L_0_clip,08-shell,8.047536
+joint,OEM envelope only,1006-T9_L1_front_L_0_tab,08-shell,2460.744085
+joint,OEM envelope only,1010-T9_L1_front_R_0_M3,08-shell,71.953825
+joint,OEM envelope only,1011-T9_L1_front_R_0_clip,08-shell,8.047536
+joint,OEM envelope only,1012-T9_L1_front_R_0_tab,08-shell,2460.744085
+joint,OEM envelope only,1024-T9_L1_rear_L_0_M3,08-shell,71.953825
+joint,OEM envelope only,1025-T9_L1_rear_L_0_clip,08-shell,8.047536
+joint,OEM envelope only,1026-T9_L1_rear_L_1_M3,08-shell,71.953825
+joint,OEM envelope only,1027-T9_L1_rear_L_1_clip,08-shell,8.047536
+joint,OEM envelope only,1028-T9_L1_rear_R_0_M3,08-shell,71.953825
+joint,OEM envelope only,1029-T9_L1_rear_R_0_clip,08-shell,8.047536
+joint,OEM envelope only,1030-T9_L1_rear_R_1_M3,08-shell,71.953825
+joint,OEM envelope only,1031-T9_L1_rear_R_1_clip,08-shell,8.047536
+joint,OEM envelope only,1108-W9_L_mid_crown,08-shell,152949.777906
+joint,OEM envelope only,1109-W9_L_mid_door,08-shell,56525.186309
+joint,OEM envelope only,1111-W9_L_nose_crown,08-shell,102482.957461
+joint,OEM envelope only,1112-W9_L_nose_door,08-shell,29268.259634
+joint,OEM envelope only,1115-W9_L_socket,08-shell,496.559883
+joint,OEM envelope only,1116-W9_L_tail_crown,08-shell,103226.693695
+joint,OEM envelope only,1117-W9_L_tail_door,08-shell,41637.573454
+joint,OEM envelope only,1126-W9_R_mid_crown,08-shell,152949.777906
+joint,OEM envelope only,1127-W9_R_mid_door,08-shell,56525.186309
+joint,OEM envelope only,1129-W9_R_nose_crown,08-shell,102482.957461
+joint,OEM envelope only,1130-W9_R_nose_door,08-shell,29268.259634
+joint,OEM envelope only,1133-W9_R_socket,08-shell,496.559883
+joint,OEM envelope only,1134-W9_R_tail_crown,08-shell,103226.693695
+joint,OEM envelope only,1135-W9_R_tail_door,08-shell,41637.573454
+joint,OEM envelope only,1138-beam-R0,01-frame,14269.790201
+joint,OEM envelope only,1139-beam-L0,01-frame,17667.359297
+joint,OEM envelope only,1140-rib-00,01-frame,39072.044598
+joint,OEM envelope only,1141-rib-01,01-frame,39072.044598
+joint,OEM envelope only,1149-beam-R0_0_gusset,01-frame,1647.337662
+joint,OEM envelope only,1150-beam-R0_0_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1151-beam-R0_0_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1152-beam-R0_0_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1153-beam-R0_0_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1154-rib-00_R_gusset,01-frame,1647.337662
+joint,OEM envelope only,1155-rib-00_R_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1156-rib-00_R_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1157-rib-00_R_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1158-rib-00_R_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1159-rib-00_R_bridge_M5_0,01-frame,440.614481
+joint,OEM envelope only,1160-rib-00_R_bridge_nut_0,01-frame,184.095138
+joint,OEM envelope only,1161-rib-00_R_bridge_M5_1,01-frame,440.614481
+joint,OEM envelope only,1162-rib-00_R_bridge_nut_1,01-frame,184.095138
+joint,OEM envelope only,1163-beam-L0_0_gusset,01-frame,1647.337662
+joint,OEM envelope only,1164-beam-L0_0_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1165-beam-L0_0_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1166-beam-L0_0_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1167-beam-L0_0_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1168-rib-00_L_gusset,01-frame,1647.337662
+joint,OEM envelope only,1169-rib-00_L_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1170-rib-00_L_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1171-rib-00_L_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1172-rib-00_L_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1173-beam-R0_1_gusset,01-frame,1647.337662
+joint,OEM envelope only,1174-beam-R0_1_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1175-beam-R0_1_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1176-beam-R0_1_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1177-beam-R0_1_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1178-rib-01_R_gusset,01-frame,1647.337662
+joint,OEM envelope only,1179-rib-01_R_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1180-rib-01_R_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1181-rib-01_R_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1182-rib-01_R_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1183-rib-01_R_bridge_M5_0,01-frame,440.614481
+joint,OEM envelope only,1184-rib-01_R_bridge_nut_0,01-frame,184.095138
+joint,OEM envelope only,1185-rib-01_R_bridge_M5_1,01-frame,440.614481
+joint,OEM envelope only,1186-rib-01_R_bridge_nut_1,01-frame,184.095138
+joint,OEM envelope only,1187-beam-L0_1_gusset,01-frame,1647.337662
+joint,OEM envelope only,1188-beam-L0_1_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1189-beam-L0_1_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1190-beam-L0_1_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1191-beam-L0_1_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1192-rib-01_L_gusset,01-frame,1647.337662
+joint,OEM envelope only,1193-rib-01_L_rail_M5,01-frame,283.534848
+joint,OEM envelope only,1194-rib-01_L_rail_nut,01-frame,184.095138
+joint,OEM envelope only,1195-rib-01_L_wall_M5,01-frame,283.534848
+joint,OEM envelope only,1196-rib-01_L_wall_nut,01-frame,184.095138
+joint,OEM envelope only,1297-U24_RA_M5x8_275,01-frame,326.385408
+joint,OEM envelope only,1298-U24_RA_14122_275,01-frame,184.095138
+joint,OEM envelope only,1317-U24_RF_M5x8_275,01-frame,326.385408
+joint,OEM envelope only,1318-U24_RF_14122_275,01-frame,184.095138
+joint,OEM envelope only,1329-U24_tab_L1_front_R_0_post,01-frame,2036.250103
+joint,OEM envelope only,1330-U24_tab_L1_front_R_0_M3,01-frame,144.835275
+joint,OEM envelope only,1341-U24_LA_key315_shoulder,01-frame,1081.408229
+joint,OEM envelope only,1342-U24_LA_key315_washer,01-frame,56.477982
+joint,OEM envelope only,1343-U24_LA_key315_nut,01-frame,143.162689
+joint,OEM envelope only,1347-U24_LA_M5x8_275,01-frame,326.385408
+joint,OEM envelope only,1348-U24_LA_14122_275,01-frame,184.095138
+joint,OEM envelope only,1373-U24_LF_key315_shoulder,01-frame,1081.408229
+joint,OEM envelope only,1374-U24_LF_key315_washer,01-frame,56.477982
+joint,OEM envelope only,1375-U24_LF_key315_nut,01-frame,143.162689
+joint,OEM envelope only,1379-U24_LF_M5x8_275,01-frame,326.385408
+joint,OEM envelope only,1380-U24_LF_14122_275,01-frame,184.095138
+joint,OEM envelope only,1393-U24_tab_L1_front_L_0_post,01-frame,2036.250103
+joint,OEM envelope only,1394-U24_tab_L1_front_L_0_M3,01-frame,144.835275
+joint,OEM envelope only,1409-U24_web_L,01-frame,46873.76713
+joint,OEM envelope only,1410-J25_-1_315_shoulder,01-frame,1081.408229
+joint,OEM envelope only,1411-J25_-1_315_washer,01-frame,56.477982
+joint,OEM envelope only,1412-J25_-1_315_nut,01-frame,143.162689
+joint,OEM envelope only,1428-J25_1_315_shoulder,01-frame,1081.408229
+joint,OEM envelope only,1429-J25_1_315_washer,01-frame,56.477982
+joint,OEM envelope only,1430-J25_1_315_nut,01-frame,143.162689
+joint,OEM envelope only,1612-T9_rear_R,01-frame,28578.381398
+joint,OEM envelope only,1613-J24_rearR0_M5x10,01-frame,365.655316
+joint,OEM envelope only,1614-J24_rearR0_nut,01-frame,184.095138
+joint,OEM envelope only,1615-T9_rear_R0_bolt,01-frame,388.118149
+joint,OEM envelope only,1616-J24_rearR0,01-frame,7424.957983
+joint,OEM envelope only,1621-J24_returnR0_M5x10,01-frame,365.655316
+joint,OEM envelope only,1622-J24_returnR0_nut,01-frame,184.095138
+joint,OEM envelope only,1639-T9_rear_L,01-frame,28578.381398
+joint,OEM envelope only,1640-J24_rearL0_M5x10,01-frame,365.655316
+joint,OEM envelope only,1641-J24_rearL0_nut,01-frame,184.095138
+joint,OEM envelope only,1642-T9_rear_L0_bolt,01-frame,388.118149
+joint,OEM envelope only,1643-J24_rearL0,01-frame,8064.957983
+joint,OEM envelope only,1648-J24_returnL0_M5x10,01-frame,365.655316
+joint,OEM envelope only,1649-J24_returnL0_nut,01-frame,184.095138
+joint,OEM envelope only,1654-D24_exclusion,01-frame,5703418.140411
+joint,OEM envelope only,1691-U24_web_R,01-frame,54433.76713
+joint,OEM envelope only,1782-S25_saddle,05-tray,6489.0
+joint,OEM envelope only,1824-T8_L0_rear_L,08-shell,52219.564172
+joint,OEM envelope only,1825-T8_L0_rear_R,08-shell,52219.502817
+joint,OEM envelope only,2009-C30_crossmember,01-frame,495253.346042
+joint,OEM envelope only,2010-C30_receiver_0,01-frame,9447.447111
+joint,OEM envelope only,2011-C30_receiver_1,01-frame,9447.447111
+joint,OEM envelope only,2012-C30_post_L0,01-frame,29936.710367
+joint,OEM envelope only,2013-C30_post_L1,01-frame,29936.710367
+joint,OEM envelope only,2014-C30_post_R0,01-frame,67534.312743
+joint,OEM envelope only,2015-C30_post_R1,01-frame,67534.312743
+joint,OEM envelope only,2016-C30_barrel_L00,01-frame,2729.591009
+joint,OEM envelope only,2017-C30_washer_L00,01-frame,225.250099
+joint,OEM envelope only,2018-C30_M8_L00,01-frame,2741.00855
+joint,OEM envelope only,2019-C30_barrel_L10,01-frame,2729.59101
+joint,OEM envelope only,2020-C30_washer_L10,01-frame,225.250099
+joint,OEM envelope only,2021-C30_M8_L10,01-frame,2741.00855
+joint,OEM envelope only,2022-C30_barrel_R00,01-frame,2729.591064
+joint,OEM envelope only,2023-C30_washer_R00,01-frame,225.250099
+joint,OEM envelope only,2024-C30_M8_R00,01-frame,2741.00855
+joint,OEM envelope only,2025-C30_barrel_R01,01-frame,2729.591064
+joint,OEM envelope only,2026-C30_washer_R01,01-frame,225.250099
+joint,OEM envelope only,2027-C30_M8_R01,01-frame,2741.00855
+joint,OEM envelope only,2028-C30_barrel_R10,01-frame,2729.591064
+joint,OEM envelope only,2029-C30_washer_R10,01-frame,225.250099
+joint,OEM envelope only,2030-C30_M8_R10,01-frame,2741.00855
+joint,OEM envelope only,2031-C30_barrel_R11,01-frame,2729.591064
+joint,OEM envelope only,2032-C30_washer_R11,01-frame,225.250099
+joint,OEM envelope only,2033-C30_M8_R11,01-frame,2741.00855
+joint,low assembly against OEM envelope,runner_R,guide,139673.0408
+joint,low assembly against OEM envelope,stay_R_259,guide,18728.892959
+joint,low assembly against OEM envelope,runner_L,guide,139673.0408
+joint,low assembly against OEM envelope,stay_L_259,guide,20128.892959
+joint,low assembly against OEM envelope,cassette_floor,cassette,75816.0
+joint,low assembly against OEM envelope,back,cassette,34728.75
+joint,low assembly against OEM envelope,rear_pad,cassette,92000.0
+joint,low assembly against OEM envelope,cheek_-1,cassette,64118.25
+joint,low assembly against OEM envelope,side_liner_-1,cassette,171000.0
+joint,low assembly against OEM envelope,foot_-1_-78,cassette,12600.0
+joint,low assembly against OEM envelope,foot_-1_55,cassette,12600.0
+joint,low assembly against OEM envelope,foot_-1_158,cassette,12600.0
+joint,low assembly against OEM envelope,cheek_1,cassette,64118.25
+joint,low assembly against OEM envelope,side_liner_1,cassette,171000.0
+joint,low assembly against OEM envelope,foot_1_-78,cassette,12600.0
+joint,low assembly against OEM envelope,foot_1_55,cassette,12600.0
+joint,low assembly against OEM envelope,foot_1_158,cassette,12600.0
+joint,low assembly against OEM envelope,B60_volume,cassette,6168750.0
+joint,low assembly against OEM envelope,keeper_M5x20_-1_259,keeper,634.854949
+joint,low assembly against OEM envelope,bumper_-1_259,keeper,9216.0
+joint,low assembly against OEM envelope,keeper_M5x20_1_259,keeper,634.854949
+joint,low assembly against OEM envelope,bumper_1_259,keeper,9216.0
+joint,low assembly against OEM envelope,keeper_259,keeper,45846.810687
+joint,low assembly against OEM envelope,keeper_374,keeper,2332.0
+joint,low assembly against OEM envelope,heel_-1_259,cassette,189.0
+joint,low assembly against OEM envelope,heel_1_259,cassette,189.0
+joint,low assembly against OEM envelope,isolated_breakout,protected volume,145058.0
+joint,low assembly against OEM envelope,SB120_space,protected volume,13336.5
+joint,low assembly against OEM envelope,charge_space,protected volume,3990.0
+joint,low assembly against OEM envelope,tube_-1_259,cover,835.930681
+joint,low assembly against OEM envelope,cowl_M4x55_-1_259,cover,232.477856
+joint,low assembly against OEM envelope,cowl_-1,cover,56511.0
+joint,low assembly against OEM envelope,tube_1_259,cover,835.930681
+joint,low assembly against OEM envelope,cowl_M4x55_1_259,cover,232.477856
+joint,low assembly against OEM envelope,cowl_1,cover,56511.0
+joint,low assembly against EE44 seat,back,cassette,7938.0
+joint,low assembly against EE44 seat,top,cassette,36713.25
+joint,low assembly against EE44 seat,rear_pad,cassette,16000.0
+joint,low assembly against EE44 seat,cheek_-1,cassette,5147.625
+joint,low assembly against EE44 seat,side_liner_-1,cassette,11160.0
+joint,low assembly against EE44 seat,pad_-1_-78,cassette,11340.0
+joint,low assembly against EE44 seat,cheek_1,cassette,5147.625
+joint,low assembly against EE44 seat,side_liner_1,cassette,11160.0
+joint,low assembly against EE44 seat,pad_1_-78,cassette,11340.0
+joint,low assembly against EE44 seat,B60_volume,cassette,466550.0
+joint,low assembly against EE44 withdrawal,back,cassette,7938.0
+joint,low assembly against EE44 withdrawal,top,cassette,36713.25
+joint,low assembly against EE44 withdrawal,rear_pad,cassette,16000.0
+joint,low assembly against EE44 withdrawal,cheek_-1,cassette,5147.625
+joint,low assembly against EE44 withdrawal,side_liner_-1,cassette,11160.0
+joint,low assembly against EE44 withdrawal,pad_-1_-78,cassette,11340.0
+joint,low assembly against EE44 withdrawal,cheek_1,cassette,5147.625
+joint,low assembly against EE44 withdrawal,side_liner_1,cassette,11160.0
+joint,low assembly against EE44 withdrawal,pad_1_-78,cassette,11340.0
+joint,low assembly against EE44 withdrawal,B60_volume,cassette,466550.0

@@ -1,0 +1,16 @@
+L21-integration 1962
+L21-integration 1850 EE44 seat 57 {'08-shell': 9, '01-frame': 38, '04-systems': 10}
+L21-integration 1850 EE44 withdrawal 57 {'08-shell': 9, '01-frame': 38, '04-systems': 10}
+joint 1964
+joint 1834 EE44 seat 57 {'08-shell': 9, '01-frame': 38, '04-systems': 10}
+joint 1834 EE44 withdrawal 57 {'08-shell': 9, '01-frame': 38, '04-systems': 10}
+joint 1834 raised N40 bare 46 {'08-shell': 1, '01-frame': 2, '05-tray': 40, '04-systems': 3}
+joint 1834 raised N40 forward bare 46 {'08-shell': 1, '01-frame': 2, '05-tray': 40, '04-systems': 3}
+joint 1834 raised B60 bare 52 {'08-shell': 1, '01-frame': 4, '05-tray': 40, '04-systems': 7}
+joint 1834 raised B60 forward bare 52 {'08-shell': 1, '01-frame': 4, '05-tray': 40, '04-systems': 7}
+joint 1834 OEM envelope only 241 {'08-shell': 122, '01-frame': 118, '05-tray': 1}
+additional S44 low parts 54
+joint 54 low assembly against OEM envelope 35 {'guide': 4, 'cassette': 16, 'keeper': 6, 'protected volume': 3, 'cover': 6}
+joint 54 low assembly against EE44 seat 10 {'cassette': 10}
+joint 54 low assembly against EE44 withdrawal 10 {'cassette': 10}
+If translated with pack, other mass kg 3.04888674 extra kg-m and needed cut (kg at 940 mm) [(447, 0.37958639913000003, 0.593103748640625), (450, 0.38873305935, 0.6073954052343751)]

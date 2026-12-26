@@ -1,0 +1,341 @@
+check,moving,stationary,mm3,interference,release
+seated,case,988-T8_L1_rear_L,0,0,0
+seated,case,989-T8_L1_rear_R,0,0,0
+seated,case,1616-J24_rearR0,0,0,0
+seated,case,1620-J24_rearR1,0,0,0
+seated,case,1643-J24_rearL0,0,0,0
+seated,case,1647-J24_rearL1,0,0,0
+seated,case,runner_R,0,0,0
+seated,case,runner_L,0,0,0
+seated,case,cowl_-1,0,0,0
+seated,case,cowl_1,0,0,0
+seated,case,cheek_-1,0,0,0
+seated,case,cheek_1,0,0,0
+service bounds,case,988-T8_L1_rear_L,0,0,0
+service bounds,case,989-T8_L1_rear_R,0,0,0
+service bounds,case,1616-J24_rearR0,0,0,0
+service bounds,case,1620-J24_rearR1,0,0,0
+service bounds,case,1643-J24_rearL0,0,0,0
+service bounds,case,1647-J24_rearL1,0,0,0
+service bounds,case,runner_R,0,0,0
+service bounds,case,runner_L,0,0,0
+seated,breakout,cowl_-1,0,0,0
+seated,breakout,cowl_1,0,0,0
+seated,SB50_protection,cowl_-1,0,0,0
+seated,SB50_protection,cowl_1,0,0,0
+seated,charge_protection,cowl_-1,0,0,0
+seated,charge_protection,cowl_1,0,0,0
+seated,liner_-1,989-T8_L1_rear_R,0,0,0
+seated,liner_-1,1616-J24_rearR0,0,0,0
+seated,liner_-1,1620-J24_rearR1,0,0,0
+seated,liner_-1,cowl_-1,0,0,0
+seated,liner_-1,cheek_-1,0,0,0
+service bounds,liner_-1,989-T8_L1_rear_R,0,0,0
+service bounds,liner_-1,1616-J24_rearR0,0,0,0
+service bounds,liner_-1,1620-J24_rearR1,0,0,0
+seated,liner_1,988-T8_L1_rear_L,0,0,0
+seated,liner_1,1643-J24_rearL0,0,0,0
+seated,liner_1,1647-J24_rearL1,0,0,0
+seated,liner_1,cowl_1,0,0,0
+seated,liner_1,cheek_1,0,0,0
+service bounds,liner_1,988-T8_L1_rear_L,0,0,0
+service bounds,liner_1,1643-J24_rearL0,0,0,0
+service bounds,liner_1,1647-J24_rearL1,0,0,0
+seated,lug_277_-1,cowl_-1,0,0,0
+seated,lug_277_-1,cheek_-1,0,0,0
+seated,lug_277_-1,M3_277_-1,0,0,0
+seated,M3_277_-1,cowl_-1,0,0,0
+seated,M3_277_-1,cheek_-1,0,0,0
+seated,lug_277_1,cowl_1,0,0,0
+seated,lug_277_1,cheek_1,0,0,0
+seated,lug_277_1,M3_277_1,0,0,0
+seated,M3_277_1,cowl_1,0,0,0
+seated,M3_277_1,cheek_1,0,0,0
+seated,stop_277,cowl_-1,0,0,0
+seated,stop_277,cowl_1,0,0,0
+seated,stop_277,cheek_-1,0,0,0
+seated,stop_277,cheek_1,0,0,0
+seated,stop_277,M3_277_-1,0,0,0
+seated,stop_277,M3_277_1,0,0,0
+seated,lug_356_-1,cowl_-1,0,0,0
+seated,lug_356_-1,cheek_-1,0,0,0
+seated,lug_356_-1,M3_356_-1,0,0,0
+seated,M3_356_-1,cowl_-1,0,0,0
+seated,M3_356_-1,cheek_-1,0,0,0
+seated,lug_356_1,cowl_1,0,0,0
+seated,lug_356_1,cheek_1,0,0,0
+seated,lug_356_1,M3_356_1,0,0,0
+seated,M3_356_1,cowl_1,0,0,0
+seated,M3_356_1,cheek_1,0,0,0
+seated,stop_356,cowl_-1,0,0,0
+seated,stop_356,cowl_1,0,0,0
+seated,stop_356,cheek_-1,0,0,0
+seated,stop_356,cheek_1,0,0,0
+seated,stop_356,M3_356_-1,0,0,0
+seated,stop_356,M3_356_1,0,0,0
+service bounds,cassette_floor,988-T8_L1_rear_L,0,0,0
+service bounds,cassette_floor,989-T8_L1_rear_R,0,0,0
+service bounds,cassette_floor,1616-J24_rearR0,0,0,0
+service bounds,cassette_floor,1643-J24_rearL0,0,0,0
+service bounds,cassette_floor,runner_R,0,0,0
+service bounds,cassette_floor,runner_L,0,0,0
+service bounds,back,988-T8_L1_rear_L,0,0,0
+service bounds,back,989-T8_L1_rear_R,0,0,0
+service bounds,back,1154-rib-00_R_gusset,0,0,0
+service bounds,back,1178-rib-01_R_gusset,0,0,0
+service bounds,back,1616-J24_rearR0,0,0,0
+service bounds,back,1620-J24_rearR1,0,0,0
+service bounds,back,1643-J24_rearL0,0,0,0
+service bounds,back,1647-J24_rearL1,0,0,0
+service bounds,back,runner_R,0,0,0
+service bounds,back,runner_L,0,0,0
+service bounds,top,988-T8_L1_rear_L,0,0,0
+service bounds,top,989-T8_L1_rear_R,0,0,0
+service bounds,rear_pad,988-T8_L1_rear_L,0,0,0
+service bounds,rear_pad,989-T8_L1_rear_R,0,0,0
+service bounds,rear_pad,1616-J24_rearR0,0,0,0
+service bounds,rear_pad,1620-J24_rearR1,0,0,0
+service bounds,rear_pad,1643-J24_rearL0,0,0,0
+service bounds,rear_pad,1647-J24_rearL1,0,0,0
+service bounds,rear_pad,runner_R,0,0,0
+service bounds,rear_pad,runner_L,0,0,0
+service section,cheek_-1_0,989-T8_L1_rear_R,0,0,0
+service section,cheek_-1_0,1616-J24_rearR0,0,0,0
+service section,cheek_-1_0,1620-J24_rearR1,0,0,0
+service section,cheek_-1_1,989-T8_L1_rear_R,0,0,0
+service section,cheek_-1_1,1616-J24_rearR0,0,0,0
+service section,cheek_-1_2,989-T8_L1_rear_R,0,0,0
+service section,cheek_-1_2,1616-J24_rearR0,0,0,0
+service bounds,foot_-1_-78,989-T8_L1_rear_R,0,0,0
+service bounds,foot_-1_-78,runner_R,0,0,0
+service bounds,pad_-1_-78,989-T8_L1_rear_R,0,0,0
+service bounds,foot_-1_55,runner_R,0,0,0
+service bounds,foot_-1_158,runner_R,0,0,0
+service section,cheek_1_0,988-T8_L1_rear_L,0,0,0
+service section,cheek_1_0,1643-J24_rearL0,0,0,0
+service section,cheek_1_0,1647-J24_rearL1,0,0,0
+service section,cheek_1_1,988-T8_L1_rear_L,0,0,0
+service section,cheek_1_1,1643-J24_rearL0,0,0,0
+service section,cheek_1_2,988-T8_L1_rear_L,0,0,0
+service section,cheek_1_2,1643-J24_rearL0,0,0,0
+service bounds,foot_1_-78,988-T8_L1_rear_L,0,0,0
+service bounds,foot_1_-78,1643-J24_rearL0,0,0,0
+service bounds,foot_1_-78,runner_L,0,0,0
+service bounds,pad_1_-78,988-T8_L1_rear_L,0,0,0
+service bounds,foot_1_55,runner_L,0,0,0
+service bounds,foot_1_158,runner_L,0,0,0
+former station,N40,985-T8_L1_front_L,1720.44000001,1,0
+former station,N40,986-T8_L1_front_R,0,0,0
+former station,N40,988-T8_L1_rear_L,21312.20068014,1,0
+former station,N40,989-T8_L1_rear_R,8435.12780068,1,0
+former station,N40,990-T8_U0_front_L,8602.2,1,0
+former station,N40,991-T8_U0_rear_L,107098.56830709,1,0
+former station,N40,1044-T9_U0_rear_L_0_M3,71.95382484,1,0
+former station,N40,1045-T9_U0_rear_L_0_clip,8.04753588,1,0
+former station,N40,1046-T9_U0_rear_L_0_tab,6403.31859503,1,0
+former station,N40,1142-beam-R1,910.96842592,1,0
+former station,N40,1143-beam-L1,12910.76256284,1,0
+former station,N40,1144-rib-10,39072.04459806,1,0
+former station,N40,1202-rib-10_R_gusset,1647.33766236,1,0
+former station,N40,1203-rib-10_R_rail_M5,283.53484807,1,0
+former station,N40,1204-rib-10_R_rail_nut,184.09513775,1,0
+former station,N40,1205-rib-10_R_wall_M5,283.53484807,1,0
+former station,N40,1206-rib-10_R_wall_nut,184.09513775,1,0
+former station,N40,1207-rib-10_R_receiver,9468.82211114,1,0
+former station,N40,1208-rib-10_R_bridge_M5_0,342.43971033,1,0
+former station,N40,1210-rib-10_R_bridge_M5_1,342.43971033,1,0
+former station,N40,1212-beam-L1_0_gusset,1647.33766236,1,0
+former station,N40,1213-beam-L1_0_rail_M5,283.53484807,1,0
+former station,N40,1214-beam-L1_0_rail_nut,184.09513775,1,0
+former station,N40,1215-beam-L1_0_wall_M5,283.53484807,1,0
+former station,N40,1216-beam-L1_0_wall_nut,184.09513775,1,0
+former station,N40,1217-rib-10_L_gusset,1647.33766236,1,0
+former station,N40,1218-rib-10_L_rail_M5,283.53484807,1,0
+former station,N40,1219-rib-10_L_rail_nut,184.09513775,1,0
+former station,N40,1220-rib-10_L_wall_M5,283.53484807,1,0
+former station,N40,1221-rib-10_L_wall_nut,184.09513775,1,0
+former station,N40,1349-U24_LA_M5x8_395,326.38540797,1,0
+former station,N40,1350-U24_LA_14122_395,184.09513775,1,0
+former station,N40,1351-U24_LA_M5x8_465,326.38540797,1,0
+former station,N40,1352-U24_LA_14122_465,184.09513775,1,0
+former station,N40,1361-U24_tab_U0_rear_L_0_post,1097.28642968,1,0
+former station,N40,1362-U24_tab_U0_rear_L_0_M3,102.49446032,1,0
+former station,N40,1409-U24_web_L,30732.50865529,1,0
+former station,N40,1499-C24F_ear_R546,1745.64955592,1,0
+former station,N40,1508-C24F_ear_L546,1776.49911184,1,0
+former station,N40,1546-C24_tray,1131.63367126,1,0
+former station,N40,1612-T9_rear_R,2392.08631646,1,0
+former station,N40,1619-T9_rear_R1_bolt,388.11814932,1,0
+former station,N40,1620-J24_rearR1,5094.46903509,1,0
+former station,N40,1639-T9_rear_L,2392.08631646,1,0
+former station,N40,1644-J24_rearL1_M5x10,365.65531614,1,0
+former station,N40,1645-J24_rearL1_nut,184.09513775,1,0
+former station,N40,1646-T9_rear_L1_bolt,388.11814932,1,0
+former station,N40,1647-J24_rearL1,6572.45798286,1,0
+former station,N40,1683-T8_U0_rear_R,42170.68627891,1,0
+former station,N40,1690-T8_U0_front_R,0,0,0
+former station,N40,1736-E25_UA,472787.468,1,0
+former station,N40,1737-E25_UB,41514.0,1,0
+former station,N40,1738-E25_UL,41514.0,1,0
+former station,N40,1739-E25_back_A,9153.73585551,1,0
+former station,N40,1740-E25_US,5610.0,1,0
+former station,N40,1741-E25_UM,7252.0,1,0
+former station,N40,1742-E25_back_B,9175.50709259,1,0
+former station,N40,2012-C30_post_L0,30121.38528917,1,0
+former station,N40,2014-C30_post_R0,4032.56701206,1,0
+OEM occupied 365,chassis,case,5937392.5,1,0
+OEM occupied 365,chassis,breakout,145058.0,1,0
+OEM occupied 365,chassis,SB50_protection,9675.0,1,0
+OEM occupied 365,chassis,charge_protection,3990.0,1,0
+OEM occupied 365,chassis,liner_-1,165015.0,1,0
+OEM occupied 365,chassis,liner_1,165015.0,1,0
+OEM occupied 365,chassis,lug_277_-1,1192.84845703,1,0
+OEM occupied 365,chassis,M3_277_-1,170.23505192,1,0
+OEM occupied 365,chassis,lug_277_1,1192.84845703,1,0
+OEM occupied 365,chassis,M3_277_1,170.23505192,1,0
+OEM occupied 365,chassis,stop_277,15321.30421498,1,0
+OEM occupied 365,chassis,lug_356_-1,1192.84845703,1,0
+OEM occupied 365,chassis,M3_356_-1,170.23505192,1,0
+OEM occupied 365,chassis,lug_356_1,1192.84845703,1,0
+OEM occupied 365,chassis,M3_356_1,170.23505192,1,0
+OEM occupied 365,chassis,stop_356,15321.30421498,1,0
+pack path tolerance,0,988-T8_L1_rear_L,0,0,0
+pack path tolerance,0,989-T8_L1_rear_R,0,0,0
+pack path tolerance,0,1616-J24_rearR0,0,0,0
+pack path tolerance,0,1620-J24_rearR1,0,0,0
+pack path tolerance,0,1643-J24_rearL0,0,0,0
+pack path tolerance,0,1647-J24_rearL1,0,0,0
+pack path tolerance,0,runner_R,0,0,0
+pack path tolerance,0,runner_L,0,0,0
+pack path tolerance,0.5,988-T8_L1_rear_L,0,0,0
+pack path tolerance,0.5,989-T8_L1_rear_R,0,0,0
+pack path tolerance,0.5,1616-J24_rearR0,0,0,0
+pack path tolerance,0.5,1620-J24_rearR1,0,0,0
+pack path tolerance,0.5,1643-J24_rearL0,0,0,0
+pack path tolerance,0.5,1647-J24_rearL1,0,0,0
+pack path tolerance,0.5,runner_R,0,0,0
+pack path tolerance,0.5,runner_L,0,0,0
+pack path tolerance,1.0,988-T8_L1_rear_L,0,0,0
+pack path tolerance,1.0,989-T8_L1_rear_R,0,0,0
+pack path tolerance,1.0,1616-J24_rearR0,0,0,0
+pack path tolerance,1.0,1620-J24_rearR1,0,0,0
+pack path tolerance,1.0,1643-J24_rearL0,0,0,0
+pack path tolerance,1.0,1647-J24_rearL1,0,0,0
+pack path tolerance,1.0,runner_R,0,0,0
+pack path tolerance,1.0,runner_L,0,0,0
+pack path tolerance,1.5,988-T8_L1_rear_L,0,0,0
+pack path tolerance,1.5,989-T8_L1_rear_R,0,0,0
+pack path tolerance,1.5,1616-J24_rearR0,0,0,0
+pack path tolerance,1.5,1620-J24_rearR1,0,0,0
+pack path tolerance,1.5,1643-J24_rearL0,0,0,0
+pack path tolerance,1.5,1647-J24_rearL1,0,0,0
+pack path tolerance,1.5,runner_R,0,0,0
+pack path tolerance,1.5,runner_L,0,0,0
+pack path tolerance,2.5,988-T8_L1_rear_L,0,0,0
+pack path tolerance,2.5,989-T8_L1_rear_R,0,0,0
+pack path tolerance,2.5,1616-J24_rearR0,0,0,0
+pack path tolerance,2.5,1620-J24_rearR1,0,0,0
+pack path tolerance,2.5,1643-J24_rearL0,0,0,0
+pack path tolerance,2.5,1647-J24_rearL1,0,0,0
+pack path tolerance,2.5,runner_R,0,0,0
+pack path tolerance,2.5,runner_L,0,0,0
+roll -0.65,case,988-T8_L1_rear_L,0,0,0
+roll -0.65,case,989-T8_L1_rear_R,0,0,0
+roll -0.65,case,runner_R,0,0,0
+roll -0.65,case,runner_L,0,0,0
+roll -0.65,liner_-1,989-T8_L1_rear_R,0,0,0
+roll -0.65,liner_1,988-T8_L1_rear_L,0,0,0
+roll -0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+roll -0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+roll -0.65,cassette_floor,1643-J24_rearL0,0,0,0
+roll -0.65,cassette_floor,runner_R,0,0,0
+roll -0.65,cassette_floor,runner_L,6133.73355505,1,0
+roll -0.65,back,988-T8_L1_rear_L,0,0,0
+roll -0.65,back,989-T8_L1_rear_R,0,0,0
+roll -0.65,back,991-T8_U0_rear_L,0,0,0
+roll -0.65,back,1643-J24_rearL0,0,0,0
+roll -0.65,back,1647-J24_rearL1,0,0,0
+roll -0.65,back,1683-T8_U0_rear_R,0,0,0
+roll -0.65,back,runner_R,0,0,0
+roll -0.65,back,runner_L,0,0,0
+roll -0.65,top,988-T8_L1_rear_L,0,0,0
+roll -0.65,top,989-T8_L1_rear_R,0,0,0
+roll -0.65,top,991-T8_U0_rear_L,0,0,0
+roll -0.65,top,1100-TR_hatch,0.45094959,1,0
+roll -0.65,top,1144-rib-10,2.03701603,1,0
+roll -0.65,top,1683-T8_U0_rear_R,0,0,0
+roll -0.65,top,1962-R28_rib,2.03701603,1,0
+roll -0.65,rear_pad,988-T8_L1_rear_L,0,0,0
+roll -0.65,rear_pad,989-T8_L1_rear_R,0,0,0
+roll -0.65,rear_pad,1643-J24_rearL0,0,0,0
+roll -0.65,rear_pad,1647-J24_rearL1,0,0,0
+roll -0.65,rear_pad,runner_R,0,0,0
+roll -0.65,rear_pad,runner_L,0,0,0
+roll -0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+roll -0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+roll -0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+roll -0.65,foot_-1_-78,989-T8_L1_rear_R,0,0,0
+roll -0.65,foot_-1_-78,runner_R,0,0,0
+roll -0.65,pad_-1_-78,989-T8_L1_rear_R,0,0,0
+roll -0.65,foot_-1_55,runner_R,0,0,0
+roll -0.65,foot_-1_158,runner_R,0,0,0
+roll -0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+roll -0.65,cheek_1,1643-J24_rearL0,0,0,0
+roll -0.65,cheek_1,1647-J24_rearL1,0,0,0
+roll -0.65,cheek_1,stay_L_259,0,0,0
+roll -0.65,cheek_1,stay_L_374,53.41167439,1,0
+roll -0.65,foot_1_-78,988-T8_L1_rear_L,0,0,0
+roll -0.65,foot_1_-78,runner_L,0,0,0
+roll -0.65,pad_1_-78,988-T8_L1_rear_L,0,0,0
+roll -0.65,foot_1_55,runner_L,0,0,0
+roll -0.65,foot_1_158,runner_L,0,0,0
+roll 0.65,case,988-T8_L1_rear_L,0,0,0
+roll 0.65,case,989-T8_L1_rear_R,0,0,0
+roll 0.65,case,runner_R,0,0,0
+roll 0.65,case,runner_L,0,0,0
+roll 0.65,liner_-1,989-T8_L1_rear_R,0,0,0
+roll 0.65,liner_1,988-T8_L1_rear_L,0,0,0
+roll 0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+roll 0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+roll 0.65,cassette_floor,1643-J24_rearL0,0,0,0
+roll 0.65,cassette_floor,runner_R,6133.73355543,1,0
+roll 0.65,cassette_floor,runner_L,0,0,0
+roll 0.65,back,988-T8_L1_rear_L,0,0,0
+roll 0.65,back,989-T8_L1_rear_R,0,0,0
+roll 0.65,back,991-T8_U0_rear_L,0,0,0
+roll 0.65,back,1643-J24_rearL0,0,0,0
+roll 0.65,back,1647-J24_rearL1,0,0,0
+roll 0.65,back,1683-T8_U0_rear_R,0,0,0
+roll 0.65,back,runner_R,0,0,0
+roll 0.65,back,runner_L,0,0,0
+roll 0.65,top,988-T8_L1_rear_L,0,0,0
+roll 0.65,top,989-T8_L1_rear_R,0,0,0
+roll 0.65,top,991-T8_U0_rear_L,0,0,0
+roll 0.65,top,1100-TR_hatch,0.45094959,1,0
+roll 0.65,top,1144-rib-10,2.03701603,1,0
+roll 0.65,top,1683-T8_U0_rear_R,0,0,0
+roll 0.65,top,1962-R28_rib,2.03701603,1,0
+roll 0.65,rear_pad,988-T8_L1_rear_L,0,0,0
+roll 0.65,rear_pad,989-T8_L1_rear_R,0,0,0
+roll 0.65,rear_pad,1643-J24_rearL0,0,0,0
+roll 0.65,rear_pad,1647-J24_rearL1,0,0,0
+roll 0.65,rear_pad,runner_R,0,0,0
+roll 0.65,rear_pad,runner_L,0,0,0
+roll 0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+roll 0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+roll 0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+roll 0.65,cheek_-1,stay_R_259,0,0,0
+roll 0.65,cheek_-1,stay_R_374,49.48434539,1,0
+roll 0.65,foot_-1_-78,989-T8_L1_rear_R,0,0,0
+roll 0.65,foot_-1_-78,runner_R,0,0,0
+roll 0.65,pad_-1_-78,989-T8_L1_rear_R,0,0,0
+roll 0.65,foot_-1_55,runner_R,0,0,0
+roll 0.65,foot_-1_158,runner_R,0,0,0
+roll 0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+roll 0.65,cheek_1,1643-J24_rearL0,0,0,0
+roll 0.65,cheek_1,1647-J24_rearL1,0,0,0
+roll 0.65,foot_1_-78,988-T8_L1_rear_L,0,0,0
+roll 0.65,foot_1_-78,runner_L,0,0,0
+roll 0.65,pad_1_-78,988-T8_L1_rear_L,0,0,0
+roll 0.65,foot_1_55,runner_L,0,0,0
+roll 0.65,foot_1_158,runner_L,0,0,0

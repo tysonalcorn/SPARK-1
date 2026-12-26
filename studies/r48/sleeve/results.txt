@@ -1,0 +1,27 @@
+S44 exact ZIP verified
+Joint S44+L22, EE45, assembled, seated hits 1964 16 1974 []
+500mm screen pairs / hits 72808 []
+Moving kg, CG X, neutral travel, one rail moment at 44/49mm Nm 12.59883451672 53.446036069569445 156.55396393043054 5.436303862589256 6.054065665156218
+Angle, pivot Y, hits 0.65 0 [('cassette_floor', 'runner_R', 6133.73356), ('top', '1100-TR_hatch', 0.45095), ('top', '1144-rib-10', 2.03702), ('top', '1962-R28_rib', 2.03702), ('cheek_-1', 'stay_R_374', 49.48435)]
+Angle, pivot Y, hits -0.65 0 [('cassette_floor', 'runner_L', 6133.73356), ('top', '1100-TR_hatch', 0.45095), ('top', '1144-rib-10', 2.03702), ('top', '1962-R28_rib', 2.03702), ('cheek_1', 'stay_L_374', 53.41167)]
+Angle, pivot Y, hits 0.01 0 [('cassette_floor', 'runner_R', 94.36108)]
+Angle, pivot Y, hits 0.25 -76 []
+Angle, pivot Y, hits 0.32 -76 []
+Angle, pivot Y, hits 0.35 -76 [('top', '1100-TR_hatch', 0.3272), ('top', '1144-rib-10', 1.46651), ('top', '1962-R28_rib', 1.46651)]
+Angle, pivot Y, hits 0.4 -76 [('top', '1100-TR_hatch', 6.71411), ('top', '1144-rib-10', 31.15049), ('top', '1962-R28_rib', 31.15049)]
+Angle, pivot Y, hits 0.45 -76 [('top', '1100-TR_hatch', 19.18306), ('top', '1144-rib-10', 90.81365), ('top', '1962-R28_rib', 90.81365)]
+Angle, pivot Y, hits 0.5 -76 [('top', '1100-TR_hatch', 35.89249), ('top', '1144-rib-10', 172.51087), ('top', '1962-R28_rib', 172.51087)]
+M3_277_-1 tool covered, open [('probe', 'cowl_-1', 189.99972)] []
+M3_277_1 tool covered, open [('probe', 'cowl_1', 189.99988)] []
+M3_356_-1 tool covered, open [('probe', 'cowl_-1', 189.99972)] []
+M3_356_1 tool covered, open [('probe', 'cowl_1', 189.99988)] []
+Bare case shifts X Y vs keeper and moving pack surround 0 1.01 [('case', 'lug_277_1', 1.44), ('case', 'lug_356_1', 1.44)]
+Bare case shifts X Y vs keeper and moving pack surround 1.01 0 [('case', 'bumper_-1_259', 11.52), ('case', 'bumper_1_259', 11.52), ('case', 'bumper_-1_374', 11.52), ('case', 'bumper_1_374', 11.52)]
+Bare case shifts X Y vs keeper and moving pack surround 1.51 0 [('case', 'stop_277', 20.28), ('case', 'stop_356', 20.28), ('case', 'bumper_-1_259', 587.52), ('case', 'bumper_1_259', 587.52), ('case', 'bumper_-1_374', 587.52), ('case', 'bumper_1_374', 587.52)]
+SB50 total work width, uncovered clashes, covered clashes 121.3 [] []
+SB50 total work width, uncovered clashes, covered clashes 198 [] []
+Blocks moving relative to cheeks after keeper removal mm 1 []
+Blocks moving relative to cheeks after keeper removal mm 12 []
+Blocks moving relative to cheeks after keeper removal mm 40 [('stop_277', 'charge_protection', 2352.0)]
+Single beam 2g MPa, deflection mm, nominal lug transfer N each 99.13472437499998 1.0899431924490488 108.85381499999998
+Inert geometry study only. No service, isolation, powered or release credit.

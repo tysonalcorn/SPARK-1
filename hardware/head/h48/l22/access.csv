@@ -1,0 +1,459 @@
+build,id,step,order,tool,hits,objects,release
+bench,stay_M5_-1_-1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_-1_-1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_-1_-1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_-1_-1,offboard stays,late,insert,1,"[('grid', 864.1893)]",0
+bench,stay_M5_-1_-1,offboard stays,late,extension,1,"[('grid', 500.2986)]",0
+bench,stay_M5_-1_-1,offboard stays,late,handle,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_1_-1,offboard stays,late,insert,1,"[('grid', 864.1893)]",0
+bench,stay_M5_1_-1,offboard stays,late,extension,1,"[('grid', 500.2986)]",0
+bench,stay_M5_1_-1,offboard stays,late,handle,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_-1_1,offboard stays,late,insert,1,"[('grid', 864.1893)]",0
+bench,stay_M5_-1_1,offboard stays,late,extension,1,"[('grid', 500.2986)]",0
+bench,stay_M5_-1_1,offboard stays,late,handle,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_1_1,offboard stays,late,insert,1,"[('grid', 864.1893)]",0
+bench,stay_M5_1_1,offboard stays,late,extension,1,"[('grid', 500.2986)]",0
+bench,stay_M5_1_1,offboard stays,late,handle,0,[],0
+bench,mount_M4_0,crown,stage,insert,0,[],0
+bench,mount_M4_0,crown,stage,extension,0,[],0
+bench,mount_M4_0,crown,stage,handle,0,[],0
+bench,mount_M4_0,crown,late,insert,0,[],0
+bench,mount_M4_0,crown,late,extension,5,"[('H9_CP_logic_Pololu5671', 26.0919), ('H9_CP_logic_cap_5', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_Pi_RJ45', 224.3568)]",0
+bench,mount_M4_0,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1085.093), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,mount_M4_1,crown,stage,insert,0,[],0
+bench,mount_M4_1,crown,stage,extension,0,[],0
+bench,mount_M4_1,crown,stage,handle,0,[],0
+bench,mount_M4_1,crown,late,insert,0,[],0
+bench,mount_M4_1,crown,late,extension,3,"[('H9_CP_shelf', 29.6359), ('H9_CP_Pi4B_2GB', 0.7369), ('H9_CP_bridge', 0.9212)]",0
+bench,mount_M4_1,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 272.642), ('H9_opticV_duct', 1212.9513), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,mount_M4_2,crown,stage,insert,0,[],0
+bench,mount_M4_2,crown,stage,extension,0,[],0
+bench,mount_M4_2,crown,stage,handle,0,[],0
+bench,mount_M4_2,crown,late,insert,0,[],0
+bench,mount_M4_2,crown,late,extension,12,"[('H9_CP_mast_Pololu5671', 26.0919), ('H9_CP_mast_cap_4', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_Pi_radio', 25.3606), ('H9_CP_fan_M3x16_1', 18.5444), ('H9_CP_fan_nut_1', 10.3895), ('H9_CP_bridge', 24.2176), ('H9_CP_NF_A4x10_5V', 101.8019), ('H9_CP_fan_rotor', 0.0169), ('H9_opticV_duct', 133.3479), ('H9_opticV_fan_seal', 5.5999)]",0
+bench,mount_M4_2,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1313.305), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,mount_M4_3,crown,stage,insert,0,[],0
+bench,mount_M4_3,crown,stage,extension,0,[],0
+bench,mount_M4_3,crown,stage,handle,0,[],0
+bench,mount_M4_3,crown,late,insert,0,[],0
+bench,mount_M4_3,crown,late,extension,10,"[('H9_CP_mast_Pololu5671', 26.0919), ('H9_CP_mast_cap_5', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_fan_M3x16_0', 18.5444), ('H9_CP_fan_nut_0', 10.3895), ('H9_CP_bridge', 24.2176), ('H9_CP_NF_A4x10_5V', 101.8019), ('H9_opticV_duct', 133.3479), ('H9_opticV_fan_seal', 5.5999)]",0
+bench,mount_M4_3,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1313.306), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,mount_M4_4,crown,stage,insert,0,[],0
+bench,mount_M4_4,crown,stage,extension,0,[],0
+bench,mount_M4_4,crown,stage,handle,0,[],0
+bench,mount_M4_4,crown,late,insert,0,[],0
+bench,mount_M4_4,crown,late,extension,4,"[('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 0.7369), ('H9_CP_Pi_HDMI1', 8.6201), ('H9_CP_bridge', 0.9212)]",0
+bench,mount_M4_4,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 272.642), ('H9_opticV_duct', 1212.9511), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,mount_M4_5,crown,stage,insert,0,[],0
+bench,mount_M4_5,crown,stage,extension,0,[],0
+bench,mount_M4_5,crown,stage,handle,0,[],0
+bench,mount_M4_5,crown,late,insert,0,[],0
+bench,mount_M4_5,crown,late,extension,4,"[('H9_CP_logic_Pololu5671', 26.0919), ('H9_CP_logic_cap_4', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904)]",0
+bench,mount_M4_5,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1085.0932), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+bench,saddle_M3_-1,saddle,stage,insert,0,[],0
+bench,saddle_M3_-1,saddle,stage,extension,0,[],0
+bench,saddle_M3_-1,saddle,stage,handle,0,[],0
+bench,saddle_M3_-1,saddle,late,insert,0,[],0
+bench,saddle_M3_-1,saddle,late,extension,0,[],0
+bench,saddle_M3_-1,saddle,late,handle,2,"[('H9_CP_Pi_USB_A_plug0', 1315.2581), ('H9_CP_Pi_USB_A_plug1', 1315.2581)]",0
+bench,saddle_M3_1,saddle,stage,insert,0,[],0
+bench,saddle_M3_1,saddle,stage,extension,0,[],0
+bench,saddle_M3_1,saddle,stage,handle,0,[],0
+bench,saddle_M3_1,saddle,late,insert,0,[],0
+bench,saddle_M3_1,saddle,late,extension,0,[],0
+bench,saddle_M3_1,saddle,late,handle,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,extension,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,late,insert,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,late,extension,1,"[('crown', 128.5076)]",0
+bench,"bench_M6(-62.5, -112.5)",grid,late,handle,2,"[('H9_panel_5', 282.3997), ('S5_upper', 0.0077)]",0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,extension,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,late,insert,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,late,extension,1,"[('crown', 128.5076)]",0
+bench,"bench_M6(-62.5, 112.5)",grid,late,handle,1,"[('H9_panel_3', 282.7269)]",0
+bench,"bench_M6(62.5, -112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,stage,extension,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,late,insert,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,late,extension,1,"[('crown', 62.1992)]",0
+bench,"bench_M6(62.5, -112.5)",grid,late,handle,1,"[('H9_panel_7', 282.7266)]",0
+bench,"bench_M6(62.5, 112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,stage,extension,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,late,insert,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,late,extension,1,"[('crown', 62.1992)]",0
+bench,"bench_M6(62.5, 112.5)",grid,late,handle,1,"[('C7_blind_panel', 282.7269)]",0
+bench,foot_M4_0,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_0,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_0,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_0,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_0,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_0,offboard spacers,late,handle,0,[],0
+bench,upper_M4_0,upper plate,stage,insert,0,[],0
+bench,upper_M4_0,upper plate,stage,extension,0,[],0
+bench,upper_M4_0,upper plate,stage,handle,0,[],0
+bench,upper_M4_0,upper plate,late,insert,1,"[('crown', 78.3437)]",0
+bench,upper_M4_0,upper plate,late,extension,1,"[('crown', 43.1027)]",0
+bench,upper_M4_0,upper plate,late,handle,3,"[('R5_lid', 2133.9371), ('E5_fascia', 215.2859), ('C7_blind_panel', 131.7695)]",0
+bench,foot_M4_1,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_1,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_1,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_1,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_1,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_1,offboard spacers,late,handle,0,[],0
+bench,upper_M4_1,upper plate,stage,insert,0,[],0
+bench,upper_M4_1,upper plate,stage,extension,0,[],0
+bench,upper_M4_1,upper plate,stage,handle,0,[],0
+bench,upper_M4_1,upper plate,late,insert,1,"[('crown', 181.4584)]",0
+bench,upper_M4_1,upper plate,late,extension,1,"[('crown', 98.5203)]",0
+bench,upper_M4_1,upper plate,late,handle,4,"[('R5_panel_2', 2133.9142), ('R5_insert_2', 54.4375), ('R5_button_2', 145.5374), ('R5_lid', 2098.7793)]",0
+bench,foot_M4_2,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_2,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_2,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_2,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_2,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_2,offboard spacers,late,handle,0,[],0
+bench,upper_M4_2,upper plate,stage,insert,0,[],0
+bench,upper_M4_2,upper plate,stage,extension,0,[],0
+bench,upper_M4_2,upper plate,stage,handle,0,[],0
+bench,upper_M4_2,upper plate,late,insert,1,"[('crown', 79.388)]",0
+bench,upper_M4_2,upper plate,late,extension,1,"[('crown', 43.1027)]",0
+bench,upper_M4_2,upper plate,late,handle,2,"[('H9_panel_3', 353.6156), ('R5_lid', 2133.9369)]",0
+bench,foot_M4_3,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_3,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_3,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_3,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_3,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_3,offboard spacers,late,handle,0,[],0
+bench,upper_M4_3,upper plate,stage,insert,0,[],0
+bench,upper_M4_3,upper plate,stage,extension,0,[],0
+bench,upper_M4_3,upper plate,stage,handle,0,[],0
+bench,upper_M4_3,upper plate,late,insert,2,"[('crown', 82.9077), ('H9_Pico_USB_audio_board', 23.7312)]",0
+bench,upper_M4_3,upper plate,late,extension,2,"[('crown', 43.1027), ('H9_Pico_USB_audio_board', 13.0015)]",0
+bench,upper_M4_3,upper plate,late,handle,5,"[('H9_Halo_carrier', 2095.4066), ('H9_Halo_diffuser_diaphragm', 17.4631), ('H9_Halo_rim_bead', 9.3162), ('R5_lid', 1917.1503), ('S5_upper', 336.052)]",0
+bench,foot_M4_4,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_4,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_4,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_4,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_4,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_4,offboard spacers,late,handle,0,[],0
+bench,upper_M4_4,upper plate,stage,insert,0,[],0
+bench,upper_M4_4,upper plate,stage,extension,0,[],0
+bench,upper_M4_4,upper plate,stage,handle,0,[],0
+bench,upper_M4_4,upper plate,late,insert,1,"[('crown', 181.4584)]",0
+bench,upper_M4_4,upper plate,late,extension,1,"[('crown', 98.5203)]",0
+bench,upper_M4_4,upper plate,late,handle,4,"[('R5_panel_6', 2133.9142), ('R5_insert_6', 54.4375), ('R5_button_6', 145.5374), ('R5_lid', 2098.7795)]",0
+bench,foot_M4_5,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_5,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_5,offboard spacers,stage,handle,0,[],0
+bench,foot_M4_5,offboard spacers,late,insert,1,"[('grid', 589.7398)]",0
+bench,foot_M4_5,offboard spacers,late,extension,1,"[('grid', 297.7287)]",0
+bench,foot_M4_5,offboard spacers,late,handle,0,[],0
+bench,upper_M4_5,upper plate,stage,insert,0,[],0
+bench,upper_M4_5,upper plate,stage,extension,0,[],0
+bench,upper_M4_5,upper plate,stage,handle,0,[],0
+bench,upper_M4_5,upper plate,late,insert,1,"[('crown', 78.3437)]",0
+bench,upper_M4_5,upper plate,late,extension,1,"[('crown', 43.1027)]",0
+bench,upper_M4_5,upper plate,late,handle,3,"[('H9_panel_7', 131.7695), ('R5_lid', 2133.9371), ('E5_fascia', 215.2859)]",0
+vehicle,stay_M5_-1_-1,offboard stays,stage,insert,0,[],0
+vehicle,stay_M5_-1_-1,offboard stays,stage,extension,0,[],0
+vehicle,stay_M5_-1_-1,offboard stays,stage,handle,0,[],0
+vehicle,stay_M5_-1_-1,offboard stays,late,insert,3,"[('1147-rib-20', 24.3995), ('1257-rib-20_R_receiver', 161.7414), ('2014-C30_post_R0', 37.0965)]",0
+vehicle,stay_M5_-1_-1,offboard stays,late,extension,2,"[('1257-rib-20_R_receiver', 1114.4741), ('1258-rib-20_R_bridge_M5_0', 30.6135)]",0
+vehicle,stay_M5_-1_-1,offboard stays,late,handle,11,"[('1503-C24F_ear_R696', 5424.8029), ('1505-C24F_M5x12_R696', 76.475), ('1506-C24F_14122_R696', 100.239), ('1552-C24S_sleeve_R657', 169.5573), ('1554-C24S_M5x25_R657', 67.8254), ('1555-C24S_14122_R657', 100.239), ('1556-C24S_sleeve_R678', 169.5573), ('1558-C24S_M5x25_R678', 67.8254), ('1559-C24S_14122_R678', 100.239), ('1744-E25_KX', 4031.6746), ('2014-C30_post_R0', 7930.3667)]",0
+vehicle,stay_M5_1_-1,offboard stays,stage,insert,0,[],0
+vehicle,stay_M5_1_-1,offboard stays,stage,extension,0,[],0
+vehicle,stay_M5_1_-1,offboard stays,stage,handle,0,[],0
+vehicle,stay_M5_1_-1,offboard stays,late,insert,3,"[('1148-rib-21', 24.3996), ('1282-rib-21_R_receiver', 161.7414), ('2015-C30_post_R1', 37.0965)]",0
+vehicle,stay_M5_1_-1,offboard stays,late,extension,2,"[('1282-rib-21_R_receiver', 1114.4746), ('1285-rib-21_R_bridge_M5_1', 30.612)]",0
+vehicle,stay_M5_1_-1,offboard stays,late,handle,1,"[('2015-C30_post_R1', 7930.3667)]",0
+vehicle,stay_M5_-1_1,offboard stays,stage,insert,0,[],0
+vehicle,stay_M5_-1_1,offboard stays,stage,extension,0,[],0
+vehicle,stay_M5_-1_1,offboard stays,stage,handle,0,[],0
+vehicle,stay_M5_-1_1,offboard stays,late,insert,1,"[('1147-rib-20', 24.3995)]",0
+vehicle,stay_M5_-1_1,offboard stays,late,extension,0,[],0
+vehicle,stay_M5_-1_1,offboard stays,late,handle,12,"[('1512-C24F_ear_L696', 4054.695), ('1513-C24F_washer_L696', 31.9692), ('1514-C24F_M5x12_L696', 257.6202), ('1515-C24F_14122_L696', 82.4059), ('1560-C24S_sleeve_L657', 655.8631), ('1562-C24S_M5x35_L657', 180.9006), ('1563-C24S_14122_L657', 82.4059), ('1564-C24S_sleeve_L678', 655.8631), ('1566-C24S_M5x35_L678', 180.9006), ('1567-C24S_14122_L678', 82.4059), ('1746-E25_KY', 4031.6746), ('2012-C30_post_L0', 3102.9023)]",0
+vehicle,stay_M5_1_1,offboard stays,stage,insert,0,[],0
+vehicle,stay_M5_1_1,offboard stays,stage,extension,0,[],0
+vehicle,stay_M5_1_1,offboard stays,stage,handle,0,[],0
+vehicle,stay_M5_1_1,offboard stays,late,insert,1,"[('1148-rib-21', 24.3996)]",0
+vehicle,stay_M5_1_1,offboard stays,late,extension,0,[],0
+vehicle,stay_M5_1_1,offboard stays,late,handle,1,"[('2013-C30_post_L1', 3102.9023)]",0
+vehicle,mount_M4_0,crown,stage,insert,0,[],0
+vehicle,mount_M4_0,crown,stage,extension,0,[],0
+vehicle,mount_M4_0,crown,stage,handle,0,[],0
+vehicle,mount_M4_0,crown,late,insert,0,[],0
+vehicle,mount_M4_0,crown,late,extension,5,"[('H9_CP_logic_Pololu5671', 26.0919), ('H9_CP_logic_cap_5', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_Pi_RJ45', 224.3568)]",0
+vehicle,mount_M4_0,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1085.093), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,mount_M4_1,crown,stage,insert,0,[],0
+vehicle,mount_M4_1,crown,stage,extension,0,[],0
+vehicle,mount_M4_1,crown,stage,handle,0,[],0
+vehicle,mount_M4_1,crown,late,insert,0,[],0
+vehicle,mount_M4_1,crown,late,extension,3,"[('H9_CP_shelf', 29.6359), ('H9_CP_Pi4B_2GB', 0.7369), ('H9_CP_bridge', 0.9212)]",0
+vehicle,mount_M4_1,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 272.642), ('H9_opticV_duct', 1212.9513), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,mount_M4_2,crown,stage,insert,0,[],0
+vehicle,mount_M4_2,crown,stage,extension,0,[],0
+vehicle,mount_M4_2,crown,stage,handle,0,[],0
+vehicle,mount_M4_2,crown,late,insert,0,[],0
+vehicle,mount_M4_2,crown,late,extension,12,"[('H9_CP_mast_Pololu5671', 26.0919), ('H9_CP_mast_cap_4', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_Pi_radio', 25.3606), ('H9_CP_fan_M3x16_1', 18.5444), ('H9_CP_fan_nut_1', 10.3895), ('H9_CP_bridge', 24.2176), ('H9_CP_NF_A4x10_5V', 101.8019), ('H9_CP_fan_rotor', 0.0169), ('H9_opticV_duct', 133.3479), ('H9_opticV_fan_seal', 5.5999)]",0
+vehicle,mount_M4_2,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1313.305), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,mount_M4_3,crown,stage,insert,0,[],0
+vehicle,mount_M4_3,crown,stage,extension,0,[],0
+vehicle,mount_M4_3,crown,stage,handle,0,[],0
+vehicle,mount_M4_3,crown,late,insert,0,[],0
+vehicle,mount_M4_3,crown,late,extension,10,"[('H9_CP_mast_Pololu5671', 26.0919), ('H9_CP_mast_cap_5', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904), ('H9_CP_fan_M3x16_0', 18.5444), ('H9_CP_fan_nut_0', 10.3895), ('H9_CP_bridge', 24.2176), ('H9_CP_NF_A4x10_5V', 101.8019), ('H9_opticV_duct', 133.3479), ('H9_opticV_fan_seal', 5.5999)]",0
+vehicle,mount_M4_3,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1313.306), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,mount_M4_4,crown,stage,insert,0,[],0
+vehicle,mount_M4_4,crown,stage,extension,0,[],0
+vehicle,mount_M4_4,crown,stage,handle,0,[],0
+vehicle,mount_M4_4,crown,late,insert,0,[],0
+vehicle,mount_M4_4,crown,late,extension,4,"[('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 0.7369), ('H9_CP_Pi_HDMI1', 8.6201), ('H9_CP_bridge', 0.9212)]",0
+vehicle,mount_M4_4,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 272.642), ('H9_opticV_duct', 1212.9511), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,mount_M4_5,crown,stage,insert,0,[],0
+vehicle,mount_M4_5,crown,stage,extension,0,[],0
+vehicle,mount_M4_5,crown,stage,handle,0,[],0
+vehicle,mount_M4_5,crown,late,insert,0,[],0
+vehicle,mount_M4_5,crown,late,extension,4,"[('H9_CP_logic_Pololu5671', 26.0919), ('H9_CP_logic_cap_4', 62.2655), ('H9_CP_shelf', 33.2381), ('H9_CP_Pi4B_2GB', 26.5904)]",0
+vehicle,mount_M4_5,crown,late,handle,5,"[('H9_lid_rim', 393.7565), ('H9_opticV_grille', 259.926), ('H9_opticV_duct', 1085.0932), ('H9_opticV_duct_tape', 57.3349), ('R5_lid', 967.1719)]",0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,stage,insert,0,[],0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,stage,extension,0,[],0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,stage,handle,0,[],0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,late,insert,0,[],0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,late,extension,4,"[('crown', 83.1934), ('H9_skin_nut_3_0', 15.0574), ('H9_panel_3', 61.8263), ('H12_M3_3_0', 41.5681)]",0
+vehicle,1661-U24_neck-1_M5x16_0,frame top,late,handle,1,"[('H9_panel_3', 1455.9755)]",0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,stage,insert,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,stage,extension,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,stage,handle,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,late,insert,1,"[('N9_door_-1_-1', 36.0109)]",0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,late,extension,5,"[('crown', 74.5291), ('N9_door_-1_-1', 5.3753), ('H9_skin_nut_5_0', 18.0697), ('H9_panel_5', 55.1617), ('H12_M3_5_0', 67.5885)]",0
+vehicle,1662-U24_neck-1_M5x16_1,frame top,late,handle,2,"[('H9_panel_5', 1932.9788), ('S5_upper', 201.5159)]",0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,stage,insert,0,[],0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,stage,extension,0,[],0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,stage,handle,0,[],0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,late,insert,0,[],0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,late,extension,2,"[('crown', 95.0332), ('H9_panel_5', 42.1124)]",0
+vehicle,1663-U24_neck-1_M5x16_2,frame top,late,handle,2,"[('H9_panel_5', 778.6602), ('R5_panel_6', 87.9665)]",0
+vehicle,1669-U24_neck1_M5x16_0,frame top,stage,insert,0,[],0
+vehicle,1669-U24_neck1_M5x16_0,frame top,stage,extension,0,[],0
+vehicle,1669-U24_neck1_M5x16_0,frame top,stage,handle,0,[],0
+vehicle,1669-U24_neck1_M5x16_0,frame top,late,insert,0,[],0
+vehicle,1669-U24_neck1_M5x16_0,frame top,late,extension,4,"[('crown', 83.1934), ('H9_skin_nut_1_1', 15.0574), ('C7_blind_panel', 61.8263), ('H12_M3_1_1', 41.5681)]",0
+vehicle,1669-U24_neck1_M5x16_0,frame top,late,handle,1,"[('C7_blind_panel', 1456.0228)]",0
+vehicle,1670-U24_neck1_M5x16_1,frame top,stage,insert,0,[],0
+vehicle,1670-U24_neck1_M5x16_1,frame top,stage,extension,0,[],0
+vehicle,1670-U24_neck1_M5x16_1,frame top,stage,handle,0,[],0
+vehicle,1670-U24_neck1_M5x16_1,frame top,late,insert,0,[],0
+vehicle,1670-U24_neck1_M5x16_1,frame top,late,extension,2,"[('crown', 95.0332), ('H9_panel_7', 42.1124)]",0
+vehicle,1670-U24_neck1_M5x16_1,frame top,late,handle,2,"[('H9_panel_7', 778.6616), ('R5_panel_6', 87.9665)]",0
+vehicle,1671-U24_neck1_M5x16_2,frame top,stage,insert,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,frame top,stage,extension,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,frame top,stage,handle,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,frame top,late,insert,1,"[('N9_door_1_-1', 36.0109)]",0
+vehicle,1671-U24_neck1_M5x16_2,frame top,late,extension,3,"[('crown', 95.0332), ('N9_door_1_-1', 5.3753), ('H9_panel_7', 71.2749)]",0
+vehicle,1671-U24_neck1_M5x16_2,frame top,late,handle,2,"[('H9_panel_7', 2187.8304), ('H9_opticV_back', 2.8614)]",0
+vehicle,fork_M3_-1,offboard fork,stage,insert,0,[],0
+vehicle,fork_M3_-1,offboard fork,stage,extension,1,"[('fork', 49.8571)]",0
+vehicle,fork_M3_-1,offboard fork,stage,handle,0,[],0
+vehicle,fork_M3_-1,offboard fork,late,insert,0,[],0
+vehicle,fork_M3_-1,offboard fork,late,extension,1,"[('fork', 49.8571)]",0
+vehicle,fork_M3_-1,offboard fork,late,handle,2,"[('1752-E25_WA1', 19700.8097), ('1753-E25_WA2', 30803.3976)]",0
+vehicle,fork_M3_1,offboard fork,stage,insert,0,[],0
+vehicle,fork_M3_1,offboard fork,stage,extension,1,"[('fork', 49.8571)]",0
+vehicle,fork_M3_1,offboard fork,stage,handle,0,[],0
+vehicle,fork_M3_1,offboard fork,late,insert,0,[],0
+vehicle,fork_M3_1,offboard fork,late,extension,1,"[('fork', 49.8571)]",0
+vehicle,fork_M3_1,offboard fork,late,handle,2,"[('1752-E25_WA1', 21184.8252), ('1753-E25_WA2', 34202.501)]",0
+vehicle,case_M4_0,drive feet,stage,insert,0,[],0
+vehicle,case_M4_0,drive feet,stage,extension,0,[],0
+vehicle,case_M4_0,drive feet,stage,handle,0,[],0
+vehicle,case_M4_0,drive feet,late,insert,0,[],0
+vehicle,case_M4_0,drive feet,late,extension,1,"[('crown', 43.1027)]",0
+vehicle,case_M4_0,drive feet,late,handle,3,"[('H9_CP_shelf', 319.1612), ('H9_CP_Pi4B_2GB', 69.9745), ('H9_CP_Pi_RJ45', 768.6468)]",0
+vehicle,case_M4_1,drive feet,stage,insert,0,[],0
+vehicle,case_M4_1,drive feet,stage,extension,0,[],0
+vehicle,case_M4_1,drive feet,stage,handle,0,[],0
+vehicle,case_M4_1,drive feet,late,insert,0,[],0
+vehicle,case_M4_1,drive feet,late,extension,1,"[('crown', 98.5203)]",0
+vehicle,case_M4_1,drive feet,late,handle,0,[],0
+vehicle,case_M4_2,drive feet,stage,insert,0,[],0
+vehicle,case_M4_2,drive feet,stage,extension,0,[],0
+vehicle,case_M4_2,drive feet,stage,handle,0,[],0
+vehicle,case_M4_2,drive feet,late,insert,0,[],0
+vehicle,case_M4_2,drive feet,late,extension,1,"[('crown', 43.1027)]",0
+vehicle,case_M4_2,drive feet,late,handle,7,"[('H9_CP_Pi_support_1', 106.615), ('H9_CP_Pi_base_M25x5_1', 62.8428), ('H9_CP_bridge_post_1', 360.1699), ('H9_CP_bridge_M25x6_1', 67.7515), ('H9_CP_shelf', 306.8462), ('H9_CP_Pi4B_2GB', 60.8136), ('H9_CP_bridge', 86.1159)]",0
+vehicle,case_M4_3,drive feet,stage,insert,0,[],0
+vehicle,case_M4_3,drive feet,stage,extension,0,[],0
+vehicle,case_M4_3,drive feet,stage,handle,0,[],0
+vehicle,case_M4_3,drive feet,late,insert,0,[],0
+vehicle,case_M4_3,drive feet,late,extension,2,"[('crown', 43.1027), ('H9_Pico_USB_audio_board', 13.0015)]",0
+vehicle,case_M4_3,drive feet,late,handle,14,"[('H9_Halo_carrier', 830.8563), ('H9_RGB_tape', 37.0806), ('H9_1586_RGB_PCB', 211.9516), ('H9_Halo_LED_00', 39.5551), ('H9_Halo_LED_01', 40.0), ('H9_Halo_LED_02', 29.7209), ('H9_CP_Pi_support_0', 106.615), ('H9_CP_Pi_base_M25x5_0', 62.8428), ('H9_CP_bridge_post_0', 360.1699), ('H9_CP_bridge_M25x6_0', 67.7515), ('H9_CP_shelf', 306.8462), ('H9_CP_Pi4B_2GB', 60.8136), ('H9_CP_bridge', 86.1159), ('H9_CP_Pi_USB_C_plug', 32.216)]",0
+vehicle,case_M4_4,drive feet,stage,insert,0,[],0
+vehicle,case_M4_4,drive feet,stage,extension,0,[],0
+vehicle,case_M4_4,drive feet,stage,handle,0,[],0
+vehicle,case_M4_4,drive feet,late,insert,0,[],0
+vehicle,case_M4_4,drive feet,late,extension,1,"[('crown', 98.5203)]",0
+vehicle,case_M4_4,drive feet,late,handle,0,[],0
+vehicle,case_M4_5,drive feet,stage,insert,0,[],0
+vehicle,case_M4_5,drive feet,stage,extension,0,[],0
+vehicle,case_M4_5,drive feet,stage,handle,0,[],0
+vehicle,case_M4_5,drive feet,late,insert,0,[],0
+vehicle,case_M4_5,drive feet,late,extension,1,"[('crown', 43.1027)]",0
+vehicle,case_M4_5,drive feet,late,handle,5,"[('H9_CP_shelf', 319.1612), ('H9_CP_Pi4B_2GB', 69.9745), ('H9_CP_Pi_USB2', 961.5387), ('H9_CP_Pi_USB_A_plug0', 1457.7239), ('H9_CP_Pi_USB_A_plug1', 1457.7239)]",0
+vehicle,outer_M3_0,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_0,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_0,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_0,cartridge outer,late,insert,0,[],0
+vehicle,outer_M3_0,cartridge outer,late,extension,0,[],0
+vehicle,outer_M3_0,cartridge outer,late,handle,4,"[('H9_lid_rim', 29.3832), ('R5_pickup_2', 54.4375), ('R5_lid', 2445.8936), ('E5_fascia', 44.0285)]",0
+vehicle,outer_M3_1,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_1,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_1,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_1,cartridge outer,late,insert,1,"[('crown', 113.0973)]",0
+vehicle,outer_M3_1,cartridge outer,late,extension,2,"[('crown', 58.088), ('H9_CP_shelf', 10.9669)]",0
+vehicle,outer_M3_1,cartridge outer,late,handle,3,"[('H9_lid_rim', 29.3832), ('R5_lid', 2154.9821), ('C7_blind_panel', 44.0285)]",0
+vehicle,outer_M3_2,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_2,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_2,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_2,cartridge outer,late,insert,1,"[('crown', 113.0973)]",0
+vehicle,outer_M3_2,cartridge outer,late,extension,1,"[('crown', 58.088)]",0
+vehicle,outer_M3_2,cartridge outer,late,handle,5,"[('H9_lid_rim', 29.3832), ('R5_panel_2', 1323.8703), ('R5_insert_2', 54.4375), ('R5_button_2', 145.5374), ('R5_lid', 2119.8246)]",0
+vehicle,outer_M3_3,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_3,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_3,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_3,cartridge outer,late,insert,1,"[('crown', 49.4801)]",0
+vehicle,outer_M3_3,cartridge outer,late,extension,2,"[('crown', 25.4135), ('H9_CP_shelf', 10.9669)]",0
+vehicle,outer_M3_3,cartridge outer,late,handle,3,"[('H9_panel_3', 44.0285), ('H9_lid_rim', 29.3832), ('R5_lid', 2154.9821)]",0
+vehicle,outer_M3_4,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_4,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_4,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_4,cartridge outer,late,insert,1,"[('crown', 113.0973)]",0
+vehicle,outer_M3_4,cartridge outer,late,extension,1,"[('crown', 58.088)]",0
+vehicle,outer_M3_4,cartridge outer,late,handle,4,"[('H9_lid_rim', 29.3832), ('R5_pickup_6', 54.4375), ('R5_lid', 2445.8936), ('S5_upper', 44.0278)]",0
+vehicle,outer_M3_5,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_5,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_5,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_5,cartridge outer,late,insert,2,"[('crown', 49.4801), ('H9_Pico_USB_audio_board', 28.2743)]",0
+vehicle,outer_M3_5,cartridge outer,late,extension,4,"[('crown', 25.4135), ('H9_Pico_USB_audio_board', 14.522), ('H9_CP_shelf', 10.9669), ('H9_CP_Pi_USB_C_plug', 65.7133)]",0
+vehicle,outer_M3_5,cartridge outer,late,handle,4,"[('H9_panel_5', 0.0278), ('H9_lid_rim', 29.3832), ('R5_lid', 2154.9821), ('S5_upper', 43.9638)]",0
+vehicle,outer_M3_6,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_6,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_6,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_6,cartridge outer,late,insert,1,"[('crown', 113.0973)]",0
+vehicle,outer_M3_6,cartridge outer,late,extension,1,"[('crown', 58.088)]",0
+vehicle,outer_M3_6,cartridge outer,late,handle,5,"[('H9_lid_rim', 29.3832), ('R5_panel_6', 1323.8703), ('R5_insert_6', 54.4375), ('R5_button_6', 145.5374), ('R5_lid', 2119.8246)]",0
+vehicle,outer_M3_7,cartridge outer,stage,insert,0,[],0
+vehicle,outer_M3_7,cartridge outer,stage,extension,0,[],0
+vehicle,outer_M3_7,cartridge outer,stage,handle,0,[],0
+vehicle,outer_M3_7,cartridge outer,late,insert,1,"[('crown', 113.0973)]",0
+vehicle,outer_M3_7,cartridge outer,late,extension,2,"[('crown', 58.088), ('H9_CP_shelf', 10.9669)]",0
+vehicle,outer_M3_7,cartridge outer,late,handle,3,"[('H9_panel_7', 44.0285), ('H9_lid_rim', 29.3832), ('R5_lid', 2154.9821)]",0
+vehicle,inner_M4_0,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_0,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_0,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_0,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_0,cartridge inner,late,extension,7,"[('crown', 98.5203), ('H9_CP_logic_Pololu5671', 38.6692), ('H9_CP_logic_choke_0', 38.5288), ('H9_CP_logic_choke_1', 38.5288), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_bridge', 24.6301)]",0
+vehicle,inner_M4_0,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 350.9093), ('H9_opticV_duct', 1582.1975), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_1,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_1,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_1,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_1,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_1,cartridge inner,late,extension,6,"[('crown', 98.5203), ('H9_CP_logic_Pololu5671', 38.6692), ('H9_CP_logic_cap_3', 59.0707), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_bridge', 49.2602)]",0
+vehicle,inner_M4_1,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 368.5603), ('H9_opticV_duct', 1633.3304), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_2,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_2,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_2,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_2,cartridge inner,late,insert,2,"[('mount_M4_1', 1.7426), ('crown', 174.0704)]",0
+vehicle,inner_M4_2,cartridge inner,late,extension,9,"[('mount_M4_1', 0.0407), ('crown', 98.3464), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_Pi_GPIO', 45.0055), ('H9_CP_GPIO_row_0', 4.9349), ('H9_CP_GPIO_row_1', 0.5313), ('H9_CP_bridge', 49.2602), ('H9_opticV_duct', 1.6232)]",0
+vehicle,inner_M4_2,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 386.9646), ('H9_opticV_duct', 1737.5618), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_3,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_3,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_3,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_3,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_3,cartridge inner,late,extension,10,"[('crown', 98.5203), ('H9_CP_mast_Pololu5671', 38.6692), ('H9_CP_mast_cap_2', 59.0707), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_bridge', 3.341), ('H9_CP_NF_A4x10_5V', 12.2932), ('H9_CP_fan_rotor', 11.1419), ('H9_opticV_duct', 7.7078), ('H9_opticV_fan_seal', 1.826)]",0
+vehicle,inner_M4_3,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 368.5603), ('H9_opticV_duct', 1801.6994), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_4,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_4,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_4,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_4,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_4,cartridge inner,late,extension,10,"[('crown', 98.5203), ('H9_CP_mast_Pololu5671', 38.6692), ('H9_CP_mast_choke_0', 38.5288), ('H9_CP_mast_choke_1', 38.5288), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_Pi_BCM2711', 2.9961), ('H9_CP_Adafruit3082', 3.5407), ('H9_CP_NF_A4x10_5V', 7.9355), ('H9_CP_fan_rotor', 40.4536)]",0
+vehicle,inner_M4_4,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 350.9093), ('H9_opticV_duct', 1798.887), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_5,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_5,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_5,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_5,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_5,cartridge inner,late,extension,10,"[('crown', 98.5203), ('H9_CP_mast_Pololu5671', 38.6692), ('H9_CP_mast_cap_3', 59.0707), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_bridge', 3.341), ('H9_CP_NF_A4x10_5V', 12.2932), ('H9_CP_fan_rotor', 3.7696), ('H9_opticV_duct', 7.8383), ('H9_opticV_fan_seal', 1.826)]",0
+vehicle,inner_M4_5,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 368.5603), ('H9_opticV_duct', 1801.699), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_6,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_6,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_6,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_6,cartridge inner,late,insert,2,"[('mount_M4_4', 1.7426), ('crown', 174.0702)]",0
+vehicle,inner_M4_6,cartridge inner,late,extension,8,"[('mount_M4_4', 0.0407), ('crown', 98.3464), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_Pi_HDMI1', 44.4315), ('H9_CP_Pi_CSI', 2.8053), ('H9_CP_bridge', 49.2602), ('H9_opticV_duct', 1.6232)]",0
+vehicle,inner_M4_6,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 386.9646), ('H9_opticV_duct', 1737.5626), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,inner_M4_7,cartridge inner,stage,insert,0,[],0
+vehicle,inner_M4_7,cartridge inner,stage,extension,0,[],0
+vehicle,inner_M4_7,cartridge inner,stage,handle,0,[],0
+vehicle,inner_M4_7,cartridge inner,late,insert,1,"[('crown', 176.7146)]",0
+vehicle,inner_M4_7,cartridge inner,late,extension,7,"[('crown', 98.5203), ('H9_CP_logic_Pololu5671', 38.6692), ('H9_CP_logic_cap_2', 59.0707), ('H9_CP_shelf', 49.2602), ('H9_CP_Pi4B_2GB', 39.4081), ('H9_CP_Pi_AV', 27.3672), ('H9_CP_bridge', 49.2602)]",0
+vehicle,inner_M4_7,cartridge inner,late,handle,5,"[('H9_lid_rim', 273.3494), ('H9_opticV_grille', 368.5603), ('H9_opticV_duct', 1633.33), ('H9_opticV_duct_tape', 59.1185), ('R5_lid', 469.0682)]",0
+vehicle,driver_M3_0,shaft before slip unit,stage,insert,0,[],0
+vehicle,driver_M3_0,shaft before slip unit,stage,extension,0,[],0
+vehicle,driver_M3_0,shaft before slip unit,stage,handle,0,[],0
+vehicle,driver_M3_0,shaft before slip unit,late,insert,0,[],0
+vehicle,driver_M3_0,shaft before slip unit,late,extension,0,[],0
+vehicle,driver_M3_0,shaft before slip unit,late,handle,2,"[('1750-E25_SR1', 30654.7647), ('1752-E25_WA1', 1804.5012)]",0
+vehicle,driver_M3_1,shaft before slip unit,stage,insert,0,[],0
+vehicle,driver_M3_1,shaft before slip unit,stage,extension,0,[],0
+vehicle,driver_M3_1,shaft before slip unit,stage,handle,0,[],0
+vehicle,driver_M3_1,shaft before slip unit,late,insert,0,[],0
+vehicle,driver_M3_1,shaft before slip unit,late,extension,0,[],0
+vehicle,driver_M3_1,shaft before slip unit,late,handle,2,"[('1751-E25_SR2', 30654.7647), ('1754-E25_WB1', 2454.7203)]",0
+vehicle,fork_M3_-1,offboard fork,short key,heading -45,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -40,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -35,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -30,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -25,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -20,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -15,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -10,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading -5,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 0,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 5,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 10,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 15,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 20,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 25,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 30,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 35,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 40,0,[],0
+vehicle,fork_M3_-1,offboard fork,short key,heading 45,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -45,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -40,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -35,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -30,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -25,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -20,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -15,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -10,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading -5,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 0,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 5,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 10,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 15,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 20,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 25,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 30,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 35,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 40,0,[],0
+vehicle,fork_M3_1,offboard fork,short key,heading 45,0,[],0

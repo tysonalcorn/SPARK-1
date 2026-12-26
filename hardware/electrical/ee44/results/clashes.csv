@@ -1,0 +1,2002 @@
+item,stage,obstacle,system,overlap_mm3,release
+flat Z460 X0,reference,987-T8_L1_leaf,08-shell,11482.4599555,0
+flat Z460 X0,reference,988-T8_L1_rear_L,08-shell,3292.0325884,0
+flat Z460 X0,reference,989-T8_L1_rear_R,08-shell,3292.0325884,0
+flat Z460 X0,reference,991-T8_U0_rear_L,08-shell,15914.88,0
+flat Z460 X0,reference,1100-TR_hatch,08-shell,64185.645143,0
+flat Z460 X0,reference,1144-rib-10,01-frame,31427.5141332,0
+flat Z460 X0,reference,1202-rib-10_R_gusset,01-frame,266.0464457,0
+flat Z460 X0,reference,1203-rib-10_R_rail_M5,01-frame,36.8122262,0
+flat Z460 X0,reference,1204-rib-10_R_rail_nut,01-frame,64.4343542,0
+flat Z460 X0,reference,1227-rib-11_R_gusset,01-frame,266.0464457,0
+flat Z460 X0,reference,1228-rib-11_R_rail_M5,01-frame,36.8122262,0
+flat Z460 X0,reference,1229-rib-11_R_rail_nut,01-frame,64.4343542,0
+flat Z460 X0,reference,1499-C24F_ear_R546,04-systems,429.8495559,0
+flat Z460 X0,reference,1508-C24F_ear_L546,04-systems,429.8495559,0
+flat Z460 X0,reference,1546-C24_tray,04-systems,1109.5437207,0
+flat Z460 X0,reference,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1577-J24_deck-71_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1579-J24_deck-37_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1581-J24_deck37_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1583-J24_deck71_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1585-J24_stop-54_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+flat Z460 X0,reference,1587-J24_stop54_nut,05-tray,184.0951377,0
+flat Z460 X0,reference,1588-H8_R0_back_M4,05-tray,329.8672286,0
+flat Z460 X0,reference,1589-H8_R0_hand_M4,05-tray,741.1645388,0
+flat Z460 X0,reference,1590-H8_R0_sleeve,05-tray,48.0940136,0
+flat Z460 X0,reference,1591-H8_R0_washer,05-tray,138.7327316,0
+flat Z460 X0,reference,1592-H8_R0_standoff,05-tray,7155.9125505,0
+flat Z460 X0,reference,1593-H8_R0_pad,05-tray,117.3315741,0
+flat Z460 X0,reference,1600-H8_L0_back_M4,05-tray,329.8672286,0
+flat Z460 X0,reference,1601-H8_L0_hand_M4,05-tray,741.1645388,0
+flat Z460 X0,reference,1602-H8_L0_sleeve,05-tray,48.0940136,0
+flat Z460 X0,reference,1603-H8_L0_washer,05-tray,138.7327316,0
+flat Z460 X0,reference,1604-H8_L0_standoff,05-tray,7155.9125505,0
+flat Z460 X0,reference,1605-H8_L0_pad,05-tray,117.3315741,0
+flat Z460 X0,reference,1612-T9_rear_R,01-frame,1736.2142603,0
+flat Z460 X0,reference,1619-T9_rear_R1_bolt,01-frame,291.8513811,0
+flat Z460 X0,reference,1620-J24_rearR1,01-frame,1245.1229503,0
+flat Z460 X0,reference,1626-J24_returnR1,01-frame,28.0,0
+flat Z460 X0,reference,1639-T9_rear_L,01-frame,1736.2142603,0
+flat Z460 X0,reference,1646-T9_rear_L1_bolt,01-frame,291.8513811,0
+flat Z460 X0,reference,1647-J24_rearL1,01-frame,1245.1229503,0
+flat Z460 X0,reference,1653-J24_returnL1,01-frame,28.0,0
+flat Z460 X0,reference,1683-T8_U0_rear_R,08-shell,15914.88,0
+flat Z460 X0,reference,1736-E25_UA,04-systems,599441.016,0
+flat Z460 X0,reference,1737-E25_UB,04-systems,38827.8,0
+flat Z460 X0,reference,1738-E25_UL,04-systems,38827.8,0
+flat Z460 X0,reference,1739-E25_back_A,04-systems,8081.2762229,0
+flat Z460 X0,reference,1740-E25_US,04-systems,38827.8,0
+flat Z460 X0,reference,1741-E25_UM,04-systems,57128.925,0
+flat Z460 X0,reference,1742-E25_back_B,04-systems,8045.2772763,0
+flat Z460 X0,reference,1860-T28_beam0,05-tray,9303.5124843,0
+flat Z460 X0,reference,1861-T28_M6x100_0,05-tray,2205.3980428,0
+flat Z460 X0,reference,1862-T28_beam1,05-tray,9303.5124843,0
+flat Z460 X0,reference,1863-T28_M6x100_1,05-tray,2205.3980428,0
+flat Z460 X0,reference,1864-T28_beam2,05-tray,9303.5124843,0
+flat Z460 X0,reference,1865-T28_M6x100_2,05-tray,2205.3980428,0
+flat Z460 X0,reference,1866-T28_beam3,05-tray,9303.5124843,0
+flat Z460 X0,reference,1867-T28_M6x100_3,05-tray,2205.3980428,0
+flat Z460 X0,reference,1962-R28_rib,01-frame,31427.5141332,0
+flat Z460 X0,reference,2007-T29_frame,05-tray,172909.8699867,0
+flat Z460 X0,reference,2008-T29_yoke,05-tray,1315.2730034,0
+manual height,reference,844-G9_L_cap0,08-shell,9.817477,0
+manual height,reference,845-G9_L_cap1,08-shell,9.817477,0
+manual height,reference,848-G9_R_cap0,08-shell,9.817477,0
+manual height,reference,849-G9_R_cap1,08-shell,9.817477,0
+manual height,reference,877-P9_L_back1,08-shell,31.9116777,0
+manual height,reference,878-P9_L_back2,08-shell,31.9116777,0
+manual height,reference,879-P9_L_back3,08-shell,31.9116777,0
+manual height,reference,880-P9_L_hex0,08-shell,12574.383287,0
+manual height,reference,881-P9_L_hex1,08-shell,12574.383287,0
+manual height,reference,882-P9_L_hex2,08-shell,12574.383287,0
+manual height,reference,883-P9_L_inner0,08-shell,324.4538355,0
+manual height,reference,884-P9_L_inner1,08-shell,324.4538355,0
+manual height,reference,885-P9_L_inner2,08-shell,324.4538355,0
+manual height,reference,886-P9_L_lid0,08-shell,30.7195297,0
+manual height,reference,887-P9_L_lid1,08-shell,30.7195297,0
+manual height,reference,888-P9_L_lid2,08-shell,30.7195297,0
+manual height,reference,889-P9_L_lid3,08-shell,30.7195297,0
+manual height,reference,890-P9_L_mid00_captive,08-shell,88.527604,0
+manual height,reference,891-P9_L_mid00_keeper,08-shell,6.2743415,0
+manual height,reference,892-P9_L_mid01_captive,08-shell,88.527604,0
+manual height,reference,893-P9_L_mid01_keeper,08-shell,6.2743415,0
+manual height,reference,894-P9_L_mid10_captive,08-shell,88.527604,0
+manual height,reference,895-P9_L_mid10_keeper,08-shell,6.2743415,0
+manual height,reference,896-P9_L_mid11_captive,08-shell,88.527604,0
+manual height,reference,897-P9_L_mid11_keeper,08-shell,6.2743415,0
+manual height,reference,898-P9_L_nose00_captive,08-shell,88.527604,0
+manual height,reference,899-P9_L_nose00_keeper,08-shell,6.2743415,0
+manual height,reference,902-P9_L_nose10_captive,08-shell,88.527604,0
+manual height,reference,903-P9_L_nose10_keeper,08-shell,6.2743415,0
+manual height,reference,906-P9_L_outer0,08-shell,324.4538355,0
+manual height,reference,907-P9_L_outer1,08-shell,324.4538355,0
+manual height,reference,908-P9_L_outer2,08-shell,324.4538355,0
+manual height,reference,909-P9_L_rail,08-shell,118466.1612975,0
+manual height,reference,914-P9_L_tail00_captive,08-shell,88.527604,0
+manual height,reference,915-P9_L_tail00_keeper,08-shell,6.2743415,0
+manual height,reference,916-P9_L_tail01_captive,08-shell,88.527604,0
+manual height,reference,917-P9_L_tail01_keeper,08-shell,6.2743415,0
+manual height,reference,918-P9_L_tail10_captive,08-shell,88.527604,0
+manual height,reference,919-P9_L_tail10_keeper,08-shell,6.2743415,0
+manual height,reference,920-P9_L_tail11_captive,08-shell,88.527604,0
+manual height,reference,921-P9_L_tail11_keeper,08-shell,6.2743415,0
+manual height,reference,923-P9_R_back1,08-shell,31.9116777,0
+manual height,reference,924-P9_R_back2,08-shell,31.9116777,0
+manual height,reference,925-P9_R_back3,08-shell,31.9116777,0
+manual height,reference,926-P9_R_hex0,08-shell,12574.383287,0
+manual height,reference,927-P9_R_hex1,08-shell,12574.383287,0
+manual height,reference,928-P9_R_hex2,08-shell,12574.383287,0
+manual height,reference,929-P9_R_inner0,08-shell,324.4538355,0
+manual height,reference,930-P9_R_inner1,08-shell,324.4538355,0
+manual height,reference,931-P9_R_inner2,08-shell,324.4538355,0
+manual height,reference,932-P9_R_lid0,08-shell,30.7195297,0
+manual height,reference,933-P9_R_lid1,08-shell,30.7195297,0
+manual height,reference,934-P9_R_lid2,08-shell,30.7195297,0
+manual height,reference,935-P9_R_lid3,08-shell,30.7195297,0
+manual height,reference,936-P9_R_mid00_captive,08-shell,88.527604,0
+manual height,reference,937-P9_R_mid00_keeper,08-shell,6.2743415,0
+manual height,reference,938-P9_R_mid01_captive,08-shell,88.527604,0
+manual height,reference,939-P9_R_mid01_keeper,08-shell,6.2743415,0
+manual height,reference,940-P9_R_mid10_captive,08-shell,88.527604,0
+manual height,reference,941-P9_R_mid10_keeper,08-shell,6.2743415,0
+manual height,reference,942-P9_R_mid11_captive,08-shell,88.527604,0
+manual height,reference,943-P9_R_mid11_keeper,08-shell,6.2743415,0
+manual height,reference,944-P9_R_nose00_captive,08-shell,88.527604,0
+manual height,reference,945-P9_R_nose00_keeper,08-shell,6.2743415,0
+manual height,reference,948-P9_R_nose10_captive,08-shell,88.527604,0
+manual height,reference,949-P9_R_nose10_keeper,08-shell,6.2743415,0
+manual height,reference,952-P9_R_outer0,08-shell,324.4538355,0
+manual height,reference,953-P9_R_outer1,08-shell,324.4538355,0
+manual height,reference,954-P9_R_outer2,08-shell,324.4538355,0
+manual height,reference,955-P9_R_rail,08-shell,118466.1612975,0
+manual height,reference,960-P9_R_tail00_captive,08-shell,88.527604,0
+manual height,reference,961-P9_R_tail00_keeper,08-shell,6.2743415,0
+manual height,reference,962-P9_R_tail01_captive,08-shell,88.527604,0
+manual height,reference,963-P9_R_tail01_keeper,08-shell,6.2743415,0
+manual height,reference,964-P9_R_tail10_captive,08-shell,88.527604,0
+manual height,reference,965-P9_R_tail10_keeper,08-shell,6.2743415,0
+manual height,reference,966-P9_R_tail11_captive,08-shell,88.527604,0
+manual height,reference,967-P9_R_tail11_keeper,08-shell,6.2743415,0
+manual height,reference,981-S9_cap0,08-shell,51662.3999997,0
+manual height,reference,982-S9_cap1,08-shell,51662.3999997,0
+manual height,reference,985-T8_L1_front_L,08-shell,56998.594969,0
+manual height,reference,986-T8_L1_front_R,08-shell,56998.5888108,0
+manual height,reference,987-T8_L1_leaf,08-shell,97508.6631272,0
+manual height,reference,988-T8_L1_rear_L,08-shell,107602.2198149,0
+manual height,reference,989-T8_L1_rear_R,08-shell,107602.3474383,0
+manual height,reference,996-T9_L0_rear_L_0_M3,08-shell,71.9538248,0
+manual height,reference,997-T9_L0_rear_L_0_clip,08-shell,8.0475359,0
+manual height,reference,998-T9_L0_rear_L_1_M3,08-shell,71.9538248,0
+manual height,reference,999-T9_L0_rear_L_1_clip,08-shell,8.0475359,0
+manual height,reference,1000-T9_L0_rear_R_0_M3,08-shell,71.9538248,0
+manual height,reference,1001-T9_L0_rear_R_0_clip,08-shell,8.0475359,0
+manual height,reference,1002-T9_L0_rear_R_1_M3,08-shell,71.9538248,0
+manual height,reference,1003-T9_L0_rear_R_1_clip,08-shell,8.0475359,0
+manual height,reference,1004-T9_L1_front_L_0_M3,08-shell,71.9538248,0
+manual height,reference,1005-T9_L1_front_L_0_clip,08-shell,8.0475359,0
+manual height,reference,1006-T9_L1_front_L_0_tab,08-shell,2460.7440853,0
+manual height,reference,1010-T9_L1_front_R_0_M3,08-shell,71.9538248,0
+manual height,reference,1011-T9_L1_front_R_0_clip,08-shell,8.0475359,0
+manual height,reference,1012-T9_L1_front_R_0_tab,08-shell,2460.7440853,0
+manual height,reference,1016-T9_L1_leaf_0_M3,08-shell,71.9538248,0
+manual height,reference,1017-T9_L1_leaf_0_clip,08-shell,8.0475359,0
+manual height,reference,1020-T9_L1_leaf_2_M3,08-shell,71.9538248,0
+manual height,reference,1021-T9_L1_leaf_2_clip,08-shell,8.0475359,0
+manual height,reference,1024-T9_L1_rear_L_0_M3,08-shell,71.9538248,0
+manual height,reference,1025-T9_L1_rear_L_0_clip,08-shell,8.0475359,0
+manual height,reference,1026-T9_L1_rear_L_1_M3,08-shell,71.9538248,0
+manual height,reference,1027-T9_L1_rear_L_1_clip,08-shell,8.0475359,0
+manual height,reference,1028-T9_L1_rear_R_0_M3,08-shell,71.9538248,0
+manual height,reference,1029-T9_L1_rear_R_0_clip,08-shell,8.0475359,0
+manual height,reference,1030-T9_L1_rear_R_1_M3,08-shell,71.9538248,0
+manual height,reference,1031-T9_L1_rear_R_1_clip,08-shell,8.0475359,0
+manual height,reference,1108-W9_L_mid_crown,08-shell,152949.7779057,0
+manual height,reference,1109-W9_L_mid_door,08-shell,56525.1863093,0
+manual height,reference,1111-W9_L_nose_crown,08-shell,102482.9574613,0
+manual height,reference,1112-W9_L_nose_door,08-shell,29268.2596344,0
+manual height,reference,1115-W9_L_socket,08-shell,496.5598835,0
+manual height,reference,1116-W9_L_tail_crown,08-shell,103226.6936952,0
+manual height,reference,1117-W9_L_tail_door,08-shell,41637.5734536,0
+manual height,reference,1126-W9_R_mid_crown,08-shell,152949.7779057,0
+manual height,reference,1127-W9_R_mid_door,08-shell,56525.1863093,0
+manual height,reference,1129-W9_R_nose_crown,08-shell,102482.9574613,0
+manual height,reference,1130-W9_R_nose_door,08-shell,29268.2596344,0
+manual height,reference,1133-W9_R_socket,08-shell,496.5598835,0
+manual height,reference,1134-W9_R_tail_crown,08-shell,103226.6936952,0
+manual height,reference,1135-W9_R_tail_door,08-shell,41637.5734536,0
+manual height,reference,1138-beam-R0,01-frame,14269.790201,0
+manual height,reference,1139-beam-L0,01-frame,17667.3592965,0
+manual height,reference,1140-rib-00,01-frame,39072.0445981,0
+manual height,reference,1141-rib-01,01-frame,39072.0445981,0
+manual height,reference,1149-beam-R0_0_gusset,01-frame,1647.3376624,0
+manual height,reference,1150-beam-R0_0_rail_M5,01-frame,283.5348481,0
+manual height,reference,1151-beam-R0_0_rail_nut,01-frame,184.0951377,0
+manual height,reference,1152-beam-R0_0_wall_M5,01-frame,283.5348481,0
+manual height,reference,1153-beam-R0_0_wall_nut,01-frame,184.0951377,0
+manual height,reference,1154-rib-00_R_gusset,01-frame,1647.3376624,0
+manual height,reference,1155-rib-00_R_rail_M5,01-frame,283.5348481,0
+manual height,reference,1156-rib-00_R_rail_nut,01-frame,184.0951377,0
+manual height,reference,1157-rib-00_R_wall_M5,01-frame,283.5348481,0
+manual height,reference,1158-rib-00_R_wall_nut,01-frame,184.0951377,0
+manual height,reference,1159-rib-00_R_bridge_M5_0,01-frame,440.6144808,0
+manual height,reference,1160-rib-00_R_bridge_nut_0,01-frame,184.0951377,0
+manual height,reference,1161-rib-00_R_bridge_M5_1,01-frame,440.6144808,0
+manual height,reference,1162-rib-00_R_bridge_nut_1,01-frame,184.0951377,0
+manual height,reference,1163-beam-L0_0_gusset,01-frame,1647.3376624,0
+manual height,reference,1164-beam-L0_0_rail_M5,01-frame,283.5348481,0
+manual height,reference,1165-beam-L0_0_rail_nut,01-frame,184.0951377,0
+manual height,reference,1166-beam-L0_0_wall_M5,01-frame,283.5348481,0
+manual height,reference,1167-beam-L0_0_wall_nut,01-frame,184.0951377,0
+manual height,reference,1168-rib-00_L_gusset,01-frame,1647.3376624,0
+manual height,reference,1169-rib-00_L_rail_M5,01-frame,283.5348481,0
+manual height,reference,1170-rib-00_L_rail_nut,01-frame,184.0951377,0
+manual height,reference,1171-rib-00_L_wall_M5,01-frame,283.5348481,0
+manual height,reference,1172-rib-00_L_wall_nut,01-frame,184.0951377,0
+manual height,reference,1173-beam-R0_1_gusset,01-frame,1647.3376624,0
+manual height,reference,1174-beam-R0_1_rail_M5,01-frame,283.5348481,0
+manual height,reference,1175-beam-R0_1_rail_nut,01-frame,184.0951377,0
+manual height,reference,1176-beam-R0_1_wall_M5,01-frame,283.5348481,0
+manual height,reference,1177-beam-R0_1_wall_nut,01-frame,184.0951377,0
+manual height,reference,1178-rib-01_R_gusset,01-frame,1647.3376624,0
+manual height,reference,1179-rib-01_R_rail_M5,01-frame,283.5348481,0
+manual height,reference,1180-rib-01_R_rail_nut,01-frame,184.0951377,0
+manual height,reference,1181-rib-01_R_wall_M5,01-frame,283.5348481,0
+manual height,reference,1182-rib-01_R_wall_nut,01-frame,184.0951377,0
+manual height,reference,1183-rib-01_R_bridge_M5_0,01-frame,440.6144808,0
+manual height,reference,1184-rib-01_R_bridge_nut_0,01-frame,184.0951377,0
+manual height,reference,1185-rib-01_R_bridge_M5_1,01-frame,440.6144808,0
+manual height,reference,1186-rib-01_R_bridge_nut_1,01-frame,184.0951377,0
+manual height,reference,1187-beam-L0_1_gusset,01-frame,1647.3376624,0
+manual height,reference,1188-beam-L0_1_rail_M5,01-frame,283.5348481,0
+manual height,reference,1189-beam-L0_1_rail_nut,01-frame,184.0951377,0
+manual height,reference,1190-beam-L0_1_wall_M5,01-frame,283.5348481,0
+manual height,reference,1191-beam-L0_1_wall_nut,01-frame,184.0951377,0
+manual height,reference,1192-rib-01_L_gusset,01-frame,1647.3376624,0
+manual height,reference,1193-rib-01_L_rail_M5,01-frame,283.5348481,0
+manual height,reference,1194-rib-01_L_rail_nut,01-frame,184.0951377,0
+manual height,reference,1195-rib-01_L_wall_M5,01-frame,283.5348481,0
+manual height,reference,1196-rib-01_L_wall_nut,01-frame,184.0951377,0
+manual height,reference,1297-U24_RA_M5x8_275,01-frame,326.385408,0
+manual height,reference,1298-U24_RA_14122_275,01-frame,184.0951377,0
+manual height,reference,1317-U24_RF_M5x8_275,01-frame,326.385408,0
+manual height,reference,1318-U24_RF_14122_275,01-frame,184.0951377,0
+manual height,reference,1329-U24_tab_L1_front_R_0_post,01-frame,2036.2501031,0
+manual height,reference,1330-U24_tab_L1_front_R_0_M3,01-frame,144.8352753,0
+manual height,reference,1341-U24_LA_key315_shoulder,01-frame,1081.4082289,0
+manual height,reference,1342-U24_LA_key315_washer,01-frame,56.4779819,0
+manual height,reference,1343-U24_LA_key315_nut,01-frame,143.162689,0
+manual height,reference,1347-U24_LA_M5x8_275,01-frame,326.385408,0
+manual height,reference,1348-U24_LA_14122_275,01-frame,184.0951377,0
+manual height,reference,1373-U24_LF_key315_shoulder,01-frame,1081.4082289,0
+manual height,reference,1374-U24_LF_key315_washer,01-frame,56.4779819,0
+manual height,reference,1375-U24_LF_key315_nut,01-frame,143.162689,0
+manual height,reference,1379-U24_LF_M5x8_275,01-frame,326.385408,0
+manual height,reference,1380-U24_LF_14122_275,01-frame,184.0951377,0
+manual height,reference,1393-U24_tab_L1_front_L_0_post,01-frame,2036.2501031,0
+manual height,reference,1394-U24_tab_L1_front_L_0_M3,01-frame,144.8352753,0
+manual height,reference,1409-U24_web_L,01-frame,46873.7671296,0
+manual height,reference,1410-J25_-1_315_shoulder,01-frame,1081.4082289,0
+manual height,reference,1411-J25_-1_315_washer,01-frame,56.4779819,0
+manual height,reference,1412-J25_-1_315_nut,01-frame,143.162689,0
+manual height,reference,1428-J25_1_315_shoulder,01-frame,1081.4082289,0
+manual height,reference,1429-J25_1_315_washer,01-frame,56.4779819,0
+manual height,reference,1430-J25_1_315_nut,01-frame,143.162689,0
+manual height,reference,1612-T9_rear_R,01-frame,28578.3813981,0
+manual height,reference,1613-J24_rearR0_M5x10,01-frame,365.6553161,0
+manual height,reference,1614-J24_rearR0_nut,01-frame,184.0951377,0
+manual height,reference,1615-T9_rear_R0_bolt,01-frame,388.1181493,0
+manual height,reference,1616-J24_rearR0,01-frame,7424.9579829,0
+manual height,reference,1621-J24_returnR0_M5x10,01-frame,365.6553161,0
+manual height,reference,1622-J24_returnR0_nut,01-frame,184.0951377,0
+manual height,reference,1623-J24_returnR0,01-frame,6921.16836,0
+manual height,reference,1639-T9_rear_L,01-frame,28578.3813981,0
+manual height,reference,1640-J24_rearL0_M5x10,01-frame,365.6553161,0
+manual height,reference,1641-J24_rearL0_nut,01-frame,184.0951377,0
+manual height,reference,1642-T9_rear_L0_bolt,01-frame,388.1181493,0
+manual height,reference,1643-J24_rearL0,01-frame,8064.9579829,0
+manual height,reference,1648-J24_returnL0_M5x10,01-frame,365.6553161,0
+manual height,reference,1649-J24_returnL0_nut,01-frame,184.0951377,0
+manual height,reference,1650-J24_returnL0,01-frame,7481.16836,0
+manual height,reference,1654-D24_exclusion,01-frame,5703418.1404112,0
+manual height,reference,1691-U24_web_R,01-frame,54433.7671296,0
+manual height,reference,1782-S25_saddle,05-tray,6489.0,0
+manual height,reference,1824-T8_L0_rear_L,08-shell,52219.5641723,0
+manual height,reference,1825-T8_L0_rear_R,08-shell,52219.5028166,0
+manual height,reference,2009-C30_crossmember,01-frame,495253.3460417,0
+manual height,reference,2010-C30_receiver_0,01-frame,9447.4471111,0
+manual height,reference,2011-C30_receiver_1,01-frame,9447.4471111,0
+manual height,reference,2012-C30_post_L0,01-frame,29936.7103671,0
+manual height,reference,2013-C30_post_L1,01-frame,29936.7103671,0
+manual height,reference,2014-C30_post_R0,01-frame,67534.3127431,0
+manual height,reference,2015-C30_post_R1,01-frame,67534.3127431,0
+manual height,reference,2016-C30_barrel_L00,01-frame,2729.5910093,0
+manual height,reference,2017-C30_washer_L00,01-frame,225.2500989,0
+manual height,reference,2018-C30_M8_L00,01-frame,2741.0085498,0
+manual height,reference,2019-C30_barrel_L10,01-frame,2729.5910099,0
+manual height,reference,2020-C30_washer_L10,01-frame,225.2500989,0
+manual height,reference,2021-C30_M8_L10,01-frame,2741.0085498,0
+manual height,reference,2022-C30_barrel_R00,01-frame,2729.5910643,0
+manual height,reference,2023-C30_washer_R00,01-frame,225.2500989,0
+manual height,reference,2024-C30_M8_R00,01-frame,2741.0085498,0
+manual height,reference,2025-C30_barrel_R01,01-frame,2729.5910637,0
+manual height,reference,2026-C30_washer_R01,01-frame,225.2500989,0
+manual height,reference,2027-C30_M8_R01,01-frame,2741.0085498,0
+manual height,reference,2028-C30_barrel_R10,01-frame,2729.5910637,0
+manual height,reference,2029-C30_washer_R10,01-frame,225.2500989,0
+manual height,reference,2030-C30_M8_R10,01-frame,2741.0085498,0
+manual height,reference,2031-C30_barrel_R11,01-frame,2729.5910643,0
+manual height,reference,2032-C30_washer_R11,01-frame,225.2500989,0
+manual height,reference,2033-C30_M8_R11,01-frame,2741.0085498,0
+tall plug,reference,rotary_driver,new head,3491.3147478,0
+N20,centered,1144-rib-10,01-frame,31597.392588,0
+N20,centered,1202-rib-10_R_gusset,01-frame,290.5709402,0
+N20,centered,1203-rib-10_R_rail_M5,01-frame,60.4665045,0
+N20,centered,1204-rib-10_R_rail_nut,01-frame,72.6132147,0
+N20,centered,1227-rib-11_R_gusset,01-frame,290.5709402,0
+N20,centered,1228-rib-11_R_rail_M5,01-frame,60.4665045,0
+N20,centered,1229-rib-11_R_rail_nut,01-frame,72.6132147,0
+N20,centered,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+N20,centered,1577-J24_deck-71_nut,05-tray,184.0951377,0
+N20,centered,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+N20,centered,1579-J24_deck-37_nut,05-tray,184.0951377,0
+N20,centered,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+N20,centered,1581-J24_deck37_nut,05-tray,184.0951377,0
+N20,centered,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+N20,centered,1583-J24_deck71_nut,05-tray,184.0951377,0
+N20,centered,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+N20,centered,1585-J24_stop-54_nut,05-tray,184.0951377,0
+N20,centered,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+N20,centered,1587-J24_stop54_nut,05-tray,184.0951377,0
+N20,centered,1592-H8_R0_standoff,05-tray,88.947217,0
+N20,centered,1604-H8_L0_standoff,05-tray,88.947217,0
+N20,centered,1612-T9_rear_R,01-frame,2392.0863165,0
+N20,centered,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N20,centered,1620-J24_rearR1,01-frame,1883.4690351,0
+N20,centered,1626-J24_returnR1,01-frame,58.0158,0
+N20,centered,1639-T9_rear_L,01-frame,2392.0863165,0
+N20,centered,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N20,centered,1647-J24_rearL1,01-frame,1883.4690351,0
+N20,centered,1653-J24_returnL1,01-frame,58.0158,0
+N20,centered,1736-E25_UA,04-systems,357179.88,0
+N20,centered,1860-T28_beam0,05-tray,7299.6790262,0
+N20,centered,1861-T28_M6x100_0,05-tray,1809.5573685,0
+N20,centered,1862-T28_beam1,05-tray,7299.6790262,0
+N20,centered,1863-T28_M6x100_1,05-tray,1809.5573685,0
+N20,centered,1864-T28_beam2,05-tray,7299.6790262,0
+N20,centered,1865-T28_M6x100_2,05-tray,1809.5573685,0
+N20,centered,1866-T28_beam3,05-tray,7299.6790262,0
+N20,centered,1867-T28_M6x100_3,05-tray,1809.5573685,0
+N20,centered,1962-R28_rib,01-frame,31597.392588,0
+N20,centered,2007-T29_frame,05-tray,153296.1230699,0
+N20,aft,988-T8_L1_rear_L,08-shell,580.5970224,0
+N20,aft,989-T8_L1_rear_R,08-shell,580.5970224,0
+N20,aft,991-T8_U0_rear_L,08-shell,1176.9712309,0
+N20,aft,1142-beam-R1,01-frame,13930.0332915,0
+N20,aft,1143-beam-L1,01-frame,15628.8178392,0
+N20,aft,1144-rib-10,01-frame,39072.0445981,0
+N20,aft,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N20,aft,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N20,aft,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N20,aft,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N20,aft,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N20,aft,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N20,aft,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N20,aft,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N20,aft,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N20,aft,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N20,aft,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N20,aft,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N20,aft,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N20,aft,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N20,aft,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N20,aft,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N20,aft,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N20,aft,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N20,aft,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N20,aft,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N20,aft,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N20,aft,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N20,aft,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N20,aft,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N20,aft,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N20,aft,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N20,aft,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N20,aft,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N20,aft,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N20,aft,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N20,aft,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N20,aft,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N20,aft,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N20,aft,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N20,aft,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N20,aft,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N20,aft,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N20,aft,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N20,aft,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N20,aft,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N20,aft,1409-U24_web_L,01-frame,23595.1498236,0
+N20,aft,1612-T9_rear_R,01-frame,2392.0863165,0
+N20,aft,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N20,aft,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N20,aft,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N20,aft,1620-J24_rearR1,01-frame,6052.4579829,0
+N20,aft,1639-T9_rear_L,01-frame,2392.0863165,0
+N20,aft,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N20,aft,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N20,aft,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N20,aft,1647-J24_rearL1,01-frame,6572.4579829,0
+N20,aft,1677-S25_-72_417_spacer,05-tray,338.9935553,0
+N20,aft,1678-S25_-72_417_M5x55,05-tray,215.9844949,0
+N20,aft,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N20,aft,1680-S25_-72_445_spacer,05-tray,338.9935553,0
+N20,aft,1681-S25_-72_445_M5x55,05-tray,215.9844949,0
+N20,aft,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N20,aft,1683-T8_U0_rear_R,08-shell,1176.9712309,0
+N20,aft,1691-U24_web_R,01-frame,25951.2887886,0
+N20,aft,1736-E25_UA,04-systems,319211.94,0
+N20,aft,2012-C30_post_L0,01-frame,18183.0313636,0
+N20,aft,2014-C30_post_R0,01-frame,39764.6654859,0
+N20,withdraw,988-T8_L1_rear_L,08-shell,10464.2855174,0
+N20,withdraw,989-T8_L1_rear_R,08-shell,10464.2855174,0
+N20,withdraw,991-T8_U0_rear_L,08-shell,27075.7129418,0
+N20,withdraw,1142-beam-R1,01-frame,13930.0332915,0
+N20,withdraw,1143-beam-L1,01-frame,15628.8178392,0
+N20,withdraw,1144-rib-10,01-frame,39072.0445981,0
+N20,withdraw,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N20,withdraw,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N20,withdraw,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N20,withdraw,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N20,withdraw,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N20,withdraw,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N20,withdraw,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N20,withdraw,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N20,withdraw,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N20,withdraw,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N20,withdraw,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N20,withdraw,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N20,withdraw,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N20,withdraw,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N20,withdraw,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N20,withdraw,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N20,withdraw,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N20,withdraw,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N20,withdraw,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N20,withdraw,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N20,withdraw,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N20,withdraw,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N20,withdraw,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N20,withdraw,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N20,withdraw,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N20,withdraw,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N20,withdraw,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N20,withdraw,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N20,withdraw,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N20,withdraw,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N20,withdraw,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N20,withdraw,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N20,withdraw,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N20,withdraw,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N20,withdraw,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N20,withdraw,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N20,withdraw,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N20,withdraw,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N20,withdraw,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N20,withdraw,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N20,withdraw,1409-U24_web_L,01-frame,23595.1498236,0
+N20,withdraw,1612-T9_rear_R,01-frame,2392.0863165,0
+N20,withdraw,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N20,withdraw,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N20,withdraw,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N20,withdraw,1620-J24_rearR1,01-frame,6052.4579829,0
+N20,withdraw,1639-T9_rear_L,01-frame,2392.0863165,0
+N20,withdraw,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N20,withdraw,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N20,withdraw,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N20,withdraw,1647-J24_rearL1,01-frame,6572.4579829,0
+N20,withdraw,1677-S25_-72_417_spacer,05-tray,338.9935553,0
+N20,withdraw,1678-S25_-72_417_M5x55,05-tray,215.9844949,0
+N20,withdraw,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N20,withdraw,1680-S25_-72_445_spacer,05-tray,338.9935553,0
+N20,withdraw,1681-S25_-72_445_M5x55,05-tray,215.9844949,0
+N20,withdraw,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N20,withdraw,1683-T8_U0_rear_R,08-shell,27075.7129418,0
+N20,withdraw,1691-U24_web_R,01-frame,25951.2887886,0
+N20,withdraw,1736-E25_UA,04-systems,319211.94,0
+N20,withdraw,2012-C30_post_L0,01-frame,18183.0313636,0
+N20,withdraw,2014-C30_post_R0,01-frame,39764.6654859,0
+N20,tolerance,988-T8_L1_rear_L,08-shell,12454.7423121,0
+N20,tolerance,989-T8_L1_rear_R,08-shell,12454.7423121,0
+N20,tolerance,991-T8_U0_rear_L,08-shell,29642.3820286,0
+N20,tolerance,1142-beam-R1,01-frame,14269.790201,0
+N20,tolerance,1143-beam-L1,01-frame,16308.3316583,0
+N20,tolerance,1144-rib-10,01-frame,39072.0445981,0
+N20,tolerance,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N20,tolerance,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N20,tolerance,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N20,tolerance,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N20,tolerance,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N20,tolerance,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N20,tolerance,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N20,tolerance,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N20,tolerance,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N20,tolerance,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N20,tolerance,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N20,tolerance,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N20,tolerance,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N20,tolerance,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N20,tolerance,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N20,tolerance,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N20,tolerance,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N20,tolerance,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N20,tolerance,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N20,tolerance,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N20,tolerance,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N20,tolerance,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N20,tolerance,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N20,tolerance,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N20,tolerance,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N20,tolerance,1222-beam-R1_1_gusset,01-frame,1647.3376624,0
+N20,tolerance,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N20,tolerance,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N20,tolerance,1225-beam-R1_1_wall_M5,01-frame,204.9950317,0
+N20,tolerance,1226-beam-R1_1_wall_nut,01-frame,30.682523,0
+N20,tolerance,1232-rib-11_R_receiver,01-frame,300.0,0
+N20,tolerance,1237-beam-L1_1_gusset,01-frame,521.4478004,0
+N20,tolerance,1238-beam-L1_1_rail_M5,01-frame,263.7319773,0
+N20,tolerance,1239-beam-L1_1_rail_nut,01-frame,130.0951377,0
+N20,tolerance,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N20,tolerance,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N20,tolerance,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N20,tolerance,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N20,tolerance,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N20,tolerance,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N20,tolerance,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N20,tolerance,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N20,tolerance,1409-U24_web_L,01-frame,26648.7947526,0
+N20,tolerance,1612-T9_rear_R,01-frame,2968.0863165,0
+N20,tolerance,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N20,tolerance,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N20,tolerance,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N20,tolerance,1620-J24_rearR1,01-frame,7424.9579829,0
+N20,tolerance,1639-T9_rear_L,01-frame,2968.0863165,0
+N20,tolerance,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N20,tolerance,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N20,tolerance,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N20,tolerance,1647-J24_rearL1,01-frame,8064.9579829,0
+N20,tolerance,1677-S25_-72_417_spacer,05-tray,699.7740556,0
+N20,tolerance,1678-S25_-72_417_M5x55,05-tray,294.5243113,0
+N20,tolerance,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N20,tolerance,1680-S25_-72_445_spacer,05-tray,699.7740556,0
+N20,tolerance,1681-S25_-72_445_M5x55,05-tray,294.5243113,0
+N20,tolerance,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N20,tolerance,1683-T8_U0_rear_R,08-shell,29642.3820286,0
+N20,tolerance,1691-U24_web_R,01-frame,29220.9337176,0
+N20,tolerance,1736-E25_UA,04-systems,385732.26,0
+N20,tolerance,2012-C30_post_L0,01-frame,19652.3672314,0
+N20,tolerance,2014-C30_post_R0,01-frame,42616.3949537,0
+N20,tolerance,2015-C30_post_R1,01-frame,2797.4392157,0
+N20,mating,988-T8_L1_rear_L,08-shell,1460.16,0
+N20,mating,989-T8_L1_rear_R,08-shell,1460.16,0
+N20,mating,991-T8_U0_rear_L,08-shell,5728.32,0
+N20,mating,1683-T8_U0_rear_R,08-shell,5728.32,0
+N25,centered,1144-rib-10,01-frame,37373.2600503,0
+N25,centered,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N25,centered,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N25,centered,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N25,centered,1205-rib-10_R_wall_M5,01-frame,263.899894,0
+N25,centered,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N25,centered,1207-rib-10_R_receiver,01-frame,4178.4170556,0
+N25,centered,1208-rib-10_R_bridge_M5_0,01-frame,224.6299858,0
+N25,centered,1210-rib-10_R_bridge_M5_1,01-frame,224.6299858,0
+N25,centered,1217-rib-10_L_gusset,01-frame,761.6688312,0
+N25,centered,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N25,centered,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N25,centered,1227-rib-11_R_gusset,01-frame,1647.3376624,0
+N25,centered,1228-rib-11_R_rail_M5,01-frame,283.5348481,0
+N25,centered,1229-rib-11_R_rail_nut,01-frame,184.0951377,0
+N25,centered,1230-rib-11_R_wall_M5,01-frame,263.899894,0
+N25,centered,1231-rib-11_R_wall_nut,01-frame,184.0951377,0
+N25,centered,1232-rib-11_R_receiver,01-frame,4178.4170556,0
+N25,centered,1233-rib-11_R_bridge_M5_0,01-frame,224.6299858,0
+N25,centered,1235-rib-11_R_bridge_M5_1,01-frame,224.6299858,0
+N25,centered,1242-rib-11_L_gusset,01-frame,761.6688312,0
+N25,centered,1243-rib-11_L_rail_M5,01-frame,283.5348481,0
+N25,centered,1244-rib-11_L_rail_nut,01-frame,184.0951377,0
+N25,centered,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+N25,centered,1577-J24_deck-71_nut,05-tray,184.0951377,0
+N25,centered,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+N25,centered,1579-J24_deck-37_nut,05-tray,184.0951377,0
+N25,centered,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+N25,centered,1581-J24_deck37_nut,05-tray,184.0951377,0
+N25,centered,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+N25,centered,1583-J24_deck71_nut,05-tray,184.0951377,0
+N25,centered,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+N25,centered,1585-J24_stop-54_nut,05-tray,184.0951377,0
+N25,centered,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+N25,centered,1587-J24_stop54_nut,05-tray,184.0951377,0
+N25,centered,1592-H8_R0_standoff,05-tray,829.2858511,0
+N25,centered,1604-H8_L0_standoff,05-tray,829.2858511,0
+N25,centered,1612-T9_rear_R,01-frame,2392.0863165,0
+N25,centered,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N25,centered,1620-J24_rearR1,01-frame,3261.4690351,0
+N25,centered,1626-J24_returnR1,01-frame,585.079,0
+N25,centered,1639-T9_rear_L,01-frame,2392.0863165,0
+N25,centered,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N25,centered,1647-J24_rearL1,01-frame,3391.4690351,0
+N25,centered,1653-J24_returnL1,01-frame,635.079,0
+N25,centered,1736-E25_UA,04-systems,403768.56,0
+N25,centered,1860-T28_beam0,05-tray,7299.6790262,0
+N25,centered,1861-T28_M6x100_0,05-tray,1809.5573685,0
+N25,centered,1862-T28_beam1,05-tray,7299.6790262,0
+N25,centered,1863-T28_M6x100_1,05-tray,1809.5573685,0
+N25,centered,1864-T28_beam2,05-tray,7299.6790262,0
+N25,centered,1865-T28_M6x100_2,05-tray,1809.5573685,0
+N25,centered,1866-T28_beam3,05-tray,7299.6790262,0
+N25,centered,1867-T28_M6x100_3,05-tray,1809.5573685,0
+N25,centered,1960-R28_pin_R,01-frame,225.801972,0
+N25,centered,1961-R28_pin_L,01-frame,225.801972,0
+N25,centered,1962-R28_rib,01-frame,37210.0549403,0
+N25,centered,2007-T29_frame,05-tray,153944.1230699,0
+N25,aft,988-T8_L1_rear_L,08-shell,10464.2855174,0
+N25,aft,989-T8_L1_rear_R,08-shell,10464.2855174,0
+N25,aft,991-T8_U0_rear_L,08-shell,28236.1006393,0
+N25,aft,1142-beam-R1,01-frame,13930.0332915,0
+N25,aft,1143-beam-L1,01-frame,15628.8178392,0
+N25,aft,1144-rib-10,01-frame,39072.0445981,0
+N25,aft,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N25,aft,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N25,aft,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N25,aft,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N25,aft,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N25,aft,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N25,aft,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N25,aft,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N25,aft,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N25,aft,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N25,aft,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N25,aft,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N25,aft,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N25,aft,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N25,aft,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N25,aft,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N25,aft,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N25,aft,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N25,aft,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N25,aft,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N25,aft,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N25,aft,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N25,aft,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N25,aft,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N25,aft,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N25,aft,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N25,aft,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N25,aft,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N25,aft,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N25,aft,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N25,aft,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N25,aft,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N25,aft,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N25,aft,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N25,aft,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N25,aft,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N25,aft,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N25,aft,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N25,aft,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N25,aft,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N25,aft,1409-U24_web_L,01-frame,24193.508568,0
+N25,aft,1612-T9_rear_R,01-frame,2392.0863165,0
+N25,aft,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N25,aft,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N25,aft,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N25,aft,1620-J24_rearR1,01-frame,6052.4579829,0
+N25,aft,1639-T9_rear_L,01-frame,2392.0863165,0
+N25,aft,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N25,aft,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N25,aft,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N25,aft,1647-J24_rearL1,01-frame,6572.4579829,0
+N25,aft,1677-S25_-72_417_spacer,05-tray,338.9935553,0
+N25,aft,1678-S25_-72_417_M5x55,05-tray,215.9844949,0
+N25,aft,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N25,aft,1680-S25_-72_445_spacer,05-tray,338.9935553,0
+N25,aft,1681-S25_-72_445_M5x55,05-tray,215.9844949,0
+N25,aft,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N25,aft,1683-T8_U0_rear_R,08-shell,28236.1006393,0
+N25,aft,1691-U24_web_R,01-frame,26630.647533,0
+N25,aft,1736-E25_UA,04-systems,360848.28,0
+N25,aft,2012-C30_post_L0,01-frame,18734.032314,0
+N25,aft,2014-C30_post_R0,01-frame,40834.0640364,0
+N25,withdraw,988-T8_L1_rear_L,08-shell,10464.2855174,0
+N25,withdraw,989-T8_L1_rear_R,08-shell,10464.2855174,0
+N25,withdraw,991-T8_U0_rear_L,08-shell,28236.1006393,0
+N25,withdraw,1142-beam-R1,01-frame,13930.0332915,0
+N25,withdraw,1143-beam-L1,01-frame,15628.8178392,0
+N25,withdraw,1144-rib-10,01-frame,39072.0445981,0
+N25,withdraw,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N25,withdraw,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N25,withdraw,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N25,withdraw,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N25,withdraw,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N25,withdraw,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N25,withdraw,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N25,withdraw,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N25,withdraw,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N25,withdraw,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N25,withdraw,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N25,withdraw,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N25,withdraw,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N25,withdraw,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N25,withdraw,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N25,withdraw,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N25,withdraw,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N25,withdraw,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N25,withdraw,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N25,withdraw,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N25,withdraw,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N25,withdraw,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N25,withdraw,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N25,withdraw,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N25,withdraw,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N25,withdraw,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N25,withdraw,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N25,withdraw,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N25,withdraw,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N25,withdraw,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N25,withdraw,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N25,withdraw,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N25,withdraw,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N25,withdraw,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N25,withdraw,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N25,withdraw,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N25,withdraw,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N25,withdraw,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N25,withdraw,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N25,withdraw,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N25,withdraw,1409-U24_web_L,01-frame,24193.508568,0
+N25,withdraw,1612-T9_rear_R,01-frame,2392.0863165,0
+N25,withdraw,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N25,withdraw,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N25,withdraw,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N25,withdraw,1620-J24_rearR1,01-frame,6052.4579829,0
+N25,withdraw,1639-T9_rear_L,01-frame,2392.0863165,0
+N25,withdraw,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N25,withdraw,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N25,withdraw,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N25,withdraw,1647-J24_rearL1,01-frame,6572.4579829,0
+N25,withdraw,1677-S25_-72_417_spacer,05-tray,338.9935553,0
+N25,withdraw,1678-S25_-72_417_M5x55,05-tray,215.9844949,0
+N25,withdraw,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N25,withdraw,1680-S25_-72_445_spacer,05-tray,338.9935553,0
+N25,withdraw,1681-S25_-72_445_M5x55,05-tray,215.9844949,0
+N25,withdraw,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N25,withdraw,1683-T8_U0_rear_R,08-shell,28236.1006393,0
+N25,withdraw,1691-U24_web_R,01-frame,26630.647533,0
+N25,withdraw,1736-E25_UA,04-systems,360848.28,0
+N25,withdraw,2012-C30_post_L0,01-frame,18734.032314,0
+N25,withdraw,2014-C30_post_R0,01-frame,40834.0640364,0
+N25,tolerance,988-T8_L1_rear_L,08-shell,12454.7423121,0
+N25,tolerance,989-T8_L1_rear_R,08-shell,12454.7423121,0
+N25,tolerance,991-T8_U0_rear_L,08-shell,30844.100219,0
+N25,tolerance,1142-beam-R1,01-frame,14269.790201,0
+N25,tolerance,1143-beam-L1,01-frame,16308.3316583,0
+N25,tolerance,1144-rib-10,01-frame,39072.0445981,0
+N25,tolerance,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N25,tolerance,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N25,tolerance,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N25,tolerance,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N25,tolerance,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N25,tolerance,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N25,tolerance,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N25,tolerance,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N25,tolerance,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N25,tolerance,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N25,tolerance,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N25,tolerance,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N25,tolerance,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N25,tolerance,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N25,tolerance,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N25,tolerance,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N25,tolerance,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N25,tolerance,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N25,tolerance,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N25,tolerance,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N25,tolerance,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N25,tolerance,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N25,tolerance,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N25,tolerance,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N25,tolerance,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N25,tolerance,1222-beam-R1_1_gusset,01-frame,1647.3376624,0
+N25,tolerance,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N25,tolerance,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N25,tolerance,1225-beam-R1_1_wall_M5,01-frame,204.9950317,0
+N25,tolerance,1226-beam-R1_1_wall_nut,01-frame,30.682523,0
+N25,tolerance,1232-rib-11_R_receiver,01-frame,300.0,0
+N25,tolerance,1237-beam-L1_1_gusset,01-frame,521.4478004,0
+N25,tolerance,1238-beam-L1_1_rail_M5,01-frame,263.7319773,0
+N25,tolerance,1239-beam-L1_1_rail_nut,01-frame,130.0951377,0
+N25,tolerance,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N25,tolerance,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N25,tolerance,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N25,tolerance,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N25,tolerance,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N25,tolerance,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N25,tolerance,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N25,tolerance,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N25,tolerance,1409-U24_web_L,01-frame,27297.3597751,0
+N25,tolerance,1612-T9_rear_R,01-frame,2968.0863165,0
+N25,tolerance,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N25,tolerance,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N25,tolerance,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N25,tolerance,1620-J24_rearR1,01-frame,7424.9579829,0
+N25,tolerance,1639-T9_rear_L,01-frame,2968.0863165,0
+N25,tolerance,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N25,tolerance,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N25,tolerance,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N25,tolerance,1647-J24_rearL1,01-frame,8064.9579829,0
+N25,tolerance,1677-S25_-72_417_spacer,05-tray,699.7740556,0
+N25,tolerance,1678-S25_-72_417_M5x55,05-tray,294.5243113,0
+N25,tolerance,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N25,tolerance,1680-S25_-72_445_spacer,05-tray,699.7740556,0
+N25,tolerance,1681-S25_-72_445_M5x55,05-tray,294.5243113,0
+N25,tolerance,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N25,tolerance,1683-T8_U0_rear_R,08-shell,30844.100219,0
+N25,tolerance,1691-U24_web_R,01-frame,29950.49874,0
+N25,tolerance,1736-E25_UA,04-systems,428591.4,0
+N25,tolerance,2012-C30_post_L0,01-frame,20203.3681818,0
+N25,tolerance,2014-C30_post_R0,01-frame,43685.7935041,0
+N25,tolerance,2015-C30_post_R1,01-frame,2875.8720909,0
+N30,centered,1142-beam-R1,01-frame,7411.6789393,0
+N30,centered,1143-beam-L1,01-frame,9176.364401,0
+N30,centered,1144-rib-10,01-frame,39072.0445981,0
+N30,centered,1197-beam-R1_0_gusset,01-frame,871.6833108,0
+N30,centered,1198-beam-R1_0_rail_M5,01-frame,197.1367869,0
+N30,centered,1199-beam-R1_0_rail_nut,01-frame,104.4577645,0
+N30,centered,1200-beam-R1_0_wall_M5,01-frame,197.1367869,0
+N30,centered,1201-beam-R1_0_wall_nut,01-frame,104.4577645,0
+N30,centered,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N30,centered,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N30,centered,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N30,centered,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N30,centered,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N30,centered,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N30,centered,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N30,centered,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N30,centered,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N30,centered,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N30,centered,1212-beam-L1_0_gusset,01-frame,871.6833108,0
+N30,centered,1213-beam-L1_0_rail_M5,01-frame,197.1367869,0
+N30,centered,1214-beam-L1_0_rail_nut,01-frame,104.4577645,0
+N30,centered,1215-beam-L1_0_wall_M5,01-frame,197.1367869,0
+N30,centered,1216-beam-L1_0_wall_nut,01-frame,104.4577645,0
+N30,centered,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N30,centered,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N30,centered,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N30,centered,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N30,centered,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N30,centered,1222-beam-R1_1_gusset,01-frame,871.6833108,0
+N30,centered,1223-beam-R1_1_rail_M5,01-frame,197.1367869,0
+N30,centered,1224-beam-R1_1_rail_nut,01-frame,104.4577645,0
+N30,centered,1225-beam-R1_1_wall_M5,01-frame,197.1367869,0
+N30,centered,1226-beam-R1_1_wall_nut,01-frame,104.4577645,0
+N30,centered,1227-rib-11_R_gusset,01-frame,1647.3376624,0
+N30,centered,1228-rib-11_R_rail_M5,01-frame,283.5348481,0
+N30,centered,1229-rib-11_R_rail_nut,01-frame,184.0951377,0
+N30,centered,1230-rib-11_R_wall_M5,01-frame,283.5348481,0
+N30,centered,1231-rib-11_R_wall_nut,01-frame,184.0951377,0
+N30,centered,1232-rib-11_R_receiver,01-frame,9506.8221111,0
+N30,centered,1233-rib-11_R_bridge_M5_0,01-frame,440.6144808,0
+N30,centered,1234-rib-11_R_bridge_nut_0,01-frame,184.0951377,0
+N30,centered,1235-rib-11_R_bridge_M5_1,01-frame,440.6144808,0
+N30,centered,1236-rib-11_R_bridge_nut_1,01-frame,184.0951377,0
+N30,centered,1237-beam-L1_1_gusset,01-frame,871.6833108,0
+N30,centered,1238-beam-L1_1_rail_M5,01-frame,197.1367869,0
+N30,centered,1239-beam-L1_1_rail_nut,01-frame,104.4577645,0
+N30,centered,1240-beam-L1_1_wall_M5,01-frame,197.1367869,0
+N30,centered,1241-beam-L1_1_wall_nut,01-frame,104.4577645,0
+N30,centered,1242-rib-11_L_gusset,01-frame,1647.3376624,0
+N30,centered,1243-rib-11_L_rail_M5,01-frame,283.5348481,0
+N30,centered,1244-rib-11_L_rail_nut,01-frame,184.0951377,0
+N30,centered,1245-rib-11_L_wall_M5,01-frame,283.5348481,0
+N30,centered,1246-rib-11_L_wall_nut,01-frame,184.0951377,0
+N30,centered,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+N30,centered,1577-J24_deck-71_nut,05-tray,184.0951377,0
+N30,centered,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+N30,centered,1579-J24_deck-37_nut,05-tray,184.0951377,0
+N30,centered,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+N30,centered,1581-J24_deck37_nut,05-tray,184.0951377,0
+N30,centered,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+N30,centered,1583-J24_deck71_nut,05-tray,184.0951377,0
+N30,centered,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+N30,centered,1585-J24_stop-54_nut,05-tray,184.0951377,0
+N30,centered,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+N30,centered,1587-J24_stop54_nut,05-tray,184.0951377,0
+N30,centered,1592-H8_R0_standoff,05-tray,437.6120491,0
+N30,centered,1604-H8_L0_standoff,05-tray,437.6120491,0
+N30,centered,1612-T9_rear_R,01-frame,2392.0863165,0
+N30,centered,1617-J24_rearR1_M5x10,01-frame,251.5583303,0
+N30,centered,1618-J24_rearR1_nut,01-frame,104.4577645,0
+N30,centered,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N30,centered,1620-J24_rearR1,01-frame,5660.8441616,0
+N30,centered,1624-J24_returnR1_M5x10,01-frame,37.6991003,0
+N30,centered,1625-J24_returnR1_nut,01-frame,38.4222749,0
+N30,centered,1626-J24_returnR1,01-frame,1727.5385324,0
+N30,centered,1639-T9_rear_L,01-frame,2392.0863165,0
+N30,centered,1644-J24_rearL1_M5x10,01-frame,251.5583303,0
+N30,centered,1645-J24_rearL1_nut,01-frame,104.4577645,0
+N30,centered,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N30,centered,1647-J24_rearL1,01-frame,6180.8441616,0
+N30,centered,1651-J24_returnL1_M5x10,01-frame,37.6991003,0
+N30,centered,1652-J24_returnL1_nut,01-frame,38.4222749,0
+N30,centered,1653-J24_returnL1,01-frame,1927.5385324,0
+N30,centered,1736-E25_UA,04-systems,388239.0,0
+N30,centered,1860-T28_beam0,05-tray,7228.1135455,0
+N30,centered,1861-T28_M6x100_0,05-tray,1795.4202015,0
+N30,centered,1862-T28_beam1,05-tray,7228.1135455,0
+N30,centered,1863-T28_M6x100_1,05-tray,1795.4202015,0
+N30,centered,1864-T28_beam2,05-tray,7228.1135455,0
+N30,centered,1865-T28_M6x100_2,05-tray,1795.4202015,0
+N30,centered,1866-T28_beam3,05-tray,7228.1135455,0
+N30,centered,1867-T28_M6x100_3,05-tray,1795.4202015,0
+N30,centered,1960-R28_pin_R,01-frame,539.9612373,0
+N30,centered,1961-R28_pin_L,01-frame,539.9612373,0
+N30,centered,1962-R28_rib,01-frame,38840.8373588,0
+N30,centered,2007-T29_frame,05-tray,153728.1230699,0
+N30,centered,2012-C30_post_L0,01-frame,10014.5026653,0
+N30,centered,2013-C30_post_L1,01-frame,9918.5591293,0
+N30,centered,2014-C30_post_R0,01-frame,22615.8445926,0
+N30,centered,2015-C30_post_R1,01-frame,22389.3684348,0
+N30,aft,988-T8_L1_rear_L,08-shell,10418.3605063,0
+N30,aft,989-T8_L1_rear_R,08-shell,10418.3605063,0
+N30,aft,991-T8_U0_rear_L,08-shell,27729.4045397,0
+N30,aft,1142-beam-R1,01-frame,13930.0332915,0
+N30,aft,1143-beam-L1,01-frame,15628.8178392,0
+N30,aft,1144-rib-10,01-frame,39072.0445981,0
+N30,aft,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N30,aft,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N30,aft,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N30,aft,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N30,aft,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N30,aft,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N30,aft,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N30,aft,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N30,aft,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N30,aft,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N30,aft,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N30,aft,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N30,aft,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N30,aft,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N30,aft,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N30,aft,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N30,aft,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N30,aft,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N30,aft,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N30,aft,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N30,aft,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N30,aft,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N30,aft,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N30,aft,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N30,aft,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N30,aft,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N30,aft,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N30,aft,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N30,aft,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N30,aft,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N30,aft,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N30,aft,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N30,aft,1299-U24_RA_M5x8_395,01-frame,311.71494,0
+N30,aft,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N30,aft,1301-U24_RA_M5x8_465,01-frame,311.71494,0
+N30,aft,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N30,aft,1349-U24_LA_M5x8_395,01-frame,311.71494,0
+N30,aft,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N30,aft,1351-U24_LA_M5x8_465,01-frame,311.71494,0
+N30,aft,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N30,aft,1409-U24_web_L,01-frame,23992.8717967,0
+N30,aft,1612-T9_rear_R,01-frame,2392.0863165,0
+N30,aft,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N30,aft,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N30,aft,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N30,aft,1620-J24_rearR1,01-frame,6052.4579829,0
+N30,aft,1639-T9_rear_L,01-frame,2392.0863165,0
+N30,aft,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N30,aft,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N30,aft,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N30,aft,1647-J24_rearL1,01-frame,6572.4579829,0
+N30,aft,1677-S25_-72_417_spacer,05-tray,293.8959927,0
+N30,aft,1678-S25_-72_417_M5x55,05-tray,206.1670179,0
+N30,aft,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N30,aft,1680-S25_-72_445_spacer,05-tray,293.8959927,0
+N30,aft,1681-S25_-72_445_M5x55,05-tray,206.1670179,0
+N30,aft,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N30,aft,1683-T8_U0_rear_R,08-shell,27729.4045397,0
+N30,aft,1691-U24_web_R,01-frame,26403.0107617,0
+N30,aft,1736-E25_UA,04-systems,346969.5,0
+N30,aft,2012-C30_post_L0,01-frame,18550.3653305,0
+N30,aft,2014-C30_post_R0,01-frame,40477.5978529,0
+N30,withdraw,988-T8_L1_rear_L,08-shell,10418.3605063,0
+N30,withdraw,989-T8_L1_rear_R,08-shell,10418.3605063,0
+N30,withdraw,991-T8_U0_rear_L,08-shell,27729.4045397,0
+N30,withdraw,1142-beam-R1,01-frame,13930.0332915,0
+N30,withdraw,1143-beam-L1,01-frame,15628.8178392,0
+N30,withdraw,1144-rib-10,01-frame,39072.0445981,0
+N30,withdraw,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N30,withdraw,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N30,withdraw,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N30,withdraw,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N30,withdraw,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N30,withdraw,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N30,withdraw,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N30,withdraw,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N30,withdraw,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N30,withdraw,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N30,withdraw,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N30,withdraw,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N30,withdraw,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N30,withdraw,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N30,withdraw,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N30,withdraw,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N30,withdraw,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N30,withdraw,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N30,withdraw,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N30,withdraw,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N30,withdraw,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N30,withdraw,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N30,withdraw,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N30,withdraw,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N30,withdraw,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N30,withdraw,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N30,withdraw,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N30,withdraw,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N30,withdraw,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N30,withdraw,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N30,withdraw,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N30,withdraw,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N30,withdraw,1299-U24_RA_M5x8_395,01-frame,311.71494,0
+N30,withdraw,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N30,withdraw,1301-U24_RA_M5x8_465,01-frame,311.71494,0
+N30,withdraw,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N30,withdraw,1349-U24_LA_M5x8_395,01-frame,311.71494,0
+N30,withdraw,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N30,withdraw,1351-U24_LA_M5x8_465,01-frame,311.71494,0
+N30,withdraw,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N30,withdraw,1409-U24_web_L,01-frame,23992.8717967,0
+N30,withdraw,1612-T9_rear_R,01-frame,2392.0863165,0
+N30,withdraw,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N30,withdraw,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N30,withdraw,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N30,withdraw,1620-J24_rearR1,01-frame,6052.4579829,0
+N30,withdraw,1639-T9_rear_L,01-frame,2392.0863165,0
+N30,withdraw,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N30,withdraw,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N30,withdraw,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N30,withdraw,1647-J24_rearL1,01-frame,6572.4579829,0
+N30,withdraw,1677-S25_-72_417_spacer,05-tray,293.8959927,0
+N30,withdraw,1678-S25_-72_417_M5x55,05-tray,206.1670179,0
+N30,withdraw,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N30,withdraw,1680-S25_-72_445_spacer,05-tray,293.8959927,0
+N30,withdraw,1681-S25_-72_445_M5x55,05-tray,206.1670179,0
+N30,withdraw,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N30,withdraw,1683-T8_U0_rear_R,08-shell,27729.4045397,0
+N30,withdraw,1691-U24_web_R,01-frame,26403.0107617,0
+N30,withdraw,1736-E25_UA,04-systems,346969.5,0
+N30,withdraw,2012-C30_post_L0,01-frame,18550.3653305,0
+N30,withdraw,2014-C30_post_R0,01-frame,40477.5978529,0
+N30,tolerance,988-T8_L1_rear_L,08-shell,12398.1556554,0
+N30,tolerance,989-T8_L1_rear_R,08-shell,12398.1556554,0
+N30,tolerance,991-T8_U0_rear_L,08-shell,30308.9570113,0
+N30,tolerance,1142-beam-R1,01-frame,14269.790201,0
+N30,tolerance,1143-beam-L1,01-frame,16308.3316583,0
+N30,tolerance,1144-rib-10,01-frame,39072.0445981,0
+N30,tolerance,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N30,tolerance,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N30,tolerance,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N30,tolerance,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N30,tolerance,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N30,tolerance,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N30,tolerance,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N30,tolerance,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N30,tolerance,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N30,tolerance,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N30,tolerance,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N30,tolerance,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N30,tolerance,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N30,tolerance,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N30,tolerance,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N30,tolerance,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N30,tolerance,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N30,tolerance,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N30,tolerance,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N30,tolerance,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N30,tolerance,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N30,tolerance,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N30,tolerance,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N30,tolerance,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N30,tolerance,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N30,tolerance,1222-beam-R1_1_gusset,01-frame,1647.3376624,0
+N30,tolerance,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N30,tolerance,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N30,tolerance,1225-beam-R1_1_wall_M5,01-frame,204.9950317,0
+N30,tolerance,1226-beam-R1_1_wall_nut,01-frame,30.682523,0
+N30,tolerance,1232-rib-11_R_receiver,01-frame,300.0,0
+N30,tolerance,1237-beam-L1_1_gusset,01-frame,521.4478004,0
+N30,tolerance,1238-beam-L1_1_rail_M5,01-frame,263.7319773,0
+N30,tolerance,1239-beam-L1_1_rail_nut,01-frame,130.0951377,0
+N30,tolerance,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N30,tolerance,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N30,tolerance,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N30,tolerance,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N30,tolerance,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N30,tolerance,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N30,tolerance,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N30,tolerance,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N30,tolerance,1409-U24_web_L,01-frame,27079.9875777,0
+N30,tolerance,1612-T9_rear_R,01-frame,2968.0863165,0
+N30,tolerance,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N30,tolerance,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N30,tolerance,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N30,tolerance,1620-J24_rearR1,01-frame,7424.9579829,0
+N30,tolerance,1639-T9_rear_L,01-frame,2968.0863165,0
+N30,tolerance,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N30,tolerance,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N30,tolerance,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N30,tolerance,1647-J24_rearL1,01-frame,8064.9579829,0
+N30,tolerance,1677-S25_-72_417_spacer,05-tray,654.6764931,0
+N30,tolerance,1678-S25_-72_417_M5x55,05-tray,284.7068342,0
+N30,tolerance,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N30,tolerance,1680-S25_-72_445_spacer,05-tray,654.6764931,0
+N30,tolerance,1681-S25_-72_445_M5x55,05-tray,284.7068342,0
+N30,tolerance,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N30,tolerance,1683-T8_U0_rear_R,08-shell,30308.9570113,0
+N30,tolerance,1691-U24_web_R,01-frame,29706.1265427,0
+N30,tolerance,1736-E25_UA,04-systems,414305.02,0
+N30,tolerance,2012-C30_post_L0,01-frame,20019.7011983,0
+N30,tolerance,2014-C30_post_R0,01-frame,43329.3273206,0
+N30,tolerance,2015-C30_post_R1,01-frame,2849.7277991,0
+N40,centered,987-T8_L1_leaf,08-shell,13863.7389433,0
+N40,centered,988-T8_L1_rear_L,08-shell,6932.7900001,0
+N40,centered,989-T8_L1_rear_R,08-shell,6932.7900001,0
+N40,centered,991-T8_U0_rear_L,08-shell,34663.95,0
+N40,centered,1018-T9_L1_leaf_1_M3,08-shell,2.8534927,0
+N40,centered,1019-T9_L1_leaf_1_clip,08-shell,0.364314,0
+N40,centered,1022-T9_L1_leaf_3_M3,08-shell,2.8534927,0
+N40,centered,1023-T9_L1_leaf_3_clip,08-shell,0.364314,0
+N40,centered,1100-TR_hatch,08-shell,66372.645143,0
+N40,centered,1144-rib-10,01-frame,32446.7848619,0
+N40,centered,1202-rib-10_R_gusset,01-frame,426.6415151,0
+N40,centered,1203-rib-10_R_rail_M5,01-frame,197.0028666,0
+N40,centered,1204-rib-10_R_rail_nut,01-frame,104.4577645,0
+N40,centered,1227-rib-11_R_gusset,01-frame,426.6415151,0
+N40,centered,1228-rib-11_R_rail_M5,01-frame,197.0028666,0
+N40,centered,1229-rib-11_R_rail_nut,01-frame,104.4577645,0
+N40,centered,1499-C24F_ear_R546,04-systems,519.8495559,0
+N40,centered,1508-C24F_ear_L546,04-systems,519.8495559,0
+N40,centered,1546-C24_tray,04-systems,1131.603521,0
+N40,centered,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+N40,centered,1577-J24_deck-71_nut,05-tray,184.0951377,0
+N40,centered,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+N40,centered,1579-J24_deck-37_nut,05-tray,184.0951377,0
+N40,centered,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+N40,centered,1581-J24_deck37_nut,05-tray,184.0951377,0
+N40,centered,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+N40,centered,1583-J24_deck71_nut,05-tray,184.0951377,0
+N40,centered,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+N40,centered,1585-J24_stop-54_nut,05-tray,184.0951377,0
+N40,centered,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+N40,centered,1587-J24_stop54_nut,05-tray,184.0951377,0
+N40,centered,1588-H8_R0_back_M4,05-tray,329.8672286,0
+N40,centered,1589-H8_R0_hand_M4,05-tray,2013.5095635,0
+N40,centered,1590-H8_R0_sleeve,05-tray,48.0940136,0
+N40,centered,1591-H8_R0_washer,05-tray,138.7327316,0
+N40,centered,1592-H8_R0_standoff,05-tray,7155.9125505,0
+N40,centered,1593-H8_R0_pad,05-tray,117.3315741,0
+N40,centered,1600-H8_L0_back_M4,05-tray,329.8672286,0
+N40,centered,1601-H8_L0_hand_M4,05-tray,2013.5095635,0
+N40,centered,1602-H8_L0_sleeve,05-tray,48.0940136,0
+N40,centered,1603-H8_L0_washer,05-tray,138.7327316,0
+N40,centered,1604-H8_L0_standoff,05-tray,7155.9125505,0
+N40,centered,1605-H8_L0_pad,05-tray,117.3315741,0
+N40,centered,1612-T9_rear_R,01-frame,2392.0863165,0
+N40,centered,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N40,centered,1620-J24_rearR1,01-frame,2013.4690351,0
+N40,centered,1626-J24_returnR1,01-frame,260.0,0
+N40,centered,1639-T9_rear_L,01-frame,2392.0863165,0
+N40,centered,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N40,centered,1647-J24_rearL1,01-frame,2013.4690351,0
+N40,centered,1653-J24_returnL1,01-frame,260.0,0
+N40,centered,1683-T8_U0_rear_R,08-shell,34663.95,0
+N40,centered,1736-E25_UA,04-systems,599441.016,0
+N40,centered,1737-E25_UB,04-systems,40293.0,0
+N40,centered,1738-E25_UL,04-systems,40293.0,0
+N40,centered,1739-E25_back_A,04-systems,8300.3099487,0
+N40,centered,1740-E25_US,04-systems,40293.0,0
+N40,centered,1741-E25_UM,04-systems,59110.275,0
+N40,centered,1742-E25_back_B,04-systems,8286.7941392,0
+N40,centered,1860-T28_beam0,05-tray,10019.1672908,0
+N40,centered,1861-T28_M6x100_0,05-tray,2346.7697122,0
+N40,centered,1862-T28_beam1,05-tray,10019.1672908,0
+N40,centered,1863-T28_M6x100_1,05-tray,2346.7697122,0
+N40,centered,1864-T28_beam2,05-tray,10019.1672908,0
+N40,centered,1865-T28_M6x100_2,05-tray,2346.7697122,0
+N40,centered,1866-T28_beam3,05-tray,10019.1672908,0
+N40,centered,1867-T28_M6x100_3,05-tray,2346.7697122,0
+N40,centered,1962-R28_rib,01-frame,32446.7848619,0
+N40,centered,2007-T29_frame,05-tray,173509.8699867,0
+N40,centered,2008-T29_yoke,05-tray,7891.6380202,0
+N40,aft,988-T8_L1_rear_L,08-shell,3713.6213626,0
+N40,aft,989-T8_L1_rear_R,08-shell,3713.6213626,0
+N40,aft,991-T8_U0_rear_L,08-shell,17179.7883181,0
+N40,aft,1044-T9_U0_rear_L_0_M3,08-shell,14.5612819,0
+N40,aft,1046-T9_U0_rear_L_0_tab,08-shell,4791.7436257,0
+N40,aft,1050-T9_U0_rear_R_0_M3,08-shell,14.5612819,0
+N40,aft,1052-T9_U0_rear_R_0_tab,08-shell,4791.7436257,0
+N40,aft,1142-beam-R1,01-frame,13930.0332915,0
+N40,aft,1143-beam-L1,01-frame,15628.8178392,0
+N40,aft,1144-rib-10,01-frame,39072.0445981,0
+N40,aft,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N40,aft,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N40,aft,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N40,aft,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N40,aft,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N40,aft,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N40,aft,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N40,aft,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N40,aft,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N40,aft,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N40,aft,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N40,aft,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N40,aft,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N40,aft,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N40,aft,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N40,aft,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N40,aft,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N40,aft,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N40,aft,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N40,aft,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N40,aft,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N40,aft,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N40,aft,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N40,aft,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N40,aft,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N40,aft,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N40,aft,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N40,aft,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N40,aft,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N40,aft,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N40,aft,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N40,aft,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N40,aft,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N40,aft,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N40,aft,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N40,aft,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N40,aft,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+N40,aft,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+N40,aft,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N40,aft,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N40,aft,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N40,aft,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N40,aft,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+N40,aft,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+N40,aft,1409-U24_web_L,01-frame,37366.8623411,0
+N40,aft,1499-C24F_ear_R546,04-systems,2046.4991118,0
+N40,aft,1508-C24F_ear_L546,04-systems,1776.4991118,0
+N40,aft,1546-C24_tray,04-systems,1131.6336713,0
+N40,aft,1612-T9_rear_R,01-frame,2392.0863165,0
+N40,aft,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N40,aft,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N40,aft,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N40,aft,1620-J24_rearR1,01-frame,6052.4579829,0
+N40,aft,1639-T9_rear_L,01-frame,2392.0863165,0
+N40,aft,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N40,aft,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N40,aft,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N40,aft,1647-J24_rearL1,01-frame,6572.4579829,0
+N40,aft,1677-S25_-72_417_spacer,05-tray,2052.7009319,0
+N40,aft,1678-S25_-72_417_M5x55,05-tray,589.0486225,0
+N40,aft,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N40,aft,1680-S25_-72_445_spacer,05-tray,2052.7009319,0
+N40,aft,1681-S25_-72_445_M5x55,05-tray,589.0486225,0
+N40,aft,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N40,aft,1683-T8_U0_rear_R,08-shell,17179.7883181,0
+N40,aft,1691-U24_web_R,01-frame,41478.0013061,0
+N40,aft,1736-E25_UA,04-systems,535720.908,0
+N40,aft,1737-E25_UB,04-systems,41514.0,0
+N40,aft,1738-E25_UL,04-systems,41514.0,0
+N40,aft,1739-E25_back_A,04-systems,9153.7358555,0
+N40,aft,1740-E25_US,04-systems,28050.0,0
+N40,aft,1741-E25_UM,04-systems,36260.0,0
+N40,aft,1742-E25_back_B,04-systems,9175.5070926,0
+N40,aft,2000-T29_M5x60_R538,05-tray,111.6784329,0
+N40,aft,2005-T29_bar_R,05-tray,1291.0954228,0
+N40,aft,2012-C30_post_L0,01-frame,30121.3852892,0
+N40,aft,2014-C30_post_R0,01-frame,65172.2240727,0
+N40,withdraw,988-T8_L1_rear_L,08-shell,12733.2740207,0
+N40,withdraw,989-T8_L1_rear_R,08-shell,12733.2740207,0
+N40,withdraw,991-T8_U0_rear_L,08-shell,62863.4579699,0
+N40,withdraw,1044-T9_U0_rear_L_0_M3,08-shell,14.5612819,0
+N40,withdraw,1046-T9_U0_rear_L_0_tab,08-shell,4791.7436257,0
+N40,withdraw,1050-T9_U0_rear_R_0_M3,08-shell,14.5612819,0
+N40,withdraw,1052-T9_U0_rear_R_0_tab,08-shell,4791.7436257,0
+N40,withdraw,1142-beam-R1,01-frame,13930.0332915,0
+N40,withdraw,1143-beam-L1,01-frame,15628.8178392,0
+N40,withdraw,1144-rib-10,01-frame,39072.0445981,0
+N40,withdraw,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N40,withdraw,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N40,withdraw,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N40,withdraw,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N40,withdraw,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N40,withdraw,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N40,withdraw,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N40,withdraw,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N40,withdraw,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N40,withdraw,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N40,withdraw,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N40,withdraw,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N40,withdraw,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N40,withdraw,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N40,withdraw,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N40,withdraw,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N40,withdraw,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N40,withdraw,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N40,withdraw,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N40,withdraw,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N40,withdraw,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N40,withdraw,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N40,withdraw,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N40,withdraw,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N40,withdraw,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N40,withdraw,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+N40,withdraw,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N40,withdraw,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N40,withdraw,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+N40,withdraw,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+N40,withdraw,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+N40,withdraw,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+N40,withdraw,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N40,withdraw,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N40,withdraw,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N40,withdraw,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N40,withdraw,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+N40,withdraw,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+N40,withdraw,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N40,withdraw,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N40,withdraw,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N40,withdraw,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N40,withdraw,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+N40,withdraw,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+N40,withdraw,1409-U24_web_L,01-frame,37366.8623411,0
+N40,withdraw,1499-C24F_ear_R546,04-systems,2046.4991118,0
+N40,withdraw,1508-C24F_ear_L546,04-systems,1776.4991118,0
+N40,withdraw,1546-C24_tray,04-systems,1131.6336713,0
+N40,withdraw,1612-T9_rear_R,01-frame,2392.0863165,0
+N40,withdraw,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N40,withdraw,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N40,withdraw,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N40,withdraw,1620-J24_rearR1,01-frame,6052.4579829,0
+N40,withdraw,1639-T9_rear_L,01-frame,2392.0863165,0
+N40,withdraw,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N40,withdraw,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N40,withdraw,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N40,withdraw,1647-J24_rearL1,01-frame,6572.4579829,0
+N40,withdraw,1677-S25_-72_417_spacer,05-tray,2052.7009319,0
+N40,withdraw,1678-S25_-72_417_M5x55,05-tray,589.0486225,0
+N40,withdraw,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N40,withdraw,1680-S25_-72_445_spacer,05-tray,2052.7009319,0
+N40,withdraw,1681-S25_-72_445_M5x55,05-tray,589.0486225,0
+N40,withdraw,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N40,withdraw,1683-T8_U0_rear_R,08-shell,62863.4579699,0
+N40,withdraw,1691-U24_web_R,01-frame,41478.0013061,0
+N40,withdraw,1736-E25_UA,04-systems,535720.908,0
+N40,withdraw,1737-E25_UB,04-systems,41514.0,0
+N40,withdraw,1738-E25_UL,04-systems,41514.0,0
+N40,withdraw,1739-E25_back_A,04-systems,9153.7358555,0
+N40,withdraw,1740-E25_US,04-systems,28050.0,0
+N40,withdraw,1741-E25_UM,04-systems,36260.0,0
+N40,withdraw,1742-E25_back_B,04-systems,9175.5070926,0
+N40,withdraw,2000-T29_M5x60_R538,05-tray,111.6784329,0
+N40,withdraw,2005-T29_bar_R,05-tray,1291.0954228,0
+N40,withdraw,2012-C30_post_L0,01-frame,30121.3852892,0
+N40,withdraw,2014-C30_post_R0,01-frame,65172.2240727,0
+N40,tolerance,985-T8_L1_front_L,08-shell,222.62857,0
+N40,tolerance,986-T8_L1_front_R,08-shell,222.62857,0
+N40,tolerance,988-T8_L1_rear_L,08-shell,16254.306679,0
+N40,tolerance,989-T8_L1_rear_R,08-shell,16254.306679,0
+N40,tolerance,991-T8_U0_rear_L,08-shell,68476.3913905,0
+N40,tolerance,1044-T9_U0_rear_L_0_M3,08-shell,32.7825193,0
+N40,tolerance,1046-T9_U0_rear_L_0_tab,08-shell,5976.57331,0
+N40,tolerance,1050-T9_U0_rear_R_0_M3,08-shell,32.7825193,0
+N40,tolerance,1052-T9_U0_rear_R_0_tab,08-shell,5976.57331,0
+N40,tolerance,1142-beam-R1,01-frame,14269.790201,0
+N40,tolerance,1143-beam-L1,01-frame,16308.3316583,0
+N40,tolerance,1144-rib-10,01-frame,39072.0445981,0
+N40,tolerance,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+N40,tolerance,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+N40,tolerance,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+N40,tolerance,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+N40,tolerance,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+N40,tolerance,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+N40,tolerance,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+N40,tolerance,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+N40,tolerance,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+N40,tolerance,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+N40,tolerance,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+N40,tolerance,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+N40,tolerance,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+N40,tolerance,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+N40,tolerance,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+N40,tolerance,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+N40,tolerance,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+N40,tolerance,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+N40,tolerance,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+N40,tolerance,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+N40,tolerance,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+N40,tolerance,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+N40,tolerance,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+N40,tolerance,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+N40,tolerance,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+N40,tolerance,1222-beam-R1_1_gusset,01-frame,1647.3376624,0
+N40,tolerance,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+N40,tolerance,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+N40,tolerance,1225-beam-R1_1_wall_M5,01-frame,204.9950317,0
+N40,tolerance,1226-beam-R1_1_wall_nut,01-frame,30.682523,0
+N40,tolerance,1232-rib-11_R_receiver,01-frame,300.0,0
+N40,tolerance,1237-beam-L1_1_gusset,01-frame,521.4478004,0
+N40,tolerance,1238-beam-L1_1_rail_M5,01-frame,263.7319773,0
+N40,tolerance,1239-beam-L1_1_rail_nut,01-frame,130.0951377,0
+N40,tolerance,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+N40,tolerance,1300-U24_RA_14122_395,01-frame,184.0951377,0
+N40,tolerance,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+N40,tolerance,1302-U24_RA_14122_465,01-frame,184.0951377,0
+N40,tolerance,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+N40,tolerance,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+N40,tolerance,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+N40,tolerance,1350-U24_LA_14122_395,01-frame,184.0951377,0
+N40,tolerance,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+N40,tolerance,1352-U24_LA_14122_465,01-frame,184.0951377,0
+N40,tolerance,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+N40,tolerance,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+N40,tolerance,1409-U24_web_L,01-frame,41210.4758143,0
+N40,tolerance,1499-C24F_ear_R546,04-systems,4762.2145996,0
+N40,tolerance,1500-C24F_washer_R546,04-systems,18.268787,0
+N40,tolerance,1501-C24F_M5x12_R546,04-systems,71.928175,0
+N40,tolerance,1502-C24F_14122_R546,04-systems,64.4343542,0
+N40,tolerance,1508-C24F_ear_L546,04-systems,4132.2145996,0
+N40,tolerance,1509-C24F_washer_L546,04-systems,18.268787,0
+N40,tolerance,1510-C24F_M5x12_L546,04-systems,71.928175,0
+N40,tolerance,1511-C24F_14122_L546,04-systems,64.4343542,0
+N40,tolerance,1516-C24_washer_R546,04-systems,11.4089739,0
+N40,tolerance,1517-C24_M4x10_R546,04-systems,24.1867361,0
+N40,tolerance,1520-C24_washer_L546,04-systems,11.4089739,0
+N40,tolerance,1521-C24_M4x10_L546,04-systems,24.1867361,0
+N40,tolerance,1546-C24_tray,04-systems,2665.149412,0
+N40,tolerance,1612-T9_rear_R,01-frame,2968.0863165,0
+N40,tolerance,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+N40,tolerance,1618-J24_rearR1_nut,01-frame,184.0951377,0
+N40,tolerance,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+N40,tolerance,1620-J24_rearR1,01-frame,7424.9579829,0
+N40,tolerance,1639-T9_rear_L,01-frame,2968.0863165,0
+N40,tolerance,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+N40,tolerance,1645-J24_rearL1_nut,01-frame,184.0951377,0
+N40,tolerance,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+N40,tolerance,1647-J24_rearL1,01-frame,8064.9579829,0
+N40,tolerance,1677-S25_-72_417_spacer,05-tray,2413.4814322,0
+N40,tolerance,1678-S25_-72_417_M5x55,05-tray,667.5884389,0
+N40,tolerance,1679-S25_-72_417_14122,05-tray,184.0951377,0
+N40,tolerance,1680-S25_-72_445_spacer,05-tray,2413.4814322,0
+N40,tolerance,1681-S25_-72_445_M5x55,05-tray,667.5884389,0
+N40,tolerance,1682-S25_-72_445_14122,05-tray,184.0951377,0
+N40,tolerance,1683-T8_U0_rear_R,08-shell,68476.3913905,0
+N40,tolerance,1691-U24_web_R,01-frame,45537.6147793,0
+N40,tolerance,1736-E25_UA,04-systems,551454.268,0
+N40,tolerance,1737-E25_UB,04-systems,51578.0,0
+N40,tolerance,1738-E25_UL,04-systems,51578.0,0
+N40,tolerance,1739-E25_back_A,04-systems,10849.7358555,0
+N40,tolerance,1740-E25_US,04-systems,41820.0,0
+N40,tolerance,1741-E25_UM,04-systems,52920.0,0
+N40,tolerance,1742-E25_back_B,04-systems,10871.5070926,0
+N40,tolerance,1998-T29_bar_L,05-tray,464.7300918,0
+N40,tolerance,2000-T29_M5x60_R538,05-tray,196.3495408,0
+N40,tolerance,2005-T29_bar_R,05-tray,2323.6504592,0
+N40,tolerance,2012-C30_post_L0,01-frame,31590.7211569,0
+N40,tolerance,2014-C30_post_R0,01-frame,68503.9535405,0
+N40,tolerance,2015-C30_post_R1,01-frame,4496.1607747,0
+N40,mating,988-T8_L1_rear_L,08-shell,1460.16,0
+N40,mating,989-T8_L1_rear_R,08-shell,1460.16,0
+N40,mating,991-T8_U0_rear_L,08-shell,5728.32,0
+N40,mating,1683-T8_U0_rear_R,08-shell,5728.32,0
+B60,centered,987-T8_L1_leaf,08-shell,14146.0782172,0
+B60,centered,988-T8_L1_rear_L,08-shell,7078.5900001,0
+B60,centered,989-T8_L1_rear_R,08-shell,7078.5900001,0
+B60,centered,991-T8_U0_rear_L,08-shell,36965.97,0
+B60,centered,1018-T9_L1_leaf_1_M3,08-shell,3.0974821,0
+B60,centered,1019-T9_L1_leaf_1_clip,08-shell,0.404698,0
+B60,centered,1022-T9_L1_leaf_3_M3,08-shell,3.0974821,0
+B60,centered,1023-T9_L1_leaf_3_clip,08-shell,0.404698,0
+B60,centered,1100-TR_hatch,08-shell,70989.645143,0
+B60,centered,1144-rib-10,01-frame,33126.298681,0
+B60,centered,1202-rib-10_R_gusset,01-frame,556.2768363,0
+B60,centered,1203-rib-10_R_rail_M5,01-frame,271.4356028,0
+B60,centered,1204-rib-10_R_rail_nut,01-frame,143.5951377,0
+B60,centered,1217-rib-10_L_gusset,01-frame,21.46875,0
+B60,centered,1227-rib-11_R_gusset,01-frame,556.2768363,0
+B60,centered,1228-rib-11_R_rail_M5,01-frame,271.4356028,0
+B60,centered,1229-rib-11_R_rail_nut,01-frame,143.5951377,0
+B60,centered,1242-rib-11_L_gusset,01-frame,21.46875,0
+B60,centered,1498-C24F_index_R546,04-systems,28.2743339,0
+B60,centered,1499-C24F_ear_R546,04-systems,1644.9081891,0
+B60,centered,1507-C24F_index_L546,04-systems,28.2743339,0
+B60,centered,1508-C24F_ear_L546,04-systems,1644.9081891,0
+B60,centered,1516-C24_washer_R546,04-systems,19.6380957,0
+B60,centered,1517-C24_M4x10_R546,04-systems,131.3831062,0
+B60,centered,1520-C24_washer_L546,04-systems,19.6380957,0
+B60,centered,1521-C24_M4x10_L546,04-systems,131.3831062,0
+B60,centered,1546-C24_tray,04-systems,3382.4862363,0
+B60,centered,1576-J24_deck-71_M5x10,05-tray,365.6553161,0
+B60,centered,1577-J24_deck-71_nut,05-tray,184.0951377,0
+B60,centered,1578-J24_deck-37_M5x10,05-tray,365.6553161,0
+B60,centered,1579-J24_deck-37_nut,05-tray,184.0951377,0
+B60,centered,1580-J24_deck37_M5x10,05-tray,365.6553161,0
+B60,centered,1581-J24_deck37_nut,05-tray,184.0951377,0
+B60,centered,1582-J24_deck71_M5x10,05-tray,365.6553161,0
+B60,centered,1583-J24_deck71_nut,05-tray,184.0951377,0
+B60,centered,1584-J24_stop-54_M5x10,05-tray,365.6553161,0
+B60,centered,1585-J24_stop-54_nut,05-tray,184.0951377,0
+B60,centered,1586-J24_stop54_M5x10,05-tray,365.6553161,0
+B60,centered,1587-J24_stop54_nut,05-tray,184.0951377,0
+B60,centered,1588-H8_R0_back_M4,05-tray,329.8672286,0
+B60,centered,1589-H8_R0_hand_M4,05-tray,2013.5095635,0
+B60,centered,1590-H8_R0_sleeve,05-tray,48.0940136,0
+B60,centered,1591-H8_R0_washer,05-tray,138.7327316,0
+B60,centered,1592-H8_R0_standoff,05-tray,7155.9125505,0
+B60,centered,1593-H8_R0_pad,05-tray,117.3315741,0
+B60,centered,1600-H8_L0_back_M4,05-tray,329.8672286,0
+B60,centered,1601-H8_L0_hand_M4,05-tray,2013.5095635,0
+B60,centered,1602-H8_L0_sleeve,05-tray,48.0940136,0
+B60,centered,1603-H8_L0_washer,05-tray,138.7327316,0
+B60,centered,1604-H8_L0_standoff,05-tray,7155.9125505,0
+B60,centered,1605-H8_L0_pad,05-tray,117.3315741,0
+B60,centered,1612-T9_rear_R,01-frame,2392.0863165,0
+B60,centered,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+B60,centered,1620-J24_rearR1,01-frame,2117.4690351,0
+B60,centered,1626-J24_returnR1,01-frame,340.0,0
+B60,centered,1639-T9_rear_L,01-frame,2392.0863165,0
+B60,centered,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+B60,centered,1647-J24_rearL1,01-frame,2117.4690351,0
+B60,centered,1653-J24_returnL1,01-frame,340.0,0
+B60,centered,1683-T8_U0_rear_R,08-shell,36965.97,0
+B60,centered,1736-E25_UA,04-systems,599441.016,0
+B60,centered,1737-E25_UB,04-systems,56277.0,0
+B60,centered,1738-E25_UL,04-systems,56277.0,0
+B60,centered,1739-E25_back_A,04-systems,10803.8239037,0
+B60,centered,1740-E25_US,04-systems,56277.0,0
+B60,centered,1741-E25_UM,04-systems,80030.475,0
+B60,centered,1742-E25_back_B,04-systems,10796.5511167,0
+B60,centered,1860-T28_beam0,05-tray,10019.1672908,0
+B60,centered,1861-T28_M6x100_0,05-tray,2346.7697122,0
+B60,centered,1862-T28_beam1,05-tray,10019.1672908,0
+B60,centered,1863-T28_M6x100_1,05-tray,2346.7697122,0
+B60,centered,1864-T28_beam2,05-tray,10019.1672908,0
+B60,centered,1865-T28_M6x100_2,05-tray,2346.7697122,0
+B60,centered,1866-T28_beam3,05-tray,10019.1672908,0
+B60,centered,1867-T28_M6x100_3,05-tray,2346.7697122,0
+B60,centered,1962-R28_rib,01-frame,33126.298681,0
+B60,centered,2007-T29_frame,05-tray,179249.8699867,0
+B60,centered,2008-T29_yoke,05-tray,7891.6380202,0
+B60,aft,988-T8_L1_rear_L,08-shell,9471.2314897,0
+B60,aft,989-T8_L1_rear_R,08-shell,9471.2314897,0
+B60,aft,991-T8_U0_rear_L,08-shell,43348.3414962,0
+B60,aft,1044-T9_U0_rear_L_0_M3,08-shell,14.5612819,0
+B60,aft,1046-T9_U0_rear_L_0_tab,08-shell,4791.7436257,0
+B60,aft,1050-T9_U0_rear_R_0_M3,08-shell,14.5612819,0
+B60,aft,1052-T9_U0_rear_R_0_tab,08-shell,4791.7436257,0
+B60,aft,1142-beam-R1,01-frame,13930.0332915,0
+B60,aft,1143-beam-L1,01-frame,15628.8178392,0
+B60,aft,1144-rib-10,01-frame,39072.0445981,0
+B60,aft,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+B60,aft,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+B60,aft,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+B60,aft,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+B60,aft,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+B60,aft,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+B60,aft,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+B60,aft,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+B60,aft,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+B60,aft,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+B60,aft,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+B60,aft,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+B60,aft,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+B60,aft,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+B60,aft,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+B60,aft,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+B60,aft,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+B60,aft,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+B60,aft,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+B60,aft,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+B60,aft,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+B60,aft,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+B60,aft,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+B60,aft,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+B60,aft,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+B60,aft,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+B60,aft,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+B60,aft,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+B60,aft,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+B60,aft,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+B60,aft,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+B60,aft,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+B60,aft,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+B60,aft,1300-U24_RA_14122_395,01-frame,184.0951377,0
+B60,aft,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+B60,aft,1302-U24_RA_14122_465,01-frame,184.0951377,0
+B60,aft,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+B60,aft,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+B60,aft,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+B60,aft,1350-U24_LA_14122_395,01-frame,184.0951377,0
+B60,aft,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+B60,aft,1352-U24_LA_14122_465,01-frame,184.0951377,0
+B60,aft,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+B60,aft,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+B60,aft,1409-U24_web_L,01-frame,38580.7580865,0
+B60,aft,1498-C24F_index_R546,04-systems,28.2743339,0
+B60,aft,1499-C24F_ear_R546,04-systems,5970.9665976,0
+B60,aft,1500-C24F_washer_R546,04-systems,28.238991,0
+B60,aft,1501-C24F_M5x12_R546,04-systems,240.9661191,0
+B60,aft,1502-C24F_14122_R546,04-systems,92.0475689,0
+B60,aft,1507-C24F_index_L546,04-systems,28.2743339,0
+B60,aft,1508-C24F_ear_L546,04-systems,5160.9665976,0
+B60,aft,1509-C24F_washer_L546,04-systems,28.238991,0
+B60,aft,1510-C24F_M5x12_L546,04-systems,240.9661191,0
+B60,aft,1511-C24F_14122_L546,04-systems,92.0475689,0
+B60,aft,1516-C24_washer_R546,04-systems,19.6380957,0
+B60,aft,1517-C24_M4x10_R546,04-systems,131.3831062,0
+B60,aft,1520-C24_washer_L546,04-systems,19.6380957,0
+B60,aft,1521-C24_M4x10_L546,04-systems,131.3831062,0
+B60,aft,1546-C24_tray,04-systems,3382.4862363,0
+B60,aft,1612-T9_rear_R,01-frame,2392.0863165,0
+B60,aft,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+B60,aft,1618-J24_rearR1_nut,01-frame,184.0951377,0
+B60,aft,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+B60,aft,1620-J24_rearR1,01-frame,6052.4579829,0
+B60,aft,1639-T9_rear_L,01-frame,2392.0863165,0
+B60,aft,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+B60,aft,1645-J24_rearL1_nut,01-frame,184.0951377,0
+B60,aft,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+B60,aft,1647-J24_rearL1,01-frame,6572.4579829,0
+B60,aft,1677-S25_-72_417_spacer,05-tray,2052.7009319,0
+B60,aft,1678-S25_-72_417_M5x55,05-tray,589.0486225,0
+B60,aft,1679-S25_-72_417_14122,05-tray,184.0951377,0
+B60,aft,1680-S25_-72_445_spacer,05-tray,2052.7009319,0
+B60,aft,1681-S25_-72_445_M5x55,05-tray,589.0486225,0
+B60,aft,1682-S25_-72_445_14122,05-tray,184.0951377,0
+B60,aft,1683-T8_U0_rear_R,08-shell,43348.3414962,0
+B60,aft,1691-U24_web_R,01-frame,42853.8970514,0
+B60,aft,1736-E25_UA,04-systems,535720.908,0
+B60,aft,1737-E25_UB,04-systems,56610.0,0
+B60,aft,1738-E25_UL,04-systems,56610.0,0
+B60,aft,1739-E25_back_A,04-systems,11697.7358555,0
+B60,aft,1740-E25_US,04-systems,38250.0,0
+B60,aft,1741-E25_UM,04-systems,48020.0,0
+B60,aft,1742-E25_back_B,04-systems,11719.5070926,0
+B60,aft,2000-T29_M5x60_R538,05-tray,117.8097245,0
+B60,aft,2005-T29_bar_R,05-tray,2146.9203673,0
+B60,aft,2012-C30_post_L0,01-frame,31223.38719,0
+B60,aft,2014-C30_post_R0,01-frame,68031.0211735,0
+B60,withdraw,988-T8_L1_rear_L,08-shell,12733.2740207,0
+B60,withdraw,989-T8_L1_rear_R,08-shell,12733.2740207,0
+B60,withdraw,991-T8_U0_rear_L,08-shell,65657.3894352,0
+B60,withdraw,1044-T9_U0_rear_L_0_M3,08-shell,14.5612819,0
+B60,withdraw,1046-T9_U0_rear_L_0_tab,08-shell,4791.7436257,0
+B60,withdraw,1050-T9_U0_rear_R_0_M3,08-shell,14.5612819,0
+B60,withdraw,1052-T9_U0_rear_R_0_tab,08-shell,4791.7436257,0
+B60,withdraw,1142-beam-R1,01-frame,13930.0332915,0
+B60,withdraw,1143-beam-L1,01-frame,15628.8178392,0
+B60,withdraw,1144-rib-10,01-frame,39072.0445981,0
+B60,withdraw,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+B60,withdraw,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+B60,withdraw,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+B60,withdraw,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+B60,withdraw,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+B60,withdraw,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+B60,withdraw,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+B60,withdraw,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+B60,withdraw,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+B60,withdraw,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+B60,withdraw,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+B60,withdraw,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+B60,withdraw,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+B60,withdraw,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+B60,withdraw,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+B60,withdraw,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+B60,withdraw,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+B60,withdraw,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+B60,withdraw,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+B60,withdraw,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+B60,withdraw,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+B60,withdraw,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+B60,withdraw,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+B60,withdraw,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+B60,withdraw,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+B60,withdraw,1222-beam-R1_1_gusset,01-frame,1043.6688312,0
+B60,withdraw,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+B60,withdraw,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+B60,withdraw,1225-beam-R1_1_wall_M5,01-frame,126.4552154,0
+B60,withdraw,1237-beam-L1_1_gusset,01-frame,290.5709402,0
+B60,withdraw,1238-beam-L1_1_rail_M5,01-frame,60.4665045,0
+B60,withdraw,1239-beam-L1_1_rail_nut,01-frame,72.6132147,0
+B60,withdraw,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+B60,withdraw,1300-U24_RA_14122_395,01-frame,184.0951377,0
+B60,withdraw,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+B60,withdraw,1302-U24_RA_14122_465,01-frame,184.0951377,0
+B60,withdraw,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+B60,withdraw,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+B60,withdraw,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+B60,withdraw,1350-U24_LA_14122_395,01-frame,184.0951377,0
+B60,withdraw,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+B60,withdraw,1352-U24_LA_14122_465,01-frame,184.0951377,0
+B60,withdraw,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+B60,withdraw,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+B60,withdraw,1409-U24_web_L,01-frame,38580.7580865,0
+B60,withdraw,1498-C24F_index_R546,04-systems,28.2743339,0
+B60,withdraw,1499-C24F_ear_R546,04-systems,5970.9665976,0
+B60,withdraw,1500-C24F_washer_R546,04-systems,28.238991,0
+B60,withdraw,1501-C24F_M5x12_R546,04-systems,240.9661191,0
+B60,withdraw,1502-C24F_14122_R546,04-systems,92.0475689,0
+B60,withdraw,1507-C24F_index_L546,04-systems,28.2743339,0
+B60,withdraw,1508-C24F_ear_L546,04-systems,5160.9665976,0
+B60,withdraw,1509-C24F_washer_L546,04-systems,28.238991,0
+B60,withdraw,1510-C24F_M5x12_L546,04-systems,240.9661191,0
+B60,withdraw,1511-C24F_14122_L546,04-systems,92.0475689,0
+B60,withdraw,1516-C24_washer_R546,04-systems,19.6380957,0
+B60,withdraw,1517-C24_M4x10_R546,04-systems,131.3831062,0
+B60,withdraw,1520-C24_washer_L546,04-systems,19.6380957,0
+B60,withdraw,1521-C24_M4x10_L546,04-systems,131.3831062,0
+B60,withdraw,1546-C24_tray,04-systems,3382.4862363,0
+B60,withdraw,1612-T9_rear_R,01-frame,2392.0863165,0
+B60,withdraw,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+B60,withdraw,1618-J24_rearR1_nut,01-frame,184.0951377,0
+B60,withdraw,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+B60,withdraw,1620-J24_rearR1,01-frame,6052.4579829,0
+B60,withdraw,1639-T9_rear_L,01-frame,2392.0863165,0
+B60,withdraw,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+B60,withdraw,1645-J24_rearL1_nut,01-frame,184.0951377,0
+B60,withdraw,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+B60,withdraw,1647-J24_rearL1,01-frame,6572.4579829,0
+B60,withdraw,1677-S25_-72_417_spacer,05-tray,2052.7009319,0
+B60,withdraw,1678-S25_-72_417_M5x55,05-tray,589.0486225,0
+B60,withdraw,1679-S25_-72_417_14122,05-tray,184.0951377,0
+B60,withdraw,1680-S25_-72_445_spacer,05-tray,2052.7009319,0
+B60,withdraw,1681-S25_-72_445_M5x55,05-tray,589.0486225,0
+B60,withdraw,1682-S25_-72_445_14122,05-tray,184.0951377,0
+B60,withdraw,1683-T8_U0_rear_R,08-shell,65657.3894352,0
+B60,withdraw,1691-U24_web_R,01-frame,42853.8970514,0
+B60,withdraw,1736-E25_UA,04-systems,535720.908,0
+B60,withdraw,1737-E25_UB,04-systems,56610.0,0
+B60,withdraw,1738-E25_UL,04-systems,56610.0,0
+B60,withdraw,1739-E25_back_A,04-systems,11697.7358555,0
+B60,withdraw,1740-E25_US,04-systems,38250.0,0
+B60,withdraw,1741-E25_UM,04-systems,48020.0,0
+B60,withdraw,1742-E25_back_B,04-systems,11719.5070926,0
+B60,withdraw,2000-T29_M5x60_R538,05-tray,117.8097245,0
+B60,withdraw,2005-T29_bar_R,05-tray,2146.9203673,0
+B60,withdraw,2012-C30_post_L0,01-frame,31223.38719,0
+B60,withdraw,2014-C30_post_R0,01-frame,68031.0211735,0
+B60,tolerance,985-T8_L1_front_L,08-shell,222.62857,0
+B60,tolerance,986-T8_L1_front_R,08-shell,222.62857,0
+B60,tolerance,988-T8_L1_rear_L,08-shell,16254.306679,0
+B60,tolerance,989-T8_L1_rear_R,08-shell,16254.306679,0
+B60,tolerance,991-T8_U0_rear_L,08-shell,71432.2068462,0
+B60,tolerance,1044-T9_U0_rear_L_0_M3,08-shell,32.7825193,0
+B60,tolerance,1046-T9_U0_rear_L_0_tab,08-shell,5976.57331,0
+B60,tolerance,1050-T9_U0_rear_R_0_M3,08-shell,32.7825193,0
+B60,tolerance,1052-T9_U0_rear_R_0_tab,08-shell,5976.57331,0
+B60,tolerance,1142-beam-R1,01-frame,14269.790201,0
+B60,tolerance,1143-beam-L1,01-frame,16308.3316583,0
+B60,tolerance,1144-rib-10,01-frame,39072.0445981,0
+B60,tolerance,1197-beam-R1_0_gusset,01-frame,1647.3376624,0
+B60,tolerance,1198-beam-R1_0_rail_M5,01-frame,283.5348481,0
+B60,tolerance,1199-beam-R1_0_rail_nut,01-frame,184.0951377,0
+B60,tolerance,1200-beam-R1_0_wall_M5,01-frame,283.5348481,0
+B60,tolerance,1201-beam-R1_0_wall_nut,01-frame,184.0951377,0
+B60,tolerance,1202-rib-10_R_gusset,01-frame,1647.3376624,0
+B60,tolerance,1203-rib-10_R_rail_M5,01-frame,283.5348481,0
+B60,tolerance,1204-rib-10_R_rail_nut,01-frame,184.0951377,0
+B60,tolerance,1205-rib-10_R_wall_M5,01-frame,283.5348481,0
+B60,tolerance,1206-rib-10_R_wall_nut,01-frame,184.0951377,0
+B60,tolerance,1207-rib-10_R_receiver,01-frame,9506.8221111,0
+B60,tolerance,1208-rib-10_R_bridge_M5_0,01-frame,440.6144808,0
+B60,tolerance,1209-rib-10_R_bridge_nut_0,01-frame,184.0951377,0
+B60,tolerance,1210-rib-10_R_bridge_M5_1,01-frame,440.6144808,0
+B60,tolerance,1211-rib-10_R_bridge_nut_1,01-frame,184.0951377,0
+B60,tolerance,1212-beam-L1_0_gusset,01-frame,1647.3376624,0
+B60,tolerance,1213-beam-L1_0_rail_M5,01-frame,283.5348481,0
+B60,tolerance,1214-beam-L1_0_rail_nut,01-frame,184.0951377,0
+B60,tolerance,1215-beam-L1_0_wall_M5,01-frame,283.5348481,0
+B60,tolerance,1216-beam-L1_0_wall_nut,01-frame,184.0951377,0
+B60,tolerance,1217-rib-10_L_gusset,01-frame,1647.3376624,0
+B60,tolerance,1218-rib-10_L_rail_M5,01-frame,283.5348481,0
+B60,tolerance,1219-rib-10_L_rail_nut,01-frame,184.0951377,0
+B60,tolerance,1220-rib-10_L_wall_M5,01-frame,283.5348481,0
+B60,tolerance,1221-rib-10_L_wall_nut,01-frame,184.0951377,0
+B60,tolerance,1222-beam-R1_1_gusset,01-frame,1647.3376624,0
+B60,tolerance,1223-beam-R1_1_rail_M5,01-frame,283.5348481,0
+B60,tolerance,1224-beam-R1_1_rail_nut,01-frame,184.0951377,0
+B60,tolerance,1225-beam-R1_1_wall_M5,01-frame,204.9950317,0
+B60,tolerance,1226-beam-R1_1_wall_nut,01-frame,30.682523,0
+B60,tolerance,1232-rib-11_R_receiver,01-frame,300.0,0
+B60,tolerance,1237-beam-L1_1_gusset,01-frame,521.4478004,0
+B60,tolerance,1238-beam-L1_1_rail_M5,01-frame,263.7319773,0
+B60,tolerance,1239-beam-L1_1_rail_nut,01-frame,130.0951377,0
+B60,tolerance,1299-U24_RA_M5x8_395,01-frame,326.385408,0
+B60,tolerance,1300-U24_RA_14122_395,01-frame,184.0951377,0
+B60,tolerance,1301-U24_RA_M5x8_465,01-frame,326.385408,0
+B60,tolerance,1302-U24_RA_14122_465,01-frame,184.0951377,0
+B60,tolerance,1303-U24_RA_M5x8_551,01-frame,104.3309098,0
+B60,tolerance,1304-U24_RA_14122_551,01-frame,79.6373733,0
+B60,tolerance,1309-U24_tab_U0_rear_R_0_post,01-frame,1097.2864297,0
+B60,tolerance,1310-U24_tab_U0_rear_R_0_M3,01-frame,102.4944603,0
+B60,tolerance,1349-U24_LA_M5x8_395,01-frame,326.385408,0
+B60,tolerance,1350-U24_LA_14122_395,01-frame,184.0951377,0
+B60,tolerance,1351-U24_LA_M5x8_465,01-frame,326.385408,0
+B60,tolerance,1352-U24_LA_14122_465,01-frame,184.0951377,0
+B60,tolerance,1353-U24_LA_M5x8_551,01-frame,104.3309098,0
+B60,tolerance,1354-U24_LA_14122_551,01-frame,79.6373733,0
+B60,tolerance,1361-U24_tab_U0_rear_L_0_post,01-frame,1097.2864297,0
+B60,tolerance,1362-U24_tab_U0_rear_L_0_M3,01-frame,102.4944603,0
+B60,tolerance,1409-U24_web_L,01-frame,42472.5353354,0
+B60,tolerance,1498-C24F_index_R546,04-systems,56.5486678,0
+B60,tolerance,1499-C24F_ear_R546,04-systems,8531.1013422,0
+B60,tolerance,1500-C24F_washer_R546,04-systems,52.3904542,0
+B60,tolerance,1501-C24F_M5x12_R546,04-systems,479.5242261,0
+B60,tolerance,1502-C24F_14122_R546,04-systems,170.5951377,0
+B60,tolerance,1507-C24F_index_L546,04-systems,56.5486678,0
+B60,tolerance,1508-C24F_ear_L546,04-systems,7361.1013422,0
+B60,tolerance,1509-C24F_washer_L546,04-systems,52.3904542,0
+B60,tolerance,1510-C24F_M5x12_L546,04-systems,479.5242261,0
+B60,tolerance,1511-C24F_14122_L546,04-systems,170.5951377,0
+B60,tolerance,1516-C24_washer_R546,04-systems,38.1638679,0
+B60,tolerance,1517-C24_M4x10_R546,04-systems,262.7662123,0
+B60,tolerance,1520-C24_washer_L546,04-systems,38.1638679,0
+B60,tolerance,1521-C24_M4x10_L546,04-systems,262.7662123,0
+B60,tolerance,1546-C24_tray,04-systems,4590.2576009,0
+B60,tolerance,1612-T9_rear_R,01-frame,2968.0863165,0
+B60,tolerance,1617-J24_rearR1_M5x10,01-frame,365.6553161,0
+B60,tolerance,1618-J24_rearR1_nut,01-frame,184.0951377,0
+B60,tolerance,1619-T9_rear_R1_bolt,01-frame,388.1181493,0
+B60,tolerance,1620-J24_rearR1,01-frame,7424.9579829,0
+B60,tolerance,1639-T9_rear_L,01-frame,2968.0863165,0
+B60,tolerance,1644-J24_rearL1_M5x10,01-frame,365.6553161,0
+B60,tolerance,1645-J24_rearL1_nut,01-frame,184.0951377,0
+B60,tolerance,1646-T9_rear_L1_bolt,01-frame,388.1181493,0
+B60,tolerance,1647-J24_rearL1,01-frame,8064.9579829,0
+B60,tolerance,1677-S25_-72_417_spacer,05-tray,2413.4814322,0
+B60,tolerance,1678-S25_-72_417_M5x55,05-tray,667.5884389,0
+B60,tolerance,1679-S25_-72_417_14122,05-tray,184.0951377,0
+B60,tolerance,1680-S25_-72_445_spacer,05-tray,2413.4814322,0
+B60,tolerance,1681-S25_-72_445_M5x55,05-tray,667.5884389,0
+B60,tolerance,1682-S25_-72_445_14122,05-tray,184.0951377,0
+B60,tolerance,1683-T8_U0_rear_R,08-shell,71432.2068462,0
+B60,tolerance,1691-U24_web_R,01-frame,46961.6743003,0
+B60,tolerance,1736-E25_UA,04-systems,551454.268,0
+B60,tolerance,1737-E25_UB,04-systems,66674.0,0
+B60,tolerance,1738-E25_UL,04-systems,66674.0,0
+B60,tolerance,1739-E25_back_A,04-systems,13393.7358555,0
+B60,tolerance,1740-E25_US,04-systems,54060.0,0
+B60,tolerance,1741-E25_UM,04-systems,67032.0,0
+B60,tolerance,1742-E25_back_B,04-systems,13415.5070926,0
+B60,tolerance,1998-T29_bar_L,05-tray,680.7300918,0
+B60,tolerance,2000-T29_M5x60_R538,05-tray,196.3495408,0
+B60,tolerance,2005-T29_bar_R,05-tray,3403.6504592,0
+B60,tolerance,2012-C30_post_L0,01-frame,32692.7230578,0
+B60,tolerance,2014-C30_post_R0,01-frame,71362.7506413,0
+B60,tolerance,2015-C30_post_R1,01-frame,4653.0265251,0
+AM,placed,1309-U24_tab_U0_rear_R_0_post,01-frame,20.625,0
+AM,placed,1498-C24F_index_R546,04-systems,28.2743339,0
+AM,placed,1499-C24F_ear_R546,04-systems,5970.9665976,0
+AM,placed,1500-C24F_washer_R546,04-systems,28.238991,0
+AM,placed,1501-C24F_M5x12_R546,04-systems,240.9661191,0
+AM,placed,1502-C24F_14122_R546,04-systems,92.0475689,0
+AM,placed,1516-C24_washer_R546,04-systems,19.6380957,0
+AM,placed,1517-C24_M4x10_R546,04-systems,131.3831062,0
+AM,placed,1546-C24_tray,04-systems,923.8231182,0
+AM,placed,1683-T8_U0_rear_R,08-shell,10666.8296345,0
+AM,placed,1691-U24_web_R,01-frame,9989.9799325,0
+AM,placed,1737-E25_UB,04-systems,36796.5,0
+AM,placed,1739-E25_back_A,04-systems,3483.9119518,0
+AM,placed,1740-E25_US,04-systems,31078.125,0
+AM,placed,1742-E25_back_B,04-systems,3483.9119518,0
+AM,placed,2000-T29_M5x60_R538,05-tray,215.9844949,0
+AM,placed,2005-T29_bar_R,05-tray,2683.6504592,0
+AM,placed,2014-C30_post_R0,01-frame,17215.904,0
+AM,placed,2015-C30_post_R1,01-frame,1445.1142656,0
+AM,terminal,1323-U24_RF_M5x8_551,01-frame,238.3626002,0
+AM,terminal,1324-U24_RF_14122_551,01-frame,184.0951377,0
+AM,terminal,1333-U24_tab_U0_front_R_0_post,01-frame,20.625,0
+AM,terminal,1335-U24_tab_U0_front_R_1_post,01-frame,175.3190053,0
+AM,terminal,1336-U24_tab_U0_front_R_1_M3,01-frame,30.0414797,0
+AM,terminal,1594-H8_R1_back_M4,05-tray,329.8672286,0
+AM,terminal,1598-H8_R1_standoff,05-tray,3028.1775609,0
+AM,terminal,1691-U24_web_R,01-frame,9090.0876183,0
+AM,terminal,1740-E25_US,04-systems,15503.15,0
+AM,terminal,2000-T29_M5x60_R538,05-tray,1211.1968205,0
+AM,terminal,2001-T29_ring_R538,05-tray,210.7851591,0
+AM,terminal,2002-T29_M5x60_R560,05-tray,1211.1968205,0
+AM,terminal,2003-T29_ring_R560,05-tray,210.7851591,0
+AM,terminal,2004-T29_M4x16_R,05-tray,339.4115126,0
+AM,terminal,2006-T29_cover_R,05-tray,4480.0355986,0
+AM,terminal,2007-T29_frame,05-tray,36218.6080242,0
+AM,terminal,2015-C30_post_R1,01-frame,32034.7713912,0
+AM,tool,874-IO14_S_skin_R,08-shell,5773.4215397,0
+AM,tool,875-IO14_S_yoke,04-systems,2710.4,0
+AM,tool,1303-U24_RA_M5x8_551,01-frame,238.3626002,0
+AM,tool,1304-U24_RA_14122_551,01-frame,184.0951377,0
+AM,tool,1311-U24_tab_U0_rear_R_1_post,01-frame,195.9440053,0
+AM,tool,1312-U24_tab_U0_rear_R_1_M3,01-frame,30.0414797,0
+AM,tool,1413-J25_-1_610_shoulder,01-frame,885.0651903,0
+AM,tool,1414-J25_-1_610_washer,01-frame,56.4779819,0
+AM,tool,1415-J25_-1_610_nut,01-frame,143.162689,0
+AM,tool,1498-C24F_index_R546,04-systems,28.2743339,0
+AM,tool,1499-C24F_ear_R546,04-systems,5970.9665976,0
+AM,tool,1500-C24F_washer_R546,04-systems,28.238991,0
+AM,tool,1501-C24F_M5x12_R546,04-systems,240.9661191,0
+AM,tool,1502-C24F_14122_R546,04-systems,92.0475689,0
+AM,tool,1516-C24_washer_R546,04-systems,19.6380957,0
+AM,tool,1517-C24_M4x10_R546,04-systems,131.3831062,0
+AM,tool,1526-C24_FPC,04-systems,4900.5,0
+AM,tool,1546-C24_tray,04-systems,5306.4735773,0
+AM,tool,1683-T8_U0_rear_R,08-shell,18013.6085452,0
+AM,tool,1691-U24_web_R,01-frame,21966.6218174,0
+AM,tool,1737-E25_UB,04-systems,62962.9,0
+AM,tool,1739-E25_back_A,04-systems,5507.9119518,0
+AM,tool,1740-E25_US,04-systems,53178.125,0
+AM,tool,1742-E25_back_B,04-systems,5507.9119518,0
+AM,tool,1752-E25_WA1,04-systems,2234.375,0
+AM,tool,1753-E25_WA2,04-systems,9140.625,0
+AM,tool,2002-T29_M5x60_R560,05-tray,215.9844949,0
+AM,tool,2005-T29_bar_R,05-tray,3763.6504592,0
+AM,tool,2014-C30_post_R0,01-frame,38089.2331827,0
+AM,tool,2015-C30_post_R1,01-frame,3252.3288524,0
+HC,placed,991-T8_U0_rear_L,08-shell,6424.92,0
+HC,placed,1546-C24_tray,04-systems,770.0,0
+HC,placed,1683-T8_U0_rear_R,08-shell,981.72,0
+HC,placed,1738-E25_UL,04-systems,29296.6,0
+HC,placed,1739-E25_back_A,04-systems,3666.9559759,0
+HC,placed,1742-E25_back_B,04-systems,912.1993926,0
+HC,terminal,1606-H8_L1_back_M4,05-tray,185.3539666,0
+HC,terminal,1741-E25_UM,04-systems,140390.25,0
+HC,terminal,1742-E25_back_B,04-systems,7898.6963556,0
+HC,terminal,2007-T29_frame,05-tray,4751.113941,0
+HC,tool,873-IO14_S_skin_L,08-shell,3149.9955,0
+HC,tool,874-IO14_S_skin_R,08-shell,481.3155,0
+HC,tool,875-IO14_S_yoke,04-systems,7917.0,0
+HC,tool,991-T8_U0_rear_L,08-shell,12769.5285,0
+HC,tool,1524-C24_Pi5,04-systems,3635.5232305,0
+HC,tool,1525-C24_cooler,04-systems,13351.8,0
+HC,tool,1528-C24_SC1166,04-systems,2260.5479654,0
+HC,tool,1529-C24_SC1984,04-systems,3715.2,0
+HC,tool,1538-C24_base8_2,04-systems,117.8097245,0
+HC,tool,1539-C24_base_M25x6_2,04-systems,64.536676,0
+HC,tool,1540-C24_post16_2,04-systems,276.6093792,0
+HC,tool,1541-C24_hat_M25x6_2,04-systems,64.536676,0
+HC,tool,1546-C24_tray,04-systems,6315.0576127,0
+HC,tool,1547-C24_jacks,04-systems,13494.6,0
+HC,tool,1683-T8_U0_rear_R,08-shell,1951.1685,0
+HC,tool,1738-E25_UL,04-systems,67303.0,0
+HC,tool,1739-E25_back_A,04-systems,7362.9559759,0
+HC,tool,1742-E25_back_B,04-systems,1836.1993926,0
+HC,tool,1750-E25_SR1,04-systems,940.5,0
+HC,tool,1751-E25_SR2,04-systems,2227.5,0
+HC,tool,1754-E25_WB1,04-systems,2025.0,0
+HC,tool,1755-E25_WB2,04-systems,1417.5,0
+B5,placed,991-T8_U0_rear_L,08-shell,4537.5591594,0
+B5,placed,1046-T9_U0_rear_L_0_tab,08-shell,1406.4,0
+B5,placed,1361-U24_tab_U0_rear_L_0_post,01-frame,115.5,0
+B5,placed,1409-U24_web_L,01-frame,2250.0,0
+B5,placed,2012-C30_post_L0,01-frame,4591.6745868,0
+B5,terminal,1409-U24_web_L,01-frame,7237.6836577,0
+B5,terminal,1738-E25_UL,04-systems,7770.0,0
+B5,terminal,1739-E25_back_A,04-systems,1452.6745957,0
+B5,terminal,1741-E25_UM,04-systems,2398.0,0
+B5,terminal,1742-E25_back_B,04-systems,1508.0,0
+B5,tool,873-IO14_S_skin_L,08-shell,1206.9907364,0
+B5,tool,991-T8_U0_rear_L,08-shell,14983.0203443,0
+B5,tool,1049-T9_U0_rear_L_1_tab,08-shell,2989.1333147,0
+B5,tool,1344-U24_LA_key610_shoulder,01-frame,1081.4082289,0
+B5,tool,1345-U24_LA_key610_washer,01-frame,56.4779819,0
+B5,tool,1346-U24_LA_key610_nut,01-frame,143.162689,0
+B5,tool,1353-U24_LA_M5x8_551,01-frame,326.385408,0
+B5,tool,1354-U24_LA_14122_551,01-frame,184.0951377,0
+B5,tool,1363-U24_tab_U0_rear_L_1_post,01-frame,1097.2864297,0
+B5,tool,1364-U24_tab_U0_rear_L_1_M3,01-frame,102.4944603,0
+B5,tool,1409-U24_web_L,01-frame,7922.4136213,0
+B5,tool,1508-C24F_ear_L546,04-systems,7842.1168171,0
+B5,tool,1509-C24F_washer_L546,04-systems,56.4779819,0
+B5,tool,1510-C24F_M5x12_L546,04-systems,481.9322381,0
+B5,tool,1511-C24F_14122_L546,04-systems,184.0951377,0
+B5,tool,1520-C24_washer_L546,04-systems,5.5754677,0
+B5,tool,1521-C24_M4x10_L546,04-systems,4.8805691,0
+B5,tool,1546-C24_tray,04-systems,493.8168356,0
+B5,tool,2012-C30_post_L0,01-frame,16310.8383525,0

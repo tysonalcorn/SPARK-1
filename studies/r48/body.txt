@@ -1,0 +1,7 @@
+Reconciled rows Counter({'common': 669, 'bench': 28, 'vehicle': 22, 'vehicle rotating': 13, 'body posts': 6, 'workholding': 5}) Counter({'workholding': 3131.8814239999992, 'common': 2695.099950999993, 'vehicle': 1597.505271, 'bench': 1080.3564629999998, 'vehicle rotating': 436.167514, 'body posts': 22.771206}) max metal error g (4.3093798751669965e-07, '1671-U24_neck1_M5x16_2') material totals Counter({'L21': 2692.8186109999933, 'Al': 1354.1617649999998, 'reserve': 632.0, 'steel': 70.28222600000001, 'soft': 2.28134})
+rotary search ['rotary_driver']
+Head 4.7515439419999925 Z 972.7217673981353 kgm about Z300 3.1964670385321377
+kg less relative to L21 2.4809953380000076 max added grams for 3.5 kg cut vs 8.5052914kg 253.7474580000083
+S44 preview delta 600 max error kg or mm 4.6487173221976263e-08
+changed identifiers missing from joint []
+Unassigned [('isolated_breakout', '92'), ('SB120_space', '147'), ('charge_space', '58')]

@@ -1,0 +1,11 @@
+member1,member2,separation_mm,contact_expected,release
+N25,plate,22.0,0,0
+AM,N25,25.0,0,0
+AM,plate,0.0,1,0
+AM,HC,18.25,0,0
+AM,B5,111.75,0,0
+HC,N25,25.0,0,0
+HC,plate,0.0,1,0
+B5,N25,25.0,0,0
+B5,plate,0.0,1,0
+B5,HC,16.5,0,0

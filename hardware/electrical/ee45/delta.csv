@@ -1,0 +1,16 @@
+id,scope,part,quantity,unit,USD_unit,USD_extended,reference_date,source,note,canonical,release
+N40,PWR-01,Aegis ABL-048040P,1,pack,839.99,839.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replace pack only. EE43 comparison repeated,EXCLUDED,0
+C40,PWR-03,Aegis CRG-04810M,1,charger,89.99,89.99,2026-12-26,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,conditional accessory. part and input discrepancy,EXCLUDED,0
+HC,head and safety bus,MEAN WELL RSD-150C-24,1,each,120.57,120.57,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-150c-24,separate floating branch. held,EXCLUDED,0
+B5,logic supply,MEAN WELL RSD-60L-5,1,each,55.99,55.99,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-60l-5,dedicated regulated branch. no direct Pi connection,EXCLUDED,0
+OUT,N40 mate,Anderson SB50 housing key TBD,1,housing,TBD,TBD,2026-12-26,https://www.mouser.com/datasheet/2/22/DS-SB50-795422.pdf,confirm supplier color geometry polarity cap and wire first,EXCLUDED,0
+TER,N40 mate,Anderson 5915 conditional,2,contact,TBD,TBD,2026-12-26,https://www.mouser.com/datasheet/2/22/DS-SB50-795422.pdf,12 to 10 AWG only. gauge protection crimp not sized,EXCLUDED,0
+AM5,replaces AM,MEAN WELL RSD-500C-48,1,each,294.71,294.71,2026-12-26,https://us.rs-online.com/product/mean-well/rsd-500c-48/72028529/,separate panel study only. backorder,EXCLUDED,0
+AM6,replaces AM,Cincon CFB600-48S48,1,module,245.27,245.27,2026-12-26,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S48/9684482,bare converter comparison only. no board price,EXCLUDED,0
+PLUS10,isolated B5 study,Aegis ABL-048010P,1,pack,249.99,249.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-10ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,additional upper source only for rejected split,EXCLUDED,0
+CH10,external for PLUS10,Aegis CRG-4803M,1,each,41.99,41.99,2026-12-26,https://www.aegisbattery.com/products/54-6v-3a-li-ion-battery-charger-for-48v-batteries,confirm DC5521 mating and US approvals. no charging,EXCLUDED,0
+STOP,changes B60 sleeve,front stop span 184 by 7 by 12,2,gauge,TBD,TBD,2026-12-26,bay.py,Al. no load rating,EXCLUDED,0
+LUG,changes B60 sleeve,standoff 10.5 by 7.5 by 16,4,gauge,TBD,TBD,2026-12-26,bay.py,Al. permanent attachment absent,EXCLUDED,0
+SCREW,changes B60 sleeve,M3x14 cap gauge,4,gauge,TBD,TBD,2026-12-26,bay.py,thread retention and engagement unqualified,EXCLUDED,0
+LINER,replaces side liners,trimmed protective strip,2,gauge,TBD,TBD,2026-12-26,bay.py,insufficient isolation of edges and lugs,EXCLUDED,0
+SAFE,unresolved,regulated local head power and monitored protection plus arrest and safe return-energy path,TBD,parts,TBD,TBD,2026-12-26,interfaces.md,scope only. retain companion allocations once,EXCLUDED,0

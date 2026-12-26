@@ -1,0 +1,25 @@
+planning kg total and moving 5.815720497492602 3.6535193974926017
+case, peak S E and S arrest Nm, limiting additional tip grams to 30 Nm (negative = remove), shoulder fails unmodified and with +100g, poses
+pull 0.0 21.1085 12.6053 109.468 939.18 0 0 37
+pull_down 0.0 25.9355 15.2454 109.468 429.32 0 0 37
+harder 0.0 30.7625 17.9964 109.468 -80.54 3 6 37
+tray 0.25 20.3898 7.112 118.5424 1299.36 0 0 7
+level 0.25 26.0214 8.8646 151.4906 330.7 0 0 1
+tray 0.5 22.2389 8.2277 129.3012 1049.36 0 0 7
+level 0.5 29.0291 10.6793 169.0013 80.7 0 1 1
+adverse kg total and moving 6.291244516089112 4.129043416089112
+case, peak S E and S arrest Nm, limiting additional tip grams to 30 Nm (negative = remove), shoulder fails unmodified and with +100g, poses
+pull 0.0 24.0533 13.6359 127.1368 628.13 0 0 37
+pull_down 0.0 28.8803 16.3674 127.1368 118.27 0 0 37
+harder 0.0 33.7073 19.1183 127.1368 -391.58 12 15 37
+tray 0.25 23.2003 8.389 134.8934 919.36 0 0 7
+level 0.25 29.8006 10.5074 173.4927 16.57 0 1 1
+tray 0.5 25.0494 9.5047 145.6523 669.36 0 0 7
+level 0.5 32.8083 12.322 191.0035 -233.43 1 1 1
+810 joint rows, max abs discrepancy Nm 4.998284452994994e-09
+118W scheduled interaction hours, fraction 2.0130144444444444 0.2573208009538422
+thermal index, max arm W at 40V floor, equivalent 48V DC A 1 180.98647189599995 3.7705514978333325
+thermal index, max arm W at 40V floor, equivalent 48V DC A 2 163.768724846 3.4118484342916666
+thermal index, max arm W at 40V floor, equivalent 48V DC A 3 150.12614179800005 3.127627954125001
+two 80s at rated torque and 2000 motor rpm, ideal total output W 124.41951103325914
+same plus 5Nm wrist, ideal W 134.78780361936407

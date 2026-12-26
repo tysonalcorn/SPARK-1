@@ -1,0 +1,18 @@
+id,scope,part,quantity,unit,USD_unit,USD_extended,reference_date,source,note,canonical,release
+N40,PWR-01,Aegis ABL-048040P,1,pack,839.99,839.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replace pack only. EE43 comparison repeated,EXCLUDED,0
+C40,PWR-03,Aegis CRG-04810M,1,charger,89.99,89.99,2026-12-26,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,conditional accessory. part and input discrepancy,EXCLUDED,0
+N25,PWR-01,Aegis ABL-048025P,1,pack,529.99,529.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-25ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,alternate single installed. service not qualified,EXCLUDED,0
+N25S,offboard spare,Aegis ABL-048025P,1,pack,529.99,529.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-25ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,optional attended second outing only,EXCLUDED,0
+C25,PWR-03,Aegis CRG-04805M,1,charger,46.99,46.99,2026-12-26,https://www.aegisbattery.com/products/54-6v-5a-li-ion-battery-charger-for-48v-batteries,one external conditional accessory. reconcile alias,EXCLUDED,0
+N30,PWR-01,Aegis ABL-048030P,1,pack,629.99,629.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-30ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,alternate one installed. 3 A and 5 A conflict,EXCLUDED,0
+N30S,offboard spare,Aegis ABL-048030P,1,pack,629.99,629.99,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-30ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,optional alternate spare. no charger selected,EXCLUDED,0
+AM,arm and stationary yaw converter,MEAN WELL RSD-300C-48,1,each,135.30,135.30,2026-12-26,https://us.rs-online.com/product/mean-well/rsd-300c-48/70273003/,replaces overlapping regulator comparison,EXCLUDED,0
+HC,head and safety bus,MEAN WELL RSD-150C-24,1,each,120.57,120.57,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-150c-24,separate floating branch. held,EXCLUDED,0
+B5,logic supply,MEAN WELL RSD-60L-5,1,each,55.99,55.99,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-60l-5,dedicated regulated branch. no direct Pi connection,EXCLUDED,0
+C5,conditional CPU split,MEAN WELL RSD-30L-5,1,each,44.08,44.08,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-30l-5,optional. separate OEM accessory approval required,EXCLUDED,0
+OUT,N40 mate,Anderson SB50 housing key TBD,1,housing,TBD,TBD,2026-12-26,https://www.mouser.com/datasheet/2/22/DS-SB50-795422.pdf,confirm supplier color geometry polarity cap and wire first,EXCLUDED,0
+TER,N40 mate,Anderson 5915 conditional,2,contact,TBD,TBD,2026-12-26,https://www.mouser.com/datasheet/2/22/DS-SB50-795422.pdf,12 to 10 AWG only. gauge protection crimp not sized,EXCLUDED,0
+ISO,subsystem,isolation disconnect fuse precharge discharge overvoltage return-energy monitor safety interface,TBD,components,TBD,TBD,2026-12-26,TBD,spec and qualified design required,EXCLUDED,0
+BUS,subsystem,rotary limiter harness privacy OVP local point of load PD hub,TBD,components,TBD,TBD,2026-12-26,TBD,reconcile existing entries before costing,EXCLUDED,0
+MECH,subsystem,positive carrier independent arrest guards leads heat frame mounting,TBD,assemblies,TBD,TBD,2026-12-26,TBD,replaces superseded fixed retention where applicable,EXCLUDED,0
+DESK,bench only,Raspberry Pi 15 W type C power supply US,1,supply,TBD,TBD,2026-12-26,https://www.raspberrypi.com/products/type-c-power-supply/,isolated bare Pi4B consideration only,EXCLUDED,0

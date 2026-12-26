@@ -1,0 +1,6 @@
+test,moving,stationary,mm3,hit,release
+G44 vs S44 only,bezel_arm_M3_115_-1,G28_F_yoke,0,0,0
+G44 vs S44 only,bezel_arm_M3_115_1,G28_F_yoke,0,0,0
+G44 vs S44 only,bezel_arm_M3_223_-1,G28_F_yoke,0,0,0
+G44 vs S44 only,bezel_arm_M3_223_1,G28_F_yoke,0,0,0
+G44 vs S44 only,trim_forearm,G28_F_yoke,0,0,0

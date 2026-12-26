@@ -1,0 +1,10 @@
+id,module,source,x,y,z,ext_x,ext_y,ext_z,low_g,mid_g,high_g,notes,release
+loom,growth,reserve,0,0,540,0,0,540,450,900,1650,"12/24/44 cable m at 37.5 g per m. Includes strain relief and USB-02, excludes L21 lead and protected volume",0
+receiver,growth,reserve,0,0,375,0,0,375,518.4,1296,2268,Al plate equivalent 320 x 300 x 2 / 400 x 300 x 4 / 420 x 400 x 5 mm. Independent foundation TBD,0
+keeper hardware,growth,reserve,40,0,350,40,0,350,120,300,600,12/30/60 anchors at 10 g. Extra restraints beyond modeled metal only,0
+arrest,growth,reserve,-12.6,-265,900,-12.6,-265,900,600,1500,3600,Three arrest devices at 0.2/0.5/1.2 kg lumped at shoulder. Torque and mounting unverified,0
+safety,growth,reserve,0,0,460,0,0,460,300,750,1500,Six protection or switch blocks at 50/125/250 g. Excludes modeled E25 and breakout,0
+survey,growth,reserve,0,0,420,0,0,420,250,500,1000,20 proximity cliff and edge stations with mounts at 12.5/25/50 g. No D455 or C1 duplication,0
+host,growth,reserve,0,0,650,0,0,650,200,400,800,Four workstation interface and consent assemblies at 50/100/200 g exclusive of USB cable,0
+thermal,growth,reserve,0,0,600,0,0,600,150,450,900,Three cooling or insulation assemblies at 50/150/300 g. Excludes modeled Pi cooler,0
+finish,growth,reserve,200,0,300,200,0,300,5,15,30,Paint on 0.1 m2 at 50/150/300 g per m2. Modeled trim accounted separately,0

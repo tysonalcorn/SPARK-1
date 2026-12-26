@@ -1,0 +1,115 @@
+test,part,targets,booleans,clashes,ids,release
+seat,N40_case,1952,12,0,,0
+seat,N40_rear,1953,8,0,,0
+seat,N40_travel_beam249,1954,6,0,,0
+seat,N40_endpad249,1955,4,0,,0
+seat,N40_travel_beam359,1956,4,0,,0
+seat,N40_endpad359,1957,2,0,,0
+seat,N40_side-1,1958,5,0,,0
+seat,N40_base-1_-78,1959,2,0,,0
+seat,N40_lid-1_-78,1960,1,0,,0
+seat,N40_base-1_55,1961,1,0,,0
+seat,N40_lid-1_55,1962,0,0,,0
+seat,N40_base-1_158,1963,2,0,,0
+seat,N40_lid-1_158,1964,1,0,,0
+seat,N40_side1,1965,5,0,,0
+seat,N40_base1_-78,1966,3,0,,0
+seat,N40_lid1_-78,1967,1,0,,0
+seat,N40_base1_55,1968,1,0,,0
+seat,N40_lid1_55,1969,0,0,,0
+seat,N40_base1_158,1970,2,0,,0
+seat,N40_lid1_158,1971,1,0,,0
+seat,N40_button259_-1,1972,2,0,,0
+seat,N40_button259_1,1973,2,0,,0
+seat,N40_button374_-1,1974,1,0,,0
+seat,N40_button374_1,1975,1,0,,0
+seat,N40_exit,1976,2,0,,0
+seat,N40_SB50,1977,2,0,,0
+seat,N40_PP45,1978,2,0,,0
+forward continuous,cassette_floor,1927,6,0,,0
+forward continuous,back,1927,10,0,,0
+forward continuous,top,1927,2,0,,0
+forward continuous,cheek_-1,1927,5,0,,0
+forward continuous,cheek_1,1927,3,0,,0
+forward continuous,heel_-1_259,1927,0,0,,0
+forward continuous,heel_-1_374,1927,0,0,,0
+forward continuous,heel_1_259,1927,0,0,,0
+forward continuous,heel_1_374,1927,0,0,,0
+forward continuous,N40_case,1927,8,0,,0
+forward continuous,N40_rear,1927,8,0,,0
+forward continuous,N40_travel_beam249,1927,2,0,,0
+forward continuous,N40_endpad249,1927,2,0,,0
+forward continuous,N40_travel_beam359,1927,0,0,,0
+forward continuous,N40_endpad359,1927,0,0,,0
+forward continuous,N40_side-1,1927,3,0,,0
+forward continuous,N40_base-1_-78,1927,2,0,,0
+forward continuous,N40_lid-1_-78,1927,1,0,,0
+forward continuous,N40_base-1_55,1927,1,0,,0
+forward continuous,N40_lid-1_55,1927,0,0,,0
+forward continuous,N40_base-1_158,1927,1,0,,0
+forward continuous,N40_lid-1_158,1927,0,0,,0
+forward continuous,N40_side1,1927,3,0,,0
+forward continuous,N40_base1_-78,1927,3,0,,0
+forward continuous,N40_lid1_-78,1927,1,0,,0
+forward continuous,N40_base1_55,1927,1,0,,0
+forward continuous,N40_lid1_55,1927,0,0,,0
+forward continuous,N40_base1_158,1927,1,0,,0
+forward continuous,N40_lid1_158,1927,0,0,,0
+forward continuous,N40_exit,1927,0,0,,0
+forward continuous,N40_SB50,1927,0,0,,0
+forward continuous,N40_PP45,1927,0,0,,0
+free translation challenge 0.5,N40_case,2,0,0,,0
+free translation challenge 3.5,N40_case,2,2,2,N40_travel_beam249 N40_travel_beam359,0
+free translation challenge 12,N40_case,2,2,2,N40_travel_beam249 N40_travel_beam359,0
+aligned ramp,shoe-1_0,1927,0,0,,0
+ramp floor sweep,shoe-1_0,1,0,0,,0
+aligned ramp,shoe-1_0.1,1927,0,0,,0
+ramp floor sweep,shoe-1_0.1,1,1,1,floor,0
+aligned ramp,shoe-1_-0.1,1927,0,0,,0
+ramp floor sweep,shoe-1_-0.1,1,0,0,,0
+aligned ramp,shoe1_0,1927,0,0,,0
+ramp floor sweep,shoe1_0,1,0,0,,0
+aligned ramp,shoe1_0.1,1927,0,0,,0
+ramp floor sweep,shoe1_0.1,1,1,1,floor,0
+aligned ramp,shoe1_-0.1,1927,0,0,,0
+ramp floor sweep,shoe1_-0.1,1,0,0,,0
+sloped receiver straight,cassette_floor,2,0,0,,0
+sloped receiver straight,back,2,0,0,,0
+sloped receiver straight,top,2,0,0,,0
+sloped receiver straight,cheek_-1,2,0,0,,0
+sloped receiver straight,cheek_1,2,0,0,,0
+sloped receiver straight,heel_-1_259,2,0,0,,0
+sloped receiver straight,heel_-1_374,2,0,0,,0
+sloped receiver straight,heel_1_259,2,0,0,,0
+sloped receiver straight,heel_1_374,2,0,0,,0
+sloped receiver straight,N40_case,2,0,0,,0
+sloped receiver straight,N40_rear,2,0,0,,0
+sloped receiver straight,N40_travel_beam249,2,0,0,,0
+sloped receiver straight,N40_endpad249,2,0,0,,0
+sloped receiver straight,N40_travel_beam359,2,0,0,,0
+sloped receiver straight,N40_endpad359,2,0,0,,0
+sloped receiver straight,N40_side-1,2,0,0,,0
+sloped receiver straight,N40_base-1_-78,2,0,0,,0
+sloped receiver straight,N40_lid-1_-78,2,0,0,,0
+sloped receiver straight,N40_base-1_55,2,0,0,,0
+sloped receiver straight,N40_lid-1_55,2,0,0,,0
+sloped receiver straight,N40_base-1_158,2,0,0,,0
+sloped receiver straight,N40_lid-1_158,2,0,0,,0
+sloped receiver straight,N40_side1,2,0,0,,0
+sloped receiver straight,N40_base1_-78,2,0,0,,0
+sloped receiver straight,N40_lid1_-78,2,0,0,,0
+sloped receiver straight,N40_base1_55,2,0,0,,0
+sloped receiver straight,N40_lid1_55,2,0,0,,0
+sloped receiver straight,N40_base1_158,2,0,0,,0
+sloped receiver straight,N40_lid1_158,2,0,0,,0
+sloped receiver straight,N40_exit,2,0,0,,0
+sloped receiver straight,N40_SB50,2,0,0,,0
+sloped receiver straight,N40_PP45,2,0,0,,0
+lead sensitivity -25,N40_exit,1975,2,0,,0
+lead sensitivity 25,N40_exit,1975,2,0,,0
+lead sensitivity -25,N40_SB50,1975,2,0,,0
+lead sensitivity 25,N40_SB50,1975,2,0,,0
+lead sensitivity -25,N40_PP45,1975,2,0,,0
+lead sensitivity 25,N40_PP45,1975,2,0,,0
+disconnect range only,power,1977,2,0,,0
+disconnect range only,charge,1977,2,0,,0

@@ -1,0 +1,115 @@
+case,subject,targets,interference,sum_pair_mm3,expect_hit,release
+seated,sample230,0,,0,0,0
+seated,T9_U1_rear_L_0_M3,1,,0,0,0
+seated,spacer_M5_U1_rear_L_0_-9,2,,0,0,0
+seated,spacer_nut_U1_rear_L_0_-9,3,,0,0,0
+seated,spacer_M5_U1_rear_L_0_9,4,,0,0,0
+seated,spacer_nut_U1_rear_L_0_9,5,,0,0,0
+seated,stop_U1_rear_L_0,6,,0,0,0
+seated,tab_U1_rear_L_0,7,,0,0,0
+seated,T9_U1_rear_L_0_clip,8,,0,0,0
+seated,T9_U1_rear_L_1_M3,9,,0,0,0
+seated,spacer_M5_U1_rear_L_1_-9,10,,0,0,0
+seated,spacer_nut_U1_rear_L_1_-9,11,,0,0,0
+seated,spacer_M5_U1_rear_L_1_9,12,,0,0,0
+seated,spacer_nut_U1_rear_L_1_9,13,,0,0,0
+seated,stop_U1_rear_L_1,14,,0,0,0
+seated,tab_U1_rear_L_1,15,,0,0,0
+seated,T9_U1_rear_L_1_clip,16,,0,0,0
+seated,section_96,17,,0,0,0
+seated,well,18,,0,0,0
+seated,bar0,19,,0,0,0
+seated,bar1,20,,0,0,0
+seated,bar2,21,,0,0,0
+seated,bar3,22,,0,0,0
+seated,hood,23,,0,0,0
+seated,post0,24,,0,0,0
+seated,nut0,25,,0,0,0
+seated,post1,26,,0,0,0
+seated,nut1,27,,0,0,0
+seated,post2,28,,0,0,0
+seated,nut2,29,,0,0,0
+seated,post3,30,,0,0,0
+seated,nut3,31,,0,0,0
+unbarred seat vertical transit,75,1,,0,0,0
+unbarred seat vertical transit,45,1,,0,0,0
+unbarred seat vertical transit,30,1,,0,0,0
+unbarred seat vertical transit,20,1,,0,0,0
+unbarred seat vertical transit,10,1,,0,0,0
+unbarred seat vertical transit,3,1,,0,0,0
+unbarred seat vertical transit,1,1,,0,0,0
+unbarred seat vertical transit,0.25,1,,0,0,0
+unbarred seat vertical transit,0,1,,0,0,0
+shank path before second head,0,19,,0,0,0
+shank path before second head,1,19,,0,0,0
+shank path before second head,2,19,,0,0,0
+shank path before second head,3,19,,0,0,0
+hood off and on,0,23,,0,0,0
+hood off and on,0.5,23,,0,0,0
+hood off and on,2,23,,0,0,0
+hood off and on,5,23,,0,0,0
+hood off and on,15,23,,0,0,0
+hood off and on,25,23,,0,0,0
+hood off and on,50,23,,0,0,0
+hood off and on,65,23,,0,0,0
+hood off and on,90,23,,0,0,0
+top before separate support release,0,32,,0,0,0
+underside before separate support release,0,30,,0,0,0
+top before separate support release,1,32,,0,0,0
+underside before separate support release,1,30,,0,0,0
+top before separate support release,2,32,,0,0,0
+underside before separate support release,2,30,,0,0,0
+top before separate support release,3,32,,0,0,0
+underside before separate support release,3,30,,0,0,0
+panel after bars,T9_U1_rear_L_0_M3,23,,0,0,0
+backing before panel,spacer_M5_U1_rear_L_0_-9,18,,0,0,0
+backing before panel,spacer_M5_U1_rear_L_0_9,18,,0,0,0
+panel after bars,T9_U1_rear_L_1_M3,23,,0,0,0
+backing before panel,spacer_M5_U1_rear_L_1_-9,18,,0,0,0
+backing before panel,spacer_M5_U1_rear_L_1_9,18,,0,0,0
+bar missing none,"(0.65, 0, 0)",5,well,8.493923,1,0
+bar missing none,"(-0.65, 0, 0)",5,well,8.493923,1,0
+bar missing none,"(0, 0.55, 0)",5,well,140.918793,1,0
+bar missing none,"(0, -0.55, 0)",5,well,140.918793,1,0
+bar missing none,"(0, 0, -0.05)",5,well,137.518082,1,0
+bar missing none,"(0, 0, 0.85)",5,bar0 bar1 bar2 bar3,1.77667,1,0
+pitch about opposite floor end none,0,5,bar2 bar3,12.086324,1,0
+pitch about opposite floor end none,230,5,bar0 bar1,12.086324,1,0
+bar missing bar0,"(0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar0,"(-0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar0,"(0, 0.55, 0)",4,well,140.918793,1,0
+bar missing bar0,"(0, -0.55, 0)",4,well,140.918793,1,0
+bar missing bar0,"(0, 0, -0.05)",4,well,137.518082,1,0
+bar missing bar0,"(0, 0, 0.85)",4,bar1 bar2 bar3,1.332502,1,0
+pitch about opposite floor end bar0,0,4,bar2 bar3,12.086324,1,0
+pitch about opposite floor end bar0,230,4,bar1,3.812861,1,0
+bar missing bar1,"(0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar1,"(-0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar1,"(0, 0.55, 0)",4,well,140.918793,1,0
+bar missing bar1,"(0, -0.55, 0)",4,well,140.918793,1,0
+bar missing bar1,"(0, 0, -0.05)",4,well,137.518082,1,0
+bar missing bar1,"(0, 0, 0.85)",4,bar0 bar2 bar3,1.332502,1,0
+pitch about opposite floor end bar1,0,4,bar2 bar3,12.086324,1,0
+pitch about opposite floor end bar1,230,4,bar0,8.273463,1,0
+bar missing bar2,"(0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar2,"(-0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar2,"(0, 0.55, 0)",4,well,140.918793,1,0
+bar missing bar2,"(0, -0.55, 0)",4,well,140.918793,1,0
+bar missing bar2,"(0, 0, -0.05)",4,well,137.518082,1,0
+bar missing bar2,"(0, 0, 0.85)",4,bar0 bar1 bar3,1.332502,1,0
+pitch about opposite floor end bar2,0,4,bar3,8.273463,1,0
+pitch about opposite floor end bar2,230,4,bar0 bar1,12.086324,1,0
+bar missing bar3,"(0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar3,"(-0.65, 0, 0)",4,well,8.493923,1,0
+bar missing bar3,"(0, 0.55, 0)",4,well,140.918793,1,0
+bar missing bar3,"(0, -0.55, 0)",4,well,140.918793,1,0
+bar missing bar3,"(0, 0, -0.05)",4,well,137.518082,1,0
+bar missing bar3,"(0, 0, 0.85)",4,bar0 bar1 bar2,1.332502,1,0
+pitch about opposite floor end bar3,0,4,bar2,3.812861,1,0
+pitch about opposite floor end bar3,230,4,bar0 bar1,12.086324,1,0
+hood lift with post pair absent,0,6,post1 post2 post3,19.268959,1,0
+hood lift with post pair absent,1,6,post0 post2 post3,19.268959,1,0
+hood lift with post pair absent,2,6,post0 post1 post3,19.268959,1,0
+hood lift with post pair absent,3,6,post0 post1 post2,19.268959,1,0
+negative control before bars,lift,1,,0,0,0
+negative control before bars,tip,1,,0,0,0

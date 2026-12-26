@@ -1,0 +1,26 @@
+probe,obstacle,mm3
+FR_plug_path,981-S9_cap0,1587.272727
+FL_plug_path,982-S9_cap1,1587.272727
+N20 X26,1654-D24_exclusion,3511867.528771
+withdraw rear,996-T9_L0_rear_L_0_M3,71.953825
+withdraw rear,997-T9_L0_rear_L_0_clip,8.047536
+withdraw rear,1000-T9_L0_rear_R_0_M3,71.953825
+withdraw rear,1001-T9_L0_rear_R_0_clip,8.047536
+withdraw rear,1612-T9_rear_R,2652.978206
+withdraw rear,1639-T9_rear_L,2652.978206
+withdraw rear,1654-D24_exclusion,3511867.528771
+withdraw rear,1824-T8_L0_rear_L,14908.705192
+withdraw rear,1825-T8_L0_rear_R,14908.704285
+withdraw front,844-G9_L_cap0,562.688538
+withdraw front,845-G9_L_cap1,25.931542
+withdraw front,846-G9_L_spacer0,517.231814
+withdraw front,847-G9_L_spacer1,145.170852
+withdraw front,848-G9_R_cap0,562.688538
+withdraw front,849-G9_R_cap1,25.931542
+withdraw front,850-G9_R_spacer0,517.231814
+withdraw front,851-G9_R_spacer1,145.170852
+withdraw front,1654-D24_exclusion,3511867.528771
+withdraw front,1655-D14_L_accent,2955.809725
+withdraw front,1656-D14_L_fascia,35262.956164
+withdraw front,1657-D14_R_accent,2955.809725
+withdraw front,1658-D14_R_fascia,35262.956164

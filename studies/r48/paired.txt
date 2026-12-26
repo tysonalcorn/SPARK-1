@@ -1,0 +1,20 @@
+S44 5b68234932cc2e390193e97f962005e94a8d71c871726e8f0b0200230c398dc6 100 members 49 csv 18129 rows
+G44 c7546ed3c9a13aa1bebe99d61cd78bd3870eed482d89f5388d8a824566c8308a 127 members 64 csv 25429 rows
+S44 and L22 identical joint.zip 51586dd4a6c9ff4ef7bf4905e25c723570558620aad062d41e1372ea74f0b2b0
+S44 and L22 identical finish.zip 75cea448deac421c950fef3dbcfbe95271850035874eede5adce36c224e5b547
+Visibility exceptions ['1654-D24_exclusion', '1786-G25_L_back_sweep', '1788-G25_L_back_tool', '1790-G25_L_front_sweep', '1792-G25_L_front_tool', '1794-G25_R_back_sweep', '1796-G25_R_back_tool', '1798-G25_R_front_sweep', '1800-G25_R_front_tool']
+Additional face records []
+Highest parts [(1219.2, 'H9_Integral_antenna_cap'), (1206.7, 'H9_Mast_touch_braid'), (1206.7, 'H9_Flexible_antenna_stem'), (1194.7, 'H9_Mast_touch_lead'), (1141.35, 'R5_button_6'), (1141.35, 'R5_button_2')]
+Plate jobs, total g, seconds, narrowest brim edge mm 4 371.2 39419 17.482
+cowl_-1 CAD minus mesh mm3 7.4145715218328405 net gap mm 20.482
+cowl_1 CAD minus mesh mm3 7.387438662786735 net gap mm 20.482
+trim_tray CAD minus mesh mm3 0.1449418324191356 net gap mm 17.482
+trim_forearm CAD minus mesh mm3 0.8923879192152526 net gap mm 43.482
+0.65 degree roll mm3 cowl_-1 0 33.78175565735734
+0.65 degree roll mm3 cowl_-1 20 25.694305368000506
+0.65 degree roll mm3 cowl_-1 90 5.391694853002855
+0.65 degree roll mm3 cowl_1 0 14.639294093892412
+0.65 degree roll mm3 cowl_1 20 6.5518442315815735
+0.65 degree roll mm3 cowl_1 90 0
+Roll conflicts 5 6
+Head addition budget grams 253.74745800000073

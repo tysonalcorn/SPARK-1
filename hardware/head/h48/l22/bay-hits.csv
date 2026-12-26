@@ -1,0 +1,483 @@
+case,id,mm3,zone,release
+tall,1499-C24F_ear_R546,329.097336,04-systems,0
+tall,1503-C24F_ear_R696,329.097336,04-systems,0
+tall,1508-C24F_ear_L546,329.097336,04-systems,0
+tall,1512-C24F_ear_L696,329.097336,04-systems,0
+tall,1524-C24_Pi5,7572.492922,04-systems,0
+tall,1525-C24_cooler,26180.0,04-systems,0
+tall,1526-C24_FPC,4245.75,04-systems,0
+tall,1528-C24_SC1166,4699.980888,04-systems,0
+tall,1530-C24_base8_0,117.809725,04-systems,0
+tall,1531-C24_base_M25x6_0,64.536676,04-systems,0
+tall,1532-C24_post16_0,276.609379,04-systems,0
+tall,1533-C24_hat_M25x6_0,27.97981,04-systems,0
+tall,1534-C24_base8_1,117.809725,04-systems,0
+tall,1535-C24_base_M25x6_1,64.536676,04-systems,0
+tall,1536-C24_post16_1,276.609379,04-systems,0
+tall,1537-C24_hat_M25x6_1,27.97981,04-systems,0
+tall,1538-C24_base8_2,117.809725,04-systems,0
+tall,1539-C24_base_M25x6_2,64.536676,04-systems,0
+tall,1540-C24_post16_2,276.609379,04-systems,0
+tall,1541-C24_hat_M25x6_2,27.97981,04-systems,0
+tall,1542-C24_base8_3,117.809725,04-systems,0
+tall,1543-C24_base_M25x6_3,64.536676,04-systems,0
+tall,1544-C24_post16_3,276.609379,04-systems,0
+tall,1545-C24_hat_M25x6_3,27.97981,04-systems,0
+tall,1546-C24_tray,24997.341664,04-systems,0
+tall,1547-C24_jacks,17350.2,04-systems,0
+tall,1588-H8_R0_back_M4,285.884931,05-tray,0
+tall,1592-H8_R0_standoff,777.028561,05-tray,0
+tall,1594-H8_R1_back_M4,285.884931,05-tray,0
+tall,1598-H8_R1_standoff,800.573413,05-tray,0
+tall,1600-H8_L0_back_M4,285.884931,05-tray,0
+tall,1604-H8_L0_standoff,777.028561,05-tray,0
+tall,1606-H8_L1_back_M4,285.884931,05-tray,0
+tall,1610-H8_L1_standoff,800.573413,05-tray,0
+tall,1736-E25_UA,236379.468,04-systems,0
+tall,1737-E25_UB,120975.2,04-systems,0
+tall,1738-E25_UL,120975.2,04-systems,0
+tall,1739-E25_back_A,22923.823904,04-systems,0
+tall,1740-E25_US,120975.2,04-systems,0
+tall,1741-E25_UM,171717.0,04-systems,0
+tall,1742-E25_back_B,22887.507093,04-systems,0
+tall,1743-E25_hat_KX,1593.477988,04-systems,0
+tall,1744-E25_KX,129450.75,04-systems,0
+tall,1745-E25_hat_KY,1593.477988,04-systems,0
+tall,1746-E25_KY,129450.75,04-systems,0
+tall,1747-E25_spine,3675.955976,04-systems,0
+tall,1748-E25_hat_P,7679.682136,04-systems,0
+tall,1749-E25_back_P,29438.092813,04-systems,0
+tall,1750-E25_SR1,264600.0,04-systems,0
+tall,1751-E25_SR2,264600.0,04-systems,0
+tall,1752-E25_WA1,202500.0,04-systems,0
+tall,1753-E25_WA2,202500.0,04-systems,0
+tall,1754-E25_WB1,202500.0,04-systems,0
+tall,1755-E25_WB2,202500.0,04-systems,0
+tall,2007-T29_frame,37467.493834,05-tray,0
+tall,lower-1,5460.386561,cable,0
+tall,termination-1,6498.0,cable,0
+tall,lower1,5460.386561,cable,0
+tall,termination1,6498.0,cable,0
+plug,rotary_driver,3491.314748,neck,0
+plug,ME2131,23392.204651,slip,0
+low,987-T8_L1_leaf,11482.459955,08-shell,0
+low,988-T8_L1_rear_L,3292.032588,08-shell,0
+low,989-T8_L1_rear_R,3292.032588,08-shell,0
+low,991-T8_U0_rear_L,15914.88,08-shell,0
+low,1100-TR_hatch,64185.645143,08-shell,0
+low,1144-rib-10,31427.514133,01-frame,0
+low,1202-rib-10_R_gusset,266.046446,01-frame,0
+low,1203-rib-10_R_rail_M5,36.812226,01-frame,0
+low,1204-rib-10_R_rail_nut,64.434354,01-frame,0
+low,1227-rib-11_R_gusset,266.046446,01-frame,0
+low,1228-rib-11_R_rail_M5,36.812226,01-frame,0
+low,1229-rib-11_R_rail_nut,64.434354,01-frame,0
+low,1499-C24F_ear_R546,429.849556,04-systems,0
+low,1508-C24F_ear_L546,429.849556,04-systems,0
+low,1546-C24_tray,1109.543721,04-systems,0
+low,1576-J24_deck-71_M5x10,365.655316,05-tray,0
+low,1577-J24_deck-71_nut,184.095138,05-tray,0
+low,1578-J24_deck-37_M5x10,365.655316,05-tray,0
+low,1579-J24_deck-37_nut,184.095138,05-tray,0
+low,1580-J24_deck37_M5x10,365.655316,05-tray,0
+low,1581-J24_deck37_nut,184.095138,05-tray,0
+low,1582-J24_deck71_M5x10,365.655316,05-tray,0
+low,1583-J24_deck71_nut,184.095138,05-tray,0
+low,1584-J24_stop-54_M5x10,365.655316,05-tray,0
+low,1585-J24_stop-54_nut,184.095138,05-tray,0
+low,1586-J24_stop54_M5x10,365.655316,05-tray,0
+low,1587-J24_stop54_nut,184.095138,05-tray,0
+low,1588-H8_R0_back_M4,329.867229,05-tray,0
+low,1589-H8_R0_hand_M4,741.164539,05-tray,0
+low,1590-H8_R0_sleeve,48.094014,05-tray,0
+low,1591-H8_R0_washer,138.732732,05-tray,0
+low,1592-H8_R0_standoff,7155.912551,05-tray,0
+low,1593-H8_R0_pad,117.331574,05-tray,0
+low,1600-H8_L0_back_M4,329.867229,05-tray,0
+low,1601-H8_L0_hand_M4,741.164539,05-tray,0
+low,1602-H8_L0_sleeve,48.094014,05-tray,0
+low,1603-H8_L0_washer,138.732732,05-tray,0
+low,1604-H8_L0_standoff,7155.912551,05-tray,0
+low,1605-H8_L0_pad,117.331574,05-tray,0
+low,1612-T9_rear_R,1736.21426,01-frame,0
+low,1619-T9_rear_R1_bolt,291.851381,01-frame,0
+low,1620-J24_rearR1,1245.12295,01-frame,0
+low,1626-J24_returnR1,28.0,01-frame,0
+low,1639-T9_rear_L,1736.21426,01-frame,0
+low,1646-T9_rear_L1_bolt,291.851381,01-frame,0
+low,1647-J24_rearL1,1245.12295,01-frame,0
+low,1653-J24_returnL1,28.0,01-frame,0
+low,1683-T8_U0_rear_R,15914.88,08-shell,0
+low,1736-E25_UA,599441.016,04-systems,0
+low,1737-E25_UB,38827.8,04-systems,0
+low,1738-E25_UL,38827.8,04-systems,0
+low,1739-E25_back_A,8081.276223,04-systems,0
+low,1740-E25_US,38827.8,04-systems,0
+low,1741-E25_UM,57128.925,04-systems,0
+low,1742-E25_back_B,8045.277276,04-systems,0
+low,1860-T28_beam0,9303.512484,05-tray,0
+low,1861-T28_M6x100_0,2205.398043,05-tray,0
+low,1862-T28_beam1,9303.512484,05-tray,0
+low,1863-T28_M6x100_1,2205.398043,05-tray,0
+low,1864-T28_beam2,9303.512484,05-tray,0
+low,1865-T28_M6x100_2,2205.398043,05-tray,0
+low,1866-T28_beam3,9303.512484,05-tray,0
+low,1867-T28_M6x100_3,2205.398043,05-tray,0
+low,1962-R28_rib,31427.514133,01-frame,0
+low,2007-T29_frame,172909.869987,05-tray,0
+low,2008-T29_yoke,1315.273003,05-tray,0
+low connector sweep 0,1737-E25_UB,10774.4,04-systems,0
+low connector sweep 0,1738-E25_UL,10774.4,04-systems,0
+low connector sweep 0,1739-E25_back_A,2854.547681,04-systems,0
+low connector sweep 0,1740-E25_US,10774.4,04-systems,0
+low connector sweep 0,1741-E25_UM,19992.0,04-systems,0
+low connector sweep 0,1742-E25_back_B,2853.875462,04-systems,0
+low connector sweep 500,1100-TR_hatch,3931.2,08-shell,0
+low connector sweep 500,1737-E25_UB,10774.4,04-systems,0
+low connector sweep 500,1738-E25_UL,10774.4,04-systems,0
+low connector sweep 500,1739-E25_back_A,2854.547681,04-systems,0
+low connector sweep 500,1740-E25_US,10774.4,04-systems,0
+low connector sweep 500,1741-E25_UM,19992.0,04-systems,0
+low connector sweep 500,1742-E25_back_B,2853.875462,04-systems,0
+low connector sweep -500,991-T8_U0_rear_L,1935.36,08-shell,0
+low connector sweep -500,1546-C24_tray,312.0,04-systems,0
+low connector sweep -500,1683-T8_U0_rear_R,1935.36,08-shell,0
+low connector sweep -500,1737-E25_UB,10774.4,04-systems,0
+low connector sweep -500,1738-E25_UL,10774.4,04-systems,0
+low connector sweep -500,1739-E25_back_A,2854.547681,04-systems,0
+low connector sweep -500,1740-E25_US,10774.4,04-systems,0
+low connector sweep -500,1741-E25_UM,19992.0,04-systems,0
+low connector sweep -500,1742-E25_back_B,2853.875462,04-systems,0
+plug Y -53,fork,1848.0,neck,0
+plug Y -70,fork,1848.0,neck,0
+plug Y 48 margin 5,ME2131,105.521585,slip,0
+plug Y 48 margin 8,ME2131,2103.033012,slip,0
+plug Y 48 margin 8,tab1,77.948562,slip,0
+EE43 RY -90 whole,987-T8_L1_leaf,15336.0,08-shell,0
+EE43 RY -90 whole,988-T8_L1_rear_L,4812.491922,08-shell,0
+EE43 RY -90 whole,989-T8_L1_rear_R,4812.491922,08-shell,0
+EE43 RY -90 whole,991-T8_U0_rear_L,15028.48,08-shell,0
+EE43 RY -90 whole,1100-TR_hatch,60473.145143,08-shell,0
+EE43 RY -90 whole,1144-rib-10,27180.552764,01-frame,0
+EE43 RY -90 whole,1499-C24F_ear_R546,283.389372,04-systems,0
+EE43 RY -90 whole,1508-C24F_ear_L546,283.389372,04-systems,0
+EE43 RY -90 whole,1546-C24_tray,3973.003904,04-systems,0
+EE43 RY -90 whole,1576-J24_deck-71_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1577-J24_deck-71_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1578-J24_deck-37_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1579-J24_deck-37_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1580-J24_deck37_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1581-J24_deck37_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1582-J24_deck71_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1583-J24_deck71_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1584-J24_stop-54_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1585-J24_stop-54_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1586-J24_stop54_M5x10,365.655316,05-tray,0
+EE43 RY -90 whole,1587-J24_stop54_nut,184.095138,05-tray,0
+EE43 RY -90 whole,1588-H8_R0_back_M4,329.867229,05-tray,0
+EE43 RY -90 whole,1589-H8_R0_hand_M4,741.164539,05-tray,0
+EE43 RY -90 whole,1590-H8_R0_sleeve,48.094014,05-tray,0
+EE43 RY -90 whole,1591-H8_R0_washer,138.732732,05-tray,0
+EE43 RY -90 whole,1592-H8_R0_standoff,7155.912551,05-tray,0
+EE43 RY -90 whole,1593-H8_R0_pad,117.331574,05-tray,0
+EE43 RY -90 whole,1600-H8_L0_back_M4,329.867229,05-tray,0
+EE43 RY -90 whole,1601-H8_L0_hand_M4,741.164539,05-tray,0
+EE43 RY -90 whole,1602-H8_L0_sleeve,48.094014,05-tray,0
+EE43 RY -90 whole,1603-H8_L0_washer,138.732732,05-tray,0
+EE43 RY -90 whole,1604-H8_L0_standoff,7155.912551,05-tray,0
+EE43 RY -90 whole,1605-H8_L0_pad,117.331574,05-tray,0
+EE43 RY -90 whole,1612-T9_rear_R,3400.086316,01-frame,0
+EE43 RY -90 whole,1619-T9_rear_R1_bolt,388.118149,01-frame,0
+EE43 RY -90 whole,1620-J24_rearR1,1435.469035,01-frame,0
+EE43 RY -90 whole,1639-T9_rear_L,3400.086316,01-frame,0
+EE43 RY -90 whole,1646-T9_rear_L1_bolt,388.118149,01-frame,0
+EE43 RY -90 whole,1647-J24_rearL1,1435.469035,01-frame,0
+EE43 RY -90 whole,1683-T8_U0_rear_R,15028.48,08-shell,0
+EE43 RY -90 whole,1736-E25_UA,599441.016,04-systems,0
+EE43 RY -90 whole,1737-E25_UB,57512.8,04-systems,0
+EE43 RY -90 whole,1738-E25_UL,57512.8,04-systems,0
+EE43 RY -90 whole,1739-E25_back_A,10981.911952,04-systems,0
+EE43 RY -90 whole,1740-E25_US,57512.8,04-systems,0
+EE43 RY -90 whole,1741-E25_UM,81895.8,04-systems,0
+EE43 RY -90 whole,1742-E25_back_B,10963.753546,04-systems,0
+EE43 RY -90 whole,1860-T28_beam0,9303.512484,05-tray,0
+EE43 RY -90 whole,1861-T28_M6x100_0,2205.398043,05-tray,0
+EE43 RY -90 whole,1862-T28_beam1,9303.512484,05-tray,0
+EE43 RY -90 whole,1863-T28_M6x100_1,2205.398043,05-tray,0
+EE43 RY -90 whole,1864-T28_beam2,9303.512484,05-tray,0
+EE43 RY -90 whole,1865-T28_M6x100_2,2205.398043,05-tray,0
+EE43 RY -90 whole,1866-T28_beam3,9303.512484,05-tray,0
+EE43 RY -90 whole,1867-T28_M6x100_3,2205.398043,05-tray,0
+EE43 RY -90 whole,1962-R28_rib,27180.552764,01-frame,0
+EE43 RY -90 whole,2007-T29_frame,176399.869987,05-tray,0
+EE43 RY -90 whole,2008-T29_yoke,1315.273003,05-tray,0
+EE43 RY -90 port swept 500,991-T8_U0_rear_L,7741.44,08-shell,0
+EE43 RY -90 port swept 500,1100-TR_hatch,15261.877231,08-shell,0
+EE43 RY -90 port swept 500,1144-rib-10,8833.679648,01-frame,0
+EE43 RY -90 port swept 500,1683-T8_U0_rear_R,7741.44,08-shell,0
+EE43 RY -90 port swept 500,1736-E25_UA,305897.28,04-systems,0
+EE43 RY -90 port swept 500,1862-T28_beam1,4128.366468,05-tray,0
+EE43 RY -90 port swept 500,1863-T28_M6x100_1,67.094283,05-tray,0
+EE43 RY -90 port swept 500,1864-T28_beam2,4128.366468,05-tray,0
+EE43 RY -90 port swept 500,1865-T28_M6x100_2,67.094283,05-tray,0
+EE43 RY -90 port swept 500,1870-T28_keeper_R,1046.471856,05-tray,0
+EE43 RY -90 port swept 500,1873-T28_keeper_L,1046.471856,05-tray,0
+EE43 RY -90 port swept 500,1962-R28_rib,8833.679648,01-frame,0
+EE43 RY -90 port swept 500,2007-T29_frame,49693.126584,05-tray,0
+EE43 RY -90 port swept 500,2008-T29_yoke,26272.903955,05-tray,0
+EE43 RY 90 whole,987-T8_L1_leaf,15336.0,08-shell,0
+EE43 RY 90 whole,988-T8_L1_rear_L,4812.491922,08-shell,0
+EE43 RY 90 whole,989-T8_L1_rear_R,4812.491922,08-shell,0
+EE43 RY 90 whole,991-T8_U0_rear_L,15028.48,08-shell,0
+EE43 RY 90 whole,1100-TR_hatch,60473.145143,08-shell,0
+EE43 RY 90 whole,1144-rib-10,27180.552764,01-frame,0
+EE43 RY 90 whole,1499-C24F_ear_R546,283.389372,04-systems,0
+EE43 RY 90 whole,1508-C24F_ear_L546,283.389372,04-systems,0
+EE43 RY 90 whole,1546-C24_tray,3973.003904,04-systems,0
+EE43 RY 90 whole,1576-J24_deck-71_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1577-J24_deck-71_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1578-J24_deck-37_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1579-J24_deck-37_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1580-J24_deck37_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1581-J24_deck37_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1582-J24_deck71_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1583-J24_deck71_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1584-J24_stop-54_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1585-J24_stop-54_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1586-J24_stop54_M5x10,365.655316,05-tray,0
+EE43 RY 90 whole,1587-J24_stop54_nut,184.095138,05-tray,0
+EE43 RY 90 whole,1588-H8_R0_back_M4,329.867229,05-tray,0
+EE43 RY 90 whole,1589-H8_R0_hand_M4,741.164539,05-tray,0
+EE43 RY 90 whole,1590-H8_R0_sleeve,48.094014,05-tray,0
+EE43 RY 90 whole,1591-H8_R0_washer,138.732732,05-tray,0
+EE43 RY 90 whole,1592-H8_R0_standoff,7155.912551,05-tray,0
+EE43 RY 90 whole,1593-H8_R0_pad,117.331574,05-tray,0
+EE43 RY 90 whole,1600-H8_L0_back_M4,329.867229,05-tray,0
+EE43 RY 90 whole,1601-H8_L0_hand_M4,741.164539,05-tray,0
+EE43 RY 90 whole,1602-H8_L0_sleeve,48.094014,05-tray,0
+EE43 RY 90 whole,1603-H8_L0_washer,138.732732,05-tray,0
+EE43 RY 90 whole,1604-H8_L0_standoff,7155.912551,05-tray,0
+EE43 RY 90 whole,1605-H8_L0_pad,117.331574,05-tray,0
+EE43 RY 90 whole,1612-T9_rear_R,3400.086316,01-frame,0
+EE43 RY 90 whole,1619-T9_rear_R1_bolt,388.118149,01-frame,0
+EE43 RY 90 whole,1620-J24_rearR1,1435.469035,01-frame,0
+EE43 RY 90 whole,1639-T9_rear_L,3400.086316,01-frame,0
+EE43 RY 90 whole,1646-T9_rear_L1_bolt,388.118149,01-frame,0
+EE43 RY 90 whole,1647-J24_rearL1,1435.469035,01-frame,0
+EE43 RY 90 whole,1683-T8_U0_rear_R,15028.48,08-shell,0
+EE43 RY 90 whole,1736-E25_UA,599441.016,04-systems,0
+EE43 RY 90 whole,1737-E25_UB,57512.8,04-systems,0
+EE43 RY 90 whole,1738-E25_UL,57512.8,04-systems,0
+EE43 RY 90 whole,1739-E25_back_A,10981.911952,04-systems,0
+EE43 RY 90 whole,1740-E25_US,57512.8,04-systems,0
+EE43 RY 90 whole,1741-E25_UM,81895.8,04-systems,0
+EE43 RY 90 whole,1742-E25_back_B,10963.753546,04-systems,0
+EE43 RY 90 whole,1860-T28_beam0,9303.512484,05-tray,0
+EE43 RY 90 whole,1861-T28_M6x100_0,2205.398043,05-tray,0
+EE43 RY 90 whole,1862-T28_beam1,9303.512484,05-tray,0
+EE43 RY 90 whole,1863-T28_M6x100_1,2205.398043,05-tray,0
+EE43 RY 90 whole,1864-T28_beam2,9303.512484,05-tray,0
+EE43 RY 90 whole,1865-T28_M6x100_2,2205.398043,05-tray,0
+EE43 RY 90 whole,1866-T28_beam3,9303.512484,05-tray,0
+EE43 RY 90 whole,1867-T28_M6x100_3,2205.398043,05-tray,0
+EE43 RY 90 whole,1962-R28_rib,27180.552764,01-frame,0
+EE43 RY 90 whole,2007-T29_frame,176399.869987,05-tray,0
+EE43 RY 90 whole,2008-T29_yoke,1315.273003,05-tray,0
+EE43 RY 90 port,1862-T28_beam1,100.691865,05-tray,0
+EE43 RY 90 port,1863-T28_M6x100_1,67.094283,05-tray,0
+EE43 RY 90 port,1864-T28_beam2,100.691865,05-tray,0
+EE43 RY 90 port,1865-T28_M6x100_2,67.094283,05-tray,0
+EE43 RY 90 port,1870-T28_keeper_R,1046.471856,05-tray,0
+EE43 RY 90 port,1873-T28_keeper_L,1046.471856,05-tray,0
+EE43 RY 90 port,2008-T29_yoke,16113.897879,05-tray,0
+EE43 RY 90 port swept -500,991-T8_U0_rear_L,7741.44,08-shell,0
+EE43 RY 90 port swept -500,1100-TR_hatch,15261.877231,08-shell,0
+EE43 RY 90 port swept -500,1144-rib-10,8833.679648,01-frame,0
+EE43 RY 90 port swept -500,1683-T8_U0_rear_R,7741.44,08-shell,0
+EE43 RY 90 port swept -500,1736-E25_UA,305897.28,04-systems,0
+EE43 RY 90 port swept -500,1862-T28_beam1,4128.366468,05-tray,0
+EE43 RY 90 port swept -500,1863-T28_M6x100_1,67.094283,05-tray,0
+EE43 RY 90 port swept -500,1864-T28_beam2,4128.366468,05-tray,0
+EE43 RY 90 port swept -500,1865-T28_M6x100_2,67.094283,05-tray,0
+EE43 RY 90 port swept -500,1870-T28_keeper_R,1046.471856,05-tray,0
+EE43 RY 90 port swept -500,1873-T28_keeper_L,1046.471856,05-tray,0
+EE43 RY 90 port swept -500,1962-R28_rib,8833.679648,01-frame,0
+EE43 RY 90 port swept -500,2007-T29_frame,49693.126584,05-tray,0
+EE43 RY 90 port swept -500,2008-T29_yoke,26272.903955,05-tray,0
+EE43 RY 90 port swept 500,1862-T28_beam1,100.691865,05-tray,0
+EE43 RY 90 port swept 500,1863-T28_M6x100_1,67.094283,05-tray,0
+EE43 RY 90 port swept 500,1864-T28_beam2,100.691865,05-tray,0
+EE43 RY 90 port swept 500,1865-T28_M6x100_2,67.094283,05-tray,0
+EE43 RY 90 port swept 500,1870-T28_keeper_R,1046.471856,05-tray,0
+EE43 RY 90 port swept 500,1873-T28_keeper_L,1046.471856,05-tray,0
+EE43 RY 90 port swept 500,2008-T29_yoke,16113.897879,05-tray,0
+pkg X -70,854-IO14_S_back0,201.06193,04-systems,0
+pkg X -70,855-IO14_S_back1,201.06193,04-systems,0
+pkg X -70,856-IO14_S_back2,201.06193,04-systems,0
+pkg X -70,857-IO14_S_back3,201.06193,04-systems,0
+pkg X -70,864-IO14_S_post0,3687.915616,04-systems,0
+pkg X -70,865-IO14_S_post1,3687.915616,04-systems,0
+pkg X -70,866-IO14_S_post2,3687.915616,04-systems,0
+pkg X -70,867-IO14_S_post3,3687.915616,04-systems,0
+pkg X -70,868-IO14_S_seat0,313.177518,04-systems,0
+pkg X -70,869-IO14_S_seat1,313.177518,04-systems,0
+pkg X -70,870-IO14_S_seat2,313.177518,04-systems,0
+pkg X -70,871-IO14_S_seat3,313.177518,04-systems,0
+pkg X -70,873-IO14_S_skin_L,27339.152858,08-shell,0
+pkg X -70,874-IO14_S_skin_R,27339.152858,08-shell,0
+pkg X -70,991-T8_U0_rear_L,29777.166,08-shell,0
+pkg X -70,995-T8_U2_rear_L,7076.241,08-shell,0
+pkg X -70,1446-T8_U2_rear_R,7076.241,08-shell,0
+pkg X -70,1499-C24F_ear_R546,329.097336,04-systems,0
+pkg X -70,1503-C24F_ear_R696,329.097336,04-systems,0
+pkg X -70,1508-C24F_ear_L546,329.097336,04-systems,0
+pkg X -70,1512-C24F_ear_L696,329.097336,04-systems,0
+pkg X -70,1524-C24_Pi5,7572.492922,04-systems,0
+pkg X -70,1525-C24_cooler,26180.0,04-systems,0
+pkg X -70,1526-C24_FPC,5049.0,04-systems,0
+pkg X -70,1527-C24_header,3837.6,04-systems,0
+pkg X -70,1528-C24_SC1166,5784.591862,04-systems,0
+pkg X -70,1529-C24_SC1984,7257.6,04-systems,0
+pkg X -70,1530-C24_base8_0,117.809725,04-systems,0
+pkg X -70,1531-C24_base_M25x6_0,64.536676,04-systems,0
+pkg X -70,1532-C24_post16_0,276.609379,04-systems,0
+pkg X -70,1533-C24_hat_M25x6_0,64.536676,04-systems,0
+pkg X -70,1534-C24_base8_1,117.809725,04-systems,0
+pkg X -70,1535-C24_base_M25x6_1,64.536676,04-systems,0
+pkg X -70,1536-C24_post16_1,276.609379,04-systems,0
+pkg X -70,1537-C24_hat_M25x6_1,64.536676,04-systems,0
+pkg X -70,1538-C24_base8_2,117.809725,04-systems,0
+pkg X -70,1539-C24_base_M25x6_2,64.536676,04-systems,0
+pkg X -70,1540-C24_post16_2,276.609379,04-systems,0
+pkg X -70,1541-C24_hat_M25x6_2,64.536676,04-systems,0
+pkg X -70,1542-C24_base8_3,117.809725,04-systems,0
+pkg X -70,1543-C24_base_M25x6_3,64.536676,04-systems,0
+pkg X -70,1544-C24_post16_3,276.609379,04-systems,0
+pkg X -70,1545-C24_hat_M25x6_3,64.536676,04-systems,0
+pkg X -70,1546-C24_tray,24997.341664,04-systems,0
+pkg X -70,1547-C24_jacks,17350.2,04-systems,0
+pkg X -70,1548-C24S_back_M4x16_stem0,201.06193,04-systems,0
+pkg X -70,1549-C24S_back_M4x16_stem1,201.06193,04-systems,0
+pkg X -70,1550-C24S_back_M4x16_stem2,201.06193,04-systems,0
+pkg X -70,1551-C24S_back_M4x16_stem3,201.06193,04-systems,0
+pkg X -70,1568-C24S_bridge,7474.93453,04-systems,0
+pkg X -70,1683-T8_U0_rear_R,29777.166,08-shell,0
+pkg X -70,1736-E25_UA,188690.268,04-systems,0
+pkg X -70,1737-E25_UB,120975.2,04-systems,0
+pkg X -70,1738-E25_UL,120975.2,04-systems,0
+pkg X -70,1739-E25_back_A,22923.823904,04-systems,0
+pkg X -70,1740-E25_US,10217.5,04-systems,0
+pkg X -70,1741-E25_UM,12025.0,04-systems,0
+pkg X -70,1742-E25_back_B,22887.507093,04-systems,0
+pkg X -70,1743-E25_hat_KX,2898.955976,04-systems,0
+pkg X -70,1744-E25_KX,228442.5,04-systems,0
+pkg X -70,1745-E25_hat_KY,2898.955976,04-systems,0
+pkg X -70,1746-E25_KY,228442.5,04-systems,0
+pkg X -70,1747-E25_spine,6739.911952,04-systems,0
+pkg X -70,1750-E25_SR1,154350.0,04-systems,0
+pkg X -70,1751-E25_SR2,154350.0,04-systems,0
+pkg X -70,1752-E25_WA1,90000.0,04-systems,0
+pkg X -70,1753-E25_WA2,90000.0,04-systems,0
+pkg X -70,1754-E25_WB1,90000.0,04-systems,0
+pkg X -70,1755-E25_WB2,90000.0,04-systems,0
+pkg X -70,lower-1,5460.386561,cable,0
+pkg X -70,termination-1,6498.0,cable,0
+pkg X -70,lower1,5460.386561,cable,0
+pkg X -70,termination1,6498.0,cable,0
+plug X -70,ME2131,2025.09279,slip,0
+pkg X 70,790-AD_3968_diaphragm,254.674672,04-systems,0
+pkg X 70,791-AD_3968_magnet,229.691926,04-systems,0
+pkg X 70,794-AD_3968_speaker_basket,852.724034,04-systems,0
+pkg X 70,798-AD_Front_saddle,3647.062202,04-systems,0
+pkg X 70,799-AD_Guard_bond,168.584595,04-systems,0
+pkg X 70,835-AD_Speaker_M2.5x8_0,76.789243,04-systems,0
+pkg X 70,838-AD_Speaker_back_cup,2859.99841,04-systems,0
+pkg X 70,839-AD_Speaker_guard,217.667671,04-systems,0
+pkg X 70,840-AD_Speaker_rear_seal,34.813096,04-systems,0
+pkg X 70,841-AD_Speaker_retainer,777.193479,04-systems,0
+pkg X 70,842-AD_Speaker_seal,46.57241,04-systems,0
+pkg X 70,979-S9_brow0,4839.082155,08-shell,0
+pkg X 70,980-S9_brow1,4334.97207,08-shell,0
+pkg X 70,983-S9_dark0,12373.060874,08-shell,0
+pkg X 70,984-S9_dark1,12373.060874,08-shell,0
+pkg X 70,992-T8_U1_front_L,29427.921,08-shell,0
+pkg X 70,993-T8_U1_front_R,29427.921,08-shell,0
+pkg X 70,994-T8_U2_front_L,6432.787212,08-shell,0
+pkg X 70,1100-TR_hatch,59484.111005,08-shell,0
+pkg X 70,1447-T8_U2_front_R,7345.601,08-shell,0
+pkg X 70,1588-H8_R0_back_M4,329.867229,05-tray,0
+pkg X 70,1589-H8_R0_hand_M4,2497.908088,05-tray,0
+pkg X 70,1590-H8_R0_sleeve,48.094014,05-tray,0
+pkg X 70,1591-H8_R0_washer,138.732732,05-tray,0
+pkg X 70,1592-H8_R0_standoff,7030.340009,05-tray,0
+pkg X 70,1593-H8_R0_pad,117.331574,05-tray,0
+pkg X 70,1594-H8_R1_back_M4,329.867229,05-tray,0
+pkg X 70,1595-H8_R1_hand_M4,2649.682076,05-tray,0
+pkg X 70,1596-H8_R1_sleeve,48.094014,05-tray,0
+pkg X 70,1597-H8_R1_washer,138.732732,05-tray,0
+pkg X 70,1598-H8_R1_standoff,7155.912551,05-tray,0
+pkg X 70,1599-H8_R1_pad,117.331574,05-tray,0
+pkg X 70,1600-H8_L0_back_M4,329.867229,05-tray,0
+pkg X 70,1601-H8_L0_hand_M4,2497.908088,05-tray,0
+pkg X 70,1602-H8_L0_sleeve,48.094014,05-tray,0
+pkg X 70,1603-H8_L0_washer,138.732732,05-tray,0
+pkg X 70,1604-H8_L0_standoff,7030.340009,05-tray,0
+pkg X 70,1605-H8_L0_pad,117.331574,05-tray,0
+pkg X 70,1606-H8_L1_back_M4,329.867229,05-tray,0
+pkg X 70,1607-H8_L1_hand_M4,2649.682076,05-tray,0
+pkg X 70,1608-H8_L1_sleeve,48.094014,05-tray,0
+pkg X 70,1609-H8_L1_washer,138.732732,05-tray,0
+pkg X 70,1610-H8_L1_standoff,7155.912551,05-tray,0
+pkg X 70,1611-H8_L1_pad,117.331574,05-tray,0
+pkg X 70,1714-S9_lip0_0,473.141593,08-shell,0
+pkg X 70,1715-S9_lip0_1,473.141593,08-shell,0
+pkg X 70,1716-S9_lip0_2,473.141593,08-shell,0
+pkg X 70,1717-S9_lip0_3,473.141593,08-shell,0
+pkg X 70,1718-S9_lip1_0,473.141593,08-shell,0
+pkg X 70,1719-S9_lip1_1,473.141593,08-shell,0
+pkg X 70,1720-S9_lip1_2,473.141593,08-shell,0
+pkg X 70,1721-S9_lip1_3,473.141593,08-shell,0
+pkg X 70,1724-S9_slash0,45.669829,08-shell,0
+pkg X 70,1725-S9_slash1,45.669829,08-shell,0
+pkg X 70,1726-S9_slot0_0,1020.132741,08-shell,0
+pkg X 70,1727-S9_slot0_1,1020.132741,08-shell,0
+pkg X 70,1728-S9_slot0_2,1020.132741,08-shell,0
+pkg X 70,1729-S9_slot0_3,1020.132741,08-shell,0
+pkg X 70,1730-S9_slot1_0,1020.132741,08-shell,0
+pkg X 70,1731-S9_slot1_1,1020.132741,08-shell,0
+pkg X 70,1732-S9_slot1_2,1020.132741,08-shell,0
+pkg X 70,1733-S9_slot1_3,1020.132741,08-shell,0
+pkg X 70,1734-S9_stripe0,1719.271118,08-shell,0
+pkg X 70,1735-S9_stripe1,1393.337873,08-shell,0
+pkg X 70,1736-E25_UA,125104.668,04-systems,0
+pkg X 70,1737-E25_UB,53539.7,04-systems,0
+pkg X 70,1738-E25_UL,53539.7,04-systems,0
+pkg X 70,1740-E25_US,120975.2,04-systems,0
+pkg X 70,1741-E25_UM,171717.0,04-systems,0
+pkg X 70,1742-E25_back_B,22887.507093,04-systems,0
+pkg X 70,1748-E25_hat_P,7679.682136,04-systems,0
+pkg X 70,1749-E25_back_P,29438.092813,04-systems,0
+pkg X 70,1750-E25_SR1,209475.0,04-systems,0
+pkg X 70,1751-E25_SR2,209475.0,04-systems,0
+pkg X 70,1752-E25_WA1,202500.0,04-systems,0
+pkg X 70,1753-E25_WA2,202500.0,04-systems,0
+pkg X 70,1754-E25_WB1,202500.0,04-systems,0
+pkg X 70,1755-E25_WB2,202500.0,04-systems,0
+pkg X 70,2007-T29_frame,37467.493834,05-tray,0
+pkg X 70,lower-1,5460.386561,cable,0
+pkg X 70,termination-1,6498.0,cable,0
+pkg X 70,lower1,5460.386561,cable,0
+pkg X 70,termination1,6498.0,cable,0
+plug X 70,791-AD_3968_magnet,4.265552,04-systems,0
+plug X 70,798-AD_Front_saddle,10259.683189,04-systems,0
+plug X 70,818-AD_Pico_M1.6x8_0,12.063716,04-systems,0
+plug X 70,819-AD_Pico_M1.6x8_1,12.063716,04-systems,0
+plug X 70,820-AD_Pico_M1.6x8_2,12.063716,04-systems,0
+plug X 70,821-AD_Pico_M1.6x8_3,12.063716,04-systems,0
+plug X 70,826-AD_Pico_insulator_0,27.331856,04-systems,0
+plug X 70,827-AD_Pico_insulator_1,27.331856,04-systems,0
+plug X 70,828-AD_Pico_insulator_2,27.331856,04-systems,0
+plug X 70,829-AD_Pico_insulator_3,27.331856,04-systems,0
+plug X 70,838-AD_Speaker_back_cup,796.890801,04-systems,0
+plug X 70,ME2131,2025.09279,slip,0
+axial insertion 0.35,fork,0.159851,neck,0

@@ -1,0 +1,77 @@
+angle,load,estimate,W,blocked,ratio,mm3,members,release
+-90,10,planning,2.871,1,0.5742,20393.0,body~host hi~host,0
+-90,20,planning,5.481,1,1.0962,20393.0,body~host hi~host,0
+-90,10,adverse,3.393,1,0.6786,20393.0,body~host hi~host,0
+-90,20,adverse,6.003,1,1.2006,20393.0,body~host hi~host,0
+-85,10,planning,2.94095123,1,0.58819025,12151.9850852,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-85,20,planning,5.5410194,1,1.10820388,12151.9850852,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-85,10,adverse,3.48992255,1,0.69798451,12151.9850852,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-85,20,adverse,6.08999071,1,1.21799814,12151.9850852,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-80,10,planning,2.99050642,1,0.59810128,6502.64095272,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-80,20,planning,5.56085466,1,1.11217093,6502.64095272,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-80,10,adverse,3.56624378,1,0.71324876,6502.64095272,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-80,20,adverse,6.13659201,1,1.2273184,6502.64095272,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-75,10,planning,3.01928842,1,0.60385768,4457.88281573,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-75,20,planning,5.54035482,1,1.10807096,4457.88281573,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-75,10,adverse,3.62138284,1,0.72427657,4457.88281573,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-75,20,adverse,6.14244925,1,1.22848985,4457.88281573,body~host hi~S25_sleeve hi~host lo~S25_sleeve,0
+-70,10,planning,3.02707817,1,0.60541563,3484.64412335,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-70,20,planning,5.47967591,1,1.09593518,3484.64412335,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-70,10,adverse,3.6549201,1,0.73098402,3484.64412335,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-70,20,adverse,6.10751784,1,1.22150357,3484.64412335,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-65,10,planning,3.0138164,1,0.60276328,2961.24771473,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-65,20,planning,5.37927973,1,1.07585595,2961.24771473,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-65,10,adverse,3.66660031,1,0.73332006,2961.24771473,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-65,20,adverse,6.03206364,1,1.20641273,2961.24771473,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-60,10,planning,2.97960404,1,0.59592081,2630.51151723,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-60,20,planning,5.23993034,1,1.04798607,2630.51151723,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-60,10,adverse,3.65633459,1,0.73126692,2630.51151723,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-60,20,adverse,5.91666089,1,1.18333218,2630.51151723,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-55,10,planning,2.92470145,1,0.58494029,2371.41514044,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-55,20,planning,5.06268829,1,1.01253766,2371.41514044,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-55,10,adverse,3.62420105,1,0.72484021,2371.41514044,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-55,20,adverse,5.76218788,1,1.15243758,2371.41514044,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-50,10,planning,2.84952649,1,0.5699053,2143.04979384,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-50,20,planning,4.84890249,1,0.9697805,2143.04979384,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-50,10,adverse,3.57044425,1,0.71408885,2143.04979384,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-50,20,adverse,5.56982025,1,1.11396405,2143.04979384,hi~S25_sleeve hi~host lo~S25_sleeve,0
+-45,10,planning,2.75465128,1,0.55093026,1935.59307779,hi~host,0
+-45,20,planning,4.60019998,1,0.92004,1935.59307779,hi~host,0
+-45,10,adverse,3.49547332,1,0.69909466,1935.59307779,hi~host,0
+-45,20,adverse,5.34102202,1,1.0682044,1935.59307779,hi~host,0
+-40,10,planning,2.64079788,1,0.52815958,1809.05447695,body~S25_tail hi~host,0
+-40,20,planning,4.31847354,1,0.86369471,1809.05447695,body~S25_tail hi~host,0
+-40,10,adverse,3.39985884,1,0.67997177,1809.05447695,body~S25_tail hi~host,0
+-40,20,adverse,5.0775345,1,1.0155069,1809.05447695,body~S25_tail hi~host,0
+-35,10,planning,2.50883278,1,0.50176656,1867.32426206,body~S25_tail hi~host,0
+-35,20,planning,4.00586728,1,0.80117346,1867.32426206,body~S25_tail hi~host,0
+-35,10,adverse,3.28432847,1,0.65686569,1867.32426206,body~S25_tail hi~host,0
+-35,20,adverse,4.78136297,1,0.95627259,1867.32426206,body~S25_tail hi~host,0
+-30,10,planning,2.35976032,1,0.47195206,2128.76951546,body~S25_tail hi~host,0
+-30,20,planning,3.66476032,1,0.73295206,2128.76951546,body~S25_tail hi~host,0
+-30,10,adverse,3.14976149,1,0.6299523,2128.76951546,body~S25_tail hi~host,0
+-30,20,adverse,4.45476149,1,0.8909523,2128.76951546,body~S25_tail hi~host,0
+-25,10,planning,2.19471502,1,0.438943,2570.73780623,body~S25_tail hi~host,0
+-25,20,planning,3.29774868,1,0.65954974,2570.73780623,body~S25_tail hi~host,0
+-25,10,adverse,2.99718202,1,0.5994364,2570.73780623,body~S25_tail hi~host,0
+-25,20,adverse,4.10021568,1,0.82004314,2570.73780623,body~S25_tail hi~host,0
+-20,10,planning,2.01495298,1,0.4029906,2766.57369245,body~S25_tail hi~host,0
+-20,20,planning,2.90762555,1,0.58152511,2766.57369245,body~S25_tail hi~host,0
+-20,10,adverse,2.82775129,1,0.56555026,2766.57369245,body~S25_tail hi~host,0
+-20,20,adverse,3.72042386,1,0.74408477,2766.57369245,body~S25_tail hi~host,0
+-15,10,planning,1.8218423,1,0.36436846,2571.11007977,body~S25_tail hi~host,0
+-15,20,planning,2.49736001,1,0.499472,2571.11007977,body~S25_tail hi~host,0
+-15,10,adverse,2.64275877,1,0.52855175,2571.11007977,body~S25_tail hi~host,0
+-15,20,adverse,3.31827648,1,0.6636553,2571.11007977,body~S25_tail hi~host,0
+-10,10,planning,1.61685267,1,0.32337053,2363.48979166,body~S25_tail hi~host,0
+-10,20,planning,2.07007441,1,0.41401488,2363.48979166,body~S25_tail hi~host,0
+-10,10,adverse,2.44361236,1,0.48872247,2363.48979166,body~S25_tail hi~host,0
+-10,20,adverse,2.8968341,1,0.57936682,2363.48979166,body~S25_tail hi~host,0
+-5,10,planning,1.40154418,1,0.28030884,2144.75948173,body~S25_tail hi~host,0
+-5,20,planning,1.62902067,1,0.32580413,2144.75948173,body~S25_tail hi~host,0
+-5,10,adverse,2.23182769,1,0.44636554,2144.75948173,body~S25_tail hi~host,0
+-5,20,adverse,2.45930418,1,0.49186084,2144.75948173,body~S25_tail hi~host,0
+0,10,planning,1.17755546,1,0.23551109,2032.0,body~S25_tail hi~host lo~host,0
+0,20,planning,1.17755546,1,0.23551109,2032.0,body~S25_tail hi~host lo~host,0
+0,10,adverse,2.00901656,1,0.40180331,2032.0,body~S25_tail hi~host lo~host,0
+0,20,adverse,2.00901656,1,0.40180331,2032.0,body~S25_tail hi~host lo~host,0

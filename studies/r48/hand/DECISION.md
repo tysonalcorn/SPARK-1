@@ -1,0 +1,9 @@
+# R48 independent G44 local fit review
+
+Reproduce from review root with `python3 -B hand/check.py` and CadQuery 2.7. The script pins the exact G44 ZIP and seven member digests. All 67 STEP solids in the elbow, revised tray pickup and dock 12 witnesses reimport with matching volumes within 0.01 mm³ and valid topology.
+
+- **Tray** — 4 mm palm gap confirmed. The cable relief leaves 0.919 mm minimum separation on both lower 30 mm jaw segments at the 32 mm grasp. Only the upper 8 mm of the cylinder can touch the unslotted pads at nominal closure, in line contact. Use a conforming insert for this object and repeat the approach, closure, lift and return with dimensional variation. No demonstrated retention.
+- **USB** — Palm clears by 4.5 mm, sleeve meets the wall at zero stand-off. Rotating just the sleeve ±0.1° about the plug shoulder Y axis gives 0.670 mm³ interference at full seating. Shifting the dummy +0.21 mm vertically gives 0.504 mm³ interference. The T shoulders obstruct a 1.01 mm vertical shift but the jaw pair alone admits all sampled transverse offsets through 30 mm. The parked host cannot supply retention during transfer. Provide a mechanically attached, keyed lateral seat with a verified release path, compliant axial stop and measured lead drag in an inert receptacle rig. No host connection.
+- **Elbow** — Local axial gauges only. The Ø5.5 × 33 mm cylinder ahead of the head checks outgoing head clearance, excluding thread, under-head/shank fit, support, adjacent assemblies and actual tool handle. The Ø7 sensitivity increases the nominal tool diameter by 1 mm. Verify the supported assembly order before enclosing screws. No service or fabrication release.
+
+All three local gauges clear all 28 early stations. Closing the channel and cover obstructs 21 of 28 stations in each test. The 56 nominal blocker sets match the archived access rows.

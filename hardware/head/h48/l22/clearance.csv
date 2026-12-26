@@ -1,0 +1,59 @@
+body,other,mm3,release
+outside R204,crown,0,0
+outside R204,H9_panel_3,0,0
+outside R204,H9_panel_7,0,0
+outside R204,S5_lower,0,0
+outside R204,S5_upper,0,0
+outside R204,C7_blind_panel,0,0
+case plus 1,split-1,20.817961530713117,0
+case plus 1,split1,20.81796153071309,0
+R204,968-R9_aft_band,0,0
+R209,968-R9_aft_band,0,0
+R204,969-R9_aft_line,0,0
+R209,969-R9_aft_line,0,0
+R204,971-R9_aft_rim1,0,0
+R209,971-R9_aft_rim1,0,0
+R204,974-R9_fore_band,0,0
+R209,974-R9_fore_band,0,0
+R204,975-R9_fore_line,0,0
+R209,975-R9_fore_line,0,0
+R204,977-R9_fore_rim1,0,0
+R209,977-R9_fore_rim1,0,0
+R204,1449-R9_fore_cap,0,0
+R209,1449-R9_fore_cap,0,0
+R204,1450-R9_aft_cap,0,0
+R209,1450-R9_aft_cap,0,0
+shaft,994-T8_U2_front_L,0,0
+shaft,995-T8_U2_rear_L,0,0
+shaft,1446-T8_U2_rear_R,0,0
+shaft,1447-T8_U2_front_R,0,0
+rotating leads,994-T8_U2_front_L,0,0
+rotating leads,995-T8_U2_rear_L,0,0
+rotating leads,1446-T8_U2_rear_R,0,0
+rotating leads,1447-T8_U2_front_R,0,0
+rotating leads,Y_plate,0,0
+rotating leads,housing,0,0
+driver,N9_fixed_1_1,0,0
+driver,N9_fixed_-1_-1,0,0
+driver,N9_fixed_-1_1,0,0
+driver,N9_fixed_1_-1,0,0
+driver,housing,0,0
+rotor,N9_fixed_1_1,0,0
+rotor,N9_fixed_-1_-1,0,0
+rotor,N9_fixed_-1_1,0,0
+rotor,N9_fixed_1_-1,0,0
+rotor,housing,0,0
+cap,N9_fixed_1_1,0,0
+cap,N9_fixed_-1_-1,0,0
+cap,N9_fixed_-1_1,0,0
+cap,N9_fixed_1_-1,0,0
+cap,outer_M3_1,0,0
+cap,outer_M3_3,0,0
+cap,outer_M3_5,0,0
+cap,outer_M3_7,0,0
+cap,housing,0,0
+cap,outer_clamp,0,0
+port radius,upper0,0,0
+port radius,upper1,0,0
+port radius,upper2,0,0
+port radius,upper3,0,0

@@ -1,0 +1,17 @@
+# R48 • Route and drive evidence
+
+**Do not select a drive or release a mobile assembly.** The [MTA range table](https://www.mta-innovation.com/produkte/wheel-drives/) and [V45 German technical catalog, printed pages 120–123](https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-21-mta-wheel-drives-WDG135x-katalogV45-DE.pdf) distinguish the external-controller WDG135E-BWW from the integrated WDG135I-BAA. The former is 48 V, 700 W, 23.6 N m rated, 75 N m maximum, 19/68.4 A RMS and 133.3 mm axial. The latter is 413 W and 14 N m rated. The 500 kg family load figure uses a 20,000 h and 60% duty basis with combined loading. The 24 V 75 N m spring brake is no evidence of allowable dynamic energy, release timing, safe torque distribution or downstream wheel retention. Verify actual suffix, offset, bearings, bolts, power loss, duty, transient and thermal data. No supplier documents are included.
+
+## New geometry challenge
+
+Replacing the old 68 running-gear envelopes in the 1,968-record N40 and L22 substitution leaves 1,900 comparison bodies. The 20 new pod gauges then overlap both front caps by 1,587 mm³ each along plug paths. A 282 × 186 × 99 mm lower battery gauge at X26 clears physical material but overlaps D24 exclusion. Straight rear withdrawal hits eight additional members. Forward withdrawal hits twelve additional members. A service opening and independent positive restraint are absent.
+
+For full-width square steps, each motor envelope has its lowest corner at 5 mm and reaches 63 mm ahead of the axle. At 6.35 mm height, the rigid 67.5 mm-radius tire first reaches the edge 28.582 mm ahead of the axle. The rectangular motor reservation projects into the riser **34.418 mm before that**, with 1.35 mm vertical interference. At first tire contact each leading box overlaps by 4,102.8 mm³. The same holds in reverse. At 3 mm the nominal underside gap is just 2 mm. These are reservation conflicts. A rounded actual housing could clear. Require the real underside, bracket and fastener contour with tire compression, pitch, contact sequencing and clearance under loss of one support.
+
+## Load and stop
+
+Independent equilibrium reproduces the 1,296 route rows. The nominal parked subset reaches 21.76 N m for a 6.35 mm edge. The broader grid reaches 25.17 N m, past 23.6. The 30 and 60 mm/s crawl points require 4.24 and 8.49 wheel rpm versus a family listing of 283 rpm. Rated torque at crawl is unproven.
+
+G44's 162 high-grip cases use total normal load for the available equivalent draw. If the leading pair contributes no useful forward draw during a contact transition and only the rear normal load is available, zero of 162 meet that same factored draw at μ=0.60 for either 3 or 6.35 mm. This is a loss-of-contribution sensitivity, not a prediction of the tire/edge contact forces. Measure the actual force sharing and attack geometry in a separately reviewed restrained rig.
+
+The independent stop redistribution screen retains **all normal support**. The off-center 22.2 N door case fails 22/162 at μ=0.35 after one brake loss. The greatest single contact no-slip torque among the high-grip samples is only 19.70 N m. A 75 N m holding capacity is not a commanded braking torque. Abrupt application could saturate available grip and create yaw. Require a fault-tolerant balanced stop, mechanical capture past shaft failure, tire tests and proof of safe stationary loading before door work. No single observer, path plot or CAD clearance substitutes for these.

@@ -1,0 +1,159 @@
+test,moving,stationary,mm3,hit,release
+seat,N40_case,988-T8_L1_rear_L,0,0,0
+seat,N40_case,989-T8_L1_rear_R,0,0,0
+seat,N40_case,1616-J24_rearR0,0,0,0
+seat,N40_case,1620-J24_rearR1,0,0,0
+seat,N40_case,1643-J24_rearL0,0,0,0
+seat,N40_case,1647-J24_rearL1,0,0,0
+seat,N40_case,runner_R,0,0,0
+seat,N40_case,runner_L,0,0,0
+seat,N40_case,cowl_-1,0,0,0
+seat,N40_case,cowl_1,0,0,0
+seat,N40_case,cheek_-1,0,0,0
+seat,N40_case,cheek_1,0,0,0
+seat,N40_rear,988-T8_L1_rear_L,0,0,0
+seat,N40_rear,989-T8_L1_rear_R,0,0,0
+seat,N40_rear,1616-J24_rearR0,0,0,0
+seat,N40_rear,1620-J24_rearR1,0,0,0
+seat,N40_rear,1643-J24_rearL0,0,0,0
+seat,N40_rear,1647-J24_rearL1,0,0,0
+seat,N40_rear,runner_R,0,0,0
+seat,N40_rear,runner_L,0,0,0
+seat,N40_travel_beam249,runner_R,0,0,0
+seat,N40_travel_beam249,runner_L,0,0,0
+seat,N40_travel_beam249,cowl_-1,0,0,0
+seat,N40_travel_beam249,cowl_1,0,0,0
+seat,N40_travel_beam249,cheek_-1,0,0,0
+seat,N40_travel_beam249,cheek_1,0,0,0
+seat,N40_endpad249,runner_R,0,0,0
+seat,N40_endpad249,runner_L,0,0,0
+seat,N40_endpad249,cowl_-1,0,0,0
+seat,N40_endpad249,cowl_1,0,0,0
+seat,N40_travel_beam359,cowl_-1,0,0,0
+seat,N40_travel_beam359,cowl_1,0,0,0
+seat,N40_travel_beam359,cheek_-1,0,0,0
+seat,N40_travel_beam359,cheek_1,0,0,0
+seat,N40_endpad359,cowl_-1,0,0,0
+seat,N40_endpad359,cowl_1,0,0,0
+seat,N40_side-1,989-T8_L1_rear_R,0,0,0
+seat,N40_side-1,1616-J24_rearR0,0,0,0
+seat,N40_side-1,1620-J24_rearR1,0,0,0
+seat,N40_side-1,cowl_-1,0,0,0
+seat,N40_side-1,cheek_-1,0,0,0
+seat,N40_base-1_-78,989-T8_L1_rear_R,0,0,0
+seat,N40_base-1_-78,runner_R,0,0,0
+seat,N40_lid-1_-78,989-T8_L1_rear_R,0,0,0
+seat,N40_base-1_55,runner_R,0,0,0
+seat,N40_base-1_158,runner_R,0,0,0
+seat,N40_base-1_158,cowl_-1,0,0,0
+seat,N40_lid-1_158,cowl_-1,0,0,0
+seat,N40_side1,988-T8_L1_rear_L,0,0,0
+seat,N40_side1,1643-J24_rearL0,0,0,0
+seat,N40_side1,1647-J24_rearL1,0,0,0
+seat,N40_side1,cowl_1,0,0,0
+seat,N40_side1,cheek_1,0,0,0
+seat,N40_base1_-78,988-T8_L1_rear_L,0,0,0
+seat,N40_base1_-78,1643-J24_rearL0,0,0,0
+seat,N40_base1_-78,runner_L,0,0,0
+seat,N40_lid1_-78,988-T8_L1_rear_L,0,0,0
+seat,N40_base1_55,runner_L,0,0,0
+seat,N40_base1_158,runner_L,0,0,0
+seat,N40_base1_158,cowl_1,0,0,0
+seat,N40_lid1_158,cowl_1,0,0,0
+seat,N40_button259_-1,runner_R,0,0,0
+seat,N40_button259_-1,cowl_-1,0,0,0
+seat,N40_button259_1,runner_L,0,0,0
+seat,N40_button259_1,cowl_1,0,0,0
+seat,N40_button374_-1,cowl_-1,0,0,0
+seat,N40_button374_1,cowl_1,0,0,0
+seat,N40_exit,cowl_-1,0,0,0
+seat,N40_exit,cowl_1,0,0,0
+seat,N40_SB50,cowl_-1,0,0,0
+seat,N40_SB50,cowl_1,0,0,0
+seat,N40_PP45,cowl_-1,0,0,0
+seat,N40_PP45,cowl_1,0,0,0
+forward continuous,cassette_floor,988-T8_L1_rear_L,0,0,0
+forward continuous,cassette_floor,989-T8_L1_rear_R,0,0,0
+forward continuous,cassette_floor,1616-J24_rearR0,0,0,0
+forward continuous,cassette_floor,1643-J24_rearL0,0,0,0
+forward continuous,cassette_floor,runner_R,0,0,0
+forward continuous,cassette_floor,runner_L,0,0,0
+forward continuous,back,988-T8_L1_rear_L,0,0,0
+forward continuous,back,989-T8_L1_rear_R,0,0,0
+forward continuous,back,1154-rib-00_R_gusset,0,0,0
+forward continuous,back,1178-rib-01_R_gusset,0,0,0
+forward continuous,back,1616-J24_rearR0,0,0,0
+forward continuous,back,1620-J24_rearR1,0,0,0
+forward continuous,back,1643-J24_rearL0,0,0,0
+forward continuous,back,1647-J24_rearL1,0,0,0
+forward continuous,back,runner_R,0,0,0
+forward continuous,back,runner_L,0,0,0
+forward continuous,top,988-T8_L1_rear_L,0,0,0
+forward continuous,top,989-T8_L1_rear_R,0,0,0
+forward continuous,cheek_-1,989-T8_L1_rear_R,0,0,0
+forward continuous,cheek_-1,1154-rib-00_R_gusset,0,0,0
+forward continuous,cheek_-1,1178-rib-01_R_gusset,0,0,0
+forward continuous,cheek_-1,1616-J24_rearR0,0,0,0
+forward continuous,cheek_-1,1620-J24_rearR1,0,0,0
+forward continuous,cheek_1,988-T8_L1_rear_L,0,0,0
+forward continuous,cheek_1,1643-J24_rearL0,0,0,0
+forward continuous,cheek_1,1647-J24_rearL1,0,0,0
+forward continuous,N40_case,988-T8_L1_rear_L,0,0,0
+forward continuous,N40_case,989-T8_L1_rear_R,0,0,0
+forward continuous,N40_case,1616-J24_rearR0,0,0,0
+forward continuous,N40_case,1620-J24_rearR1,0,0,0
+forward continuous,N40_case,1643-J24_rearL0,0,0,0
+forward continuous,N40_case,1647-J24_rearL1,0,0,0
+forward continuous,N40_case,runner_R,0,0,0
+forward continuous,N40_case,runner_L,0,0,0
+forward continuous,N40_rear,988-T8_L1_rear_L,0,0,0
+forward continuous,N40_rear,989-T8_L1_rear_R,0,0,0
+forward continuous,N40_rear,1616-J24_rearR0,0,0,0
+forward continuous,N40_rear,1620-J24_rearR1,0,0,0
+forward continuous,N40_rear,1643-J24_rearL0,0,0,0
+forward continuous,N40_rear,1647-J24_rearL1,0,0,0
+forward continuous,N40_rear,runner_R,0,0,0
+forward continuous,N40_rear,runner_L,0,0,0
+forward continuous,N40_travel_beam249,runner_R,0,0,0
+forward continuous,N40_travel_beam249,runner_L,0,0,0
+forward continuous,N40_endpad249,runner_R,0,0,0
+forward continuous,N40_endpad249,runner_L,0,0,0
+forward continuous,N40_side-1,989-T8_L1_rear_R,0,0,0
+forward continuous,N40_side-1,1616-J24_rearR0,0,0,0
+forward continuous,N40_side-1,1620-J24_rearR1,0,0,0
+forward continuous,N40_base-1_-78,989-T8_L1_rear_R,0,0,0
+forward continuous,N40_base-1_-78,runner_R,0,0,0
+forward continuous,N40_lid-1_-78,989-T8_L1_rear_R,0,0,0
+forward continuous,N40_base-1_55,runner_R,0,0,0
+forward continuous,N40_base-1_158,runner_R,0,0,0
+forward continuous,N40_side1,988-T8_L1_rear_L,0,0,0
+forward continuous,N40_side1,1643-J24_rearL0,0,0,0
+forward continuous,N40_side1,1647-J24_rearL1,0,0,0
+forward continuous,N40_base1_-78,988-T8_L1_rear_L,0,0,0
+forward continuous,N40_base1_-78,1643-J24_rearL0,0,0,0
+forward continuous,N40_base1_-78,runner_L,0,0,0
+forward continuous,N40_lid1_-78,988-T8_L1_rear_L,0,0,0
+forward continuous,N40_base1_55,runner_L,0,0,0
+forward continuous,N40_base1_158,runner_L,0,0,0
+free translation challenge 3.5,N40_case,N40_travel_beam249,3719.25,1,0
+free translation challenge 3.5,N40_case,N40_travel_beam359,4488.75,1,0
+free translation challenge 12,N40_case,N40_travel_beam249,11157.75,1,0
+free translation challenge 12,N40_case,N40_travel_beam359,13466.25,1,0
+ramp floor sweep,shoe-1_0.1,floor,1440.0,1,0
+ramp floor sweep,shoe1_0.1,floor,1440.0,1,0
+lead sensitivity -25,N40_exit,cowl_-1,0,0,0
+lead sensitivity -25,N40_exit,cowl_1,0,0,0
+lead sensitivity 25,N40_exit,cowl_-1,0,0,0
+lead sensitivity 25,N40_exit,cowl_1,0,0,0
+lead sensitivity -25,N40_SB50,cowl_-1,0,0,0
+lead sensitivity -25,N40_SB50,cowl_1,0,0,0
+lead sensitivity 25,N40_SB50,cowl_-1,0,0,0
+lead sensitivity 25,N40_SB50,cowl_1,0,0,0
+lead sensitivity -25,N40_PP45,cowl_-1,0,0,0
+lead sensitivity -25,N40_PP45,cowl_1,0,0,0
+lead sensitivity 25,N40_PP45,cowl_-1,0,0,0
+lead sensitivity 25,N40_PP45,cowl_1,0,0,0
+disconnect range only,power,cowl_-1,0,0,0
+disconnect range only,power,cowl_1,0,0,0
+disconnect range only,charge,cowl_-1,0,0,0
+disconnect range only,charge,cowl_1,0,0,0

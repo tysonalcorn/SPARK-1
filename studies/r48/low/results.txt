@@ -1,0 +1,30 @@
+S44 exact ZIP verified
+Exchange 23 out 27 in kg 12.8696304 11.5124386
+Moving kg and mm CG 12.51983793 52.89338840407018 -5.622956675805871e-16 321.9762740598134
+Continuous sweep vs receivers []
+shoe-1_0 shoe start, flat start, effective overlap travel 215.99999999999997 256.0 51.0
+Error mm, end overlap mm3, distance mm -0.1 0.0 0.09999999999999432
+Error mm, end overlap mm3, distance mm 0 0.0 0.0
+Error mm, end overlap mm3, distance mm 0.1 998.3999999999431 0.0
+shoe1_0 shoe start, flat start, effective overlap travel 215.99999999999997 256.0 51.0
+Error mm, end overlap mm3, distance mm -0.1 0.0 0.09999999999999432
+Error mm, end overlap mm3, distance mm 0 0.0 0.0
+Error mm, end overlap mm3, distance mm 0.1 998.3999999999431 0.0
+Lost-side moment Nm 5.402217419994318
+N40_travel_beam249 thickness, length, height mm 2.25 186.0 30.0
+1 g, MPa, mm 199.96848977777776 7.426849030973699
+3 g, MPa, mm 599.9054693333333 22.280547092921097
+N40_travel_beam359 thickness, length, height mm 2.25 186.0 38.0
+1 g, MPa, mm 157.86986035087716 5.863301866558183
+3 g, MPa, mm 473.6095810526315 17.589905599674548
+Case forward mm 2.74 []
+Case forward mm 2.76 [('case', 'N40_travel_beam249', 49.59), ('case', 'N40_travel_beam359', 59.85)]
+S44-body records before, after, seated clashes 1975 1979 []
+S44-body retained, moving sweeps, pair count, clashes, receiver clashes 1927 32 61664 [] []
+Unsupported past 157.10661159592982 mm without receiver. Last runner contact 317.0 mm. Minimum single side unsupported final travel 183.0
+Lateral sweep deviation mm 1.49 []
+Lateral sweep deviation mm 1.51 [('cheek_1', 'stay_L_259', 19.04), ('cheek_1', 'stay_L_374', 19.04), ('heel_1_259', 'stay_L_259', 0.42)]
+joint records before, after, seated clashes 1964 1968 []
+joint retained, moving sweeps, pair count, clashes, receiver clashes 1916 32 61312 [] []
+Unsupported past 157.10661159592982 mm without receiver. Last runner contact 317.0 mm. Minimum single side unsupported final travel 183.0
+Research only. Cables, support, stiffness and anti-drop arrest unqualified.

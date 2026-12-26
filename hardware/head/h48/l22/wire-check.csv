@@ -1,0 +1,68 @@
+id,case,n,hits,objects,release
+ME2131,placed,1967,0,[],0
+rotor_skirt,placed,1967,0,[],0
+tab-1,placed,1967,0,[],0
+tab1,placed,1967,0,[],0
+upper0,placed,1967,0,[],0
+upper1,placed,1967,0,[],0
+upper2,placed,1967,0,[],0
+upper3,placed,1967,0,[],0
+lower-1,placed,1967,0,[],0
+termination-1,placed,1967,0,[],0
+lower1,placed,1967,0,[],0
+termination1,placed,1967,0,[],0
+motor0,placed,1967,0,[],0
+motor1,placed,1967,0,[],0
+motor2,placed,1967,0,[],0
+motor3,placed,1967,0,[],0
+old tab through new shaft,adverse,2,2,"[('rotor', 41355.525), ('inner_clamp', 4392.257)]",0
+straight drop,adverse,1951,3,"[('1750-E25_SR1', 1417.878), ('1751-E25_SR2', 1417.878), ('rotary_driver', 44.767)]",0
+plug offset 0,plug crown,1,0,[],0
+plug offset 0,plug inner_clamp,1,0,[],0
+plug offset 0,plug rotor,1,0,[],0
+plug offset 0,plug rotary_driver,1,1,"[('rotary_driver', 11140.873)]",0
+plug offset 1,plug crown,1,0,[],0
+plug offset 1,plug inner_clamp,1,0,[],0
+plug offset 1,plug rotor,1,0,[],0
+plug offset 1,plug rotary_driver,1,1,"[('rotary_driver', 11135.873)]",0
+plug offset 2,plug crown,1,0,[],0
+plug offset 2,plug inner_clamp,1,0,[],0
+plug offset 2,plug rotor,1,0,[],0
+plug offset 2,plug rotary_driver,1,1,"[('rotary_driver', 11120.873)]",0
+M3 drive angle 45,radial,1951,1,"[('1148-rib-21', 121.429)]",0
+M3 drive angle 135,radial,1951,1,"[('1147-rib-20', 121.429)]",0
+M3 drive angle 225,radial,1951,1,"[('1147-rib-20', 121.449)]",0
+M3 drive angle 315,radial,1951,1,"[('1148-rib-21', 121.449)]",0
+M3 drive angle 61,radial,1951,2,"[('1148-rib-21', 118.841), ('2013-C30_post_L1', 14.041)]",0
+M3 drive angle 151,radial,1951,1,"[('1147-rib-20', 98.128)]",0
+M3 drive angle 241,radial,1951,2,"[('1147-rib-20', 118.829), ('2014-C30_post_R0', 68.312)]",0
+M3 drive angle 331,radial,1951,4,"[('798-AD_Front_saddle', 62.537), ('1148-rib-21', 98.087), ('1571-AD_bolt-46', 198.15), ('1575-J24_audio', 167.674)]",0
+M3 drive angle 75,radial,1951,1,"[('1146-beam-L2', 87.859)]",0
+M3 drive angle 165,radial,1951,1,"[('1147-rib-20', 88.871)]",0
+M3 drive angle 255,radial,1951,1,"[('1145-beam-R2', 87.926)]",0
+M3 drive angle 345,radial,1951,5,"[('798-AD_Front_saddle', 121.966), ('1148-rib-21', 88.896), ('1569-J24_sound-1_M5x10', 33.272), ('1570-J24_sound-1_nut', 3.916), ('1575-J24_audio', 124.188)]",0
+bench_cable-1,table,706,0,[],0
+plug-1,table,706,0,[],0
+bench_cable1,table,706,0,[],0
+plug1,table,706,0,[],0
+RJ gauge 0,feed before saddle,698,0,[],0
+RJ gauge 1,feed before saddle,698,0,[],0
+RJ gauge 1.6,feed before saddle,698,2,"[('N9_fixed_1_1', 9.071), ('N9_fixed_1_-1', 9.071)]",0
+RJ gauge 3,feed before saddle,698,2,"[('N9_fixed_1_1', 136.068), ('N9_fixed_1_-1', 136.068)]",0
+RJ gauge 5,feed before saddle,698,2,"[('N9_fixed_1_1', 191.604), ('N9_fixed_1_-1', 212.987)]",0
+RJ offset 0,vertical final,702,2,"[('split-1', 21.374), ('split1', 21.374)]",0
+RJ offset 0,vertical before seal,700,0,[],0
+RJ offset 1,vertical final,702,2,"[('split-1', 4.242), ('split1', 55.594)]",0
+RJ offset 1,vertical before seal,700,0,[],0
+RJ offset 2,vertical final,702,1,"[('split1', 115.236)]",0
+RJ offset 2,vertical before seal,700,0,[],0
+RJ offset 3,vertical final,702,2,"[('crown', 1.388), ('split1', 217.504)]",0
+RJ offset 3,vertical before seal,700,1,"[('crown', 1.388)]",0
+M3 drive angle 45,preassembled,3,0,[],0
+M3 drive angle 135,preassembled,3,0,[],0
+M3 drive angle 225,preassembled,3,0,[],0
+M3 drive angle 315,preassembled,3,0,[],0
+slot offset 0,antirotation,16,0,[],0
+slot offset 0.25,antirotation,16,0,[],0
+slot offset 0.35,antirotation,16,1,"[('tab-1', 0.053)]",0
+slot offset 0.55,antirotation,16,1,"[('tab-1', 0.513)]",0

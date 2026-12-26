@@ -1,0 +1,5 @@
+S44 L22 N40 gauge less old running gear 1900 new gauges 20
+G44 wheel collisions [{'probe': 'FR_plug_path', 'obstacle': '981-S9_cap0', 'mm3': 1587.272727}, {'probe': 'FL_plug_path', 'obstacle': '982-S9_cap1', 'mm3': 1587.272727}]
+N20 X26 1 ['1654-D24_exclusion']
+withdraw rear 9 ['996-T9_L0_rear_L_0_M3', '997-T9_L0_rear_L_0_clip', '1000-T9_L0_rear_R_0_M3', '1001-T9_L0_rear_R_0_clip', '1612-T9_rear_R', '1639-T9_rear_L', '1654-D24_exclusion', '1824-T8_L0_rear_L', '1825-T8_L0_rear_R']
+withdraw front 13 ['844-G9_L_cap0', '845-G9_L_cap1', '846-G9_L_spacer0', '847-G9_L_spacer1', '848-G9_R_cap0', '849-G9_R_cap1', '850-G9_R_spacer0', '851-G9_R_spacer1', '1654-D24_exclusion', '1655-D14_L_accent', '1656-D14_L_fascia', '1657-D14_R_accent', '1658-D14_R_fascia']

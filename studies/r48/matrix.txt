@@ -1,0 +1,19 @@
+N40 full change kg, kg mm [-1.35719180e+00 -6.60414713e+01  3.05311332e-16 -4.42095198e+02]
+N40 correction vs fixed G44 arithmetic [4.28082000e-02 3.95852870e+00 3.05311332e-16 9.40480210e+00]
+1200 max G44 integrated kg or mm error 4.9984230088284676e-09
+4WD low high mass count 80
+N40 plus 500 g and 1,371.6 button {'reference': 'Hermes', 'pose': 'button1371.6', 'load': 'common', 'object_kg': '0.5', 'corrected_kg': np.float64(112.289621), 'X': np.float64(19.16306), 'Y': np.float64(-21.21342), 'Z': np.float64(316.65017), 'hardware_release': 0} {'reference': '4WD', 'pose': 'button1371.6', 'load': 'common', 'object_kg': '0.5', 'corrected_kg': np.float64(97.589621), 'X': np.float64(21.82212), 'Y': np.float64(-24.40881), 'Z': np.float64(361.51055), 'hardware_release': 0}
+1296 route rows and max residual 4.999947122996673e-09
+('parked_arm', 0.35, '0') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (162, 162, np.float64(0.21628840281450004), np.float64(2.5010413908339384)) one loss side torque 2.7639087254074517
+('parked_arm', 0.35, '3') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (0, 0, np.float64(0.9667762394937817), np.float64(15.907127659189161)) one loss side torque 2.7639087254074517
+('parked_arm', 0.35, '6.35') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (0, 0, np.float64(1.3532638235196999), np.float64(21.756158960157062)) one loss side torque 2.7639087254074517
+('parked_arm', 0.6, '0') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (162, 162, np.float64(0.21628840281450004), np.float64(2.5010413908339384)) one loss side torque 2.7639087254074517
+('parked_arm', 0.6, '3') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (162, 0, np.float64(0.9667762394937817), np.float64(15.907127659189161)) one loss side torque 2.7639087254074517
+('parked_arm', 0.6, '6.35') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque (162, 0, np.float64(1.3532638235196999), np.float64(21.756158960157062)) one loss side torque 2.7639087254074517
+('stationary', 0.35, '0') 162 one loss ideal 140 full normal vs rear-only draw clear, max rear mu need, peak torque n/a one loss side torque 3.051967752432019
+('stationary', 0.6, '0') 162 one loss ideal 162 full normal vs rear-only draw clear, max rear mu need, peak torque n/a one loss side torque 3.051967752432019
+Energy crossover
+CPU Wh, traction allowance Wh and W, deficit if 643 Wh, nominal Wh required 0 576.0 73.62926866146668 67.00053883999999 1071.6675647333334
+CPU Wh, traction allowance Wh and W, deficit if 643 Wh, nominal Wh required 110.30134836 465.69865164 59.529602668201974 177.3018872 1255.5031453333334
+CPU Wh, traction allowance Wh and W, deficit if 643 Wh, nominal Wh required 129.7662921882353 446.2337078117647 57.04142631644938 196.7668310282353 1287.9447183803923
+N40 split 1 nominal margin +35.45 Wh. Total two packs dispatch energy 1728.0

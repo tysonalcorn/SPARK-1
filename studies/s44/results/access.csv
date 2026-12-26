@@ -1,0 +1,67 @@
+case,item,retained,broad_candidates,blocked,worst_mm3,blockers,release
+Cowl tool 12 OD,cowl_-1259,1975,0,0,0,,0
+M4 pull nominal,cowl_-1259,1971,1,0,0,,0
+Cowl tool 12 OD,cowl_-1374,1975,0,0,0,,0
+M4 pull nominal,cowl_-1374,1971,1,0,0,,0
+Cowl +X 0.5,cowl_-1,1971,23,0,0,,0
+Cowl +X 4,cowl_-1,1971,23,0,0,,0
+Cowl +X 16,cowl_-1,1971,23,0,0,,0
+Cowl +X 26,cowl_-1,1971,23,0,0,,0
+Cowl +X 66,cowl_-1,1971,9,0,0,,0
+Cowl +X 112,cowl_-1,1971,4,0,0,,0
+Cowl +X 130,cowl_-1,1971,0,0,0,,0
+Cowl +X 208,cowl_-1,1971,0,0,0,,0
+Cowl +X 260,cowl_-1,1971,0,0,0,,0
+One half shift -0.55,cowl_-1,1971,23,0,0,,0
+One half shift 0.55,cowl_-1,1971,23,0,0,,0
+Roll 0.65 deg X0,cowl_-1,1971,24,1,33.78176,cowl_1,0
+Roll 0.65 deg X20,cowl_-1,1971,24,1,25.69431,cowl_1,0
+Roll 0.65 deg X90,cowl_-1,1971,5,1,5.39169,cowl_1,0
+Cowl tool 12 OD,cowl_1259,1975,0,0,0,,0
+M4 pull nominal,cowl_1259,1971,1,0,0,,0
+Cowl tool 12 OD,cowl_1374,1975,0,0,0,,0
+M4 pull nominal,cowl_1374,1971,1,0,0,,0
+Cowl +X 0.5,cowl_1,1971,23,0,0,,0
+Cowl +X 4,cowl_1,1971,23,0,0,,0
+Cowl +X 16,cowl_1,1971,23,0,0,,0
+Cowl +X 26,cowl_1,1971,23,0,0,,0
+Cowl +X 66,cowl_1,1971,9,0,0,,0
+Cowl +X 112,cowl_1,1971,4,0,0,,0
+Cowl +X 130,cowl_1,1971,0,0,0,,0
+Cowl +X 208,cowl_1,1971,0,0,0,,0
+Cowl +X 260,cowl_1,1971,0,0,0,,0
+One half shift -0.55,cowl_1,1971,23,0,0,,0
+One half shift 0.55,cowl_1,1971,23,0,0,,0
+Roll 0.65 deg X0,cowl_1,1971,24,1,14.63929,cowl_-1,0
+Roll 0.65 deg X20,cowl_1,1971,24,1,6.55184,cowl_-1,0
+Roll 0.65 deg X90,cowl_1,1971,5,0,0,,0
+Tray bit 5 OD,tool-308,1975,1,0,0,,0
+Tray bit 5 OD,tool-216,1975,1,0,0,,0
+Tray bit 5 OD,tool-140,1975,1,0,0,,0
+Forearm bit 5 OD,armTool115-1,1975,3,0,0,,0
+Forearm bit 5 OD,armTool1151,1975,3,0,0,,0
+Forearm bit 5 OD,armTool223-1,1975,2,0,0,,0
+Forearm bit 5 OD,armTool2231,1975,2,0,0,,0
+Slide fascia 1,trim_tray,1972,2,0,0,,0
+Slide fascia 6,trim_tray,1972,0,0,0,,0
+Slide fascia 20,trim_tray,1972,0,0,0,,0
+Slide fascia 90,trim_tray,1972,0,0,0,,0
+Pull cap -0.5,trim_forearm,1969,1,0,0,,0
+Pull cap -4,trim_forearm,1969,1,0,0,,0
+Pull cap -14,trim_forearm,1969,1,0,0,,0
+Pull cap -28,trim_forearm,1969,1,0,0,,0
+Pull cap -80,trim_forearm,1969,2,0,0,,0
+Pull cap -130,trim_forearm,1969,0,0,0,,0
+Transit only +X cover gap -0.5,swept,1910,0,0,0,,0
+Transit only +X cover gap -7,swept,1910,0,0,0,,0
+Transit only +X cover gap -18,swept,1910,0,0,0,,0
+Deck keepout,OEM357,65,34,34,5748750.0,runner_R stay_R_259 runner_L stay_L_259 cassette_floor back rear_pad cheek_-1 side_liner_-1 foot_-1_-78 foot_-1_55 foot_-1_158 cheek_1 side_liner_1 foot_1_-78 foot_1_55 foot_1_158 B60_volume keeper_M5x20_-1_259 bumper_-1_259 keeper_M5x20_1_259 bumper_1_259 keeper_259 heel_-1_259 heel_1_259 isolated_breakout SB120_space charge_space tube_-1_259 cowl_M4x55_-1_259 cowl_-1 tube_1_259 cowl_M4x55_1_259 cowl_1,0
+Deck keepout,OEM365,65,35,35,6168750.0,runner_R stay_R_259 runner_L stay_L_259 cassette_floor back rear_pad cheek_-1 side_liner_-1 foot_-1_-78 foot_-1_55 foot_-1_158 cheek_1 side_liner_1 foot_1_-78 foot_1_55 foot_1_158 B60_volume keeper_M5x20_-1_259 bumper_-1_259 keeper_M5x20_1_259 bumper_1_259 keeper_259 keeper_374 heel_-1_259 heel_1_259 isolated_breakout SB120_space charge_space tube_-1_259 cowl_M4x55_-1_259 cowl_-1 tube_1_259 cowl_M4x55_1_259 cowl_1,0
+Rib vertical service before rest of frame,-1_-62,397,1,0,0,,0
+Rib vertical service before rest of frame,-1_62,397,1,0,0,,0
+Rib vertical service before rest of frame,1_-62,397,1,0,0,,0
+Rib vertical service before rest of frame,1_62,397,1,0,0,,0
+Before body panels and pack,stay_R_259,405,0,0,0,,0
+Before body panels and pack,stay_R_374,405,0,0,0,,0
+Before body panels and pack,stay_L_259,405,0,0,0,,0
+Before body panels and pack,stay_L_374,405,0,0,0,,0

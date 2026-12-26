@@ -1,0 +1,37 @@
+rows 108 maximum absolute errors grouped by field
+(9.24369908261724e-06, 'N40_margin', -660.6590964436991, '-660.6590872', 3, 'guarded', False)
+(4.444453338692256e-08, 'OEM_adverse_margin', 147.27146115555547, '147.2714612', 3, 'scan_yaw', False)
+(5.336269559563789e-08, 'energy_limit_stationary_A', 3.2208603533626956, '3.2208603', 1, 'guarded', True)
+(5.289800952823498e-08, 'min_pack_V', 40.49218234710199, '40.4921824', 3, 'scan_yaw', True)
+Minutes, traction Wh, accessory Wh, residual OEM Wh, break-even extra source efficiency
+469.3785586666667 643.0005388444445 110.30134836260162 36.970112792953856 0.748966211763838
+N40 margin Wh split / no split / 3A / adverse split
+45.96456561324885 -54.74191665157218 -30.458512560801864 -453.76298750454566
+Scan and interaction torque cross-check
+index 1, zero-hold margin 45.965 Wh, ceiling 2.32710 A, 0.62599 Nm (zero denotes infeasible)
+model 1.1135 A, 35.446 Wh, 4.531 W source headroom
+future_38kg70mm 2.7581 A, -18.619 Wh, -2.380 W source headroom
+target_38kg10mm 0.8688 A, 39.561 Wh, 5.057 W source headroom
+index 2, zero-hold margin 12.899 Wh, ceiling 1.16210 A, 0.28134 Nm (zero denotes infeasible)
+model 1.2372 A, -1.722 Wh, -0.220 W source headroom
+future_38kg70mm 3.0645 A, -76.903 Wh, -9.830 W source headroom
+target_38kg10mm 0.9653 A, 3.999 Wh, 0.511 W source headroom
+index 3, zero-hold margin -13.384 Wh, ceiling 0.00000 A, 0.00000 Nm (zero denotes infeasible)
+model 1.2372 A, -31.261 Wh, -3.996 W source headroom
+future_38kg70mm 3.0645 A, -123.208 Wh, -15.750 W source headroom
+target_38kg10mm 0.9653 A, -24.266 Wh, -3.102 W source headroom
+Converter demand W body scan, peak, peak CPU isolated
+34.1 54.0 17.0
+Peak W, V, A, required OCV, max R at OCV42, allowed arm W
+551.9677171573009 39.715282151123986 13.898118992506756 42.26987893933988 0.1304424113258082 180.98647193101334
+concurrency rows 24 max abs error 4.998378244636115e-08
+mass matches EE44 provisional SHA256 008a940cebe2b4f6b1a77d450c5b8eb009713807f20413569ab55a625a803b76
+thermal matches EE44 provisional SHA256 91ebccc076e59c1565e0cbfcd9723b346af939528c2a477343ca5c59972a5485
+head-limits matches EE44 provisional SHA256 7d3ee2a32ce06d7d862330c38cd306d31933696c34bc36117d513379abe587f5
+OEM margin with 85 percent intermediate supply 17.50516896425944
+Converter input for Pi and SSD W 21.731707317073173
+Peak arm allowance W at 40 V floor, CPU split, by thermal index
+1 180.98647193101334
+2 163.76872487869153
+3 150.12614177615905
+Height conflict mm between imperial and metric nominal, minimum interval gap 7.380000000000024 2.8400000000000034

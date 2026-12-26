@@ -1,0 +1,72 @@
+Joint solids, upper, posts 1964 704 6
+mount_M4_0 (21.500762, 10.52, 972.48, 30.460762, 19.48, 984.48)
+crown (-150.0, -148.226179, 980.7, 150.0, 148.226179, 984.7)
+inner_clamp (-42.0, -42.0, 972.2, 42.0, 42.0, 980.7)
+rotor (-42.0, -42.0, 902.0, 42.0, 42.0, 972.2)
+Y_plate (-84.0, -136.0, 865.0, 84.0, 136.0, 877.7)
+outer_clamp (-55.0, -55.0, 972.2, 55.0, 55.0, 978.7)
+driver_M3_1 (11.443557, 11.443557, 894.0, 17.123557, 17.123557, 909.0)
+rotary_driver (-18.844045, -18.844045, 788.0, 18.844045, 18.844045, 902.0)
+mount_M4_0 axis section edge radii and Z [(2.0, 972.48), (2.0, 982.0), (4.48, 984.48)]
+crown axis section edge radii and Z [(2.15, 980.7), (2.15, 982.15), (4.7, 984.7)]
+crown to screw vol at translated cap [(0, 0), (0.01, 0.1546477), (0.05, 0.7765948), (0.1, 1.5615015), (0.11, 1.7194685), (0.15, 2.3545854), (0.16, 2.5268795)]
+longer tip mount_M4_0 0.27 0.0
+longer tip mount_M4_0 0.29 0.12566370614347744
+longer tip mount_M4_0 0.35 0.8796459430057708
+longer tip mount_M4_1 0.27 0.0
+longer tip mount_M4_1 0.29 0.1256637061434775
+longer tip mount_M4_1 0.35 0.879645943005771
+seat checks
+1662-U24_neck-1_M5x16_1 Y_plate 0 0 0.0 0
+1662-U24_neck-1_M5x16_1 Y_plate 0.04 0.1 0.200708 0
+1662-U24_neck-1_M5x16_1 Y_plate 0.1 0.15 0.401769 1.681681
+1662-U24_neck-1_M5x16_1 Y_plate 0.1 0.35 0.601769 7.6798276
+1661-U24_neck-1_M5x16_0 Y_plate 0 0 0.0 0
+1661-U24_neck-1_M5x16_0 Y_plate 0.04 0.1 0.197411 0
+1661-U24_neck-1_M5x16_0 Y_plate 0.1 0.15 0.393528 1.4958731
+1661-U24_neck-1_M5x16_0 Y_plate 0.1 0.35 0.593528 7.3702898
+stay_M5_-1_-1 Y_plate 0 0 0.0 0
+stay_M5_-1_-1 Y_plate 0.04 0.1 0.193916 0
+stay_M5_-1_-1 Y_plate 0.1 0.15 0.384791 0.3807429
+stay_M5_-1_-1 Y_plate 0.1 0.35 0.584791 6.0382159
+case_M4_0 housing 0 0 0.0 0
+case_M4_0 housing 0.04 0.1 0.14119 0
+case_M4_0 housing 0.1 0.15 0.252974 0
+case_M4_0 housing 0.1 0.35 0.452974 1.2169355
+mount_M4_0 crown 0 0 0.0 0
+mount_M4_0 crown 0.04 0.1 0.120944 1.8927203
+mount_M4_0 crown 0.1 0.15 0.20236 3.3286945
+mount_M4_0 crown 0.1 0.35 0.40236 7.4474514
+Assembly validation by staged axial sweep
+1661-U24_neck-1_M5x16_0 [('insert', 0, 0, 0), ('extension', 0, 4, 4), ('handle', 0, 1, 1)]
+1662-U24_neck-1_M5x16_1 [('insert', 0, 1, 1), ('extension', 0, 5, 5), ('handle', 0, 2, 2)]
+1663-U24_neck-1_M5x16_2 [('insert', 0, 0, 0), ('extension', 0, 2, 2), ('handle', 0, 2, 2)]
+1669-U24_neck1_M5x16_0 [('insert', 0, 0, 0), ('extension', 0, 4, 4), ('handle', 0, 1, 1)]
+1670-U24_neck1_M5x16_1 [('insert', 0, 0, 0), ('extension', 0, 2, 2), ('handle', 0, 2, 2)]
+1671-U24_neck1_M5x16_2 [('insert', 0, 1, 1), ('extension', 0, 3, 3), ('handle', 0, 2, 2)]
+stay_M5_-1_-1 [('insert', 0, 3, 3), ('extension', 0, 2, 2), ('handle', 0, 11, 11)]
+stay_M5_1_-1 [('insert', 0, 3, 3), ('extension', 0, 2, 2), ('handle', 0, 1, 1)]
+stay_M5_-1_1 [('insert', 0, 1, 1), ('extension', 0, 0, 0), ('handle', 0, 12, 12)]
+stay_M5_1_1 [('insert', 0, 1, 1), ('extension', 0, 0, 0), ('handle', 0, 1, 1)]
+case_M4_0 [('insert', 0, 0, 0), ('extension', 0, 1, 1), ('handle', 0, 3, 3)]
+case_M4_1 [('insert', 0, 0, 0), ('extension', 0, 1, 1), ('handle', 0, 0, 0)]
+case_M4_2 [('insert', 0, 0, 0), ('extension', 0, 1, 1), ('handle', 0, 7, 7)]
+case_M4_3 [('insert', 0, 0, 0), ('extension', 0, 2, 2), ('handle', 0, 14, 14)]
+case_M4_4 [('insert', 0, 0, 0), ('extension', 0, 1, 1), ('handle', 0, 0, 0)]
+case_M4_5 [('insert', 0, 0, 0), ('extension', 0, 1, 1), ('handle', 0, 5, 5)]
+Gauge total, stage failures, blocked seats late, differing stage and late counts 48 0 16 0
+Crown receiver paired independent hole error, relief probes
+Offset mm, nominal depth clash mm3, first high line contact clash mm3 0.01 0.1546476941784304 0
+Offset mm, nominal depth clash mm3, first high line contact clash mm3 0.05 0.7765948464481524 0
+Offset mm, nominal depth clash mm3, first high line contact clash mm3 0.1 1.5615014811248324 0
+Full case M4 cap travel case_M4_0 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Full case M4 cap travel case_M4_1 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Full case M4 cap travel case_M4_2 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Full case M4 cap travel case_M4_3 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Full case M4 cap travel case_M4_4 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Full case M4 cap travel case_M4_5 nominal outer clamp gap 0.45 0.472 mm inward shift obstruction mm3 0.0729754
+Fork fork_M3_-1 inline mm3 49.857075412470024 short vertical mm3 0
+Fork conservative swept L-key horizontal envelope vs fork/stay/plate []
+Fork fork_M3_1 inline mm3 49.85707541247001 short vertical mm3 0
+Fork conservative swept L-key horizontal envelope vs fork/stay/plate []
+Geometry only. No support, assembly, force, thermal, driver reaction or operating approval.

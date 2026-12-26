@@ -1,0 +1,14 @@
+item,kg,z_mm,estimate,release
+AM,1.19,585,packing proxy,0
+HC,0.73,583,packing proxy,0
+B5,0.29,577.5,packing proxy,0
+carrier,0.5706288,563.5,flat solid Al proxy,0
+restraint and electrical guard,1.1,450,target,0
+stop controllers and protection,1.2,480,target,0
+main compute storage peripherals,0.45,620,target,0
+"loom, terminal, thermal",0.85,575,target,0
+additional grip assembly,0.25,930,G43 palm assumption,0
+passive capture and drives,0.75,690,target,0
+"sensing, audio",0.55,680,target,0
+remainder incl tray mounts and interfaces,1.0,525,target,0
+unassigned inside 10 kg,1.0693712,450,not spare payload,0

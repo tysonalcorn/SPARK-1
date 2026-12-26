@@ -1,0 +1,622 @@
+test,moving,stationary,mm3,hit,release
+2 bars off,bumper_-1_259,runner_R,0,0,0
+2 bars off,bumper_1_259,runner_L,0,0,0
+2 bars off,keeper_259,runner_R,0,0,0
+2 bars off,keeper_259,runner_L,0,0,0
+3 translate +500,cassette_floor,988-T8_L1_rear_L,0,0,0
+3 translate +500,cassette_floor,989-T8_L1_rear_R,0,0,0
+3 translate +500,cassette_floor,1616-J24_rearR0,0,0,0
+3 translate +500,cassette_floor,1643-J24_rearL0,0,0,0
+3 translate +500,cassette_floor,runner_R,0,0,0
+3 translate +500,cassette_floor,runner_L,0,0,0
+3 translate +500,back,988-T8_L1_rear_L,0,0,0
+3 translate +500,back,989-T8_L1_rear_R,0,0,0
+3 translate +500,back,1154-rib-00_R_gusset,0,0,0
+3 translate +500,back,1178-rib-01_R_gusset,0,0,0
+3 translate +500,back,1616-J24_rearR0,0,0,0
+3 translate +500,back,1620-J24_rearR1,0,0,0
+3 translate +500,back,1643-J24_rearL0,0,0,0
+3 translate +500,back,1647-J24_rearL1,0,0,0
+3 translate +500,back,runner_R,0,0,0
+3 translate +500,back,runner_L,0,0,0
+3 translate +500,top,988-T8_L1_rear_L,0,0,0
+3 translate +500,top,989-T8_L1_rear_R,0,0,0
+3 translate +500,rear_pad,988-T8_L1_rear_L,0,0,0
+3 translate +500,rear_pad,989-T8_L1_rear_R,0,0,0
+3 translate +500,rear_pad,1616-J24_rearR0,0,0,0
+3 translate +500,rear_pad,1620-J24_rearR1,0,0,0
+3 translate +500,rear_pad,1643-J24_rearL0,0,0,0
+3 translate +500,rear_pad,1647-J24_rearL1,0,0,0
+3 translate +500,rear_pad,runner_R,0,0,0
+3 translate +500,rear_pad,runner_L,0,0,0
+3 translate +500,cheek_-1,989-T8_L1_rear_R,0,0,0
+3 translate +500,cheek_-1,1154-rib-00_R_gusset,0,0,0
+3 translate +500,cheek_-1,1178-rib-01_R_gusset,0,0,0
+3 translate +500,cheek_-1,1616-J24_rearR0,0,0,0
+3 translate +500,cheek_-1,1620-J24_rearR1,0,0,0
+3 translate +500,side_liner_-1,989-T8_L1_rear_R,0,0,0
+3 translate +500,side_liner_-1,1616-J24_rearR0,0,0,0
+3 translate +500,side_liner_-1,1620-J24_rearR1,0,0,0
+3 translate +500,foot_-1_-78,989-T8_L1_rear_R,0,0,0
+3 translate +500,foot_-1_-78,runner_R,0,0,0
+3 translate +500,pad_-1_-78,989-T8_L1_rear_R,0,0,0
+3 translate +500,foot_-1_55,runner_R,0,0,0
+3 translate +500,foot_-1_158,runner_R,0,0,0
+3 translate +500,cheek_1,988-T8_L1_rear_L,0,0,0
+3 translate +500,cheek_1,1643-J24_rearL0,0,0,0
+3 translate +500,cheek_1,1647-J24_rearL1,0,0,0
+3 translate +500,side_liner_1,988-T8_L1_rear_L,0,0,0
+3 translate +500,side_liner_1,1643-J24_rearL0,0,0,0
+3 translate +500,side_liner_1,1647-J24_rearL1,0,0,0
+3 translate +500,foot_1_-78,988-T8_L1_rear_L,0,0,0
+3 translate +500,foot_1_-78,1643-J24_rearL0,0,0,0
+3 translate +500,foot_1_-78,runner_L,0,0,0
+3 translate +500,pad_1_-78,988-T8_L1_rear_L,0,0,0
+3 translate +500,foot_1_55,runner_L,0,0,0
+3 translate +500,foot_1_158,runner_L,0,0,0
+3 translate +500,B60_volume,988-T8_L1_rear_L,0,0,0
+3 translate +500,B60_volume,989-T8_L1_rear_R,0,0,0
+3 translate +500,B60_volume,1616-J24_rearR0,0,0,0
+3 translate +500,B60_volume,1620-J24_rearR1,0,0,0
+3 translate +500,B60_volume,1643-J24_rearL0,0,0,0
+3 translate +500,B60_volume,1647-J24_rearL1,0,0,0
+3 translate +500,B60_volume,runner_R,0,0,0
+3 translate +500,B60_volume,runner_L,0,0,0
+4 receiver error,shoe -1 high,moving floor,1564.8,1,0
+4 receiver error,shoe 1 high,moving floor,1564.8,1,0
+4 yaw -0.4,top,988-T8_L1_rear_L,0,0,0
+4 yaw -0.4,top,989-T8_L1_rear_R,0,0,0
+4 yaw -0.4,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 yaw -0.4,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 yaw -0.4,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 yaw -0.4,cheek_1,988-T8_L1_rear_L,0,0,0
+4 yaw -0.4,cheek_1,1643-J24_rearL0,0,0,0
+4 yaw -0.4,cheek_1,1647-J24_rearL1,0,0,0
+4 yaw -0.4,back,988-T8_L1_rear_L,0,0,0
+4 yaw -0.4,back,989-T8_L1_rear_R,0,0,0
+4 yaw -0.4,back,1643-J24_rearL0,0,0,0
+4 yaw -0.4,back,1647-J24_rearL1,0,0,0
+4 yaw -0.4,back,runner_R,0,0,0
+4 yaw -0.4,back,runner_L,0,0,0
+4 yaw -0.4,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 yaw -0.4,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 yaw -0.4,cassette_floor,1643-J24_rearL0,0,0,0
+4 yaw -0.4,cassette_floor,runner_R,0,0,0
+4 yaw -0.4,cassette_floor,runner_L,0,0,0
+4 yaw 0.4,top,988-T8_L1_rear_L,0,0,0
+4 yaw 0.4,top,989-T8_L1_rear_R,0,0,0
+4 yaw 0.4,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 yaw 0.4,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 yaw 0.4,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 yaw 0.4,cheek_1,988-T8_L1_rear_L,0,0,0
+4 yaw 0.4,cheek_1,1643-J24_rearL0,0,0,0
+4 yaw 0.4,cheek_1,1647-J24_rearL1,0,0,0
+4 yaw 0.4,back,988-T8_L1_rear_L,0,0,0
+4 yaw 0.4,back,989-T8_L1_rear_R,0,0,0
+4 yaw 0.4,back,1643-J24_rearL0,0,0,0
+4 yaw 0.4,back,1647-J24_rearL1,0,0,0
+4 yaw 0.4,back,runner_R,0,0,0
+4 yaw 0.4,back,runner_L,0,0,0
+4 yaw 0.4,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 yaw 0.4,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 yaw 0.4,cassette_floor,1643-J24_rearL0,0,0,0
+4 yaw 0.4,cassette_floor,runner_R,0,0,0
+4 yaw 0.4,cassette_floor,runner_L,0,0,0
+4 yaw -0.65,top,988-T8_L1_rear_L,0,0,0
+4 yaw -0.65,top,989-T8_L1_rear_R,0,0,0
+4 yaw -0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 yaw -0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 yaw -0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 yaw -0.65,cheek_-1,stay_R_259,0,0,0
+4 yaw -0.65,cheek_-1,stay_R_374,0,0,0
+4 yaw -0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+4 yaw -0.65,cheek_1,1643-J24_rearL0,0,0,0
+4 yaw -0.65,cheek_1,1647-J24_rearL1,0,0,0
+4 yaw -0.65,cheek_1,stay_L_259,0,0,0
+4 yaw -0.65,cheek_1,stay_L_374,0,0,0
+4 yaw -0.65,back,988-T8_L1_rear_L,0,0,0
+4 yaw -0.65,back,989-T8_L1_rear_R,0,0,0
+4 yaw -0.65,back,1643-J24_rearL0,0,0,0
+4 yaw -0.65,back,1647-J24_rearL1,0,0,0
+4 yaw -0.65,back,runner_R,0,0,0
+4 yaw -0.65,back,runner_L,0,0,0
+4 yaw -0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 yaw -0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 yaw -0.65,cassette_floor,1643-J24_rearL0,0,0,0
+4 yaw -0.65,cassette_floor,runner_R,0,0,0
+4 yaw -0.65,cassette_floor,runner_L,0,0,0
+4 yaw 0.65,top,988-T8_L1_rear_L,0,0,0
+4 yaw 0.65,top,989-T8_L1_rear_R,0,0,0
+4 yaw 0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 yaw 0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 yaw 0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 yaw 0.65,cheek_-1,stay_R_259,0,0,0
+4 yaw 0.65,cheek_-1,stay_R_374,0,0,0
+4 yaw 0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+4 yaw 0.65,cheek_1,1643-J24_rearL0,0,0,0
+4 yaw 0.65,cheek_1,1647-J24_rearL1,0,0,0
+4 yaw 0.65,cheek_1,stay_L_259,0,0,0
+4 yaw 0.65,cheek_1,stay_L_374,0,0,0
+4 yaw 0.65,back,988-T8_L1_rear_L,0,0,0
+4 yaw 0.65,back,989-T8_L1_rear_R,0,0,0
+4 yaw 0.65,back,1643-J24_rearL0,0,0,0
+4 yaw 0.65,back,1647-J24_rearL1,0,0,0
+4 yaw 0.65,back,runner_R,0,0,0
+4 yaw 0.65,back,runner_L,0,0,0
+4 yaw 0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 yaw 0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 yaw 0.65,cassette_floor,1643-J24_rearL0,0,0,0
+4 yaw 0.65,cassette_floor,runner_R,0,0,0
+4 yaw 0.65,cassette_floor,runner_L,0,0,0
+4 pitch -0.25,top,988-T8_L1_rear_L,0,0,0
+4 pitch -0.25,top,989-T8_L1_rear_R,0,0,0
+4 pitch -0.25,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 pitch -0.25,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 pitch -0.25,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 pitch -0.25,cheek_1,988-T8_L1_rear_L,0,0,0
+4 pitch -0.25,cheek_1,1643-J24_rearL0,0,0,0
+4 pitch -0.25,cheek_1,1647-J24_rearL1,0,0,0
+4 pitch -0.25,back,988-T8_L1_rear_L,0,0,0
+4 pitch -0.25,back,989-T8_L1_rear_R,0,0,0
+4 pitch -0.25,back,1643-J24_rearL0,0,0,0
+4 pitch -0.25,back,1647-J24_rearL1,0,0,0
+4 pitch -0.25,back,runner_R,0,0,0
+4 pitch -0.25,back,runner_L,0,0,0
+4 pitch -0.25,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 pitch -0.25,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 pitch -0.25,cassette_floor,1643-J24_rearL0,0,0,0
+4 pitch -0.25,cassette_floor,runner_R,1639.288025,1,0
+4 pitch -0.25,cassette_floor,runner_L,1639.288025,1,0
+4 pitch 0.25,top,988-T8_L1_rear_L,0,0,0
+4 pitch 0.25,top,989-T8_L1_rear_R,0,0,0
+4 pitch 0.25,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 pitch 0.25,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 pitch 0.25,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 pitch 0.25,cheek_1,988-T8_L1_rear_L,0,0,0
+4 pitch 0.25,cheek_1,1643-J24_rearL0,0,0,0
+4 pitch 0.25,cheek_1,1647-J24_rearL1,0,0,0
+4 pitch 0.25,back,988-T8_L1_rear_L,0,0,0
+4 pitch 0.25,back,989-T8_L1_rear_R,0,0,0
+4 pitch 0.25,back,1643-J24_rearL0,0,0,0
+4 pitch 0.25,back,1647-J24_rearL1,0,0,0
+4 pitch 0.25,back,runner_R,0,0,0
+4 pitch 0.25,back,runner_L,0,0,0
+4 pitch 0.25,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 pitch 0.25,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 pitch 0.25,cassette_floor,1643-J24_rearL0,0,0,0
+4 pitch 0.25,cassette_floor,runner_R,1198.071415,1,0
+4 pitch 0.25,cassette_floor,runner_L,1198.071415,1,0
+4 roll -0.65,top,988-T8_L1_rear_L,0,0,0
+4 roll -0.65,top,989-T8_L1_rear_R,0,0,0
+4 roll -0.65,top,991-T8_U0_rear_L,0,0,0
+4 roll -0.65,top,1100-TR_hatch,0.45095,1,0
+4 roll -0.65,top,1144-rib-10,2.037016,1,0
+4 roll -0.65,top,1683-T8_U0_rear_R,0,0,0
+4 roll -0.65,top,1962-R28_rib,2.037016,1,0
+4 roll -0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 roll -0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 roll -0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 roll -0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+4 roll -0.65,cheek_1,1643-J24_rearL0,0,0,0
+4 roll -0.65,cheek_1,1647-J24_rearL1,0,0,0
+4 roll -0.65,cheek_1,stay_L_259,0,0,0
+4 roll -0.65,cheek_1,stay_L_374,53.411674,1,0
+4 roll -0.65,back,988-T8_L1_rear_L,0,0,0
+4 roll -0.65,back,989-T8_L1_rear_R,0,0,0
+4 roll -0.65,back,991-T8_U0_rear_L,0,0,0
+4 roll -0.65,back,1643-J24_rearL0,0,0,0
+4 roll -0.65,back,1647-J24_rearL1,0,0,0
+4 roll -0.65,back,1683-T8_U0_rear_R,0,0,0
+4 roll -0.65,back,runner_R,0,0,0
+4 roll -0.65,back,runner_L,0,0,0
+4 roll -0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 roll -0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 roll -0.65,cassette_floor,1643-J24_rearL0,0,0,0
+4 roll -0.65,cassette_floor,runner_R,0,0,0
+4 roll -0.65,cassette_floor,runner_L,6133.733555,1,0
+4 roll 0.65,top,988-T8_L1_rear_L,0,0,0
+4 roll 0.65,top,989-T8_L1_rear_R,0,0,0
+4 roll 0.65,top,991-T8_U0_rear_L,0,0,0
+4 roll 0.65,top,1100-TR_hatch,0.45095,1,0
+4 roll 0.65,top,1144-rib-10,2.037016,1,0
+4 roll 0.65,top,1683-T8_U0_rear_R,0,0,0
+4 roll 0.65,top,1962-R28_rib,2.037016,1,0
+4 roll 0.65,cheek_-1,989-T8_L1_rear_R,0,0,0
+4 roll 0.65,cheek_-1,1154-rib-00_R_gusset,0,0,0
+4 roll 0.65,cheek_-1,1178-rib-01_R_gusset,0,0,0
+4 roll 0.65,cheek_-1,stay_R_259,0,0,0
+4 roll 0.65,cheek_-1,stay_R_374,49.484345,1,0
+4 roll 0.65,cheek_1,988-T8_L1_rear_L,0,0,0
+4 roll 0.65,cheek_1,1643-J24_rearL0,0,0,0
+4 roll 0.65,cheek_1,1647-J24_rearL1,0,0,0
+4 roll 0.65,back,988-T8_L1_rear_L,0,0,0
+4 roll 0.65,back,989-T8_L1_rear_R,0,0,0
+4 roll 0.65,back,991-T8_U0_rear_L,0,0,0
+4 roll 0.65,back,1643-J24_rearL0,0,0,0
+4 roll 0.65,back,1647-J24_rearL1,0,0,0
+4 roll 0.65,back,1683-T8_U0_rear_R,0,0,0
+4 roll 0.65,back,runner_R,0,0,0
+4 roll 0.65,back,runner_L,0,0,0
+4 roll 0.65,cassette_floor,988-T8_L1_rear_L,0,0,0
+4 roll 0.65,cassette_floor,989-T8_L1_rear_R,0,0,0
+4 roll 0.65,cassette_floor,1643-J24_rearL0,0,0,0
+4 roll 0.65,cassette_floor,runner_R,6133.733555,1,0
+4 roll 0.65,cassette_floor,runner_L,0,0,0
+5 case comparison,B60,988-T8_L1_rear_L,0,0,0
+5 case comparison,B60,989-T8_L1_rear_R,0,0,0
+5 case comparison,B60,1616-J24_rearR0,0,0,0
+5 case comparison,B60,1620-J24_rearR1,0,0,0
+5 case comparison,B60,1643-J24_rearL0,0,0,0
+5 case comparison,B60,1647-J24_rearL1,0,0,0
+5 case comparison,B60,runner_R,0,0,0
+5 case comparison,B60,runner_L,0,0,0
+5 case comparison,B60,cheek_-1,0,0,0
+5 case comparison,B60,cheek_1,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,988-T8_L1_rear_L,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,989-T8_L1_rear_R,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,1616-J24_rearR0,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,1620-J24_rearR1,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,1643-J24_rearL0,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,1647-J24_rearL1,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,runner_R,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,runner_L,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,bumper_-1_259,1152.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,bumper_1_259,1152.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,bumper_-1_374,1152.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,bumper_1_374,1152.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,cheek_-1,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,pad_-1_-78,1260.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,pad_-1_55,1260.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,pad_-1_158,1260.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,cheek_1,0,0,0
+5 case comparison,B60_plus1_case_sensitivity,pad_1_-78,1260.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,pad_1_55,1260.0,1,0
+5 case comparison,B60_plus1_case_sensitivity,pad_1_158,1260.0,1,0
+5 case comparison,N40_metric_max,988-T8_L1_rear_L,0,0,0
+5 case comparison,N40_metric_max,989-T8_L1_rear_R,0,0,0
+5 case comparison,N40_metric_max,1616-J24_rearR0,0,0,0
+5 case comparison,N40_metric_max,1620-J24_rearR1,0,0,0
+5 case comparison,N40_metric_max,1643-J24_rearL0,0,0,0
+5 case comparison,N40_metric_max,1647-J24_rearL1,0,0,0
+5 case comparison,N40_metric_max,runner_R,0,0,0
+5 case comparison,N40_metric_max,runner_L,0,0,0
+5 case comparison,N40_metric_max,cheek_-1,0,0,0
+5 case comparison,N40_metric_max,cheek_1,0,0,0
+5 case comparison,N40_EE44,988-T8_L1_rear_L,0,0,0
+5 case comparison,N40_EE44,989-T8_L1_rear_R,0,0,0
+5 case comparison,N40_EE44,1616-J24_rearR0,0,0,0
+5 case comparison,N40_EE44,1620-J24_rearR1,0,0,0
+5 case comparison,N40_EE44,1643-J24_rearL0,0,0,0
+5 case comparison,N40_EE44,1647-J24_rearL1,0,0,0
+5 case comparison,N40_EE44,runner_R,0,0,0
+5 case comparison,N40_EE44,runner_L,0,0,0
+5 case comparison,N40_EE44,cheek_-1,0,0,0
+5 case comparison,N40_EE44,cheek_1,0,0,0
+5 case comparison,N25_metric_max,988-T8_L1_rear_L,0,0,0
+5 case comparison,N25_metric_max,989-T8_L1_rear_R,0,0,0
+5 case comparison,N25_metric_max,1616-J24_rearR0,0,0,0
+5 case comparison,N25_metric_max,1643-J24_rearL0,0,0,0
+5 case comparison,N25_metric_max,runner_R,0,0,0
+5 case comparison,N25_metric_max,stay_R_259,5740.0,1,0
+5 case comparison,N25_metric_max,runner_L,0,0,0
+5 case comparison,N25_metric_max,stay_L_259,6440.0,1,0
+5 case comparison,N25_metric_max,cheek_-1,33264.0,1,0
+5 case comparison,N25_metric_max,side_liner_-1,106260.0,1,0
+5 case comparison,N25_metric_max,cheek_1,33264.0,1,0
+5 case comparison,N25_metric_max,side_liner_1,106260.0,1,0
+5 case comparison,N30_metric_max,985-T8_L1_front_L,1219.438161,1,0
+5 case comparison,N30_metric_max,986-T8_L1_front_R,1219.438161,1,0
+5 case comparison,N30_metric_max,988-T8_L1_rear_L,0,0,0
+5 case comparison,N30_metric_max,989-T8_L1_rear_R,0,0,0
+5 case comparison,N30_metric_max,1159-rib-00_R_bridge_M5_0,361.861571,1,0
+5 case comparison,N30_metric_max,1160-rib-00_R_bridge_nut_0,30.682523,1,0
+5 case comparison,N30_metric_max,1161-rib-00_R_bridge_M5_1,361.861571,1,0
+5 case comparison,N30_metric_max,1162-rib-00_R_bridge_nut_1,30.682523,1,0
+5 case comparison,N30_metric_max,1183-rib-01_R_bridge_M5_0,361.861571,1,0
+5 case comparison,N30_metric_max,1184-rib-01_R_bridge_nut_0,30.682523,1,0
+5 case comparison,N30_metric_max,1185-rib-01_R_bridge_M5_1,361.861571,1,0
+5 case comparison,N30_metric_max,1186-rib-01_R_bridge_nut_1,30.682523,1,0
+5 case comparison,N30_metric_max,1341-U24_LA_key315_shoulder,193.129408,1,0
+5 case comparison,N30_metric_max,1342-U24_LA_key315_washer,56.477982,1,0
+5 case comparison,N30_metric_max,1343-U24_LA_key315_nut,143.162689,1,0
+5 case comparison,N30_metric_max,1373-U24_LF_key315_shoulder,193.129408,1,0
+5 case comparison,N30_metric_max,1374-U24_LF_key315_washer,56.477982,1,0
+5 case comparison,N30_metric_max,1375-U24_LF_key315_nut,143.162689,1,0
+5 case comparison,N30_metric_max,1410-J25_-1_315_shoulder,193.129408,1,0
+5 case comparison,N30_metric_max,1411-J25_-1_315_washer,56.477982,1,0
+5 case comparison,N30_metric_max,1412-J25_-1_315_nut,143.162689,1,0
+5 case comparison,N30_metric_max,1428-J25_1_315_shoulder,193.129408,1,0
+5 case comparison,N30_metric_max,1429-J25_1_315_washer,56.477982,1,0
+5 case comparison,N30_metric_max,1430-J25_1_315_nut,143.162689,1,0
+5 case comparison,N30_metric_max,1616-J24_rearR0,782.0,1,0
+5 case comparison,N30_metric_max,1643-J24_rearL0,1122.0,1,0
+5 case comparison,N30_metric_max,2010-C30_receiver_0,2952.029911,1,0
+5 case comparison,N30_metric_max,2011-C30_receiver_1,2952.029911,1,0
+5 case comparison,N30_metric_max,2012-C30_post_L0,2167.34341,1,0
+5 case comparison,N30_metric_max,2013-C30_post_L1,2167.34341,1,0
+5 case comparison,N30_metric_max,2014-C30_post_R0,4078.833881,1,0
+5 case comparison,N30_metric_max,2015-C30_post_R1,4078.833881,1,0
+5 case comparison,N30_metric_max,runner_R,0,0,0
+5 case comparison,N30_metric_max,stay_R_259,11994.5,1,0
+5 case comparison,N30_metric_max,runner_L,0,0,0
+5 case comparison,N30_metric_max,stay_L_259,13394.5,1,0
+5 case comparison,N30_metric_max,cheek_-1,32743.5,1,0
+5 case comparison,N30_metric_max,side_liner_-1,104542.5,1,0
+5 case comparison,N30_metric_max,cheek_1,32743.5,1,0
+5 case comparison,N30_metric_max,side_liner_1,104542.5,1,0
+6 alternate EE44 rotated,N25,985-T8_L1_front_L,0,0,0
+6 alternate EE44 rotated,N25,986-T8_L1_front_R,0,0,0
+6 alternate EE44 rotated,N25,988-T8_L1_rear_L,10464.285517,1,0
+6 alternate EE44 rotated,N25,989-T8_L1_rear_R,10464.285517,1,0
+6 alternate EE44 rotated,N25,990-T8_U0_front_L,0,0,0
+6 alternate EE44 rotated,N25,991-T8_U0_rear_L,28236.100639,1,0
+6 alternate EE44 rotated,N25,1142-beam-R1,13930.033291,1,0
+6 alternate EE44 rotated,N25,1143-beam-L1,15628.817839,1,0
+6 alternate EE44 rotated,N25,1144-rib-10,39072.044598,1,0
+6 alternate EE44 rotated,N25,1197-beam-R1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N25,1198-beam-R1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1199-beam-R1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1200-beam-R1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1201-beam-R1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1202-rib-10_R_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N25,1203-rib-10_R_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1204-rib-10_R_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1205-rib-10_R_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1206-rib-10_R_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1207-rib-10_R_receiver,9506.822111,1,0
+6 alternate EE44 rotated,N25,1208-rib-10_R_bridge_M5_0,440.614481,1,0
+6 alternate EE44 rotated,N25,1209-rib-10_R_bridge_nut_0,184.095138,1,0
+6 alternate EE44 rotated,N25,1210-rib-10_R_bridge_M5_1,440.614481,1,0
+6 alternate EE44 rotated,N25,1211-rib-10_R_bridge_nut_1,184.095138,1,0
+6 alternate EE44 rotated,N25,1212-beam-L1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N25,1213-beam-L1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1214-beam-L1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1215-beam-L1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1216-beam-L1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1217-rib-10_L_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N25,1218-rib-10_L_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1219-rib-10_L_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1220-rib-10_L_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1221-rib-10_L_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1222-beam-R1_1_gusset,1043.668831,1,0
+6 alternate EE44 rotated,N25,1223-beam-R1_1_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N25,1224-beam-R1_1_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1225-beam-R1_1_wall_M5,126.455215,1,0
+6 alternate EE44 rotated,N25,1237-beam-L1_1_gusset,290.57094,1,0
+6 alternate EE44 rotated,N25,1238-beam-L1_1_rail_M5,60.466505,1,0
+6 alternate EE44 rotated,N25,1239-beam-L1_1_rail_nut,72.613215,1,0
+6 alternate EE44 rotated,N25,1299-U24_RA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,N25,1300-U24_RA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,N25,1301-U24_RA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,N25,1302-U24_RA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,N25,1349-U24_LA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,N25,1350-U24_LA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,N25,1351-U24_LA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,N25,1352-U24_LA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,N25,1409-U24_web_L,24193.508568,1,0
+6 alternate EE44 rotated,N25,1612-T9_rear_R,2392.086316,1,0
+6 alternate EE44 rotated,N25,1617-J24_rearR1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,N25,1618-J24_rearR1_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1619-T9_rear_R1_bolt,388.118149,1,0
+6 alternate EE44 rotated,N25,1620-J24_rearR1,6052.457983,1,0
+6 alternate EE44 rotated,N25,1639-T9_rear_L,2392.086316,1,0
+6 alternate EE44 rotated,N25,1644-J24_rearL1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,N25,1645-J24_rearL1_nut,184.095138,1,0
+6 alternate EE44 rotated,N25,1646-T9_rear_L1_bolt,388.118149,1,0
+6 alternate EE44 rotated,N25,1647-J24_rearL1,6572.457983,1,0
+6 alternate EE44 rotated,N25,1677-S25_-72_417_spacer,338.993555,1,0
+6 alternate EE44 rotated,N25,1678-S25_-72_417_M5x55,215.984495,1,0
+6 alternate EE44 rotated,N25,1679-S25_-72_417_14122,184.095138,1,0
+6 alternate EE44 rotated,N25,1680-S25_-72_445_spacer,338.993555,1,0
+6 alternate EE44 rotated,N25,1681-S25_-72_445_M5x55,215.984495,1,0
+6 alternate EE44 rotated,N25,1682-S25_-72_445_14122,184.095138,1,0
+6 alternate EE44 rotated,N25,1683-T8_U0_rear_R,28236.100639,1,0
+6 alternate EE44 rotated,N25,1690-T8_U0_front_R,0,0,0
+6 alternate EE44 rotated,N25,1691-U24_web_R,26630.647533,1,0
+6 alternate EE44 rotated,N25,1736-E25_UA,360848.28,1,0
+6 alternate EE44 rotated,N25,2012-C30_post_L0,18734.032314,1,0
+6 alternate EE44 rotated,N25,2014-C30_post_R0,40834.064036,1,0
+6 alternate EE44 rotated,N40,985-T8_L1_front_L,0,0,0
+6 alternate EE44 rotated,N40,986-T8_L1_front_R,0,0,0
+6 alternate EE44 rotated,N40,988-T8_L1_rear_L,3713.621363,1,0
+6 alternate EE44 rotated,N40,989-T8_L1_rear_R,3713.621363,1,0
+6 alternate EE44 rotated,N40,990-T8_U0_front_L,0,0,0
+6 alternate EE44 rotated,N40,991-T8_U0_rear_L,17179.788318,1,0
+6 alternate EE44 rotated,N40,1044-T9_U0_rear_L_0_M3,14.561282,1,0
+6 alternate EE44 rotated,N40,1046-T9_U0_rear_L_0_tab,4791.743626,1,0
+6 alternate EE44 rotated,N40,1050-T9_U0_rear_R_0_M3,14.561282,1,0
+6 alternate EE44 rotated,N40,1052-T9_U0_rear_R_0_tab,4791.743626,1,0
+6 alternate EE44 rotated,N40,1142-beam-R1,13930.033291,1,0
+6 alternate EE44 rotated,N40,1143-beam-L1,15628.817839,1,0
+6 alternate EE44 rotated,N40,1144-rib-10,39072.044598,1,0
+6 alternate EE44 rotated,N40,1197-beam-R1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N40,1198-beam-R1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1199-beam-R1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1200-beam-R1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1201-beam-R1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1202-rib-10_R_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N40,1203-rib-10_R_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1204-rib-10_R_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1205-rib-10_R_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1206-rib-10_R_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1207-rib-10_R_receiver,9506.822111,1,0
+6 alternate EE44 rotated,N40,1208-rib-10_R_bridge_M5_0,440.614481,1,0
+6 alternate EE44 rotated,N40,1209-rib-10_R_bridge_nut_0,184.095138,1,0
+6 alternate EE44 rotated,N40,1210-rib-10_R_bridge_M5_1,440.614481,1,0
+6 alternate EE44 rotated,N40,1211-rib-10_R_bridge_nut_1,184.095138,1,0
+6 alternate EE44 rotated,N40,1212-beam-L1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N40,1213-beam-L1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1214-beam-L1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1215-beam-L1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1216-beam-L1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1217-rib-10_L_gusset,1647.337662,1,0
+6 alternate EE44 rotated,N40,1218-rib-10_L_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1219-rib-10_L_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1220-rib-10_L_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1221-rib-10_L_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1222-beam-R1_1_gusset,1043.668831,1,0
+6 alternate EE44 rotated,N40,1223-beam-R1_1_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,N40,1224-beam-R1_1_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1225-beam-R1_1_wall_M5,126.455215,1,0
+6 alternate EE44 rotated,N40,1237-beam-L1_1_gusset,290.57094,1,0
+6 alternate EE44 rotated,N40,1238-beam-L1_1_rail_M5,60.466505,1,0
+6 alternate EE44 rotated,N40,1239-beam-L1_1_rail_nut,72.613215,1,0
+6 alternate EE44 rotated,N40,1299-U24_RA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,N40,1300-U24_RA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,N40,1301-U24_RA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,N40,1302-U24_RA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,N40,1309-U24_tab_U0_rear_R_0_post,1097.28643,1,0
+6 alternate EE44 rotated,N40,1310-U24_tab_U0_rear_R_0_M3,102.49446,1,0
+6 alternate EE44 rotated,N40,1349-U24_LA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,N40,1350-U24_LA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,N40,1351-U24_LA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,N40,1352-U24_LA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,N40,1361-U24_tab_U0_rear_L_0_post,1097.28643,1,0
+6 alternate EE44 rotated,N40,1362-U24_tab_U0_rear_L_0_M3,102.49446,1,0
+6 alternate EE44 rotated,N40,1409-U24_web_L,37366.862341,1,0
+6 alternate EE44 rotated,N40,1499-C24F_ear_R546,2046.499112,1,0
+6 alternate EE44 rotated,N40,1508-C24F_ear_L546,1776.499112,1,0
+6 alternate EE44 rotated,N40,1546-C24_tray,1131.633671,1,0
+6 alternate EE44 rotated,N40,1612-T9_rear_R,2392.086316,1,0
+6 alternate EE44 rotated,N40,1617-J24_rearR1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,N40,1618-J24_rearR1_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1619-T9_rear_R1_bolt,388.118149,1,0
+6 alternate EE44 rotated,N40,1620-J24_rearR1,6052.457983,1,0
+6 alternate EE44 rotated,N40,1639-T9_rear_L,2392.086316,1,0
+6 alternate EE44 rotated,N40,1644-J24_rearL1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,N40,1645-J24_rearL1_nut,184.095138,1,0
+6 alternate EE44 rotated,N40,1646-T9_rear_L1_bolt,388.118149,1,0
+6 alternate EE44 rotated,N40,1647-J24_rearL1,6572.457983,1,0
+6 alternate EE44 rotated,N40,1677-S25_-72_417_spacer,2052.700932,1,0
+6 alternate EE44 rotated,N40,1678-S25_-72_417_M5x55,589.048623,1,0
+6 alternate EE44 rotated,N40,1679-S25_-72_417_14122,184.095138,1,0
+6 alternate EE44 rotated,N40,1680-S25_-72_445_spacer,2052.700932,1,0
+6 alternate EE44 rotated,N40,1681-S25_-72_445_M5x55,589.048623,1,0
+6 alternate EE44 rotated,N40,1682-S25_-72_445_14122,184.095138,1,0
+6 alternate EE44 rotated,N40,1683-T8_U0_rear_R,17179.788318,1,0
+6 alternate EE44 rotated,N40,1690-T8_U0_front_R,0,0,0
+6 alternate EE44 rotated,N40,1691-U24_web_R,41478.001306,1,0
+6 alternate EE44 rotated,N40,1736-E25_UA,535720.908,1,0
+6 alternate EE44 rotated,N40,1737-E25_UB,41514.0,1,0
+6 alternate EE44 rotated,N40,1738-E25_UL,41514.0,1,0
+6 alternate EE44 rotated,N40,1739-E25_back_A,9153.735856,1,0
+6 alternate EE44 rotated,N40,1740-E25_US,28050.0,1,0
+6 alternate EE44 rotated,N40,1741-E25_UM,36260.0,1,0
+6 alternate EE44 rotated,N40,1742-E25_back_B,9175.507093,1,0
+6 alternate EE44 rotated,N40,2000-T29_M5x60_R538,111.678433,1,0
+6 alternate EE44 rotated,N40,2005-T29_bar_R,1291.095423,1,0
+6 alternate EE44 rotated,N40,2012-C30_post_L0,30121.385289,1,0
+6 alternate EE44 rotated,N40,2014-C30_post_R0,65172.224073,1,0
+6 alternate EE44 rotated,B60,985-T8_L1_front_L,0,0,0
+6 alternate EE44 rotated,B60,986-T8_L1_front_R,0,0,0
+6 alternate EE44 rotated,B60,988-T8_L1_rear_L,9471.23149,1,0
+6 alternate EE44 rotated,B60,989-T8_L1_rear_R,9471.23149,1,0
+6 alternate EE44 rotated,B60,990-T8_U0_front_L,0,0,0
+6 alternate EE44 rotated,B60,991-T8_U0_rear_L,43348.341496,1,0
+6 alternate EE44 rotated,B60,1044-T9_U0_rear_L_0_M3,14.561282,1,0
+6 alternate EE44 rotated,B60,1046-T9_U0_rear_L_0_tab,4791.743626,1,0
+6 alternate EE44 rotated,B60,1050-T9_U0_rear_R_0_M3,14.561282,1,0
+6 alternate EE44 rotated,B60,1052-T9_U0_rear_R_0_tab,4791.743626,1,0
+6 alternate EE44 rotated,B60,1142-beam-R1,13930.033291,1,0
+6 alternate EE44 rotated,B60,1143-beam-L1,15628.817839,1,0
+6 alternate EE44 rotated,B60,1144-rib-10,39072.044598,1,0
+6 alternate EE44 rotated,B60,1197-beam-R1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,B60,1198-beam-R1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1199-beam-R1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1200-beam-R1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1201-beam-R1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1202-rib-10_R_gusset,1647.337662,1,0
+6 alternate EE44 rotated,B60,1203-rib-10_R_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1204-rib-10_R_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1205-rib-10_R_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1206-rib-10_R_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1207-rib-10_R_receiver,9506.822111,1,0
+6 alternate EE44 rotated,B60,1208-rib-10_R_bridge_M5_0,440.614481,1,0
+6 alternate EE44 rotated,B60,1209-rib-10_R_bridge_nut_0,184.095138,1,0
+6 alternate EE44 rotated,B60,1210-rib-10_R_bridge_M5_1,440.614481,1,0
+6 alternate EE44 rotated,B60,1211-rib-10_R_bridge_nut_1,184.095138,1,0
+6 alternate EE44 rotated,B60,1212-beam-L1_0_gusset,1647.337662,1,0
+6 alternate EE44 rotated,B60,1213-beam-L1_0_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1214-beam-L1_0_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1215-beam-L1_0_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1216-beam-L1_0_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1217-rib-10_L_gusset,1647.337662,1,0
+6 alternate EE44 rotated,B60,1218-rib-10_L_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1219-rib-10_L_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1220-rib-10_L_wall_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1221-rib-10_L_wall_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1222-beam-R1_1_gusset,1043.668831,1,0
+6 alternate EE44 rotated,B60,1223-beam-R1_1_rail_M5,283.534848,1,0
+6 alternate EE44 rotated,B60,1224-beam-R1_1_rail_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1225-beam-R1_1_wall_M5,126.455215,1,0
+6 alternate EE44 rotated,B60,1237-beam-L1_1_gusset,290.57094,1,0
+6 alternate EE44 rotated,B60,1238-beam-L1_1_rail_M5,60.466505,1,0
+6 alternate EE44 rotated,B60,1239-beam-L1_1_rail_nut,72.613215,1,0
+6 alternate EE44 rotated,B60,1299-U24_RA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,B60,1300-U24_RA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,B60,1301-U24_RA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,B60,1302-U24_RA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,B60,1309-U24_tab_U0_rear_R_0_post,1097.28643,1,0
+6 alternate EE44 rotated,B60,1310-U24_tab_U0_rear_R_0_M3,102.49446,1,0
+6 alternate EE44 rotated,B60,1349-U24_LA_M5x8_395,326.385408,1,0
+6 alternate EE44 rotated,B60,1350-U24_LA_14122_395,184.095138,1,0
+6 alternate EE44 rotated,B60,1351-U24_LA_M5x8_465,326.385408,1,0
+6 alternate EE44 rotated,B60,1352-U24_LA_14122_465,184.095138,1,0
+6 alternate EE44 rotated,B60,1361-U24_tab_U0_rear_L_0_post,1097.28643,1,0
+6 alternate EE44 rotated,B60,1362-U24_tab_U0_rear_L_0_M3,102.49446,1,0
+6 alternate EE44 rotated,B60,1409-U24_web_L,38580.758086,1,0
+6 alternate EE44 rotated,B60,1498-C24F_index_R546,28.274334,1,0
+6 alternate EE44 rotated,B60,1499-C24F_ear_R546,5970.966598,1,0
+6 alternate EE44 rotated,B60,1500-C24F_washer_R546,28.238991,1,0
+6 alternate EE44 rotated,B60,1501-C24F_M5x12_R546,240.966119,1,0
+6 alternate EE44 rotated,B60,1502-C24F_14122_R546,92.047569,1,0
+6 alternate EE44 rotated,B60,1507-C24F_index_L546,28.274334,1,0
+6 alternate EE44 rotated,B60,1508-C24F_ear_L546,5160.966598,1,0
+6 alternate EE44 rotated,B60,1509-C24F_washer_L546,28.238991,1,0
+6 alternate EE44 rotated,B60,1510-C24F_M5x12_L546,240.966119,1,0
+6 alternate EE44 rotated,B60,1511-C24F_14122_L546,92.047569,1,0
+6 alternate EE44 rotated,B60,1516-C24_washer_R546,19.638096,1,0
+6 alternate EE44 rotated,B60,1517-C24_M4x10_R546,131.383106,1,0
+6 alternate EE44 rotated,B60,1520-C24_washer_L546,19.638096,1,0
+6 alternate EE44 rotated,B60,1521-C24_M4x10_L546,131.383106,1,0
+6 alternate EE44 rotated,B60,1546-C24_tray,3382.486236,1,0
+6 alternate EE44 rotated,B60,1612-T9_rear_R,2392.086316,1,0
+6 alternate EE44 rotated,B60,1617-J24_rearR1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,B60,1618-J24_rearR1_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1619-T9_rear_R1_bolt,388.118149,1,0
+6 alternate EE44 rotated,B60,1620-J24_rearR1,6052.457983,1,0
+6 alternate EE44 rotated,B60,1639-T9_rear_L,2392.086316,1,0
+6 alternate EE44 rotated,B60,1644-J24_rearL1_M5x10,365.655316,1,0
+6 alternate EE44 rotated,B60,1645-J24_rearL1_nut,184.095138,1,0
+6 alternate EE44 rotated,B60,1646-T9_rear_L1_bolt,388.118149,1,0
+6 alternate EE44 rotated,B60,1647-J24_rearL1,6572.457983,1,0
+6 alternate EE44 rotated,B60,1677-S25_-72_417_spacer,2052.700932,1,0
+6 alternate EE44 rotated,B60,1678-S25_-72_417_M5x55,589.048623,1,0
+6 alternate EE44 rotated,B60,1679-S25_-72_417_14122,184.095138,1,0
+6 alternate EE44 rotated,B60,1680-S25_-72_445_spacer,2052.700932,1,0
+6 alternate EE44 rotated,B60,1681-S25_-72_445_M5x55,589.048623,1,0
+6 alternate EE44 rotated,B60,1682-S25_-72_445_14122,184.095138,1,0
+6 alternate EE44 rotated,B60,1683-T8_U0_rear_R,43348.341496,1,0
+6 alternate EE44 rotated,B60,1690-T8_U0_front_R,0,0,0
+6 alternate EE44 rotated,B60,1691-U24_web_R,42853.897051,1,0
+6 alternate EE44 rotated,B60,1736-E25_UA,535720.908,1,0
+6 alternate EE44 rotated,B60,1737-E25_UB,56610.0,1,0
+6 alternate EE44 rotated,B60,1738-E25_UL,56610.0,1,0
+6 alternate EE44 rotated,B60,1739-E25_back_A,11697.735856,1,0
+6 alternate EE44 rotated,B60,1740-E25_US,38250.0,1,0
+6 alternate EE44 rotated,B60,1741-E25_UM,48020.0,1,0
+6 alternate EE44 rotated,B60,1742-E25_back_B,11719.507093,1,0
+6 alternate EE44 rotated,B60,2000-T29_M5x60_R538,117.809725,1,0
+6 alternate EE44 rotated,B60,2005-T29_bar_R,2146.920367,1,0
+6 alternate EE44 rotated,B60,2012-C30_post_L0,31223.38719,1,0
+6 alternate EE44 rotated,B60,2014-C30_post_R0,68031.021174,1,0
+8 pack escape,B60_volume,988-T8_L1_rear_L,0,0,0
+8 pack escape,B60_volume,989-T8_L1_rear_R,0,0,0
+8 pack escape,B60_volume,1616-J24_rearR0,0,0,0
+8 pack escape,B60_volume,1620-J24_rearR1,0,0,0
+8 pack escape,B60_volume,1643-J24_rearL0,0,0,0
+8 pack escape,B60_volume,1647-J24_rearL1,0,0,0
+8 pack escape,B60_volume,runner_R,0,0,0
+8 pack escape,B60_volume,runner_L,0,0,0
+8 pack escape,B60_volume,cheek_-1,0,0,0
+8 pack escape,B60_volume,cheek_1,0,0,0

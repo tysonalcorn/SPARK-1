@@ -1,0 +1,30 @@
+dock_12 18 STEP volumes and validity checked
+USB host gaps dummy,sleeve,palm 0.2 0.0 4.5
+vertical error 0 dummy overlap mm3 0
+vertical error 0.19 dummy overlap mm3 0
+vertical error 0.21 dummy overlap mm3 0.504
+pitch about tip shoulder deg -0.1 sleeve overlap mm3 0.669553
+pitch about tip shoulder deg 0 sleeve overlap mm3 0
+pitch about tip shoulder deg 0.1 sleeve overlap mm3 0.669553
+T vertical shift 0 jaw overlap mm3 0
+T vertical shift 0.99 jaw overlap mm3 0
+T vertical shift 1.01 jaw overlap mm3 0.52
+T transverse shift 0 jaw overlap mm3 0
+T transverse shift 1 jaw overlap mm3 0
+T transverse shift 5 jaw overlap mm3 0
+T transverse shift 15 jaw overlap mm3 0
+T transverse shift 25 jaw overlap mm3 0
+T transverse shift 30 jaw overlap mm3 0
+revised_tray0 17 STEP volumes and validity checked
+Tray palm clearance 4.0
+hi jaw gap to cylinder in z band 503 532.99 0.918924
+hi jaw gap to cylinder in z band 533.01 541 0.0
+lo jaw gap to cylinder in z band 503 532.99 0.918924
+lo jaw gap to cylinder in z band 533.01 541 0.0
+elbow 32 STEP volumes and validity checked
+early tool blocked 0 of 28
+early withdrawal blocked 0 of 28
+early tool+1mm blocked 0 of 28
+closed tool blocked 21 of 28
+closed withdrawal blocked 21 of 28
+closed tool+1mm blocked 21 of 28

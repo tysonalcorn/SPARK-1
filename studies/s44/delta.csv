@@ -1,0 +1,17 @@
+id,decision,baseline_scope,quantity,unit,reference_USD,basis,open_evidence,canonical,release
+S44-R,replace,FR-027 FR-028 FR-029 FR-030,4,stays,TBD,model.py,6061 candidate and post anchor rating plus access,excluded,0
+S44-W,replace,S-B24_way_L,2,runners,TBD,model.py,load support and joint rating,excluded,0
+S44-B,conditional B60 only,PWR-01 PWR-03,1,kit,1310.00,https://booant.com/products/48v-60ah-lithium-battery-pack-samsung-50g-cells,EE43 listing 2026-12-26 incl charger. Exit and variant unverified,excluded,0
+S44-N,conditional N40 instead of B60,PWR-01,1,pack,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,ABL-048040P EE44 2026-12-26. Service held,excluded,0
+S44-C,conditional N40 instead of B60,PWR-03,1,charger,89.99,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,CRG-04810M identity input and plug unresolved. EE44 2026-12-26,excluded,0
+S44-M,replace,LOT-BATTERY,1,sleeve lot,TBD,results/added.csv,one floor two cheeks back top four heels and paired keeper bars. Weld and closure detail pending,excluded,0
+S44-L,replace,LOT-BATTERY,19,B60 liner pieces,TBD,results/added.csv,15 moving and four stationary. Compression limits open,excluded,0
+S44-E,substitute N40 only,S44-L,1,substitution lot,TBD,results/N40-crosswalk.csv,21 pads including four buttons and two additional moving end beams. Reject weak section,excluded,0
+S44-X,replace,System power connection,1,breakout lot,TBD,results/added.csv,SB120 and charge or SB50 and PP45 plus capture isolation leads and fusing. No stacking,excluded,0
+S44-K,add,S44-M,4,M5x20,TBD,model.py,2 per bar with nominal 9 mm overlap into stays. Thread proof pending,excluded,0
+S44-H,retain,S-B24_nut_L0 S-B24_M5x10_L0 FR-016 and mating post nuts,8,M5 fastener pairs,TBD,results/S44-body-index.csv,four floor and four returns. No repeat purchase. Confirm depth and lip rating,excluded,0
+S44-F,replace,LOT-PRINT and trim,0.3712,kg PETG,8.17,slice/plates.csv,Consumption only at assumed 22 USD per kg incl brim and supports. Retire old leaf and reconcile stock. Excludes finish and failed prints,excluded,0
+S44-P,add,S44-F,4,M4x55 plus spacer,TBD,model.py,Four 47.6 mm tubes. 5 mm screw overlap in keeper. Proof pending,excluded,0
+S44-T,move,1847 1850 1853,3,M3x20,TBD,model.py,Existing tray screw positions shifted forward 2 mm. Engagement open,excluded,0
+S44-A,add,S44-F,1,forearm retention lot,TBD,model.py,2 bars and 4 M3x20 with nominal 1.8 mm overlap. Requires positive retention redesign,excluded,0
+S44-S,offboard only,table sample,1,detached lot,TBD,table/order.csv,32 bodies including inherited sample. Rated foundation and independent containment absent,excluded,0

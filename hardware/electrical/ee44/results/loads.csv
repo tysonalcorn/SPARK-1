@@ -1,0 +1,20 @@
+item,domain,travel_W,scan_W,park_W,export_W,challenge_W,release
+Pi5 CPU,5,8,12,5,10,12,0
+SC1984 and HAT,5,1.5,4,0.7,4,5,0
+5V fans incl SC1148,5,2,2,2,2,2.5,0
+USB hub and link,5,2,2,2,2,3,0
+D455,5,4.5,4.5,0,0,4.5,0
+C1 pair,5,2.6,2.6,2.6,2.6,8,0
+range quadrants and IMU,5,6,6,6,6,10,0
+audio and status,5,1,1,1,1,4,0
+export link only,5,0,0,0,4,5,0
+Pi4 logic,5h,5,8,3.1,3.1,8,0
+eye camera,5h,2.5,2.5,0,0,2.5,0
+iris RGB,5h,2.52,1.26,1.26,1.26,10.08,0
+mast ring,5h,0.72,0.72,0.72,0.72,7.2,0
+head hub fan privacy,5h,1.5,1.5,1.5,1.5,2,0
+bounded gaze and pitch allowance,5h,3,4,0,0,24,0
+Pilz pair,24,5,5,5,5,5,0
+controller,24,3.6,3.6,3.6,3.6,24,0
+independent supervisors,24,6,6,6,6,10,0
+switching and witnesses,24,5,5,5,5,10,0

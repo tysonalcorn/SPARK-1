@@ -1,0 +1,17 @@
+Finish zones 132 STEP 132 invalid (0, 0)
+max sorted volume discrepancy STEP vs BREP 0.0002819005894707516
+finish volumes max delta mm^3 (0.0004632856580428779, 'R5_panel_2')
+area mm2 657677.7727011852 film g upper 41.10486079382407
+caster/tool gauge IDs ['1654-D24_exclusion', '1704-S25_dummy', '1786-G25_L_back_sweep', '1788-G25_L_back_tool', '1790-G25_L_front_sweep', '1792-G25_L_front_tool', '1794-G25_R_back_sweep', '1796-G25_R_back_tool', '1798-G25_R_front_sweep', '1800-G25_R_front_tool']
+trim_tray mm 7.5 206.0 32.5
+trim_forearm mm 156.284 22.0 75.168
+cowl_-1 mm 124.8 109.5 200.0
+cowl_1 mm 124.8 109.5 200.0
+g extra relief 5.5285919529344465
+{'id': 'cowl_-1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': 0.41, 'narrow': 25, 'hit_mm3': 'cowl_M4x55_-1_259 0.0155 | cowl_M4x55_-1_374 0.0155'}
+{'id': 'cowl_-1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': 0.55, 'narrow': 25, 'hit_mm3': 'cowl_M4x55_-1_259 0.78613 | cowl_M4x55_-1_374 0.78613'}
+{'id': 'cowl_-1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': 1.1, 'narrow': 26, 'hit_mm3': 'cowl_M4x55_-1_259 5.65894 | cowl_M4x55_-1_374 5.65894 | cowl_1 86.24283'}
+{'id': 'cowl_1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': -0.41, 'narrow': 25, 'hit_mm3': 'cowl_M4x55_1_259 0.0155 | cowl_M4x55_1_374 0.0155'}
+{'id': 'cowl_1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': -0.55, 'narrow': 25, 'hit_mm3': 'cowl_M4x55_1_259 0.78613 | cowl_M4x55_1_374 0.78613'}
+{'id': 'cowl_1', 'mode': 'shank and seam shift', 'dx': 0, 'dy': -1.1, 'narrow': 26, 'hit_mm3': 'cowl_-1 86.24283 | cowl_M4x55_1_259 5.65894 | cowl_M4x55_1_374 5.65894'}
+Cases 44 narrow 692

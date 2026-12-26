@@ -1,0 +1,28 @@
+VUU 3.8 kg Z1086.5, fs 3.9917, mass at screen 5.0562 kg, M 42.548, independent yaw 16.769 Nm
+VUU 3.8 kg Z1130.0, fs 3.3796, mass at screen 4.2808 kg, M 52.864, independent yaw 16.769 Nm
+VUU 4.3 kg Z1086.5, fs 3.5276, mass at screen 5.0562 kg, M 48.147, independent yaw 18.976 Nm
+VUU 4.3 kg Z1130.0, fs 2.9866, mass at screen 4.2808 kg, M 59.820, independent yaw 18.976 Nm
+VUU 5.5 kg Z1086.5, fs 2.7579, mass at screen 5.0562 kg, M 61.583, independent yaw 24.271 Nm
+VUU 5.5 kg Z1130.0, fs 2.3350, mass at screen 4.2808 kg, M 76.514, independent yaw 24.271 Nm
+155C adverse 6.8154 Arms, winding 63.688 W
+Moving mass first moment 0.06788088 kg m, point inertia floor 0.0283795 kg m²
+6 rpm 100 ms pure coast at R204 12.818 mm arc, inertia-only energy floor 0.005602 J
+EE44 index 1 zero-hold margin 45.9645656 Wh, model threshold 0.62599 Nm, offset at 3.8kg 56.861 mm (negative means infeasible)
+  model 1.1135 Arms, stationary-only cost floor 10.215 Wh, best remaining +35.750 Wh
+  future_38kg70mm 2.7581 Arms, stationary-only cost floor 62.668 Wh, best remaining -16.704 Wh
+  target_38kg10mm 0.8688 Arms, stationary-only cost floor 6.218 Wh, best remaining +39.746 Wh
+EE44 index 2 zero-hold margin 12.8994486 Wh, model threshold 0.28134 Nm, offset at 3.8kg 15.690 mm (negative means infeasible)
+  model 1.2372 Arms, stationary-only cost floor 14.198 Wh, best remaining -1.299 Wh
+  future_38kg70mm 3.0645 Arms, stationary-only cost floor 87.107 Wh, best remaining -74.208 Wh
+  target_38kg10mm 0.9653 Arms, stationary-only cost floor 8.644 Wh, best remaining +4.256 Wh
+EE44 index 3 zero-hold margin -13.3835912 Wh, model threshold 0.00000 Nm, offset at 3.8kg -17.919 mm (negative means infeasible)
+  model 1.2372 Arms, stationary-only cost floor 17.359 Wh, best remaining -30.742 Wh
+  future_38kg70mm 3.0645 Arms, stationary-only cost floor 106.498 Wh, best remaining -119.882 Wh
+  target_38kg10mm 0.9653 Arms, stationary-only cost floor 10.568 Wh, best remaining -23.951 Wh
+BREP spool radius 23.44, main bore 47.08, lip 45.5 mm
+Size 60 spool -8.94, main +13.08, lip +11.50 mm envelope, exceeds mass by 6.25 g, adverse85C best +2.89 Wh
+Size 70 spool -8.94, main +8.08, lip +6.50 mm envelope, exceeds mass by 176.25 g, adverse85C best +0.33 Wh
+Size 80 spool -6.94, main +3.08, lip +1.50 mm envelope, exceeds mass by 266.25 g, adverse85C best -1.37 Wh
+Size 90 spool -3.44, main -1.92, lip -3.50 mm envelope, exceeds mass by 416.25 g, adverse85C best -4.13 Wh
+Size 100 spool +0.06, main -6.92, lip -8.50 mm envelope, exceeds mass by 556.25 g, adverse85C best -6.90 Wh
+48 bearing, 12 thermal, 144 dwell, 15 brake rows reproduced. All release flags held.

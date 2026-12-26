@@ -1,0 +1,507 @@
+test,moving,stationary,mm3,hit,release
+M4 pull nominal,cowl_-1259,cowl_-1,0,0,0
+M4 pull nominal,cowl_-1374,cowl_-1,0,0,0
+Cowl +X 0.5,cowl_-1,runner_R,0,0,0
+Cowl +X 0.5,cowl_-1,stay_R_259,0,0,0
+Cowl +X 0.5,cowl_-1,stay_R_374,0,0,0
+Cowl +X 0.5,cowl_-1,cassette_floor,0,0,0
+Cowl +X 0.5,cowl_-1,top,0,0,0
+Cowl +X 0.5,cowl_-1,cheek_-1,0,0,0
+Cowl +X 0.5,cowl_-1,side_liner_-1,0,0,0
+Cowl +X 0.5,cowl_-1,foot_-1_158,0,0,0
+Cowl +X 0.5,cowl_-1,pad_-1_158,0,0,0
+Cowl +X 0.5,cowl_-1,B60_volume,0,0,0
+Cowl +X 0.5,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Cowl +X 0.5,cowl_-1,bumper_-1_259,0,0,0
+Cowl +X 0.5,cowl_-1,keeper_259,0,0,0
+Cowl +X 0.5,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Cowl +X 0.5,cowl_-1,bumper_-1_374,0,0,0
+Cowl +X 0.5,cowl_-1,keeper_374,0,0,0
+Cowl +X 0.5,cowl_-1,heel_-1_259,0,0,0
+Cowl +X 0.5,cowl_-1,heel_-1_374,0,0,0
+Cowl +X 0.5,cowl_-1,isolated_breakout,0,0,0
+Cowl +X 0.5,cowl_-1,SB120_space,0,0,0
+Cowl +X 0.5,cowl_-1,charge_space,0,0,0
+Cowl +X 0.5,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 0.5,cowl_-1,tube_-1_374,0,0,0
+Cowl +X 4,cowl_-1,runner_R,0,0,0
+Cowl +X 4,cowl_-1,stay_R_259,0,0,0
+Cowl +X 4,cowl_-1,stay_R_374,0,0,0
+Cowl +X 4,cowl_-1,cassette_floor,0,0,0
+Cowl +X 4,cowl_-1,top,0,0,0
+Cowl +X 4,cowl_-1,cheek_-1,0,0,0
+Cowl +X 4,cowl_-1,side_liner_-1,0,0,0
+Cowl +X 4,cowl_-1,foot_-1_158,0,0,0
+Cowl +X 4,cowl_-1,pad_-1_158,0,0,0
+Cowl +X 4,cowl_-1,B60_volume,0,0,0
+Cowl +X 4,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Cowl +X 4,cowl_-1,bumper_-1_259,0,0,0
+Cowl +X 4,cowl_-1,keeper_259,0,0,0
+Cowl +X 4,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Cowl +X 4,cowl_-1,bumper_-1_374,0,0,0
+Cowl +X 4,cowl_-1,keeper_374,0,0,0
+Cowl +X 4,cowl_-1,heel_-1_259,0,0,0
+Cowl +X 4,cowl_-1,heel_-1_374,0,0,0
+Cowl +X 4,cowl_-1,isolated_breakout,0,0,0
+Cowl +X 4,cowl_-1,SB120_space,0,0,0
+Cowl +X 4,cowl_-1,charge_space,0,0,0
+Cowl +X 4,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 4,cowl_-1,tube_-1_374,0,0,0
+Cowl +X 16,cowl_-1,runner_R,0,0,0
+Cowl +X 16,cowl_-1,stay_R_259,0,0,0
+Cowl +X 16,cowl_-1,stay_R_374,0,0,0
+Cowl +X 16,cowl_-1,cassette_floor,0,0,0
+Cowl +X 16,cowl_-1,top,0,0,0
+Cowl +X 16,cowl_-1,cheek_-1,0,0,0
+Cowl +X 16,cowl_-1,side_liner_-1,0,0,0
+Cowl +X 16,cowl_-1,foot_-1_158,0,0,0
+Cowl +X 16,cowl_-1,pad_-1_158,0,0,0
+Cowl +X 16,cowl_-1,B60_volume,0,0,0
+Cowl +X 16,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Cowl +X 16,cowl_-1,bumper_-1_259,0,0,0
+Cowl +X 16,cowl_-1,keeper_259,0,0,0
+Cowl +X 16,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Cowl +X 16,cowl_-1,bumper_-1_374,0,0,0
+Cowl +X 16,cowl_-1,keeper_374,0,0,0
+Cowl +X 16,cowl_-1,heel_-1_259,0,0,0
+Cowl +X 16,cowl_-1,heel_-1_374,0,0,0
+Cowl +X 16,cowl_-1,isolated_breakout,0,0,0
+Cowl +X 16,cowl_-1,SB120_space,0,0,0
+Cowl +X 16,cowl_-1,charge_space,0,0,0
+Cowl +X 16,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 16,cowl_-1,tube_-1_374,0,0,0
+Cowl +X 26,cowl_-1,runner_R,0,0,0
+Cowl +X 26,cowl_-1,stay_R_259,0,0,0
+Cowl +X 26,cowl_-1,stay_R_374,0,0,0
+Cowl +X 26,cowl_-1,cassette_floor,0,0,0
+Cowl +X 26,cowl_-1,top,0,0,0
+Cowl +X 26,cowl_-1,cheek_-1,0,0,0
+Cowl +X 26,cowl_-1,side_liner_-1,0,0,0
+Cowl +X 26,cowl_-1,foot_-1_158,0,0,0
+Cowl +X 26,cowl_-1,pad_-1_158,0,0,0
+Cowl +X 26,cowl_-1,B60_volume,0,0,0
+Cowl +X 26,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Cowl +X 26,cowl_-1,bumper_-1_259,0,0,0
+Cowl +X 26,cowl_-1,keeper_259,0,0,0
+Cowl +X 26,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Cowl +X 26,cowl_-1,bumper_-1_374,0,0,0
+Cowl +X 26,cowl_-1,keeper_374,0,0,0
+Cowl +X 26,cowl_-1,heel_-1_259,0,0,0
+Cowl +X 26,cowl_-1,heel_-1_374,0,0,0
+Cowl +X 26,cowl_-1,isolated_breakout,0,0,0
+Cowl +X 26,cowl_-1,SB120_space,0,0,0
+Cowl +X 26,cowl_-1,charge_space,0,0,0
+Cowl +X 26,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 26,cowl_-1,tube_-1_374,0,0,0
+Cowl +X 66,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Cowl +X 66,cowl_-1,keeper_259,0,0,0
+Cowl +X 66,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Cowl +X 66,cowl_-1,keeper_374,0,0,0
+Cowl +X 66,cowl_-1,isolated_breakout,0,0,0
+Cowl +X 66,cowl_-1,SB120_space,0,0,0
+Cowl +X 66,cowl_-1,charge_space,0,0,0
+Cowl +X 66,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 66,cowl_-1,tube_-1_374,0,0,0
+Cowl +X 112,cowl_-1,SB120_space,0,0,0
+Cowl +X 112,cowl_-1,charge_space,0,0,0
+Cowl +X 112,cowl_-1,tube_-1_259,0,0,0
+Cowl +X 112,cowl_-1,tube_-1_374,0,0,0
+One half shift -0.55,cowl_-1,runner_R,0,0,0
+One half shift -0.55,cowl_-1,stay_R_259,0,0,0
+One half shift -0.55,cowl_-1,stay_R_374,0,0,0
+One half shift -0.55,cowl_-1,cassette_floor,0,0,0
+One half shift -0.55,cowl_-1,top,0,0,0
+One half shift -0.55,cowl_-1,cheek_-1,0,0,0
+One half shift -0.55,cowl_-1,side_liner_-1,0,0,0
+One half shift -0.55,cowl_-1,foot_-1_158,0,0,0
+One half shift -0.55,cowl_-1,pad_-1_158,0,0,0
+One half shift -0.55,cowl_-1,B60_volume,0,0,0
+One half shift -0.55,cowl_-1,keeper_M5x20_-1_259,0,0,0
+One half shift -0.55,cowl_-1,bumper_-1_259,0,0,0
+One half shift -0.55,cowl_-1,keeper_259,0,0,0
+One half shift -0.55,cowl_-1,keeper_M5x20_-1_374,0,0,0
+One half shift -0.55,cowl_-1,bumper_-1_374,0,0,0
+One half shift -0.55,cowl_-1,keeper_374,0,0,0
+One half shift -0.55,cowl_-1,heel_-1_259,0,0,0
+One half shift -0.55,cowl_-1,heel_-1_374,0,0,0
+One half shift -0.55,cowl_-1,isolated_breakout,0,0,0
+One half shift -0.55,cowl_-1,SB120_space,0,0,0
+One half shift -0.55,cowl_-1,charge_space,0,0,0
+One half shift -0.55,cowl_-1,tube_-1_259,0,0,0
+One half shift -0.55,cowl_-1,tube_-1_374,0,0,0
+One half shift 0.55,cowl_-1,runner_R,0,0,0
+One half shift 0.55,cowl_-1,stay_R_259,0,0,0
+One half shift 0.55,cowl_-1,stay_R_374,0,0,0
+One half shift 0.55,cowl_-1,cassette_floor,0,0,0
+One half shift 0.55,cowl_-1,top,0,0,0
+One half shift 0.55,cowl_-1,cheek_-1,0,0,0
+One half shift 0.55,cowl_-1,side_liner_-1,0,0,0
+One half shift 0.55,cowl_-1,foot_-1_158,0,0,0
+One half shift 0.55,cowl_-1,pad_-1_158,0,0,0
+One half shift 0.55,cowl_-1,B60_volume,0,0,0
+One half shift 0.55,cowl_-1,keeper_M5x20_-1_259,0,0,0
+One half shift 0.55,cowl_-1,bumper_-1_259,0,0,0
+One half shift 0.55,cowl_-1,keeper_259,0,0,0
+One half shift 0.55,cowl_-1,keeper_M5x20_-1_374,0,0,0
+One half shift 0.55,cowl_-1,bumper_-1_374,0,0,0
+One half shift 0.55,cowl_-1,keeper_374,0,0,0
+One half shift 0.55,cowl_-1,heel_-1_259,0,0,0
+One half shift 0.55,cowl_-1,heel_-1_374,0,0,0
+One half shift 0.55,cowl_-1,isolated_breakout,0,0,0
+One half shift 0.55,cowl_-1,SB120_space,0,0,0
+One half shift 0.55,cowl_-1,charge_space,0,0,0
+One half shift 0.55,cowl_-1,tube_-1_259,0,0,0
+One half shift 0.55,cowl_-1,tube_-1_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,runner_R,0,0,0
+Roll 0.65 deg X0,cowl_-1,stay_R_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,stay_R_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,cassette_floor,0,0,0
+Roll 0.65 deg X0,cowl_-1,top,0,0,0
+Roll 0.65 deg X0,cowl_-1,cheek_-1,0,0,0
+Roll 0.65 deg X0,cowl_-1,side_liner_-1,0,0,0
+Roll 0.65 deg X0,cowl_-1,foot_-1_158,0,0,0
+Roll 0.65 deg X0,cowl_-1,pad_-1_158,0,0,0
+Roll 0.65 deg X0,cowl_-1,B60_volume,0,0,0
+Roll 0.65 deg X0,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,bumper_-1_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,keeper_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,bumper_-1_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,keeper_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,heel_-1_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,heel_-1_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,isolated_breakout,0,0,0
+Roll 0.65 deg X0,cowl_-1,SB120_space,0,0,0
+Roll 0.65 deg X0,cowl_-1,charge_space,0,0,0
+Roll 0.65 deg X0,cowl_-1,tube_-1_259,0,0,0
+Roll 0.65 deg X0,cowl_-1,tube_-1_374,0,0,0
+Roll 0.65 deg X0,cowl_-1,cowl_1,33.781756,1,0
+Roll 0.65 deg X20,cowl_-1,runner_R,0,0,0
+Roll 0.65 deg X20,cowl_-1,stay_R_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,stay_R_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,cassette_floor,0,0,0
+Roll 0.65 deg X20,cowl_-1,top,0,0,0
+Roll 0.65 deg X20,cowl_-1,cheek_-1,0,0,0
+Roll 0.65 deg X20,cowl_-1,side_liner_-1,0,0,0
+Roll 0.65 deg X20,cowl_-1,foot_-1_158,0,0,0
+Roll 0.65 deg X20,cowl_-1,pad_-1_158,0,0,0
+Roll 0.65 deg X20,cowl_-1,B60_volume,0,0,0
+Roll 0.65 deg X20,cowl_-1,keeper_M5x20_-1_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,bumper_-1_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,keeper_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,keeper_M5x20_-1_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,bumper_-1_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,keeper_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,heel_-1_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,heel_-1_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,isolated_breakout,0,0,0
+Roll 0.65 deg X20,cowl_-1,SB120_space,0,0,0
+Roll 0.65 deg X20,cowl_-1,charge_space,0,0,0
+Roll 0.65 deg X20,cowl_-1,tube_-1_259,0,0,0
+Roll 0.65 deg X20,cowl_-1,tube_-1_374,0,0,0
+Roll 0.65 deg X20,cowl_-1,cowl_1,25.694305,1,0
+Roll 0.65 deg X90,cowl_-1,SB120_space,0,0,0
+Roll 0.65 deg X90,cowl_-1,charge_space,0,0,0
+Roll 0.65 deg X90,cowl_-1,tube_-1_259,0,0,0
+Roll 0.65 deg X90,cowl_-1,tube_-1_374,0,0,0
+Roll 0.65 deg X90,cowl_-1,cowl_1,5.391695,1,0
+M4 pull nominal,cowl_1259,cowl_1,0,0,0
+M4 pull nominal,cowl_1374,cowl_1,0,0,0
+Cowl +X 0.5,cowl_1,runner_L,0,0,0
+Cowl +X 0.5,cowl_1,stay_L_259,0,0,0
+Cowl +X 0.5,cowl_1,stay_L_374,0,0,0
+Cowl +X 0.5,cowl_1,cassette_floor,0,0,0
+Cowl +X 0.5,cowl_1,top,0,0,0
+Cowl +X 0.5,cowl_1,cheek_1,0,0,0
+Cowl +X 0.5,cowl_1,side_liner_1,0,0,0
+Cowl +X 0.5,cowl_1,foot_1_158,0,0,0
+Cowl +X 0.5,cowl_1,pad_1_158,0,0,0
+Cowl +X 0.5,cowl_1,B60_volume,0,0,0
+Cowl +X 0.5,cowl_1,keeper_M5x20_1_259,0,0,0
+Cowl +X 0.5,cowl_1,bumper_1_259,0,0,0
+Cowl +X 0.5,cowl_1,keeper_259,0,0,0
+Cowl +X 0.5,cowl_1,keeper_M5x20_1_374,0,0,0
+Cowl +X 0.5,cowl_1,bumper_1_374,0,0,0
+Cowl +X 0.5,cowl_1,keeper_374,0,0,0
+Cowl +X 0.5,cowl_1,heel_1_259,0,0,0
+Cowl +X 0.5,cowl_1,heel_1_374,0,0,0
+Cowl +X 0.5,cowl_1,isolated_breakout,0,0,0
+Cowl +X 0.5,cowl_1,SB120_space,0,0,0
+Cowl +X 0.5,cowl_1,charge_space,0,0,0
+Cowl +X 0.5,cowl_1,tube_1_259,0,0,0
+Cowl +X 0.5,cowl_1,tube_1_374,0,0,0
+Cowl +X 4,cowl_1,runner_L,0,0,0
+Cowl +X 4,cowl_1,stay_L_259,0,0,0
+Cowl +X 4,cowl_1,stay_L_374,0,0,0
+Cowl +X 4,cowl_1,cassette_floor,0,0,0
+Cowl +X 4,cowl_1,top,0,0,0
+Cowl +X 4,cowl_1,cheek_1,0,0,0
+Cowl +X 4,cowl_1,side_liner_1,0,0,0
+Cowl +X 4,cowl_1,foot_1_158,0,0,0
+Cowl +X 4,cowl_1,pad_1_158,0,0,0
+Cowl +X 4,cowl_1,B60_volume,0,0,0
+Cowl +X 4,cowl_1,keeper_M5x20_1_259,0,0,0
+Cowl +X 4,cowl_1,bumper_1_259,0,0,0
+Cowl +X 4,cowl_1,keeper_259,0,0,0
+Cowl +X 4,cowl_1,keeper_M5x20_1_374,0,0,0
+Cowl +X 4,cowl_1,bumper_1_374,0,0,0
+Cowl +X 4,cowl_1,keeper_374,0,0,0
+Cowl +X 4,cowl_1,heel_1_259,0,0,0
+Cowl +X 4,cowl_1,heel_1_374,0,0,0
+Cowl +X 4,cowl_1,isolated_breakout,0,0,0
+Cowl +X 4,cowl_1,SB120_space,0,0,0
+Cowl +X 4,cowl_1,charge_space,0,0,0
+Cowl +X 4,cowl_1,tube_1_259,0,0,0
+Cowl +X 4,cowl_1,tube_1_374,0,0,0
+Cowl +X 16,cowl_1,runner_L,0,0,0
+Cowl +X 16,cowl_1,stay_L_259,0,0,0
+Cowl +X 16,cowl_1,stay_L_374,0,0,0
+Cowl +X 16,cowl_1,cassette_floor,0,0,0
+Cowl +X 16,cowl_1,top,0,0,0
+Cowl +X 16,cowl_1,cheek_1,0,0,0
+Cowl +X 16,cowl_1,side_liner_1,0,0,0
+Cowl +X 16,cowl_1,foot_1_158,0,0,0
+Cowl +X 16,cowl_1,pad_1_158,0,0,0
+Cowl +X 16,cowl_1,B60_volume,0,0,0
+Cowl +X 16,cowl_1,keeper_M5x20_1_259,0,0,0
+Cowl +X 16,cowl_1,bumper_1_259,0,0,0
+Cowl +X 16,cowl_1,keeper_259,0,0,0
+Cowl +X 16,cowl_1,keeper_M5x20_1_374,0,0,0
+Cowl +X 16,cowl_1,bumper_1_374,0,0,0
+Cowl +X 16,cowl_1,keeper_374,0,0,0
+Cowl +X 16,cowl_1,heel_1_259,0,0,0
+Cowl +X 16,cowl_1,heel_1_374,0,0,0
+Cowl +X 16,cowl_1,isolated_breakout,0,0,0
+Cowl +X 16,cowl_1,SB120_space,0,0,0
+Cowl +X 16,cowl_1,charge_space,0,0,0
+Cowl +X 16,cowl_1,tube_1_259,0,0,0
+Cowl +X 16,cowl_1,tube_1_374,0,0,0
+Cowl +X 26,cowl_1,runner_L,0,0,0
+Cowl +X 26,cowl_1,stay_L_259,0,0,0
+Cowl +X 26,cowl_1,stay_L_374,0,0,0
+Cowl +X 26,cowl_1,cassette_floor,0,0,0
+Cowl +X 26,cowl_1,top,0,0,0
+Cowl +X 26,cowl_1,cheek_1,0,0,0
+Cowl +X 26,cowl_1,side_liner_1,0,0,0
+Cowl +X 26,cowl_1,foot_1_158,0,0,0
+Cowl +X 26,cowl_1,pad_1_158,0,0,0
+Cowl +X 26,cowl_1,B60_volume,0,0,0
+Cowl +X 26,cowl_1,keeper_M5x20_1_259,0,0,0
+Cowl +X 26,cowl_1,bumper_1_259,0,0,0
+Cowl +X 26,cowl_1,keeper_259,0,0,0
+Cowl +X 26,cowl_1,keeper_M5x20_1_374,0,0,0
+Cowl +X 26,cowl_1,bumper_1_374,0,0,0
+Cowl +X 26,cowl_1,keeper_374,0,0,0
+Cowl +X 26,cowl_1,heel_1_259,0,0,0
+Cowl +X 26,cowl_1,heel_1_374,0,0,0
+Cowl +X 26,cowl_1,isolated_breakout,0,0,0
+Cowl +X 26,cowl_1,SB120_space,0,0,0
+Cowl +X 26,cowl_1,charge_space,0,0,0
+Cowl +X 26,cowl_1,tube_1_259,0,0,0
+Cowl +X 26,cowl_1,tube_1_374,0,0,0
+Cowl +X 66,cowl_1,keeper_M5x20_1_259,0,0,0
+Cowl +X 66,cowl_1,keeper_259,0,0,0
+Cowl +X 66,cowl_1,keeper_M5x20_1_374,0,0,0
+Cowl +X 66,cowl_1,keeper_374,0,0,0
+Cowl +X 66,cowl_1,isolated_breakout,0,0,0
+Cowl +X 66,cowl_1,SB120_space,0,0,0
+Cowl +X 66,cowl_1,charge_space,0,0,0
+Cowl +X 66,cowl_1,tube_1_259,0,0,0
+Cowl +X 66,cowl_1,tube_1_374,0,0,0
+Cowl +X 112,cowl_1,SB120_space,0,0,0
+Cowl +X 112,cowl_1,charge_space,0,0,0
+Cowl +X 112,cowl_1,tube_1_259,0,0,0
+Cowl +X 112,cowl_1,tube_1_374,0,0,0
+One half shift -0.55,cowl_1,runner_L,0,0,0
+One half shift -0.55,cowl_1,stay_L_259,0,0,0
+One half shift -0.55,cowl_1,stay_L_374,0,0,0
+One half shift -0.55,cowl_1,cassette_floor,0,0,0
+One half shift -0.55,cowl_1,top,0,0,0
+One half shift -0.55,cowl_1,cheek_1,0,0,0
+One half shift -0.55,cowl_1,side_liner_1,0,0,0
+One half shift -0.55,cowl_1,foot_1_158,0,0,0
+One half shift -0.55,cowl_1,pad_1_158,0,0,0
+One half shift -0.55,cowl_1,B60_volume,0,0,0
+One half shift -0.55,cowl_1,keeper_M5x20_1_259,0,0,0
+One half shift -0.55,cowl_1,bumper_1_259,0,0,0
+One half shift -0.55,cowl_1,keeper_259,0,0,0
+One half shift -0.55,cowl_1,keeper_M5x20_1_374,0,0,0
+One half shift -0.55,cowl_1,bumper_1_374,0,0,0
+One half shift -0.55,cowl_1,keeper_374,0,0,0
+One half shift -0.55,cowl_1,heel_1_259,0,0,0
+One half shift -0.55,cowl_1,heel_1_374,0,0,0
+One half shift -0.55,cowl_1,isolated_breakout,0,0,0
+One half shift -0.55,cowl_1,SB120_space,0,0,0
+One half shift -0.55,cowl_1,charge_space,0,0,0
+One half shift -0.55,cowl_1,tube_1_259,0,0,0
+One half shift -0.55,cowl_1,tube_1_374,0,0,0
+One half shift 0.55,cowl_1,runner_L,0,0,0
+One half shift 0.55,cowl_1,stay_L_259,0,0,0
+One half shift 0.55,cowl_1,stay_L_374,0,0,0
+One half shift 0.55,cowl_1,cassette_floor,0,0,0
+One half shift 0.55,cowl_1,top,0,0,0
+One half shift 0.55,cowl_1,cheek_1,0,0,0
+One half shift 0.55,cowl_1,side_liner_1,0,0,0
+One half shift 0.55,cowl_1,foot_1_158,0,0,0
+One half shift 0.55,cowl_1,pad_1_158,0,0,0
+One half shift 0.55,cowl_1,B60_volume,0,0,0
+One half shift 0.55,cowl_1,keeper_M5x20_1_259,0,0,0
+One half shift 0.55,cowl_1,bumper_1_259,0,0,0
+One half shift 0.55,cowl_1,keeper_259,0,0,0
+One half shift 0.55,cowl_1,keeper_M5x20_1_374,0,0,0
+One half shift 0.55,cowl_1,bumper_1_374,0,0,0
+One half shift 0.55,cowl_1,keeper_374,0,0,0
+One half shift 0.55,cowl_1,heel_1_259,0,0,0
+One half shift 0.55,cowl_1,heel_1_374,0,0,0
+One half shift 0.55,cowl_1,isolated_breakout,0,0,0
+One half shift 0.55,cowl_1,SB120_space,0,0,0
+One half shift 0.55,cowl_1,charge_space,0,0,0
+One half shift 0.55,cowl_1,tube_1_259,0,0,0
+One half shift 0.55,cowl_1,tube_1_374,0,0,0
+Roll 0.65 deg X0,cowl_1,runner_L,0,0,0
+Roll 0.65 deg X0,cowl_1,stay_L_259,0,0,0
+Roll 0.65 deg X0,cowl_1,stay_L_374,0,0,0
+Roll 0.65 deg X0,cowl_1,cassette_floor,0,0,0
+Roll 0.65 deg X0,cowl_1,top,0,0,0
+Roll 0.65 deg X0,cowl_1,cheek_1,0,0,0
+Roll 0.65 deg X0,cowl_1,side_liner_1,0,0,0
+Roll 0.65 deg X0,cowl_1,foot_1_158,0,0,0
+Roll 0.65 deg X0,cowl_1,pad_1_158,0,0,0
+Roll 0.65 deg X0,cowl_1,B60_volume,0,0,0
+Roll 0.65 deg X0,cowl_1,keeper_M5x20_1_259,0,0,0
+Roll 0.65 deg X0,cowl_1,bumper_1_259,0,0,0
+Roll 0.65 deg X0,cowl_1,keeper_259,0,0,0
+Roll 0.65 deg X0,cowl_1,keeper_M5x20_1_374,0,0,0
+Roll 0.65 deg X0,cowl_1,bumper_1_374,0,0,0
+Roll 0.65 deg X0,cowl_1,keeper_374,0,0,0
+Roll 0.65 deg X0,cowl_1,heel_1_259,0,0,0
+Roll 0.65 deg X0,cowl_1,heel_1_374,0,0,0
+Roll 0.65 deg X0,cowl_1,isolated_breakout,0,0,0
+Roll 0.65 deg X0,cowl_1,SB120_space,0,0,0
+Roll 0.65 deg X0,cowl_1,charge_space,0,0,0
+Roll 0.65 deg X0,cowl_1,cowl_-1,14.639294,1,0
+Roll 0.65 deg X0,cowl_1,tube_1_259,0,0,0
+Roll 0.65 deg X0,cowl_1,tube_1_374,0,0,0
+Roll 0.65 deg X20,cowl_1,runner_L,0,0,0
+Roll 0.65 deg X20,cowl_1,stay_L_259,0,0,0
+Roll 0.65 deg X20,cowl_1,stay_L_374,0,0,0
+Roll 0.65 deg X20,cowl_1,cassette_floor,0,0,0
+Roll 0.65 deg X20,cowl_1,top,0,0,0
+Roll 0.65 deg X20,cowl_1,cheek_1,0,0,0
+Roll 0.65 deg X20,cowl_1,side_liner_1,0,0,0
+Roll 0.65 deg X20,cowl_1,foot_1_158,0,0,0
+Roll 0.65 deg X20,cowl_1,pad_1_158,0,0,0
+Roll 0.65 deg X20,cowl_1,B60_volume,0,0,0
+Roll 0.65 deg X20,cowl_1,keeper_M5x20_1_259,0,0,0
+Roll 0.65 deg X20,cowl_1,bumper_1_259,0,0,0
+Roll 0.65 deg X20,cowl_1,keeper_259,0,0,0
+Roll 0.65 deg X20,cowl_1,keeper_M5x20_1_374,0,0,0
+Roll 0.65 deg X20,cowl_1,bumper_1_374,0,0,0
+Roll 0.65 deg X20,cowl_1,keeper_374,0,0,0
+Roll 0.65 deg X20,cowl_1,heel_1_259,0,0,0
+Roll 0.65 deg X20,cowl_1,heel_1_374,0,0,0
+Roll 0.65 deg X20,cowl_1,isolated_breakout,0,0,0
+Roll 0.65 deg X20,cowl_1,SB120_space,0,0,0
+Roll 0.65 deg X20,cowl_1,charge_space,0,0,0
+Roll 0.65 deg X20,cowl_1,cowl_-1,6.551844,1,0
+Roll 0.65 deg X20,cowl_1,tube_1_259,0,0,0
+Roll 0.65 deg X20,cowl_1,tube_1_374,0,0,0
+Roll 0.65 deg X90,cowl_1,SB120_space,0,0,0
+Roll 0.65 deg X90,cowl_1,charge_space,0,0,0
+Roll 0.65 deg X90,cowl_1,cowl_-1,0,0,0
+Roll 0.65 deg X90,cowl_1,tube_1_259,0,0,0
+Roll 0.65 deg X90,cowl_1,tube_1_374,0,0,0
+Tray bit 5 OD,tool-308,trim_tray,0,0,0
+Tray bit 5 OD,tool-216,trim_tray,0,0,0
+Tray bit 5 OD,tool-140,trim_tray,0,0,0
+Forearm bit 5 OD,armTool115-1,1957-G28_U_channel,0,0,0
+Forearm bit 5 OD,armTool115-1,1958-G28_F_yoke,0,0,0
+Forearm bit 5 OD,armTool115-1,trim_forearm,0,0,0
+Forearm bit 5 OD,armTool1151,1957-G28_U_channel,0,0,0
+Forearm bit 5 OD,armTool1151,1958-G28_F_yoke,0,0,0
+Forearm bit 5 OD,armTool1151,trim_forearm,0,0,0
+Forearm bit 5 OD,armTool223-1,1958-G28_F_yoke,0,0,0
+Forearm bit 5 OD,armTool223-1,trim_forearm,0,0,0
+Forearm bit 5 OD,armTool2231,1958-G28_F_yoke,0,0,0
+Forearm bit 5 OD,armTool2231,trim_forearm,0,0,0
+Slide fascia 1,trim_tray,1830-T26_beam0,0,0,0
+Slide fascia 1,trim_tray,1835-T26_beam1,0,0,0
+Pull cap -0.5,trim_forearm,1958-G28_F_yoke,0,0,0
+Pull cap -4,trim_forearm,1958-G28_F_yoke,0,0,0
+Pull cap -14,trim_forearm,1958-G28_F_yoke,0,0,0
+Pull cap -28,trim_forearm,1958-G28_F_yoke,0,0,0
+Pull cap -80,trim_forearm,1957-G28_U_channel,0,0,0
+Pull cap -80,trim_forearm,1958-G28_F_yoke,0,0,0
+Deck keepout,OEM357,runner_R,139673.0408,1,0
+Deck keepout,OEM357,stay_R_259,18728.892959,1,0
+Deck keepout,OEM357,runner_L,139673.0408,1,0
+Deck keepout,OEM357,stay_L_259,20128.892959,1,0
+Deck keepout,OEM357,cassette_floor,75816.0,1,0
+Deck keepout,OEM357,back,32460.75,1,0
+Deck keepout,OEM357,rear_pad,85600.0,1,0
+Deck keepout,OEM357,cheek_-1,60392.25,1,0
+Deck keepout,OEM357,side_liner_-1,159000.0,1,0
+Deck keepout,OEM357,foot_-1_-78,12600.0,1,0
+Deck keepout,OEM357,foot_-1_55,12600.0,1,0
+Deck keepout,OEM357,foot_-1_158,12600.0,1,0
+Deck keepout,OEM357,cheek_1,60392.25,1,0
+Deck keepout,OEM357,side_liner_1,159000.0,1,0
+Deck keepout,OEM357,foot_1_-78,12600.0,1,0
+Deck keepout,OEM357,foot_1_55,12600.0,1,0
+Deck keepout,OEM357,foot_1_158,12600.0,1,0
+Deck keepout,OEM357,B60_volume,5748750.0,1,0
+Deck keepout,OEM357,keeper_M5x20_-1_259,634.854949,1,0
+Deck keepout,OEM357,bumper_-1_259,9216.0,1,0
+Deck keepout,OEM357,keeper_M5x20_1_259,634.854949,1,0
+Deck keepout,OEM357,bumper_1_259,9216.0,1,0
+Deck keepout,OEM357,keeper_259,45846.810687,1,0
+Deck keepout,OEM357,heel_-1_259,189.0,1,0
+Deck keepout,OEM357,heel_1_259,189.0,1,0
+Deck keepout,OEM357,isolated_breakout,145058.0,1,0
+Deck keepout,OEM357,SB120_space,13336.5,1,0
+Deck keepout,OEM357,charge_space,3990.0,1,0
+Deck keepout,OEM357,tube_-1_259,835.930681,1,0
+Deck keepout,OEM357,cowl_M4x55_-1_259,232.477856,1,0
+Deck keepout,OEM357,cowl_-1,54831.0,1,0
+Deck keepout,OEM357,tube_1_259,835.930681,1,0
+Deck keepout,OEM357,cowl_M4x55_1_259,232.477856,1,0
+Deck keepout,OEM357,cowl_1,54831.0,1,0
+Deck keepout,OEM365,runner_R,139673.0408,1,0
+Deck keepout,OEM365,stay_R_259,18728.892959,1,0
+Deck keepout,OEM365,runner_L,139673.0408,1,0
+Deck keepout,OEM365,stay_L_259,20128.892959,1,0
+Deck keepout,OEM365,cassette_floor,75816.0,1,0
+Deck keepout,OEM365,back,34728.75,1,0
+Deck keepout,OEM365,rear_pad,92000.0,1,0
+Deck keepout,OEM365,cheek_-1,64118.25,1,0
+Deck keepout,OEM365,side_liner_-1,171000.0,1,0
+Deck keepout,OEM365,foot_-1_-78,12600.0,1,0
+Deck keepout,OEM365,foot_-1_55,12600.0,1,0
+Deck keepout,OEM365,foot_-1_158,12600.0,1,0
+Deck keepout,OEM365,cheek_1,64118.25,1,0
+Deck keepout,OEM365,side_liner_1,171000.0,1,0
+Deck keepout,OEM365,foot_1_-78,12600.0,1,0
+Deck keepout,OEM365,foot_1_55,12600.0,1,0
+Deck keepout,OEM365,foot_1_158,12600.0,1,0
+Deck keepout,OEM365,B60_volume,6168750.0,1,0
+Deck keepout,OEM365,keeper_M5x20_-1_259,634.854949,1,0
+Deck keepout,OEM365,bumper_-1_259,9216.0,1,0
+Deck keepout,OEM365,keeper_M5x20_1_259,634.854949,1,0
+Deck keepout,OEM365,bumper_1_259,9216.0,1,0
+Deck keepout,OEM365,keeper_259,45846.810687,1,0
+Deck keepout,OEM365,keeper_374,2332.0,1,0
+Deck keepout,OEM365,heel_-1_259,189.0,1,0
+Deck keepout,OEM365,heel_1_259,189.0,1,0
+Deck keepout,OEM365,isolated_breakout,145058.0,1,0
+Deck keepout,OEM365,SB120_space,13336.5,1,0
+Deck keepout,OEM365,charge_space,3990.0,1,0
+Deck keepout,OEM365,tube_-1_259,835.930681,1,0
+Deck keepout,OEM365,cowl_M4x55_-1_259,232.477856,1,0
+Deck keepout,OEM365,cowl_-1,56511.0,1,0
+Deck keepout,OEM365,tube_1_259,835.930681,1,0
+Deck keepout,OEM365,cowl_M4x55_1_259,232.477856,1,0
+Deck keepout,OEM365,cowl_1,56511.0,1,0
+Rib vertical service before rest of frame,-1_-62,runner_R,0,0,0
+Rib vertical service before rest of frame,-1_62,runner_R,0,0,0
+Rib vertical service before rest of frame,1_-62,runner_L,0,0,0
+Rib vertical service before rest of frame,1_62,runner_L,0,0,0

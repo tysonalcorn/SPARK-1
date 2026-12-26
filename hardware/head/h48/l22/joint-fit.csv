@@ -1,0 +1,98 @@
+case,id,narrow,hits,release
+fit,runner_R,4,0,0
+fit,stay_R_259,2,0,0
+fit,stay_R_374,2,0,0
+fit,runner_L,4,0,0
+fit,stay_L_259,2,0,0
+fit,stay_L_374,2,0,0
+fit,cassette_floor,6,0,0
+fit,back,8,0,0
+fit,top,2,0,0
+fit,rear_pad,8,0,0
+fit,cheek_-1,6,0,0
+fit,side_liner_-1,4,0,0
+fit,foot_-1_-78,2,0,0
+fit,pad_-1_-78,1,0,0
+fit,foot_-1_55,1,0,0
+fit,pad_-1_55,0,0,0
+fit,foot_-1_158,1,0,0
+fit,pad_-1_158,0,0,0
+fit,cheek_1,4,0,0
+fit,side_liner_1,4,0,0
+fit,foot_1_-78,3,0,0
+fit,pad_1_-78,1,0,0
+fit,foot_1_55,1,0,0
+fit,pad_1_55,0,0,0
+fit,foot_1_158,1,0,0
+fit,pad_1_158,0,0,0
+fit,B60_volume,10,0,0
+fit,keeper_M5x20_-1_259,1,0,0
+fit,bumper_-1_259,1,0,0
+fit,keeper_M5x20_1_259,1,0,0
+fit,bumper_1_259,1,0,0
+fit,keeper_259,4,0,0
+fit,keeper_M5x20_-1_374,1,0,0
+fit,bumper_-1_374,0,0,0
+fit,keeper_M5x20_1_374,1,0,0
+fit,bumper_1_374,0,0,0
+fit,keeper_374,2,0,0
+fit,heel_-1_259,0,0,0
+fit,heel_-1_374,0,0,0
+fit,heel_1_259,0,0,0
+fit,heel_1_374,0,0,0
+fit,isolated_breakout,0,0,0
+fit,SB120_space,0,0,0
+fit,charge_space,0,0,0
+fit,tube_-1_259,0,0,0
+fit,cowl_M4x55_-1_259,2,0,0
+fit,tube_-1_374,0,0,0
+fit,cowl_M4x55_-1_374,2,0,0
+fit,cowl_-1,25,0,0
+fit,tube_1_259,0,0,0
+fit,cowl_M4x55_1_259,2,0,0
+fit,tube_1_374,0,0,0
+fit,cowl_M4x55_1_374,2,0,0
+fit,cowl_1,25,0,0
+fit,bezel_M3_1847,2,0,0
+fit,bezel_M3_1850,2,0,0
+fit,bezel_M3_1853,2,0,0
+fit,trim_tray,5,0,0
+fit,bezel_arm_M3_115_-1,1,0,0
+fit,bezel_arm_M3_115_1,1,0,0
+fit,bezel_bar_115,2,0,0
+fit,bezel_arm_M3_223_-1,1,0,0
+fit,bezel_arm_M3_223_1,1,0,0
+fit,bezel_bar_223,2,0,0
+fit,trim_forearm,5,0,0
+tool,cowl_M4x55_-1_259,0,0,0
+tool,cowl_M4x55_-1_374,0,0,0
+tool,cowl_M4x55_1_259,0,0,0
+tool,cowl_M4x55_1_374,0,0,0
+withdrawal 0,cowl_-1,23,0,0
+withdrawal 2,cowl_-1,23,0,0
+withdrawal 5,cowl_-1,23,0,0
+withdrawal 10,cowl_-1,23,0,0
+withdrawal 15,cowl_-1,23,0,0
+withdrawal 20,cowl_-1,23,0,0
+withdrawal 30,cowl_-1,23,0,0
+withdrawal 45,cowl_-1,23,0,0
+withdrawal 65,cowl_-1,9,0,0
+withdrawal 90,cowl_-1,4,0,0
+withdrawal 125,cowl_-1,0,0,0
+withdrawal 150,cowl_-1,0,0,0
+withdrawal 180,cowl_-1,0,0,0
+withdrawal 220,cowl_-1,0,0,0
+withdrawal 0,cowl_1,23,0,0
+withdrawal 2,cowl_1,23,0,0
+withdrawal 5,cowl_1,23,0,0
+withdrawal 10,cowl_1,23,0,0
+withdrawal 15,cowl_1,23,0,0
+withdrawal 20,cowl_1,23,0,0
+withdrawal 30,cowl_1,23,0,0
+withdrawal 45,cowl_1,23,0,0
+withdrawal 65,cowl_1,9,0,0
+withdrawal 90,cowl_1,4,0,0
+withdrawal 125,cowl_1,0,0,0
+withdrawal 150,cowl_1,0,0,0
+withdrawal 180,cowl_1,0,0,0
+withdrawal 220,cowl_1,0,0,0

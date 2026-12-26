@@ -1,0 +1,16 @@
+index,upstream,sha256
+0,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/filament/Flashforge%20PETG%20Pro%20%40FF%20C5P.json,66eef5732fa0d33f17eb2d3b8a5d7152da02e7b87173d89ff50a2f650799575e
+1,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/OrcaFilamentLibrary/filament/Generic%20PETG%20%40System.json,b9f148756e5f0d656c5bc516b4faf48c068b5bb1af64e7d86447ab253ca629c1
+2,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/filament/fdm_filament_common.json,f3e9217dbc09b202b2261e4a49eb9d6a5d4db68e3fe8b4ffeabd958e34066ff2
+3,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/filament/fdm_filament_pet.json,59289bb1b26903c28a4519a76f912ed052aafaa66fb2916acc681bcb21b7411a
+4,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/Flashforge%20Adventurer%205M%20Pro%200.4%20Nozzle.json,2d5c20fac0e21074118704033b35d174282ee3050bdcccf9542df7cf041cfed8
+5,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/Flashforge%20Creator%205%20Pro%200.4%20nozzle.json,b6954761e7a12231decd0e93cd7641a64ee3ca4cdf1e51bf59e688c250e7fe9e
+6,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/Flashforge%20Creator%205%20Pro.json,d41fbb97f5cbd5e04ffa5463c73b459efca338678dcaa77acbec819a1284f7e5
+7,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/fdm_adventurer5m_common.json,9e4962d9f10044545bc562ae22672def93657e90fd90de1f5b58b26b35030424
+8,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/fdm_flashforge_common.json,b2e54f3ba43492e84ae604139ca84b59b09fbfa3e1f81ddc382bef2f09e85a47
+9,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/machine/fdm_machine_common.json,cce8dad3a72eed9df024edd4218d9f1ff9f671a58006ae3acef941aa54a51253
+10,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/process/0.20mm%20Standard%20%40FF%20C5.json,8a4fc9018815ab1983473505e6adee58a3827d93e14e077aa042df1f99d0d0bf
+11,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/process/0.20mm%20Standard%20%40Flashforge%20AD5M%20Pro%200.4%20Nozzle.json,05319dc74ed6ff3268630579f1486062dcc854b712d685bc76ad14ae4a4a85a2
+12,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/process/fdm_process_common.json,100c105e080c9c29b3fd2f5c9d2840ae4c716408dd1a8284bedea3dedccc92f4
+13,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/process/fdm_process_flashforge_0.20.json,4b1843bb9a80158d883f97b06c80e8de7b3b4cfcb33f360ab9461b5469ba2e8c
+14,https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/v2.5.4/resources/profiles/Flashforge/process/fdm_process_flashforge_common.json,f6ff7426a41d6516a3d0b2c6988dcc07dd224e3d41de5824f7c3342d02d7b9ce

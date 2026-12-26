@@ -1,0 +1,9 @@
+cowl_-1 4600 signed volume 149917.42446 bounds [124.79999542 200.         109.5       ] unpaired or repeated directed edges 0
+cowl_1 5256 signed volume 150313.67108 bounds [124.79999542 200.         109.5       ] unpaired or repeated directed edges 0
+trim_tray 5124 signed volume 42201.15696 bounds [ 32.5 206.    7.5] unpaired or repeated directed edges 0
+trim_forearm 6444 signed volume 61383.44824 bounds [154.  54.  22.] unpaired or repeated directed edges 0
+profiles 15
+G44 detached 256 [(('0', '1'), 64), (('0.15', '1'), 64), (('0.3', '0'), 32), (('0.3', '1'), 32), (('0.5', '0'), 64)]
+S44 detached 114 declared/modeled witnesses 44 44
+retiring 20 ['1765-V25_dist_shell', '1903-G28_E_case00', '1904-G28_E_case01']
+Incoming vs retained 32 1944 narrow 66 hits []

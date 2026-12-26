@@ -1,0 +1,113 @@
+stage,body,gauge,bounds,scene,boolean_pairs,overlaps,witnesses,release
+1 keeper release,keeper_M5x20_-1_259,"conservative M5 pull, mating parts excluded",199.00000 -106.25000 254.75000 294.00000 -97.75000 263.25000,1949,0,0,,0
+1 keeper release,keeper_M5x20_-1_259 driver,10 mm driver stem only,224.00000 -107.00000 254.00000 364.00000 -97.00000 264.00000,1955,0,0,,0
+2 bars off,bumper_-1_259,keeper bounding sweep,200.00000 -78.00000 250.00000 328.00000 -14.00000 268.00000,1955,1,0,,0
+1 keeper release,keeper_M5x20_1_259,"conservative M5 pull, mating parts excluded",199.00000 97.75000 254.75000 294.00000 106.25000 263.25000,1949,0,0,,0
+1 keeper release,keeper_M5x20_1_259 driver,10 mm driver stem only,224.00000 97.00000 254.00000 364.00000 107.00000 264.00000,1955,0,0,,0
+2 bars off,bumper_1_259,keeper bounding sweep,200.00000 14.00000 250.00000 328.00000 78.00000 268.00000,1955,1,0,,0
+2 bars off,keeper_259,keeper bounding sweep,208.00000 -106.00000 249.00000 339.00000 106.00000 269.00000,1955,2,0,,0
+1 keeper release,keeper_M5x20_-1_374,"conservative M5 pull, mating parts excluded",199.00000 -106.25000 369.75000 294.00000 -97.75000 378.25000,1949,0,0,,0
+1 keeper release,keeper_M5x20_-1_374 driver,10 mm driver stem only,224.00000 -107.00000 369.00000 364.00000 -97.00000 379.00000,1955,0,0,,0
+2 bars off,bumper_-1_374,keeper bounding sweep,200.00000 -78.00000 365.00000 328.00000 -14.00000 383.00000,1955,0,0,,0
+1 keeper release,keeper_M5x20_1_374,"conservative M5 pull, mating parts excluded",199.00000 97.75000 369.75000 294.00000 106.25000 378.25000,1949,0,0,,0
+1 keeper release,keeper_M5x20_1_374 driver,10 mm driver stem only,224.00000 97.00000 369.00000 364.00000 107.00000 379.00000,1955,0,0,,0
+2 bars off,bumper_1_374,keeper bounding sweep,200.00000 14.00000 365.00000 328.00000 78.00000 383.00000,1955,0,0,,0
+2 bars off,keeper_374,keeper bounding sweep,208.00000 -106.00000 364.00000 339.00000 106.00000 384.00000,1955,0,0,,0
+3 translate +500,cassette_floor,continuous prism,-107.00000 -81.00000 241.00000 705.00000 81.00000 242.50000,1927,6,0,,0
+3 translate +500,back,continuous prism,-107.00000 -94.50000 242.50000 394.50000 94.50000 404.00000,1927,10,0,,0
+3 translate +500,top,continuous prism,-105.50000 -94.50000 402.50000 705.00000 94.50000 404.00000,1927,2,0,,0
+3 translate +500,rear_pad,continuous prism,-105.50000 -80.00000 250.00000 399.50000 80.00000 396.00000,1927,8,0,,0
+3 translate +500,cheek_-1,continuous prism,-105.50000 -94.50000 242.50000 705.00000 -79.00000 402.50000,1927,5,0,,0
+3 translate +500,side_liner_-1,continuous prism,-100.00000 -93.00000 251.00000 700.00000 -88.00000 394.00000,1927,3,0,,0
+3 translate +500,foot_-1_-78,continuous prism,-78.00000 -78.00000 242.50000 458.00000 -8.00000 247.50000,1927,2,0,,0
+3 translate +500,pad_-1_-78,continuous prism,-78.00000 -78.00000 398.00000 458.00000 -8.00000 402.50000,1927,1,0,,0
+3 translate +500,foot_-1_55,continuous prism,55.00000 -78.00000 242.50000 591.00000 -8.00000 247.50000,1927,1,0,,0
+3 translate +500,pad_-1_55,continuous prism,55.00000 -78.00000 398.00000 591.00000 -8.00000 402.50000,1927,0,0,,0
+3 translate +500,foot_-1_158,continuous prism,158.00000 -78.00000 242.50000 694.00000 -8.00000 247.50000,1927,1,0,,0
+3 translate +500,pad_-1_158,continuous prism,158.00000 -78.00000 398.00000 694.00000 -8.00000 402.50000,1927,0,0,,0
+3 translate +500,cheek_1,continuous prism,-105.50000 79.00000 242.50000 705.00000 94.50000 402.50000,1927,3,0,,0
+3 translate +500,side_liner_1,continuous prism,-100.00000 88.00000 251.00000 700.00000 93.00000 394.00000,1927,3,0,,0
+3 translate +500,foot_1_-78,continuous prism,-78.00000 8.00000 242.50000 458.00000 78.00000 247.50000,1927,3,0,,0
+3 translate +500,pad_1_-78,continuous prism,-78.00000 8.00000 398.00000 458.00000 78.00000 402.50000,1927,1,0,,0
+3 translate +500,foot_1_55,continuous prism,55.00000 8.00000 242.50000 591.00000 78.00000 247.50000,1927,1,0,,0
+3 translate +500,pad_1_55,continuous prism,55.00000 8.00000 398.00000 591.00000 78.00000 402.50000,1927,0,0,,0
+3 translate +500,foot_1_158,continuous prism,158.00000 8.00000 242.50000 694.00000 78.00000 247.50000,1927,1,0,,0
+3 translate +500,pad_1_158,continuous prism,158.00000 8.00000 398.00000 694.00000 78.00000 402.50000,1927,0,0,,0
+3 translate +500,B60_volume,continuous prism,-100.00000 -87.50000 247.50000 700.00000 87.50000 397.50000,1927,8,0,,0
+3 translate +500,heel_-1_259,continuous prism,205.00000 -94.50000 250.00000 708.00000 -91.00000 268.00000,1927,0,0,,0
+3 translate +500,heel_-1_374,continuous prism,205.00000 -94.50000 365.00000 708.00000 -91.00000 383.00000,1927,0,0,,0
+3 translate +500,heel_1_259,continuous prism,205.00000 91.00000 250.00000 708.00000 94.50000 268.00000,1927,0,0,,0
+3 translate +500,heel_1_374,continuous prism,205.00000 91.00000 365.00000 708.00000 94.50000 383.00000,1927,0,0,,0
+3 translate +500,isolated_breakout,continuous prism,201.00000 -41.00000 286.00000 730.00000 41.00000 347.00000,1927,0,0,,0
+3 translate +500,SB120_space,continuous prism,230.00000 -52.30000 301.00000 758.00000 52.30000 352.00000,1927,0,0,,0
+3 translate +500,charge_space,continuous prism,230.00000 -42.00000 279.00000 758.00000 42.00000 298.00000,1927,0,0,,0
+1a connector,half -1 spread 0,"one shell grows from midplane, opposite shifts also",230.00000 -52.30000 301.00000 258.00000 0.00000 352.00000,1962,0,0,,0
+1a connector,half -1 spread 11.2,"one shell grows from midplane, opposite shifts also",230.00000 -63.50000 301.00000 258.00000 0.00000 352.00000,1962,0,0,,0
+1a connector,half -1 spread 22.4,"one shell grows from midplane, opposite shifts also",230.00000 -74.70000 301.00000 258.00000 0.00000 352.00000,1962,0,0,,0
+1a connector,half -1 spread 35,"one shell grows from midplane, opposite shifts also",230.00000 -87.30000 301.00000 258.00000 0.00000 352.00000,1962,0,0,,0
+1a connector,lead -1,20mm straight adjacent exit only,230.00000 -72.30000 301.00000 258.00000 -52.30000 352.00000,1962,0,0,,0
+1a connector,half 1 spread 0,"one shell grows from midplane, opposite shifts also",230.00000 0.00000 301.00000 258.00000 52.30000 352.00000,1962,0,0,,0
+1a connector,half 1 spread 11.2,"one shell grows from midplane, opposite shifts also",230.00000 0.00000 301.00000 258.00000 63.50000 352.00000,1962,0,0,,0
+1a connector,half 1 spread 22.4,"one shell grows from midplane, opposite shifts also",230.00000 0.00000 301.00000 258.00000 74.70000 352.00000,1962,0,0,,0
+1a connector,half 1 spread 35,"one shell grows from midplane, opposite shifts also",230.00000 0.00000 301.00000 258.00000 87.30000 352.00000,1962,0,0,,0
+1a connector,lead 1,20mm straight adjacent exit only,230.00000 52.30000 301.00000 258.00000 72.30000 352.00000,1962,0,0,,0
+0 bench,shoe -1,24-deep rail space with cover off,216.00000 -76.00000 217.00000 725.00000 -44.00000 241.00000,1965,0,0,,0
+4 receiver error,shoe -1 high,0.10 mm proud receiver,216.00000 -76.00000 217.00000 725.00000 -44.00000 241.10000,1,1,1,moving floor,0
+0 bench,shoe 1,24-deep rail space with cover off,216.00000 44.00000 217.00000 725.00000 76.00000 241.00000,1965,0,0,,0
+4 receiver error,shoe 1 high,0.10 mm proud receiver,216.00000 44.00000 217.00000 725.00000 76.00000 241.10000,1,1,1,moving floor,0
+4 yaw -0.4,top,"30mm offset, adverse rigid rotation",-76.15596 -95.58677 402.50000 235.65593 95.57630 404.00000,1927,2,0,,0
+4 yaw -0.4,cheek_-1,"30mm offset, adverse rigid rotation",-76.15596 -95.58677 242.50000 234.44468 -77.91947 402.50000,1927,3,0,,0
+4 yaw -0.4,cheek_1,"30mm offset, adverse rigid rotation",-74.94472 77.90900 242.50000 235.65593 95.57630 402.50000,1927,3,0,,0
+4 yaw -0.4,back,"30mm offset, adverse rigid rotation",-77.65593 -93.41909 242.50000 -74.83651 95.58677 404.00000,1927,6,0,,0
+4 yaw -0.4,cassette_floor,"30mm offset, adverse rigid rotation",-77.56168 -82.08710 241.00000 235.56168 82.08710 242.50000,1927,5,0,,0
+4 yaw 0.4,top,"30mm offset, adverse rigid rotation",-76.15596 -95.57630 402.50000 235.65593 95.58677 404.00000,1927,2,0,,0
+4 yaw 0.4,cheek_-1,"30mm offset, adverse rigid rotation",-74.94472 -95.57630 242.50000 235.65593 -77.90900 402.50000,1927,3,0,,0
+4 yaw 0.4,cheek_1,"30mm offset, adverse rigid rotation",-76.15596 77.91947 242.50000 234.44468 95.58677 402.50000,1927,3,0,,0
+4 yaw 0.4,back,"30mm offset, adverse rigid rotation",-77.65593 -95.58677 242.50000 -74.83651 93.41909 404.00000,1927,6,0,,0
+4 yaw 0.4,cassette_floor,"30mm offset, adverse rigid rotation",-77.56168 -82.08710 241.00000 235.56168 82.08710 242.50000,1927,5,0,,0
+4 yaw -0.65,top,"30mm offset, adverse rigid rotation",-76.56210 -96.26364 402.50000 236.06201 96.24663 404.00000,1927,2,0,,0
+4 yaw -0.65,cheek_-1,"30mm offset, adverse rigid rotation",-76.56210 -96.26364 242.50000 234.09375 -77.24221 402.50000,1927,5,0,,0
+4 yaw -0.65,cheek_1,"30mm offset, adverse rigid rotation",-74.59385 77.22519 242.50000 236.06201 96.24663 402.50000,1927,5,0,,0
+4 yaw -0.65,back,"30mm offset, adverse rigid rotation",-78.06201 -92.74121 242.50000 -74.41801 96.26364 404.00000,1927,6,0,,0
+4 yaw -0.65,cassette_floor,"30mm offset, adverse rigid rotation",-77.90886 -82.76451 241.00000 235.90886 82.76451 242.50000,1927,5,0,,0
+4 yaw 0.65,top,"30mm offset, adverse rigid rotation",-76.56210 -96.24663 402.50000 236.06201 96.26364 404.00000,1927,2,0,,0
+4 yaw 0.65,cheek_-1,"30mm offset, adverse rigid rotation",-74.59385 -96.24663 242.50000 236.06201 -77.22519 402.50000,1927,5,0,,0
+4 yaw 0.65,cheek_1,"30mm offset, adverse rigid rotation",-76.56210 77.24221 242.50000 234.09375 96.26364 402.50000,1927,5,0,,0
+4 yaw 0.65,back,"30mm offset, adverse rigid rotation",-78.06201 -96.26364 242.50000 -74.41801 92.74121 404.00000,1927,6,0,,0
+4 yaw 0.65,cassette_floor,"30mm offset, adverse rigid rotation",-77.90886 -82.76451 241.00000 235.90886 82.76451 242.50000,1927,5,0,,0
+4 pitch -0.25,top,"30mm offset, adverse rigid rotation",-76.20975 -94.50000 401.82433 234.29384 94.50000 404.67912,1927,2,0,,0
+4 pitch -0.25,cheek_-1,"30mm offset, adverse rigid rotation",-76.20320 -94.50000 241.82585 234.99197 -79.00000 403.17914,1927,3,0,,0
+4 pitch -0.25,cheek_1,"30mm offset, adverse rigid rotation",-76.20320 79.00000 241.82585 234.99197 94.50000 403.17914,1927,3,0,,0
+4 pitch -0.25,back,"30mm offset, adverse rigid rotation",-77.70973 -94.50000 241.81931 -75.50507 94.50000 403.32432,1927,6,0,,0
+4 pitch -0.25,cassette_floor,"30mm offset, adverse rigid rotation",-77.00506 -81.00000 240.31932 234.99851 81.00000 243.18066,1927,5,2,runner_R runner_L,0
+4 pitch 0.25,top,"30mm offset, adverse rigid rotation",-74.79385 -94.50000 401.81779 235.70973 94.50000 404.67258,1927,2,0,,0
+4 pitch 0.25,cheek_-1,"30mm offset, adverse rigid rotation",-75.49198 -94.50000 241.81931 235.70319 -79.00000 403.17259,1927,3,0,,0
+4 pitch 0.25,cheek_1,"30mm offset, adverse rigid rotation",-75.49198 79.00000 241.81931 235.70319 94.50000 403.17259,1927,3,0,,0
+4 pitch 0.25,back,"30mm offset, adverse rigid rotation",-76.99197 -94.50000 243.17412 -74.78731 94.50000 404.67912,1927,6,0,,0
+4 pitch 0.25,cassette_floor,"30mm offset, adverse rigid rotation",-76.99851 -81.00000 240.31932 235.00506 81.00000 243.18066,1927,5,2,runner_R runner_L,0
+4 roll -0.65,top,"30mm offset, adverse rigid rotation",-75.50000 -92.66180 401.41756 235.00000 96.34306 405.06156,1927,7,3,1100-TR_hatch 1144-rib-10 1962-R28_rib,0
+4 roll -0.65,cheek_-1,"30mm offset, adverse rigid rotation",-75.50000 -94.43720 243.39611 235.00000 -78.92118 403.56165,1927,3,0,,0
+4 roll -0.65,cheek_1,"30mm offset, adverse rigid rotation",-75.50000 79.01193 241.58101 235.00000 96.32604 401.43458,1927,5,1,stay_L_374,0
+4 roll -0.65,back,"30mm offset, adverse rigid rotation",-77.00000 -94.47690 241.42786 -75.50000 96.34306 405.06156,1927,8,0,,0
+4 roll -0.65,cassette_floor,"30mm offset, adverse rigid rotation",-77.00000 -80.99479 240.08110 235.00000 81.01180 243.41880,1927,5,1,runner_L,0
+4 roll 0.65,top,"30mm offset, adverse rigid rotation",-75.50000 -96.34306 401.41756 235.00000 92.66180 405.06156,1927,7,3,1100-TR_hatch 1144-rib-10 1962-R28_rib,0
+4 roll 0.65,cheek_-1,"30mm offset, adverse rigid rotation",-75.50000 -96.32604 241.58101 235.00000 -79.01193 401.43458,1927,5,1,stay_R_374,0
+4 roll 0.65,cheek_1,"30mm offset, adverse rigid rotation",-75.50000 78.92118 243.39611 235.00000 94.43720 403.56165,1927,3,0,,0
+4 roll 0.65,back,"30mm offset, adverse rigid rotation",-77.00000 -96.34306 241.42786 -75.50000 94.47690 405.06156,1927,8,0,,0
+4 roll 0.65,cassette_floor,"30mm offset, adverse rigid rotation",-77.00000 -81.01180 240.08110 235.00000 80.99479 243.41880,1927,5,1,runner_R,0
+5 case comparison,B60,bare supported face gauge,-100.00000 -87.50000 247.50000 200.00000 87.50000 397.50000,1964,10,0,,0
+5 case comparison,B60_plus1_case_sensitivity,bare supported face gauge,-100.00000 -88.00000 247.50000 201.00000 88.00000 398.50000,1964,20,10,bumper_-1_259 bumper_1_259 bumper_-1_374 bumper_1_374 pad_-1_-78 pad_-1_55 pad_-1_158 pad_1_-78 pad_1_55 pad_1_158,0
+5 case comparison,N40_metric_max,bare supported face gauge,-100.00000 -84.50000 247.50000 199.00000 84.50000 391.50000,1964,10,0,,0
+5 case comparison,N40_EE44,bare supported face gauge,-100.00000 -85.50000 247.50000 200.00000 85.50000 391.50000,1964,10,0,,0
+5 case comparison,N25_metric_max,bare supported face gauge,-100.00000 -101.00000 247.50000 164.00000 101.00000 331.50000,1964,12,6,stay_R_259 stay_L_259 cheek_-1 side_liner_-1 cheek_1 side_liner_1,0
+5 case comparison,N30_metric_max,bare supported face gauge,-100.00000 -117.00000 247.50000 163.00000 117.00000 330.50000,1964,40,36,985-T8_L1_front_L 986-T8_L1_front_R 1159-rib-00_R_bridge_M5_0 1160-rib-00_R_bridge_nut_0 1161-rib-00_R_bridge_M5_1 1162-rib-00_R_bridge_nut_1 1183-rib-01_R_bridge_M5_0 1184-rib-01_R_bridge_nut_0 1185-rib-01_R_bridge_M5_1 1186-rib-01_R_bridge_nut_1 1341-U24_LA_key315_shoulder 1342-U24_LA_key315_washer 1343-U24_LA_key315_nut 1373-U24_LF_key315_shoulder 1374-U24_LF_key315_washer 1375-U24_LF_key315_nut 1410-J25_-1_315_shoulder 1411-J25_-1_315_washer 1412-J25_-1_315_nut 1428-J25_1_315_shoulder 1429-J25_1_315_washer 1430-J25_1_315_nut 1616-J24_rearR0 1643-J24_rearL0 2010-C30_receiver_0 2011-C30_receiver_1 2012-C30_post_L0 2013-C30_post_L1 2014-C30_post_R0 2015-C30_post_R1 stay_R_259 stay_L_259 cheek_-1 side_liner_-1 cheek_1 side_liner_1,0
+6 alternate EE44 rotated,N25,"guarded envelope, no cassette or old pack",-180.00000 -141.00000 376.00000 40.00000 141.00000 478.00000,1921,72,68,988-T8_L1_rear_L 989-T8_L1_rear_R 991-T8_U0_rear_L 1142-beam-R1 1143-beam-L1 1144-rib-10 1197-beam-R1_0_gusset 1198-beam-R1_0_rail_M5 1199-beam-R1_0_rail_nut 1200-beam-R1_0_wall_M5 1201-beam-R1_0_wall_nut 1202-rib-10_R_gusset 1203-rib-10_R_rail_M5 1204-rib-10_R_rail_nut 1205-rib-10_R_wall_M5 1206-rib-10_R_wall_nut 1207-rib-10_R_receiver 1208-rib-10_R_bridge_M5_0 1209-rib-10_R_bridge_nut_0 1210-rib-10_R_bridge_M5_1 1211-rib-10_R_bridge_nut_1 1212-beam-L1_0_gusset 1213-beam-L1_0_rail_M5 1214-beam-L1_0_rail_nut 1215-beam-L1_0_wall_M5 1216-beam-L1_0_wall_nut 1217-rib-10_L_gusset 1218-rib-10_L_rail_M5 1219-rib-10_L_rail_nut 1220-rib-10_L_wall_M5 1221-rib-10_L_wall_nut 1222-beam-R1_1_gusset 1223-beam-R1_1_rail_M5 1224-beam-R1_1_rail_nut 1225-beam-R1_1_wall_M5 1237-beam-L1_1_gusset 1238-beam-L1_1_rail_M5 1239-beam-L1_1_rail_nut 1299-U24_RA_M5x8_395 1300-U24_RA_14122_395 1301-U24_RA_M5x8_465 1302-U24_RA_14122_465 1349-U24_LA_M5x8_395 1350-U24_LA_14122_395 1351-U24_LA_M5x8_465 1352-U24_LA_14122_465 1409-U24_web_L 1612-T9_rear_R 1617-J24_rearR1_M5x10 1618-J24_rearR1_nut 1619-T9_rear_R1_bolt 1620-J24_rearR1 1639-T9_rear_L 1644-J24_rearL1_M5x10 1645-J24_rearL1_nut 1646-T9_rear_L1_bolt 1647-J24_rearL1 1677-S25_-72_417_spacer 1678-S25_-72_417_M5x55 1679-S25_-72_417_14122 1680-S25_-72_445_spacer 1681-S25_-72_445_M5x55 1682-S25_-72_445_14122 1683-T8_U0_rear_R 1691-U24_web_R 1736-E25_UA 2012-C30_post_L0 2014-C30_post_R0,0
+6 alternate EE44 rotated,N40,"guarded envelope, no cassette or old pack",-151.00000 -160.00000 376.00000 40.00000 160.00000 540.00000,1921,91,87,988-T8_L1_rear_L 989-T8_L1_rear_R 991-T8_U0_rear_L 1044-T9_U0_rear_L_0_M3 1046-T9_U0_rear_L_0_tab 1050-T9_U0_rear_R_0_M3 1052-T9_U0_rear_R_0_tab 1142-beam-R1 1143-beam-L1 1144-rib-10 1197-beam-R1_0_gusset 1198-beam-R1_0_rail_M5 1199-beam-R1_0_rail_nut 1200-beam-R1_0_wall_M5 1201-beam-R1_0_wall_nut 1202-rib-10_R_gusset 1203-rib-10_R_rail_M5 1204-rib-10_R_rail_nut 1205-rib-10_R_wall_M5 1206-rib-10_R_wall_nut 1207-rib-10_R_receiver 1208-rib-10_R_bridge_M5_0 1209-rib-10_R_bridge_nut_0 1210-rib-10_R_bridge_M5_1 1211-rib-10_R_bridge_nut_1 1212-beam-L1_0_gusset 1213-beam-L1_0_rail_M5 1214-beam-L1_0_rail_nut 1215-beam-L1_0_wall_M5 1216-beam-L1_0_wall_nut 1217-rib-10_L_gusset 1218-rib-10_L_rail_M5 1219-rib-10_L_rail_nut 1220-rib-10_L_wall_M5 1221-rib-10_L_wall_nut 1222-beam-R1_1_gusset 1223-beam-R1_1_rail_M5 1224-beam-R1_1_rail_nut 1225-beam-R1_1_wall_M5 1237-beam-L1_1_gusset 1238-beam-L1_1_rail_M5 1239-beam-L1_1_rail_nut 1299-U24_RA_M5x8_395 1300-U24_RA_14122_395 1301-U24_RA_M5x8_465 1302-U24_RA_14122_465 1309-U24_tab_U0_rear_R_0_post 1310-U24_tab_U0_rear_R_0_M3 1349-U24_LA_M5x8_395 1350-U24_LA_14122_395 1351-U24_LA_M5x8_465 1352-U24_LA_14122_465 1361-U24_tab_U0_rear_L_0_post 1362-U24_tab_U0_rear_L_0_M3 1409-U24_web_L 1499-C24F_ear_R546 1508-C24F_ear_L546 1546-C24_tray 1612-T9_rear_R 1617-J24_rearR1_M5x10 1618-J24_rearR1_nut 1619-T9_rear_R1_bolt 1620-J24_rearR1 1639-T9_rear_L 1644-J24_rearL1_M5x10 1645-J24_rearL1_nut 1646-T9_rear_L1_bolt 1647-J24_rearL1 1677-S25_-72_417_spacer 1678-S25_-72_417_M5x55 1679-S25_-72_417_14122 1680-S25_-72_445_spacer 1681-S25_-72_445_M5x55 1682-S25_-72_445_14122 1683-T8_U0_rear_R 1691-U24_web_R 1736-E25_UA 1737-E25_UB 1738-E25_UL 1739-E25_back_A 1740-E25_US 1741-E25_UM 1742-E25_back_B 2000-T29_M5x60_R538 2005-T29_bar_R 2012-C30_post_L0 2014-C30_post_R0,0
+6 alternate EE44 rotated,B60,"guarded envelope, no cassette or old pack",-155.00000 -160.00000 376.00000 40.00000 160.00000 546.00000,1921,103,99,988-T8_L1_rear_L 989-T8_L1_rear_R 991-T8_U0_rear_L 1044-T9_U0_rear_L_0_M3 1046-T9_U0_rear_L_0_tab 1050-T9_U0_rear_R_0_M3 1052-T9_U0_rear_R_0_tab 1142-beam-R1 1143-beam-L1 1144-rib-10 1197-beam-R1_0_gusset 1198-beam-R1_0_rail_M5 1199-beam-R1_0_rail_nut 1200-beam-R1_0_wall_M5 1201-beam-R1_0_wall_nut 1202-rib-10_R_gusset 1203-rib-10_R_rail_M5 1204-rib-10_R_rail_nut 1205-rib-10_R_wall_M5 1206-rib-10_R_wall_nut 1207-rib-10_R_receiver 1208-rib-10_R_bridge_M5_0 1209-rib-10_R_bridge_nut_0 1210-rib-10_R_bridge_M5_1 1211-rib-10_R_bridge_nut_1 1212-beam-L1_0_gusset 1213-beam-L1_0_rail_M5 1214-beam-L1_0_rail_nut 1215-beam-L1_0_wall_M5 1216-beam-L1_0_wall_nut 1217-rib-10_L_gusset 1218-rib-10_L_rail_M5 1219-rib-10_L_rail_nut 1220-rib-10_L_wall_M5 1221-rib-10_L_wall_nut 1222-beam-R1_1_gusset 1223-beam-R1_1_rail_M5 1224-beam-R1_1_rail_nut 1225-beam-R1_1_wall_M5 1237-beam-L1_1_gusset 1238-beam-L1_1_rail_M5 1239-beam-L1_1_rail_nut 1299-U24_RA_M5x8_395 1300-U24_RA_14122_395 1301-U24_RA_M5x8_465 1302-U24_RA_14122_465 1309-U24_tab_U0_rear_R_0_post 1310-U24_tab_U0_rear_R_0_M3 1349-U24_LA_M5x8_395 1350-U24_LA_14122_395 1351-U24_LA_M5x8_465 1352-U24_LA_14122_465 1361-U24_tab_U0_rear_L_0_post 1362-U24_tab_U0_rear_L_0_M3 1409-U24_web_L 1498-C24F_index_R546 1499-C24F_ear_R546 1500-C24F_washer_R546 1501-C24F_M5x12_R546 1502-C24F_14122_R546 1507-C24F_index_L546 1508-C24F_ear_L546 1509-C24F_washer_L546 1510-C24F_M5x12_L546 1511-C24F_14122_L546 1516-C24_washer_R546 1517-C24_M4x10_R546 1520-C24_washer_L546 1521-C24_M4x10_L546 1546-C24_tray 1612-T9_rear_R 1617-J24_rearR1_M5x10 1618-J24_rearR1_nut 1619-T9_rear_R1_bolt 1620-J24_rearR1 1639-T9_rear_L 1644-J24_rearL1_M5x10 1645-J24_rearL1_nut 1646-T9_rear_L1_bolt 1647-J24_rearL1 1677-S25_-72_417_spacer 1678-S25_-72_417_M5x55 1679-S25_-72_417_14122 1680-S25_-72_445_spacer 1681-S25_-72_445_M5x55 1682-S25_-72_445_14122 1683-T8_U0_rear_R 1691-U24_web_R 1736-E25_UA 1737-E25_UB 1738-E25_UL 1739-E25_back_A 1740-E25_US 1741-E25_UM 1742-E25_back_B 2000-T29_M5x60_R538 2005-T29_bar_R 2012-C30_post_L0 2014-C30_post_R0,0
+8 pack escape,B60_volume,"carrier fixed, bars and cable proxy removed",-100.00000 -87.50000 247.50000 700.00000 87.50000 397.50000,1951,10,0,,0
+7 spread connector,half -1 at 0,"full shell length, opposed pair omitted",230.00000 -52.30000 301.00000 258.00000 11.20000 352.00000,1964,0,0,,0
+7 spread connector,half -1 at 11.2,"full shell length, opposed pair omitted",230.00000 -63.50000 301.00000 258.00000 11.20000 352.00000,1964,0,0,,0
+7 spread connector,half -1 at 22.4,"full shell length, opposed pair omitted",230.00000 -74.70000 301.00000 258.00000 11.20000 352.00000,1964,0,0,,0
+7 spread connector,half 1 at 0,"full shell length, opposed pair omitted",230.00000 -11.20000 301.00000 258.00000 52.30000 352.00000,1964,0,0,,0
+7 spread connector,half 1 at 11.2,"full shell length, opposed pair omitted",230.00000 -11.20000 301.00000 258.00000 63.50000 352.00000,1964,0,0,,0
+7 spread connector,half 1 at 22.4,"full shell length, opposed pair omitted",230.00000 -11.20000 301.00000 258.00000 74.70000 352.00000,1964,0,0,,0

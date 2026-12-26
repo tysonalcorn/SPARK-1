@@ -1,0 +1,28 @@
+pull +5 N planning shoulder A, aggregated W incl grip 5.14396648 114.23229672401203
+pull +5 N adverse shoulder A, aggregated W incl grip 5.72802798 130.26691691957876
+56 G44 combined torque envelope cases
+route minutes, yaw seconds 469.37855866666666 5892.0
+warm grade split 0 N40 Wh margin, low V, N10 Wh used -63.92323607692515 40.810787563909116 0
+warm grade split 1 N40 Wh margin, low V, N10 Wh used 202.3335791916753 40.93131086333318 268.563632993698
+warm future split 0 N40 Wh margin, low V, N10 Wh used -112.61527429131729 40.781938471261974 0
+warm future split 1 N40 Wh margin, low V, N10 Wh used 153.9199287373907 40.902635597926064 268.563632993698
+stress grade split 0 N40 Wh margin, low V, N10 Wh used -632.1424204774862 40.28234148636136 0
+stress grade split 1 N40 Wh margin, low V, N10 Wh used -342.22174821527733 40.41538268889249 288.1775667489712
+stress future split 0 N40 Wh margin, low V, N10 Wh used -727.0804335654486 40.28234148636136 0
+stress future split 1 N40 Wh margin, low V, N10 Wh used -436.56139286310827 40.41538268889249 288.1775667489712
+warm grade single 18 W idle margin and theoretical zero yaw motor margin Wh -154.90300000887464 22.192716004125487
+warm future single 18 W idle margin and theoretical zero yaw motor margin Wh -203.67863148920537 22.192716004125487
+peak warm split 0 W, V, max R ohms, max arm W at 40V 588.0325319721156 39.57096998562695 0.12244220529522375 151.41332378286518
+peak warm split 1 W, V, max R ohms, max arm W at 40V 520.5325319721156 39.840172127100175 0.13831988507465073 206.76332378286514
+peak stress split 0 W, V, max R ohms, max arm W at 40V 625.6670809414501 39.419177569718975 0.11507717473590041 120.55299362801091
+peak stress split 1 W, V, max R ohms, max arm W at 40V 558.1670809414501 39.690554485133816 0.12899363373160405 175.9029936280109
+max discrepancy 5.133813374413876e-09 checks 288
+warm single no stationary torque, normal yaw Wh margin -54.4397345946104
+operating geometry Wh from removing stationary torque only 9.48350148231475
+adverse balance Wh from removing stationary torque only 58.17553969670689
+grade max constant moving torque Nm at 5 rpm with positive dispatch margin, zero if infeasible 0.6624362052554542
+margin Wh when moving torque set to zero 12.709214521810736
+future max constant moving torque Nm at 5 rpm with positive dispatch margin, zero if infeasible 0
+margin Wh when moving torque set to zero -35.98282369258163
+zero max constant moving torque Nm at 5 rpm with positive dispatch margin, zero if infeasible 0.8810574102560904
+margin Wh when moving torque set to zero 22.192716004125487
