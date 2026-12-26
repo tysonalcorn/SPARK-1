@@ -1,0 +1,13 @@
+S50 mass rows, reused rows, G51 rear substitution kg 56 16 -0.971295
+EE52 fixed retire, insert, net bodies from 2345 26 13 2332
+Verified S50 EE52 mass and CG rows 48
+Cases with two assumed 5 kg drives and 500 g object. kg and xyz mm
+S50-A fixed before overlay 98.811032 25.444884 -25.247827 362.855134
+S50-A L29 no EE52 substitution 100.355707 25.053236 -24.859213 371.510853
+Electrical shift fixed, future, difference kg -1.2468 0.030096 1.276896
+S50 EE52 fixed 97.564232 23.924723 -24.984079 363.393225
+  front-right loss signed margin mm, rear grip raw / factored -68.0701 0.6493 0.9739
+S50 EE52 future L28 102.616899 24.522745 -24.822081 383.342248
+  front-right loss signed margin mm, rear grip raw / factored -68.3947 0.6456 0.9685
+S50 EE52 future L29 sensitivity only 100.385803 25.067768 -25.373757 371.549583
+  front-right loss signed margin mm, rear grip raw / factored -69.1697 0.6424 0.9635

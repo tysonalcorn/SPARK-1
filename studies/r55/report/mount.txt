@@ -1,0 +1,56 @@
+archived matched bounds and volumes 2229 of 2229 different []
+archived matched bounds and volumes 48 of 48 different []
+archived matched bounds and volumes 79 of 79 different []
+original panel positions 493
+absent/changed L29 []
+absent/changed G51 composite []
+composite occurrences and parked width length height 2384 [629.7, 630.0, 1219.2]
+new centered insertions including peer candidates, hits 390 []
+catalog g, kit kg, rotating kit g without motor internals 1110 2.926476 817.9627
+stop -60.1 [(0.0, 15.079645), (0.0, 15.079645)]
+stop -60.01 [(0.0, 1.507964), (0.0, 1.507964)]
+stop -60 [(0.0, 0), (0.0, 0)]
+stop -59.99 [(0.01152, 0), (0.01152, 0)]
+stop -25 [(3.0, 0), (3.0, 0)]
+stop 0 [(3.0, 0), (3.0, 0)]
+stop 25 [(3.0, 0), (3.0, 0)]
+stop 59.99 [(0.01152, 0), (0.01152, 0)]
+stop 60 [(0.0, 0), (0.0, 0)]
+stop 60.01 [(0.0, 1.507964), (0.0, 1.507964)]
+stop 60.1 [(0.0, 15.079645), (0.0, 15.079645)]
+axial impact 0.69 {}
+axial impact 0.7 {}
+axial impact 0.71 {'cushion_0_1': 1.05394, 'cushion_1_1': 1.05394, 'cushion_2_1': 1.05394, 'cushion_3_1': 1.05394}
+axial impact -0.69 {}
+axial impact -0.7 {}
+axial impact -0.71 {'cushion_0_0': 1.05394, 'cushion_1_0': 1.05394, 'cushion_2_0': 1.05394, 'cushion_3_0': 1.05394}
+single M2.5 centered vs bridge clock angle/gap/overlap 0 0.0 0
+single M2.5 centered vs bridge clock angle/gap/overlap 0.1 0.0 0
+single M2.5 centered vs bridge clock angle/gap/overlap 0.2 0.0 0
+single M2.5 centered vs bridge clock angle/gap/overlap 0.22 0.0 0
+single M2.5 centered vs bridge clock angle/gap/overlap 0.23 0.0 0.000397
+single M2.5 centered vs bridge clock angle/gap/overlap 0.24 0.0 0.018786
+single M2.5 centered vs bridge clock angle/gap/overlap 0.25 0.0 0.049232
+side plug -1 60 {}
+side plug -1 62 {}
+side plug -1 65 {}
+side plug -1 67 {}
+side plug -1 70 {'R5_panel_6': 100.27575}
+side plug -1 75 {'R5_panel_6': 177.64758}
+side plug 1 60 {}
+side plug 1 62 {}
+side plug 1 65 {}
+side plug 1 67 {}
+side plug 1 70 {'R5_panel_2': 100.27575}
+side plug 1 75 {'R5_panel_2': 177.64758}
+drop radius 40 {}
+drop radius 40.5 {}
+drop radius 41 {}
+drop radius 41.5 {'fixed_base': 40.68328}
+selected tool stator_M25_0 bare 0 closed 14 first ['H9_CP_Pi4B_2GB', 'H9_CP_Pi_RJ45']
+selected tool post_M6_0 bare 0 closed 5 first ['C7_blind_panel', 'E5_fascia']
+selected tool output_M3_0 bare 0 closed 13 first ['H9_CP_Pi4B_2GB', 'H9_CP_Pi_USB3']
+selected tool cap_M4_0 bare 0 closed 9 first ['H9_CP_Pi4B_2GB', 'H9_CP_Pi_USB3']
+selected tool end_M5_0_0 bare 0 closed 3 first ['E5_fascia', 'R5_lid']
+selected tool tiefoot_0_0 bare 0 closed 2 first ['C24F_ear_R696', 'C24_M4x10_R696']
+selected tool topflat_0 bare 0 closed 2 first ['E5_fascia', 'P6_cup']

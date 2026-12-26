@@ -1,0 +1,21 @@
+4.503 kg radial axial N / bending yaw Nm 281.14711 242.97903 68.85589 19.87991
+separate radial axial moment ratios 37.0624 97.457 4.6474
+minimum opposite reaction at radius 95.5 mm, N 239.013
+missing hook 0 gap / stroke / peak N / M5 MPa 0.7 1.25 2765.17 238.99
+missing hook 0 gap / stroke / peak N / M5 MPa 1.3 0.5 6381.17 551.51
+missing hook 0 gap / stroke / peak N / M5 MPa 3.7 0.1 67356.82 5821.49
+one missing signed static reactions N 0.0 886.274 121.49 -764.784
+reaction checks 45
+braking rows 480 {'inside_both': 239, 'unbounded': 200, 'overtravel': 39, 'inside_exceeds_77rpm': 2}
+delay rows 504
+rpm / assist Nm / delay to catalog 77 rpm ms / speed at 60 ms rpm 1 4.24 53.5134 86.2124
+rpm / assist Nm / delay to catalog 77 rpm ms / speed at 60 ms rpm 1 19.87991 11.4134 400.5316
+rpm / brake Nm / 33 degree limit ms / min with 77 rpm ms 1 6.3 49.6225 49.6225
+rpm / brake Nm / 33 degree limit ms / min with 77 rpm ms 1 9 63.3013 53.5134
+rpm / assist Nm / delay to catalog 77 rpm ms / speed at 60 ms rpm 3 4.24 52.1051 88.2124
+rpm / assist Nm / delay to catalog 77 rpm ms / speed at 60 ms rpm 3 19.87991 11.113 402.5316
+rpm / brake Nm / 33 degree limit ms / min with 77 rpm ms 3 6.3 48.2272 48.2272
+rpm / brake Nm / 33 degree limit ms / min with 77 rpm ms 3 9 61.9094 52.1051
+unbraked constant 4.24 Nm angle / external work J / one tab kN 35 2.5901 26.0185
+unbraked constant 4.24 Nm angle / external work J / one tab kN 85 6.2902 63.0194
+L29 tab rows checked 27

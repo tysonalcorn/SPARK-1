@@ -1,0 +1,22 @@
+L28 pickup W, nominal U/D bursts W 155.063 726.053 585.449
+Leg replays including cold and interrupted 38
+future mixed3 1 U,D Ah, minutes modeled, reserve time min (0 = not reached) 12.7519 11.966 180.0 0 full time integrated without curve cutoff True
+future mixed4 1 U,D Ah, minutes modeled, reserve time min (0 = not reached) 17.3464 16.3438 240.0 209.8709 full time integrated without curve cutoff True
+economy mixed4 1 U,D Ah, minutes modeled, reserve time min (0 = not reached) 14.8517 14.4561 240.0 0 full time integrated without curve cutoff True
+economyRear mixed4 1 U,D Ah, minutes modeled, reserve time min (0 = not reached) 14.8517 16.9747 240.0 219.1917 full time integrated without curve cutoff True
+future survey 1 U,D Ah, minutes modeled, reserve time min (0 = not reached) 23.078 17.3669 223.1975 142.6944 full time integrated without curve cutoff False
+future desk 3 U,D Ah, minutes modeled, reserve time min (0 = not reached) 14.8882 12.6109 182.7603 0 full time integrated without curve cutoff True
+Cold mixed3 U, 1 s replay. V, A, allowable mOhm outside pack at 40 V, W reduction needed at held depth 39.9158 18.1896 11.772 42.644
+Desk leg 3 additional wait at idle to Ah reserve min 13.523
+Desk leg 3 additional wait at active hold to Ah reserve min 5.439
+Desk, pairs 1 window minutes 1455.5 1798.2
+Desk, pairs 2 window minutes 731.7 925.0
+Desk, pairs 3 window minutes 624.4 669.4
+Combined 6.35 lip + 31.75 gap. Rear friction demand range without / with 1.5 load factor 0.5117 1.1387 0.7675 1.708
+Cases meeting 0.60 without / with factor 192 0
+front worst DC W, Arms, loaded V at 40.15 V plus 16.25 mOhm external path 472.469 22.573 39.876
+Required min gear efficiency for 20.4 Arms at fixed torque; Rphase limit at .65 efficiency, 460.8 W; speed cap at same phase current mm/s 0.7192 0.23318 48.642
+rear_share worst DC W, Arms, loaded V at 40.15 V plus 16.25 mOhm external path 547.163 16.991 39.841
+Required min gear efficiency for 20.4 Arms at fixed torque; Rphase limit at .65 efficiency, 460.8 W; speed cap at same phase current mm/s 0.5414 0.19513 0.0
+rear_one worst DC W, Arms, loaded V at 40.15 V plus 16.25 mOhm external path 1009.076 33.982 39.624
+Required min gear efficiency for 20.4 Arms at fixed torque; Rphase limit at .65 efficiency, 460.8 W; speed cap at same phase current mm/s 1.0828 0.09756 0.0

@@ -1,0 +1,226 @@
+id,removed_group,kg,x,y,z,released
+B24_nut_L0,traction electronics and stops,0.00144515,-62.0,60.0,225.0,0
+B24_nut_L1,traction electronics and stops,0.00144515,62.0,60.0,225.0,0
+B24_nut_R0,traction electronics and stops,0.00144515,-62.0,-60.0,225.0,0
+B24_nut_R1,traction electronics and stops,0.00144515,62.0,-60.0,225.0,0
+K29_bolt_L0,running gear,0.03388246,-94.0,114.0,181.02831338,0
+K29_nut_L0,running gear,0.00603463,-94.0,114.0,213.6,0
+K29_low_L0,running gear,0.00182929,-94.0,114.0,153.8,0
+K29_top_L0,running gear,0.00182929,-94.0,114.0,208.8,0
+K29_bolt_L1,running gear,0.03388246,94.0,114.0,181.02831338,0
+K29_nut_L1,running gear,0.00603463,94.0,114.0,213.6,0
+K29_low_L1,running gear,0.00182929,94.0,114.0,153.8,0
+K29_top_L1,running gear,0.00182929,94.0,114.0,208.8,0
+K29_bolt_R0,running gear,0.03388246,-94.0,-114.0,181.02831338,0
+K29_nut_R0,running gear,0.00603463,-94.0,-114.0,213.6,0
+K29_low_R0,running gear,0.00182929,-94.0,-114.0,153.8,0
+K29_top_R0,running gear,0.00182929,-94.0,-114.0,208.8,0
+K29_bolt_R1,running gear,0.03388246,94.0,-114.0,181.02831338,0
+K29_nut_R1,running gear,0.00603463,94.0,-114.0,213.6,0
+K29_low_R1,running gear,0.00182929,94.0,-114.0,153.8,0
+K29_top_R1,running gear,0.00182929,94.0,-114.0,208.8,0
+Laft_body,running gear,0.0,0.0,0.0,0.0,0
+Laft_head,running gear,0.0,0.0,0.0,0.0,0
+Laft_tread,running gear,0.0,0.0,0.0,0.0,0
+Laft_0_bolt,running gear,0.00873819,-243.0,118.0,155.56982122,0
+Laft_0_plug,running gear,0.0,0.0,0.0,0.0,0
+Laft_1_bolt,running gear,0.00873819,-161.0,118.0,155.56982122,0
+Laft_1_plug,running gear,0.0,0.0,0.0,0.0,0
+Lfore_body,running gear,0.0,0.0,0.0,0.0,0
+Lfore_head,running gear,0.0,0.0,0.0,0.0,0
+Lfore_tread,running gear,0.0,0.0,0.0,0.0,0
+Lfore_0_bolt,running gear,0.00873819,135.0,118.0,155.56982122,0
+Lfore_0_plug,running gear,0.0,0.0,0.0,0.0,0
+Lfore_1_bolt,running gear,0.00873819,217.0,118.0,155.56982122,0
+Lfore_1_plug,running gear,0.0,0.0,0.0,0.0,0
+Raft_body,running gear,0.0,0.0,0.0,0.0,0
+Raft_head,running gear,0.0,0.0,0.0,0.0,0
+Raft_tread,running gear,0.0,0.0,0.0,0.0,0
+Raft_0_bolt,running gear,0.00873819,-243.0,-118.0,155.56982122,0
+Raft_0_plug,running gear,0.0,0.0,0.0,0.0,0
+Raft_1_bolt,running gear,0.00873819,-161.0,-118.0,155.56982122,0
+Raft_1_plug,running gear,0.0,0.0,0.0,0.0,0
+Rfore_body,running gear,0.0,0.0,0.0,0.0,0
+Rfore_head,running gear,0.0,0.0,0.0,0.0,0
+Rfore_tread,running gear,0.0,0.0,0.0,0.0,0
+Rfore_0_bolt,running gear,0.00873819,135.0,-118.0,155.56982122,0
+Rfore_0_plug,running gear,0.0,0.0,0.0,0.0,0
+Rfore_1_bolt,running gear,0.00873819,217.0,-118.0,155.56982122,0
+Rfore_1_plug,running gear,0.0,0.0,0.0,0.0,0
+transverse_0,running gear,0.54886367,-124.0,0.0,40.0,0
+transverse_1,running gear,0.54886367,108.0,0.0,40.0,0
+Lwall,running gear,0.89174945,-13.07832134,119.79555706,65.70664908,0
+Lbackup_stub,running gear,0.59438314,25.2,167.46494254,42.0,0
+Lbackup_inboard,running gear,0.05540456,25.2,120.08603825,42.0,0
+Lbackup_HTH,running gear,0.643,25.2,224.2,42.0,0
+Lbackup_keeper,running gear,0.01755282,25.2,246.2,42.0,0
+Lbackup_end,running gear,0.01524831,25.2,244.82597524,42.0,0
+Ltie_0_26,running gear,0.01919415,-124.0,117.38021289,26.0,0
+Ltie_0_54,running gear,0.01919415,-124.0,117.38021289,54.0,0
+Ltie_1_26,running gear,0.01919415,108.0,117.38021289,26.0,0
+Ltie_1_54,running gear,0.01919415,108.0,117.38021289,54.0,0
+Rwall,running gear,0.89174945,-13.07832134,-119.79555706,65.70664908,0
+Rbackup_stub,running gear,0.59438314,25.2,-167.46494254,42.0,0
+Rbackup_inboard,running gear,0.05540456,25.2,-120.08603825,42.0,0
+Rbackup_HTH,running gear,0.643,25.2,-224.2,42.0,0
+Rbackup_keeper,running gear,0.01755282,25.2,-246.2,42.0,0
+Rbackup_end,running gear,0.01524831,25.2,-244.82597524,42.0,0
+Rtie_0_26,running gear,0.01919415,-124.0,-117.38021289,26.0,0
+Rtie_0_54,running gear,0.01919415,-124.0,-117.38021289,54.0,0
+Rtie_1_26,running gear,0.01919415,108.0,-117.38021289,26.0,0
+Rtie_1_54,running gear,0.01919415,108.0,-117.38021289,54.0,0
+cold0,traction electronics and stops,0.20422788,-65.0,-0.0,310.10412165,0
+iGVD0,traction electronics and stops,0.3,-38.45,0.0,312.1,0
+J0-1,traction electronics and stops,0.055,-38.45,-69.25,312.1,0
+J01,traction electronics and stops,0.055,-38.45,69.25,312.1,0
+cold1,traction electronics and stops,0.20422788,-1.0,-0.0,310.10412165,0
+iGVD1,traction electronics and stops,0.3,25.55,0.0,312.1,0
+J1-1,traction electronics and stops,0.055,25.55,-69.25,312.1,0
+J11,traction electronics and stops,0.055,25.55,69.25,312.1,0
+cold2,traction electronics and stops,0.20422788,63.0,-0.0,310.10412165,0
+iGVD2,traction electronics and stops,0.3,89.55,0.0,312.1,0
+J2-1,traction electronics and stops,0.055,89.55,-69.25,312.1,0
+J21,traction electronics and stops,0.055,89.55,69.25,312.1,0
+cold3,traction electronics and stops,0.20422788,127.0,-0.0,310.10412165,0
+iGVD3,traction electronics and stops,0.3,153.55,0.0,312.1,0
+J3-1,traction electronics and stops,0.055,153.55,-69.25,312.1,0
+J31,traction electronics and stops,0.055,153.55,69.25,312.1,0
+protected_volume,traction electronics and stops,0.0,226.0,-0.0,313.0,0
+D_bed-47_192,traction cartridge,0.00119742,-47.0,192.0,206.77077791,0
+D_bed-47_227,traction cartridge,0.00119742,-47.0,227.0,206.77077791,0
+D_bed-47_247,traction cartridge,0.00119742,-47.0,247.0,206.77077791,0
+D_toe-47,traction cartridge,0.03550192,-46.713692,273.37794955,211.39321503,0
+D_toe_M4_-47,traction cartridge,0.00246709,-51.0,270.91231575,203.25,0
+D_wing-47,traction cartridge,0.23703791,-46.99733906,196.93238941,180.57350061,0
+D_bed47_192,traction cartridge,0.00119742,47.0,192.0,206.77077791,0
+D_bed47_227,traction cartridge,0.00119742,47.0,227.0,206.77077791,0
+D_bed47_247,traction cartridge,0.00119742,47.0,247.0,206.77077791,0
+D_toe47,traction cartridge,0.03550192,47.286308,273.37794955,211.39321503,0
+D_toe_M4_47,traction cartridge,0.00246709,43.0,270.91231575,203.25,0
+D_wing47,traction cartridge,0.23703791,47.00266094,196.93238941,180.57350061,0
+D_base_M4_0_180,traction cartridge,0.00119742,-188.5,180.0,212.22922209,0
+D_deck_M4_0_180,traction cartridge,0.00119742,-188.5,180.0,373.77077791,0
+D_base_M4_0_214.5,traction cartridge,0.00119742,-188.5,214.5,212.22922209,0
+D_deck_M4_0_214.5,traction cartridge,0.00119742,-188.5,214.5,373.77077791,0
+D_base_M4_0_249,traction cartridge,0.00119742,-188.5,249.0,212.22922209,0
+D_deck_M4_0_249,traction cartridge,0.00119742,-188.5,249.0,373.77077791,0
+D_latch0,traction cartridge,0.04126374,-175.5560927,273.39176458,220.35094334,0
+D_latch_M5_0,traction cartridge,0.00442146,-188.5,269.56655464,216.0,0
+D_guide0,traction cartridge,0.19504787,-187.28233931,219.84261207,280.11104554,0
+D_base_M4_1_180,traction cartridge,0.00119742,251.5,180.0,212.22922209,0
+D_deck_M4_1_180,traction cartridge,0.00119742,251.5,180.0,373.77077791,0
+D_base_M4_1_214.5,traction cartridge,0.00119742,251.5,214.5,212.22922209,0
+D_deck_M4_1_214.5,traction cartridge,0.00119742,251.5,214.5,373.77077791,0
+D_base_M4_1_249,traction cartridge,0.00119742,251.5,249.0,212.22922209,0
+D_deck_M4_1_249,traction cartridge,0.00119742,251.5,249.0,373.77077791,0
+D_latch1,traction cartridge,0.04126374,238.5560927,273.39176458,220.35094334,0
+D_latch_M5_1,traction cartridge,0.00442146,251.5,269.56655464,216.0,0
+D_guide1,traction cartridge,0.19723487,249.71370519,219.29271416,279.44451605,0
+D_floor,traction cartridge,0.3585651,31.63580749,219.51077837,209.5,0
+D_M3top00_-8,traction cartridge,0.00105187,-129.0,176.0,367.02655178,0
+D_M3base00_-8,traction cartridge,0.00070218,-129.0,176.0,215.06187835,0
+D_M3top00_8,traction cartridge,0.00105187,-113.0,176.0,367.02655178,0
+D_M3base00_8,traction cartridge,0.00070218,-113.0,176.0,215.06187835,0
+D_strap00,traction cartridge,0.09145043,-121.0,175.7658363,289.4375563,0
+D_M3top01_-8,traction cartridge,0.00105187,-129.0,264.0,367.02655178,0
+D_M3base01_-8,traction cartridge,0.00070218,-129.0,264.0,215.06187835,0
+D_M3top01_8,traction cartridge,0.00105187,-113.0,264.0,367.02655178,0
+D_M3base01_8,traction cartridge,0.00070218,-113.0,264.0,215.06187835,0
+D_strap01,traction cartridge,0.10754435,-121.0,265.342785,287.5762876,0
+D_bridge0,traction cartridge,0.03071178,-121.0,220.0,367.0,0
+D_upperpad0,traction cartridge,0.025,-121.0,220.0,363.0,0
+D_M3top10_-8,traction cartridge,0.00105187,81.0,176.0,367.02655178,0
+D_M3base10_-8,traction cartridge,0.00070218,81.0,176.0,215.06187835,0
+D_M3top10_8,traction cartridge,0.00105187,97.0,176.0,367.02655178,0
+D_M3base10_8,traction cartridge,0.00070218,97.0,176.0,215.06187835,0
+D_strap10,traction cartridge,0.09145043,89.0,175.7658363,289.4375563,0
+D_M3top11_-8,traction cartridge,0.00105187,81.0,264.0,367.02655178,0
+D_M3base11_-8,traction cartridge,0.00070218,81.0,264.0,215.06187835,0
+D_M3top11_8,traction cartridge,0.00105187,97.0,264.0,367.02655178,0
+D_M3base11_8,traction cartridge,0.00070218,97.0,264.0,215.06187835,0
+D_strap11,traction cartridge,0.10754435,89.0,265.342785,287.5762876,0
+D_bridge1,traction cartridge,0.03071178,89.0,220.0,367.0,0
+D_upperpad1,traction cartridge,0.025,89.0,220.0,363.0,0
+D_sled,traction cartridge,0.40177114,25.4581505,220.0071254,215.7303207,0
+D_pad,traction cartridge,0.075,-16.0,220.0,217.0,0
+Lbackup_M6_22,running gear,0.00873819,25.2,116.13017878,22.0,0
+Lbackup_M6_62,running gear,0.00873819,25.2,116.13017878,62.0,0
+Lbackup_plate,running gear,0.12144477,25.2,114.68236884,42.0,0
+Rbackup_M6_22,running gear,0.00873819,25.2,-116.13017878,22.0,0
+Rbackup_M6_62,running gear,0.00873819,25.2,-116.13017878,62.0,0
+Rbackup_plate,running gear,0.12144477,25.2,-114.68236884,42.0,0
+pack_in_foam,traction cartridge,6.0,-16.0,220.0,290.5,0
+pack_side_half,traction cartridge,0.12,169.0,220.0,315.5,0
+pack_tail,traction cartridge,0.0,0.0,0.0,0.0,0
+charge_capped,traction cartridge,0.05,212.0,233.5,313.0,0
+charge_tail,traction cartridge,0.0,0.0,0.0,0.0,0
+M3_147_263,traction electronics and stops,0.00122537,147.0,232.4245283,263.0,0
+M3_191.5_328,traction electronics and stops,0.00122537,191.5,232.4245283,328.0,0
+M3_147_328,traction electronics and stops,0.00122537,147.0,232.4245283,328.0,0
+M3_191.5_263,traction electronics and stops,0.00122537,191.5,232.4245283,263.0,0
+foot151,traction electronics and stops,0.00072135,151.0,205.0,215.7259615,0
+foot188,traction electronics and stops,0.00072135,188.0,205.0,215.7259615,0
+backing,traction electronics and stops,0.08880261,170.1869828,209.4622026,285.0480148,0
+retaining_fork,traction electronics and stops,0.02217065,169.4163754,231.2909441,294.9973219,0
+load_side_half,traction cartridge,0.0,0.0,0.0,0.0,0
+load_tail,traction cartridge,0.12,169.0,192.6805912,236.815301,0
+S48_lug_0_-42,traction electronics and stops,0.00115781,-65.0,-42.0,242.85441168,0
+S48_lug_0_42,traction electronics and stops,0.00115781,-65.0,42.0,242.85441168,0
+S48_face_0_0_-30,traction electronics and stops,0.00082615,-60.87121169,-30.0,262.6,0
+S48_face_0_1_-30,traction electronics and stops,0.00082615,-60.87121169,-30.0,361.6,0
+S48_face_0_0_0,traction electronics and stops,0.00082615,-60.87121169,0.0,262.6,0
+S48_face_0_1_0,traction electronics and stops,0.00082615,-60.87121169,0.0,361.6,0
+S48_face_0_0_30,traction electronics and stops,0.00082615,-60.87121169,30.0,262.6,0
+S48_face_0_1_30,traction electronics and stops,0.00082615,-60.87121169,30.0,361.6,0
+S48_lug_1_-42,traction electronics and stops,0.00115781,-1.0,-42.0,242.85441168,0
+S48_lug_1_42,traction electronics and stops,0.00115781,-1.0,42.0,242.85441168,0
+S48_face_1_0_-30,traction electronics and stops,0.00082615,3.12878831,-30.0,262.6,0
+S48_face_1_1_-30,traction electronics and stops,0.00082615,3.12878831,-30.0,361.6,0
+S48_face_1_0_0,traction electronics and stops,0.00082615,3.12878831,0.0,262.6,0
+S48_face_1_1_0,traction electronics and stops,0.00082615,3.12878831,0.0,361.6,0
+S48_face_1_0_30,traction electronics and stops,0.00082615,3.12878831,30.0,262.6,0
+S48_face_1_1_30,traction electronics and stops,0.00082615,3.12878831,30.0,361.6,0
+S48_lug_2_-42,traction electronics and stops,0.00115781,63.0,-42.0,242.85441168,0
+S48_lug_2_42,traction electronics and stops,0.00115781,63.0,42.0,242.85441168,0
+S48_face_2_0_-30,traction electronics and stops,0.00082615,67.12878831,-30.0,262.6,0
+S48_face_2_1_-30,traction electronics and stops,0.00082615,67.12878831,-30.0,361.6,0
+S48_face_2_0_0,traction electronics and stops,0.00082615,67.12878831,0.0,262.6,0
+S48_face_2_1_0,traction electronics and stops,0.00082615,67.12878831,0.0,361.6,0
+S48_face_2_0_30,traction electronics and stops,0.00082615,67.12878831,30.0,262.6,0
+S48_face_2_1_30,traction electronics and stops,0.00082615,67.12878831,30.0,361.6,0
+S48_lug_3_-42,traction electronics and stops,0.00115781,127.0,-42.0,242.85441168,0
+S48_lug_3_42,traction electronics and stops,0.00115781,127.0,42.0,242.85441168,0
+S48_face_3_0_-30,traction electronics and stops,0.00082615,131.12878831,-30.0,262.6,0
+S48_face_3_1_-30,traction electronics and stops,0.00082615,131.12878831,-30.0,361.6,0
+S48_face_3_0_0,traction electronics and stops,0.00082615,131.12878831,0.0,262.6,0
+S48_face_3_1_0,traction electronics and stops,0.00082615,131.12878831,0.0,361.6,0
+S48_face_3_0_30,traction electronics and stops,0.00082615,131.12878831,30.0,262.6,0
+S48_face_3_1_30,traction electronics and stops,0.00082615,131.12878831,30.0,361.6,0
+rail49_L0,traction electronics and stops,0.02568926,-57.74729284,68.22174506,236.35259869,0
+tie49_L0,traction electronics and stops,0.00378861,-62.0,60.0,232.8108693,0
+rail49_L1,traction electronics and stops,0.03434456,61.87737724,68.08206845,236.37065971,0
+tie49_L1,traction electronics and stops,0.00378861,62.0,60.0,232.8108693,0
+link49_L0,traction electronics and stops,0.00226245,86.0,62.0,241.76038009,0
+link49_L1,traction electronics and stops,0.00226245,86.0,76.0,241.76038009,0
+dog49_L,traction electronics and stops,0.01148531,86.0,68.43580102,233.93486585,0
+lock49_L,traction electronics and stops,0.0035473,85.88488281,69.0,234.0,0
+rail49_R0,traction electronics and stops,0.02568926,-57.74729284,-68.22174506,236.35259869,0
+tie49_R0,traction electronics and stops,0.00378861,-62.0,-60.0,232.8108693,0
+rail49_R1,traction electronics and stops,0.03434456,61.87737724,-68.08206845,236.37065971,0
+tie49_R1,traction electronics and stops,0.00378861,62.0,-60.0,232.8108693,0
+link49_R0,traction electronics and stops,0.00226245,86.0,-62.0,241.76038009,0
+link49_R1,traction electronics and stops,0.00226245,86.0,-76.0,241.76038009,0
+dog49_R,traction electronics and stops,0.01148531,86.0,-68.43580102,233.93486585,0
+lock49_R,traction electronics and stops,0.0035473,85.88488281,-69.0,234.0,0
+tray49,traction electronics and stops,0.50295876,130.29944136,0.0,242.0,0
+B49_M4_0_180,traction cartridge,0.00152307,-188.5,-180.0,314.94065723,0
+B49_M4_0_244.5,traction cartridge,0.00152307,-188.5,-244.5,314.94065723,0
+B49_M4_0_309,traction cartridge,0.00152307,-188.5,-309.0,314.94065723,0
+B49_M4_1_180,traction cartridge,0.00152307,251.5,-180.0,314.94065723,0
+B49_M4_1_244.5,traction cartridge,0.00152307,251.5,-244.5,314.94065723,0
+B49_M4_1_309,traction cartridge,0.00152307,251.5,-309.0,314.94065723,0
+B49_lid,traction cartridge,0.29738488,31.5,-249.40145865,317.33933784,0
+wheel_-202_-236,running gear,5.0,-202.0,-236.0,67.5,0
+wheel_-202_236,running gear,5.0,-202.0,236.0,67.5,0
+wheel_176_-236,running gear,5.0,176.0,-236.0,67.5,0
+wheel_176_236,running gear,5.0,176.0,236.0,67.5,0

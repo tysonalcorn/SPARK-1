@@ -1,0 +1,9 @@
+# R55 independent R1 tabletop check
+
+**Keep the station offboard and unloaded.** Its model uses the 62-part S49F drawer. A separate EE52 controller cannot inherit the mass, contact geometry or service results.
+
+* **Load transfer.** Continuous azimuth gives +7.76 mm bare and +10.99 mm nose-loaded at 0.5g after the worst single rail loss. The original 5° grid gives +11.01 mm loaded. If the fifth rail does not bear, loss of L1 drives that loaded result to **−11.95 mm**. Verify center contact under build tolerances and deflection. Loss of an entire side already fails at rest.
+* **Anchorage.** The 960 rectangular corner cases reproduce −24.55 N uplift through +179.73 N compression and 0.762 Nm yaw. Correct the station text from 53.09 to **53.46 N** transverse demand at 10.904 kg and 0.5g. Ten rail screw deviations leave a negative tip allowance down to −0.10 mm. A protruding screw can invalidate the assumed fully backed platen.
+* **Impact.** With 2.35 mm free play and 0.10 mm stopping displacement, a triangular force–displacement response doubles the reported average. The bare strip screen reaches 398 MPa. With the reassigned 2.10 kg nose provision, it reaches 659 MPa. The latter implies 14.52 kN at the assumed 5.7× one-bolt pry factor, above the conditional 13.8 kN proof comparison. A surviving bolt may pivot. At 240 MPa the loaded strip would require at least 0.297 mm controlled travel in this model, before local damage or design margin. These estimates reject restraint credit and do not predict actual peaks.
+
+Require independent capture before transfer, positive foundation and anti-lift reactions, and measured keeper response with single faults. No physical authorization. Run `python3 -B bench.py` in report. The optional foundation table checks every computed reaction against the frozen archive.

@@ -1,0 +1,49 @@
+boundary,omitted,rail_horizontal_g,adverse_deg,support_margin_mm,external_moment_Nm,inside,release
+bare,none,0,0,66.0,0.0,1,0
+bare,none,0.25,90,51.10833169554566,0.0,1,0
+bare,none,0.5,90,36.216663391091316,0.0,1,0
+bare,L0,0,0,37.54067160319087,0.0,1,0
+bare,L0,0.25,125,22.649019102816137,0.0,1,0
+bare,L0,0.5,125,7.757366602441419,0.0,1,0
+bare,L1,0,0,60.97894892074268,0.0,1,0
+bare,L1,0.25,75,46.09613134243542,0.0,1,0
+bare,L1,0.5,75,31.21331376412816,0.0,1,0
+bare,R0,0,0,37.54067160319087,0.0,1,0
+bare,R0,0.25,235,22.64901910281614,0.0,1,0
+bare,R0,0.5,235,7.757366602441415,0.0,1,0
+bare,R1,0,0,60.97894892074268,0.0,1,0
+bare,R1,0.25,285,46.09613134243543,0.0,1,0
+bare,R1,0.5,285,31.21331376412816,0.0,1,0
+bare,C,0,0,66.0,0.0,1,0
+bare,C,0.25,90,51.10833169554566,0.0,1,0
+bare,C,0.5,90,36.216663391091316,0.0,1,0
+bare,L,0,0,-18.310011647786446,0.5747347964620528,0,0
+bare,L,0.25,105,-33.195819342770555,1.0419869107873998,0,0
+bare,L,0.5,105,-48.08162703775466,1.509239025112747,0,0
+bare,R,0,0,-18.310011647786446,0.5747347964620528,0,0
+bare,R,0.25,255,-33.19581934277055,1.0419869107873996,0,0
+bare,R,0.5,255,-48.08162703775466,1.509239025112747,0,0
+existing reserve placed in nose,none,0,0,66.0,0.0,1,0
+existing reserve placed in nose,none,0.25,90,49.777872156831734,0.0,1,0
+existing reserve placed in nose,none,0.5,90,33.55574431366347,0.0,1,0
+existing reserve placed in nose,L0,0,0,66.0,0.0,1,0
+existing reserve placed in nose,L0,0.25,90,49.777872156831734,0.0,1,0
+existing reserve placed in nose,L0,0.5,90,33.55574431366347,0.0,1,0
+existing reserve placed in nose,L1,0,0,43.43800352190667,0.0,1,0
+existing reserve placed in nose,L1,0.25,75,27.22551715128047,0.0,1,0
+existing reserve placed in nose,L1,0.5,75,11.013030780654248,0.0,1,0
+existing reserve placed in nose,R0,0,0,66.0,0.0,1,0
+existing reserve placed in nose,R0,0.25,90,49.777872156831734,0.0,1,0
+existing reserve placed in nose,R0,0.5,90,33.55574431366347,0.0,1,0
+existing reserve placed in nose,R1,0,0,43.43800352190667,0.0,1,0
+existing reserve placed in nose,R1,0.25,285,27.22551715128047,0.0,1,0
+existing reserve placed in nose,R1,0.5,285,11.013030780654262,0.0,1,0
+existing reserve placed in nose,C,0,0,66.0,0.0,1,0
+existing reserve placed in nose,C,0.25,90,49.777872156831734,0.0,1,0
+existing reserve placed in nose,C,0.5,90,33.55574431366347,0.0,1,0
+existing reserve placed in nose,L,0,0,-4.3943903794446975,0.22843388309368629,0,0
+existing reserve placed in nose,L,0.25,105,-20.61013401138012,1.0713779470579836,0,0
+existing reserve placed in nose,L,0.5,105,-36.82587764331555,1.9143220110222814,0,0
+existing reserve placed in nose,R,0,0,-4.3943903794446975,0.22843388309368629,0,0
+existing reserve placed in nose,R,0.25,255,-20.61013401138012,1.0713779470579836,0,0
+existing reserve placed in nose,R,0.5,255,-36.82587764331555,1.9143220110222814,0,0

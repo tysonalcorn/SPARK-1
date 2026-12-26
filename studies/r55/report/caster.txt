@@ -1,0 +1,50 @@
+original IDs matched 2345 different bounds or volume []
+body 2345 outer mm 629.7 630.0 1219.2
+placements, checks, hits 2345 158 []
+placements, checks, hits 2394 390 []
+placements, checks, hits 2332 70 []
+L outer radius relative to bracket
+sweep r, gap, common 69.31124 1.487137 0
+sweep r, gap, common 70.5 0.298376 0
+sweep r, gap, common 70.8 0.0 0.00042
+sweep r, gap, common 72 0.0 226.42374
+tread angle and gap 90 18.125
+tread angle and gap 76.7595 3.094601
+fork angle, lower socket clear indices, late top obstructions 0 [2, 3] ['D_floor', 'D_guide0', 'D_pad', 'D_sled']
+fork angle, lower socket clear indices, late top obstructions 180 [0, 1] ['D_floor', 'D_guide0', 'D_pad', 'D_sled']
+clock deg, X shift, full angle vs wall mm3 0 0 0
+clock deg, X shift, full angle vs wall mm3 0.1 0.05 0.162137
+clock deg, X shift, full angle vs wall mm3 0.125 0 0
+clock deg, X shift, full angle vs wall mm3 0.13 0 0.032563
+clock deg, X shift, full angle vs wall mm3 0 0.15 0.289917
+tail driver radius and hits 3.15 []
+tail driver radius and hits 5 ['W9_L_tail_door', 'W9_L_tail_door']
+swept part boxes per side, candidate pairs and hits 27 1 []
+withdrawal, contact to wall gap mm 0 0.0
+withdrawal, contact to wall gap mm 0.15 0.14
+withdrawal, contact to wall gap mm 1.5 0.14
+withdrawal, contact to wall gap mm 2.94 0.14
+withdrawal, contact to wall gap mm 3.1 0.205183
+R outer radius relative to bracket
+sweep r, gap, common 69.31124 1.487137 0
+sweep r, gap, common 70.5 0.298376 0
+sweep r, gap, common 70.8 0.0 0.00042
+sweep r, gap, common 72 0.0 226.42374
+tread angle and gap 90 18.125
+tread angle and gap 76.7595 3.094601
+fork angle, lower socket clear indices, late top obstructions 0 [2, 3] ['U_floor', 'U_guide0', 'U_pad', 'U_pan']
+fork angle, lower socket clear indices, late top obstructions 180 [0, 1] ['U_floor', 'U_guide0', 'U_pad', 'U_pan']
+clock deg, X shift, full angle vs wall mm3 0 0 0
+clock deg, X shift, full angle vs wall mm3 0.1 0.05 0.162137
+clock deg, X shift, full angle vs wall mm3 0.125 0 0
+clock deg, X shift, full angle vs wall mm3 0.13 0 0.032563
+clock deg, X shift, full angle vs wall mm3 0 0.15 0.289917
+tail driver radius and hits 3.15 []
+tail driver radius and hits 5 ['W9_R_tail_door', 'W9_R_tail_door']
+swept part boxes per side, candidate pairs and hits 27 1 []
+withdrawal, contact to wall gap mm 0 0.0
+withdrawal, contact to wall gap mm 0.15 0.14
+withdrawal, contact to wall gap mm 1.5 0.14
+withdrawal, contact to wall gap mm 2.94 0.14
+withdrawal, contact to wall gap mm 3.1 0.205183
+nominal pilot clearance and limiting angle deg 0.14 0.12669904925121167

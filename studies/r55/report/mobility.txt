@@ -1,0 +1,13 @@
+new caster pair kg, difference from fixed, saving vs four, loaded CG 4.32029656 0.51833784 6.43893786 103.55809818 [22.193304967525417, -24.09047577070011, 380.0981860169957]
+vehicle occurrences, pivot diameter with allowance 2389 1115.871005328506
+door +/- deg, fixed worst mm, best constant lateral shift (+Y), room then 0 34.69999999999999 31.849999999999994 66.54999999999995
+door +/- deg, fixed worst mm, best constant lateral shift (+Y), room then 5 5.9112612158237425 29.885840942752367 35.79710215857608
+door +/- deg, fixed worst mm, best constant lateral shift (+Y), room then 10 -24.179781539905434 28.844401736312307 4.664620196406872
+FR loss deg, deficit mm, moment Nm, point catch angle deg, potential J 0.0 66.25479644322077 67.28559012439162 0.5573553002414966 0.6727862981716914
+FR loss deg, deficit mm, moment Nm, point catch angle deg, potential J 315.9225900477588 70.43181020799261 71.52758996754618 0.5410360548338369 0.692624764627028
+FR loss deg, deficit mm, moment Nm, point catch angle deg, potential J 0.0 111.27160958454944 113.00277590322884 0.5573553002414966 1.1176339073610202
+FR loss deg, deficit mm, moment Nm, point catch angle deg, potential J 315.9225900477588 115.31054130919297 117.10454542262752 0.5410360548338369 1.1231198085474088
+support, zero front endpoint, peak rear kg, twice > 100 kg 1296 192 53.39460684334388 123
+pivot near-static, midpoint OK, endpoints plus midpoint OK 108 108 65
+edge rows, failed, peak torque Nm, max mu, phase at .65 and .8 2592 2127 38.58539983778457 1.6909835047244144 22.53598382223548 18.310486855566324
+arrest pair n, pass, single n, force-only, balanced, peak wheel Nm, unresolved yaw Nm 7776 6535 15552 13245 0 3.1048759762514035 20.93573515415232

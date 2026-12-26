@@ -1,0 +1,28 @@
+L29 replacement vector kg / centroid [1.544675196173794, -7.324363651286486e-15, 7.25051603127966e-15, 925.2068879045413]
+rotary change from L28 locked -2.2310958138262063
+stationary EE52 future before head substitution [99.81242279374119, 23.048326348391587, -25.51951885631764, 359.76564290369515]
+G51 plus L29 no EE52 [101.3270023661738, 22.681974211966953, -24.620918376313163, 368.3436294512269]
+G51 L29 EE52 future arithmetic only [101.35709798991498, 22.69707144143656, -25.1306031456531, 368.3829285538165]
+yaw comparison EE52 future before head substitution [103.58819380374119, 22.208219007166186, -24.589336993596163, 380.13322362561]
+Vref low high minimum W@4.5A 42.0 39.128 43.872 176.076
+Vref low high minimum W@4.5A 44.0 41.128 45.872 185.076
+Vref low high minimum W@4.5A 45.0 42.128 46.872 189.576
+Vref low high minimum W@4.5A 46.0 43.128 47.872 194.076
+Vref low high minimum W@4.5A 48.0 45.128 49.872 203.076
+minimum ref for 196.8 W low corner 46.605333333333334 maximum ref for high 46.128
+24 V at 9 A, adverse -1% set only 23.759999999999998 213.83999999999997
+STEP discrepancy U_aft_lid52 1.90456 6.944018 ppm
+would overwrite without namespacing ['rail']
+counts retired retained added total 29 2355 32 2387
+new occupied-state pairs and positive volumes 156 []
+U_aft_lid52 0 [('modules_D244.5_spacer', 3.0, 0), ('modules_D309_spacer', 3.0, 0)]
+U_aft_lid52 2 [('modules_D244.5_spacer', 0.17157, 0), ('modules_D309_spacer', 0.17157, 0)]
+U_aft_lid52 2.125 [('modules_D244.5_spacer', 0.0, 0.00732), ('modules_D309_spacer', 0.0, 0.00732)]
+U_aft_lid52 2.15 [('modules_D244.5_spacer', 0.0, 0.1583), ('modules_D309_spacer', 0.0, 0.1583)]
+U_aft_lid52 2.25 [('modules_D244.5_spacer', 0.0, 1.47203), ('modules_D309_spacer', 0.0, 1.47203)]
+U_fore_lid52 0 [('modules_U244.5_spacer', 3.0, 0), ('modules_U309_spacer', 3.0, 0)]
+U_fore_lid52 2 [('modules_U244.5_spacer', 0.17157, 0), ('modules_U309_spacer', 0.17157, 0)]
+U_fore_lid52 2.125 [('modules_U244.5_spacer', 0.0, 0.00674), ('modules_U309_spacer', 0.0, 0.00674)]
+U_fore_lid52 2.15 [('modules_U244.5_spacer', 0.0, 0.14575), ('modules_U309_spacer', 0.0, 0.14575)]
+U_fore_lid52 2.25 [('modules_U244.5_spacer', 0.0, 1.35497), ('modules_U309_spacer', 0.0, 1.35497)]
+rail vs rail bounds (-98.5, -98.5, 956.0, 98.5, 98.5, 980.7) (103.0, -76.8, 301.5, 169.0, -69.3, 336.5)
