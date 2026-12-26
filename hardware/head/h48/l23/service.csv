@@ -1,0 +1,185 @@
+operation,key,considered,broad,clashes,details,release,travel,assembly
+bench retract 0.1,J23_shell0,58,20,0,[],0,0.1,bench
+bench retract 0.25,J23_shell0,58,20,0,[],0,0.25,bench
+bench retract 0.5,J23_shell0,58,20,0,[],0,0.5,bench
+bench retract 1,J23_shell0,58,20,0,[],0,1,bench
+bench retract 2,J23_shell0,58,20,0,[],0,2,bench
+bench retract 4,J23_shell0,58,20,5,"[('H9_return_M3x10_1', 0.04912), ('H12_M3_0_1', 3.09652), ('H12_M3_1_0', 4.37611), ('H12_M3_1_1', 4.67628), ('H12_M3_2_0', 3.91644)]",0,4,bench
+bench retract 8,J23_shell0,58,19,5,"[('H9_return_M3x10_1', 4.62296), ('H12_M3_0_1', 10.10945), ('H12_M3_1_0', 8.83727), ('H12_M3_1_1', 8.24355), ('H12_M3_2_0', 9.75715)]",0,8,bench
+bench retract 12,J23_shell0,58,19,4,"[('H9_return_M3x10_1', 4.61291), ('H12_M3_0_1', 3.67133), ('H12_M3_1_0', 0.00734), ('H12_M3_2_0', 1.08541)]",0,12,bench
+bench retract 15,J23_shell0,58,17,1,"[('H9_return_M3x10_1', 1.06313)]",0,15,bench
+bench retract 20,J23_shell0,58,12,0,[],0,20,bench
+bench retract 25,J23_shell0,58,11,0,[],0,25,bench
+bench retract 30,J23_shell0,58,10,0,[],0,30,bench
+bench retract 40,J23_shell0,58,8,0,[],0,40,bench
+bench retract 50,J23_shell0,58,7,0,[],0,50,bench
+bench retract 60,J23_shell0,58,6,0,[],0,60,bench
+bench retract 75,J23_shell0,58,5,0,[],0,75,bench
+bench retract 90,J23_shell0,58,3,0,[],0,90,bench
+bench retract 105,J23_shell0,58,3,0,[],0,105,bench
+bench retract 120,J23_shell0,58,3,0,[],0,120,bench
+bench retract 140,J23_shell0,58,1,0,[],0,140,bench
+bench retract 160,J23_shell0,58,0,0,[],0,160,bench
+bench retract 180,J23_shell0,58,0,0,[],0,180,bench
+bench retract 200,J23_shell0,58,0,0,[],0,200,bench
+bench retract 0.1,J23_shell2,55,17,0,[],0,0.1,bench
+bench retract 0.25,J23_shell2,55,17,0,[],0,0.25,bench
+bench retract 0.5,J23_shell2,55,17,0,[],0,0.5,bench
+bench retract 1,J23_shell2,55,17,0,[],0,1,bench
+bench retract 2,J23_shell2,55,17,0,[],0,2,bench
+bench retract 4,J23_shell2,55,17,4,"[('H12_M3_4_1', 4.64473), ('H12_M3_5_0', 4.727), ('H12_M3_5_1', 4.5491), ('H12_M3_6_0', 3.91644)]",0,4,bench
+bench retract 8,J23_shell2,55,16,4,"[('H12_M3_4_1', 8.28829), ('H12_M3_5_0', 8.13935), ('H12_M3_5_1', 8.50521), ('H12_M3_6_0', 9.75715)]",0,8,bench
+bench retract 12,J23_shell2,55,16,1,"[('H12_M3_6_0', 1.08541)]",0,12,bench
+bench retract 15,J23_shell2,55,15,0,[],0,15,bench
+bench retract 20,J23_shell2,55,11,0,[],0,20,bench
+bench retract 25,J23_shell2,55,10,0,[],0,25,bench
+bench retract 30,J23_shell2,55,9,0,[],0,30,bench
+bench retract 40,J23_shell2,55,8,0,[],0,40,bench
+bench retract 50,J23_shell2,55,7,0,[],0,50,bench
+bench retract 60,J23_shell2,55,6,0,[],0,60,bench
+bench retract 75,J23_shell2,55,5,0,[],0,75,bench
+bench retract 90,J23_shell2,55,4,0,[],0,90,bench
+bench retract 105,J23_shell2,55,4,0,[],0,105,bench
+bench retract 120,J23_shell2,55,3,0,[],0,120,bench
+bench retract 140,J23_shell2,55,2,0,[],0,140,bench
+bench retract 160,J23_shell2,55,0,0,[],0,160,bench
+bench retract 180,J23_shell2,55,0,0,[],0,180,bench
+bench retract 200,J23_shell2,55,0,0,[],0,200,bench
+bench retract 0.1,J23_shell1,52,16,0,[],0,0.1,bench
+bench retract 0.25,J23_shell1,52,16,0,[],0,0.25,bench
+bench retract 0.5,J23_shell1,52,16,0,[],0,0.5,bench
+bench retract 1,J23_shell1,52,16,0,[],0,1,bench
+bench retract 2,J23_shell1,52,16,0,[],0,2,bench
+bench retract 4,J23_shell1,52,16,4,"[('H12_M3_2_1', 3.91644), ('H12_M3_3_0', 4.67628), ('H12_M3_3_1', 2.62791), ('H12_M3_4_0', 0.43881)]",0,4,bench
+bench retract 8,J23_shell1,52,15,4,"[('H12_M3_2_1', 9.75715), ('H12_M3_3_0', 8.24355), ('H12_M3_3_1', 9.90604), ('H12_M3_4_0', 1.03353)]",0,8,bench
+bench retract 12,J23_shell1,52,15,3,"[('H12_M3_2_1', 1.08541), ('H12_M3_3_1', 4.7957), ('H12_M3_4_0', 4.40284)]",0,12,bench
+bench retract 15,J23_shell1,52,14,1,"[('H12_M3_4_0', 3.52373)]",0,15,bench
+bench retract 20,J23_shell1,52,11,0,[],0,20,bench
+bench retract 25,J23_shell1,52,9,0,[],0,25,bench
+bench retract 30,J23_shell1,52,8,0,[],0,30,bench
+bench retract 40,J23_shell1,52,7,0,[],0,40,bench
+bench retract 50,J23_shell1,52,6,0,[],0,50,bench
+bench retract 60,J23_shell1,52,5,0,[],0,60,bench
+bench retract 75,J23_shell1,52,3,0,[],0,75,bench
+bench retract 90,J23_shell1,52,2,0,[],0,90,bench
+bench retract 105,J23_shell1,52,2,0,[],0,105,bench
+bench retract 120,J23_shell1,52,2,0,[],0,120,bench
+bench retract 140,J23_shell1,52,1,0,[],0,140,bench
+bench retract 160,J23_shell1,52,0,0,[],0,160,bench
+bench retract 180,J23_shell1,52,0,0,[],0,180,bench
+bench retract 200,J23_shell1,52,0,0,[],0,200,bench
+bench retract 0.1,J23_shell3,49,17,0,[],0,0.1,bench
+bench retract 0.25,J23_shell3,49,17,0,[],0,0.25,bench
+bench retract 0.5,J23_shell3,49,17,0,[],0,0.5,bench
+bench retract 1,J23_shell3,49,17,0,[],0,1,bench
+bench retract 2,J23_shell3,49,17,0,[],0,2,bench
+bench retract 4,J23_shell3,49,17,4,"[('H12_M3_0_0', 3.09652), ('H12_M3_6_1', 3.91644), ('H12_M3_7_0', 4.67628), ('H12_M3_7_1', 4.37611)]",0,4,bench
+bench retract 8,J23_shell3,49,16,5,"[('H9_return_M3x10_0', 0.20794), ('H12_M3_0_0', 10.10945), ('H12_M3_6_1', 9.75715), ('H12_M3_7_0', 8.24355), ('H12_M3_7_1', 8.83727)]",0,8,bench
+bench retract 12,J23_shell3,49,16,4,"[('H9_return_M3x10_0', 4.60355), ('H12_M3_0_0', 3.67133), ('H12_M3_6_1', 1.08541), ('H12_M3_7_1', 0.00734)]",0,12,bench
+bench retract 15,J23_shell3,49,16,1,"[('H9_return_M3x10_0', 2.07687)]",0,15,bench
+bench retract 20,J23_shell3,49,12,0,[],0,20,bench
+bench retract 25,J23_shell3,49,11,0,[],0,25,bench
+bench retract 30,J23_shell3,49,10,0,[],0,30,bench
+bench retract 40,J23_shell3,49,8,0,[],0,40,bench
+bench retract 50,J23_shell3,49,7,0,[],0,50,bench
+bench retract 60,J23_shell3,49,6,0,[],0,60,bench
+bench retract 75,J23_shell3,49,5,0,[],0,75,bench
+bench retract 90,J23_shell3,49,3,0,[],0,90,bench
+bench retract 105,J23_shell3,49,3,0,[],0,105,bench
+bench retract 120,J23_shell3,49,3,0,[],0,120,bench
+bench retract 140,J23_shell3,49,1,0,[],0,140,bench
+bench retract 160,J23_shell3,49,0,0,[],0,160,bench
+bench retract 180,J23_shell3,49,0,0,[],0,180,bench
+bench retract 200,J23_shell3,49,0,0,[],0,200,bench
+joint retract 0.1,J23_shell0,135,34,0,[],0,0.1,joint
+joint retract 0.25,J23_shell0,135,34,0,[],0,0.25,joint
+joint retract 0.5,J23_shell0,135,34,0,[],0,0.5,joint
+joint retract 1,J23_shell0,135,34,0,[],0,1,joint
+joint retract 2,J23_shell0,135,33,0,[],0,2,joint
+joint retract 4,J23_shell0,135,32,5,"[('H9_return_M3x10_1', 0.04912), ('H12_M3_0_1', 3.09652), ('H12_M3_1_0', 4.37611), ('H12_M3_1_1', 4.67628), ('H12_M3_2_0', 3.91644)]",0,4,joint
+joint retract 8,J23_shell0,135,31,5,"[('H9_return_M3x10_1', 4.62296), ('H12_M3_0_1', 10.10945), ('H12_M3_1_0', 8.83727), ('H12_M3_1_1', 8.24355), ('H12_M3_2_0', 9.75715)]",0,8,joint
+joint retract 12,J23_shell0,135,28,4,"[('H9_return_M3x10_1', 4.61291), ('H12_M3_0_1', 3.67133), ('H12_M3_1_0', 0.00734), ('H12_M3_2_0', 1.08541)]",0,12,joint
+joint retract 15,J23_shell0,135,24,1,"[('H9_return_M3x10_1', 1.06313)]",0,15,joint
+joint retract 20,J23_shell0,135,19,0,[],0,20,joint
+joint retract 25,J23_shell0,135,18,0,[],0,25,joint
+joint retract 30,J23_shell0,135,15,0,[],0,30,joint
+joint retract 40,J23_shell0,135,12,0,[],0,40,joint
+joint retract 50,J23_shell0,135,12,0,[],0,50,joint
+joint retract 60,J23_shell0,135,9,0,[],0,60,joint
+joint retract 75,J23_shell0,135,5,0,[],0,75,joint
+joint retract 90,J23_shell0,135,3,0,[],0,90,joint
+joint retract 105,J23_shell0,135,3,0,[],0,105,joint
+joint retract 120,J23_shell0,135,3,0,[],0,120,joint
+joint retract 140,J23_shell0,135,1,0,[],0,140,joint
+joint retract 160,J23_shell0,135,0,0,[],0,160,joint
+joint retract 180,J23_shell0,135,0,0,[],0,180,joint
+joint retract 200,J23_shell0,135,0,0,[],0,200,joint
+joint retract 0.1,J23_shell2,132,28,0,[],0,0.1,joint
+joint retract 0.25,J23_shell2,132,28,0,[],0,0.25,joint
+joint retract 0.5,J23_shell2,132,28,0,[],0,0.5,joint
+joint retract 1,J23_shell2,132,28,0,[],0,1,joint
+joint retract 2,J23_shell2,132,27,0,[],0,2,joint
+joint retract 4,J23_shell2,132,26,4,"[('H12_M3_4_1', 4.64473), ('H12_M3_5_0', 4.727), ('H12_M3_5_1', 4.5491), ('H12_M3_6_0', 3.91644)]",0,4,joint
+joint retract 8,J23_shell2,132,26,4,"[('H12_M3_4_1', 8.28829), ('H12_M3_5_0', 8.13935), ('H12_M3_5_1', 8.50521), ('H12_M3_6_0', 9.75715)]",0,8,joint
+joint retract 12,J23_shell2,132,23,1,"[('H12_M3_6_0', 1.08541)]",0,12,joint
+joint retract 15,J23_shell2,132,21,0,[],0,15,joint
+joint retract 20,J23_shell2,132,17,0,[],0,20,joint
+joint retract 25,J23_shell2,132,17,0,[],0,25,joint
+joint retract 30,J23_shell2,132,16,0,[],0,30,joint
+joint retract 40,J23_shell2,132,15,2,"[('1941-G28_R_web-1_-28', 28.44321), ('1943-G28_R_web-1', 746.04227)]",0,40,joint
+joint retract 50,J23_shell2,132,15,2,"[('1941-G28_R_web-1_-28', 28.34514), ('1943-G28_R_web-1', 958.59869)]",0,50,joint
+joint retract 60,J23_shell2,132,12,3,"[('1941-G28_R_web-1_-28', 14.1837), ('1942-G28_R_web-1_20', 4.14776), ('1943-G28_R_web-1', 757.84508)]",0,60,joint
+joint retract 75,J23_shell2,132,12,5,"[('1941-G28_R_web-1_-28', 12.62347), ('1942-G28_R_web-1_20', 9.05027), ('1943-G28_R_web-1', 162.78504), ('1951-G28_R_cup4', 28.33985), ('1955-G28_R_ring', 792.36661)]",0,75,joint
+joint retract 90,J23_shell2,132,10,5,"[('1450-R9_aft_cap', 367.3417), ('1902-G28_S_gauge', 144.2428), ('1950-G28_R_cup3', 2.04716), ('1955-G28_R_ring', 142.84959), ('1956-G28_R_cup', 341.90838)]",0,90,joint
+joint retract 105,J23_shell2,132,9,3,"[('1450-R9_aft_cap', 904.11167), ('1955-G28_R_ring', 2.59581), ('1956-G28_R_cup', 145.99235)]",0,105,joint
+joint retract 120,J23_shell2,132,4,1,"[('1450-R9_aft_cap', 1065.7787)]",0,120,joint
+joint retract 140,J23_shell2,132,3,1,"[('1450-R9_aft_cap', 859.22249)]",0,140,joint
+joint retract 160,J23_shell2,132,2,2,"[('969-R9_aft_line', 20.49384), ('1450-R9_aft_cap', 557.83291)]",0,160,joint
+joint retract 180,J23_shell2,132,3,3,"[('968-R9_aft_band', 29.79873), ('969-R9_aft_line', 1.96557), ('1450-R9_aft_cap', 45.24915)]",0,180,joint
+joint retract 200,J23_shell2,132,1,0,[],0,200,joint
+joint retract 0.1,J23_shell1,129,25,0,[],0,0.1,joint
+joint retract 0.25,J23_shell1,129,25,0,[],0,0.25,joint
+joint retract 0.5,J23_shell1,129,25,0,[],0,0.5,joint
+joint retract 1,J23_shell1,129,25,0,[],0,1,joint
+joint retract 2,J23_shell1,129,24,0,[],0,2,joint
+joint retract 4,J23_shell1,129,23,4,"[('H12_M3_2_1', 3.91644), ('H12_M3_3_0', 4.67628), ('H12_M3_3_1', 2.62791), ('H12_M3_4_0', 0.43881)]",0,4,joint
+joint retract 8,J23_shell1,129,23,4,"[('H12_M3_2_1', 9.75715), ('H12_M3_3_0', 8.24355), ('H12_M3_3_1', 9.90604), ('H12_M3_4_0', 1.03353)]",0,8,joint
+joint retract 12,J23_shell1,129,20,3,"[('H12_M3_2_1', 1.08541), ('H12_M3_3_1', 4.7957), ('H12_M3_4_0', 4.40284)]",0,12,joint
+joint retract 15,J23_shell1,129,18,1,"[('H12_M3_4_0', 3.52373)]",0,15,joint
+joint retract 20,J23_shell1,129,15,0,[],0,20,joint
+joint retract 25,J23_shell1,129,14,0,[],0,25,joint
+joint retract 30,J23_shell1,129,12,0,[],0,30,joint
+joint retract 40,J23_shell1,129,11,0,[],0,40,joint
+joint retract 50,J23_shell1,129,11,0,[],0,50,joint
+joint retract 60,J23_shell1,129,8,0,[],0,60,joint
+joint retract 75,J23_shell1,129,3,0,[],0,75,joint
+joint retract 90,J23_shell1,129,2,0,[],0,90,joint
+joint retract 105,J23_shell1,129,2,0,[],0,105,joint
+joint retract 120,J23_shell1,129,2,0,[],0,120,joint
+joint retract 140,J23_shell1,129,1,0,[],0,140,joint
+joint retract 160,J23_shell1,129,0,0,[],0,160,joint
+joint retract 180,J23_shell1,129,0,0,[],0,180,joint
+joint retract 200,J23_shell1,129,0,0,[],0,200,joint
+joint retract 0.1,J23_shell3,126,31,0,[],0,0.1,joint
+joint retract 0.25,J23_shell3,126,31,0,[],0,0.25,joint
+joint retract 0.5,J23_shell3,126,31,0,[],0,0.5,joint
+joint retract 1,J23_shell3,126,31,0,[],0,1,joint
+joint retract 2,J23_shell3,126,30,0,[],0,2,joint
+joint retract 4,J23_shell3,126,29,4,"[('H12_M3_0_0', 3.09652), ('H12_M3_6_1', 3.91644), ('H12_M3_7_0', 4.67628), ('H12_M3_7_1', 4.37611)]",0,4,joint
+joint retract 8,J23_shell3,126,28,5,"[('H9_return_M3x10_0', 0.20794), ('H12_M3_0_0', 10.10945), ('H12_M3_6_1', 9.75715), ('H12_M3_7_0', 8.24355), ('H12_M3_7_1', 8.83727)]",0,8,joint
+joint retract 12,J23_shell3,126,25,4,"[('H9_return_M3x10_0', 4.60355), ('H12_M3_0_0', 3.67133), ('H12_M3_6_1', 1.08541), ('H12_M3_7_1', 0.00734)]",0,12,joint
+joint retract 15,J23_shell3,126,23,1,"[('H9_return_M3x10_0', 2.07687)]",0,15,joint
+joint retract 20,J23_shell3,126,19,0,[],0,20,joint
+joint retract 25,J23_shell3,126,18,0,[],0,25,joint
+joint retract 30,J23_shell3,126,18,0,[],0,30,joint
+joint retract 40,J23_shell3,126,12,0,[],0,40,joint
+joint retract 50,J23_shell3,126,12,0,[],0,50,joint
+joint retract 60,J23_shell3,126,9,0,[],0,60,joint
+joint retract 75,J23_shell3,126,6,1,"[('1449-R9_fore_cap', 17.92424)]",0,75,joint
+joint retract 90,J23_shell3,126,4,1,"[('1449-R9_fore_cap', 562.14875)]",0,90,joint
+joint retract 105,J23_shell3,126,4,1,"[('1449-R9_fore_cap', 826.12745)]",0,105,joint
+joint retract 120,J23_shell3,126,4,1,"[('1449-R9_fore_cap', 362.73057)]",0,120,joint
+joint retract 140,J23_shell3,126,1,0,[],0,140,joint
+joint retract 160,J23_shell3,126,0,0,[],0,160,joint
+joint retract 180,J23_shell3,126,0,0,[],0,180,joint
+joint retract 200,J23_shell3,126,0,0,[],0,200,joint

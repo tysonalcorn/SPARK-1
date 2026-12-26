@@ -1,0 +1,27 @@
+Study only. G45 SHA256 da3f706ebae9e1cf98c349aaa32c97afa5fd4eb3ab9d8dd4dc1f4633a0428136
+overview / installed drive / access tools 1985 50 32
+contact xy, axle z mm [[-202.0, 236.0, 67.5], [176.0, 236.0, 67.5], [-202.0, -236.0, 67.5], [176.0, -236.0, 67.5]]
+new drive x complete body plus internal checks, mm3 (98, {})
+access gauges excluding leads x complete body, mm3 (58, {'Laft_1_driver/T8_L1_rear_L': 151.3442, 'Lfore_0_driver/S9_cap1': 77.631, 'Lfore_0_driver/T8_L1_front_L': 1715.6687, 'Lfore_1_driver/S9_cap1': 77.631, 'Lfore_1_driver/cowl_1': 1553.7445, 'Raft_1_driver/T8_L1_rear_R': 151.3442, 'Rfore_0_driver/S9_cap0': 77.631, 'Rfore_0_driver/T8_L1_front_R': 1715.6687, 'Rfore_1_driver/S9_cap0': 77.631, 'Rfore_1_driver/cowl_-1': 1553.7445})
+rear plate to rear-L tab mm 4.963526
+mate to fitted neighbor / second mate / plate / rail mm [1.0, 0.0, 3.5, 1.5]
+all leads drawn inward mm 25 x rest (8, {}) internal (0, {})
+all leads drawn inward mm 26.1 x rest (8, {}) internal (4, {'Laft_0_plug/Raft_0_plug': 10.7746, 'Laft_1_plug/Raft_1_plug': 10.7746, 'Lfore_0_plug/Rfore_0_plug': 10.7746, 'Lfore_1_plug/Rfore_1_plug': 10.7746})
+N20 reservation x 14 intersections mm3 (5, {'N20/D24_exclusion': 3511867.5288}) front plug gap mm 0.111874
+N20 reservation x 26 intersections mm3 (5, {'N20/D24_exclusion': 3511867.5288, 'N20/Lfore_0_plug': 5645.153, 'N20/Rfore_0_plug': 5645.153}) front plug gap mm 0.0
+case bottom mm flat / 2 mm down +1 deg local roll / margin at 6.35 10.0 6.06505 -0.28495
+settling to contact at 1 deg mm 1.71501
+outer toe geometric limit mm 7.2
+Front-right share feasible [0.114140,0.553146], nominal bilinear 0.310311, threshold at 23.6 Nm 0.525451
+6.35 mm torque Nm, bilinear x1.5 share / upper bound / 53% witness 21.06268 24.77146 23.79241
+53% witness wheel reactions N FR FL RR RL 522.9136 30.5796 22.8361 410.3001
+static FR, FL support loss misses mm 33.67649 2.31565
+full friction static margin mm mu=.6 + .01 grade -47.2618
+turn drag / total limit / zero net longitudinal force limit (Nm) 111.8838 104.7801 93.6429
+braked wheel tire torque at quarter weight, mu 0.35 Nm 5.82728
+unopposed moment Nm single side 22.2N, 1% grade 13.65374
+constant saturated force sensitivity: center stop ms, inferred yaw deg/s, first braked rail zero longitudinal speed ms, yaw then deg/s 39.1198 27.7019 12.6036 8.925
+M6 reference failures of 48 at 11.6 and 19.5 kN 20 5
+49.5kg, 2 screws, 5kN preload, 1.5 prying, toe max7.2, equiv N 13409.331
+N20 4h at 82W margin Wh 248.00, 7.8230h limit 73.629W, 82W margin -65.48Wh, with 4 hypothetical 10W brakes at 55% duty 90% efficiency other allowance 49.185W
+4 x 23.6Nm at 60mm/s ideal shaft sum 83.911W. Electrical input and brake release current unknown.

@@ -1,0 +1,14 @@
+L23 165 entries 77 CSV 16988 data rows
+S45 116 entries 58 CSV 37151 data rows
+G45 85 entries 48 CSV 9382 data rows
+EE46 41 entries 25 CSV 14355 data rows
+EE46A 41 entries 32 CSV 10821 data rows
+B60 common UPPER 54.3736627 523.8275092
+B60 common OLD 63.0376789 465.7387061
+B60 common OEM 114.3736627 303.0629558
+B60 common FOUR 99.6736627 344.9815062
+S45-L23 360 scheduled cases, maximum absolute mass or centroid difference 4.997637148562717e-08
+L23 versus S45 exact model True
+G45/L23 comparison {'old': '100.60821043', 'ref': '97.9342093', 'alternate': '98.31647085', 'increase': '0.38226155', 'total': '100.99047198', 'spare': '9.00952802', 'x': '10.01768602', 'y': '-24.98977794', 'z': '350.91205745', 'release': '0'}
+Nine S45 jobs 1061.9 g 116217 s, min edge reserve 14.482
+Distinct from four L23 jobs True

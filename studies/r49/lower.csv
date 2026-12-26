@@ -1,0 +1,33 @@
+scene,dims,grid,free,least_obstructions,xyz,least_example,release
+G45,252 87 87,4918780,0,2,-124 -107 35,1654-D24_exclusion 1825-T8_L0_rear_R,0
+G45,87 252 87,2183740,0,1,0 -158 35,1654-D24_exclusion,0
+G45,262 97 97,3928320,0,3,-156 -66 35,1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R,0
+G45,97 262 97,1562880,0,1,0 -158 35,1654-D24_exclusion,0
+G45,282 166 74,3402483,0,4,-156 -107 35,1612-T9_rear_R 1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R,0
+G45,166 282 74,1141875,0,3,-124 -158 35,1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R,0
+G45,300 180 89,2377224,0,8,-124 -158 35,1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R Rfore_0_plug Rfore_body Rfore_plate tool-Rfore_0_face-1 tool-Rfore_0_face1,0
+G45,180 300 89,441864,0,3,-124 -158 35,1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R,0
+G45,282 186 99,2103598,0,7,-132 -107 43,1612-T9_rear_R 1639-T9_rear_L 1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R tool-Lfore_0_face1 tool-Rfore_0_face1,0
+G45,186 282 99,770350,0,3,-124 -158 35,1654-D24_exclusion 1824-T8_L0_rear_L 1825-T8_L0_rear_R,0
+G46a,252 87 87,4918780,0,2,-124 -98 65,D24_exclusion T8_L0_rear_R,0
+G46a,87 252 87,2183740,0,3,0 -158 35,D24_exclusion Rbackup_stub Rwall,0
+G46a,262 97 97,3928320,0,3,-156 -66 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R,0
+G46a,97 262 97,1562880,0,4,0 -158 41,D24_exclusion Rbackup_stub Rwall new-Rtie_1_54,0
+G46a,282 166 74,3402483,0,6,-156 -107 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_L0_rear_R_0_M3 T9_L0_rear_R_0_clip T9_rear_R,0
+G46a,166 282 74,1141875,0,5,-124 -158 69,D24_exclusion Lwall Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46a,300 180 89,2377224,0,9,-124 -98 65,D24_exclusion Lfore_0_plug Rfore_0_plug T8_L0_rear_L T8_L0_rear_R tool-Lfore_0_face1 tool-Lfore_0_mate tool-Rfore_0_face1 tool-Rfore_0_mate,0
+G46a,180 300 89,441864,0,7,-109 -158 51,D24_exclusion Lbackup_stub Lwall Rbackup_stub Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46a,282 186 99,2103598,0,7,-132 -98 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_rear_L T9_rear_R tool-Lfore_0_face1 tool-Rfore_0_face1,0
+G46a,186 282 99,770350,0,9,-109 -158 48,D24_exclusion Lbackup_inboard Lbackup_stub Lwall Rbackup_inboard Rbackup_stub Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46b,252 87 87,4918780,0,2,-124 -98 65,D24_exclusion T8_L0_rear_R,0
+G46b,87 252 87,2183740,0,3,0 -158 51,D24_exclusion Rbackup_stub Rwall,0
+G46b,262 97 97,3928320,0,3,-156 -66 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R,0
+G46b,97 262 97,1562880,0,4,-109 -158 35,D24_exclusion Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46b,282 166 74,3402483,0,6,-156 -107 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_L0_rear_R_0_M3 T9_L0_rear_R_0_clip T9_rear_R,0
+G46b,166 282 74,1141875,0,5,-124 -158 69,D24_exclusion Lwall Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46b,300 180 89,2377224,0,9,-124 -98 65,D24_exclusion Lfore_0_plug Rfore_0_plug T8_L0_rear_L T8_L0_rear_R tool-Lfore_0_face1 tool-Lfore_0_mate tool-Rfore_0_face1 tool-Rfore_0_mate,0
+G46b,180 300 89,441864,0,7,-109 -158 51,D24_exclusion Lbackup_stub Lwall Rbackup_stub Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46b,282 186 99,2103598,0,7,-132 -98 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_rear_L T9_rear_R tool-Lfore_0_face1 tool-Rfore_0_face1,0
+G46b,186 282 99,770350,0,9,-109 -158 48,D24_exclusion Lbackup_inboard Lbackup_stub Lwall Rbackup_inboard Rbackup_stub Rwall T8_L0_rear_L T8_L0_rear_R,0
+G46b-no-tools,252 87 87,4918780,0,2,-124 -98 65,D24_exclusion T8_L0_rear_R,0
+G46b-no-tools,282 166 74,3402483,0,4,-132 -107 65,D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_rear_R,0

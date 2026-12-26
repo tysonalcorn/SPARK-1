@@ -1,0 +1,16 @@
+Explicit skips by moving ID [('1446-T8_U2_rear_R', 184), ('1447-T8_U2_front_R', 184), ('994-T8_U2_front_L', 184), ('995-T8_U2_rear_L', 184), ('J23_shell0', 794), ('J23_shell1', 796), ('J23_shell2', 793), ('J23_shell3', 795)]
+Reconciled all early AABB pairs 5270
+checked 25 poses including 2227 pairs
+checked 50 poses including 3819 pairs
+checked 75 poses including 4921 pairs
+checked 100 poses including 5488 pairs
+checked 125 poses including 5836 pairs
+checked 150 poses including 6040 pairs
+checked 175 poses including 6088 pairs
+checked 200 poses including 6121 pairs
+bare quadrant vs retained 12 nonempty poses, 766 CAD pairs, 2 poses blocked
+before crown 68 nonempty poses, 784 CAD pairs, 0 poses blocked
+before shoulder 78 nonempty poses, 4486 CAD pairs, 0 poses blocked
+collar vs ledges and shoulder 28 nonempty poses, 63 CAD pairs, 15 poses blocked
+web 14 nonempty poses, 22 CAD pairs, 0 poses blocked
+All included hits agree. Late ledge-only isolated crops excluded.

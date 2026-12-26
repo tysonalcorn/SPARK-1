@@ -1,0 +1,24 @@
+retained target 252 87 87 largest X span and witness XYZ [57.5, 97.5, -0.4, 65.0]
+retained target 87 252 87 largest X span and witness XYZ [10.5, -270, -126.8, 65.0]
+retained target 262 97 97 largest X span and witness XYZ [57.5, 97.5, -0.4, 65.0]
+retained target 97 262 97 largest X span and witness XYZ [10.5, -270, -125.2, 65.0]
+retained target 282 166 74 largest X span and witness XYZ [57.5, 97.5, -107.0, 65.0]
+retained target 166 282 74 largest X span and witness XYZ [10.5, -270, -156.8, 65.0]
+wrenches reserved target 252 87 87 largest X span and witness XYZ [47.0, -270, -50.0, 103.0]
+wrenches reserved target 87 252 87 largest X span and witness XYZ [10.5, -270, -126.8, 65.0]
+wrenches reserved target 262 97 97 largest X span and witness XYZ [33.0, 97.5, -0.4, 65.0]
+wrenches reserved target 97 262 97 largest X span and witness XYZ [10.5, -270, -128.8, 65.0]
+wrenches reserved target 282 166 74 largest X span and witness XYZ [46.0, -270, -98.0, 103.0]
+wrenches reserved target 166 282 74 largest X span and witness XYZ [10.5, -270, -158, 35]
+warm mixed3 42 sum independent Ah, nominal Ah at 0.60 each supply 14.2619 15.429 8.341
+warm mixed4 42 sum independent Ah, nominal Ah at 0.60 each supply 18.9711 20.469 11.149
+warm survey 42 sum independent Ah, nominal Ah at 0.60 each supply 43.5685 50.014 22.601
+stress mixed3 42 sum independent Ah, nominal Ah at 0.60 each supply 22.2097 22.863 14.153
+stress mixed4 42 sum independent Ah, nominal Ah at 0.60 each supply 29.5943 30.391 18.933
+stress survey 42 sum independent Ah, nominal Ah at 0.60 each supply 66.2641 72.277 38.163
+warm mixed3 52 sum independent Ah, nominal Ah at 0.60 each supply 11.4614 12.39 6.713
+warm mixed4 52 sum independent Ah, nominal Ah at 0.60 each supply 15.2461 16.438 8.973
+warm survey 52 sum independent Ah, nominal Ah at 0.60 each supply 34.9789 40.119 18.179
+stress mixed3 52 sum independent Ah, nominal Ah at 0.60 each supply 17.8124 18.32 11.368
+stress mixed4 52 sum independent Ah, nominal Ah at 0.60 each supply 23.7352 24.351 15.207
+stress survey 52 sum independent Ah, nominal Ah at 0.60 each supply 53.0772 57.836 30.626

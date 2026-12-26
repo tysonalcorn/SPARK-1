@@ -1,0 +1,12 @@
+11 EE46 source identities checked directly against S45, G45 and L23.
+EE46 BREP 2024. Old N9 entries 40 J23 shell entries 0
+G45 L23 N40 kg x y z 100.99047198 10.01768602 -24.98977794 350.91205745
+Corner load cutoff / nonnegative upper / midpoint 0.5233395623338526 0.5529444447881356 0.5381420035609941 Nm 24.22851759472579 FR FL RR RL in N 532.964 22.532 14.66 420.222
+Support loss outside triangle FR FL mm 33.587 2.345
+Longitudinal zero-sum moment cap vs lateral scrub sensitivity Nm 94.04096690092899 112.30888924563841
+Aggregate mass limit in this 6.35 mm corner screen if share may reach upper, constant CG kg 95.88332319453032
+EE46 L23 H20 kg x y z 97.15243953 8.90586479 -25.27992214 344.90558342
+Corner load cutoff / nonnegative upper / midpoint 0.545297059758826 0.5535591570762711 0.5494281084175485 Nm 23.768739871238118 FR FL RR RL in N 523.462 8.121 3.936 417.221
+Support loss outside triangle FR FL mm 32.901 1.296
+Longitudinal zero-sum moment cap vs lateral scrub sensitivity Nm 90.34264840233686 108.04071272465356
+Aggregate mass limit in this 6.35 mm corner screen if share may reach upper, constant CG kg 95.78274728895158

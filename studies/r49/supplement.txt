@@ -1,0 +1,15 @@
+Support and head kg 7.14854182 4.439012419999997 4.654805492999999 6.076480054999988
+Rotor delta g, hub reserve g 3.6852569999999973 128.153497
+80 gauge kg xyz 103.013127 8.803746 -23.841753 339.728045 FR cutoff/corner upper 0.51243 0.55051 critical Nm 25.2495
+80 catalog kg xyz 102.884973 8.814712 -23.87145 339.026392 FR cutoff/corner upper 0.5131 0.55058 critical Nm 25.2208
+80 revised rotor + catalog kg xyz 102.888658 8.814396 -23.870595 339.046754 FR cutoff/corner upper 0.51309 0.55057 critical Nm 25.2217
+90 gauge kg xyz 103.443127 8.714773 -24.835903 342.18173 FR cutoff/corner upper 0.51016 0.55262 critical Nm 25.4465
+90 catalog kg xyz 103.314973 8.725583 -24.86671 341.486042 FR cutoff/corner upper 0.51083 0.55268 critical Nm 25.4178
+90 revised rotor + catalog kg xyz 103.318658 8.725272 -24.865823 341.506231 FR cutoff/corner upper 0.51081 0.55268 critical Nm 25.4187
+Matched offset retained pose masses and moments 10
+Swept upper groups x item modes 198 AABB pairs 7920
+G45 22831114 translations, min blockers by shape [2, 1, 3, 1, 4, 3, 8, 3, 7, 3]
+G46a 22831114 translations, min blockers by shape [2, 3, 3, 4, 6, 5, 9, 7, 7, 9]
+G46b 22831114 translations, min blockers by shape [2, 3, 3, 4, 6, 5, 9, 7, 7, 9]
+Installed only (252, 87, 87) [4918780, np.int64(0), 2, '-124 -98 65', 'D24_exclusion T8_L0_rear_R']
+Installed only (282, 166, 74) [3402483, np.int64(0), 4, '-132 -107 65', 'D24_exclusion T8_L0_rear_L T8_L0_rear_R T9_rear_R']

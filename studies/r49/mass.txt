@@ -1,0 +1,15 @@
+Mass and centroid mm 4.654805494419676 [ 14.33205931  -2.68400619 973.69437641] kit kg 0.45119247341968466 difference kg -0.09673844758031791
+('OEM', 'B60', 'mid', 'park', 'common', '0.5') 114.3736626554197 303.0629558395874
+('OEM', 'B60', 'mid', 'button1371.6', 'common', '0.5') 114.3736626554197 318.49751048554475
+('OEM', 'N40', 'mid', 'park', 'common', '0.5') 113.0164708554197 302.7906004996622
+('OEM', 'N40', 'mid', 'button1371.6', 'common', '0.5') 113.0164708554197 318.4105055713485
+1080 cases, maximum mass and moment error in kg and kg mm [1.41968570e-09 1.99406713e-09 3.18595994e-09 1.29745968e-06]
+low head without brake 5.067805494419677
+mid head without brake 5.583805494419677
+high head without brake 6.469805494419676
+3.8 kg at Z 1086.5 bearing screen 3.9917351083930677 kg at screen 3 5.056197803964552 separate yaw 16.7693715
+3.8 kg at Z 1130.0 bearing screen 3.3795550723701764 kg at screen 3 4.280769758335556 separate yaw 16.7693715
+50 N single sector load, upper bolt, N 257.99999999999994 seat MPa 12.002038821398317
+50 N applies moment after losing high/low screw (N m) 3.8699999999999997 3.1199999999999997
+Unanchored 300 mm table, eccentric 70.71mm toward push, force at tip screen 14.50073264534197
+50 N push and eccentric gravity (Nm) 22.98270711264164 vs centered restoring 10.018374674720526

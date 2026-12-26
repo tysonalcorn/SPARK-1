@@ -1,0 +1,22 @@
+name,shift_mm,count,details,release
+feed before saddle,0,0,[],0
+feed before saddle,1,0,[],0
+feed before saddle,1.4,0,[],0
+feed before saddle,1.6,2,"[('J23_shell1', 3.44), ('J23_shell2', 3.47)]",0
+feed before saddle,2,2,"[('J23_shell1', 17.202), ('J23_shell2', 17.349)]",0
+feed before saddle,3,2,"[('J23_shell1', 51.606), ('J23_shell2', 52.047)]",0
+feed before saddle,4,2,"[('J23_shell1', 86.01), ('J23_shell2', 86.745)]",0
+feed through crown,0,0,[],0
+feed through crown,1,0,[],0
+feed through crown,1.4,0,[],0
+feed through crown,1.6,0,[],0
+feed through crown,2,0,[],0
+feed through crown,3,1,"[('crown', 1.388)]",0
+feed through crown,4,1,"[('crown', 13.702)]",0
+seal installed,0,2,"[('split-1', 21.374), ('split1', 21.374)]",0
+seal installed,1,2,"[('split-1', 4.242), ('split1', 55.594)]",0
+seal installed,1.4,2,"[('split-1', 1.196), ('split1', 75.596)]",0
+seal installed,1.6,2,"[('split-1', 0.387), ('split1', 87.332)]",0
+seal installed,2,1,"[('split1', 115.236)]",0
+seal installed,3,2,"[('crown', 1.388), ('split1', 217.504)]",0
+seal installed,4,2,"[('crown', 13.702), ('split1', 313.587)]",0

@@ -1,0 +1,28 @@
+set_name,group,top,bottom,z_gap,bounds_flags,first,release
+drive installed,cart,223.0,249.0,26.0,0,[],0
+drive installed,cap,223.0,279.0,56.0,0,[],0
+drive installed,shoe support,223.0,242.5,19.5,0,[],0
+drive installed,bed,223.0,216.0,-7.0,0,[],0
+drive installed,fixture,223.0,272.0,49.0,0,[],0
+drive installed,bank,223.0,448.0,225.0,0,[],0
+drive installed,rackAM,223.0,346.0,123.0,0,[],0
+drive installed,rackHC,223.0,452.0,229.0,0,[],0
+drive installed,rackB5,223.0,454.0,231.0,0,[],0
+new drivers,cart,69.0,249.0,180.0,0,[],0
+new drivers,cap,69.0,279.0,210.0,0,[],0
+new drivers,shoe support,69.0,242.5,173.5,0,[],0
+new drivers,bed,69.0,216.0,147.0,0,[],0
+new drivers,fixture,69.0,272.0,203.0,0,[],0
+new drivers,bank,69.0,448.0,379.0,0,[],0
+new drivers,rackAM,69.0,346.0,277.0,0,[],0
+new drivers,rackHC,69.0,452.0,383.0,0,[],0
+new drivers,rackB5,69.0,454.0,385.0,0,[],0
+station tool and mate,cart,286.0,249.0,-37.0,0,[],0
+station tool and mate,cap,286.0,279.0,-7.0,0,[],0
+station tool and mate,shoe support,286.0,242.5,-43.5,0,[],0
+station tool and mate,bed,286.0,216.0,-70.0,0,[],0
+station tool and mate,fixture,286.0,272.0,-14.0,0,[],0
+station tool and mate,bank,286.0,448.0,162.0,0,[],0
+station tool and mate,rackAM,286.0,346.0,60.0,0,[],0
+station tool and mate,rackHC,286.0,452.0,166.0,0,[],0
+station tool and mate,rackB5,286.0,454.0,168.0,0,[],0

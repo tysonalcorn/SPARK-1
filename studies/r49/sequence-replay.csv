@@ -1,0 +1,201 @@
+group,stage,moving,shift,pairs,hits,objects,release
+order-detail,bare quadrant vs retained,1446-T8_U2_rear_R,1.0,67,0,{},0
+order-detail,bare quadrant vs retained,1446-T8_U2_rear_R,8.0,64,1,{'1943-G28_R_web-1': 94.5},0
+order-detail,bare quadrant vs retained,1446-T8_U2_rear_R,64.0,47,0,{},0
+order-detail,bare quadrant vs retained,1447-T8_U2_front_R,1.0,101,0,{},0
+order-detail,bare quadrant vs retained,1447-T8_U2_front_R,8.0,98,1,{'1946-G28_R_web1': 94.5},0
+order-detail,bare quadrant vs retained,1447-T8_U2_front_R,64.0,82,0,{},0
+order-detail,bare quadrant vs retained,994-T8_U2_front_L,1.0,74,0,{},0
+order-detail,bare quadrant vs retained,994-T8_U2_front_L,8.0,71,0,{},0
+order-detail,bare quadrant vs retained,994-T8_U2_front_L,64.0,37,0,{},0
+order-detail,bare quadrant vs retained,995-T8_U2_rear_L,1.0,45,0,{},0
+order-detail,bare quadrant vs retained,995-T8_U2_rear_L,8.0,43,0,{},0
+order-detail,bare quadrant vs retained,995-T8_U2_rear_L,64.0,37,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell0,4.0,4,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell0,15.0,1,1,{'994-T8_U2_front_L': 158.734636},0
+order-detail,collar vs ledges and shoulder,J23_shell0,25.0,1,1,{'994-T8_U2_front_L': 1263.559674},0
+order-detail,collar vs ledges and shoulder,J23_shell0,45.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell0,65.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell0,95.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell0,155.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell1,4.0,4,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell1,15.0,1,1,{'995-T8_U2_rear_L': 158.734636},0
+order-detail,collar vs ledges and shoulder,J23_shell1,25.0,1,1,{'995-T8_U2_rear_L': 1234.06607},0
+order-detail,collar vs ledges and shoulder,J23_shell1,45.0,1,1,{'995-T8_U2_rear_L': 0.589079},0
+order-detail,collar vs ledges and shoulder,J23_shell1,65.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell1,95.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell1,155.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell2,4.0,5,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell2,15.0,2,1,{'1446-T8_U2_rear_R': 158.734636},0
+order-detail,collar vs ledges and shoulder,J23_shell2,25.0,2,1,{'1446-T8_U2_rear_R': 1263.559674},0
+order-detail,collar vs ledges and shoulder,J23_shell2,45.0,4,2,"{'1941-G28_R_web-1_-28': 28.388795, '1943-G28_R_web-1': 855.21357}",0
+order-detail,collar vs ledges and shoulder,J23_shell2,65.0,7,3,"{'1941-G28_R_web-1_-28': 12.724826, '1942-G28_R_web-1_20': 27.262575, '1943-G28_R_web-1': 576.18664}",0
+order-detail,collar vs ledges and shoulder,J23_shell2,95.0,6,4,"{'1450-R9_aft_cap': 598.68855, '1950-G28_R_cup3': 24.726548, '1955-G28_R_ring': 104.12642, '1956-G28_R_cup': 256.622945}",0
+order-detail,collar vs ledges and shoulder,J23_shell2,155.0,3,2,"{'969-R9_aft_line': 0.736908, '1450-R9_aft_cap': 773.089721}",0
+order-detail,collar vs ledges and shoulder,J23_shell3,4.0,5,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell3,15.0,2,1,{'1447-T8_U2_front_R': 158.734636},0
+order-detail,collar vs ledges and shoulder,J23_shell3,25.0,2,1,{'1447-T8_U2_front_R': 1234.06607},0
+order-detail,collar vs ledges and shoulder,J23_shell3,45.0,1,1,{'1447-T8_U2_front_R': 0.589079},0
+order-detail,collar vs ledges and shoulder,J23_shell3,65.0,1,0,{},0
+order-detail,collar vs ledges and shoulder,J23_shell3,95.0,2,1,{'1449-R9_fore_cap': 668.452839},0
+order-detail,collar vs ledges and shoulder,J23_shell3,155.0,1,0,{},0
+sequence-detail,before crown,J23_shell0,0.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,0.5,17,0,{},0
+sequence-detail,before crown,J23_shell0,1.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,2.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,3.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,4.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,6.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,8.0,17,0,{},0
+sequence-detail,before crown,J23_shell0,12.0,15,0,{},0
+sequence-detail,before crown,J23_shell0,15.0,13,0,{},0
+sequence-detail,before crown,J23_shell0,20.0,11,0,{},0
+sequence-detail,before crown,J23_shell0,25.0,11,0,{},0
+sequence-detail,before crown,J23_shell0,35.0,8,0,{},0
+sequence-detail,before crown,J23_shell0,45.0,8,0,{},0
+sequence-detail,before crown,J23_shell0,65.0,3,0,{},0
+sequence-detail,before crown,J23_shell0,95.0,1,0,{},0
+sequence-detail,before crown,J23_shell0,125.0,1,0,{},0
+sequence-detail,before crown,J23_shell1,0.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,0.5,14,0,{},0
+sequence-detail,before crown,J23_shell1,1.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,2.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,3.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,4.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,6.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,8.0,14,0,{},0
+sequence-detail,before crown,J23_shell1,12.0,12,0,{},0
+sequence-detail,before crown,J23_shell1,15.0,11,0,{},0
+sequence-detail,before crown,J23_shell1,20.0,10,0,{},0
+sequence-detail,before crown,J23_shell1,25.0,10,0,{},0
+sequence-detail,before crown,J23_shell1,35.0,8,0,{},0
+sequence-detail,before crown,J23_shell1,45.0,8,0,{},0
+sequence-detail,before crown,J23_shell1,65.0,3,0,{},0
+sequence-detail,before crown,J23_shell1,95.0,1,0,{},0
+sequence-detail,before crown,J23_shell1,125.0,1,0,{},0
+sequence-detail,before crown,J23_shell2,0.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,0.5,18,0,{},0
+sequence-detail,before crown,J23_shell2,1.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,2.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,3.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,4.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,6.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,8.0,18,0,{},0
+sequence-detail,before crown,J23_shell2,12.0,16,0,{},0
+sequence-detail,before crown,J23_shell2,15.0,13,0,{},0
+sequence-detail,before crown,J23_shell2,20.0,11,0,{},0
+sequence-detail,before crown,J23_shell2,25.0,11,0,{},0
+sequence-detail,before crown,J23_shell2,35.0,8,0,{},0
+sequence-detail,before crown,J23_shell2,45.0,8,0,{},0
+sequence-detail,before crown,J23_shell2,65.0,3,0,{},0
+sequence-detail,before crown,J23_shell2,95.0,1,0,{},0
+sequence-detail,before crown,J23_shell2,125.0,1,0,{},0
+sequence-detail,before crown,J23_shell3,0.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,0.5,15,0,{},0
+sequence-detail,before crown,J23_shell3,1.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,2.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,3.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,4.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,6.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,8.0,15,0,{},0
+sequence-detail,before crown,J23_shell3,12.0,13,0,{},0
+sequence-detail,before crown,J23_shell3,15.0,11,0,{},0
+sequence-detail,before crown,J23_shell3,20.0,10,0,{},0
+sequence-detail,before crown,J23_shell3,25.0,10,0,{},0
+sequence-detail,before crown,J23_shell3,35.0,8,0,{},0
+sequence-detail,before crown,J23_shell3,45.0,8,0,{},0
+sequence-detail,before crown,J23_shell3,65.0,3,0,{},0
+sequence-detail,before crown,J23_shell3,95.0,1,0,{},0
+sequence-detail,before crown,J23_shell3,125.0,1,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,0.0,65,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,0.5,65,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,1.0,65,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,2.0,65,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,4.0,64,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,6.0,62,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,8.0,62,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,10.0,61,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,12.0,60,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,15.0,60,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,20.0,58,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,24.0,58,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,30.0,58,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,40.0,56,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,50.0,50,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,64.0,46,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,80.0,21,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,100.0,10,0,{},0
+sequence-detail,before shoulder,1446-T8_U2_rear_R,135.0,7,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,0.0,99,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,0.5,99,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,1.0,99,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,2.0,99,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,4.0,98,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,6.0,96,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,8.0,96,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,10.0,95,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,12.0,94,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,15.0,94,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,20.0,93,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,24.0,93,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,30.0,93,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,40.0,91,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,50.0,85,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,64.0,81,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,80.0,54,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,100.0,40,0,{},0
+sequence-detail,before shoulder,1447-T8_U2_front_R,135.0,13,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,0.0,74,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,0.5,74,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,1.0,74,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,2.0,74,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,4.0,73,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,6.0,71,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,8.0,71,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,10.0,70,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,12.0,70,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,15.0,69,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,20.0,62,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,24.0,62,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,30.0,54,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,40.0,53,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,50.0,50,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,64.0,37,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,80.0,36,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,100.0,32,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,135.0,12,0,{},0
+sequence-detail,before shoulder,994-T8_U2_front_L,165.0,2,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,0.0,46,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,0.5,46,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,1.0,45,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,2.0,45,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,4.0,45,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,6.0,43,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,8.0,43,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,10.0,42,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,12.0,42,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,15.0,42,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,20.0,41,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,24.0,41,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,30.0,41,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,40.0,40,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,50.0,38,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,64.0,37,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,80.0,36,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,100.0,34,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,135.0,12,0,{},0
+sequence-detail,before shoulder,995-T8_U2_rear_L,165.0,2,0,{},0
+web-entry,web,1943-G28_R_web-1,0.0,2,0,{},0
+web-entry,web,1943-G28_R_web-1,0.5,2,0,{},0
+web-entry,web,1943-G28_R_web-1,2.0,2,0,{},0
+web-entry,web,1943-G28_R_web-1,5.0,2,0,{},0
+web-entry,web,1943-G28_R_web-1,10.0,1,0,{},0
+web-entry,web,1943-G28_R_web-1,15.0,1,0,{},0
+web-entry,web,1943-G28_R_web-1,22.0,1,0,{},0
+web-entry,web,1946-G28_R_web1,0.0,2,0,{},0
+web-entry,web,1946-G28_R_web1,0.5,2,0,{},0
+web-entry,web,1946-G28_R_web1,2.0,2,0,{},0
+web-entry,web,1946-G28_R_web1,5.0,2,0,{},0
+web-entry,web,1946-G28_R_web1,10.0,1,0,{},0
+web-entry,web,1946-G28_R_web1,15.0,1,0,{},0
+web-entry,web,1946-G28_R_web1,22.0,1,0,{},0

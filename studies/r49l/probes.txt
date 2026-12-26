@@ -1,0 +1,42 @@
+Material rows 98 43 12802
+shield 28
+core24 24
+route24 18
+Missing mm3 track 0
+Missing mm3 fence 0
+Missing mm3 upper_stop 0
+Missing mm3 lower_stop 0
+Rise / dia / aim Z 0 0.98 980.2 target mm3, other hits [(0.301121, ''), (0.301121, ''), (0.301121, ''), (0.301121, '')]
+Rise / dia / aim Z 0 1.6 980.2 target mm3, other hits [(0.695896, 'outer_clamp crown'), (0.695896, 'outer_clamp crown'), (0.695896, 'outer_clamp crown'), (0.695897, 'outer_clamp crown')]
+Rise / dia / aim Z 0.45 1.43 980.4250000000001 target mm3, other hits [(0.639716, ''), (0.639713, ''), (0.639713, ''), (0.639716, '')]
+Rise / dia / aim Z 0.45 1.6 980.4250000000001 target mm3, other hits [(0.786354, 'outer_clamp crown'), (0.786356, 'outer_clamp crown'), (0.786356, 'outer_clamp crown'), (0.786353, 'outer_clamp crown')]
+Rise / dia / aim Z 0.59 1.6 980.495 target mm3, other hits [(0.799765, 'outer_clamp crown'), (0.79976, 'outer_clamp crown'), (0.79976, 'outer_clamp crown'), (0.799767, 'outer_clamp crown')]
+Rise / dia / aim Z 0.61 1.6 980.505 target mm3, other hits [(0.800003, ''), (0.799999, ''), (0.799999, ''), (0.800002, '')]
+Rise / dia / aim Z 0.65 1.6 980.5250000000001 target mm3, other hits [(0.800003, ''), (0.799999, ''), (0.799999, ''), (0.800002, '')]
+Vehicle stripped solids 1371
+screw 1662-U24_neck-1_M5x16_1 53 0 899 4.8 []
+screw 1662-U24_neck-1_M5x16_1 53 0 899 5.1 []
+screw 1662-U24_neck-1_M5x16_1 53 0 905 4.8 []
+screw 1662-U24_neck-1_M5x16_1 53 0 905 5.1 []
+screw 1662-U24_neck-1_M5x16_1 -53 0 899 4.8 []
+screw 1662-U24_neck-1_M5x16_1 -53 0 899 5.1 []
+screw 1662-U24_neck-1_M5x16_1 -53 0 905 4.8 []
+screw 1662-U24_neck-1_M5x16_1 -53 0 905 5.1 []
+screw 1662-U24_neck-1_M5x16_1 0 -58 899 4.8 [('1448-R9_shield', 214.412122)]
+screw 1662-U24_neck-1_M5x16_1 0 -58 899 5.1 []
+screw 1662-U24_neck-1_M5x16_1 0 -58 905 4.8 [('1448-R9_shield', 52.254725)]
+screw 1662-U24_neck-1_M5x16_1 0 -58 905 5.1 []
+seat 1662-U24_neck-1_M5x16_1 []
+screw 1671-U24_neck1_M5x16_2 53 0 899 4.8 []
+screw 1671-U24_neck1_M5x16_2 53 0 899 5.1 []
+screw 1671-U24_neck1_M5x16_2 53 0 905 4.8 []
+screw 1671-U24_neck1_M5x16_2 53 0 905 5.1 []
+screw 1671-U24_neck1_M5x16_2 -53 0 899 4.8 []
+screw 1671-U24_neck1_M5x16_2 -53 0 899 5.1 []
+screw 1671-U24_neck1_M5x16_2 -53 0 905 4.8 []
+screw 1671-U24_neck1_M5x16_2 -53 0 905 5.1 []
+screw 1671-U24_neck1_M5x16_2 0 -58 899 4.8 [('1448-R9_shield', 214.412122)]
+screw 1671-U24_neck1_M5x16_2 0 -58 899 5.1 []
+screw 1671-U24_neck1_M5x16_2 0 -58 905 4.8 [('1448-R9_shield', 52.254725)]
+screw 1671-U24_neck1_M5x16_2 0 -58 905 5.1 []
+seat 1671-U24_neck1_M5x16_2 []

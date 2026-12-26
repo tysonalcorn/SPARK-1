@@ -1,0 +1,79 @@
+stage,id,test,hits,objects,release
+vehicle,1662-U24_neck-1_M5x16_1,outX_899_head+thread,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,outX_899_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,outX_905_head+thread,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,outX_905_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,inX_899_head+thread,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,inX_899_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,inX_905_head+thread,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,inX_905_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,rear_899_head+thread,1,"[('1448-R9_shield', 214.4121)]",0
+vehicle,1662-U24_neck-1_M5x16_1,rear_899_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,rear_905_head+thread,1,"[('1448-R9_shield', 52.2547)]",0
+vehicle,1662-U24_neck-1_M5x16_1,rear_905_bit,0,[],0
+vehicle,1662-U24_neck-1_M5x16_1,lower_to_seat,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,outX_899_head+thread,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,outX_899_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,outX_905_head+thread,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,outX_905_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,inX_899_head+thread,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,inX_899_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,inX_905_head+thread,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,inX_905_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,rear_899_head+thread,1,"[('1448-R9_shield', 214.4121)]",0
+vehicle,1671-U24_neck1_M5x16_2,rear_899_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,rear_905_head+thread,1,"[('1448-R9_shield', 52.2547)]",0
+vehicle,1671-U24_neck1_M5x16_2,rear_905_bit,0,[],0
+vehicle,1671-U24_neck1_M5x16_2,lower_to_seat,0,[],0
+table,"bench_M6(-62.5, -112.5)",outX_899_head+thread,3,"[('stay_M5_-1_-1', 309.2505), ('T_plate', 260.5336), ('J24_boss2', 2156.2047)]",0
+table,"bench_M6(-62.5, -112.5)",outX_899_bit,1,"[('J24_boss2', 622.832)]",0
+table,"bench_M6(-62.5, -112.5)",outX_905_head+thread,2,"[('stay_M5_-1_-1', 191.4408), ('J24_boss2', 2487.1171)]",0
+table,"bench_M6(-62.5, -112.5)",outX_905_bit,1,"[('J24_boss2', 665.1488)]",0
+table,"bench_M6(-62.5, -112.5)",inX_899_head+thread,1,"[('J24_boss2', 0.4816)]",0
+table,"bench_M6(-62.5, -112.5)",inX_899_bit,1,"[('J24_boss2', 1.3496)]",0
+table,"bench_M6(-62.5, -112.5)",inX_905_head+thread,1,"[('J24_boss2', 0.6421)]",0
+table,"bench_M6(-62.5, -112.5)",inX_905_bit,1,"[('J24_boss2', 1.3496)]",0
+table,"bench_M6(-62.5, -112.5)",rear_899_head+thread,1,"[('J24_boss2', 0.4816)]",0
+table,"bench_M6(-62.5, -112.5)",rear_899_bit,1,"[('J24_boss2', 1.3496)]",0
+table,"bench_M6(-62.5, -112.5)",rear_905_head+thread,1,"[('J24_boss2', 0.6421)]",0
+table,"bench_M6(-62.5, -112.5)",rear_905_bit,1,"[('J24_boss2', 1.3496)]",0
+table,"bench_M6(-62.5, -112.5)",lower_to_seat,0,[],0
+table,"bench_M6(-62.5, 112.5)",outX_899_head+thread,3,"[('stay_M5_-1_1', 309.2505), ('T_plate', 260.5336), ('J24_boss1', 2156.2047)]",0
+table,"bench_M6(-62.5, 112.5)",outX_899_bit,1,"[('J24_boss1', 622.832)]",0
+table,"bench_M6(-62.5, 112.5)",outX_905_head+thread,2,"[('stay_M5_-1_1', 191.4408), ('J24_boss1', 2487.1171)]",0
+table,"bench_M6(-62.5, 112.5)",outX_905_bit,1,"[('J24_boss1', 665.1488)]",0
+table,"bench_M6(-62.5, 112.5)",inX_899_head+thread,1,"[('J24_boss1', 0.4816)]",0
+table,"bench_M6(-62.5, 112.5)",inX_899_bit,1,"[('J24_boss1', 1.3496)]",0
+table,"bench_M6(-62.5, 112.5)",inX_905_head+thread,1,"[('J24_boss1', 0.6421)]",0
+table,"bench_M6(-62.5, 112.5)",inX_905_bit,1,"[('J24_boss1', 1.3496)]",0
+table,"bench_M6(-62.5, 112.5)",rear_899_head+thread,1,"[('J24_boss1', 0.4816)]",0
+table,"bench_M6(-62.5, 112.5)",rear_899_bit,1,"[('J24_boss1', 1.3496)]",0
+table,"bench_M6(-62.5, 112.5)",rear_905_head+thread,1,"[('J24_boss1', 0.6421)]",0
+table,"bench_M6(-62.5, 112.5)",rear_905_bit,1,"[('J24_boss1', 1.3496)]",0
+table,"bench_M6(-62.5, 112.5)",lower_to_seat,0,[],0
+table,"bench_M6(62.5, -112.5)",outX_899_head+thread,3,"[('stay_M5_1_-1', 309.2505), ('T_plate', 260.5336), ('J24_boss3', 2156.2047)]",0
+table,"bench_M6(62.5, -112.5)",outX_899_bit,1,"[('J24_boss3', 622.832)]",0
+table,"bench_M6(62.5, -112.5)",outX_905_head+thread,2,"[('stay_M5_1_-1', 191.4408), ('J24_boss3', 2487.1171)]",0
+table,"bench_M6(62.5, -112.5)",outX_905_bit,1,"[('J24_boss3', 665.1488)]",0
+table,"bench_M6(62.5, -112.5)",inX_899_head+thread,1,"[('J24_boss3', 0.4816)]",0
+table,"bench_M6(62.5, -112.5)",inX_899_bit,1,"[('J24_boss3', 1.3496)]",0
+table,"bench_M6(62.5, -112.5)",inX_905_head+thread,1,"[('J24_boss3', 0.6421)]",0
+table,"bench_M6(62.5, -112.5)",inX_905_bit,1,"[('J24_boss3', 1.3496)]",0
+table,"bench_M6(62.5, -112.5)",rear_899_head+thread,1,"[('J24_boss3', 0.4816)]",0
+table,"bench_M6(62.5, -112.5)",rear_899_bit,1,"[('J24_boss3', 1.3496)]",0
+table,"bench_M6(62.5, -112.5)",rear_905_head+thread,1,"[('J24_boss3', 0.6421)]",0
+table,"bench_M6(62.5, -112.5)",rear_905_bit,1,"[('J24_boss3', 1.3496)]",0
+table,"bench_M6(62.5, -112.5)",lower_to_seat,0,[],0
+table,"bench_M6(62.5, 112.5)",outX_899_head+thread,3,"[('stay_M5_1_1', 309.2505), ('T_plate', 260.5336), ('J24_boss0', 2156.2047)]",0
+table,"bench_M6(62.5, 112.5)",outX_899_bit,1,"[('J24_boss0', 622.832)]",0
+table,"bench_M6(62.5, 112.5)",outX_905_head+thread,2,"[('stay_M5_1_1', 191.4408), ('J24_boss0', 2487.1171)]",0
+table,"bench_M6(62.5, 112.5)",outX_905_bit,1,"[('J24_boss0', 665.1488)]",0
+table,"bench_M6(62.5, 112.5)",inX_899_head+thread,1,"[('J24_boss0', 0.4816)]",0
+table,"bench_M6(62.5, 112.5)",inX_899_bit,1,"[('J24_boss0', 1.3496)]",0
+table,"bench_M6(62.5, 112.5)",inX_905_head+thread,1,"[('J24_boss0', 0.6421)]",0
+table,"bench_M6(62.5, 112.5)",inX_905_bit,1,"[('J24_boss0', 1.3496)]",0
+table,"bench_M6(62.5, 112.5)",rear_899_head+thread,1,"[('J24_boss0', 0.4816)]",0
+table,"bench_M6(62.5, 112.5)",rear_899_bit,1,"[('J24_boss0', 1.3496)]",0
+table,"bench_M6(62.5, 112.5)",rear_905_head+thread,1,"[('J24_boss0', 0.6421)]",0
+table,"bench_M6(62.5, 112.5)",rear_905_bit,1,"[('J24_boss0', 1.3496)]",0
+table,"bench_M6(62.5, 112.5)",lower_to_seat,0,[],0

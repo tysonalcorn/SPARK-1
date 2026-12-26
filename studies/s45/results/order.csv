@@ -1,0 +1,81 @@
+stage,moving,travel_mm,checks,hits,obstacles
+ledge vs neck,994-T8_U2_front_L,0,2,0,
+ledge vs neck,994-T8_U2_front_L,1,2,0,
+bare quadrant vs retained,994-T8_U2_front_L,1,74,0,
+ledge vs neck,994-T8_U2_front_L,4,1,0,
+ledge vs neck,994-T8_U2_front_L,8,1,0,
+bare quadrant vs retained,994-T8_U2_front_L,8,71,0,
+ledge vs neck,994-T8_U2_front_L,16,1,0,
+ledge vs neck,994-T8_U2_front_L,32,1,0,
+ledge vs neck,994-T8_U2_front_L,64,1,0,
+bare quadrant vs retained,994-T8_U2_front_L,64,37,0,
+ledge vs neck,994-T8_U2_front_L,120,1,0,
+ledge vs neck,994-T8_U2_front_L,195,0,0,
+bare quadrant vs retained,994-T8_U2_front_L,195,0,0,
+ledge vs neck,995-T8_U2_rear_L,0,2,0,
+ledge vs neck,995-T8_U2_rear_L,1,2,0,
+bare quadrant vs retained,995-T8_U2_rear_L,1,45,0,
+ledge vs neck,995-T8_U2_rear_L,4,2,0,
+ledge vs neck,995-T8_U2_rear_L,8,1,0,
+bare quadrant vs retained,995-T8_U2_rear_L,8,43,0,
+ledge vs neck,995-T8_U2_rear_L,16,1,0,
+ledge vs neck,995-T8_U2_rear_L,32,1,0,
+ledge vs neck,995-T8_U2_rear_L,64,1,0,
+bare quadrant vs retained,995-T8_U2_rear_L,64,37,0,
+ledge vs neck,995-T8_U2_rear_L,120,1,0,
+ledge vs neck,995-T8_U2_rear_L,195,0,0,
+bare quadrant vs retained,995-T8_U2_rear_L,195,0,0,
+ledge vs neck,1446-T8_U2_rear_R,0,2,0,
+ledge vs neck,1446-T8_U2_rear_R,1,2,0,
+bare quadrant vs retained,1446-T8_U2_rear_R,1,67,0,
+ledge vs neck,1446-T8_U2_rear_R,4,2,0,
+ledge vs neck,1446-T8_U2_rear_R,8,2,0,
+bare quadrant vs retained,1446-T8_U2_rear_R,8,64,1,1943-G28_R_web-1
+ledge vs neck,1446-T8_U2_rear_R,16,0,0,
+ledge vs neck,1446-T8_U2_rear_R,32,0,0,
+ledge vs neck,1446-T8_U2_rear_R,64,0,0,
+bare quadrant vs retained,1446-T8_U2_rear_R,64,47,0,
+ledge vs neck,1446-T8_U2_rear_R,120,0,0,
+ledge vs neck,1446-T8_U2_rear_R,195,0,0,
+bare quadrant vs retained,1446-T8_U2_rear_R,195,0,0,
+ledge vs neck,1447-T8_U2_front_R,0,2,0,
+ledge vs neck,1447-T8_U2_front_R,1,2,0,
+bare quadrant vs retained,1447-T8_U2_front_R,1,101,0,
+ledge vs neck,1447-T8_U2_front_R,4,2,0,
+ledge vs neck,1447-T8_U2_front_R,8,2,0,
+bare quadrant vs retained,1447-T8_U2_front_R,8,98,1,1946-G28_R_web1
+ledge vs neck,1447-T8_U2_front_R,16,0,0,
+ledge vs neck,1447-T8_U2_front_R,32,0,0,
+ledge vs neck,1447-T8_U2_front_R,64,0,0,
+bare quadrant vs retained,1447-T8_U2_front_R,64,82,0,
+ledge vs neck,1447-T8_U2_front_R,120,0,0,
+ledge vs neck,1447-T8_U2_front_R,195,0,0,
+bare quadrant vs retained,1447-T8_U2_front_R,195,0,0,
+collar vs ledges and shoulder,J23_shell0,4,4,0,
+collar vs ledges and shoulder,J23_shell0,15,1,1,994-T8_U2_front_L
+collar vs ledges and shoulder,J23_shell0,25,1,1,994-T8_U2_front_L
+collar vs ledges and shoulder,J23_shell0,45,1,0,
+collar vs ledges and shoulder,J23_shell0,65,1,0,
+collar vs ledges and shoulder,J23_shell0,95,1,0,
+collar vs ledges and shoulder,J23_shell0,155,1,0,
+collar vs ledges and shoulder,J23_shell1,4,4,0,
+collar vs ledges and shoulder,J23_shell1,15,1,1,995-T8_U2_rear_L
+collar vs ledges and shoulder,J23_shell1,25,1,1,995-T8_U2_rear_L
+collar vs ledges and shoulder,J23_shell1,45,1,1,995-T8_U2_rear_L
+collar vs ledges and shoulder,J23_shell1,65,1,0,
+collar vs ledges and shoulder,J23_shell1,95,1,0,
+collar vs ledges and shoulder,J23_shell1,155,1,0,
+collar vs ledges and shoulder,J23_shell2,4,5,0,
+collar vs ledges and shoulder,J23_shell2,15,2,1,1446-T8_U2_rear_R
+collar vs ledges and shoulder,J23_shell2,25,2,1,1446-T8_U2_rear_R
+collar vs ledges and shoulder,J23_shell2,45,4,2,1941-G28_R_web-1_-28 1943-G28_R_web-1
+collar vs ledges and shoulder,J23_shell2,65,7,3,1941-G28_R_web-1_-28 1942-G28_R_web-1_20 1943-G28_R_web-1
+collar vs ledges and shoulder,J23_shell2,95,6,4,1450-R9_aft_cap 1950-G28_R_cup3 1955-G28_R_ring 1956-G28_R_cup
+collar vs ledges and shoulder,J23_shell2,155,3,2,969-R9_aft_line 1450-R9_aft_cap
+collar vs ledges and shoulder,J23_shell3,4,5,0,
+collar vs ledges and shoulder,J23_shell3,15,2,1,1447-T8_U2_front_R
+collar vs ledges and shoulder,J23_shell3,25,2,1,1447-T8_U2_front_R
+collar vs ledges and shoulder,J23_shell3,45,1,1,1447-T8_U2_front_R
+collar vs ledges and shoulder,J23_shell3,65,1,0,
+collar vs ledges and shoulder,J23_shell3,95,2,1,1449-R9_fore_cap
+collar vs ledges and shoulder,J23_shell3,155,1,0,

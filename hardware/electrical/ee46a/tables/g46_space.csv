@@ -1,0 +1,31 @@
+pack,orientation,mode,size_xyz,grid,free,first_min_corner,release
+N10,axial,intact,252 87 87,4918780,0,,0
+N10,axial,diagnostic omit D24,252 87 87,4918780,0,,0
+N10,axial,no tools,252 87 87,4918780,0,,0
+N10,cross,intact,87 252 87,2183740,0,,0
+N10,cross,diagnostic omit D24,87 252 87,2183740,0,,0
+N10,cross,no tools,87 252 87,2183740,0,,0
+N10_min_guard,axial,intact,262 97 97,3928320,0,,0
+N10_min_guard,axial,diagnostic omit D24,262 97 97,3928320,0,,0
+N10_min_guard,axial,no tools,262 97 97,3928320,0,,0
+N10_min_guard,cross,intact,97 262 97,1562880,0,,0
+N10_min_guard,cross,diagnostic omit D24,97 262 97,1562880,0,,0
+N10_min_guard,cross,no tools,97 262 97,1562880,0,,0
+H20,axial,intact,282 166 74,3402483,0,,0
+H20,axial,diagnostic omit D24,282 166 74,3402483,0,,0
+H20,axial,no tools,282 166 74,3402483,0,,0
+H20,cross,intact,166 282 74,1141875,0,,0
+H20,cross,diagnostic omit D24,166 282 74,1141875,0,,0
+H20,cross,no tools,166 282 74,1141875,0,,0
+H20_guard,axial,intact,300 180 89,2377224,0,,0
+H20_guard,axial,diagnostic omit D24,300 180 89,2377224,0,,0
+H20_guard,axial,no tools,300 180 89,2377224,0,,0
+H20_guard,cross,intact,180 300 89,441864,0,,0
+H20_guard,cross,diagnostic omit D24,180 300 89,441864,0,,0
+H20_guard,cross,no tools,180 300 89,441864,0,,0
+N20_body,axial,intact,282 186 99,2103598,0,,0
+N20_body,axial,diagnostic omit D24,282 186 99,2103598,0,,0
+N20_body,axial,no tools,282 186 99,2103598,0,,0
+N20_body,cross,intact,186 282 99,770350,0,,0
+N20_body,cross,diagnostic omit D24,186 282 99,770350,0,,0
+N20_body,cross,no tools,186 282 99,770350,0,,0

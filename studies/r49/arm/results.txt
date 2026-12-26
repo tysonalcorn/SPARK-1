@@ -1,0 +1,22 @@
+tray_pair 17 reimported BREP solids
+holder_pair 20 reimported BREP solids
+hi curved height/chord/area mm,mm,mm2 38.0 22.0 921.778
+Tray interference mm3 at nominal, Y+0.5 and 1 degree tilt through grip center [0, 78.8561, 61.3305]
+T interference mm3 at Y+0.5/0.6 and yaw 1/2/3 deg about T center [0, 5.1, 22.196, 43.5619, 68.225]
+lo curved height/chord/area mm,mm,mm2 38.0 22.0 921.778
+Tray interference mm3 at nominal, Y+0.5 and 1 degree tilt through grip center [0, 78.8561, 77.786]
+T interference mm3 at Y+0.5/0.6 and yaw 1/2/3 deg about T center [0, 5.1, 22.196, 43.5619, 68.225]
+Palm gap mm; uniform cylinder CoM below grip mm 4.0 23.5
+Grip normal per jaw N at mu=.25, factor 1.5, tray 250/500 g (+0.3 m/s2) then door 22.2 N + 5 N [7.58, 15.16, 68.268]
+Shoulder torque brackets and current verified 375
+Level kg, last screened below 5 A on sampled grid, at X781 torque brackets TCP vs uniform cylinder CoM 0.1 710 [28.1845, 28.1852] [28.2201, 28.2209]
+Tray peak shoulder Nm with 15 g at modeled tip and uniform cylinder 22.1917 22.211
+Tray G45 remote allowance screen Nm/A [(22.27604623, 4.41816733)]
+Level kg, last screened below 5 A on sampled grid, at X781 torque brackets TCP vs uniform cylinder CoM 0.25 670 [29.9892, 29.9899] [30.0782, 30.0789]
+Tray peak shoulder Nm with 15 g at modeled tip and uniform cylinder 23.3013 23.3206
+Tray G45 remote allowance screen Nm/A [(23.38545282, 4.63820386)]
+Level kg, last screened below 5 A on sampled grid, at X781 torque brackets TCP vs uniform cylinder CoM 0.5 615 [32.9969, 32.9976] [33.175, 33.1757]
+Tray peak shoulder Nm with 15 g at modeled tip and uniform cylinder 25.1507 25.17
+Tray G45 remote allowance screen Nm/A [(25.2344638, 5.00493142)]
+22.2 N pull, incl bolt delta. Shoulder torque Nm, proxy A at 0/5/10 N downward [(24.056, 4.7712), (28.883, 5.7286), (33.71, 6.6859)]
+Downward N consuming shoulder residual at proxy 5 A 1.195

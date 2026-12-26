@@ -1,0 +1,264 @@
+build,id,step,order,tool,hits,objects,release
+bench,stay_M5_-1_-1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_-1_-1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_-1_-1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_1_-1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_-1_1,offboard stays,stage,handle,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,insert,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,extension,0,[],0
+bench,stay_M5_1_1,offboard stays,stage,handle,0,[],0
+bench,mount_M4_0,crown,stage,insert,0,[],0
+bench,mount_M4_0,crown,stage,extension,0,[],0
+bench,mount_M4_0,crown,stage,handle,0,[],0
+bench,mount_M4_1,crown,stage,insert,0,[],0
+bench,mount_M4_1,crown,stage,extension,0,[],0
+bench,mount_M4_1,crown,stage,handle,0,[],0
+bench,mount_M4_2,crown,stage,insert,0,[],0
+bench,mount_M4_2,crown,stage,extension,0,[],0
+bench,mount_M4_2,crown,stage,handle,0,[],0
+bench,mount_M4_3,crown,stage,insert,0,[],0
+bench,mount_M4_3,crown,stage,extension,0,[],0
+bench,mount_M4_3,crown,stage,handle,0,[],0
+bench,mount_M4_4,crown,stage,insert,0,[],0
+bench,mount_M4_4,crown,stage,extension,0,[],0
+bench,mount_M4_4,crown,stage,handle,0,[],0
+bench,mount_M4_5,crown,stage,insert,0,[],0
+bench,mount_M4_5,crown,stage,extension,0,[],0
+bench,mount_M4_5,crown,stage,handle,0,[],0
+bench,saddle_M3_-1,saddle,stage,insert,0,[],0
+bench,saddle_M3_-1,saddle,stage,extension,0,[],0
+bench,saddle_M3_-1,saddle,stage,handle,0,[],0
+bench,saddle_M3_1,saddle,stage,insert,0,[],0
+bench,saddle_M3_1,saddle,stage,extension,0,[],0
+bench,saddle_M3_1,saddle,stage,handle,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,extension,1,"[('J24_boss2', 94.8534)]",0
+bench,"bench_M6(-62.5, -112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,extension,1,"[('J24_boss1', 94.8534)]",0
+bench,"bench_M6(-62.5, 112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(62.5, -112.5)",grid,stage,extension,1,"[('J24_boss3', 94.8534)]",0
+bench,"bench_M6(62.5, -112.5)",grid,stage,handle,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,stage,insert,0,[],0
+bench,"bench_M6(62.5, 112.5)",grid,stage,extension,1,"[('J24_boss0', 94.8534)]",0
+bench,"bench_M6(62.5, 112.5)",grid,stage,handle,0,[],0
+bench,foot_M4_0,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_0,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_0,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_0,upper plate,stage,insert,0,[],0
+bench,upper_M4_0,upper plate,stage,extension,0,[],0
+bench,upper_M4_0,upper plate,stage,handle,0,[],0
+bench,foot_M4_1,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_1,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_1,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_1,upper plate,stage,insert,0,[],0
+bench,upper_M4_1,upper plate,stage,extension,0,[],0
+bench,upper_M4_1,upper plate,stage,handle,0,[],0
+bench,foot_M4_2,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_2,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_2,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_2,upper plate,stage,insert,0,[],0
+bench,upper_M4_2,upper plate,stage,extension,0,[],0
+bench,upper_M4_2,upper plate,stage,handle,0,[],0
+bench,foot_M4_3,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_3,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_3,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_3,upper plate,stage,insert,0,[],0
+bench,upper_M4_3,upper plate,stage,extension,0,[],0
+bench,upper_M4_3,upper plate,stage,handle,0,[],0
+bench,foot_M4_4,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_4,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_4,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_4,upper plate,stage,insert,0,[],0
+bench,upper_M4_4,upper plate,stage,extension,0,[],0
+bench,upper_M4_4,upper plate,stage,handle,0,[],0
+bench,foot_M4_5,offboard spacers,stage,insert,0,[],0
+bench,foot_M4_5,offboard spacers,stage,extension,0,[],0
+bench,foot_M4_5,offboard spacers,stage,handle,0,[],0
+bench,upper_M4_5,upper plate,stage,insert,0,[],0
+bench,upper_M4_5,upper plate,stage,extension,0,[],0
+bench,upper_M4_5,upper plate,stage,handle,0,[],0
+joint,stay_M5_-1_-1,offboard stays,stage,insert,0,[],0
+joint,stay_M5_-1_-1,offboard stays,stage,extension,0,[],0
+joint,stay_M5_-1_-1,offboard stays,stage,handle,0,[],0
+joint,stay_M5_1_-1,offboard stays,stage,insert,0,[],0
+joint,stay_M5_1_-1,offboard stays,stage,extension,0,[],0
+joint,stay_M5_1_-1,offboard stays,stage,handle,0,[],0
+joint,stay_M5_-1_1,offboard stays,stage,insert,0,[],0
+joint,stay_M5_-1_1,offboard stays,stage,extension,0,[],0
+joint,stay_M5_-1_1,offboard stays,stage,handle,0,[],0
+joint,stay_M5_1_1,offboard stays,stage,insert,0,[],0
+joint,stay_M5_1_1,offboard stays,stage,extension,0,[],0
+joint,stay_M5_1_1,offboard stays,stage,handle,0,[],0
+joint,mount_M4_0,crown,stage,insert,0,[],0
+joint,mount_M4_0,crown,stage,extension,0,[],0
+joint,mount_M4_0,crown,stage,handle,0,[],0
+joint,mount_M4_1,crown,stage,insert,0,[],0
+joint,mount_M4_1,crown,stage,extension,0,[],0
+joint,mount_M4_1,crown,stage,handle,0,[],0
+joint,mount_M4_2,crown,stage,insert,0,[],0
+joint,mount_M4_2,crown,stage,extension,0,[],0
+joint,mount_M4_2,crown,stage,handle,0,[],0
+joint,mount_M4_3,crown,stage,insert,0,[],0
+joint,mount_M4_3,crown,stage,extension,0,[],0
+joint,mount_M4_3,crown,stage,handle,0,[],0
+joint,mount_M4_4,crown,stage,insert,0,[],0
+joint,mount_M4_4,crown,stage,extension,0,[],0
+joint,mount_M4_4,crown,stage,handle,0,[],0
+joint,mount_M4_5,crown,stage,insert,0,[],0
+joint,mount_M4_5,crown,stage,extension,0,[],0
+joint,mount_M4_5,crown,stage,handle,0,[],0
+joint,1661-U24_neck-1_M5x16_0,frame top,stage,insert,0,[],0
+joint,1661-U24_neck-1_M5x16_0,frame top,stage,extension,0,[],0
+joint,1661-U24_neck-1_M5x16_0,frame top,stage,handle,0,[],0
+joint,1662-U24_neck-1_M5x16_1,frame top,stage,insert,1,"[('J24_boss2', 51.7063)]",0
+joint,1662-U24_neck-1_M5x16_1,frame top,stage,extension,0,[],0
+joint,1662-U24_neck-1_M5x16_1,frame top,stage,handle,0,[],0
+joint,1663-U24_neck-1_M5x16_2,frame top,stage,insert,0,[],0
+joint,1663-U24_neck-1_M5x16_2,frame top,stage,extension,0,[],0
+joint,1663-U24_neck-1_M5x16_2,frame top,stage,handle,0,[],0
+joint,1669-U24_neck1_M5x16_0,frame top,stage,insert,0,[],0
+joint,1669-U24_neck1_M5x16_0,frame top,stage,extension,0,[],0
+joint,1669-U24_neck1_M5x16_0,frame top,stage,handle,0,[],0
+joint,1670-U24_neck1_M5x16_1,frame top,stage,insert,0,[],0
+joint,1670-U24_neck1_M5x16_1,frame top,stage,extension,0,[],0
+joint,1670-U24_neck1_M5x16_1,frame top,stage,handle,0,[],0
+joint,1671-U24_neck1_M5x16_2,frame top,stage,insert,1,"[('J24_boss3', 51.7063)]",0
+joint,1671-U24_neck1_M5x16_2,frame top,stage,extension,0,[],0
+joint,1671-U24_neck1_M5x16_2,frame top,stage,handle,0,[],0
+joint,fork_M3_-1,offboard fork,stage,insert,0,[],0
+joint,fork_M3_-1,offboard fork,stage,extension,1,"[('fork', 49.8571)]",0
+joint,fork_M3_-1,offboard fork,stage,handle,0,[],0
+joint,fork_M3_1,offboard fork,stage,insert,0,[],0
+joint,fork_M3_1,offboard fork,stage,extension,1,"[('fork', 49.8571)]",0
+joint,fork_M3_1,offboard fork,stage,handle,0,[],0
+joint,outer_M3_0,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_0,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_0,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_1,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_1,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_1,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_2,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_2,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_2,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_3,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_3,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_3,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_4,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_4,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_4,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_5,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_5,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_5,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_6,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_6,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_6,cartridge outer,stage,handle,0,[],0
+joint,outer_M3_7,cartridge outer,stage,insert,0,[],0
+joint,outer_M3_7,cartridge outer,stage,extension,0,[],0
+joint,outer_M3_7,cartridge outer,stage,handle,0,[],0
+joint,inner_M4_0,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_0,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_0,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_1,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_1,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_1,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_2,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_2,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_2,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_3,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_3,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_3,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_4,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_4,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_4,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_5,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_5,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_5,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_6,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_6,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_6,cartridge inner,stage,handle,0,[],0
+joint,inner_M4_7,cartridge inner,stage,insert,0,[],0
+joint,inner_M4_7,cartridge inner,stage,extension,0,[],0
+joint,inner_M4_7,cartridge inner,stage,handle,0,[],0
+joint,case_M4_0,drive feet,stage,insert,0,[],0
+joint,case_M4_0,drive feet,stage,extension,0,[],0
+joint,case_M4_0,drive feet,stage,handle,0,[],0
+joint,case_M4_1,drive feet,stage,insert,0,[],0
+joint,case_M4_1,drive feet,stage,extension,0,[],0
+joint,case_M4_1,drive feet,stage,handle,0,[],0
+joint,case_M4_2,drive feet,stage,insert,0,[],0
+joint,case_M4_2,drive feet,stage,extension,0,[],0
+joint,case_M4_2,drive feet,stage,handle,0,[],0
+joint,case_M4_3,drive feet,stage,insert,0,[],0
+joint,case_M4_3,drive feet,stage,extension,0,[],0
+joint,case_M4_3,drive feet,stage,handle,0,[],0
+joint,case_M4_4,drive feet,stage,insert,0,[],0
+joint,case_M4_4,drive feet,stage,extension,0,[],0
+joint,case_M4_4,drive feet,stage,handle,0,[],0
+joint,case_M4_5,drive feet,stage,insert,0,[],0
+joint,case_M4_5,drive feet,stage,extension,0,[],0
+joint,case_M4_5,drive feet,stage,handle,0,[],0
+joint,K24_brake_M4_0,front mount separate backplate,stage,insert,0,[],0
+joint,K24_brake_M4_0,front mount separate backplate,stage,extension,0,[],0
+joint,K24_brake_M4_0,front mount separate backplate,stage,handle,0,[],0
+joint,K24_brake_M4_1,front mount separate backplate,stage,insert,0,[],0
+joint,K24_brake_M4_1,front mount separate backplate,stage,extension,0,[],0
+joint,K24_brake_M4_1,front mount separate backplate,stage,handle,0,[],0
+joint,K24_brake_M4_2,front mount separate backplate,stage,insert,0,[],0
+joint,K24_brake_M4_2,front mount separate backplate,stage,extension,0,[],0
+joint,K24_brake_M4_2,front mount separate backplate,stage,handle,0,[],0
+joint,K24_bridge_M2_0,bridge before slip unit,stage,insert,0,[],0
+joint,K24_bridge_M2_0,bridge before slip unit,stage,extension,0,[],0
+joint,K24_bridge_M2_0,bridge before slip unit,stage,handle,0,[],0
+joint,K24_bridge_M2_1,bridge before slip unit,stage,insert,0,[],0
+joint,K24_bridge_M2_1,bridge before slip unit,stage,extension,0,[],0
+joint,K24_bridge_M2_1,bridge before slip unit,stage,handle,0,[],0
+joint,K24_bridge_M2_2,bridge before slip unit,stage,insert,0,[],0
+joint,K24_bridge_M2_2,bridge before slip unit,stage,extension,0,[],0
+joint,K24_bridge_M2_2,bridge before slip unit,stage,handle,0,[],0
+joint,K24_bridge_M2_3,bridge before slip unit,stage,insert,0,[],0
+joint,K24_bridge_M2_3,bridge before slip unit,stage,extension,0,[],0
+joint,K24_bridge_M2_3,bridge before slip unit,stage,handle,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -45,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -40,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -35,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -30,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -25,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -20,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -15,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -10,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading -5,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 0,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 5,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 10,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 15,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 20,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 25,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 30,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 35,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 40,0,[],0
+joint,fork_M3_-1,offboard fork,short key,heading 45,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -45,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -40,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -35,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -30,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -25,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -20,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -15,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -10,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading -5,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 0,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 5,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 10,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 15,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 20,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 25,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 30,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 35,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 40,0,[],0
+joint,fork_M3_1,offboard fork,short key,heading 45,0,[],0

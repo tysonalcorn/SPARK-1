@@ -1,0 +1,15 @@
+L24 digital review a73fca1ec8e82d836b8e1b8a1d322f4b5fe50d1e98f7102de4f124d52d7a08ce
+Head kg, middle provision, combined excluding remote 6.080165312 0.929 7.009165312
+Dry centroid mm 10.9904 -2.056 960.3944
+Rotor g, shoulder band g already included, before band g, hub gauge g 842.693249 3.685257 839.007992 128.153497
+Conditional kg if 530 g includes hub and no separate hub mass 6.881012
+Represented rotating kg, horizontal eccentricity mm, z mm 3.242327 20.954791 1003.668162
+Shock 4.5 g per horizontal axis, worst heading. Nm without provisions, maximum eccentricity mm at 4 Nm 4.24022 19.7676
+4 Nm static minimum / 1.65 Nm demand 2.4242 static only
+z m, allocated kg, yaw Nm, overturning Nm, precision 1.0865 4.479327 19.767 50.155 3.3864
+z m, allocated kg, yaw Nm, overturning Nm, precision 1.13 4.479327 19.767 62.315 2.867
+Adverse linear 0.25 mm stop N, sector N including 82 mm moment couple 3672.31 4432.25
+Sensitivity A rms, Cu W, max K/W at 40 to 85 C incl 3.5 W release 6.1338 38.359 1.075
+Sensitivity A rms, Cu W, max K/W at 40 to 85 C incl 3.5 W release 6.8154 63.688 0.6698
+Physical hold. Static minimum applies only after conditioning. Shock torque, catch and actual cooling unqualified.
+OEM references: Kendrion BA SL 500..A00 2023 tables 42/1, 43/1 and 43/2. Kollmorgen TBM2G guide Rev B pp. 40-41. URLs in frozen BRAKE.md.

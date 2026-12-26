@@ -1,0 +1,9 @@
+group,low_kg,mid_kg,high_kg,z,note,release
+ring_with_leads,0.15,0.28,0.45,821,"geometry sensitivity, no catalog mass",0
+motor_pigtails,0.035,0.063,0.095,898,prior lead allocation,0
+encoder_mount,0.045,0.09,0.18,951,clearance and type open,0
+dedicated_catch,0.09,0.25,0.55,961,independent axial catch not designed,0
+drive_protection,0.09,0.2,0.42,420,"driver and remote cutoff, outside head",0
+retainers_and_restraints,0.035,0.08,0.16,940,"clamps, shims, dedicated cable restraint",0
+finish,0.008,0.016,0.03,1035,head finish only,0
+thermal,0.05,0.15,0.35,906,one of S44 thermal allowances,0

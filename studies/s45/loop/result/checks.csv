@@ -1,0 +1,116 @@
+case,part,against,overlap_mm3
+park,S45_M4x30_0,1705-S25_line,0
+park,S45_M4x30_0,S45_insert_0,0
+park,S45_M4x30_1,1705-S25_line,0
+park,S45_M4x30_1,S45_insert_1,0
+park,S45_M4x30_2,1705-S25_line,0
+park,S45_M4x30_2,S45_insert_2,0
+park,S45_M4x30_3,1705-S25_line,0
+park,S45_M4x30_3,S45_insert_3,0
+park,1711-S45_perch,1677-S25_-72_417_spacer,0
+park,1711-S45_perch,1678-S25_-72_417_M5x55,0
+park,1711-S45_perch,1680-S25_-72_445_spacer,0
+park,1711-S45_perch,1681-S25_-72_445_M5x55,0
+park,1711-S45_perch,1684-S25_72_417_spacer,0
+park,1711-S45_perch,1685-S25_72_417_M5x55,0
+park,1711-S45_perch,1687-S25_72_445_spacer,0
+park,1711-S45_perch,1688-S25_72_445_M5x55,0
+park,1711-S45_perch,1692-S25_103_-278_M3,0
+park,1711-S45_perch,1693-S25_103_-278_nut,0
+park,1711-S45_perch,1694-S25_103_-248_M3,0
+park,1711-S45_perch,1695-S25_103_-248_nut,0
+park,1711-S45_perch,1696-S25_135_-278_M3,0
+park,1711-S45_perch,1697-S25_135_-278_nut,0
+park,1711-S45_perch,1698-S25_135_-248_M3,0
+park,1711-S45_perch,1699-S25_135_-248_nut,0
+park,1711-S45_perch,1705-S25_line,0
+park,1711-S45_perch,1707-S25_clip_M3_414,0
+park,1711-S45_perch,1708-S25_clip_nut_414,0
+park,1711-S45_perch,1709-S25_clip_M3_437,0
+park,1711-S45_perch,1710-S25_clip_nut_437,0
+park,1711-S45_perch,1782-S25_saddle,0
+park,1711-S45_perch,1858-H27_nest,0
+park,1711-S45_perch,S45_insert_0,0
+park,1711-S45_perch,S45_M4x30_0,0
+park,1711-S45_perch,S45_insert_1,0
+park,1711-S45_perch,S45_M4x30_1,0
+park,1711-S45_perch,S45_insert_2,0
+park,1711-S45_perch,S45_M4x30_2,0
+park,1711-S45_perch,S45_insert_3,0
+park,1711-S45_perch,S45_M4x30_3,0
+park,S45_keel,1678-S25_-72_417_M5x55,0
+park,S45_keel,1681-S25_-72_445_M5x55,0
+park,S45_keel,1705-S25_line,0
+park,S45_keel,S45_insert_0,0
+park,S45_keel,S45_M4x30_0,0
+park,S45_keel,S45_insert_1,0
+park,S45_keel,S45_M4x30_1,0
+park,S45_keel,S45_insert_2,0
+park,S45_keel,S45_M4x30_2,0
+park,S45_keel,S45_insert_3,0
+park,S45_keel,S45_M4x30_3,0
+park,S45_keel,1711-S45_perch,0
+driver,0,1705-S25_line,0
+driver,0,1711-S45_perch,0
+driver,0,S45_keel,0
+head exit,0,1705-S25_line,0
+head exit,0,1711-S45_perch,0
+head exit,0,S45_keel,0
+stem exit,0,1705-S25_line,0
+stem exit,0,S45_insert_0,0
+stem exit,0,1711-S45_perch,0
+stem exit,0,S45_keel,0
+driver,1,1705-S25_line,0
+driver,1,1711-S45_perch,0
+driver,1,S45_keel,0
+head exit,1,1705-S25_line,0
+head exit,1,1711-S45_perch,0
+head exit,1,S45_keel,0
+stem exit,1,1705-S25_line,0
+stem exit,1,S45_insert_1,0
+stem exit,1,1711-S45_perch,0
+stem exit,1,S45_keel,0
+driver,2,1705-S25_line,0
+driver,2,1711-S45_perch,0
+driver,2,S45_keel,0
+head exit,2,1705-S25_line,0
+head exit,2,1711-S45_perch,0
+head exit,2,S45_keel,0
+stem exit,2,1705-S25_line,0
+stem exit,2,S45_insert_2,0
+stem exit,2,1711-S45_perch,0
+stem exit,2,S45_keel,0
+driver,3,1705-S25_line,0
+driver,3,1711-S45_perch,0
+driver,3,S45_keel,0
+head exit,3,1705-S25_line,0
+head exit,3,1711-S45_perch,0
+head exit,3,S45_keel,0
+stem exit,3,1705-S25_line,0
+stem exit,3,S45_insert_3,0
+stem exit,3,1711-S45_perch,0
+stem exit,3,S45_keel,0
+cover withdrawal,0.1,1678-S25_-72_417_M5x55,0
+cover withdrawal,0.1,1681-S25_-72_445_M5x55,0
+cover withdrawal,0.1,1705-S25_line,0
+cover withdrawal,0.1,S45_insert_0,0
+cover withdrawal,0.1,S45_insert_1,0
+cover withdrawal,0.1,S45_insert_2,0
+cover withdrawal,0.1,S45_insert_3,0
+cover withdrawal,0.1,1711-S45_perch,0
+cover withdrawal,1,1678-S25_-72_417_M5x55,0
+cover withdrawal,1,1681-S25_-72_445_M5x55,0
+cover withdrawal,1,1705-S25_line,0
+cover withdrawal,1,1711-S45_perch,0
+cover withdrawal,4,1705-S25_line,0
+cover withdrawal,4,1711-S45_perch,0
+cover withdrawal,7,1705-S25_line,0
+cover withdrawal,7,1711-S45_perch,0
+cover withdrawal,20,1705-S25_line,0
+cover withdrawal,20,1711-S45_perch,0
+cover withdrawal,50,1705-S25_line,0
+cover withdrawal,50,1711-S45_perch,0
+cover withdrawal,100,1705-S25_line,0
+cover withdrawal,100,1711-S45_perch,0
+dock_0,17 H27_nest,1711-S45_perch,0
+revised_usb0,17 H27_nest,1711-S45_perch,0

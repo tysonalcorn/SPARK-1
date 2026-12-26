@@ -1,0 +1,28 @@
+warm peak: V 39.6326, A 13.5161, arm 6.9875, HC 4.4840
+  min OCV for V>=40, PA<=9 A, total<=20 A: 42.349 V
+  min OCV for V>=40, PA<=9 A, total<=10 A: 55.430 V
+stress peak: V 39.1853, A 16.4979, arm 9.8949, HC 4.5352
+  min OCV for V>=40, PA<=9 A, total<=20 A: 45.673 V
+  min OCV for V>=40, PA<=9 A, total<=10 A: 66.528 V
+warm mixed3 x1 42 V, 9.257 Ah, margins +2.743/+1.143 Ah, 180.00 min, dispatch True
+warm mixed4 x1 42 V, 12.282 Ah, margins -0.282/-1.882 Ah, 240.00 min, dispatch False
+warm survey x1 42 V, 30.008 Ah, margins -18.008/-19.608 Ah, 469.38 min, dispatch False
+warm late x3 42 V, 12.864 Ah, margins -0.864/-2.464 Ah, 601.05 min, dispatch False
+stress mixed3 x1 42 V, 13.718 Ah, margins -1.718/-3.318 Ah, 180.00 min, dispatch False
+stress mixed4 x1 42 V, 18.235 Ah, margins -6.235/-7.835 Ah, 240.00 min, dispatch False
+stress survey x1 42 V, 43.366 Ah, margins -31.366/-32.966 Ah, 469.38 min, dispatch False
+stress late x6 42 V, 12.783 Ah, margins -0.783/-2.383 Ah, 990.30 min, dispatch False
+warm mixed3 x1 52 V, 7.434 Ah, margins +4.566/+2.966 Ah, 180.00 min, dispatch True
+warm mixed4 x1 52 V, 9.863 Ah, margins +2.137/+0.537 Ah, 240.00 min, dispatch True
+warm survey x1 52 V, 24.071 Ah, margins -12.071/-13.671 Ah, 469.38 min, dispatch False
+warm late x3 52 V, 10.326 Ah, margins +1.674/+0.074 Ah, 570.47 min, dispatch True
+stress mixed3 x1 52 V, 10.992 Ah, margins +1.008/-0.592 Ah, 180.00 min, dispatch True
+stress mixed4 x1 52 V, 14.611 Ah, margins -2.611/-4.211 Ah, 240.00 min, dispatch False
+stress survey x1 52 V, 34.702 Ah, margins -22.702/-24.302 Ah, 469.38 min, dispatch False
+stress late x6 52 V, 10.247 Ah, margins +1.753/+0.153 Ah, 887.19 min, dispatch True
+peak 45 matched
+g46_peak 20 matched
+amp_hours 276 matched
+g46_energy 276 matched
+continuity 192 matched
+g46_continuation 192 matched

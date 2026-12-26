@@ -1,0 +1,2 @@
+id,qty,rotation,mm_xyz,triangles,volume_mm3,mesh_sha256,support,layers,seconds,total_g,support_xy_g,brim_xy_g,xy_minmax_mm,edge_after_half_mm,max_deposited_z,largest_width_tag,tool,prime_tower,first_C,run_C,high_C,bed_C,release
+trim_tray,1,"(1, 0, 0) 180",93.500 212.000 32.500,5964,48552.1786,6308f5581badbb5ac24b241de1349c31884489bee49bd2a5b14c001a4bd02d89,auto,210,4030,33.64,3.54,0.69,80.028 21.582 181.768 236.39,19.11,32.45,0.64887,T0,off,240,235,240,85,0

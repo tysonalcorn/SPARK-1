@@ -1,0 +1,21 @@
+line,study,change,qty,unit,source_or_record,excludes,status,price
+D01,parked,Replace G28 elbow and palm/finger allocation,1,arm group,results/action.csv,retire 23 before adding 43 including T grip and D03,torque and arrest blocked,TBD
+D02,parked,Extend four existing cosmetic M3 pilots to 22 mm planning length,4,ea,results/check-panels.csv,retire shorter screws and validate tip protrusion,thread and access hold,TBD
+D03,partition of D01,G44 outer cheek,1,print,print/plates.csv,included within D01,print coupon hold,bundled
+D04,parked,Replace four U2 body panels with flared ends,4,print,results/check-panels.csv,retire same names and preserve their clips,early fit only,TBD
+D05,parked,Replace split lower cowl pair,2,print,results/check-panels.csv,retain four M4x55 planning screws,centered fit only,TBD
+D06,parked,Replace tray return on retained tray,1,print,print/alt-plate.csv,replace trim_tray in original nine and retain three M3 positions,clearance and support hold,TBD
+D07,parked,Replacement metal perch,1,shop piece,loop/result/order.txt,retire 1711-S25_perch,independent retention unresolved,TBD
+D08,parked,USB retrieval cable fairing,1,print,loop/result/order.txt,keep original 873 mm lead and actual forward loop,retention and flex open,TBD
+D09,parked,Insert and recessed M4x30,4,pairs,loop/README.md,replace with exact measured inserts before use,thin seat unresolved,TBD
+D10,parked,TENTE 00035105 5370PJP100P30-13,4,casters,wheels/README.md,retire 12 sweep stem and tool records in total for D10-D12,unbraked shape study,TBD
+D11,parked,Turned hat and lower spacer,4,pairs,wheels/README.md,do not count 84 separate purchases,lateral support unqualified,TBD
+D12,parked,M12x55 and hex nut,4,pairs,wheels/README.md,positive lock and reaction bearing unresolved,housing section unknown,TBD
+D13,L23 substitute for L22,Four segments with radial bosses and two M4x14 stations each,4,quadrants,results/scope.csv,retire 68 before adding 16 and do not duplicate head motor,penetration and service hold,TBD
+D14,excluded option,G45 378 mm drive study,1,alternate,results/cross-order.csv,replaces D10-D12 and 56 prior carrier records,brake mount power contact unresolved,TBD
+D15,excluded option,EE45 N40 service comparison,1,alternate,results/handoff.csv,replace B60 and related service keepers as defined in bay.py,stop and roll failure,TBD
+D16,excluded option,G45 curved jaw and cable accessories,1,alternate,G45 frozen study,replace matching D01 subset only after pose verification,requires independent capture,TBD
+D17,missing,Independent fall arrest and mounting for crown and arm,1,system,load/README.md,do not count budgeted allowance as known product,required,TBD
+D18,missing,Loss-safe physical battery catch and second guide,1,system,results/handoff.csv,not supplied by visual closure,required,TBD
+D19,missing,Brake and powered chassis with isolated traction power,1,system,README.md,cannot rely on passive casters or Hermes,required,TBD
+D20,estimate only,Nine revised print jobs including reoriented tray,1061.90,g,print/alt-plate.csv plus eight retained jobs,planning material for D03-D06 and D08 and no duplicate spend,exclude purge coupon waste and rework,depends on owner stock

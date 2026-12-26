@@ -1,0 +1,214 @@
+stage,key,other,mm3,release
+park,J23_route,1692-S25_103_-278_M3,0,0
+park,J23_route,1693-S25_103_-278_nut,0,0
+park,J23_route,1694-S25_103_-248_M3,0,0
+park,J23_route,1695-S25_103_-248_nut,0,0
+park,J23_route,1700-S25_park_pin,0,0
+park,J23_route,1701-S25_pin_nut,0,0
+park,J23_route,1703-S25_tail,0,0
+park,J23_route,1706-S25_open_end,0,0
+park,J23_route,1782-S25_saddle,0,0
+park,J23_route,1783-S25_cap,0,0
+park,J23_route,1784-S25_lid_M2x12_0,0,0
+park,J23_route,1858-H27_nest,0,0
+park,J23_route,1859-H27_key,0,0
+park,J23_route,J23_M3x30_-38_416,0,0
+park,J23_route,J23_M3x30_-38_444,0,0
+park,J23_route,J23_M3x30_-20_416,0,0
+park,J23_route,J23_M3x30_-20_444,0,0
+park,J23_route,J23_insert_-126_392,0.11747564699676485,0
+park,J23_route,J23_cap_-126_392,0,0
+park,J23_route,J23_insert_-126_568,0,0
+park,J23_route,J23_cap_-126_568,0,0
+park,J23_route,J23_insert_-31_392,0,0
+park,J23_route,J23_cap_-31_392,0,0
+park,J23_route,J23_insert_-31_568,0,0
+park,J23_route,J23_cap_-31_568,0,0
+park,J23_route,J23_perch,0,0
+park,J23_route,J23_pan,141.23420351223186,0
+park,J23_route,J23_lid,0,0
+park,J23_M3x30_-38_416,J23_route,0,0
+park,J23_M3x30_-38_416,J23_nut_-38_416,0,0
+park,J23_M3x30_-38_416,J23_perch,0,0
+park,J23_M3x30_-38_416,J23_pan,0,0
+park,J23_M3x30_-38_416,J23_lid,0,0
+park,J23_nut_-38_416,J23_M3x30_-38_416,0,0
+park,J23_M3x30_-38_444,J23_route,0,0
+park,J23_M3x30_-38_444,J23_nut_-38_444,0,0
+park,J23_M3x30_-38_444,J23_perch,0,0
+park,J23_M3x30_-38_444,J23_pan,0,0
+park,J23_M3x30_-38_444,J23_lid,0,0
+park,J23_nut_-38_444,J23_M3x30_-38_444,0,0
+park,J23_M3x30_-20_416,J23_route,0,0
+park,J23_M3x30_-20_416,J23_nut_-20_416,0,0
+park,J23_M3x30_-20_416,J23_perch,0,0
+park,J23_M3x30_-20_416,J23_pan,0,0
+park,J23_M3x30_-20_416,J23_lid,0,0
+park,J23_nut_-20_416,J23_M3x30_-20_416,0,0
+park,J23_M3x30_-20_444,J23_route,0,0
+park,J23_M3x30_-20_444,J23_nut_-20_444,0,0
+park,J23_M3x30_-20_444,J23_perch,0,0
+park,J23_M3x30_-20_444,J23_pan,0,0
+park,J23_M3x30_-20_444,J23_lid,0,0
+park,J23_nut_-20_444,J23_M3x30_-20_444,0,0
+park,J23_insert_-126_392,J23_route,0.11747564699676485,0
+park,J23_insert_-126_392,J23_cap_-126_392,0,0
+park,J23_insert_-126_392,J23_pan,0,0
+park,J23_cap_-126_392,J23_route,0,0
+park,J23_cap_-126_392,J23_insert_-126_392,0,0
+park,J23_cap_-126_392,J23_pan,0,0
+park,J23_cap_-126_392,J23_lid,0,0
+park,J23_insert_-126_568,J23_route,0,0
+park,J23_insert_-126_568,J23_cap_-126_568,0,0
+park,J23_insert_-126_568,J23_pan,0,0
+park,J23_cap_-126_568,J23_route,0,0
+park,J23_cap_-126_568,J23_insert_-126_568,0,0
+park,J23_cap_-126_568,J23_pan,0,0
+park,J23_cap_-126_568,J23_lid,0,0
+park,J23_insert_-31_392,J23_route,0,0
+park,J23_insert_-31_392,J23_cap_-31_392,0,0
+park,J23_insert_-31_392,J23_pan,0,0
+park,J23_cap_-31_392,J23_route,0,0
+park,J23_cap_-31_392,J23_insert_-31_392,0,0
+park,J23_cap_-31_392,J23_pan,0,0
+park,J23_cap_-31_392,J23_lid,0,0
+park,J23_insert_-31_568,J23_route,0,0
+park,J23_insert_-31_568,J23_cap_-31_568,0,0
+park,J23_insert_-31_568,J23_pan,0,0
+park,J23_cap_-31_568,J23_route,0,0
+park,J23_cap_-31_568,J23_insert_-31_568,0,0
+park,J23_cap_-31_568,J23_pan,0,0
+park,J23_cap_-31_568,J23_lid,0,0
+park,J23_perch,1677-S25_-72_417_spacer,0,0
+park,J23_perch,1678-S25_-72_417_M5x55,0,0
+park,J23_perch,1680-S25_-72_445_spacer,0,0
+park,J23_perch,1681-S25_-72_445_M5x55,0,0
+park,J23_perch,1684-S25_72_417_spacer,0,0
+park,J23_perch,1685-S25_72_417_M5x55,0,0
+park,J23_perch,1687-S25_72_445_spacer,0,0
+park,J23_perch,1688-S25_72_445_M5x55,0,0
+park,J23_perch,1692-S25_103_-278_M3,0,0
+park,J23_perch,1693-S25_103_-278_nut,0,0
+park,J23_perch,1694-S25_103_-248_M3,0,0
+park,J23_perch,1695-S25_103_-248_nut,0,0
+park,J23_perch,1696-S25_135_-278_M3,0,0
+park,J23_perch,1697-S25_135_-278_nut,0,0
+park,J23_perch,1698-S25_135_-248_M3,0,0
+park,J23_perch,1699-S25_135_-248_nut,0,0
+park,J23_perch,1707-S25_clip_M3_414,0,0
+park,J23_perch,1709-S25_clip_M3_437,0,0
+park,J23_perch,1782-S25_saddle,0,0
+park,J23_perch,1858-H27_nest,0,0
+park,J23_perch,J23_route,0,0
+park,J23_perch,J23_M3x30_-38_416,0,0
+park,J23_perch,J23_M3x30_-38_444,0,0
+park,J23_perch,J23_M3x30_-20_416,0,0
+park,J23_perch,J23_M3x30_-20_444,0,0
+park,J23_perch,J23_pan,0,0
+park,J23_perch,J23_lid,0,0
+park,J23_pan,1678-S25_-72_417_M5x55,0,0
+park,J23_pan,1681-S25_-72_445_M5x55,0,0
+park,J23_pan,J23_route,141.2342035122319,0
+park,J23_pan,J23_M3x30_-38_416,0,0
+park,J23_pan,J23_M3x30_-38_444,0,0
+park,J23_pan,J23_M3x30_-20_416,0,0
+park,J23_pan,J23_M3x30_-20_444,0,0
+park,J23_pan,J23_insert_-126_392,0,0
+park,J23_pan,J23_cap_-126_392,0,0
+park,J23_pan,J23_insert_-126_568,0,0
+park,J23_pan,J23_cap_-126_568,0,0
+park,J23_pan,J23_insert_-31_392,0,0
+park,J23_pan,J23_cap_-31_392,0,0
+park,J23_pan,J23_insert_-31_568,0,0
+park,J23_pan,J23_cap_-31_568,0,0
+park,J23_pan,J23_perch,0,0
+park,J23_lid,J23_route,0,0
+park,J23_lid,J23_M3x30_-38_416,0,0
+park,J23_lid,J23_M3x30_-38_444,0,0
+park,J23_lid,J23_M3x30_-20_416,0,0
+park,J23_lid,J23_M3x30_-20_444,0,0
+park,J23_lid,J23_cap_-126_392,0,0
+park,J23_lid,J23_cap_-126_568,0,0
+park,J23_lid,J23_cap_-31_392,0,0
+park,J23_lid,J23_cap_-31_568,0,0
+park,J23_lid,J23_perch,0,0
+radial 3.4,J23_route,1692-S25_103_-278_M3,0,0
+radial 3.4,J23_route,1693-S25_103_-278_nut,0,0
+radial 3.4,J23_route,1694-S25_103_-248_M3,0,0
+radial 3.4,J23_route,1695-S25_103_-248_nut,0,0
+radial 3.4,J23_route,1700-S25_park_pin,0,0
+radial 3.4,J23_route,1701-S25_pin_nut,0,0
+radial 3.4,J23_route,1782-S25_saddle,56.29734035232363,0
+radial 3.4,J23_route,1783-S25_cap,56.297340352328916,0
+radial 3.4,J23_route,1784-S25_lid_M2x12_0,0,0
+radial 3.4,J23_route,1858-H27_nest,0,0
+radial 3.4,J23_route,1859-H27_key,0,0
+radial 3.4,J23_route,J23_M3x30_-38_416,0,0
+radial 3.4,J23_route,J23_M3x30_-38_444,0,0
+radial 3.4,J23_route,J23_M3x30_-20_416,0,0
+radial 3.4,J23_route,J23_M3x30_-20_444,0,0
+radial 3.4,J23_route,J23_insert_-126_392,3.9423096253688117,0
+radial 3.4,J23_route,J23_cap_-126_392,2.2768059414658444,0
+radial 3.4,J23_route,J23_insert_-126_568,0,0
+radial 3.4,J23_route,J23_cap_-126_568,0,0
+radial 3.4,J23_route,J23_insert_-31_392,0,0
+radial 3.4,J23_route,J23_cap_-31_392,0,0
+radial 3.4,J23_route,J23_insert_-31_568,0,0
+radial 3.4,J23_route,J23_cap_-31_568,0,0
+radial 3.4,J23_route,J23_perch,0,0
+radial 3.4,J23_route,J23_pan,254.66110801946354,0
+radial 3.4,J23_route,J23_lid,0,0
+radial 4.4,J23_route,1692-S25_103_-278_M3,0,0
+radial 4.4,J23_route,1693-S25_103_-278_nut,0,0
+radial 4.4,J23_route,1694-S25_103_-248_M3,0,0
+radial 4.4,J23_route,1695-S25_103_-248_nut,0,0
+radial 4.4,J23_route,1700-S25_park_pin,0,0
+radial 4.4,J23_route,1701-S25_pin_nut,0,0
+radial 4.4,J23_route,1782-S25_saddle,227.82829923829993,0
+radial 4.4,J23_route,1783-S25_cap,227.81933302120632,0
+radial 4.4,J23_route,1784-S25_lid_M2x12_0,0,0
+radial 4.4,J23_route,1858-H27_nest,0,0
+radial 4.4,J23_route,1859-H27_key,0,0
+radial 4.4,J23_route,J23_M3x30_-38_416,0,0
+radial 4.4,J23_route,J23_M3x30_-38_444,0,0
+radial 4.4,J23_route,J23_M3x30_-20_416,0,0
+radial 4.4,J23_route,J23_M3x30_-20_444,0,0
+radial 4.4,J23_route,J23_insert_-126_392,10.859811208108967,0
+radial 4.4,J23_route,J23_cap_-126_392,12.53509515248646,0
+radial 4.4,J23_route,J23_insert_-126_568,0,0
+radial 4.4,J23_route,J23_cap_-126_568,0,0
+radial 4.4,J23_route,J23_insert_-31_392,0,0
+radial 4.4,J23_route,J23_cap_-31_392,0,0
+radial 4.4,J23_route,J23_insert_-31_568,0,0
+radial 4.4,J23_route,J23_cap_-31_568,0,0
+radial 4.4,J23_route,J23_perch,0,0
+radial 4.4,J23_route,J23_pan,389.7308266686402,0
+radial 4.4,J23_route,J23_lid,0,0
+open 1,J23_lid,J23_route,0,0
+open 1,J23_lid,J23_M3x30_-38_416,0,0
+open 1,J23_lid,J23_M3x30_-38_444,0,0
+open 1,J23_lid,J23_M3x30_-20_416,0,0
+open 1,J23_lid,J23_M3x30_-20_444,0,0
+open 1,J23_lid,J23_perch,0,0
+open 5,J23_lid,J23_route,0,0
+open 5,J23_lid,J23_perch,0,0
+open 12,J23_lid,J23_route,0,0
+open 12,J23_lid,J23_perch,0,0
+open 22,J23_lid,J23_route,0,0
+open 22,J23_lid,J23_perch,0,0
+open 38,J23_lid,J23_route,0,0
+open 38,J23_lid,J23_perch,0,0
+open 62,J23_lid,J23_route,0,0
+open 62,J23_lid,J23_perch,0,0
+tool,-38_416,J23_route,0,0
+tool,-38_416,J23_perch,0,0
+tool,-38_444,J23_route,0,0
+tool,-38_444,J23_perch,0,0
+tool,-20_416,J23_route,0,0
+tool,-20_416,J23_perch,0,0
+tool,-20_444,J23_route,0,0
+tool,-20_444,J23_perch,0,0
+tool,-126_392,J23_route,0,0
+tool,-126_549,J23_route,0,0
+tool,-31_392,J23_route,0,0
+tool,-31_568,J23_route,0,0

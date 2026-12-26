@@ -1,0 +1,106 @@
+test,id,against,close,hits,hit_ids,worst_mm3
+seam -1.8 at 0,cowl_1,1,1,1,cowl_-1,84.442348
+seam -1.8 at 20,cowl_1,1,1,1,cowl_-1,64.610325
+seam -1.8 at 90,cowl_1,1,1,1,cowl_-1,13.552363
+seam -0.65 at 0,cowl_1,1,0,0,,0
+seam -0.65 at 20,cowl_1,1,0,0,,0
+seam -0.65 at 90,cowl_1,1,0,0,,0
+seam 0 at 0,cowl_1,1,0,0,,0
+seam 0 at 20,cowl_1,1,0,0,,0
+seam 0 at 90,cowl_1,1,0,0,,0
+seam 0.65 at 0,cowl_1,1,0,0,,0
+seam 0.65 at 20,cowl_1,1,0,0,,0
+seam 0.65 at 90,cowl_1,1,0,0,,0
+seam 1.8 at 0,cowl_1,1,1,1,cowl_-1,36.301982
+seam 1.8 at 20,cowl_1,1,1,1,cowl_-1,16.469962
+seam 1.8 at 90,cowl_1,1,1,0,,0
+cowl driver,cowl_M4x55_1_259,2065,0,0,,0
+cowl shift 0.41,cowl_1,1,1,0,,0
+cowl shift 0.55,cowl_1,1,1,0,,0
+cowl shift 0.71,cowl_1,1,1,1,cowl_M4x55_1_259,0.012487
+cowl driver,cowl_M4x55_1_374,2065,0,0,,0
+cowl shift 0.41,cowl_1,1,1,0,,0
+cowl shift 0.55,cowl_1,1,1,0,,0
+cowl shift 0.71,cowl_1,1,1,1,cowl_M4x55_1_374,0.012487
+cowl straight 1,cowl_1,2057,21,0,,0
+cowl straight 12,cowl_1,2057,21,0,,0
+cowl straight 30,cowl_1,2057,21,0,,0
+cowl straight 65,cowl_1,2057,7,0,,0
+cowl straight 95,cowl_1,2057,2,0,,0
+cowl straight 140,cowl_1,2057,0,0,,0
+cowl straight 250,cowl_1,2057,0,0,,0
+seam -1.8 at 0,cowl_-1,1,1,1,cowl_1,36.301982
+seam -1.8 at 20,cowl_-1,1,1,1,cowl_1,16.469962
+seam -1.8 at 90,cowl_-1,1,1,0,,0
+seam -0.65 at 0,cowl_-1,1,0,0,,0
+seam -0.65 at 20,cowl_-1,1,0,0,,0
+seam -0.65 at 90,cowl_-1,1,0,0,,0
+seam 0 at 0,cowl_-1,1,0,0,,0
+seam 0 at 20,cowl_-1,1,0,0,,0
+seam 0 at 90,cowl_-1,1,0,0,,0
+seam 0.65 at 0,cowl_-1,1,0,0,,0
+seam 0.65 at 20,cowl_-1,1,0,0,,0
+seam 0.65 at 90,cowl_-1,1,0,0,,0
+seam 1.8 at 0,cowl_-1,1,1,1,cowl_1,84.442348
+seam 1.8 at 20,cowl_-1,1,1,1,cowl_1,64.610325
+seam 1.8 at 90,cowl_-1,1,1,1,cowl_1,13.552363
+cowl driver,cowl_M4x55_-1_259,2065,0,0,,0
+cowl shift 0.41,cowl_-1,1,1,0,,0
+cowl shift 0.55,cowl_-1,1,1,0,,0
+cowl shift 0.71,cowl_-1,1,1,1,cowl_M4x55_-1_259,0.012487
+cowl driver,cowl_M4x55_-1_374,2065,0,0,,0
+cowl shift 0.41,cowl_-1,1,1,0,,0
+cowl shift 0.55,cowl_-1,1,1,0,,0
+cowl shift 0.71,cowl_-1,1,1,1,cowl_M4x55_-1_374,0.012487
+cowl straight 1,cowl_-1,2057,21,0,,0
+cowl straight 12,cowl_-1,2057,21,0,,0
+cowl straight 30,cowl_-1,2057,21,0,,0
+cowl straight 65,cowl_-1,2057,7,0,,0
+cowl straight 95,cowl_-1,2057,2,0,,0
+cowl straight 140,cowl_-1,2057,0,0,,0
+cowl straight 250,cowl_-1,2057,0,0,,0
+ledge straight 0,994-T8_U2_front_L,89,2,0,,0
+ledge straight 2,994-T8_U2_front_L,89,2,0,,0
+ledge straight 15,994-T8_U2_front_L,89,2,0,,0
+ledge straight 55,994-T8_U2_front_L,89,0,0,,0
+ledge straight 110,994-T8_U2_front_L,89,0,0,,0
+ledge straight 165,994-T8_U2_front_L,89,0,0,,0
+ledge straight 240,994-T8_U2_front_L,89,0,0,,0
+ledge straight 0,995-T8_U2_rear_L,89,2,0,,0
+ledge straight 2,995-T8_U2_rear_L,89,2,0,,0
+ledge straight 15,995-T8_U2_rear_L,89,2,0,,0
+ledge straight 55,995-T8_U2_rear_L,89,0,0,,0
+ledge straight 110,995-T8_U2_rear_L,89,0,0,,0
+ledge straight 165,995-T8_U2_rear_L,89,0,0,,0
+ledge straight 240,995-T8_U2_rear_L,89,0,0,,0
+ledge straight 0,1446-T8_U2_rear_R,89,1,0,,0
+ledge straight 2,1446-T8_U2_rear_R,89,1,0,,0
+ledge straight 15,1446-T8_U2_rear_R,89,1,0,,0
+ledge straight 55,1446-T8_U2_rear_R,89,0,0,,0
+ledge straight 110,1446-T8_U2_rear_R,89,0,0,,0
+ledge straight 165,1446-T8_U2_rear_R,89,0,0,,0
+ledge straight 240,1446-T8_U2_rear_R,89,0,0,,0
+ledge straight 0,1447-T8_U2_front_R,89,1,0,,0
+ledge straight 2,1447-T8_U2_front_R,89,1,0,,0
+ledge straight 15,1447-T8_U2_front_R,89,1,0,,0
+ledge straight 55,1447-T8_U2_front_R,89,0,0,,0
+ledge straight 110,1447-T8_U2_front_R,89,0,0,,0
+ledge straight 165,1447-T8_U2_front_R,89,0,0,,0
+ledge straight 240,1447-T8_U2_front_R,89,0,0,,0
+tray driver,bezel_M3_1847,2065,1,0,,0
+tray driver,bezel_M3_1850,2065,1,0,,0
+tray driver,bezel_M3_1853,2065,1,0,,0
+tray return 1,trim_tray,2062,11,0,,0
+tray return 8,trim_tray,2062,11,0,,0
+tray return 28,trim_tray,2062,11,0,,0
+tray return 50,trim_tray,2062,11,0,,0
+tray return 86,trim_tray,2062,2,0,,0
+tray return 145,trim_tray,2062,0,0,,0
+forearm slim driver,bezel_arm_M3_115_1,2065,3,0,,0
+forearm slim driver,bezel_arm_M3_115_-1,2065,3,0,,0
+forearm slim driver,bezel_arm_M3_223_1,2065,2,0,,0
+forearm slim driver,bezel_arm_M3_223_-1,2065,2,0,,0
+caster R88,"(-166, -171)",1981,3,0,,0
+caster R88,"(-166, 171)",1981,3,0,,0
+caster R88,"(150, -171)",1981,2,0,,0
+caster R88,"(150, 171)",1981,2,0,,0

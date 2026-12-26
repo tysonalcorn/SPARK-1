@@ -1,0 +1,18 @@
+L23 and S45 have the identical 2013-body archive. 2011 visible solids, 2087 S45 regions
+Visible bounds [-2.570e+02 -3.467e+02 -1.000e-07] [ 348.   283.  1219.2] span [ 605.         629.7000001 1219.2000001]
+Alternative S45-L23 with G45 pod 1923 98 pair maximum mm3 0
+Cowl shift, fastener contacts 1 0.55 [0, 0]
+Cowl shift, fastener contacts 1 0.71 [0.012487, 0.012487]
+Seam collision 1 0.65 with both sides displaced inward by mm [(0, 0), (0.35, 0), (0.55, 0), (0.7, 0)]
+Seam collision 1 -0.65 with both sides displaced inward by mm [(0, 0), (0.35, 0), (0.55, 0), (0.7, 0)]
+Cowl shift, fastener contacts -1 0.55 [0, 0]
+Cowl shift, fastener contacts -1 0.71 [0.012487, 0.012487]
+Seam collision -1 0.65 with both sides displaced inward by mm [(0, 0), (0.35, 0), (0.55, 0), (0.7, 0)]
+Seam collision -1 -0.65 with both sides displaced inward by mm [(0, 0), (0.35, 0), (0.55, 0), (0.7, 0)]
+Isolated ledge samples 36 max total overlap 0
+core-low.step 331 max absolute bound delta mm 9.999999406318238e-08
+core-mid.step 628 max absolute bound delta mm 1.0000002248489182e-07
+core-top.step 601 max absolute bound delta mm 1.0000007932831068e-07
+skin-low.step 188 max absolute bound delta mm 1.5631940186722204e-13
+skin-mid.step 142 max absolute bound delta mm 1.0002028716371569e-07
+skin-top.step 121 max absolute bound delta mm 1.0000002248489182e-07

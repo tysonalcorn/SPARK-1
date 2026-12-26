@@ -1,0 +1,7 @@
+EE46A electrical handoff for S46/G46 • digital review only
+
+S45 parked W45/B60 63.038 kg has no traction or rated brake. G45 N40/L23 100.990 kg and H20/L23 97.152 kg are separate. The G46 working update at X25.2, |Y|224.2 with H20, 7.149 kg lower support and L24 reproduces the retained-contingency 103.013 kg and optional shoulder 103.443 kg cases. K24's 530 g catalog figure includes the hub. Keep 128.153 g additional steel gauge only if a separate part or explicit allowance.
+
+Preserve H20 X−94…188 |Y|83 Z254…328 plus sleeves and support. Cart Z249, fixed shoe Z242.5, offboard bed Z216. 500 mm forward exchange with no unsupervised service. Stop and keeper must retain the case with two independent reaction paths. End guards X198–233 at Y±42 and live OEM 17 mm straight exit unconfirmed. Robot-side Ø5.4 R20–30 hit the cowl. Do not specify R16 without OEM bend data. Reserve +X lead clearance first. HC and B5 must leave rear as pair after bank. No thermal or strain relief clearance released.
+
+G46 energy conditional on full 14 W SL500 size 09 release while moving only, no PWM credit. Including 3 W growth and updated 180 W arm at 42 V nominal open terminal gives 39.633 V / 13.52 A and 39.185 V / 16.50 A stressed 240 W. 12 Ah dispatch at 75% usability and 20% reserve, warm three hours passes modeled Ah. Four hours and linked 3×8-room warm fail at 42 V. Independent drive storage remains unlocated. Preserve D24, M16 and assembly access. No hot swap, no purchase, no power, no physical release.

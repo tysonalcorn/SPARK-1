@@ -1,0 +1,13 @@
+sequence,article,scope,model_evidence,required_before_advancing,authority
+00,All,Desk review only,Full colored view and two analytical exclusions listed,Verify IDs and service fixture ratings first,no physical work
+01,Independent metal support,Shop design,0.30 degree corner setup binds 32 of 64,Retain both loose members after any one clamp or restraint loss and verify anchorage load and torque,blocked
+02,Offboard caster station,Shop evaluation,wheels/tools.csv shows eight assembled tool failures,Obtain supplier grip and section and torque and prove lateral load and counterhold,blocked
+03,Energy cassette,Separate service option,EE45 binds at 0.35 degree roll and fails stop loss,Prove secondary stop engagement guide stiffness and isolation with independent dummy mass and locked gate,blocked
+04,Guard sectors before crown,Shop virtual fit,72 early poses and 784 detailed pairs,Validate full fastener entry and guard minimum openings under deformation and physical containment,blocked
+05,Head transfer and lead separation,Shop design,G45 common vertical translation sample only,Use metal pickup and independent secondary support with all quarters positively keyed and retained,blocked
+06,Upper body flares before shoulder,Early virtual fit,84 poses and 4486 pairs with documented omissions,Prove skin fasteners and actual swept path and removal clearance under carried head,blocked
+07,Shoulder webs and folded arm,Shop design,22 proximity checks on two isolated webs,Validate two-plane metal supports fastener preload arrest torque positively held arm harness and pinch protection,blocked
+08,Side fairing and tray fascia,Review of owner-level changes,Early driver clearance and unchanged cable length,Check screw lands link clearances and actually engaged tray fasteners with no friction credit,blocked
+09,Lower cowl and cosmetic arm covers,Review of owner-level changes,Nine individual offline PETG jobs,Inspect source-matched coupons hole growth thermal drift seam retention and tool clearance first,blocked
+10,Cold service,Proposed inspection only,Right shells hit webs at 8 mm and collar extraction blocked,Supply independent supports connector capture and demonstrated staged access in both directions,blocked
+11,Later task fixtures,Separate future acceptance,Rolling stopping door tray host and elevator benchmarks open,Qualify stops and contact loss before mockups and authorized use and respect scope and local export consent,blocked

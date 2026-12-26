@@ -1,0 +1,40 @@
+Exact EE46 review and inputs. Input pins: 19
+L23 future duty rows matched: 46
+Worst leg per duty. U/D Wh at 42 V, U Ah at 42 and 52 V. Compare 624 Wh nominal or 12 Ah if derating applied to charge.
+warm   mixed3 1   399.87  210.04   9.52   7.65
+warm   mixed4 1   530.56  280.76  12.63  10.15
+warm   survey 1  1288.08  569.13  30.67  24.60
+warm   late   3   561.41  237.24  13.37  10.73
+  implied bulk 5.25 A at 42 V model, exchange 569.38 min, stationary 860.92 min
+  implied bulk 5.00 A at 42 V model, exchange 569.38 min, stationary 872.50 min
+  implied bulk 3.75 A at 42 V model, exchange 603.64 min, stationary 953.54 min
+  no wait bulk 4.80 A (no charge credit in final 30 min)
+warm   late   6   386.67  155.00   9.21   7.39
+  implied bulk 5.25 A at 42 V model, exchange 754.46 min, stationary 1199.18 min
+  implied bulk 5.00 A at 42 V model, exchange 761.64 min, stationary 1215.67 min
+  implied bulk 3.75 A at 42 V model, exchange 845.35 min, stationary 1331.10 min
+  no wait bulk 6.95 A (no charge credit in final 30 min)
+stress mixed3 1   606.81  356.42  14.45  11.58
+stress mixed4 1   806.68  476.80  19.21  15.39
+stress survey 1  1902.55  961.10  45.30  36.25
+stress late   3   835.21  395.88  19.89  15.93
+  implied bulk 5.25 A at 42 V model, exchange 610.82 min, stationary 967.94 min
+  implied bulk 5.00 A at 42 V model, exchange 619.03 min, stationary 984.87 min
+  implied bulk 3.75 A at 42 V model, exchange 676.51 min, stationary 1103.37 min
+  no wait bulk 7.02 A (no charge credit in final 30 min)
+stress late   6   579.43  255.77  13.80  11.06
+  implied bulk 5.25 A at 42 V model, exchange 860.55 min, stationary 1349.74 min
+  implied bulk 5.00 A at 42 V model, exchange 879.89 min, stationary 1373.75 min
+  implied bulk 3.75 A at 42 V model, exchange 1015.23 min, stationary 1541.88 min
+  no wait bulk 10.13 A (no charge credit in final 30 min)
+Reference pricing only, packs / dollars with two chargers: [(2, 989.96), (4, 1869.94), (6, 2749.92), (12, 5389.86)]
+Coupled peaks matched: 20
+warm   arm 118 W +0 W source, weakest terminal 40.011210 V, total 10.992 A, PA 5.032 A
+warm   arm 118 W +3 W source, weakest terminal 40.000036 V, total 11.066 A, PA 5.033 A
+warm   arm 180 W +0 W source, weakest terminal 39.713275 V, total 12.978 A, PA 6.973 A
+stress arm 180 W +0 W source, weakest terminal 39.563213 V, total 13.979 A, PA 7.951 A
+stress arm 240 W +0 W source, weakest terminal 39.267961 V, total 15.947 A, PA 9.874 A
+Traction 42 V requested / max transfer / 20 A / 40 A W: 3344.12 2912.07 776.0 1432.0
+118 W warm +3 W common bus, weakest terminal V: 39.999518
+warm 3 alternating pair exchange, 52 V constant, 3.75 A, min: 572.56
+stress 6 alternating pair exchange, 52 V constant, 3.75 A, min: 907.12
