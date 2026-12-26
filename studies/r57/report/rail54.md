@@ -1,0 +1,11 @@
+# R57 · EE54 cold rail and sill review
+
+**Hold mobile selection.** The revised converter comparison improves average consumption. It does not establish cold pickup, stopping, traction or safe exchange.
+
+* The separate three-hour cold base trace draws 12.39 Ah upper and 12.47 Ah drive. With S51’s two additional 17.6 W releases, drive reaches 15.430 of 15.60 Ah. **Only 2.34 W** extra steady input remains. Even ignoring additional hardware, coil conversion must exceed about 80.46% versus the assumed 85%. Check hot losses and independently retained stopping before crediting this margin.
+* EE54 checks mission peaks at actual modeled withdrawal. At L31’s three-hour depth and 76.25 mΩ, the 798.49 W combined pickup gives 41.30 V and 19.33 A. Repeating the earlier EE53 sensitivity at 1.25 times that depth gives **39.42 V and 20.26 A**. This is a separate depth challenge, with no extra reserve deducted. The harsher 844.90 W loss case already requires 20.50 A at actual modeled depth. EE54’s 39.56 V comparison uses a different fixed source and 86.25 mΩ.
+* The base four-hour workload reaches reserve at about 215 minutes. The 469-minute cold survey reaches it at 147.59 minutes, or 139.37 with L31. Even with attended exchange and separate desk export, L31 field leg three needs 15.83 Ah upper. No autonomy or physical exchange credit.
+
+For the 6.35 mm rise and 31.75 mm gap, G53’s 98.995 kg case needs a fixed-CG equivalent of at most 96.20 kg for the front 20.4 Arms screen. Concentrated rear demand needs **83.16 kg or less** to stay within 610.05 W delivered at 14 A. Equal sharing cuts 850 W to 464 W but grip still fails all 144 cases. Mass cancels from required friction. Prioritize measured load sharing, independent arrest and contact geometry over trimming kilograms alone. G52 and S51 figures apply their masses and CGs to the same primary-contact geometry as sensitivities only.
+
+Run `python3 rail54.py` from the report directory. The replay uses EE54 tables `phases`, `mission`, `boundary` and `mass` in CSV format. It integrates in ≤1 s intervals, then reconstructs reactions and copper losses at 0.24 Ω, 65% gearing efficiency and 60 mm/s. [Module limits](https://www.farnell.com/datasheets/4740322.pdf) and [pack reference](https://booant.com/products/48v-30ah-ebike-battery-pvc) do not qualify this installation. No fabrication or powered release.

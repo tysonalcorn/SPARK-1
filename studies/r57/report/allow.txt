@@ -1,0 +1,38 @@
+S52 lots, occurrence universe, named by exact lot, indirect only 104 2495 302 2193
+supersession WDRV 2 4 4
+supersession WH 2 4 8
+EE54 status TBD {'carry': 17, 'replace': 1, 'new': 11, 'review': 2, 'option': 5}
+current study 95 priced count and partial USD 8 2270.66
+external fixture 9 priced count and partial USD 1 19.41
+BOM32 group counts {'retire': 2, 'carry': 3, 'trial': 8, 'trial gauge': 1, 'unplaced': 2, 'rejected alternative': 3, 'alternative': 3}
+minimum reserve static bearing ratio 10.147662
+active arm yaw W, card A, pack A, V, headroom for 40 V mOhm 42.0 7.458963 15.238747 40.091309 5.781825
+active arm yaw W, card A, pack A, V, headroom for 40 V mOhm 68.0 8.141825 16.056776 40.020754 1.24715
+active arm yaw W, card A, pack A, V, headroom for 40 V mOhm 155.0 10.426789 18.816023 39.782769 -11.137073
+active arm yaw W, card A, pack A, V, headroom for 40 V mOhm 365.52 15.955877 25.639646 39.194232 -30.29958
+extra coil W each, enabled hours, max extra controller W summed 10.0 1.85 20.429138
+extra coil W each, enabled hours, max extra controller W summed 15.0 1.85 12.908813
+extra coil W each, enabled hours, max extra controller W summed 20.0 1.85 5.388488
+arm-pair loss witness travel and theoretical minimum, bolt N, margin N 2.0 11.948942 36225.565333 -15025.565333
+arm-pair loss witness travel and theoretical minimum, bolt N, margin N 4.0 11.948942 27202.515028 -6002.515028
+arm-pair loss witness travel and theoretical minimum, bolt N, margin N 6.0 11.948942 24194.831593 -2994.831593
+arm-pair loss witness travel and theoretical minimum, bolt N, margin N 8.0 11.948942 22690.989875 -1490.989875
+arm-pair loss witness travel and theoretical minimum, bolt N, margin N 12.0 11.948942 21187.148158 12.851842
+EE54 lines without a price in carry/replace/new 29
+early hit rows and count 0 52
+late hit rows and count 44 52
+built hit rows and count 50 576
+wall hit rows and count 0 576
+yoke-first hit rows and count 0 8
+yoke-late hit rows and count 8 8
+pin-tool hit rows and count 2 2
+pin-insert hit rows and count 0 2
+_roll-0.5 hit rows and count 2 140
+_roll0.5 hit rows and count 2 140
+_roll0_ hit rows and count 0 140
+head catch gap, stroke, largest N 1.3 0.5 3707.728814
+head catch gap, stroke, largest N 2.2 0.1 23688.267422
+preload increment fraction, min linear travel mm 0.0 11.948942
+preload increment fraction, min linear travel mm 0.05 14.806843
+preload increment fraction, min linear travel mm 0.1 19.461588
+G54 matches S52 quantity and price fields, excluded total 9 15

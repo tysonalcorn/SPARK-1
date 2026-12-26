@@ -1,0 +1,204 @@
+stage,part,possible,near,blocks,against,release
+staged bit,fixed_M3_0,19,1,0,[],0
+late bit,fixed_M3_0,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_0,19,1,0,[],0
+staged bit,fixed_M3_1,19,1,0,[],0
+late bit,fixed_M3_1,643,6,3,"[('mount_M4_0', 2.668076), ('roof', 31.843657), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_1,19,2,0,[],0
+staged bit,fixed_M3_2,19,1,0,[],0
+late bit,fixed_M3_2,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_2,19,2,0,[],0
+staged bit,fixed_M3_3,19,1,0,[],0
+late bit,fixed_M3_3,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_3,19,1,0,[],0
+staged bit,fixed_M3_4,19,1,0,[],0
+late bit,fixed_M3_4,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_4,19,1,0,[],0
+staged bit,fixed_M3_5,19,1,0,[],0
+late bit,fixed_M3_5,643,6,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_5,19,2,0,[],0
+staged bit,fixed_M3_6,19,1,0,[],0
+late bit,fixed_M3_6,643,7,3,"[('mount_M4_2', 2.668094), ('roof', 31.843687), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_6,19,2,0,[],0
+staged bit,fixed_M3_7,19,1,0,[],0
+late bit,fixed_M3_7,643,6,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_7,19,1,0,[],0
+staged bit,fixed_M3_8,19,1,0,[],0
+late bit,fixed_M3_8,643,6,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_8,19,1,0,[],0
+staged bit,fixed_M3_9,19,1,0,[],0
+late bit,fixed_M3_9,643,6,3,"[('mount_M4_3', 2.668096), ('roof', 31.843655), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_9,19,2,0,[],0
+staged bit,fixed_M3_10,19,1,0,[],0
+late bit,fixed_M3_10,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_10,19,2,0,[],0
+staged bit,fixed_M3_11,19,1,0,[],0
+late bit,fixed_M3_11,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_11,19,1,0,[],0
+staged bit,fixed_M3_12,19,1,0,[],0
+late bit,fixed_M3_12,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_12,19,1,0,[],0
+staged bit,fixed_M3_13,19,1,0,[],0
+late bit,fixed_M3_13,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_13,19,2,0,[],0
+staged bit,fixed_M3_14,19,1,0,[],0
+late bit,fixed_M3_14,643,6,3,"[('mount_M4_5', 2.668076), ('roof', 31.843646), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_14,19,2,0,[],0
+staged bit,fixed_M3_15,19,1,0,[],0
+late bit,fixed_M3_15,643,5,2,"[('roof', 35.467324), ('adapter', 146.302713)]",0
+cap approach,fixed_M3_15,19,1,0,[],0
+staged bit,column_M6_0,31,1,0,[],0
+late bit,column_M6_0,643,6,1,"[('roof', 55.595823)]",0
+cap approach,column_M6_0,31,1,0,[],0
+staged bit,column_M6_1,31,1,0,[],0
+late bit,column_M6_1,643,6,1,"[('roof', 127.076166)]",0
+cap approach,column_M6_1,31,1,0,[],0
+staged bit,column_M6_2,31,1,0,[],0
+late bit,column_M6_2,643,6,1,"[('roof', 55.595823)]",0
+cap approach,column_M6_2,31,1,0,[],0
+staged bit,column_M6_3,31,1,0,[],0
+late bit,column_M6_3,643,6,2,"[('H9_Pico_USB_audio_board', 16.879397), ('roof', 55.668261)]",0
+cap approach,column_M6_3,31,1,0,[],0
+staged bit,column_M6_4,31,1,0,[],0
+late bit,column_M6_4,643,6,1,"[('roof', 127.076166)]",0
+cap approach,column_M6_4,31,1,0,[],0
+staged bit,column_M6_5,31,1,0,[],0
+late bit,column_M6_5,643,6,1,"[('roof', 55.595823)]",0
+cap approach,column_M6_5,31,1,0,[],0
+staged bit,drive_M3_0,48,1,0,[],0
+late bit,drive_M3_0,643,5,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_0,48,1,0,[],0
+staged bit,drive_M3_2,48,1,0,[],0
+late bit,drive_M3_2,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_2,48,2,0,[],0
+staged bit,drive_M3_3,48,1,0,[],0
+late bit,drive_M3_3,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_3,48,2,0,[],0
+staged bit,drive_M3_4,48,1,0,[],0
+late bit,drive_M3_4,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_4,48,1,0,[],0
+staged bit,drive_M3_5,48,1,0,[],0
+late bit,drive_M3_5,643,6,2,"[('mount_M4_1', 0.008476), ('roof', 35.393914)]",0
+cap approach,drive_M3_5,48,1,0,[],0
+staged bit,drive_M3_7,48,1,0,[],0
+late bit,drive_M3_7,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_7,48,2,0,[],0
+staged bit,drive_M3_8,48,1,0,[],0
+late bit,drive_M3_8,643,5,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_8,48,2,0,[],0
+staged bit,drive_M3_9,48,1,0,[],0
+late bit,drive_M3_9,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_9,48,1,0,[],0
+staged bit,drive_M3_10,48,1,0,[],0
+late bit,drive_M3_10,643,5,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_10,48,1,0,[],0
+staged bit,drive_M3_12,48,1,0,[],0
+late bit,drive_M3_12,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_12,48,2,0,[],0
+staged bit,drive_M3_13,48,1,0,[],0
+late bit,drive_M3_13,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_13,48,2,0,[],0
+staged bit,drive_M3_14,48,1,0,[],0
+late bit,drive_M3_14,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_14,48,1,0,[],0
+staged bit,drive_M3_15,48,1,0,[],0
+late bit,drive_M3_15,643,6,2,"[('mount_M4_4', 0.008476), ('roof', 35.393914)]",0
+cap approach,drive_M3_15,48,1,0,[],0
+staged bit,drive_M3_17,48,1,0,[],0
+late bit,drive_M3_17,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_17,48,2,0,[],0
+staged bit,drive_M3_18,48,1,0,[],0
+late bit,drive_M3_18,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_18,48,2,0,[],0
+staged bit,drive_M3_19,48,1,0,[],0
+late bit,drive_M3_19,643,4,1,"[('roof', 35.467324)]",0
+cap approach,drive_M3_19,48,1,0,[],0
+outer lead,"(0, 1.5)",644,5,0,[],0
+outer lead,"(0, 2)",644,5,0,[],0
+outer lead,"(0, 2.5)",644,5,0,[],0
+outer lead,"(0, 3)",644,5,1,"[('fixed_drilled', 2.497456)]",0
+outer lead,"(30, 1.5)",644,4,0,[],0
+outer lead,"(30, 2)",644,4,0,[],0
+outer lead,"(30, 2.5)",644,4,0,[],0
+outer lead,"(30, 3)",644,4,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(60, 1.5)",644,4,0,[],0
+outer lead,"(60, 2)",644,4,1,"[('fixed_drilled', 7.333746)]",0
+outer lead,"(60, 2.5)",644,4,1,"[('fixed_drilled', 39.763537)]",0
+outer lead,"(60, 3)",644,4,1,"[('fixed_drilled', 91.861298)]",0
+outer lead,"(90, 1.5)",644,5,0,[],0
+outer lead,"(90, 2)",644,5,0,[],0
+outer lead,"(90, 2.5)",644,5,0,[],0
+outer lead,"(90, 3)",644,5,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(120, 1.5)",644,4,0,[],0
+outer lead,"(120, 2)",644,4,0,[],0
+outer lead,"(120, 2.5)",644,4,0,[],0
+outer lead,"(120, 3)",644,4,1,"[('fixed_drilled', 2.497456)]",0
+outer lead,"(150, 1.5)",644,4,0,[],0
+outer lead,"(150, 2)",644,4,0,[],0
+outer lead,"(150, 2.5)",644,4,0,[],0
+outer lead,"(150, 3)",644,4,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(180, 1.5)",644,5,0,[],0
+outer lead,"(180, 2)",644,5,0,[],0
+outer lead,"(180, 2.5)",644,5,0,[],0
+outer lead,"(180, 3)",644,5,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(210, 1.5)",644,4,0,[],0
+outer lead,"(210, 2)",644,4,0,[],0
+outer lead,"(210, 2.5)",644,4,0,[],0
+outer lead,"(210, 3)",644,4,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(240, 1.5)",644,4,0,[],0
+outer lead,"(240, 2)",644,4,0,[],0
+outer lead,"(240, 2.5)",644,4,0,[],0
+outer lead,"(240, 3)",644,4,1,"[('fixed_drilled', 2.497456)]",0
+outer lead,"(270, 1.5)",644,5,0,[],0
+outer lead,"(270, 2)",644,5,0,[],0
+outer lead,"(270, 2.5)",644,5,0,[],0
+outer lead,"(270, 3)",644,5,1,"[('fixed_drilled', 12.487282)]",0
+outer lead,"(300, 1.5)",644,4,0,[],0
+outer lead,"(300, 2)",644,4,1,"[('fixed_drilled', 7.333746)]",0
+outer lead,"(300, 2.5)",644,4,1,"[('fixed_drilled', 39.763537)]",0
+outer lead,"(300, 3)",644,4,1,"[('fixed_drilled', 91.861298)]",0
+outer lead,"(330, 1.5)",644,4,0,[],0
+outer lead,"(330, 2)",644,4,0,[],0
+outer lead,"(330, 2.5)",644,4,0,[],0
+outer lead,"(330, 3)",644,4,1,"[('fixed_drilled', 12.487282)]",0
+bore gauge,"(7.4, 0)",644,21,0,[],0
+bore gauge,"(7.4, 0.5)",644,21,0,[],0
+bore gauge,"(7.4, 1)",644,21,0,[],0
+bore gauge,"(7.4, 1.6)",644,21,0,[],0
+bore gauge,"(7.4, 2)",644,21,0,[],0
+bore gauge,"(8, 0)",644,21,0,[],0
+bore gauge,"(8, 0.5)",644,21,0,[],0
+bore gauge,"(8, 1)",644,21,0,[],0
+bore gauge,"(8, 1.6)",644,21,0,[],0
+bore gauge,"(8, 2)",644,21,2,"[('TUAKA', 283.645228), ('face', 29.527737)]",0
+bore gauge,"(9, 0)",644,21,0,[],0
+bore gauge,"(9, 0.5)",644,21,0,[],0
+bore gauge,"(9, 1)",644,21,2,"[('TUAKA', 430.498213), ('face', 44.815271)]",0
+bore gauge,"(9, 1.6)",644,21,3,"[('TUAKA', 1361.714483), ('face', 141.755766), ('adapter', 111.157696)]",0
+bore gauge,"(9, 2)",644,21,3,"[('TUAKA', 2025.10487), ('face', 210.815334), ('adapter', 215.244611)]",0
+bore gauge,"(9.6, 0)",644,21,0,[],0
+bore gauge,"(9.6, 0.5)",644,21,3,"[('TUAKA', 912.856799), ('face', 95.029257), ('adapter', 13.85638)]",0
+bore gauge,"(9.6, 1)",644,21,3,"[('TUAKA', 1825.094143), ('face', 189.994027), ('adapter', 147.215377)]",0
+bore gauge,"(9.6, 1.6)",644,21,3,"[('TUAKA', 2918.087136), ('face', 303.775632), ('adapter', 331.97527)]",0
+bore gauge,"(9.6, 2)",644,21,3,"[('TUAKA', 3645.225042), ('face', 379.471377), ('adapter', 458.284706)]",0
+bore gauge,"(10.2, 0)",644,21,3,"[('TUAKA', 3549.333681), ('face', 369.488995), ('adapter', 210.68777)]",0
+bore gauge,"(10.2, 0.5)",644,21,3,"[('TUAKA', 3549.333681), ('face', 369.488995), ('adapter', 286.591597)]",0
+bore gauge,"(10.2, 1)",644,21,3,"[('TUAKA', 4007.660618), ('face', 417.201263), ('adapter', 447.264035)]",0
+bore gauge,"(10.2, 1.6)",644,21,3,"[('TUAKA', 4999.249434), ('face', 520.426597), ('adapter', 645.50444)]",0
+bore gauge,"(10.2, 2)",644,21,4,"[('split1', 21.293187), ('TUAKA', 5705.833518), ('face', 593.982669), ('adapter', 778.258969)]",0
+rear ports,"(0, 0)",644,8,0,[],0
+rear ports,"(0, 1)",644,8,0,[],0
+rear ports,"(5, 0)",644,8,0,[],0
+rear ports,"(5, 1)",644,8,0,[],0
+rear ports,"(8, 0)",644,8,0,[],0
+rear ports,"(8, 1)",644,8,0,[],0
+rear ports,"(10, 0)",644,8,0,[],0
+rear ports,"(10, 1)",644,8,0,[],0
+rear ports,"(12, 0)",644,8,0,[],0
+rear ports,"(12, 1)",644,8,0,[],0
+rear ports,"(15, 0)",644,9,0,[],0
+rear ports,"(15, 1)",644,9,0,[],0
+rear ports,"(20, 0)",644,16,6,"[('bolt0', 49.008845), ('bolt1', 49.008845), ('bolt2', 49.008845), ('locknut0', 92.59351), ('locknut1', 92.59351), ('locknut2', 92.59351)]",0
+rear ports,"(20, 1)",644,16,7,"[('body_ME1221', 2.199242), ('bolt0', 49.008845), ('bolt1', 49.008845), ('bolt2', 49.008845), ('locknut0', 92.59351), ('locknut1', 92.59351), ('locknut2', 92.59351)]",0
+rear ports,"(25, 0)",644,17,8,"[('body_ME1221', 107.16915), ('bolt0', 111.840698), ('bolt1', 111.840698), ('bolt2', 111.840698), ('hanger', 4359.622726), ('locknut0', 149.344371), ('locknut1', 149.344371), ('locknut2', 149.344371)]",0
+rear ports,"(25, 1)",644,17,8,"[('body_ME1221', 217.13126), ('bolt0', 111.840698), ('bolt1', 111.840698), ('bolt2', 111.840698), ('hanger', 4359.115582), ('locknut0', 149.344371), ('locknut1', 149.344371), ('locknut2', 149.344371)]",0

@@ -1,0 +1,11 @@
+# L32 independent yaw review
+
+**Retain independent support and locked yaw.** The calculations test an exclusion budget, with no powered or handling approval. Run `python3 yaw32.py` from the report directory. The shared inputs are in the adjacent L31 directory. A complete extracted L32 directory may replace the default using the first argument.
+
+**What changed.** Retiring 80 items including the eye cup and removing the old brake bore allowance once, then adding 49 items, gives 6.270 kg bare. The trial 85 g external controller brings this to 6.355 kg, 0.500 kg below L31. This excludes the 1.129 kg provision. The motor is lumped into the stationary housing. The separate rotor inertia and reflected input assumptions require model-specific confirmation.
+
+**Speed is a weak remedy for a sustained disturbance.** Replaying all 525 cases by work balance finds 164 already at or beyond 10° before braking. With the input disconnected, inertia 0.03996 kg·m² and 5.451 N·m sustained assist, a hypothetical independent 16 N·m output brake must reach full torque by 40.885 ms at 0.25 rpm, 40.694 ms at 0.5 rpm and 40.314 ms at 1 rpm. A full turn takes 180 s longer for just 0.571 ms additional response time. At 40 ms, the slower case needs 14.781 N·m. Reducing assist to 1.65 N·m after 20 ms instead cuts that requirement to 4.721 N·m. Both assume an instantaneous brake step after the delay.
+
+**Decision gate.** The [TUAKA 103 brake table](https://emeia.sumitomodrive.com/en-gb/documentation/tuaka-documentation/components/brake) lists 1.15 N·m static torque and 40/20 ms armature times. It gives no guaranteed dynamic output or end-to-end fault time. Do not multiply the static rating by the gear ratio or rely on an upstream brake across a broken transmission. Bound the assist duration and verify a separate load-side restraint under loss of transmission, power and support before choosing speed.
+
+**Assembly gate.** All 38 staged tool paths clear and all 38 late paths obstruct. Both pilots interfere at 0.05 mm parallel offset, and tilt trials also tip mating faces into contact. The 28/32 interference count cannot specify axis tolerances alone. Require supported staged access, measured seating and lead routing consistent with the [SERVO guide](https://emeia.sumitomodrive.com/en-gb/documentation/tuaka-documentation/tuaka-servo-quickstart-guide).

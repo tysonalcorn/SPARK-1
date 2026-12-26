@@ -1,0 +1,19 @@
+S52 with both control banks 2495
+102 changed or inserted, pairs, collisions 220 0 []
+upper host above Z720 matches source by ID, bounds, volume and first moment 1158 0 []
+upper retirements incl shared-name replacements 80 min changed Z 856.9
+49 changed or inserted, pairs, collisions 557 0 []
+conditional mixed IDs 2464 width length height [629.7, 630.0, 1219.2]
+B49_M4_0_244.5 in combined set False M4 grams 1.523072
+test position positive box neighbors ['B49_lid', 'U_aft_S52', 'U_guide0']
+vertical driver length mm, hits 45 []
+vertical driver length mm, hits 56.3 []
+vertical driver length mm, hits 57 []
+vertical driver length mm, hits 100 []
+B49_M4_0_309 in combined set False M4 grams 1.523072
+test position positive box neighbors ['B49_lid', 'U_aft_S52', 'U_guide0']
+vertical driver length mm, hits 45 []
+vertical driver length mm, hits 56.3 []
+vertical driver length mm, hits 57 [('protect1', 26.939157)]
+vertical driver length mm, hits 100 [('protect1', 1681.773087)]
+No retention, continuous torque or physical release.

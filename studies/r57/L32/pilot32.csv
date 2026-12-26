@@ -1,0 +1,33 @@
+stage,part,possible,near,blocks,against,release
+register,"('face', 0, 0)",1,1,0,[],0
+register,"('TUAKA', 0, 0)",1,1,0,[],0
+register,"('face', 0, 0.025)",1,1,0,[],0
+register,"('TUAKA', 0, 0.025)",1,1,0,[],0
+register,"('face', 0, 0.05)",1,1,1,"[('adapter', 0.356822)]",0
+register,"('TUAKA', 0, 0.05)",1,1,1,"[('stator', 0.788518)]",0
+register,"('face', 0, 0.2)",1,1,1,"[('adapter', 11.825621)]",0
+register,"('TUAKA', 0, 0.2)",1,1,1,"[('stator', 26.13268)]",0
+register,"('face', 0.04, 0)",1,1,1,"[('adapter', 8.006738)]",0
+register,"('TUAKA', 0.04, 0)",1,1,1,"[('stator', 13.654475)]",0
+register,"('face', 0.04, 0.025)",1,1,1,"[('adapter', 8.001235)]",0
+register,"('TUAKA', 0.04, 0.025)",1,1,1,"[('stator', 12.533122)]",0
+register,"('face', 0.04, 0.05)",1,1,1,"[('adapter', 8.362389)]",0
+register,"('TUAKA', 0.04, 0.05)",1,1,1,"[('stator', 13.312216)]",0
+register,"('face', 0.04, 0.2)",1,1,1,"[('adapter', 19.750175)]",0
+register,"('TUAKA', 0.04, 0.2)",1,1,1,"[('stator', 38.537928)]",0
+register,"('face', 0.1, 0)",1,1,1,"[('adapter', 20.002182)]",0
+register,"('TUAKA', 0.1, 0)",1,1,1,"[('stator', 31.07557)]",0
+register,"('face', 0.1, 0.025)",1,1,1,"[('adapter', 19.992011)]",0
+register,"('TUAKA', 0.1, 0.025)",1,1,1,"[('stator', 31.332831)]",0
+register,"('face', 0.1, 0.05)",1,1,1,"[('adapter', 20.403946)]",0
+register,"('TUAKA', 0.1, 0.05)",1,1,1,"[('stator', 32.102555)]",0
+register,"('face', 0.1, 0.2)",1,1,1,"[('adapter', 31.640358)]",0
+register,"('TUAKA', 0.1, 0.2)",1,1,1,"[('stator', 57.151242)]",0
+register,"('face', 0.25, 0)",1,1,1,"[('adapter', 49.913974)]",0
+register,"('TUAKA', 0.25, 0)",1,1,1,"[('stator', 77.654635)]",0
+register,"('face', 0.25, 0.025)",1,1,1,"[('adapter', 49.903442)]",0
+register,"('TUAKA', 0.25, 0.025)",1,1,1,"[('stator', 78.332493)]",0
+register,"('face', 0.25, 0.05)",1,1,1,"[('adapter', 50.669763)]",0
+register,"('TUAKA', 0.25, 0.05)",1,1,1,"[('stator', 79.104599)]",0
+register,"('face', 0.25, 0.2)",1,1,1,"[('adapter', 61.375969)]",0
+register,"('TUAKA', 0.25, 0.2)",1,1,1,"[('stator', 103.713382)]",0

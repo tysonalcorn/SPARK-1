@@ -1,0 +1,23 @@
+base mixed3 1 Ah U D 12.38893 12.47078 reserve min -
+base mixed4 1 Ah U D 16.91555 17.13232 reserve min 215.06513
+base survey incomplete, first reserve min 147.58876
+base desk 1 Ah U D 12.06204 10.92811 reserve min -
+base desk 2 Ah U D 12.8922 12.0451 reserve min -
+base desk 3 Ah U D 14.40915 13.0933 reserve min -
+S51 mixed3 1 Ah U D 12.38893 15.4296 reserve min -
+L31 mixed3 1 Ah U D 13.76815 12.47078 reserve min -
+L31 mixed4 1 Ah U D 18.874 17.13232 reserve min 188.13561
+L31 survey incomplete, first reserve min 139.37265
+L31 desk 1 Ah U D 13.15495 10.92811 reserve min -
+L31 desk 2 Ah U D 14.08142 12.0451 reserve min -
+L31 desk 3 Ah U D 15.83347 13.0933 reserve min 179.0787
+S51 extra D input W, min coil efficiency 2.33521 0.80463
+L31 stress depth factor 1 loaded V / A 41.30068 19.33356
+L31 stress depth factor 1.25 loaded V / A 39.41769 20.25713
+L31 stress source minimum V at 20 A and 86.25 mOhm 41.72174
+L31 limit depth factor 1 loaded V / A 41.21162 20.50158
+L31 limit depth factor 1.25 loaded V / A 39.32401 21.48569
+L31 limit source minimum V at 20 A and 86.25 mOhm 43.97017
+G53 kg, grip passes, front Arms, rear Nm, single / equal W, fixed CG kg cap front 20.4 A / rear concentrated 610 W 98.99469 0 20.99172 53.17579 849.5714 463.74232 96.2042 83.16424
+G52 kg, grip passes, front Arms, rear Nm, single / equal W, fixed CG kg cap front 20.4 A / rear concentrated 610 W 95.98341 0 20.40146 51.81901 808.70811 442.3167 95.97654 82.74576
+S51 kg, grip passes, front Arms, rear Nm, single / equal W, fixed CG kg cap front 20.4 A / rear concentrated 610 W 100.34926 0 21.25703 52.94458 842.53672 460.0556 96.30344 84.67036

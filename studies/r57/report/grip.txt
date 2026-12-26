@@ -1,0 +1,17 @@
+additive depth mm 8.173872
+236 track half-width, scores /180 at .60 .65 .70 .84 156 168 180 180
+278.35 track half-width, scores /180 at .60 .65 .70 .84 157 168 180 180
+twist, mu .60 score, required mu 0 180 0.587411
+twist, mu .60 score, required mu 0.025 164 0.640404
+twist, mu .60 score, required mu 0.05 156 0.695647
+allowable +/- twist at .60, N per corner at parked mass 0.006025 6.44
+two corners depth mm 6.395341
+236 track half-width, scores /180 at .60 .65 .70 .84 178 180 180 180
+278.35 track half-width, scores /180 at .60 .65 .70 .84 178 180 180 180
+twist, mu .60 score, required mu 0 180 0.523417
+twist, mu .60 score, required mu 0.025 180 0.568989
+twist, mu .60 score, required mu 0.05 178 0.616083
+allowable +/- twist at .60, N per corner at parked mass 0.041563 44.426
+lowest full skid rear-lift g at +24 mm longitudinal bias 0.410051
+common whole axle front 30 / 30
+common whole axle rear 18 / 30

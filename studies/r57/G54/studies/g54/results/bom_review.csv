@@ -1,0 +1,16 @@
+group,branch,installed,item,source,amount_USD,price_type,hold,increment_order_qty,release
+E-B30,S52-Q maintained,2 ea,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,https://booant.com/products/48v-30ah-ebike-battery-pvc,649.99,EE reference,"U and D independent, charger included, exact keyed SKU and orientation held",0,0
+E-WDRV,S52-Q maintained,4 ea,iGVD71 BX-CAN-STO P025.027.E201,https://technosoftmotion.com/wp-content/uploads/P025.027.E201.DSH_.10G.pdf,TBD,TBD,"One per axis. Order none until current, protection, STO and rejection heat are proven",0,0
+E-WH,S52-Q maintained,4 ea,"eWheel S GA-05 48 V i=7360/247, 140 x 44 replaces two X and rear idlers",https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=7,TBD,TBD,"Catalog option. Need combined load, moving brake, wheel mass, pilot and cable drawings",0,0
+W-face,S52-Q maintained,4 ea,"flange OD124 x 10, register 92.1",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+W-beam,S52-Q maintained,16 ea,"standoff OD16 x 68.8, check pilot",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+W-motorbolt,S52-Q maintained,20 ea,"M6 x 20 socket, max depth 12",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+W-bolt,S52-Q maintained,16 ea,"M6 x 20 flush, verify recess standard",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+W-root,S52-Q maintained,16 ea,"M6 x 20 socket, verify washer and tapped fit",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+W-washer,S52-Q maintained,16 ea,"6.6/12 x 1.2 washer, verify",basis/Q_lots.csv and quad.zip,TBD,TBD,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0,0
+AGX,Alternate only,1 ea comparison,AgileX Ranger Air,https://openelab.com/products/agilex-ranger-air-embodied-ai-mobile-platform,4935.60,OpenELAB,"preorder comparison only, dock and receiver excluded",0,0
+AP2,Alternate only,1 ea comparison,SLAMTEC Apollo 2.0,https://aifitlab.com/products/slamtec-apollo-2-0-robot-platform,7500.00,AI FitLab,"backorder comparison only, deck redesign not included",0,0
+NWD,Alternate only,4 ea comparison,Nanotec WD14050-5626-60X,https://www.nanotec.com/fileadmin/files/Datenblaetter/robotics/wheel-drives/WD14050/WD14050-56xx-60X.pdf?1792734756=,TBD,TBD,"face, pilot, retainer conflict",0,0
+APB,Alternate only,4 ea comparison,Nanotec APBA60L048030-EB2,https://www.nanotec.com/fileadmin/files/Datenblaetter/BLDC_IP/APBA60/APBA60L048030-EB2.pdf,TBD,TBD,spindle pairing unverified,0,0
+SAFE,Unresolved requirement,TBD,"independent stored stop energy, redundant isolation, matched low torque arrest and park proof",results/diagonal.csv,TBD,TBD,architecture undefined,0,0
+SUPP,Unresolved requirement,TBD,"retained compliant load sharing, protected wheel guards and secondary arm-side receiver",results/travel_targets.csv,TBD,TBD,architecture undefined,0,0

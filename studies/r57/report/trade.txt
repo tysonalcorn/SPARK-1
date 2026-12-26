@@ -1,0 +1,22 @@
+pre-adapter upper kg and optimistic Z 76.687436 444.593754
+Apollo D removed kg 0 spare, gross kg and upper Z mm 1.312564 118.687436 440.156101 centered overlap excluding old controllers and omitted pack ['D', 'U', 'LeftWall', 'RightWall', 'beam']
+Apollo combined Z mm, excess kg m, required upper drop mm, equivalent removal at Z1000 kg 325.516805 3.028524 38.488027 4.326463
+Apollo D removed kg 6 spare, gross kg and upper Z mm 7.312564 112.687436 452.509496 centered overlap excluding old controllers and omitted pack ['U', 'LeftWall', 'RightWall', 'beam']
+Apollo combined Z mm, excess kg m, required upper drop mm, equivalent removal at Z1000 kg 327.381262 3.085524 42.44921 4.407892
+Poseidon D removed kg 0 spare, gross kg and upper Z mm 71.312564 158.687436 441.426952 centered overlap excluding old controllers and omitted pack ['D', 'U', 'LeftWall', 'RightWall', 'beam']
+Poseidon D removed kg 6 spare, gross kg and upper Z mm 77.312564 152.687436 453.88525 centered overlap excluding old controllers and omitted pack ['U', 'LeftWall', 'RightWall', 'beam']
+assist subtotal S51 old support basis kg, support-only adjustment estimate 108.534235 108.141686
+two hubs rated-stall thermal W from motor constant and shaft W at 60mm/s for 9 Nm 95.857988 15.428571
+equal friction assist paired scores 9 and 24 Nm /108 0.6 17 17
+equal friction assist paired scores 9 and 24 Nm /108 0.8 100 100
+G54 and S52-Q cross-checked 48
+openLF 0.6 worst ideal g, counts at .07/.1 g per 30 0.073288 30 24
+openLF 0.35 worst ideal g, counts at .07/.1 g per 30 0.048143 24 6
+openRF 0.6 worst ideal g, counts at .07/.1 g per 30 0.081104 30 26
+openRF 0.35 worst ideal g, counts at .07/.1 g per 30 0.053278 24 6
+diag1Off 0.6 worst ideal g, counts at .07/.1 g per 30 0.073288 30 24
+diag1Off 0.35 worst ideal g, counts at .07/.1 g per 30 0.048143 24 6
+diag2Off 0.6 worst ideal g, counts at .07/.1 g per 30 0.081104 30 26
+diag2Off 0.35 worst ideal g, counts at .07/.1 g per 30 0.053278 24 6
+leftOff 0.6 worst ideal g, counts at .07/.1 g per 30 0 0 0
+leftOff 0.35 worst ideal g, counts at .07/.1 g per 30 0 0 0

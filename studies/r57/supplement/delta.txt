@@ -1,0 +1,21 @@
+L31 ca497b92a3335fd977f1ca316ad908e1e41aca5355fd00c32462b3465b6d944c 157
+G53 a953832685b71537beb86188b86407ca31bc1d895b8ed8452838f7d31fcc6193 104
+G53 bridge incl C30 retirement, kg delta 3.01128227
+reported directional tests armPair 0 misses 0 of 31104
+reported directional tests armPair 1 misses 0 of 31104
+reported directional tests wallR 0 misses 296 of 31104
+reported directional tests wallR 1 misses 344 of 31104
+reported directional tests armAll 0 misses 26208 of 31104
+reported directional tests armAll 1 misses 26448 of 31104
+armPair 2mm N, ratio, stroke at proof mm, min spacing at same 118mm lever mm 4609.9967 1.4248 6.7714 85.5314
+wallR 2mm N, ratio, stroke at proof mm, min spacing at same 118mm lever mm 4847.0527 1.4697 7.574 89.9296
+sill 864 mu, front-only combined or one Nm, missing push N, equivalent extra trailing edge moment Nm [(0.7293, 1.5924), (35.5014, 53.9389), (91.1432, 475.3768), (2.578, 13.4461)]
+51 Nm exceeded by aggregate 126 required forward load fraction 0.74663
+longitudinal one-side target maximum yaw Nm, zero possible normal on one front, tests 20.522625589383278 472 1728
+L31 head kg, incremental kg 6.854420636984619 0.925118535755526
+Head increment only, before sub-gram skin difference G53 EE53 kg, S51 EE53 kg 100.37851754575553 101.73447028031367
+guides 300 0 at 4.58 72
+0 rpm, stop degrees, work J, max ms, min effective Nm at 35 ms 24.301027479667475 2.4458125837120286 22.452035802509553 11.438884397183912
+1 rpm, stop degrees, work J, max ms, min effective Nm at 35 ms 25.33883163038805 2.550487677112253 21.713418670907778 11.938753195761983
+one station absent lever estimate reaction N, linear peak at 1.3/0.5mm N 994.2104611111886 7158.315320000557
+concurrent pack W,V,A, watts excess, boundary source or max resistance needed 675.7252434894292 39.946673478709656 16.915682449743155 23.829085808270065 41.45703255627408 0.08320844032650017

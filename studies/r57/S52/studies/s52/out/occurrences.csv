@@ -1,0 +1,2496 @@
+id,lot,STEP_stem,ordinal,release
+GL_st0washer,W-washer,drive-GL,0,0
+GL_st0root,W-root,drive-GL,1,0
+GL_st1washer,W-washer,drive-GL,2,0
+GL_st1root,W-root,drive-GL,3,0
+GL_st2washer,W-washer,drive-GL,4,0
+GL_st2root,W-root,drive-GL,5,0
+GL_st3washer,W-washer,drive-GL,6,0
+GL_st3root,W-root,drive-GL,7,0
+GR_st0washer,W-washer,drive-GR,0,0
+GR_st0root,W-root,drive-GR,1,0
+GR_st1washer,W-washer,drive-GR,2,0
+GR_st1root,W-root,drive-GR,3,0
+GR_st2washer,W-washer,drive-GR,4,0
+GR_st2root,W-root,drive-GR,5,0
+GR_st3washer,W-washer,drive-GR,6,0
+GR_st3root,W-root,drive-GR,7,0
+LB_motorbolt0,W-motorbolt,drive-LB,0,0
+LB_motorbolt1,W-motorbolt,drive-LB,1,0
+LB_motorbolt2,W-motorbolt,drive-LB,2,0
+LB_motorbolt3,W-motorbolt,drive-LB,3,0
+LB_motorbolt4,W-motorbolt,drive-LB,4,0
+LB_tread,E-WH,drive-LB,5,0
+LB_motor,E-WH,drive-LB,6,0
+LB_st0bolt,W-bolt,drive-LB,7,0
+LB_st0beam,W-beam,drive-LB,8,0
+LB_st1bolt,W-bolt,drive-LB,9,0
+LB_st1beam,W-beam,drive-LB,10,0
+LB_st2bolt,W-bolt,drive-LB,11,0
+LB_st2beam,W-beam,drive-LB,12,0
+LB_st3bolt,W-bolt,drive-LB,13,0
+LB_st3beam,W-beam,drive-LB,14,0
+LB_face,W-face,drive-LB,15,0
+RB_motorbolt0,W-motorbolt,drive-RB,0,0
+RB_motorbolt1,W-motorbolt,drive-RB,1,0
+RB_motorbolt2,W-motorbolt,drive-RB,2,0
+RB_motorbolt3,W-motorbolt,drive-RB,3,0
+RB_motorbolt4,W-motorbolt,drive-RB,4,0
+RB_tread,E-WH,drive-RB,5,0
+RB_motor,E-WH,drive-RB,6,0
+RB_st0bolt,W-bolt,drive-RB,7,0
+RB_st0beam,W-beam,drive-RB,8,0
+RB_st1bolt,W-bolt,drive-RB,9,0
+RB_st1beam,W-beam,drive-RB,10,0
+RB_st2bolt,W-bolt,drive-RB,11,0
+RB_st2beam,W-beam,drive-RB,12,0
+RB_st3bolt,W-bolt,drive-RB,13,0
+RB_st3beam,W-beam,drive-RB,14,0
+RB_face,W-face,drive-RB,15,0
+N52_iGVD0,E-WDRV,Q-fore-bank,0,0
+N52_J01,Q-J0,Q-fore-bank,1,0
+N52_J0-1,Q-J0,Q-fore-bank,2,0
+N52_S48_face_0_0_-30,Q-face,Q-fore-bank,3,0
+N52_S48_face_0_0_0,Q-face,Q-fore-bank,4,0
+N52_S48_face_0_0_30,Q-face,Q-fore-bank,5,0
+N52_S48_face_0_1_-30,Q-face,Q-fore-bank,6,0
+N52_S48_face_0_1_0,Q-face,Q-fore-bank,7,0
+N52_S48_face_0_1_30,Q-face,Q-fore-bank,8,0
+N52_L154_shim,Q-_shim,Q-fore-bank,9,0
+N52_L154_M5,Q-_M5,Q-fore-bank,10,0
+N52_L196_shim,Q-_shim,Q-fore-bank,11,0
+N52_L196_M5,Q-_M5,Q-fore-bank,12,0
+N52_R154_shim,Q-_shim,Q-fore-bank,13,0
+N52_R154_M5,Q-_M5,Q-fore-bank,14,0
+N52_R196_shim,Q-_shim,Q-fore-bank,15,0
+N52_R196_M5,Q-_M5,Q-fore-bank,16,0
+N52_bank,Q-bank,Q-fore-bank,17,0
+A52_iGVD0,E-WDRV,Q-aft-bank,0,0
+A52_J01,Q-J0,Q-aft-bank,1,0
+A52_J0-1,Q-J0,Q-aft-bank,2,0
+A52_S48_face_0_0_-30,Q-face,Q-aft-bank,3,0
+A52_S48_face_0_0_0,Q-face,Q-aft-bank,4,0
+A52_S48_face_0_0_30,Q-face,Q-aft-bank,5,0
+A52_S48_face_0_1_-30,Q-face,Q-aft-bank,6,0
+A52_S48_face_0_1_0,Q-face,Q-aft-bank,7,0
+A52_S48_face_0_1_30,Q-face,Q-aft-bank,8,0
+A52_L-226_shim,Q-_shim,Q-aft-bank,9,0
+A52_L-226_M5,Q-_M5,Q-aft-bank,10,0
+A52_L-187_shim,Q-_shim,Q-aft-bank,11,0
+A52_L-187_M5,Q-_M5,Q-aft-bank,12,0
+A52_R-226_shim,Q-_shim,Q-aft-bank,13,0
+A52_R-226_M5,Q-_M5,Q-aft-bank,14,0
+A52_R-187_shim,Q-_shim,Q-aft-bank,15,0
+A52_R-187_M5,Q-_M5,Q-aft-bank,16,0
+A52_bank,Q-bank,Q-aft-bank,17,0
+LF_motorbolt0,W-motorbolt,drive-LF,0,0
+LF_motorbolt1,W-motorbolt,drive-LF,1,0
+LF_motorbolt2,W-motorbolt,drive-LF,2,0
+LF_motorbolt3,W-motorbolt,drive-LF,3,0
+LF_motorbolt4,W-motorbolt,drive-LF,4,0
+LF_tread,E-WH,drive-LF,5,0
+LF_motor,E-WH,drive-LF,6,0
+LF_st0bolt,W-bolt,drive-LF,7,0
+LF_st0washer,W-washer,drive-LF,8,0
+LF_st0root,W-root,drive-LF,9,0
+LF_st0beam,W-beam,drive-LF,10,0
+LF_st1bolt,W-bolt,drive-LF,11,0
+LF_st1washer,W-washer,drive-LF,12,0
+LF_st1root,W-root,drive-LF,13,0
+LF_st1beam,W-beam,drive-LF,14,0
+LF_st2bolt,W-bolt,drive-LF,15,0
+LF_st2washer,W-washer,drive-LF,16,0
+LF_st2root,W-root,drive-LF,17,0
+LF_st2beam,W-beam,drive-LF,18,0
+LF_st3bolt,W-bolt,drive-LF,19,0
+LF_st3washer,W-washer,drive-LF,20,0
+LF_st3root,W-root,drive-LF,21,0
+LF_st3beam,W-beam,drive-LF,22,0
+LF_face,W-face,drive-LF,23,0
+RF_motorbolt0,W-motorbolt,drive-RF,0,0
+RF_motorbolt1,W-motorbolt,drive-RF,1,0
+RF_motorbolt2,W-motorbolt,drive-RF,2,0
+RF_motorbolt3,W-motorbolt,drive-RF,3,0
+RF_motorbolt4,W-motorbolt,drive-RF,4,0
+RF_tread,E-WH,drive-RF,5,0
+RF_motor,E-WH,drive-RF,6,0
+RF_st0bolt,W-bolt,drive-RF,7,0
+RF_st0washer,W-washer,drive-RF,8,0
+RF_st0root,W-root,drive-RF,9,0
+RF_st0beam,W-beam,drive-RF,10,0
+RF_st1bolt,W-bolt,drive-RF,11,0
+RF_st1washer,W-washer,drive-RF,12,0
+RF_st1root,W-root,drive-RF,13,0
+RF_st1beam,W-beam,drive-RF,14,0
+RF_st2bolt,W-bolt,drive-RF,15,0
+RF_st2washer,W-washer,drive-RF,16,0
+RF_st2root,W-root,drive-RF,17,0
+RF_st2beam,W-beam,drive-RF,18,0
+RF_st3bolt,W-bolt,drive-RF,19,0
+RF_st3washer,W-washer,drive-RF,20,0
+RF_st3root,W-root,drive-RF,21,0
+RF_st3beam,W-beam,drive-RF,22,0
+RF_face,W-face,drive-RF,23,0
+F52_M8_0,T-F52_M8_0,secondary,0,0
+F52_M8_1,T-F52_M8_0,secondary,1,0
+F52_M8_2,T-F52_M8_0,secondary,2,0
+F52_M8_3,T-F52_M8_0,secondary,3,0
+F52_fork,T-F52_fork,secondary,4,0
+F52_TR622102,T-F52_TR622102,secondary,5,0
+F52_spacer0,T-F52_spacer0,secondary,6,0
+F52_spacer1,T-F52_spacer0,secondary,7,0
+F52_pin,T-F52_pin,secondary,8,0
+F52_disc,T-F52_disc,secondary,9,0
+F52_M6,T-F52_M6,secondary,10,0
+R52_M8_0,T-R52_M8_0,secondary,11,0
+R52_M8_1,T-R52_M8_0,secondary,12,0
+R52_M8_2,T-R52_M8_0,secondary,13,0
+R52_M8_3,T-R52_M8_0,secondary,14,0
+R52_fork,T-R52_fork,secondary,15,0
+R52_TR622102,T-F52_TR622102,secondary,16,0
+R52_spacer0,T-F52_spacer0,secondary,17,0
+R52_spacer1,T-F52_spacer0,secondary,18,0
+R52_pin,T-F52_pin,secondary,19,0
+R52_disc,T-F52_disc,secondary,20,0
+R52_M6,T-F52_M6,secondary,21,0
+M53_L_bush0,M-bush,secondary,22,0
+M53_L_riser0,M-riser,secondary,23,0
+M53_L_M8x110_0,M-M8x110,secondary,24,0
+M53_L_washer0,M-washer,secondary,25,0
+M53_L_bush1,M-bush,secondary,26,0
+M53_L_riser1,M-riser,secondary,27,0
+M53_L_M8x110_1,M-M8x110,secondary,28,0
+M53_L_washer1,M-washer,secondary,29,0
+M53_L_bush2,M-bush,secondary,30,0
+M53_L_washer2,M-washer,secondary,31,0
+M53_L_M8x55_2,M-M8x55,secondary,32,0
+M53_L_bush3,M-bush,secondary,33,0
+M53_L_washer3,M-washer,secondary,34,0
+M53_L_M8x55_3,M-M8x55,secondary,35,0
+M53_L_fork,M-fork,secondary,36,0
+M53_L_shaft,M-shaft,secondary,37,0
+M53_L_HTH,M-HTH,secondary,38,0
+M53_L_step0,M-step,secondary,39,0
+M53_L_step1,M-step,secondary,40,0
+M53_R_bush0,M-bush,secondary,41,0
+M53_R_riser0,M-riser,secondary,42,0
+M53_R_M8x110_0,M-M8x110,secondary,43,0
+M53_R_washer0,M-washer,secondary,44,0
+M53_R_bush1,M-bush,secondary,45,0
+M53_R_riser1,M-riser,secondary,46,0
+M53_R_M8x110_1,M-M8x110,secondary,47,0
+M53_R_washer1,M-washer,secondary,48,0
+M53_R_bush2,M-bush,secondary,49,0
+M53_R_washer2,M-washer,secondary,50,0
+M53_R_M8x55_2,M-M8x55,secondary,51,0
+M53_R_bush3,M-bush,secondary,52,0
+M53_R_washer3,M-washer,secondary,53,0
+M53_R_M8x55_3,M-M8x55,secondary,54,0
+M53_R_fork,M-fork,secondary,55,0
+M53_R_shaft,M-shaft,secondary,56,0
+M53_R_HTH,M-HTH,secondary,57,0
+M53_R_step0,M-step,secondary,58,0
+M53_R_step1,M-step,secondary,59,0
+M53_tube,M-tube,secondary,60,0
+E54_foot63_-42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,0,0
+E54_tie63_-42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,1,0
+E54_foot63_42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,2,0
+E54_tie63_42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,3,0
+E54_foot127_-42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,4,0
+E54_tie127_-42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,5,0
+E54_foot127_42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,6,0
+E54_tie127_42,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,7,0
+E54_EE54bridge,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,8,0
+E54_T-123_195,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,9,0
+E54_T-123_249,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,10,0
+E54_T-45_195,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,11,0
+E54_T-45_249,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,12,0
+E54_TRACO,E-A-AUX,Q-regulators,13,0
+E54_U_post70_-64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,14,0
+E54_U_through70_-64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,15,0
+E54_U_post70_64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,16,0
+E54_U_through70_64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,17,0
+E54_U_post174_-64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,18,0
+E54_U_through174_-64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,19,0
+E54_U_post174_64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,20,0
+E54_U_through174_64,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,21,0
+E54_Dcase0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,22,0
+E54_Dcase1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,23,0
+E54_Dcase2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,24,0
+E54_Dcase3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,25,0
+E54_Dpillar0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,26,0
+E54_Dboard0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,27,0
+E54_Dpillar1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,28,0
+E54_Dboard1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,29,0
+E54_Dpillar2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,30,0
+E54_Dboard2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,31,0
+E54_Dpillar3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,32,0
+E54_Dboard3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,33,0
+E54_Dmodule,E-MPQ,Q-regulators,34,0
+E54_DTIM,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,35,0
+E54_DPCB,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,36,0
+E54_Dland0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,37,0
+E54_Dland1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,38,0
+E54_DCin,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,39,0
+E54_DCout,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,40,0
+E54_Daux,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,41,0
+E54_Ucase0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,42,0
+E54_Ucase1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,43,0
+E54_Ucase2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,44,0
+E54_Ucase3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,45,0
+E54_Upillar0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,46,0
+E54_Uboard0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,47,0
+E54_Upillar1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,48,0
+E54_Uboard1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,49,0
+E54_Upillar2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,50,0
+E54_Uboard2,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,51,0
+E54_Upillar3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,52,0
+E54_Uboard3,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,53,0
+E54_Umodule,E-MPQ,Q-regulators,54,0
+E54_UTIM,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,55,0
+E54_UPCB,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,56,0
+E54_Uland0,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,57,0
+E54_Uland1,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,58,0
+E54_UCin,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,59,0
+E54_UCout,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,60,0
+E54_Uaux,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,61,0
+E54_U_plate,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,62,0
+E54_D_plate54,EE54 envelope and auxiliaries see in/ee54/placed.csv,Q-regulators,63,0
+IO14_S_skin_L,"inherited detail, no extra order",panels-body,0,0
+IO14_S_skin_R,"inherited detail, no extra order",panels-body,1,0
+S9_dark0,"inherited detail, no extra order",panels-body,2,0
+S9_dark1,"inherited detail, no extra order",panels-body,3,0
+T8_U0_front_L,"inherited detail, no extra order",panels-body,4,0
+T8_U0_rear_L,"inherited detail, no extra order",panels-body,5,0
+T8_U1_front_L,"inherited detail, no extra order",panels-body,6,0
+T8_U1_front_R,"inherited detail, no extra order",panels-body,7,0
+T9_U0_front_L_0_M3,"inherited detail, no extra order",panels-body,8,0
+T9_U0_front_L_0_clip,"inherited detail, no extra order",panels-body,9,0
+T9_U0_front_L_0_tab,"inherited detail, no extra order",panels-body,10,0
+T9_U0_front_L_1_M3,"inherited detail, no extra order",panels-body,11,0
+T9_U0_front_L_1_clip,"inherited detail, no extra order",panels-body,12,0
+T9_U0_front_L_1_tab,"inherited detail, no extra order",panels-body,13,0
+T9_U0_front_R_0_M3,"inherited detail, no extra order",panels-body,14,0
+T9_U0_front_R_0_clip,"inherited detail, no extra order",panels-body,15,0
+T9_U0_front_R_0_tab,"inherited detail, no extra order",panels-body,16,0
+T9_U0_front_R_1_M3,"inherited detail, no extra order",panels-body,17,0
+T9_U0_front_R_1_clip,"inherited detail, no extra order",panels-body,18,0
+T9_U0_front_R_1_tab,"inherited detail, no extra order",panels-body,19,0
+T9_U0_rear_L_0_M3,"inherited detail, no extra order",panels-body,20,0
+T9_U0_rear_L_0_clip,"inherited detail, no extra order",panels-body,21,0
+T9_U0_rear_L_0_tab,"inherited detail, no extra order",panels-body,22,0
+T9_U0_rear_L_1_M3,"inherited detail, no extra order",panels-body,23,0
+T9_U0_rear_L_1_clip,"inherited detail, no extra order",panels-body,24,0
+T9_U0_rear_L_1_tab,"inherited detail, no extra order",panels-body,25,0
+T9_U0_rear_R_0_M3,"inherited detail, no extra order",panels-body,26,0
+T9_U0_rear_R_0_clip,"inherited detail, no extra order",panels-body,27,0
+T9_U0_rear_R_0_tab,"inherited detail, no extra order",panels-body,28,0
+T9_U0_rear_R_1_M3,"inherited detail, no extra order",panels-body,29,0
+T9_U0_rear_R_1_clip,"inherited detail, no extra order",panels-body,30,0
+T9_U0_rear_R_1_tab,"inherited detail, no extra order",panels-body,31,0
+T9_U1_front_L_0_M3,"inherited detail, no extra order",panels-body,32,0
+T9_U1_front_L_0_clip,"inherited detail, no extra order",panels-body,33,0
+T9_U1_front_L_0_tab,"inherited detail, no extra order",panels-body,34,0
+T9_U1_front_R_0_M3,"inherited detail, no extra order",panels-body,35,0
+T9_U1_front_R_0_clip,"inherited detail, no extra order",panels-body,36,0
+T9_U1_front_R_0_tab,"inherited detail, no extra order",panels-body,37,0
+T9_U1_rear_L_0_M3,"inherited detail, no extra order",panels-body,38,0
+T9_U1_rear_L_0_clip,"inherited detail, no extra order",panels-body,39,0
+T9_U1_rear_L_0_tab,"inherited detail, no extra order",panels-body,40,0
+T9_U1_rear_R_0_tab,"inherited detail, no extra order",panels-body,41,0
+TR_hatch,"inherited detail, no extra order",panels-body,42,0
+T8_U0_rear_R,"inherited detail, no extra order",panels-body,43,0
+T8_U0_front_R,"inherited detail, no extra order",panels-body,44,0
+S9_lip0_0,"inherited detail, no extra order",panels-body,45,0
+S9_lip0_1,"inherited detail, no extra order",panels-body,46,0
+S9_lip1_0,"inherited detail, no extra order",panels-body,47,0
+S9_lip1_1,"inherited detail, no extra order",panels-body,48,0
+S9_slot0_0,"inherited detail, no extra order",panels-body,49,0
+S9_slot0_1,"inherited detail, no extra order",panels-body,50,0
+S9_slot0_2,"inherited detail, no extra order",panels-body,51,0
+S9_slot1_0,"inherited detail, no extra order",panels-body,52,0
+S9_slot1_1,"inherited detail, no extra order",panels-body,53,0
+S9_slot1_2,"inherited detail, no extra order",panels-body,54,0
+V25_dist_target,"inherited detail, no extra order",panels-body,55,0
+V25_dist_inset,"inherited detail, no extra order",panels-body,56,0
+V25_dist_center,"inherited detail, no extra order",panels-body,57,0
+V25_dist_inlay,"inherited detail, no extra order",panels-body,58,0
+V25_saddle_250,"inherited detail, no extra order",panels-body,59,0
+bezel_arm_M3_115_-1,"inherited detail, no extra order",panels-body,60,0
+bezel_arm_M3_115_1,"inherited detail, no extra order",panels-body,61,0
+bezel_bar_115,"inherited detail, no extra order",panels-body,62,0
+bezel_arm_M3_223_-1,"inherited detail, no extra order",panels-body,63,0
+bezel_bar_223,"inherited detail, no extra order",panels-body,64,0
+trim_forearm,"inherited detail, no extra order",panels-body,65,0
+V25_dist_shell,"inherited detail, no extra order",panels-body,66,0
+G44_cuff,"inherited detail, no extra order",panels-body,67,0
+G44_cuff_line,"inherited detail, no extra order",panels-body,68,0
+G44_cuff_trim,"inherited detail, no extra order",panels-body,69,0
+G44_cheek,"inherited detail, no extra order",panels-body,70,0
+R9_aft_band,"inherited detail, no extra order",panels-body,71,0
+R9_aft_line,"inherited detail, no extra order",panels-body,72,0
+R9_aft_rim0,"inherited detail, no extra order",panels-body,73,0
+R9_aft_rim1,"inherited detail, no extra order",panels-body,74,0
+R9_aft_rim2,"inherited detail, no extra order",panels-body,75,0
+R9_chevron,"inherited detail, no extra order",panels-body,76,0
+R9_fore_band,"inherited detail, no extra order",panels-body,77,0
+R9_fore_line,"inherited detail, no extra order",panels-body,78,0
+R9_fore_rim0,"inherited detail, no extra order",panels-body,79,0
+R9_fore_rim1,"inherited detail, no extra order",panels-body,80,0
+R9_fore_rim2,"inherited detail, no extra order",panels-body,81,0
+S9_brow0,"inherited detail, no extra order",panels-body,82,0
+S9_brow1,"inherited detail, no extra order",panels-body,83,0
+T9_U1_front_L_1_M3,"inherited detail, no extra order",panels-body,84,0
+T9_U1_front_L_1_clip,"inherited detail, no extra order",panels-body,85,0
+T9_U1_front_L_1_tab,"inherited detail, no extra order",panels-body,86,0
+T9_U1_front_R_1_M3,"inherited detail, no extra order",panels-body,87,0
+T9_U1_front_R_1_clip,"inherited detail, no extra order",panels-body,88,0
+T9_U1_front_R_1_tab,"inherited detail, no extra order",panels-body,89,0
+T9_U1_rear_L_1_M3,"inherited detail, no extra order",panels-body,90,0
+T9_U1_rear_L_1_clip,"inherited detail, no extra order",panels-body,91,0
+T9_U1_rear_L_1_tab,"inherited detail, no extra order",panels-body,92,0
+T9_U1_rear_R_0_M3,"inherited detail, no extra order",panels-body,93,0
+T9_U1_rear_R_0_clip,"inherited detail, no extra order",panels-body,94,0
+T9_U1_rear_R_1_M3,"inherited detail, no extra order",panels-body,95,0
+T9_U1_rear_R_1_clip,"inherited detail, no extra order",panels-body,96,0
+T9_U1_rear_R_1_tab,"inherited detail, no extra order",panels-body,97,0
+T9_U2_front_L_0_M3,"inherited detail, no extra order",panels-body,98,0
+T9_U2_front_L_0_clip,"inherited detail, no extra order",panels-body,99,0
+T9_U2_front_L_0_tab,"inherited detail, no extra order",panels-body,100,0
+T9_U2_front_L_1_tab,"inherited detail, no extra order",panels-body,101,0
+T9_U2_front_R_0_M3,"inherited detail, no extra order",panels-body,102,0
+T9_U2_front_R_0_clip,"inherited detail, no extra order",panels-body,103,0
+T9_U2_rear_L_0_M3,"inherited detail, no extra order",panels-body,104,0
+T9_U2_rear_L_0_clip,"inherited detail, no extra order",panels-body,105,0
+T9_U2_rear_L_0_tab,"inherited detail, no extra order",panels-body,106,0
+T9_U2_rear_L_1_tab,"inherited detail, no extra order",panels-body,107,0
+T9_U2_rear_R_0_M3,"inherited detail, no extra order",panels-body,108,0
+T9_U2_rear_R_0_clip,"inherited detail, no extra order",panels-body,109,0
+R9_shield,"inherited detail, no extra order",panels-body,110,0
+R9_fore_cap,"inherited detail, no extra order",panels-body,111,0
+R9_aft_cap,"inherited detail, no extra order",panels-body,112,0
+S9_lip0_2,"inherited detail, no extra order",panels-body,113,0
+S9_lip0_3,"inherited detail, no extra order",panels-body,114,0
+S9_lip1_2,"inherited detail, no extra order",panels-body,115,0
+S9_lip1_3,"inherited detail, no extra order",panels-body,116,0
+S9_shadow0,"inherited detail, no extra order",panels-body,117,0
+S9_shadow1,"inherited detail, no extra order",panels-body,118,0
+S9_slash0,"inherited detail, no extra order",panels-body,119,0
+S9_slash1,"inherited detail, no extra order",panels-body,120,0
+S9_slot0_3,"inherited detail, no extra order",panels-body,121,0
+S9_slot1_3,"inherited detail, no extra order",panels-body,122,0
+S9_stripe0,"inherited detail, no extra order",panels-body,123,0
+S9_stripe1,"inherited detail, no extra order",panels-body,124,0
+V25_prox_shell,"inherited detail, no extra order",panels-body,125,0
+V25_prox_target,"inherited detail, no extra order",panels-body,126,0
+V25_prox_inset,"inherited detail, no extra order",panels-body,127,0
+V25_prox_center,"inherited detail, no extra order",panels-body,128,0
+V25_prox_inlay,"inherited detail, no extra order",panels-body,129,0
+V25_prox_keel,"inherited detail, no extra order",panels-body,130,0
+V25_prox_slash0,"inherited detail, no extra order",panels-body,131,0
+V25_prox_slash1,"inherited detail, no extra order",panels-body,132,0
+V25_prox_slash2,"inherited detail, no extra order",panels-body,133,0
+V25_dist_keel,"inherited detail, no extra order",panels-body,134,0
+V25_M25_65_m,"inherited detail, no extra order",panels-body,135,0
+V25_M25_65_p,"inherited detail, no extra order",panels-body,136,0
+V25_saddle_65,"inherited detail, no extra order",panels-body,137,0
+V25_M25_151_m,"inherited detail, no extra order",panels-body,138,0
+V25_M25_164_m,"inherited detail, no extra order",panels-body,139,0
+V25_M25_151_p,"inherited detail, no extra order",panels-body,140,0
+V25_M25_164_p,"inherited detail, no extra order",panels-body,141,0
+V25_saddle_157,"inherited detail, no extra order",panels-body,142,0
+V25_M25_250_m,"inherited detail, no extra order",panels-body,143,0
+V25_M25_250_p,"inherited detail, no extra order",panels-body,144,0
+bezel_arm_M3_223_1,"inherited detail, no extra order",panels-body,145,0
+S46_rear,"inherited detail, no extra order",panels-body,146,0
+S46_return,"inherited detail, no extra order",panels-body,147,0
+T8_U2_rear_R,"inherited detail, no extra order",panels-body,148,0
+T8_U2_front_L,"inherited detail, no extra order",panels-body,149,0
+T8_U2_rear_L,"inherited detail, no extra order",panels-body,150,0
+T8_U2_front_R,"inherited detail, no extra order",panels-body,151,0
+H9_skin_nut_0_0,"inherited detail, no extra order",panels-head,0,0
+H9_skin_nut_0_1,"inherited detail, no extra order",panels-head,1,0
+H9_skin_nut_1_0,"inherited detail, no extra order",panels-head,2,0
+H9_skin_nut_1_1,"inherited detail, no extra order",panels-head,3,0
+H9_skin_nut_2_0,"inherited detail, no extra order",panels-head,4,0
+H9_skin_nut_2_1,"inherited detail, no extra order",panels-head,5,0
+H9_skin_nut_3_0,"inherited detail, no extra order",panels-head,6,0
+H9_skin_nut_3_1,"inherited detail, no extra order",panels-head,7,0
+H9_panel_3,"inherited detail, no extra order",panels-head,8,0
+H9_skin_nut_4_0,"inherited detail, no extra order",panels-head,9,0
+H9_skin_nut_4_1,"inherited detail, no extra order",panels-head,10,0
+H9_skin_nut_5_0,"inherited detail, no extra order",panels-head,11,0
+H9_skin_nut_5_1,"inherited detail, no extra order",panels-head,12,0
+H9_panel_5,"inherited detail, no extra order",panels-head,13,0
+H9_skin_nut_6_0,"inherited detail, no extra order",panels-head,14,0
+H9_skin_nut_6_1,"inherited detail, no extra order",panels-head,15,0
+H9_skin_nut_7_0,"inherited detail, no extra order",panels-head,16,0
+H9_skin_nut_7_1,"inherited detail, no extra order",panels-head,17,0
+H9_panel_7,"inherited detail, no extra order",panels-head,18,0
+H9_lid_rim,"inherited detail, no extra order",panels-head,19,0
+H9_cheek_rim,"inherited detail, no extra order",panels-head,20,0
+H9_GL_guard_PC,"inherited detail, no extra order",panels-head,21,0
+H9_GL_guard_flange,"inherited detail, no extra order",panels-head,22,0
+H9_IR_lip,"inherited detail, no extra order",panels-head,23,0
+H9_S04_visor,"inherited detail, no extra order",panels-head,24,0
+H9_O12_hood_tape,"inherited detail, no extra order",panels-head,25,0
+R5_panel_2,"inherited detail, no extra order",panels-head,26,0
+R5_insert_2,"inherited detail, no extra order",panels-head,27,0
+R5_button_2,"inherited detail, no extra order",panels-head,28,0
+R5_pickup_2,"inherited detail, no extra order",panels-head,29,0
+R5_panel_6,"inherited detail, no extra order",panels-head,30,0
+R5_insert_6,"inherited detail, no extra order",panels-head,31,0
+R5_button_6,"inherited detail, no extra order",panels-head,32,0
+R5_pickup_6,"inherited detail, no extra order",panels-head,33,0
+R5_lid,"inherited detail, no extra order",panels-head,34,0
+S5_insert_175,"inherited detail, no extra order",panels-head,35,0
+S5_spacer_175,"inherited detail, no extra order",panels-head,36,0
+S5_washer_175,"inherited detail, no extra order",panels-head,37,0
+S5_cap_175,"inherited detail, no extra order",panels-head,38,0
+S5_insert_202,"inherited detail, no extra order",panels-head,39,0
+S5_spacer_202,"inherited detail, no extra order",panels-head,40,0
+S5_washer_202,"inherited detail, no extra order",panels-head,41,0
+S5_cap_202,"inherited detail, no extra order",panels-head,42,0
+S5_insert_229,"inherited detail, no extra order",panels-head,43,0
+S5_spacer_229,"inherited detail, no extra order",panels-head,44,0
+S5_washer_229,"inherited detail, no extra order",panels-head,45,0
+S5_cap_229,"inherited detail, no extra order",panels-head,46,0
+S5_gripInsert_188,"inherited detail, no extra order",panels-head,47,0
+S5_gripInsert_216,"inherited detail, no extra order",panels-head,48,0
+S5_lower,"inherited detail, no extra order",panels-head,49,0
+S5_upper,"inherited detail, no extra order",panels-head,50,0
+E5_M3x35_-1,"inherited detail, no extra order",panels-head,51,0
+E5_M3x35_1,"inherited detail, no extra order",panels-head,52,0
+E5_fascia,"inherited detail, no extra order",panels-head,53,0
+C7_insert_0,"inherited detail, no extra order",panels-head,54,0
+C7_M2x8_0,"inherited detail, no extra order",panels-head,55,0
+C7_insert_1,"inherited detail, no extra order",panels-head,56,0
+C7_M2x8_1,"inherited detail, no extra order",panels-head,57,0
+C7_insert_2,"inherited detail, no extra order",panels-head,58,0
+C7_M2x8_2,"inherited detail, no extra order",panels-head,59,0
+C7_insert_3,"inherited detail, no extra order",panels-head,60,0
+C7_M2x8_3,"inherited detail, no extra order",panels-head,61,0
+C7_ear_0,"inherited detail, no extra order",panels-head,62,0
+C7_ear_1,"inherited detail, no extra order",panels-head,63,0
+C7_cover,"inherited detail, no extra order",panels-head,64,0
+C7_blind_panel,"inherited detail, no extra order",panels-head,65,0
+H12_M3_0_0,"inherited detail, no extra order",panels-head,66,0
+H12_M3_0_1,"inherited detail, no extra order",panels-head,67,0
+H12_M3_1_0,"inherited detail, no extra order",panels-head,68,0
+H12_M3_1_1,"inherited detail, no extra order",panels-head,69,0
+H12_M3_2_0,"inherited detail, no extra order",panels-head,70,0
+H12_M3_2_1,"inherited detail, no extra order",panels-head,71,0
+H12_M3_3_0,"inherited detail, no extra order",panels-head,72,0
+H12_M3_3_1,"inherited detail, no extra order",panels-head,73,0
+H12_M3_4_0,"inherited detail, no extra order",panels-head,74,0
+H12_M3_4_1,"inherited detail, no extra order",panels-head,75,0
+H12_M3_5_0,"inherited detail, no extra order",panels-head,76,0
+H12_M3_5_1,"inherited detail, no extra order",panels-head,77,0
+H12_M3_6_0,"inherited detail, no extra order",panels-head,78,0
+H12_M3_6_1,"inherited detail, no extra order",panels-head,79,0
+H12_M3_7_0,"inherited detail, no extra order",panels-head,80,0
+H12_M3_7_1,"inherited detail, no extra order",panels-head,81,0
+T9_U2_front_L_1_M3,"inherited detail, no extra order",panels-head,82,0
+T9_U2_front_L_1_clip,"inherited detail, no extra order",panels-head,83,0
+T9_U2_front_R_1_M3,"inherited detail, no extra order",panels-head,84,0
+T9_U2_front_R_1_clip,"inherited detail, no extra order",panels-head,85,0
+T9_U2_rear_L_1_M3,"inherited detail, no extra order",panels-head,86,0
+T9_U2_rear_L_1_clip,"inherited detail, no extra order",panels-head,87,0
+T9_U2_rear_R_1_M3,"inherited detail, no extra order",panels-head,88,0
+T9_U2_rear_R_1_clip,"inherited detail, no extra order",panels-head,89,0
+S9_indicator0,"inherited detail, no extra order",panels-head,90,0
+S9_indicator1,"inherited detail, no extra order",panels-head,91,0
+J24_M4_0_0,"inherited detail, no extra order",panels-head,92,0
+J24_M4_0_1,"inherited detail, no extra order",panels-head,93,0
+J24_plinth0,"inherited detail, no extra order",panels-head,94,0
+J24_M4_1_0,"inherited detail, no extra order",panels-head,95,0
+J24_M4_1_1,"inherited detail, no extra order",panels-head,96,0
+J24_plinth1,"inherited detail, no extra order",panels-head,97,0
+J24_M4_2_0,"inherited detail, no extra order",panels-head,98,0
+J24_M4_2_1,"inherited detail, no extra order",panels-head,99,0
+J24_plinth2,"inherited detail, no extra order",panels-head,100,0
+J24_M4_3_0,"inherited detail, no extra order",panels-head,101,0
+J24_M4_3_1,"inherited detail, no extra order",panels-head,102,0
+J24_plinth3,"inherited detail, no extra order",panels-head,103,0
+L0_bushing0,"inherited detail, no extra order",panels-head,104,0
+L0_M4x16_0,"inherited detail, no extra order",panels-head,105,0
+L0_bushing1,"inherited detail, no extra order",panels-head,106,0
+L0_M4x16_1,"inherited detail, no extra order",panels-head,107,0
+L0_pad,"inherited detail, no extra order",panels-head,108,0
+L0_0_seat-1,"inherited detail, no extra order",panels-head,109,0
+L0_0_seat1,"inherited detail, no extra order",panels-head,110,0
+L0_0_rail,"inherited detail, no extra order",panels-head,111,0
+L0_1_seat-1,"inherited detail, no extra order",panels-head,112,0
+L0_1_seat1,"inherited detail, no extra order",panels-head,113,0
+L0_1_rail,"inherited detail, no extra order",panels-head,114,0
+L0_panel,"inherited detail, no extra order",panels-head,115,0
+L1_bushing0,"inherited detail, no extra order",panels-head,116,0
+L1_M4x16_0,"inherited detail, no extra order",panels-head,117,0
+L1_bushing1,"inherited detail, no extra order",panels-head,118,0
+L1_M4x16_1,"inherited detail, no extra order",panels-head,119,0
+L1_pad,"inherited detail, no extra order",panels-head,120,0
+L1_0_seat-1,"inherited detail, no extra order",panels-head,121,0
+L1_0_seat1,"inherited detail, no extra order",panels-head,122,0
+L1_0_rail,"inherited detail, no extra order",panels-head,123,0
+L1_1_seat-1,"inherited detail, no extra order",panels-head,124,0
+L1_1_seat1,"inherited detail, no extra order",panels-head,125,0
+L1_1_rail,"inherited detail, no extra order",panels-head,126,0
+L1_panel,"inherited detail, no extra order",panels-head,127,0
+L2_bushing0,"inherited detail, no extra order",panels-head,128,0
+L2_M4x16_0,"inherited detail, no extra order",panels-head,129,0
+L2_bushing1,"inherited detail, no extra order",panels-head,130,0
+L2_M4x16_1,"inherited detail, no extra order",panels-head,131,0
+L2_pad,"inherited detail, no extra order",panels-head,132,0
+L2_0_seat-1,"inherited detail, no extra order",panels-head,133,0
+L2_0_seat1,"inherited detail, no extra order",panels-head,134,0
+L2_0_rail,"inherited detail, no extra order",panels-head,135,0
+L2_1_seat-1,"inherited detail, no extra order",panels-head,136,0
+L2_1_seat1,"inherited detail, no extra order",panels-head,137,0
+L2_1_rail,"inherited detail, no extra order",panels-head,138,0
+L2_panel,"inherited detail, no extra order",panels-head,139,0
+L3_bushing0,"inherited detail, no extra order",panels-head,140,0
+L3_M4x16_0,"inherited detail, no extra order",panels-head,141,0
+L3_bushing1,"inherited detail, no extra order",panels-head,142,0
+L3_M4x16_1,"inherited detail, no extra order",panels-head,143,0
+L3_pad,"inherited detail, no extra order",panels-head,144,0
+L3_0_seat-1,"inherited detail, no extra order",panels-head,145,0
+L3_0_seat1,"inherited detail, no extra order",panels-head,146,0
+L3_0_rail,"inherited detail, no extra order",panels-head,147,0
+L3_1_seat-1,"inherited detail, no extra order",panels-head,148,0
+L3_1_seat1,"inherited detail, no extra order",panels-head,149,0
+L3_1_rail,"inherited detail, no extra order",panels-head,150,0
+L3_panel,"inherited detail, no extra order",panels-head,151,0
+G9_L_cap0,"inherited detail, no extra order",panels-base,0,0
+G9_L_cap1,"inherited detail, no extra order",panels-base,1,0
+G9_L_spacer0,"inherited detail, no extra order",panels-base,2,0
+G9_L_spacer1,"inherited detail, no extra order",panels-base,3,0
+G9_R_cap0,"inherited detail, no extra order",panels-base,4,0
+G9_R_cap1,"inherited detail, no extra order",panels-base,5,0
+G9_R_spacer0,"inherited detail, no extra order",panels-base,6,0
+G9_R_spacer1,"inherited detail, no extra order",panels-base,7,0
+P9_L_back0,"inherited detail, no extra order",panels-base,8,0
+P9_L_back1,"inherited detail, no extra order",panels-base,9,0
+P9_L_back2,"inherited detail, no extra order",panels-base,10,0
+P9_L_back3,"inherited detail, no extra order",panels-base,11,0
+P9_L_hex0,"inherited detail, no extra order",panels-base,12,0
+P9_L_hex1,"inherited detail, no extra order",panels-base,13,0
+P9_L_hex2,"inherited detail, no extra order",panels-base,14,0
+P9_L_inner0,"inherited detail, no extra order",panels-base,15,0
+P9_L_inner1,"inherited detail, no extra order",panels-base,16,0
+P9_L_inner2,"inherited detail, no extra order",panels-base,17,0
+P9_L_lid0,"inherited detail, no extra order",panels-base,18,0
+P9_L_lid1,"inherited detail, no extra order",panels-base,19,0
+P9_L_lid2,"inherited detail, no extra order",panels-base,20,0
+P9_L_lid3,"inherited detail, no extra order",panels-base,21,0
+P9_L_mid00_captive,"inherited detail, no extra order",panels-base,22,0
+P9_L_mid00_keeper,"inherited detail, no extra order",panels-base,23,0
+P9_L_mid01_captive,"inherited detail, no extra order",panels-base,24,0
+P9_L_mid01_keeper,"inherited detail, no extra order",panels-base,25,0
+P9_L_mid10_captive,"inherited detail, no extra order",panels-base,26,0
+P9_L_mid10_keeper,"inherited detail, no extra order",panels-base,27,0
+P9_L_mid11_captive,"inherited detail, no extra order",panels-base,28,0
+P9_L_mid11_keeper,"inherited detail, no extra order",panels-base,29,0
+P9_L_nose00_captive,"inherited detail, no extra order",panels-base,30,0
+P9_L_nose00_keeper,"inherited detail, no extra order",panels-base,31,0
+P9_L_nose01_captive,"inherited detail, no extra order",panels-base,32,0
+P9_L_nose01_keeper,"inherited detail, no extra order",panels-base,33,0
+P9_L_nose10_captive,"inherited detail, no extra order",panels-base,34,0
+P9_L_nose10_keeper,"inherited detail, no extra order",panels-base,35,0
+P9_L_nose11_captive,"inherited detail, no extra order",panels-base,36,0
+P9_L_nose11_keeper,"inherited detail, no extra order",panels-base,37,0
+P9_L_outer0,"inherited detail, no extra order",panels-base,38,0
+P9_L_outer1,"inherited detail, no extra order",panels-base,39,0
+P9_L_outer2,"inherited detail, no extra order",panels-base,40,0
+P9_L_rail,"inherited detail, no extra order",panels-base,41,0
+P9_L_stop0,"inherited detail, no extra order",panels-base,42,0
+P9_L_stop1,"inherited detail, no extra order",panels-base,43,0
+P9_L_stop2,"inherited detail, no extra order",panels-base,44,0
+P9_L_stop3,"inherited detail, no extra order",panels-base,45,0
+P9_L_tail00_captive,"inherited detail, no extra order",panels-base,46,0
+P9_L_tail00_keeper,"inherited detail, no extra order",panels-base,47,0
+P9_L_tail01_captive,"inherited detail, no extra order",panels-base,48,0
+P9_L_tail01_keeper,"inherited detail, no extra order",panels-base,49,0
+P9_L_tail10_captive,"inherited detail, no extra order",panels-base,50,0
+P9_L_tail10_keeper,"inherited detail, no extra order",panels-base,51,0
+P9_L_tail11_captive,"inherited detail, no extra order",panels-base,52,0
+P9_L_tail11_keeper,"inherited detail, no extra order",panels-base,53,0
+P9_R_back0,"inherited detail, no extra order",panels-base,54,0
+P9_R_back1,"inherited detail, no extra order",panels-base,55,0
+P9_R_back2,"inherited detail, no extra order",panels-base,56,0
+P9_R_back3,"inherited detail, no extra order",panels-base,57,0
+P9_R_hex0,"inherited detail, no extra order",panels-base,58,0
+P9_R_hex1,"inherited detail, no extra order",panels-base,59,0
+P9_R_hex2,"inherited detail, no extra order",panels-base,60,0
+P9_R_inner0,"inherited detail, no extra order",panels-base,61,0
+P9_R_inner1,"inherited detail, no extra order",panels-base,62,0
+P9_R_inner2,"inherited detail, no extra order",panels-base,63,0
+P9_R_lid0,"inherited detail, no extra order",panels-base,64,0
+P9_R_lid1,"inherited detail, no extra order",panels-base,65,0
+P9_R_lid2,"inherited detail, no extra order",panels-base,66,0
+P9_R_lid3,"inherited detail, no extra order",panels-base,67,0
+P9_R_mid00_captive,"inherited detail, no extra order",panels-base,68,0
+P9_R_mid00_keeper,"inherited detail, no extra order",panels-base,69,0
+P9_R_mid01_captive,"inherited detail, no extra order",panels-base,70,0
+P9_R_mid01_keeper,"inherited detail, no extra order",panels-base,71,0
+P9_R_mid10_captive,"inherited detail, no extra order",panels-base,72,0
+P9_R_mid10_keeper,"inherited detail, no extra order",panels-base,73,0
+P9_R_mid11_captive,"inherited detail, no extra order",panels-base,74,0
+P9_R_mid11_keeper,"inherited detail, no extra order",panels-base,75,0
+P9_R_nose00_captive,"inherited detail, no extra order",panels-base,76,0
+P9_R_nose00_keeper,"inherited detail, no extra order",panels-base,77,0
+P9_R_nose01_captive,"inherited detail, no extra order",panels-base,78,0
+P9_R_nose01_keeper,"inherited detail, no extra order",panels-base,79,0
+P9_R_nose10_captive,"inherited detail, no extra order",panels-base,80,0
+P9_R_nose10_keeper,"inherited detail, no extra order",panels-base,81,0
+P9_R_nose11_captive,"inherited detail, no extra order",panels-base,82,0
+P9_R_nose11_keeper,"inherited detail, no extra order",panels-base,83,0
+P9_R_outer0,"inherited detail, no extra order",panels-base,84,0
+P9_R_outer1,"inherited detail, no extra order",panels-base,85,0
+P9_R_outer2,"inherited detail, no extra order",panels-base,86,0
+P9_R_rail,"inherited detail, no extra order",panels-base,87,0
+P9_R_stop0,"inherited detail, no extra order",panels-base,88,0
+P9_R_stop1,"inherited detail, no extra order",panels-base,89,0
+P9_R_stop2,"inherited detail, no extra order",panels-base,90,0
+P9_R_stop3,"inherited detail, no extra order",panels-base,91,0
+P9_R_tail00_captive,"inherited detail, no extra order",panels-base,92,0
+P9_R_tail00_keeper,"inherited detail, no extra order",panels-base,93,0
+P9_R_tail01_captive,"inherited detail, no extra order",panels-base,94,0
+P9_R_tail01_keeper,"inherited detail, no extra order",panels-base,95,0
+P9_R_tail10_captive,"inherited detail, no extra order",panels-base,96,0
+P9_R_tail10_keeper,"inherited detail, no extra order",panels-base,97,0
+P9_R_tail11_captive,"inherited detail, no extra order",panels-base,98,0
+P9_R_tail11_keeper,"inherited detail, no extra order",panels-base,99,0
+S9_cap0,"inherited detail, no extra order",panels-base,100,0
+S9_cap1,"inherited detail, no extra order",panels-base,101,0
+T8_L1_front_L,"inherited detail, no extra order",panels-base,102,0
+T8_L1_front_R,"inherited detail, no extra order",panels-base,103,0
+T8_L1_rear_L,"inherited detail, no extra order",panels-base,104,0
+T8_L1_rear_R,"inherited detail, no extra order",panels-base,105,0
+T9_L0_rear_L_0_M3,"inherited detail, no extra order",panels-base,106,0
+T9_L0_rear_L_0_clip,"inherited detail, no extra order",panels-base,107,0
+T9_L0_rear_L_1_M3,"inherited detail, no extra order",panels-base,108,0
+T9_L0_rear_L_1_clip,"inherited detail, no extra order",panels-base,109,0
+T9_L0_rear_R_0_M3,"inherited detail, no extra order",panels-base,110,0
+T9_L0_rear_R_0_clip,"inherited detail, no extra order",panels-base,111,0
+T9_L0_rear_R_1_M3,"inherited detail, no extra order",panels-base,112,0
+T9_L0_rear_R_1_clip,"inherited detail, no extra order",panels-base,113,0
+T9_L1_front_L_0_M3,"inherited detail, no extra order",panels-base,114,0
+T9_L1_front_L_0_clip,"inherited detail, no extra order",panels-base,115,0
+T9_L1_front_L_0_tab,"inherited detail, no extra order",panels-base,116,0
+T9_L1_front_L_1_M3,"inherited detail, no extra order",panels-base,117,0
+T9_L1_front_L_1_clip,"inherited detail, no extra order",panels-base,118,0
+T9_L1_front_L_1_tab,"inherited detail, no extra order",panels-base,119,0
+T9_L1_front_R_0_M3,"inherited detail, no extra order",panels-base,120,0
+T9_L1_front_R_0_clip,"inherited detail, no extra order",panels-base,121,0
+T9_L1_front_R_0_tab,"inherited detail, no extra order",panels-base,122,0
+T9_L1_front_R_1_M3,"inherited detail, no extra order",panels-base,123,0
+T9_L1_front_R_1_clip,"inherited detail, no extra order",panels-base,124,0
+T9_L1_front_R_1_tab,"inherited detail, no extra order",panels-base,125,0
+T9_L1_rear_L_0_M3,"inherited detail, no extra order",panels-base,126,0
+T9_L1_rear_L_0_clip,"inherited detail, no extra order",panels-base,127,0
+T9_L1_rear_L_1_M3,"inherited detail, no extra order",panels-base,128,0
+T9_L1_rear_L_1_clip,"inherited detail, no extra order",panels-base,129,0
+T9_L1_rear_R_0_M3,"inherited detail, no extra order",panels-base,130,0
+T9_L1_rear_R_0_clip,"inherited detail, no extra order",panels-base,131,0
+T9_L1_rear_R_1_M3,"inherited detail, no extra order",panels-base,132,0
+T9_L1_rear_R_1_clip,"inherited detail, no extra order",panels-base,133,0
+W9_L_cap,"inherited detail, no extra order",panels-base,134,0
+W9_L_halo,"inherited detail, no extra order",panels-base,135,0
+W9_L_heel_tab,"inherited detail, no extra order",panels-base,136,0
+W9_L_hub,"inherited detail, no extra order",panels-base,137,0
+W9_L_mid_door,"inherited detail, no extra order",panels-base,138,0
+W9_L_nose_door,"inherited detail, no extra order",panels-base,139,0
+W9_L_nose_flash,"inherited detail, no extra order",panels-base,140,0
+W9_L_socket,"inherited detail, no extra order",panels-base,141,0
+W9_L_tail_door,"inherited detail, no extra order",panels-base,142,0
+W9_L_vent_border,"inherited detail, no extra order",panels-base,143,0
+W9_R_cap,"inherited detail, no extra order",panels-base,144,0
+W9_R_halo,"inherited detail, no extra order",panels-base,145,0
+W9_R_heel_tab,"inherited detail, no extra order",panels-base,146,0
+W9_R_hub,"inherited detail, no extra order",panels-base,147,0
+W9_R_mid_door,"inherited detail, no extra order",panels-base,148,0
+W9_R_nose_door,"inherited detail, no extra order",panels-base,149,0
+W9_R_nose_flash,"inherited detail, no extra order",panels-base,150,0
+W9_R_socket,"inherited detail, no extra order",panels-base,151,0
+W9_R_tail_door,"inherited detail, no extra order",panels-base,152,0
+W9_R_vent_border,"inherited detail, no extra order",panels-base,153,0
+D14_L_accent,"inherited detail, no extra order",panels-base,154,0
+D14_L_fascia,"inherited detail, no extra order",panels-base,155,0
+D14_R_accent,"inherited detail, no extra order",panels-base,156,0
+D14_R_fascia,"inherited detail, no extra order",panels-base,157,0
+S9_bumper0,"inherited detail, no extra order",panels-base,158,0
+S9_bumper1,"inherited detail, no extra order",panels-base,159,0
+T8_L0_rear_L,"inherited detail, no extra order",panels-base,160,0
+T8_L0_rear_R,"inherited detail, no extra order",panels-base,161,0
+bezel_M3_1847,"inherited detail, no extra order",panels-base,162,0
+bezel_M3_1850,"inherited detail, no extra order",panels-base,163,0
+bezel_M3_1853,"inherited detail, no extra order",panels-base,164,0
+S45_M4x30_0,"inherited detail, no extra order",panels-base,165,0
+S45_M4x30_1,"inherited detail, no extra order",panels-base,166,0
+S45_M4x30_2,"inherited detail, no extra order",panels-base,167,0
+S45_M4x30_3,"inherited detail, no extra order",panels-base,168,0
+S46_apron,"inherited detail, no extra order",panels-base,169,0
+shield,"inherited detail, no extra order",panels-base,170,0
+D_M4shell0_240,"inherited detail, no extra order",panels-base,171,0
+D_M4shell0_369,"inherited detail, no extra order",panels-base,172,0
+D_M4shell1_240,"inherited detail, no extra order",panels-base,173,0
+D_M4shell1_369,"inherited detail, no extra order",panels-base,174,0
+D_aft_lid,"inherited detail, no extra order",panels-base,175,0
+D_fore_lid,"inherited detail, no extra order",panels-base,176,0
+U_M4shell1_240,"inherited detail, no extra order",panels-base,177,0
+U_M4shell1_309,"inherited detail, no extra order",panels-base,178,0
+U_fore_lid,"inherited detail, no extra order",panels-base,179,0
+tower_M4-135_396,"inherited detail, no extra order",panels-base,180,0
+tower_M4-135_416,"inherited detail, no extra order",panels-base,181,0
+tower_M4198_396,"inherited detail, no extra order",panels-base,182,0
+tower_M4198_416,"inherited detail, no extra order",panels-base,183,0
+tower_aft_lid,"inherited detail, no extra order",panels-base,184,0
+tower_fore_lid,"inherited detail, no extra order",panels-base,185,0
+U_aft_S52,U_aft_S52,panels-base,186,0
+U52_button240,U52_button,panels-base,187,0
+U52_button309,U52_button,panels-base,188,0
+U52_keeper240,U52_keeper,panels-base,189,0
+U52_keeper309,U52_keeper,panels-base,190,0
+IO14_C1,"inherited detail, no extra order",frame-body,0,0
+IO14_S_back0,"inherited detail, no extra order",frame-body,1,0
+IO14_S_back1,"inherited detail, no extra order",frame-body,2,0
+IO14_S_back2,"inherited detail, no extra order",frame-body,3,0
+IO14_S_back3,"inherited detail, no extra order",frame-body,4,0
+IO14_S_head0,"inherited detail, no extra order",frame-body,5,0
+IO14_S_head1,"inherited detail, no extra order",frame-body,6,0
+IO14_S_head2,"inherited detail, no extra order",frame-body,7,0
+IO14_S_head3,"inherited detail, no extra order",frame-body,8,0
+IO14_S_post0,"inherited detail, no extra order",frame-body,9,0
+IO14_S_post1,"inherited detail, no extra order",frame-body,10,0
+IO14_S_post2,"inherited detail, no extra order",frame-body,11,0
+IO14_S_post3,"inherited detail, no extra order",frame-body,12,0
+IO14_S_seat0,"inherited detail, no extra order",frame-body,13,0
+IO14_S_seat1,"inherited detail, no extra order",frame-body,14,0
+IO14_S_seat2,"inherited detail, no extra order",frame-body,15,0
+IO14_S_seat3,"inherited detail, no extra order",frame-body,16,0
+IO14_S_yoke,"inherited detail, no extra order",frame-body,17,0
+U24_RA_M5x8_551,"inherited detail, no extra order",frame-body,18,0
+U24_RA_14122_551,"inherited detail, no extra order",frame-body,19,0
+U24_RA_M5x8_663,"inherited detail, no extra order",frame-body,20,0
+U24_RA_14122_663,"inherited detail, no extra order",frame-body,21,0
+U24_tab_U0_rear_R_0_post,"inherited detail, no extra order",frame-body,22,0
+U24_tab_U0_rear_R_0_M3,"inherited detail, no extra order",frame-body,23,0
+U24_tab_U0_rear_R_1_post,"inherited detail, no extra order",frame-body,24,0
+U24_tab_U0_rear_R_1_M3,"inherited detail, no extra order",frame-body,25,0
+U24_tab_U1_rear_R_0_post,"inherited detail, no extra order",frame-body,26,0
+U24_tab_U1_rear_R_0_M3,"inherited detail, no extra order",frame-body,27,0
+U24_RF_M5x8_551,"inherited detail, no extra order",frame-body,28,0
+U24_RF_14122_551,"inherited detail, no extra order",frame-body,29,0
+U24_RF_M5x8_663,"inherited detail, no extra order",frame-body,30,0
+U24_RF_14122_663,"inherited detail, no extra order",frame-body,31,0
+U24_tab_U0_front_R_0_post,"inherited detail, no extra order",frame-body,32,0
+U24_tab_U0_front_R_0_M3,"inherited detail, no extra order",frame-body,33,0
+U24_tab_U0_front_R_1_post,"inherited detail, no extra order",frame-body,34,0
+U24_tab_U0_front_R_1_M3,"inherited detail, no extra order",frame-body,35,0
+U24_tab_U1_front_R_0_post,"inherited detail, no extra order",frame-body,36,0
+U24_tab_U1_front_R_0_M3,"inherited detail, no extra order",frame-body,37,0
+U24_LA_key610_shoulder,"inherited detail, no extra order",frame-body,38,0
+U24_LA_key610_washer,"inherited detail, no extra order",frame-body,39,0
+U24_LA_key610_nut,"inherited detail, no extra order",frame-body,40,0
+U24_LA_M5x8_551,"inherited detail, no extra order",frame-body,41,0
+U24_LA_14122_551,"inherited detail, no extra order",frame-body,42,0
+U24_LA_M5x8_663,"inherited detail, no extra order",frame-body,43,0
+U24_LA_14122_663,"inherited detail, no extra order",frame-body,44,0
+U24_tab_U0_rear_L_0_post,"inherited detail, no extra order",frame-body,45,0
+U24_tab_U0_rear_L_0_M3,"inherited detail, no extra order",frame-body,46,0
+U24_tab_U0_rear_L_1_post,"inherited detail, no extra order",frame-body,47,0
+U24_tab_U0_rear_L_1_M3,"inherited detail, no extra order",frame-body,48,0
+U24_tab_U1_rear_L_0_post,"inherited detail, no extra order",frame-body,49,0
+U24_tab_U1_rear_L_0_M3,"inherited detail, no extra order",frame-body,50,0
+U24_LF_key610_shoulder,"inherited detail, no extra order",frame-body,51,0
+U24_LF_key610_washer,"inherited detail, no extra order",frame-body,52,0
+U24_LF_key610_nut,"inherited detail, no extra order",frame-body,53,0
+U24_LF_M5x8_551,"inherited detail, no extra order",frame-body,54,0
+U24_LF_14122_551,"inherited detail, no extra order",frame-body,55,0
+U24_LF_M5x8_663,"inherited detail, no extra order",frame-body,56,0
+U24_LF_14122_663,"inherited detail, no extra order",frame-body,57,0
+U24_tab_U0_front_L_0_post,"inherited detail, no extra order",frame-body,58,0
+U24_tab_U0_front_L_0_M3,"inherited detail, no extra order",frame-body,59,0
+U24_tab_U0_front_L_1_post,"inherited detail, no extra order",frame-body,60,0
+U24_tab_U0_front_L_1_M3,"inherited detail, no extra order",frame-body,61,0
+U24_tab_U1_front_L_0_post,"inherited detail, no extra order",frame-body,62,0
+U24_tab_U1_front_L_0_M3,"inherited detail, no extra order",frame-body,63,0
+U24_web_L,"inherited detail, no extra order",frame-body,64,0
+J25_-1_610_shoulder,"inherited detail, no extra order",frame-body,65,0
+J25_-1_610_washer,"inherited detail, no extra order",frame-body,66,0
+J25_-1_610_nut,"inherited detail, no extra order",frame-body,67,0
+J25_1_610_shoulder,"inherited detail, no extra order",frame-body,68,0
+J25_1_610_washer,"inherited detail, no extra order",frame-body,69,0
+J25_1_610_nut,"inherited detail, no extra order",frame-body,70,0
+G23_bridge,"inherited detail, no extra order",frame-body,71,0
+C24F_index_R546,"inherited detail, no extra order",frame-body,72,0
+C24F_ear_R546,"inherited detail, no extra order",frame-body,73,0
+C24F_washer_R546,"inherited detail, no extra order",frame-body,74,0
+C24F_M5x12_R546,"inherited detail, no extra order",frame-body,75,0
+C24F_14122_R546,"inherited detail, no extra order",frame-body,76,0
+C24F_ear_R696,"inherited detail, no extra order",frame-body,77,0
+C24F_index_L546,"inherited detail, no extra order",frame-body,78,0
+C24F_ear_L546,"inherited detail, no extra order",frame-body,79,0
+C24F_washer_L546,"inherited detail, no extra order",frame-body,80,0
+C24F_M5x12_L546,"inherited detail, no extra order",frame-body,81,0
+C24F_14122_L546,"inherited detail, no extra order",frame-body,82,0
+C24F_ear_L696,"inherited detail, no extra order",frame-body,83,0
+C24_washer_R546,"inherited detail, no extra order",frame-body,84,0
+C24_M4x10_R546,"inherited detail, no extra order",frame-body,85,0
+C24_washer_L546,"inherited detail, no extra order",frame-body,86,0
+C24_M4x10_L546,"inherited detail, no extra order",frame-body,87,0
+C24_Pi5,"inherited detail, no extra order",frame-body,88,0
+C24_cooler,"inherited detail, no extra order",frame-body,89,0
+C24_FPC,"inherited detail, no extra order",frame-body,90,0
+C24_header,"inherited detail, no extra order",frame-body,91,0
+C24_SC1166,"inherited detail, no extra order",frame-body,92,0
+C24_SC1984,"inherited detail, no extra order",frame-body,93,0
+C24_base8_0,"inherited detail, no extra order",frame-body,94,0
+C24_base_M25x6_0,"inherited detail, no extra order",frame-body,95,0
+C24_post16_0,"inherited detail, no extra order",frame-body,96,0
+C24_hat_M25x6_0,"inherited detail, no extra order",frame-body,97,0
+C24_base8_1,"inherited detail, no extra order",frame-body,98,0
+C24_base_M25x6_1,"inherited detail, no extra order",frame-body,99,0
+C24_post16_1,"inherited detail, no extra order",frame-body,100,0
+C24_hat_M25x6_1,"inherited detail, no extra order",frame-body,101,0
+C24_base8_2,"inherited detail, no extra order",frame-body,102,0
+C24_base_M25x6_2,"inherited detail, no extra order",frame-body,103,0
+C24_post16_2,"inherited detail, no extra order",frame-body,104,0
+C24_hat_M25x6_2,"inherited detail, no extra order",frame-body,105,0
+C24_base8_3,"inherited detail, no extra order",frame-body,106,0
+C24_base_M25x6_3,"inherited detail, no extra order",frame-body,107,0
+C24_post16_3,"inherited detail, no extra order",frame-body,108,0
+C24_hat_M25x6_3,"inherited detail, no extra order",frame-body,109,0
+C24_tray,"inherited detail, no extra order",frame-body,110,0
+C24_jacks,"inherited detail, no extra order",frame-body,111,0
+C24S_back_M4x16_stem0,"inherited detail, no extra order",frame-body,112,0
+C24S_back_M4x16_stem1,"inherited detail, no extra order",frame-body,113,0
+C24S_back_M4x16_stem2,"inherited detail, no extra order",frame-body,114,0
+C24S_back_M4x16_stem3,"inherited detail, no extra order",frame-body,115,0
+C24S_sleeve_R657,"inherited detail, no extra order",frame-body,116,0
+C24S_washer_R657,"inherited detail, no extra order",frame-body,117,0
+C24S_M5x25_R657,"inherited detail, no extra order",frame-body,118,0
+C24S_14122_R657,"inherited detail, no extra order",frame-body,119,0
+C24S_sleeve_R678,"inherited detail, no extra order",frame-body,120,0
+C24S_washer_R678,"inherited detail, no extra order",frame-body,121,0
+C24S_M5x25_R678,"inherited detail, no extra order",frame-body,122,0
+C24S_14122_R678,"inherited detail, no extra order",frame-body,123,0
+C24S_sleeve_L657,"inherited detail, no extra order",frame-body,124,0
+C24S_washer_L657,"inherited detail, no extra order",frame-body,125,0
+C24S_M5x35_L657,"inherited detail, no extra order",frame-body,126,0
+C24S_14122_L657,"inherited detail, no extra order",frame-body,127,0
+C24S_sleeve_L678,"inherited detail, no extra order",frame-body,128,0
+C24S_washer_L678,"inherited detail, no extra order",frame-body,129,0
+C24S_M5x35_L678,"inherited detail, no extra order",frame-body,130,0
+C24S_14122_L678,"inherited detail, no extra order",frame-body,131,0
+C24S_bridge,"inherited detail, no extra order",frame-body,132,0
+H8_R0_back_M4,"inherited detail, no extra order",frame-body,133,0
+H8_R0_hand_M4,"inherited detail, no extra order",frame-body,134,0
+H8_R0_sleeve,"inherited detail, no extra order",frame-body,135,0
+H8_R0_washer,"inherited detail, no extra order",frame-body,136,0
+H8_R0_standoff,"inherited detail, no extra order",frame-body,137,0
+H8_R0_pad,"inherited detail, no extra order",frame-body,138,0
+H8_R1_back_M4,"inherited detail, no extra order",frame-body,139,0
+H8_R1_hand_M4,"inherited detail, no extra order",frame-body,140,0
+H8_R1_sleeve,"inherited detail, no extra order",frame-body,141,0
+H8_R1_washer,"inherited detail, no extra order",frame-body,142,0
+H8_R1_standoff,"inherited detail, no extra order",frame-body,143,0
+H8_R1_pad,"inherited detail, no extra order",frame-body,144,0
+H8_L0_back_M4,"inherited detail, no extra order",frame-body,145,0
+H8_L0_hand_M4,"inherited detail, no extra order",frame-body,146,0
+H8_L0_sleeve,"inherited detail, no extra order",frame-body,147,0
+H8_L0_washer,"inherited detail, no extra order",frame-body,148,0
+H8_L0_standoff,"inherited detail, no extra order",frame-body,149,0
+H8_L0_pad,"inherited detail, no extra order",frame-body,150,0
+H8_L1_back_M4,"inherited detail, no extra order",frame-body,151,0
+H8_L1_hand_M4,"inherited detail, no extra order",frame-body,152,0
+H8_L1_sleeve,"inherited detail, no extra order",frame-body,153,0
+H8_L1_washer,"inherited detail, no extra order",frame-body,154,0
+H8_L1_standoff,"inherited detail, no extra order",frame-body,155,0
+H8_L1_pad,"inherited detail, no extra order",frame-body,156,0
+U24_web_R,"inherited detail, no extra order",frame-body,157,0
+S25_sleeve,"inherited detail, no extra order",frame-body,158,0
+S25_tail,"inherited detail, no extra order",frame-body,159,0
+S25_line,"inherited detail, no extra order",frame-body,160,0
+E25_hat_P,"inherited detail, no extra order",frame-body,161,0
+E25_back_P,"inherited detail, no extra order",frame-body,162,0
+E25_SR1,"inherited detail, no extra order",frame-body,163,0
+E25_SR2,"inherited detail, no extra order",frame-body,164,0
+E25_WA1,"inherited detail, no extra order",frame-body,165,0
+E25_WA2,"inherited detail, no extra order",frame-body,166,0
+E25_WB1,"inherited detail, no extra order",frame-body,167,0
+E25_WB2,"inherited detail, no extra order",frame-body,168,0
+H27_key,"inherited detail, no extra order",frame-body,169,0
+G28_W_case04,"inherited detail, no extra order",frame-body,170,0
+G28_W_case05,"inherited detail, no extra order",frame-body,171,0
+G28_W_case06,"inherited detail, no extra order",frame-body,172,0
+G28_W_case07,"inherited detail, no extra order",frame-body,173,0
+G28_W_out07,"inherited detail, no extra order",frame-body,174,0
+G28_W_out08,"inherited detail, no extra order",frame-body,175,0
+G28_W_out09,"inherited detail, no extra order",frame-body,176,0
+G28_W_out10,"inherited detail, no extra order",frame-body,177,0
+G28_W_gauge,"inherited detail, no extra order",frame-body,178,0
+G28_P_output,"inherited detail, no extra order",frame-body,179,0
+T29_M5x40_L538,"inherited detail, no extra order",frame-body,180,0
+T29_ring_L538,"inherited detail, no extra order",frame-body,181,0
+T29_M5x40_L560,"inherited detail, no extra order",frame-body,182,0
+T29_ring_L560,"inherited detail, no extra order",frame-body,183,0
+T29_M4x16_L,"inherited detail, no extra order",frame-body,184,0
+T29_bar_L,"inherited detail, no extra order",frame-body,185,0
+T29_cover_L,"inherited detail, no extra order",frame-body,186,0
+T29_M5x60_R538,"inherited detail, no extra order",frame-body,187,0
+T29_ring_R538,"inherited detail, no extra order",frame-body,188,0
+T29_M5x60_R560,"inherited detail, no extra order",frame-body,189,0
+T29_ring_R560,"inherited detail, no extra order",frame-body,190,0
+T29_M4x16_R,"inherited detail, no extra order",frame-body,191,0
+T29_bar_R,"inherited detail, no extra order",frame-body,192,0
+T29_cover_R,"inherited detail, no extra order",frame-body,193,0
+T29_frame,"inherited detail, no extra order",frame-body,194,0
+C30_post_L0,"inherited detail, no extra order",frame-body,195,0
+C30_post_L1,"inherited detail, no extra order",frame-body,196,0
+C30_post_R0,"inherited detail, no extra order",frame-body,197,0
+C30_post_R1,"inherited detail, no extra order",frame-body,198,0
+G28_E_case00,"inherited detail, no extra order",frame-body,199,0
+G28_E_case01,"inherited detail, no extra order",frame-body,200,0
+G28_E_case02,"inherited detail, no extra order",frame-body,201,0
+G28_E_case03,"inherited detail, no extra order",frame-body,202,0
+G28_E_case04,"inherited detail, no extra order",frame-body,203,0
+G28_E_case05,"inherited detail, no extra order",frame-body,204,0
+G28_E_case06,"inherited detail, no extra order",frame-body,205,0
+G28_E_case07,"inherited detail, no extra order",frame-body,206,0
+G28_E_case08,"inherited detail, no extra order",frame-body,207,0
+G28_E_case09,"inherited detail, no extra order",frame-body,208,0
+G28_E_case10,"inherited detail, no extra order",frame-body,209,0
+G28_E_case11,"inherited detail, no extra order",frame-body,210,0
+G28_E_out00,"inherited detail, no extra order",frame-body,211,0
+G28_E_out01,"inherited detail, no extra order",frame-body,212,0
+G28_E_out02,"inherited detail, no extra order",frame-body,213,0
+G28_E_out03,"inherited detail, no extra order",frame-body,214,0
+G28_E_out04,"inherited detail, no extra order",frame-body,215,0
+G28_E_out05,"inherited detail, no extra order",frame-body,216,0
+G28_E_out06,"inherited detail, no extra order",frame-body,217,0
+G28_E_out07,"inherited detail, no extra order",frame-body,218,0
+G28_E_out08,"inherited detail, no extra order",frame-body,219,0
+G28_E_out09,"inherited detail, no extra order",frame-body,220,0
+G28_E_out10,"inherited detail, no extra order",frame-body,221,0
+G28_E_out11,"inherited detail, no extra order",frame-body,222,0
+G28_E_out12,"inherited detail, no extra order",frame-body,223,0
+G28_E_out13,"inherited detail, no extra order",frame-body,224,0
+G28_E_out14,"inherited detail, no extra order",frame-body,225,0
+G28_E_out15,"inherited detail, no extra order",frame-body,226,0
+G28_E_gauge,"inherited detail, no extra order",frame-body,227,0
+G28_F_yoke,"inherited detail, no extra order",frame-body,228,0
+G44_body,"inherited detail, no extra order",frame-body,229,0
+G44_cheek_M25_-1,"inherited detail, no extra order",frame-body,230,0
+G44_cheek_M25_1,"inherited detail, no extra order",frame-body,231,0
+G44_adapter,"inherited detail, no extra order",frame-body,232,0
+G44_USB_grip,"inherited detail, no extra order",frame-body,233,0
+HC,"inherited detail, no extra order",frame-body,234,0
+HC_input,"inherited detail, no extra order",frame-body,235,0
+HC_output,"inherited detail, no extra order",frame-body,236,0
+B5s0,"inherited detail, no extra order",frame-body,237,0
+B5s1,"inherited detail, no extra order",frame-body,238,0
+B5s2,"inherited detail, no extra order",frame-body,239,0
+B5s3,"inherited detail, no extra order",frame-body,240,0
+B5plate,"inherited detail, no extra order",frame-body,241,0
+B5,"inherited detail, no extra order",frame-body,242,0
+spine-1_-1,"inherited detail, no extra order",frame-body,243,0
+spine-1_1,"inherited detail, no extra order",frame-body,244,0
+spine1_-1,"inherited detail, no extra order",frame-body,245,0
+spine1_1,"inherited detail, no extra order",frame-body,246,0
+AD_1825264-2_case,"inherited detail, no extra order",frame-body,247,0
+AD_1825264-2_key,"inherited detail, no extra order",frame-body,248,0
+AD_3006_I2S_PCB,"inherited detail, no extra order",frame-body,249,0
+AD_3006_MAX98357A,"inherited detail, no extra order",frame-body,250,0
+AD_3006_speaker_terminal,"inherited detail, no extra order",frame-body,251,0
+AD_3421_MEMS_0,"inherited detail, no extra order",frame-body,252,0
+AD_3421_MEMS_1,"inherited detail, no extra order",frame-body,253,0
+AD_3421_MEMS_2,"inherited detail, no extra order",frame-body,254,0
+AD_3421_MEMS_3,"inherited detail, no extra order",frame-body,255,0
+AD_3421_mic_PCB_0,"inherited detail, no extra order",frame-body,256,0
+AD_3421_mic_PCB_1,"inherited detail, no extra order",frame-body,257,0
+AD_3421_mic_PCB_2,"inherited detail, no extra order",frame-body,258,0
+AD_3421_mic_PCB_3,"inherited detail, no extra order",frame-body,259,0
+AD_3968_diaphragm,"inherited detail, no extra order",frame-body,260,0
+AD_3968_magnet,"inherited detail, no extra order",frame-body,261,0
+AD_3968_solder_tab_0,"inherited detail, no extra order",frame-body,262,0
+AD_3968_solder_tab_1,"inherited detail, no extra order",frame-body,263,0
+AD_3968_speaker_basket,"inherited detail, no extra order",frame-body,264,0
+AD_Amp_insulating_pad,"inherited detail, no extra order",frame-body,265,0
+AD_Front_saddle,"inherited detail, no extra order",frame-body,266,0
+AD_Guard_bond,"inherited detail, no extra order",frame-body,267,0
+AD_L934LID_live,"inherited detail, no extra order",frame-body,268,0
+AD_Lamp_sleeve,"inherited detail, no extra order",frame-body,269,0
+AD_Mute_4PDT_solder_carrier,"inherited detail, no extra order",frame-body,270,0
+AD_Mute_SN74LVC2G17,"inherited detail, no extra order",frame-body,271,0
+AD_Mute_bond_pad,"inherited detail, no extra order",frame-body,272,0
+AD_Mute_pin_-1_0,"inherited detail, no extra order",frame-body,273,0
+AD_Mute_pin_-1_1,"inherited detail, no extra order",frame-body,274,0
+AD_Mute_pin_-1_2,"inherited detail, no extra order",frame-body,275,0
+AD_Mute_pin_-1_3,"inherited detail, no extra order",frame-body,276,0
+AD_Mute_pin_-1_4,"inherited detail, no extra order",frame-body,277,0
+AD_Mute_pin_-1_5,"inherited detail, no extra order",frame-body,278,0
+AD_Mute_pin_1_0,"inherited detail, no extra order",frame-body,279,0
+AD_Mute_pin_1_1,"inherited detail, no extra order",frame-body,280,0
+AD_Mute_pin_1_2,"inherited detail, no extra order",frame-body,281,0
+AD_Mute_pin_1_3,"inherited detail, no extra order",frame-body,282,0
+AD_Mute_pin_1_4,"inherited detail, no extra order",frame-body,283,0
+AD_Mute_pin_1_5,"inherited detail, no extra order",frame-body,284,0
+AD_Pico_BOOTSEL,"inherited detail, no extra order",frame-body,285,0
+AD_Pico_M1.6x8_0,"inherited detail, no extra order",frame-body,286,0
+AD_Pico_M1.6x8_1,"inherited detail, no extra order",frame-body,287,0
+AD_Pico_M1.6x8_2,"inherited detail, no extra order",frame-body,288,0
+AD_Pico_M1.6x8_3,"inherited detail, no extra order",frame-body,289,0
+AD_Pico_QSPI,"inherited detail, no extra order",frame-body,290,0
+AD_Pico_RP2040,"inherited detail, no extra order",frame-body,291,0
+AD_Pico_USB_audio_board,"inherited detail, no extra order",frame-body,292,0
+AD_Pico_crystal,"inherited detail, no extra order",frame-body,293,0
+AD_Pico_insulator_0,"inherited detail, no extra order",frame-body,294,0
+AD_Pico_insulator_1,"inherited detail, no extra order",frame-body,295,0
+AD_Pico_insulator_2,"inherited detail, no extra order",frame-body,296,0
+AD_Pico_insulator_3,"inherited detail, no extra order",frame-body,297,0
+AD_Pico_micro_B,"inherited detail, no extra order",frame-body,298,0
+AD_Seal_0,"inherited detail, no extra order",frame-body,299,0
+AD_Seal_1,"inherited detail, no extra order",frame-body,300,0
+AD_Seal_2,"inherited detail, no extra order",frame-body,301,0
+AD_Seal_3,"inherited detail, no extra order",frame-body,302,0
+AD_Speaker_M2.5x8_0,"inherited detail, no extra order",frame-body,303,0
+AD_Speaker_M2.5x8_1,"inherited detail, no extra order",frame-body,304,0
+AD_Speaker_M2.5x8_2,"inherited detail, no extra order",frame-body,305,0
+AD_Speaker_back_cup,"inherited detail, no extra order",frame-body,306,0
+AD_Speaker_guard,"inherited detail, no extra order",frame-body,307,0
+AD_Speaker_rear_seal,"inherited detail, no extra order",frame-body,308,0
+AD_Speaker_retainer,"inherited detail, no extra order",frame-body,309,0
+AD_Speaker_seal,"inherited detail, no extra order",frame-body,310,0
+AD_Speaker_wire_gland,"inherited detail, no extra order",frame-body,311,0
+IO14_D455,"inherited detail, no extra order",frame-body,312,0
+IO14_S_camheadL,"inherited detail, no extra order",frame-body,313,0
+IO14_S_camheadR,"inherited detail, no extra order",frame-body,314,0
+IO14_S_shutter,"inherited detail, no extra order",frame-body,315,0
+beam-R2_0_gusset,"inherited detail, no extra order",frame-body,316,0
+beam-R2_0_wall_M5,"inherited detail, no extra order",frame-body,317,0
+beam-R2_0_wall_nut,"inherited detail, no extra order",frame-body,318,0
+rib-20_R_gusset,"inherited detail, no extra order",frame-body,319,0
+rib-20_R_wall_M5,"inherited detail, no extra order",frame-body,320,0
+rib-20_R_wall_nut,"inherited detail, no extra order",frame-body,321,0
+rib-20_R_receiver,"inherited detail, no extra order",frame-body,322,0
+rib-20_R_bridge_M5_0,"inherited detail, no extra order",frame-body,323,0
+rib-20_R_bridge_nut_0,"inherited detail, no extra order",frame-body,324,0
+rib-20_R_bridge_M5_1,"inherited detail, no extra order",frame-body,325,0
+rib-20_R_bridge_nut_1,"inherited detail, no extra order",frame-body,326,0
+beam-L2_0_gusset,"inherited detail, no extra order",frame-body,327,0
+beam-L2_0_wall_M5,"inherited detail, no extra order",frame-body,328,0
+beam-L2_0_wall_nut,"inherited detail, no extra order",frame-body,329,0
+rib-20_L_gusset,"inherited detail, no extra order",frame-body,330,0
+rib-20_L_wall_M5,"inherited detail, no extra order",frame-body,331,0
+rib-20_L_wall_nut,"inherited detail, no extra order",frame-body,332,0
+beam-R2_1_gusset,"inherited detail, no extra order",frame-body,333,0
+beam-R2_1_wall_M5,"inherited detail, no extra order",frame-body,334,0
+beam-R2_1_wall_nut,"inherited detail, no extra order",frame-body,335,0
+rib-21_R_gusset,"inherited detail, no extra order",frame-body,336,0
+rib-21_R_wall_M5,"inherited detail, no extra order",frame-body,337,0
+rib-21_R_wall_nut,"inherited detail, no extra order",frame-body,338,0
+rib-21_R_receiver,"inherited detail, no extra order",frame-body,339,0
+rib-21_R_bridge_M5_0,"inherited detail, no extra order",frame-body,340,0
+rib-21_R_bridge_nut_0,"inherited detail, no extra order",frame-body,341,0
+rib-21_R_bridge_M5_1,"inherited detail, no extra order",frame-body,342,0
+rib-21_R_bridge_nut_1,"inherited detail, no extra order",frame-body,343,0
+beam-L2_1_gusset,"inherited detail, no extra order",frame-body,344,0
+beam-L2_1_wall_M5,"inherited detail, no extra order",frame-body,345,0
+beam-L2_1_wall_nut,"inherited detail, no extra order",frame-body,346,0
+rib-21_L_gusset,"inherited detail, no extra order",frame-body,347,0
+rib-21_L_wall_M5,"inherited detail, no extra order",frame-body,348,0
+rib-21_L_wall_nut,"inherited detail, no extra order",frame-body,349,0
+U24_RA_M5x8_750,"inherited detail, no extra order",frame-body,350,0
+U24_RA_14122_750,"inherited detail, no extra order",frame-body,351,0
+U24_tab_U1_rear_R_1_post,"inherited detail, no extra order",frame-body,352,0
+U24_tab_U1_rear_R_1_M3,"inherited detail, no extra order",frame-body,353,0
+U24_RF_M5x8_750,"inherited detail, no extra order",frame-body,354,0
+U24_RF_14122_750,"inherited detail, no extra order",frame-body,355,0
+U24_tab_U1_front_R_1_post,"inherited detail, no extra order",frame-body,356,0
+U24_tab_U1_front_R_1_M3,"inherited detail, no extra order",frame-body,357,0
+U24_LA_M5x8_750,"inherited detail, no extra order",frame-body,358,0
+U24_LA_14122_750,"inherited detail, no extra order",frame-body,359,0
+U24_LA_M5x8_819,"inherited detail, no extra order",frame-body,360,0
+U24_LA_14122_819,"inherited detail, no extra order",frame-body,361,0
+U24_tab_U1_rear_L_1_post,"inherited detail, no extra order",frame-body,362,0
+U24_tab_U1_rear_L_1_M3,"inherited detail, no extra order",frame-body,363,0
+U24_tab_U2_rear_L_0_post,"inherited detail, no extra order",frame-body,364,0
+U24_tab_U2_rear_L_0_M3,"inherited detail, no extra order",frame-body,365,0
+U24_tab_U2_rear_L_1_post,"inherited detail, no extra order",frame-body,366,0
+U24_tab_U2_rear_L_1_M3,"inherited detail, no extra order",frame-body,367,0
+U24_LF_M5x8_750,"inherited detail, no extra order",frame-body,368,0
+U24_LF_14122_750,"inherited detail, no extra order",frame-body,369,0
+U24_LF_M5x8_819,"inherited detail, no extra order",frame-body,370,0
+U24_LF_14122_819,"inherited detail, no extra order",frame-body,371,0
+U24_tab_U1_front_L_1_post,"inherited detail, no extra order",frame-body,372,0
+U24_tab_U1_front_L_1_M3,"inherited detail, no extra order",frame-body,373,0
+U24_tab_U2_front_L_0_post,"inherited detail, no extra order",frame-body,374,0
+U24_tab_U2_front_L_0_M3,"inherited detail, no extra order",frame-body,375,0
+U24_tab_U2_front_L_1_post,"inherited detail, no extra order",frame-body,376,0
+U24_tab_U2_front_L_1_M3,"inherited detail, no extra order",frame-body,377,0
+J25_-1_787_shoulder,"inherited detail, no extra order",frame-body,378,0
+J25_-1_787_washer,"inherited detail, no extra order",frame-body,379,0
+J25_-1_787_nut,"inherited detail, no extra order",frame-body,380,0
+J25_-1_805_shoulder,"inherited detail, no extra order",frame-body,381,0
+J25_-1_805_washer,"inherited detail, no extra order",frame-body,382,0
+J25_-1_805_nut,"inherited detail, no extra order",frame-body,383,0
+J25_tip-1_779_nut,"inherited detail, no extra order",frame-body,384,0
+J25_tip-1_779_M5x12,"inherited detail, no extra order",frame-body,385,0
+J25_tip-1_779_washer,"inherited detail, no extra order",frame-body,386,0
+J25_1_787_shoulder,"inherited detail, no extra order",frame-body,387,0
+J25_1_787_washer,"inherited detail, no extra order",frame-body,388,0
+J25_1_787_nut,"inherited detail, no extra order",frame-body,389,0
+J25_1_805_shoulder,"inherited detail, no extra order",frame-body,390,0
+J25_1_805_washer,"inherited detail, no extra order",frame-body,391,0
+J25_1_805_nut,"inherited detail, no extra order",frame-body,392,0
+J25_tip1_779_nut,"inherited detail, no extra order",frame-body,393,0
+J25_tip1_779_M5x12,"inherited detail, no extra order",frame-body,394,0
+J25_tip1_779_washer,"inherited detail, no extra order",frame-body,395,0
+G23_tie,"inherited detail, no extra order",frame-body,396,0
+C24F_washer_R696,"inherited detail, no extra order",frame-body,397,0
+C24F_M5x12_R696,"inherited detail, no extra order",frame-body,398,0
+C24F_14122_R696,"inherited detail, no extra order",frame-body,399,0
+C24F_washer_L696,"inherited detail, no extra order",frame-body,400,0
+C24F_M5x12_L696,"inherited detail, no extra order",frame-body,401,0
+C24F_14122_L696,"inherited detail, no extra order",frame-body,402,0
+C24_washer_R696,"inherited detail, no extra order",frame-body,403,0
+C24_M4x10_R696,"inherited detail, no extra order",frame-body,404,0
+C24_washer_L696,"inherited detail, no extra order",frame-body,405,0
+C24_M4x10_L696,"inherited detail, no extra order",frame-body,406,0
+J24_returnR2_M5x10,"inherited detail, no extra order",frame-body,407,0
+J24_returnR2_nut,"inherited detail, no extra order",frame-body,408,0
+J24_returnR2,"inherited detail, no extra order",frame-body,409,0
+J24_returnR3_M5x10,"inherited detail, no extra order",frame-body,410,0
+J24_returnR3_nut,"inherited detail, no extra order",frame-body,411,0
+J24_returnR3,"inherited detail, no extra order",frame-body,412,0
+J24_returnR4_M5x10,"inherited detail, no extra order",frame-body,413,0
+J24_returnR4_nut,"inherited detail, no extra order",frame-body,414,0
+J24_returnR4,"inherited detail, no extra order",frame-body,415,0
+J24_returnR5_M5x10,"inherited detail, no extra order",frame-body,416,0
+J24_returnR5_nut,"inherited detail, no extra order",frame-body,417,0
+J24_returnR5,"inherited detail, no extra order",frame-body,418,0
+E25_hat_KX,"inherited detail, no extra order",frame-body,419,0
+E25_KX,"inherited detail, no extra order",frame-body,420,0
+E25_hat_KY,"inherited detail, no extra order",frame-body,421,0
+E25_KY,"inherited detail, no extra order",frame-body,422,0
+E25_spine,"inherited detail, no extra order",frame-body,423,0
+G28_W_case00,"inherited detail, no extra order",frame-body,424,0
+G28_W_case01,"inherited detail, no extra order",frame-body,425,0
+G28_W_case02,"inherited detail, no extra order",frame-body,426,0
+G28_W_case03,"inherited detail, no extra order",frame-body,427,0
+G28_W_out00,"inherited detail, no extra order",frame-body,428,0
+G28_W_out01,"inherited detail, no extra order",frame-body,429,0
+G28_W_out02,"inherited detail, no extra order",frame-body,430,0
+G28_W_out03,"inherited detail, no extra order",frame-body,431,0
+G28_W_out04,"inherited detail, no extra order",frame-body,432,0
+G28_W_out05,"inherited detail, no extra order",frame-body,433,0
+G28_W_out06,"inherited detail, no extra order",frame-body,434,0
+G28_W_out11,"inherited detail, no extra order",frame-body,435,0
+G28_R_web-1_-28,"inherited detail, no extra order",frame-body,436,0
+G28_R_web-1_20,"inherited detail, no extra order",frame-body,437,0
+G28_R_web-1,"inherited detail, no extra order",frame-body,438,0
+G28_R_web1_-28,"inherited detail, no extra order",frame-body,439,0
+G28_R_web1_20,"inherited detail, no extra order",frame-body,440,0
+G28_R_web1,"inherited detail, no extra order",frame-body,441,0
+G46_hi,"inherited detail, no extra order",frame-body,442,0
+G46_lo,"inherited detail, no extra order",frame-body,443,0
+G46_output0,"inherited detail, no extra order",frame-body,444,0
+G46_output1,"inherited detail, no extra order",frame-body,445,0
+G46_output2,"inherited detail, no extra order",frame-body,446,0
+G46_output3,"inherited detail, no extra order",frame-body,447,0
+G46_output4,"inherited detail, no extra order",frame-body,448,0
+G46_output5,"inherited detail, no extra order",frame-body,449,0
+G46_output6,"inherited detail, no extra order",frame-body,450,0
+G46_output7,"inherited detail, no extra order",frame-body,451,0
+G46_output8,"inherited detail, no extra order",frame-body,452,0
+G46_output9,"inherited detail, no extra order",frame-body,453,0
+G46_output10,"inherited detail, no extra order",frame-body,454,0
+G46_output11,"inherited detail, no extra order",frame-body,455,0
+G46_output12,"inherited detail, no extra order",frame-body,456,0
+G46_output13,"inherited detail, no extra order",frame-body,457,0
+G46_output14,"inherited detail, no extra order",frame-body,458,0
+G46_output15,"inherited detail, no extra order",frame-body,459,0
+G46_case0,"inherited detail, no extra order",frame-body,460,0
+G46_case1,"inherited detail, no extra order",frame-body,461,0
+G46_case2,"inherited detail, no extra order",frame-body,462,0
+G46_case3,"inherited detail, no extra order",frame-body,463,0
+G46_case4,"inherited detail, no extra order",frame-body,464,0
+G46_case5,"inherited detail, no extra order",frame-body,465,0
+G46_case6,"inherited detail, no extra order",frame-body,466,0
+G46_case7,"inherited detail, no extra order",frame-body,467,0
+G46_case8,"inherited detail, no extra order",frame-body,468,0
+G46_case9,"inherited detail, no extra order",frame-body,469,0
+G46_case10,"inherited detail, no extra order",frame-body,470,0
+G46_case11,"inherited detail, no extra order",frame-body,471,0
+G46_retainer0,"inherited detail, no extra order",frame-body,472,0
+G46_retainer1,"inherited detail, no extra order",frame-body,473,0
+G46_retainer2,"inherited detail, no extra order",frame-body,474,0
+G46_retainer3,"inherited detail, no extra order",frame-body,475,0
+G46_retainer4,"inherited detail, no extra order",frame-body,476,0
+G46_retainer5,"inherited detail, no extra order",frame-body,477,0
+G46_retainer6,"inherited detail, no extra order",frame-body,478,0
+G46_retainer7,"inherited detail, no extra order",frame-body,479,0
+G46_retainer8,"inherited detail, no extra order",frame-body,480,0
+G46_retainer9,"inherited detail, no extra order",frame-body,481,0
+G46_retainer10,"inherited detail, no extra order",frame-body,482,0
+G46_retainer11,"inherited detail, no extra order",frame-body,483,0
+G46_face,"inherited detail, no extra order",frame-body,484,0
+G46_cup,"inherited detail, no extra order",frame-body,485,0
+G46_channel,"inherited detail, no extra order",frame-body,486,0
+S48_housing,"inherited detail, no extra order",frame-body,487,0
+S48_output_face,"inherited detail, no extra order",frame-body,488,0
+stay_M5_-1_-1,"inherited detail, no extra order",frame-head,0,0
+stay_M5_1_-1,"inherited detail, no extra order",frame-head,1,0
+stay_M5_-1_1,"inherited detail, no extra order",frame-head,2,0
+stay_M5_1_1,"inherited detail, no extra order",frame-head,3,0
+mount_M4_0,"inherited detail, no extra order",frame-head,4,0
+mount_M4_1,"inherited detail, no extra order",frame-head,5,0
+mount_M4_2,"inherited detail, no extra order",frame-head,6,0
+mount_M4_3,"inherited detail, no extra order",frame-head,7,0
+mount_M4_4,"inherited detail, no extra order",frame-head,8,0
+mount_M4_5,"inherited detail, no extra order",frame-head,9,0
+H9_register_0,"inherited detail, no extra order",frame-head,10,0
+H9_register_1,"inherited detail, no extra order",frame-head,11,0
+H9_register_2,"inherited detail, no extra order",frame-head,12,0
+H9_register_3,"inherited detail, no extra order",frame-head,13,0
+H9_register_4,"inherited detail, no extra order",frame-head,14,0
+H9_register_5,"inherited detail, no extra order",frame-head,15,0
+H9_register_6,"inherited detail, no extra order",frame-head,16,0
+H9_register_7,"inherited detail, no extra order",frame-head,17,0
+H9_Touch_insulating_pad,"inherited detail, no extra order",frame-head,18,0
+H9_1374_touch_PCB,"inherited detail, no extra order",frame-head,19,0
+H9_1374_touch_electrode,"inherited detail, no extra order",frame-head,20,0
+H9_1374_AT42QT1010,"inherited detail, no extra order",frame-head,21,0
+H9_Pico_insulator_0,"inherited detail, no extra order",frame-head,22,0
+H9_Pico_M1_6x8_0,"inherited detail, no extra order",frame-head,23,0
+H9_Pico_insulator_1,"inherited detail, no extra order",frame-head,24,0
+H9_Pico_M1_6x8_1,"inherited detail, no extra order",frame-head,25,0
+H9_Pico_insulator_2,"inherited detail, no extra order",frame-head,26,0
+H9_Pico_M1_6x8_2,"inherited detail, no extra order",frame-head,27,0
+H9_Pico_insulator_3,"inherited detail, no extra order",frame-head,28,0
+H9_Pico_M1_6x8_3,"inherited detail, no extra order",frame-head,29,0
+H9_Pico_USB_audio_board,"inherited detail, no extra order",frame-head,30,0
+H9_Pico_RP2040,"inherited detail, no extra order",frame-head,31,0
+H9_Pico_micro_B,"inherited detail, no extra order",frame-head,32,0
+H9_Pico_BOOTSEL,"inherited detail, no extra order",frame-head,33,0
+H9_Pico_crystal,"inherited detail, no extra order",frame-head,34,0
+H9_Pico_QSPI,"inherited detail, no extra order",frame-head,35,0
+H9_Mast_isolator_pad,"inherited detail, no extra order",frame-head,36,0
+H9_Mast_isolation_PCB,"inherited detail, no extra order",frame-head,37,0
+H9_ISO7720FDR,"inherited detail, no extra order",frame-head,38,0
+H9_Antenna_M3x6_0,"inherited detail, no extra order",frame-head,39,0
+H9_Antenna_M3x6_1,"inherited detail, no extra order",frame-head,40,0
+H9_Antenna_M3x6_2,"inherited detail, no extra order",frame-head,41,0
+H9_Antenna_M3x6_3,"inherited detail, no extra order",frame-head,42,0
+H9_Kit_M1_6_nut_0,"inherited detail, no extra order",frame-head,43,0
+H9_Kit_M1_6x25_0,"inherited detail, no extra order",frame-head,44,0
+H9_Kit_M1_6_nut_1,"inherited detail, no extra order",frame-head,45,0
+H9_Kit_M1_6x25_1,"inherited detail, no extra order",frame-head,46,0
+H9_Kit_M1_6_nut_2,"inherited detail, no extra order",frame-head,47,0
+H9_Kit_M1_6x25_2,"inherited detail, no extra order",frame-head,48,0
+H9_Kit_M1_6_nut_3,"inherited detail, no extra order",frame-head,49,0
+H9_Kit_M1_6x25_3,"inherited detail, no extra order",frame-head,50,0
+H9_1967_fixed_shoe,"inherited detail, no extra order",frame-head,51,0
+H9_1967_pan_servo,"inherited detail, no extra order",frame-head,52,0
+H9_1967_pan_shaft,"inherited detail, no extra order",frame-head,53,0
+H9_1967_yaw_yoke,"inherited detail, no extra order",frame-head,54,0
+H9_1967_tilt_servo,"inherited detail, no extra order",frame-head,55,0
+H9_1967_tilt_pivot_-1,"inherited detail, no extra order",frame-head,56,0
+H9_1967_tilt_pivot_1,"inherited detail, no extra order",frame-head,57,0
+H9_Stem_M2x10_0,"inherited detail, no extra order",frame-head,58,0
+H9_Stem_nut_M2_0,"inherited detail, no extra order",frame-head,59,0
+H9_Stem_M2x10_1,"inherited detail, no extra order",frame-head,60,0
+H9_Stem_nut_M2_1,"inherited detail, no extra order",frame-head,61,0
+H9_1967_tilt_platform,"inherited detail, no extra order",frame-head,62,0
+H9_Stalk_flange_clamp,"inherited detail, no extra order",frame-head,63,0
+H9_Flexible_antenna_stem,"inherited detail, no extra order",frame-head,64,0
+H9_Integral_antenna_cap,"inherited detail, no extra order",frame-head,65,0
+H9_Mast_touch_lead,"inherited detail, no extra order",frame-head,66,0
+H9_Mast_touch_braid,"inherited detail, no extra order",frame-head,67,0
+H9_Halo_carrier,"inherited detail, no extra order",frame-head,68,0
+H9_RGB_tape,"inherited detail, no extra order",frame-head,69,0
+H9_1586_RGB_PCB,"inherited detail, no extra order",frame-head,70,0
+H9_Halo_LED_00,"inherited detail, no extra order",frame-head,71,0
+H9_Halo_LED_01,"inherited detail, no extra order",frame-head,72,0
+H9_Halo_LED_02,"inherited detail, no extra order",frame-head,73,0
+H9_Halo_LED_03,"inherited detail, no extra order",frame-head,74,0
+H9_Halo_LED_04,"inherited detail, no extra order",frame-head,75,0
+H9_Halo_LED_05,"inherited detail, no extra order",frame-head,76,0
+H9_Halo_LED_06,"inherited detail, no extra order",frame-head,77,0
+H9_Halo_LED_07,"inherited detail, no extra order",frame-head,78,0
+H9_Halo_LED_08,"inherited detail, no extra order",frame-head,79,0
+H9_Halo_LED_09,"inherited detail, no extra order",frame-head,80,0
+H9_Halo_LED_10,"inherited detail, no extra order",frame-head,81,0
+H9_Halo_LED_11,"inherited detail, no extra order",frame-head,82,0
+H9_Halo_LED_12,"inherited detail, no extra order",frame-head,83,0
+H9_Halo_LED_13,"inherited detail, no extra order",frame-head,84,0
+H9_Halo_LED_14,"inherited detail, no extra order",frame-head,85,0
+H9_Halo_LED_15,"inherited detail, no extra order",frame-head,86,0
+H9_Halo_LED_16,"inherited detail, no extra order",frame-head,87,0
+H9_Halo_LED_17,"inherited detail, no extra order",frame-head,88,0
+H9_Halo_LED_18,"inherited detail, no extra order",frame-head,89,0
+H9_Halo_LED_19,"inherited detail, no extra order",frame-head,90,0
+H9_Halo_LED_20,"inherited detail, no extra order",frame-head,91,0
+H9_Halo_LED_21,"inherited detail, no extra order",frame-head,92,0
+H9_Halo_LED_22,"inherited detail, no extra order",frame-head,93,0
+H9_Halo_LED_23,"inherited detail, no extra order",frame-head,94,0
+H9_Halo_diffuser_diaphragm,"inherited detail, no extra order",frame-head,95,0
+H9_Halo_rim_bead,"inherited detail, no extra order",frame-head,96,0
+H9_CP_leg_0,"inherited detail, no extra order",frame-head,97,0
+H9_CP_floor_M3x10_0,"inherited detail, no extra order",frame-head,98,0
+H9_CP_shelf_M3x8_0,"inherited detail, no extra order",frame-head,99,0
+H9_CP_leg_1,"inherited detail, no extra order",frame-head,100,0
+H9_CP_floor_M3x10_1,"inherited detail, no extra order",frame-head,101,0
+H9_CP_shelf_M3x8_1,"inherited detail, no extra order",frame-head,102,0
+H9_CP_leg_2,"inherited detail, no extra order",frame-head,103,0
+H9_CP_floor_M3x10_2,"inherited detail, no extra order",frame-head,104,0
+H9_CP_shelf_M3x8_2,"inherited detail, no extra order",frame-head,105,0
+H9_CP_leg_3,"inherited detail, no extra order",frame-head,106,0
+H9_CP_floor_M3x10_3,"inherited detail, no extra order",frame-head,107,0
+H9_CP_shelf_M3x8_3,"inherited detail, no extra order",frame-head,108,0
+H9_CP_mast_isolator_0,"inherited detail, no extra order",frame-head,109,0
+H9_CP_mast_M2x12_0,"inherited detail, no extra order",frame-head,110,0
+H9_CP_mast_nut_0,"inherited detail, no extra order",frame-head,111,0
+H9_CP_mast_isolator_1,"inherited detail, no extra order",frame-head,112,0
+H9_CP_mast_M2x12_1,"inherited detail, no extra order",frame-head,113,0
+H9_CP_mast_nut_1,"inherited detail, no extra order",frame-head,114,0
+H9_CP_mast_isolator_2,"inherited detail, no extra order",frame-head,115,0
+H9_CP_mast_M2x12_2,"inherited detail, no extra order",frame-head,116,0
+H9_CP_mast_nut_2,"inherited detail, no extra order",frame-head,117,0
+H9_CP_mast_isolator_3,"inherited detail, no extra order",frame-head,118,0
+H9_CP_mast_M2x12_3,"inherited detail, no extra order",frame-head,119,0
+H9_CP_mast_nut_3,"inherited detail, no extra order",frame-head,120,0
+H9_CP_mast_pad_0,"inherited detail, no extra order",frame-head,121,0
+H9_CP_mast_pad_1,"inherited detail, no extra order",frame-head,122,0
+H9_CP_mast_pad_2,"inherited detail, no extra order",frame-head,123,0
+H9_CP_mast_pad_3,"inherited detail, no extra order",frame-head,124,0
+H9_CP_mast_Pololu5671,"inherited detail, no extra order",frame-head,125,0
+H9_CP_mast_choke_0,"inherited detail, no extra order",frame-head,126,0
+H9_CP_mast_choke_1,"inherited detail, no extra order",frame-head,127,0
+H9_CP_mast_cap_0,"inherited detail, no extra order",frame-head,128,0
+H9_CP_mast_cap_1,"inherited detail, no extra order",frame-head,129,0
+H9_CP_mast_cap_2,"inherited detail, no extra order",frame-head,130,0
+H9_CP_mast_cap_3,"inherited detail, no extra order",frame-head,131,0
+H9_CP_mast_cap_4,"inherited detail, no extra order",frame-head,132,0
+H9_CP_mast_cap_5,"inherited detail, no extra order",frame-head,133,0
+H9_CP_mast_cap_6,"inherited detail, no extra order",frame-head,134,0
+H9_CP_mast_driver,"inherited detail, no extra order",frame-head,135,0
+H9_CP_logic_isolator_0,"inherited detail, no extra order",frame-head,136,0
+H9_CP_logic_M2x12_0,"inherited detail, no extra order",frame-head,137,0
+H9_CP_logic_nut_0,"inherited detail, no extra order",frame-head,138,0
+H9_CP_logic_isolator_1,"inherited detail, no extra order",frame-head,139,0
+H9_CP_logic_M2x12_1,"inherited detail, no extra order",frame-head,140,0
+H9_CP_logic_nut_1,"inherited detail, no extra order",frame-head,141,0
+H9_CP_logic_isolator_2,"inherited detail, no extra order",frame-head,142,0
+H9_CP_logic_M2x12_2,"inherited detail, no extra order",frame-head,143,0
+H9_CP_logic_nut_2,"inherited detail, no extra order",frame-head,144,0
+H9_CP_logic_isolator_3,"inherited detail, no extra order",frame-head,145,0
+H9_CP_logic_M2x12_3,"inherited detail, no extra order",frame-head,146,0
+H9_CP_logic_nut_3,"inherited detail, no extra order",frame-head,147,0
+H9_CP_logic_pad_0,"inherited detail, no extra order",frame-head,148,0
+H9_CP_logic_pad_1,"inherited detail, no extra order",frame-head,149,0
+H9_CP_logic_pad_2,"inherited detail, no extra order",frame-head,150,0
+H9_CP_logic_pad_3,"inherited detail, no extra order",frame-head,151,0
+H9_CP_logic_Pololu5671,"inherited detail, no extra order",frame-head,152,0
+H9_CP_logic_choke_0,"inherited detail, no extra order",frame-head,153,0
+H9_CP_logic_choke_1,"inherited detail, no extra order",frame-head,154,0
+H9_CP_logic_cap_0,"inherited detail, no extra order",frame-head,155,0
+H9_CP_logic_cap_1,"inherited detail, no extra order",frame-head,156,0
+H9_CP_logic_cap_2,"inherited detail, no extra order",frame-head,157,0
+H9_CP_logic_cap_3,"inherited detail, no extra order",frame-head,158,0
+H9_CP_logic_cap_4,"inherited detail, no extra order",frame-head,159,0
+H9_CP_logic_cap_5,"inherited detail, no extra order",frame-head,160,0
+H9_CP_logic_cap_6,"inherited detail, no extra order",frame-head,161,0
+H9_CP_logic_driver,"inherited detail, no extra order",frame-head,162,0
+H9_CP_Pi_support_0,"inherited detail, no extra order",frame-head,163,0
+H9_CP_Pi_base_M25x5_0,"inherited detail, no extra order",frame-head,164,0
+H9_CP_bridge_post_0,"inherited detail, no extra order",frame-head,165,0
+H9_CP_bridge_M25x6_0,"inherited detail, no extra order",frame-head,166,0
+H9_CP_Pi_support_1,"inherited detail, no extra order",frame-head,167,0
+H9_CP_Pi_base_M25x5_1,"inherited detail, no extra order",frame-head,168,0
+H9_CP_bridge_post_1,"inherited detail, no extra order",frame-head,169,0
+H9_CP_bridge_M25x6_1,"inherited detail, no extra order",frame-head,170,0
+H9_CP_Pi_support_2,"inherited detail, no extra order",frame-head,171,0
+H9_CP_Pi_base_M25x5_2,"inherited detail, no extra order",frame-head,172,0
+H9_CP_bridge_post_2,"inherited detail, no extra order",frame-head,173,0
+H9_CP_bridge_M25x6_2,"inherited detail, no extra order",frame-head,174,0
+H9_CP_Pi_support_3,"inherited detail, no extra order",frame-head,175,0
+H9_CP_Pi_base_M25x5_3,"inherited detail, no extra order",frame-head,176,0
+H9_CP_bridge_post_3,"inherited detail, no extra order",frame-head,177,0
+H9_CP_bridge_M25x6_3,"inherited detail, no extra order",frame-head,178,0
+H9_CP_shelf,"inherited detail, no extra order",frame-head,179,0
+H9_CP_Pi4B_2GB,"inherited detail, no extra order",frame-head,180,0
+H9_CP_Pi_BCM2711,"inherited detail, no extra order",frame-head,181,0
+H9_CP_Pi_LPDDR4,"inherited detail, no extra order",frame-head,182,0
+H9_CP_Pi_radio,"inherited detail, no extra order",frame-head,183,0
+H9_CP_Pi_RJ45,"inherited detail, no extra order",frame-head,184,0
+H9_CP_Pi_USB3,"inherited detail, no extra order",frame-head,185,0
+H9_CP_Pi_USB2,"inherited detail, no extra order",frame-head,186,0
+H9_CP_Pi_SD,"inherited detail, no extra order",frame-head,187,0
+H9_CP_Pi_USBC,"inherited detail, no extra order",frame-head,188,0
+H9_CP_Pi_HDMI0,"inherited detail, no extra order",frame-head,189,0
+H9_CP_Pi_HDMI1,"inherited detail, no extra order",frame-head,190,0
+H9_CP_Pi_AV,"inherited detail, no extra order",frame-head,191,0
+H9_CP_Pi_CSI,"inherited detail, no extra order",frame-head,192,0
+H9_CP_Pi_DSI,"inherited detail, no extra order",frame-head,193,0
+H9_CP_Pi_GPIO,"inherited detail, no extra order",frame-head,194,0
+H9_CP_GPIO_row_0,"inherited detail, no extra order",frame-head,195,0
+H9_CP_GPIO_row_1,"inherited detail, no extra order",frame-head,196,0
+H9_CP_Adafruit3082,"inherited detail, no extra order",frame-head,197,0
+H9_CP_fan_M3x16_0,"inherited detail, no extra order",frame-head,198,0
+H9_CP_fan_nut_0,"inherited detail, no extra order",frame-head,199,0
+H9_CP_fan_M3x16_1,"inherited detail, no extra order",frame-head,200,0
+H9_CP_fan_nut_1,"inherited detail, no extra order",frame-head,201,0
+H9_CP_fan_M3x16_2,"inherited detail, no extra order",frame-head,202,0
+H9_CP_fan_nut_2,"inherited detail, no extra order",frame-head,203,0
+H9_CP_fan_M3x16_3,"inherited detail, no extra order",frame-head,204,0
+H9_CP_fan_nut_3,"inherited detail, no extra order",frame-head,205,0
+H9_CP_bridge,"inherited detail, no extra order",frame-head,206,0
+H9_CP_NF_A4x10_5V,"inherited detail, no extra order",frame-head,207,0
+H9_CP_fan_rotor,"inherited detail, no extra order",frame-head,208,0
+H9_CP_Pi_USB_A_plug0,"inherited detail, no extra order",frame-head,209,0
+H9_CP_Pi_USB_A_plug1,"inherited detail, no extra order",frame-head,210,0
+H9_CP_Pi_USB_C_plug,"inherited detail, no extra order",frame-head,211,0
+H9_CP_Pi_microHDMI_plug,"inherited detail, no extra order",frame-head,212,0
+H9_return_M3x10_0,"inherited detail, no extra order",frame-head,213,0
+H9_return_M3x10_1,"inherited detail, no extra order",frame-head,214,0
+H9_opticV_gasket,"inherited detail, no extra order",frame-head,215,0
+H9_opticV_retainer_M25x12_0,"inherited detail, no extra order",frame-head,216,0
+H9_opticV_clamp_insert_0,"inherited detail, no extra order",frame-head,217,0
+H9_opticV_retainer_M25x12_1,"inherited detail, no extra order",frame-head,218,0
+H9_opticV_clamp_insert_1,"inherited detail, no extra order",frame-head,219,0
+H9_opticV_retainer_M25x12_2,"inherited detail, no extra order",frame-head,220,0
+H9_opticV_clamp_insert_2,"inherited detail, no extra order",frame-head,221,0
+H9_opticV_retainer_M25x12_3,"inherited detail, no extra order",frame-head,222,0
+H9_opticV_clamp_insert_3,"inherited detail, no extra order",frame-head,223,0
+H9_opticV_482_shoulder_seal,"inherited detail, no extra order",frame-head,224,0
+H9_opticV_482_M16,"inherited detail, no extra order",frame-head,225,0
+H9_opticV_482_nut,"inherited detail, no extra order",frame-head,226,0
+H9_opticV_482_rim,"inherited detail, no extra order",frame-head,227,0
+H9_opticV_482_LED,"inherited detail, no extra order",frame-head,228,0
+H9_opticV_482_push,"inherited detail, no extra order",frame-head,229,0
+H9_opticV_482_tab_0,"inherited detail, no extra order",frame-head,230,0
+H9_opticV_482_tab_1,"inherited detail, no extra order",frame-head,231,0
+H9_opticV_482_tab_2,"inherited detail, no extra order",frame-head,232,0
+H9_opticV_482_tab_3,"inherited detail, no extra order",frame-head,233,0
+H9_opticV_482_tab_4,"inherited detail, no extra order",frame-head,234,0
+H9_opticV_bars_0,"inherited detail, no extra order",frame-head,235,0
+H9_opticV_bars_1,"inherited detail, no extra order",frame-head,236,0
+H9_opticV_bars_2,"inherited detail, no extra order",frame-head,237,0
+H9_opticV_post_insert_0,"inherited detail, no extra order",frame-head,238,0
+H9_opticV_standoff_0,"inherited detail, no extra order",frame-head,239,0
+H9_opticV_PCB_M2x6_0,"inherited detail, no extra order",frame-head,240,0
+H9_opticV_post_insert_1,"inherited detail, no extra order",frame-head,241,0
+H9_opticV_standoff_1,"inherited detail, no extra order",frame-head,242,0
+H9_opticV_PCB_M2x6_1,"inherited detail, no extra order",frame-head,243,0
+H9_opticV_post_insert_2,"inherited detail, no extra order",frame-head,244,0
+H9_opticV_standoff_2,"inherited detail, no extra order",frame-head,245,0
+H9_opticV_PCB_M2x6_2,"inherited detail, no extra order",frame-head,246,0
+H9_opticV_post_insert_3,"inherited detail, no extra order",frame-head,247,0
+H9_opticV_standoff_3,"inherited detail, no extra order",frame-head,248,0
+H9_opticV_PCB_M2x6_3,"inherited detail, no extra order",frame-head,249,0
+H9_opticV_front,"inherited detail, no extra order",frame-head,250,0
+H9_opticV_back,"inherited detail, no extra order",frame-head,251,0
+H9_opticV_grille,"inherited detail, no extra order",frame-head,252,0
+H9_opticV_duct,"inherited detail, no extra order",frame-head,253,0
+H9_opticV_duct_tape,"inherited detail, no extra order",frame-head,254,0
+H9_opticV_fan_seal,"inherited detail, no extra order",frame-head,255,0
+H9_GL_shade,"inherited detail, no extra order",frame-head,256,0
+H9_GV_AZ_FS0403_FB,"inherited detail, no extra order",frame-head,257,0
+H9_GV_AZ_M14_00,"inherited detail, no extra order",frame-head,258,0
+H9_GV_AZ_M14_01,"inherited detail, no extra order",frame-head,259,0
+H9_GV_AZ_M14_10,"inherited detail, no extra order",frame-head,260,0
+H9_GV_AZ_M14_11,"inherited detail, no extra order",frame-head,261,0
+H9_GV_AZ_bushing_-1,"inherited detail, no extra order",frame-head,262,0
+H9_GV_AZ_bushing_1,"inherited detail, no extra order",frame-head,263,0
+H9_GV_AZ_horn,"inherited detail, no extra order",frame-head,264,0
+H9_GV_AZ_journal_-1,"inherited detail, no extra order",frame-head,265,0
+H9_GV_AZ_journal_1,"inherited detail, no extra order",frame-head,266,0
+H9_GV_AZ_keeper,"inherited detail, no extra order",frame-head,267,0
+H9_GV_AZ_lever,"inherited detail, no extra order",frame-head,268,0
+H9_GV_AZ_pin_0,"inherited detail, no extra order",frame-head,269,0
+H9_GV_AZ_pin_1,"inherited detail, no extra order",frame-head,270,0
+H9_GV_AZ_rod,"inherited detail, no extra order",frame-head,271,0
+H9_GV_AZ_thrust_-1,"inherited detail, no extra order",frame-head,272,0
+H9_GV_AZ_thrust_1,"inherited detail, no extra order",frame-head,273,0
+H9_GV_EL_FS0403_FB,"inherited detail, no extra order",frame-head,274,0
+H9_GV_EL_M14_00,"inherited detail, no extra order",frame-head,275,0
+H9_GV_EL_M14_01,"inherited detail, no extra order",frame-head,276,0
+H9_GV_EL_M14_10,"inherited detail, no extra order",frame-head,277,0
+H9_GV_EL_M14_11,"inherited detail, no extra order",frame-head,278,0
+H9_GV_EL_bond_1,"inherited detail, no extra order",frame-head,279,0
+H9_GV_EL_bond_2,"inherited detail, no extra order",frame-head,280,0
+H9_GV_EL_bushing_-1,"inherited detail, no extra order",frame-head,281,0
+H9_GV_EL_bushing_1,"inherited detail, no extra order",frame-head,282,0
+H9_GV_EL_horn,"inherited detail, no extra order",frame-head,283,0
+H9_GV_EL_journal_-1,"inherited detail, no extra order",frame-head,284,0
+H9_GV_EL_journal_1,"inherited detail, no extra order",frame-head,285,0
+H9_GV_EL_keeper,"inherited detail, no extra order",frame-head,286,0
+H9_GV_EL_lever,"inherited detail, no extra order",frame-head,287,0
+H9_GV_EL_pin_0,"inherited detail, no extra order",frame-head,288,0
+H9_GV_EL_pin_1,"inherited detail, no extra order",frame-head,289,0
+H9_GV_EL_rod,"inherited detail, no extra order",frame-head,290,0
+H9_GV_EL_shoe_1,"inherited detail, no extra order",frame-head,291,0
+H9_GV_EL_shoe_2,"inherited detail, no extra order",frame-head,292,0
+H9_GV_EL_thrust_-1,"inherited detail, no extra order",frame-head,293,0
+H9_GV_EL_thrust_1,"inherited detail, no extra order",frame-head,294,0
+H9_GV_FR4,"inherited detail, no extra order",frame-head,295,0
+H9_GV_M2x35_0,"inherited detail, no extra order",frame-head,296,0
+H9_GV_M2x35_1,"inherited detail, no extra order",frame-head,297,0
+H9_GV_M2x35_2,"inherited detail, no extra order",frame-head,298,0
+H9_GV_M2x35_3,"inherited detail, no extra order",frame-head,299,0
+H9_GV_bond_pad,"inherited detail, no extra order",frame-head,300,0
+H9_GV_carrier,"inherited detail, no extra order",frame-head,301,0
+H9_GV_opal,"inherited detail, no extra order",frame-head,302,0
+H9_GV_post_0,"inherited detail, no extra order",frame-head,303,0
+H9_GV_post_1,"inherited detail, no extra order",frame-head,304,0
+H9_GV_post_2,"inherited detail, no extra order",frame-head,305,0
+H9_GV_post_3,"inherited detail, no extra order",frame-head,306,0
+H9_GV_septum,"inherited detail, no extra order",frame-head,307,0
+H9_GV_sight_ring,"inherited detail, no extra order",frame-head,308,0
+H9_GV_wall,"inherited detail, no extra order",frame-head,309,0
+H9_IR_M12_block,"inherited detail, no extra order",frame-head,310,0
+H9_IR_M12_thread,"inherited detail, no extra order",frame-head,311,0
+H9_IR_PCB_M2x5_0,"inherited detail, no extra order",frame-head,312,0
+H9_IR_PCB_M2x5_1,"inherited detail, no extra order",frame-head,313,0
+H9_IR_PCB_M2x5_2,"inherited detail, no extra order",frame-head,314,0
+H9_IR_PCB_M2x5_3,"inherited detail, no extra order",frame-head,315,0
+H9_IR_PCB_insert_0,"inherited detail, no extra order",frame-head,316,0
+H9_IR_PCB_insert_1,"inherited detail, no extra order",frame-head,317,0
+H9_IR_PCB_insert_2,"inherited detail, no extra order",frame-head,318,0
+H9_IR_PCB_insert_3,"inherited detail, no extra order",frame-head,319,0
+H9_IR_UB0234_OV2710,"inherited detail, no extra order",frame-head,320,0
+H9_IR_UVC_ISP,"inherited detail, no extra order",frame-head,321,0
+H9_IR_UVC_header,"inherited detail, no extra order",frame-head,322,0
+H9_IR_accent,"inherited detail, no extra order",frame-head,323,0
+H9_IR_backing,"inherited detail, no extra order",frame-head,324,0
+H9_IR_clamp_M2p5x12_0,"inherited detail, no extra order",frame-head,325,0
+H9_IR_clamp_M2p5x12_1,"inherited detail, no extra order",frame-head,326,0
+H9_IR_clamp_M2p5x12_2,"inherited detail, no extra order",frame-head,327,0
+H9_IR_clamp_M2p5x12_3,"inherited detail, no extra order",frame-head,328,0
+H9_IR_clamp_M2p5x12_4,"inherited detail, no extra order",frame-head,329,0
+H9_IR_clamp_insert_0,"inherited detail, no extra order",frame-head,330,0
+H9_IR_clamp_insert_1,"inherited detail, no extra order",frame-head,331,0
+H9_IR_clamp_insert_2,"inherited detail, no extra order",frame-head,332,0
+H9_IR_clamp_insert_3,"inherited detail, no extra order",frame-head,333,0
+H9_IR_clamp_insert_4,"inherited detail, no extra order",frame-head,334,0
+H9_IR_conformal_gasket,"inherited detail, no extra order",frame-head,335,0
+H9_IR_friction_washer,"inherited detail, no extra order",frame-head,336,0
+H9_IR_front_bezel,"inherited detail, no extra order",frame-head,337,0
+H9_IR_inner_liner,"inherited detail, no extra order",frame-head,338,0
+H9_IR_lens_front,"inherited detail, no extra order",frame-head,339,0
+H9_IR_lens_rim,"inherited detail, no extra order",frame-head,340,0
+H9_IR_limit_pin_2x4_0,"inherited detail, no extra order",frame-head,341,0
+H9_IR_limit_pin_2x4_1,"inherited detail, no extra order",frame-head,342,0
+H9_IR_pivot_M2x6,"inherited detail, no extra order",frame-head,343,0
+H9_IR_pivot_insert,"inherited detail, no extra order",frame-head,344,0
+H9_IR_pivot_shim,"inherited detail, no extra order",frame-head,345,0
+H9_IR_power_LED_0,"inherited detail, no extra order",frame-head,346,0
+H9_IR_power_LED_1,"inherited detail, no extra order",frame-head,347,0
+H9_IR_power_LED_2,"inherited detail, no extra order",frame-head,348,0
+H9_IR_privacy_disc,"inherited detail, no extra order",frame-head,349,0
+P6_M3x8_0,"inherited detail, no extra order",frame-head,350,0
+P6_M3x8_1,"inherited detail, no extra order",frame-head,351,0
+P6_M3x8_2,"inherited detail, no extra order",frame-head,352,0
+P6_M3x8_3,"inherited detail, no extra order",frame-head,353,0
+H9_GV_EL_shoe_0,"inherited detail, no extra order",frame-head,354,0
+H9_GV_EL_bond_0,"inherited detail, no extra order",frame-head,355,0
+H9_GV_elevation_frame,"inherited detail, no extra order",frame-head,356,0
+H9_GV_AZ_limit_-1,"inherited detail, no extra order",frame-head,357,0
+H9_GV_AZ_limit_1,"inherited detail, no extra order",frame-head,358,0
+H9_GV_EL_limit_-1,"inherited detail, no extra order",frame-head,359,0
+H9_GV_EL_limit_1,"inherited detail, no extra order",frame-head,360,0
+H9_GV_irisD_C1,"inherited detail, no extra order",frame-head,361,0
+H9_GV_irisD_C2,"inherited detail, no extra order",frame-head,362,0
+H9_GV_irisD_C3,"inherited detail, no extra order",frame-head,363,0
+H9_GV_irisD_C4,"inherited detail, no extra order",frame-head,364,0
+H9_GV_irisD_C5,"inherited detail, no extra order",frame-head,365,0
+H9_GV_irisD_C6,"inherited detail, no extra order",frame-head,366,0
+H9_GV_irisD_C7,"inherited detail, no extra order",frame-head,367,0
+H9_GV_irisD_C8,"inherited detail, no extra order",frame-head,368,0
+H9_GV_irisD_C9,"inherited detail, no extra order",frame-head,369,0
+H9_GV_irisD_C10,"inherited detail, no extra order",frame-head,370,0
+H9_GV_irisD_C11,"inherited detail, no extra order",frame-head,371,0
+H9_GV_irisD_C12,"inherited detail, no extra order",frame-head,372,0
+H9_GV_irisD_C13,"inherited detail, no extra order",frame-head,373,0
+H9_GV_irisD_C14,"inherited detail, no extra order",frame-head,374,0
+H9_GV_irisD_C15,"inherited detail, no extra order",frame-head,375,0
+H9_GV_irisD_C16,"inherited detail, no extra order",frame-head,376,0
+H9_GV_irisD_C17,"inherited detail, no extra order",frame-head,377,0
+H9_GV_irisD_C18,"inherited detail, no extra order",frame-head,378,0
+H9_GV_irisD_C19,"inherited detail, no extra order",frame-head,379,0
+H9_GV_irisD_C20,"inherited detail, no extra order",frame-head,380,0
+H9_GV_irisD_C21,"inherited detail, no extra order",frame-head,381,0
+H9_GV_irisD_C22,"inherited detail, no extra order",frame-head,382,0
+H9_GV_irisD_C23,"inherited detail, no extra order",frame-head,383,0
+H9_GV_irisD_C24,"inherited detail, no extra order",frame-head,384,0
+H9_GV_irisD_C25,"inherited detail, no extra order",frame-head,385,0
+H9_GV_irisD_C26,"inherited detail, no extra order",frame-head,386,0
+H9_GV_irisD_C27,"inherited detail, no extra order",frame-head,387,0
+H9_GV_irisD_C28,"inherited detail, no extra order",frame-head,388,0
+H9_GV_irisD_C29,"inherited detail, no extra order",frame-head,389,0
+H9_GV_irisD_C30,"inherited detail, no extra order",frame-head,390,0
+H9_GV_irisD_C31,"inherited detail, no extra order",frame-head,391,0
+H9_GV_irisD_C32,"inherited detail, no extra order",frame-head,392,0
+H9_GV_irisD_C33,"inherited detail, no extra order",frame-head,393,0
+H9_GV_irisD_C34,"inherited detail, no extra order",frame-head,394,0
+H9_GV_irisD_C35,"inherited detail, no extra order",frame-head,395,0
+H9_GV_irisD_C36,"inherited detail, no extra order",frame-head,396,0
+H9_GV_irisD_C37,"inherited detail, no extra order",frame-head,397,0
+H9_GV_irisD_C38,"inherited detail, no extra order",frame-head,398,0
+H9_GV_irisD_C39,"inherited detail, no extra order",frame-head,399,0
+H9_GV_irisD_C40,"inherited detail, no extra order",frame-head,400,0
+H9_GV_irisD_C41,"inherited detail, no extra order",frame-head,401,0
+H9_GV_irisD_C42,"inherited detail, no extra order",frame-head,402,0
+H9_GV_irisD_C43,"inherited detail, no extra order",frame-head,403,0
+H9_GV_irisD_C44,"inherited detail, no extra order",frame-head,404,0
+H9_GV_irisD_C45,"inherited detail, no extra order",frame-head,405,0
+H9_GV_irisD_C46,"inherited detail, no extra order",frame-head,406,0
+H9_GV_irisD_C47,"inherited detail, no extra order",frame-head,407,0
+H9_GV_irisD_C48,"inherited detail, no extra order",frame-head,408,0
+H9_GV_irisD_C49,"inherited detail, no extra order",frame-head,409,0
+H9_GV_irisD_C50,"inherited detail, no extra order",frame-head,410,0
+H9_GV_irisD_C51,"inherited detail, no extra order",frame-head,411,0
+H9_GV_irisD_C52,"inherited detail, no extra order",frame-head,412,0
+H9_GV_irisD_C53,"inherited detail, no extra order",frame-head,413,0
+H9_GV_irisD_C54,"inherited detail, no extra order",frame-head,414,0
+H9_GV_irisD_C55,"inherited detail, no extra order",frame-head,415,0
+H9_GV_irisD_C56,"inherited detail, no extra order",frame-head,416,0
+H9_GV_led_24_17,"inherited detail, no extra order",frame-head,417,0
+H9_GV_led_24_16,"inherited detail, no extra order",frame-head,418,0
+H9_GV_led_24_15,"inherited detail, no extra order",frame-head,419,0
+H9_GV_led_24_14,"inherited detail, no extra order",frame-head,420,0
+H9_GV_led_24_13,"inherited detail, no extra order",frame-head,421,0
+H9_GV_led_24_12,"inherited detail, no extra order",frame-head,422,0
+H9_GV_led_24_11,"inherited detail, no extra order",frame-head,423,0
+H9_GV_led_24_10,"inherited detail, no extra order",frame-head,424,0
+H9_GV_led_24_9,"inherited detail, no extra order",frame-head,425,0
+H9_GV_led_24_8,"inherited detail, no extra order",frame-head,426,0
+H9_GV_led_24_7,"inherited detail, no extra order",frame-head,427,0
+H9_GV_led_24_6,"inherited detail, no extra order",frame-head,428,0
+H9_GV_led_24_5,"inherited detail, no extra order",frame-head,429,0
+H9_GV_led_24_4,"inherited detail, no extra order",frame-head,430,0
+H9_GV_led_24_3,"inherited detail, no extra order",frame-head,431,0
+H9_GV_led_24_2,"inherited detail, no extra order",frame-head,432,0
+H9_GV_led_24_1,"inherited detail, no extra order",frame-head,433,0
+H9_GV_led_24_0,"inherited detail, no extra order",frame-head,434,0
+H9_GV_led_24_23,"inherited detail, no extra order",frame-head,435,0
+H9_GV_led_24_22,"inherited detail, no extra order",frame-head,436,0
+H9_GV_led_24_21,"inherited detail, no extra order",frame-head,437,0
+H9_GV_led_24_20,"inherited detail, no extra order",frame-head,438,0
+H9_GV_led_24_19,"inherited detail, no extra order",frame-head,439,0
+H9_GV_led_24_18,"inherited detail, no extra order",frame-head,440,0
+H9_GV_led_32_24,"inherited detail, no extra order",frame-head,441,0
+H9_GV_led_32_25,"inherited detail, no extra order",frame-head,442,0
+H9_GV_led_32_26,"inherited detail, no extra order",frame-head,443,0
+H9_GV_led_32_27,"inherited detail, no extra order",frame-head,444,0
+H9_GV_led_32_28,"inherited detail, no extra order",frame-head,445,0
+H9_GV_led_32_29,"inherited detail, no extra order",frame-head,446,0
+H9_GV_led_32_30,"inherited detail, no extra order",frame-head,447,0
+H9_GV_led_32_31,"inherited detail, no extra order",frame-head,448,0
+H9_GV_led_32_0,"inherited detail, no extra order",frame-head,449,0
+H9_GV_led_32_1,"inherited detail, no extra order",frame-head,450,0
+H9_GV_led_32_2,"inherited detail, no extra order",frame-head,451,0
+H9_GV_led_32_3,"inherited detail, no extra order",frame-head,452,0
+H9_GV_led_32_4,"inherited detail, no extra order",frame-head,453,0
+H9_GV_led_32_5,"inherited detail, no extra order",frame-head,454,0
+H9_GV_led_32_6,"inherited detail, no extra order",frame-head,455,0
+H9_GV_led_32_7,"inherited detail, no extra order",frame-head,456,0
+H9_GV_led_32_8,"inherited detail, no extra order",frame-head,457,0
+H9_GV_led_32_9,"inherited detail, no extra order",frame-head,458,0
+H9_GV_led_32_10,"inherited detail, no extra order",frame-head,459,0
+H9_GV_led_32_11,"inherited detail, no extra order",frame-head,460,0
+H9_GV_led_32_12,"inherited detail, no extra order",frame-head,461,0
+H9_GV_led_32_13,"inherited detail, no extra order",frame-head,462,0
+H9_GV_led_32_14,"inherited detail, no extra order",frame-head,463,0
+H9_GV_led_32_15,"inherited detail, no extra order",frame-head,464,0
+H9_GV_led_32_16,"inherited detail, no extra order",frame-head,465,0
+H9_GV_led_32_17,"inherited detail, no extra order",frame-head,466,0
+H9_GV_led_32_18,"inherited detail, no extra order",frame-head,467,0
+H9_GV_led_32_19,"inherited detail, no extra order",frame-head,468,0
+H9_GV_led_32_20,"inherited detail, no extra order",frame-head,469,0
+H9_GV_led_32_21,"inherited detail, no extra order",frame-head,470,0
+H9_GV_led_32_22,"inherited detail, no extra order",frame-head,471,0
+H9_GV_led_32_23,"inherited detail, no extra order",frame-head,472,0
+H9_GV_irisD_R1,"inherited detail, no extra order",frame-head,473,0
+H9_GV_irisD_R2,"inherited detail, no extra order",frame-head,474,0
+H9_LCD_M3x12_102_-1,"inherited detail, no extra order",frame-head,475,0
+H9_O12_lip_insert_0,"inherited detail, no extra order",frame-head,476,0
+H9_LCD_M3x12_102_1,"inherited detail, no extra order",frame-head,477,0
+H9_O12_lip_insert_1,"inherited detail, no extra order",frame-head,478,0
+H9_LCD_M3x12_126_-1,"inherited detail, no extra order",frame-head,479,0
+H9_O12_lip_insert_2,"inherited detail, no extra order",frame-head,480,0
+H9_LCD_M3x12_126_1,"inherited detail, no extra order",frame-head,481,0
+H9_O12_lip_insert_3,"inherited detail, no extra order",frame-head,482,0
+H9_P13_FR4,"inherited detail, no extra order",frame-head,483,0
+H9_P13_C1,"inherited detail, no extra order",frame-head,484,0
+H9_P13_C2,"inherited detail, no extra order",frame-head,485,0
+H9_P13_C3,"inherited detail, no extra order",frame-head,486,0
+H9_P13_C4,"inherited detail, no extra order",frame-head,487,0
+H9_P13_C5,"inherited detail, no extra order",frame-head,488,0
+H9_P13_R1,"inherited detail, no extra order",frame-head,489,0
+H9_P13_R2,"inherited detail, no extra order",frame-head,490,0
+H9_P13_R3,"inherited detail, no extra order",frame-head,491,0
+H9_P13_R4,"inherited detail, no extra order",frame-head,492,0
+H9_P13_R5,"inherited detail, no extra order",frame-head,493,0
+H9_P13_R6,"inherited detail, no extra order",frame-head,494,0
+H9_P13_R7,"inherited detail, no extra order",frame-head,495,0
+H9_P13_U1,"inherited detail, no extra order",frame-head,496,0
+H9_P13_U2,"inherited detail, no extra order",frame-head,497,0
+H9_P13_U3,"inherited detail, no extra order",frame-head,498,0
+H9_P13_J1_1,"inherited detail, no extra order",frame-head,499,0
+H9_P13_J1_2,"inherited detail, no extra order",frame-head,500,0
+H9_P13_J1_3,"inherited detail, no extra order",frame-head,501,0
+H9_P13_J2_1,"inherited detail, no extra order",frame-head,502,0
+H9_P13_J2_2,"inherited detail, no extra order",frame-head,503,0
+H9_P13_J2_3,"inherited detail, no extra order",frame-head,504,0
+H9_P13_J2_4,"inherited detail, no extra order",frame-head,505,0
+H9_P13_J3_1,"inherited detail, no extra order",frame-head,506,0
+H9_P13_J3_2,"inherited detail, no extra order",frame-head,507,0
+H9_P13_J4_1,"inherited detail, no extra order",frame-head,508,0
+H9_P13_J4_2,"inherited detail, no extra order",frame-head,509,0
+P6_cup,"inherited detail, no extra order",frame-head,510,0
+P6_saddle,"inherited detail, no extra order",frame-head,511,0
+H9_Antenna_riser,"inherited detail, no extra order",frame-head,512,0
+H9_IR_cheek_bar0,"inherited detail, no extra order",frame-head,513,0
+H9_IR_cheek_bar1,"inherited detail, no extra order",frame-head,514,0
+H9_IR_cheek_bar2,"inherited detail, no extra order",frame-head,515,0
+split-1,"inherited detail, no extra order",frame-head,516,0
+split1,"inherited detail, no extra order",frame-head,517,0
+AD_Amp_clamp_-1,"inherited detail, no extra order",frame-head,518,0
+AD_Amp_clamp_1,"inherited detail, no extra order",frame-head,519,0
+beam-R2,"inherited detail, no extra order",frame-head,520,0
+beam-L2,"inherited detail, no extra order",frame-head,521,0
+rib-20,"inherited detail, no extra order",frame-head,522,0
+rib-21,"inherited detail, no extra order",frame-head,523,0
+beam-R2_0_rail_M5,"inherited detail, no extra order",frame-head,524,0
+beam-R2_0_rail_nut,"inherited detail, no extra order",frame-head,525,0
+rib-20_R_rail_M5,"inherited detail, no extra order",frame-head,526,0
+rib-20_R_rail_nut,"inherited detail, no extra order",frame-head,527,0
+beam-L2_0_rail_M5,"inherited detail, no extra order",frame-head,528,0
+beam-L2_0_rail_nut,"inherited detail, no extra order",frame-head,529,0
+rib-20_L_rail_M5,"inherited detail, no extra order",frame-head,530,0
+rib-20_L_rail_nut,"inherited detail, no extra order",frame-head,531,0
+beam-R2_1_rail_M5,"inherited detail, no extra order",frame-head,532,0
+beam-R2_1_rail_nut,"inherited detail, no extra order",frame-head,533,0
+rib-21_R_rail_M5,"inherited detail, no extra order",frame-head,534,0
+rib-21_R_rail_nut,"inherited detail, no extra order",frame-head,535,0
+beam-L2_1_rail_M5,"inherited detail, no extra order",frame-head,536,0
+beam-L2_1_rail_nut,"inherited detail, no extra order",frame-head,537,0
+rib-21_L_rail_M5,"inherited detail, no extra order",frame-head,538,0
+rib-21_L_rail_nut,"inherited detail, no extra order",frame-head,539,0
+J25_tip-1_850_nut,"inherited detail, no extra order",frame-head,540,0
+J25_tip-1_850_M5x12,"inherited detail, no extra order",frame-head,541,0
+J25_tip-1_850_washer,"inherited detail, no extra order",frame-head,542,0
+J25_tip1_850_nut,"inherited detail, no extra order",frame-head,543,0
+J25_tip1_850_M5x12,"inherited detail, no extra order",frame-head,544,0
+J25_tip1_850_washer,"inherited detail, no extra order",frame-head,545,0
+J24_sound-1_M5x10,"inherited detail, no extra order",frame-head,546,0
+J24_sound-1_nut,"inherited detail, no extra order",frame-head,547,0
+AD_bolt-46,"inherited detail, no extra order",frame-head,548,0
+J24_sound1_M5x10,"inherited detail, no extra order",frame-head,549,0
+J24_sound1_nut,"inherited detail, no extra order",frame-head,550,0
+AD_bolt46,"inherited detail, no extra order",frame-head,551,0
+J24_audio,"inherited detail, no extra order",frame-head,552,0
+U24_neck-1_M5x16_0,"inherited detail, no extra order",frame-head,553,0
+U24_neck-1_M5x16_1,"inherited detail, no extra order",frame-head,554,0
+U24_neck-1_M5x16_2,"inherited detail, no extra order",frame-head,555,0
+U24_neck1_M5x16_0,"inherited detail, no extra order",frame-head,556,0
+U24_neck1_M5x16_1,"inherited detail, no extra order",frame-head,557,0
+U24_neck1_M5x16_2,"inherited detail, no extra order",frame-head,558,0
+J24_boss0,"inherited detail, no extra order",frame-head,559,0
+J24_boss1,"inherited detail, no extra order",frame-head,560,0
+J24_boss2,"inherited detail, no extra order",frame-head,561,0
+J24_boss3,"inherited detail, no extra order",frame-head,562,0
+tiefoot_0_0,"inherited detail, no extra order",frame-head,563,0
+tiefoot_0_1,"inherited detail, no extra order",frame-head,564,0
+tiefoot_1_0,"inherited detail, no extra order",frame-head,565,0
+tiefoot_1_1,"inherited detail, no extra order",frame-head,566,0
+tiefoot_2_0,"inherited detail, no extra order",frame-head,567,0
+tiefoot_2_1,"inherited detail, no extra order",frame-head,568,0
+tiefoot_3_0,"inherited detail, no extra order",frame-head,569,0
+tiefoot_3_1,"inherited detail, no extra order",frame-head,570,0
+topflat_0,"inherited detail, no extra order",frame-head,571,0
+topflat_1,"inherited detail, no extra order",frame-head,572,0
+topflat_2,"inherited detail, no extra order",frame-head,573,0
+topflat_3,"inherited detail, no extra order",frame-head,574,0
+topflat_4,"inherited detail, no extra order",frame-head,575,0
+topflat_5,"inherited detail, no extra order",frame-head,576,0
+topflat_6,"inherited detail, no extra order",frame-head,577,0
+topflat_7,"inherited detail, no extra order",frame-head,578,0
+roof,"inherited detail, no extra order",frame-head,579,0
+TR_pan,"inherited detail, no extra order",Q-frame-base,0,0
+beam-R0,"inherited detail, no extra order",Q-frame-base,1,0
+beam-L0,"inherited detail, no extra order",Q-frame-base,2,0
+rib-00,"inherited detail, no extra order",Q-frame-base,3,0
+rib-01,"inherited detail, no extra order",Q-frame-base,4,0
+beam-R1,"inherited detail, no extra order",Q-frame-base,5,0
+beam-L1,"inherited detail, no extra order",Q-frame-base,6,0
+rib-10,"inherited detail, no extra order",Q-frame-base,7,0
+beam-R0_0_gusset,"inherited detail, no extra order",Q-frame-base,8,0
+beam-R0_0_rail_M5,"inherited detail, no extra order",Q-frame-base,9,0
+beam-R0_0_rail_nut,"inherited detail, no extra order",Q-frame-base,10,0
+beam-R0_0_wall_M5,"inherited detail, no extra order",Q-frame-base,11,0
+beam-R0_0_wall_nut,"inherited detail, no extra order",Q-frame-base,12,0
+rib-00_R_gusset,"inherited detail, no extra order",Q-frame-base,13,0
+rib-00_R_rail_M5,"inherited detail, no extra order",Q-frame-base,14,0
+rib-00_R_rail_nut,"inherited detail, no extra order",Q-frame-base,15,0
+rib-00_R_wall_M5,"inherited detail, no extra order",Q-frame-base,16,0
+rib-00_R_wall_nut,"inherited detail, no extra order",Q-frame-base,17,0
+rib-00_R_bridge_M5_0,"inherited detail, no extra order",Q-frame-base,18,0
+rib-00_R_bridge_nut_0,"inherited detail, no extra order",Q-frame-base,19,0
+rib-00_R_bridge_M5_1,"inherited detail, no extra order",Q-frame-base,20,0
+rib-00_R_bridge_nut_1,"inherited detail, no extra order",Q-frame-base,21,0
+beam-L0_0_gusset,"inherited detail, no extra order",Q-frame-base,22,0
+beam-L0_0_rail_M5,"inherited detail, no extra order",Q-frame-base,23,0
+beam-L0_0_rail_nut,"inherited detail, no extra order",Q-frame-base,24,0
+beam-L0_0_wall_M5,"inherited detail, no extra order",Q-frame-base,25,0
+beam-L0_0_wall_nut,"inherited detail, no extra order",Q-frame-base,26,0
+rib-00_L_gusset,"inherited detail, no extra order",Q-frame-base,27,0
+rib-00_L_rail_M5,"inherited detail, no extra order",Q-frame-base,28,0
+rib-00_L_rail_nut,"inherited detail, no extra order",Q-frame-base,29,0
+rib-00_L_wall_M5,"inherited detail, no extra order",Q-frame-base,30,0
+rib-00_L_wall_nut,"inherited detail, no extra order",Q-frame-base,31,0
+beam-R0_1_gusset,"inherited detail, no extra order",Q-frame-base,32,0
+beam-R0_1_rail_M5,"inherited detail, no extra order",Q-frame-base,33,0
+beam-R0_1_rail_nut,"inherited detail, no extra order",Q-frame-base,34,0
+beam-R0_1_wall_M5,"inherited detail, no extra order",Q-frame-base,35,0
+beam-R0_1_wall_nut,"inherited detail, no extra order",Q-frame-base,36,0
+rib-01_R_gusset,"inherited detail, no extra order",Q-frame-base,37,0
+rib-01_R_rail_M5,"inherited detail, no extra order",Q-frame-base,38,0
+rib-01_R_rail_nut,"inherited detail, no extra order",Q-frame-base,39,0
+rib-01_R_wall_M5,"inherited detail, no extra order",Q-frame-base,40,0
+rib-01_R_wall_nut,"inherited detail, no extra order",Q-frame-base,41,0
+rib-01_R_bridge_M5_0,"inherited detail, no extra order",Q-frame-base,42,0
+rib-01_R_bridge_nut_0,"inherited detail, no extra order",Q-frame-base,43,0
+rib-01_R_bridge_M5_1,"inherited detail, no extra order",Q-frame-base,44,0
+rib-01_R_bridge_nut_1,"inherited detail, no extra order",Q-frame-base,45,0
+beam-L0_1_gusset,"inherited detail, no extra order",Q-frame-base,46,0
+beam-L0_1_rail_M5,"inherited detail, no extra order",Q-frame-base,47,0
+beam-L0_1_rail_nut,"inherited detail, no extra order",Q-frame-base,48,0
+beam-L0_1_wall_M5,"inherited detail, no extra order",Q-frame-base,49,0
+beam-L0_1_wall_nut,"inherited detail, no extra order",Q-frame-base,50,0
+rib-01_L_gusset,"inherited detail, no extra order",Q-frame-base,51,0
+rib-01_L_rail_M5,"inherited detail, no extra order",Q-frame-base,52,0
+rib-01_L_rail_nut,"inherited detail, no extra order",Q-frame-base,53,0
+rib-01_L_wall_M5,"inherited detail, no extra order",Q-frame-base,54,0
+rib-01_L_wall_nut,"inherited detail, no extra order",Q-frame-base,55,0
+beam-R1_0_gusset,"inherited detail, no extra order",Q-frame-base,56,0
+beam-R1_0_rail_M5,"inherited detail, no extra order",Q-frame-base,57,0
+beam-R1_0_rail_nut,"inherited detail, no extra order",Q-frame-base,58,0
+beam-R1_0_wall_M5,"inherited detail, no extra order",Q-frame-base,59,0
+beam-R1_0_wall_nut,"inherited detail, no extra order",Q-frame-base,60,0
+rib-10_R_gusset,"inherited detail, no extra order",Q-frame-base,61,0
+rib-10_R_rail_M5,"inherited detail, no extra order",Q-frame-base,62,0
+rib-10_R_rail_nut,"inherited detail, no extra order",Q-frame-base,63,0
+rib-10_R_wall_M5,"inherited detail, no extra order",Q-frame-base,64,0
+rib-10_R_wall_nut,"inherited detail, no extra order",Q-frame-base,65,0
+rib-10_R_receiver,"inherited detail, no extra order",Q-frame-base,66,0
+rib-10_R_bridge_M5_0,"inherited detail, no extra order",Q-frame-base,67,0
+rib-10_R_bridge_nut_0,"inherited detail, no extra order",Q-frame-base,68,0
+rib-10_R_bridge_M5_1,"inherited detail, no extra order",Q-frame-base,69,0
+rib-10_R_bridge_nut_1,"inherited detail, no extra order",Q-frame-base,70,0
+beam-L1_0_gusset,"inherited detail, no extra order",Q-frame-base,71,0
+beam-L1_0_rail_M5,"inherited detail, no extra order",Q-frame-base,72,0
+beam-L1_0_rail_nut,"inherited detail, no extra order",Q-frame-base,73,0
+beam-L1_0_wall_M5,"inherited detail, no extra order",Q-frame-base,74,0
+beam-L1_0_wall_nut,"inherited detail, no extra order",Q-frame-base,75,0
+rib-10_L_gusset,"inherited detail, no extra order",Q-frame-base,76,0
+rib-10_L_rail_M5,"inherited detail, no extra order",Q-frame-base,77,0
+rib-10_L_rail_nut,"inherited detail, no extra order",Q-frame-base,78,0
+rib-10_L_wall_M5,"inherited detail, no extra order",Q-frame-base,79,0
+rib-10_L_wall_nut,"inherited detail, no extra order",Q-frame-base,80,0
+beam-R1_1_gusset,"inherited detail, no extra order",Q-frame-base,81,0
+beam-R1_1_rail_M5,"inherited detail, no extra order",Q-frame-base,82,0
+beam-R1_1_rail_nut,"inherited detail, no extra order",Q-frame-base,83,0
+beam-R1_1_wall_M5,"inherited detail, no extra order",Q-frame-base,84,0
+beam-R1_1_wall_nut,"inherited detail, no extra order",Q-frame-base,85,0
+rib-11_R_gusset,"inherited detail, no extra order",Q-frame-base,86,0
+rib-11_R_rail_M5,"inherited detail, no extra order",Q-frame-base,87,0
+rib-11_R_rail_nut,"inherited detail, no extra order",Q-frame-base,88,0
+rib-11_R_wall_M5,"inherited detail, no extra order",Q-frame-base,89,0
+rib-11_R_wall_nut,"inherited detail, no extra order",Q-frame-base,90,0
+rib-11_R_receiver,"inherited detail, no extra order",Q-frame-base,91,0
+rib-11_R_bridge_M5_0,"inherited detail, no extra order",Q-frame-base,92,0
+rib-11_R_bridge_nut_0,"inherited detail, no extra order",Q-frame-base,93,0
+rib-11_R_bridge_M5_1,"inherited detail, no extra order",Q-frame-base,94,0
+rib-11_R_bridge_nut_1,"inherited detail, no extra order",Q-frame-base,95,0
+beam-L1_1_gusset,"inherited detail, no extra order",Q-frame-base,96,0
+beam-L1_1_rail_M5,"inherited detail, no extra order",Q-frame-base,97,0
+beam-L1_1_rail_nut,"inherited detail, no extra order",Q-frame-base,98,0
+beam-L1_1_wall_M5,"inherited detail, no extra order",Q-frame-base,99,0
+beam-L1_1_wall_nut,"inherited detail, no extra order",Q-frame-base,100,0
+rib-11_L_gusset,"inherited detail, no extra order",Q-frame-base,101,0
+rib-11_L_rail_M5,"inherited detail, no extra order",Q-frame-base,102,0
+rib-11_L_rail_nut,"inherited detail, no extra order",Q-frame-base,103,0
+rib-11_L_wall_M5,"inherited detail, no extra order",Q-frame-base,104,0
+rib-11_L_wall_nut,"inherited detail, no extra order",Q-frame-base,105,0
+U24_RA_M5x8_275,"inherited detail, no extra order",Q-frame-base,106,0
+U24_RA_14122_275,"inherited detail, no extra order",Q-frame-base,107,0
+U24_RA_M5x8_395,"inherited detail, no extra order",Q-frame-base,108,0
+U24_RA_14122_395,"inherited detail, no extra order",Q-frame-base,109,0
+U24_RA_M5x8_465,"inherited detail, no extra order",Q-frame-base,110,0
+U24_RA_14122_465,"inherited detail, no extra order",Q-frame-base,111,0
+U24_RF_M5x8_275,"inherited detail, no extra order",Q-frame-base,112,0
+U24_RF_14122_275,"inherited detail, no extra order",Q-frame-base,113,0
+U24_RF_M5x8_395,"inherited detail, no extra order",Q-frame-base,114,0
+U24_RF_14122_395,"inherited detail, no extra order",Q-frame-base,115,0
+U24_RF_M5x8_465,"inherited detail, no extra order",Q-frame-base,116,0
+U24_RF_14122_465,"inherited detail, no extra order",Q-frame-base,117,0
+U24_tab_L1_front_R_0_post,"inherited detail, no extra order",Q-frame-base,118,0
+U24_tab_L1_front_R_0_M3,"inherited detail, no extra order",Q-frame-base,119,0
+U24_tab_L1_front_R_1_post,"inherited detail, no extra order",Q-frame-base,120,0
+U24_tab_L1_front_R_1_M3,"inherited detail, no extra order",Q-frame-base,121,0
+U24_LA_key315_shoulder,"inherited detail, no extra order",Q-frame-base,122,0
+U24_LA_key315_washer,"inherited detail, no extra order",Q-frame-base,123,0
+U24_LA_key315_nut,"inherited detail, no extra order",Q-frame-base,124,0
+U24_LA_M5x8_275,"inherited detail, no extra order",Q-frame-base,125,0
+U24_LA_14122_275,"inherited detail, no extra order",Q-frame-base,126,0
+U24_LA_M5x8_395,"inherited detail, no extra order",Q-frame-base,127,0
+U24_LA_14122_395,"inherited detail, no extra order",Q-frame-base,128,0
+U24_LA_M5x8_465,"inherited detail, no extra order",Q-frame-base,129,0
+U24_LA_14122_465,"inherited detail, no extra order",Q-frame-base,130,0
+U24_LF_key315_shoulder,"inherited detail, no extra order",Q-frame-base,131,0
+U24_LF_key315_washer,"inherited detail, no extra order",Q-frame-base,132,0
+U24_LF_key315_nut,"inherited detail, no extra order",Q-frame-base,133,0
+U24_LF_M5x8_275,"inherited detail, no extra order",Q-frame-base,134,0
+U24_LF_14122_275,"inherited detail, no extra order",Q-frame-base,135,0
+U24_LF_M5x8_395,"inherited detail, no extra order",Q-frame-base,136,0
+U24_LF_14122_395,"inherited detail, no extra order",Q-frame-base,137,0
+U24_LF_M5x8_465,"inherited detail, no extra order",Q-frame-base,138,0
+U24_LF_14122_465,"inherited detail, no extra order",Q-frame-base,139,0
+U24_tab_L1_front_L_0_post,"inherited detail, no extra order",Q-frame-base,140,0
+U24_tab_L1_front_L_0_M3,"inherited detail, no extra order",Q-frame-base,141,0
+U24_tab_L1_front_L_1_post,"inherited detail, no extra order",Q-frame-base,142,0
+U24_tab_L1_front_L_1_M3,"inherited detail, no extra order",Q-frame-base,143,0
+J25_-1_315_shoulder,"inherited detail, no extra order",Q-frame-base,144,0
+J25_-1_315_washer,"inherited detail, no extra order",Q-frame-base,145,0
+J25_-1_315_nut,"inherited detail, no extra order",Q-frame-base,146,0
+J25_1_315_shoulder,"inherited detail, no extra order",Q-frame-base,147,0
+J25_1_315_washer,"inherited detail, no extra order",Q-frame-base,148,0
+J25_1_315_nut,"inherited detail, no extra order",Q-frame-base,149,0
+B24_nut_L0,"inherited detail, no extra order",Q-frame-base,150,0
+B24_nut_L1,"inherited detail, no extra order",Q-frame-base,151,0
+B24_nut_R0,"inherited detail, no extra order",Q-frame-base,152,0
+B24_nut_R1,"inherited detail, no extra order",Q-frame-base,153,0
+J24_deck-71_M5x10,"inherited detail, no extra order",Q-frame-base,154,0
+J24_deck-71_nut,"inherited detail, no extra order",Q-frame-base,155,0
+J24_deck-37_M5x10,"inherited detail, no extra order",Q-frame-base,156,0
+J24_deck-37_nut,"inherited detail, no extra order",Q-frame-base,157,0
+J24_deck37_M5x10,"inherited detail, no extra order",Q-frame-base,158,0
+J24_deck37_nut,"inherited detail, no extra order",Q-frame-base,159,0
+J24_deck71_M5x10,"inherited detail, no extra order",Q-frame-base,160,0
+J24_deck71_nut,"inherited detail, no extra order",Q-frame-base,161,0
+J24_stop-54_M5x10,"inherited detail, no extra order",Q-frame-base,162,0
+J24_stop-54_nut,"inherited detail, no extra order",Q-frame-base,163,0
+J24_stop54_M5x10,"inherited detail, no extra order",Q-frame-base,164,0
+J24_stop54_nut,"inherited detail, no extra order",Q-frame-base,165,0
+T9_rear_R,"inherited detail, no extra order",Q-frame-base,166,0
+J24_rearR0_M5x10,"inherited detail, no extra order",Q-frame-base,167,0
+J24_rearR0_nut,"inherited detail, no extra order",Q-frame-base,168,0
+T9_rear_R0_bolt,"inherited detail, no extra order",Q-frame-base,169,0
+J24_rearR0,"inherited detail, no extra order",Q-frame-base,170,0
+J24_rearR1_M5x10,"inherited detail, no extra order",Q-frame-base,171,0
+J24_rearR1_nut,"inherited detail, no extra order",Q-frame-base,172,0
+T9_rear_R1_bolt,"inherited detail, no extra order",Q-frame-base,173,0
+J24_rearR1,"inherited detail, no extra order",Q-frame-base,174,0
+J24_returnR0_M5x10,"inherited detail, no extra order",Q-frame-base,175,0
+J24_returnR0_nut,"inherited detail, no extra order",Q-frame-base,176,0
+J24_returnR1_M5x10,"inherited detail, no extra order",Q-frame-base,177,0
+J24_returnR1_nut,"inherited detail, no extra order",Q-frame-base,178,0
+T9_rear_L,"inherited detail, no extra order",Q-frame-base,179,0
+J24_rearL0_M5x10,"inherited detail, no extra order",Q-frame-base,180,0
+J24_rearL0_nut,"inherited detail, no extra order",Q-frame-base,181,0
+T9_rear_L0_bolt,"inherited detail, no extra order",Q-frame-base,182,0
+J24_rearL0,"inherited detail, no extra order",Q-frame-base,183,0
+J24_rearL1_M5x10,"inherited detail, no extra order",Q-frame-base,184,0
+J24_rearL1_nut,"inherited detail, no extra order",Q-frame-base,185,0
+T9_rear_L1_bolt,"inherited detail, no extra order",Q-frame-base,186,0
+J24_rearL1,"inherited detail, no extra order",Q-frame-base,187,0
+J24_returnL0_M5x10,"inherited detail, no extra order",Q-frame-base,188,0
+J24_returnL0_nut,"inherited detail, no extra order",Q-frame-base,189,0
+J24_returnL1_M5x10,"inherited detail, no extra order",Q-frame-base,190,0
+J24_returnL1_nut,"inherited detail, no extra order",Q-frame-base,191,0
+S25_-72_417_spacer,"inherited detail, no extra order",Q-frame-base,192,0
+S25_-72_417_M5x55,"inherited detail, no extra order",Q-frame-base,193,0
+S25_-72_417_14122,"inherited detail, no extra order",Q-frame-base,194,0
+S25_-72_445_spacer,"inherited detail, no extra order",Q-frame-base,195,0
+S25_-72_445_M5x55,"inherited detail, no extra order",Q-frame-base,196,0
+S25_-72_445_14122,"inherited detail, no extra order",Q-frame-base,197,0
+S25_72_417_spacer,"inherited detail, no extra order",Q-frame-base,198,0
+S25_72_417_M5x55,"inherited detail, no extra order",Q-frame-base,199,0
+S25_72_417_14122,"inherited detail, no extra order",Q-frame-base,200,0
+S25_72_445_spacer,"inherited detail, no extra order",Q-frame-base,201,0
+S25_72_445_M5x55,"inherited detail, no extra order",Q-frame-base,202,0
+S25_72_445_14122,"inherited detail, no extra order",Q-frame-base,203,0
+S25_103_-278_M3,"inherited detail, no extra order",Q-frame-base,204,0
+S25_103_-278_nut,"inherited detail, no extra order",Q-frame-base,205,0
+S25_103_-248_M3,"inherited detail, no extra order",Q-frame-base,206,0
+S25_103_-248_nut,"inherited detail, no extra order",Q-frame-base,207,0
+S25_135_-278_M3,"inherited detail, no extra order",Q-frame-base,208,0
+S25_135_-278_nut,"inherited detail, no extra order",Q-frame-base,209,0
+S25_135_-248_M3,"inherited detail, no extra order",Q-frame-base,210,0
+S25_135_-248_nut,"inherited detail, no extra order",Q-frame-base,211,0
+S25_park_pin,"inherited detail, no extra order",Q-frame-base,212,0
+S25_pin_nut,"inherited detail, no extra order",Q-frame-base,213,0
+S25_open_end,"inherited detail, no extra order",Q-frame-base,214,0
+S25_clip_M3_414,"inherited detail, no extra order",Q-frame-base,215,0
+S25_clip_nut_414,"inherited detail, no extra order",Q-frame-base,216,0
+S25_clip_M3_437,"inherited detail, no extra order",Q-frame-base,217,0
+S25_clip_nut_437,"inherited detail, no extra order",Q-frame-base,218,0
+S25_saddle,"inherited detail, no extra order",Q-frame-base,219,0
+S25_cap,"inherited detail, no extra order",Q-frame-base,220,0
+S25_lid_M2x12_0,"inherited detail, no extra order",Q-frame-base,221,0
+S25_lid_M2x12_1,"inherited detail, no extra order",Q-frame-base,222,0
+T26_root_M5x20_0_0,"inherited detail, no extra order",Q-frame-base,223,0
+T26_root_M5x20_0_1,"inherited detail, no extra order",Q-frame-base,224,0
+T26_tie_M5x30_0_0,"inherited detail, no extra order",Q-frame-base,225,0
+T26_tie_M5x30_1_0,"inherited detail, no extra order",Q-frame-base,226,0
+T26_beam0,"inherited detail, no extra order",Q-frame-base,227,0
+T26_root_M5x20_1_0,"inherited detail, no extra order",Q-frame-base,228,0
+T26_root_M5x20_1_1,"inherited detail, no extra order",Q-frame-base,229,0
+T26_tie_M5x30_0_1,"inherited detail, no extra order",Q-frame-base,230,0
+T26_tie_M5x30_1_1,"inherited detail, no extra order",Q-frame-base,231,0
+T26_beam1,"inherited detail, no extra order",Q-frame-base,232,0
+T26_nut_0_0,"inherited detail, no extra order",Q-frame-base,233,0
+T26_keeper_M3x20_0_0,"inherited detail, no extra order",Q-frame-base,234,0
+T26_flush_M4x10_0_0,"inherited detail, no extra order",Q-frame-base,235,0
+T26_nut_0_1,"inherited detail, no extra order",Q-frame-base,236,0
+T26_keeper_M3x20_0_1,"inherited detail, no extra order",Q-frame-base,237,0
+T26_flush_M4x10_0_1,"inherited detail, no extra order",Q-frame-base,238,0
+T26_nut_0_2,"inherited detail, no extra order",Q-frame-base,239,0
+T26_keeper_M3x20_0_2,"inherited detail, no extra order",Q-frame-base,240,0
+T26_flush_M4x10_0_2,"inherited detail, no extra order",Q-frame-base,241,0
+T26_stringer0,"inherited detail, no extra order",Q-frame-base,242,0
+T26_nut_1_0,"inherited detail, no extra order",Q-frame-base,243,0
+T26_flush_M4x10_1_0,"inherited detail, no extra order",Q-frame-base,244,0
+T26_nut_1_1,"inherited detail, no extra order",Q-frame-base,245,0
+T26_flush_M4x10_1_1,"inherited detail, no extra order",Q-frame-base,246,0
+T26_nut_1_2,"inherited detail, no extra order",Q-frame-base,247,0
+T26_flush_M4x10_1_2,"inherited detail, no extra order",Q-frame-base,248,0
+T26_stringer1,"inherited detail, no extra order",Q-frame-base,249,0
+H27_nest,"inherited detail, no extra order",Q-frame-base,250,0
+T28_beam0,"inherited detail, no extra order",Q-frame-base,251,0
+T28_M6x100_0,"inherited detail, no extra order",Q-frame-base,252,0
+T28_beam1,"inherited detail, no extra order",Q-frame-base,253,0
+T28_M6x100_1,"inherited detail, no extra order",Q-frame-base,254,0
+T28_beam2,"inherited detail, no extra order",Q-frame-base,255,0
+T28_M6x100_2,"inherited detail, no extra order",Q-frame-base,256,0
+T28_beam3,"inherited detail, no extra order",Q-frame-base,257,0
+T28_M6x100_3,"inherited detail, no extra order",Q-frame-base,258,0
+T28_M4x16_R448,"inherited detail, no extra order",Q-frame-base,259,0
+T28_M4x16_R458,"inherited detail, no extra order",Q-frame-base,260,0
+T28_keeper_R,"inherited detail, no extra order",Q-frame-base,261,0
+T28_M4x16_L448,"inherited detail, no extra order",Q-frame-base,262,0
+T28_M4x16_L458,"inherited detail, no extra order",Q-frame-base,263,0
+T28_keeper_L,"inherited detail, no extra order",Q-frame-base,264,0
+R28_pin_R,"inherited detail, no extra order",Q-frame-base,265,0
+R28_pin_L,"inherited detail, no extra order",Q-frame-base,266,0
+R28_rib,"inherited detail, no extra order",Q-frame-base,267,0
+T29_yoke,"inherited detail, no extra order",Q-frame-base,268,0
+C30_receiver_0,"inherited detail, no extra order",Q-frame-base,269,0
+C30_receiver_1,"inherited detail, no extra order",Q-frame-base,270,0
+C30_barrel_L00,"inherited detail, no extra order",Q-frame-base,271,0
+C30_washer_L00,"inherited detail, no extra order",Q-frame-base,272,0
+C30_M8_L00,"inherited detail, no extra order",Q-frame-base,273,0
+C30_barrel_L10,"inherited detail, no extra order",Q-frame-base,274,0
+C30_washer_L10,"inherited detail, no extra order",Q-frame-base,275,0
+C30_M8_L10,"inherited detail, no extra order",Q-frame-base,276,0
+C30_barrel_R00,"inherited detail, no extra order",Q-frame-base,277,0
+C30_washer_R00,"inherited detail, no extra order",Q-frame-base,278,0
+C30_M8_R00,"inherited detail, no extra order",Q-frame-base,279,0
+C30_barrel_R01,"inherited detail, no extra order",Q-frame-base,280,0
+C30_washer_R01,"inherited detail, no extra order",Q-frame-base,281,0
+C30_M8_R01,"inherited detail, no extra order",Q-frame-base,282,0
+C30_barrel_R10,"inherited detail, no extra order",Q-frame-base,283,0
+C30_washer_R10,"inherited detail, no extra order",Q-frame-base,284,0
+C30_M8_R10,"inherited detail, no extra order",Q-frame-base,285,0
+C30_barrel_R11,"inherited detail, no extra order",Q-frame-base,286,0
+C30_washer_R11,"inherited detail, no extra order",Q-frame-base,287,0
+C30_M8_R11,"inherited detail, no extra order",Q-frame-base,288,0
+S45_insert_0,"inherited detail, no extra order",Q-frame-base,289,0
+S45_insert_1,"inherited detail, no extra order",Q-frame-base,290,0
+S45_insert_2,"inherited detail, no extra order",Q-frame-base,291,0
+S45_insert_3,"inherited detail, no extra order",Q-frame-base,292,0
+S45_perch,"inherited detail, no extra order",Q-frame-base,293,0
+HCs0,"inherited detail, no extra order",Q-frame-base,294,0
+HCs1,"inherited detail, no extra order",Q-frame-base,295,0
+HCs2,"inherited detail, no extra order",Q-frame-base,296,0
+HCs3,"inherited detail, no extra order",Q-frame-base,297,0
+HCplate,"inherited detail, no extra order",Q-frame-base,298,0
+foot-1,"inherited detail, no extra order",Q-frame-base,299,0
+post-1,"inherited detail, no extra order",Q-frame-base,300,0
+foot1,"inherited detail, no extra order",Q-frame-base,301,0
+post1,"inherited detail, no extra order",Q-frame-base,302,0
+K29_bolt_L0,"inherited detail, no extra order",Q-frame-base,303,0
+K29_nut_L0,"inherited detail, no extra order",Q-frame-base,304,0
+K29_low_L0,"inherited detail, no extra order",Q-frame-base,305,0
+K29_top_L0,"inherited detail, no extra order",Q-frame-base,306,0
+K29_bolt_L1,"inherited detail, no extra order",Q-frame-base,307,0
+K29_nut_L1,"inherited detail, no extra order",Q-frame-base,308,0
+K29_low_L1,"inherited detail, no extra order",Q-frame-base,309,0
+K29_top_L1,"inherited detail, no extra order",Q-frame-base,310,0
+K29_bolt_R0,"inherited detail, no extra order",Q-frame-base,311,0
+K29_nut_R0,"inherited detail, no extra order",Q-frame-base,312,0
+K29_low_R0,"inherited detail, no extra order",Q-frame-base,313,0
+K29_top_R0,"inherited detail, no extra order",Q-frame-base,314,0
+K29_bolt_R1,"inherited detail, no extra order",Q-frame-base,315,0
+K29_nut_R1,"inherited detail, no extra order",Q-frame-base,316,0
+K29_low_R1,"inherited detail, no extra order",Q-frame-base,317,0
+K29_top_R1,"inherited detail, no extra order",Q-frame-base,318,0
+Laft_0_bolt,"inherited detail, no extra order",Q-frame-base,319,0
+Laft_1_bolt,"inherited detail, no extra order",Q-frame-base,320,0
+Lfore_0_bolt,"inherited detail, no extra order",Q-frame-base,321,0
+Lfore_1_bolt,"inherited detail, no extra order",Q-frame-base,322,0
+Raft_0_bolt,"inherited detail, no extra order",Q-frame-base,323,0
+Raft_1_bolt,"inherited detail, no extra order",Q-frame-base,324,0
+Rfore_0_bolt,"inherited detail, no extra order",Q-frame-base,325,0
+Rfore_1_bolt,"inherited detail, no extra order",Q-frame-base,326,0
+Ltie_0_26,"inherited detail, no extra order",Q-frame-base,327,0
+Ltie_0_54,"inherited detail, no extra order",Q-frame-base,328,0
+Ltie_1_26,"inherited detail, no extra order",Q-frame-base,329,0
+Ltie_1_54,"inherited detail, no extra order",Q-frame-base,330,0
+Rtie_0_26,"inherited detail, no extra order",Q-frame-base,331,0
+Rtie_0_54,"inherited detail, no extra order",Q-frame-base,332,0
+Rtie_1_26,"inherited detail, no extra order",Q-frame-base,333,0
+Rtie_1_54,"inherited detail, no extra order",Q-frame-base,334,0
+cold0,"inherited detail, no extra order",Q-frame-base,335,0
+iGVD0,E-WDRV,Q-frame-base,336,0
+J0-1,"inherited detail, no extra order",Q-frame-base,337,0
+J01,"inherited detail, no extra order",Q-frame-base,338,0
+cold1,"inherited detail, no extra order",Q-frame-base,339,0
+iGVD1,E-WDRV,Q-frame-base,340,0
+J1-1,"inherited detail, no extra order",Q-frame-base,341,0
+J11,"inherited detail, no extra order",Q-frame-base,342,0
+protected_volume,"inherited detail, no extra order",Q-frame-base,343,0
+Dwing-47_root-15,"inherited detail, no extra order",Q-frame-base,344,0
+Dwing-47_root15,"inherited detail, no extra order",Q-frame-base,345,0
+Dwing47_root-15,"inherited detail, no extra order",Q-frame-base,346,0
+Dwing47_root15,"inherited detail, no extra order",Q-frame-base,347,0
+Uwing-47_root-15,"inherited detail, no extra order",Q-frame-base,348,0
+Uwing-47_root15,"inherited detail, no extra order",Q-frame-base,349,0
+Uwing47_root-15,"inherited detail, no extra order",Q-frame-base,350,0
+Uwing47_root15,"inherited detail, no extra order",Q-frame-base,351,0
+toe-85_267,"inherited detail, no extra order",Q-frame-base,352,0
+toe-85_278,"inherited detail, no extra order",Q-frame-base,353,0
+front-85_266,"inherited detail, no extra order",Q-frame-base,354,0
+front-85_368,"inherited detail, no extra order",Q-frame-base,355,0
+mast-85,"inherited detail, no extra order",Q-frame-base,356,0
+toe85_267,"inherited detail, no extra order",Q-frame-base,357,0
+toe85_278,"inherited detail, no extra order",Q-frame-base,358,0
+front85_266,"inherited detail, no extra order",Q-frame-base,359,0
+front85_368,"inherited detail, no extra order",Q-frame-base,360,0
+mast85,"inherited detail, no extra order",Q-frame-base,361,0
+D_bed-47_192,"inherited detail, no extra order",Q-frame-base,362,0
+D_bed-47_227,"inherited detail, no extra order",Q-frame-base,363,0
+D_bed-47_247,"inherited detail, no extra order",Q-frame-base,364,0
+D_toe-47,"inherited detail, no extra order",Q-frame-base,365,0
+D_toe_M4_-47,"inherited detail, no extra order",Q-frame-base,366,0
+D_wing-47,"inherited detail, no extra order",Q-frame-base,367,0
+D_bed47_192,"inherited detail, no extra order",Q-frame-base,368,0
+D_bed47_227,"inherited detail, no extra order",Q-frame-base,369,0
+D_bed47_247,"inherited detail, no extra order",Q-frame-base,370,0
+D_toe47,"inherited detail, no extra order",Q-frame-base,371,0
+D_toe_M4_47,"inherited detail, no extra order",Q-frame-base,372,0
+D_wing47,"inherited detail, no extra order",Q-frame-base,373,0
+D_base_M4_0_180,"inherited detail, no extra order",Q-frame-base,374,0
+D_deck_M4_0_180,"inherited detail, no extra order",Q-frame-base,375,0
+D_base_M4_0_214.5,"inherited detail, no extra order",Q-frame-base,376,0
+D_deck_M4_0_214.5,"inherited detail, no extra order",Q-frame-base,377,0
+D_base_M4_0_249,"inherited detail, no extra order",Q-frame-base,378,0
+D_deck_M4_0_249,"inherited detail, no extra order",Q-frame-base,379,0
+D_latch0,"inherited detail, no extra order",Q-frame-base,380,0
+D_latch_M5_0,"inherited detail, no extra order",Q-frame-base,381,0
+D_guide0,"inherited detail, no extra order",Q-frame-base,382,0
+D_base_M4_1_180,"inherited detail, no extra order",Q-frame-base,383,0
+D_deck_M4_1_180,"inherited detail, no extra order",Q-frame-base,384,0
+D_base_M4_1_214.5,"inherited detail, no extra order",Q-frame-base,385,0
+D_deck_M4_1_214.5,"inherited detail, no extra order",Q-frame-base,386,0
+D_base_M4_1_249,"inherited detail, no extra order",Q-frame-base,387,0
+D_deck_M4_1_249,"inherited detail, no extra order",Q-frame-base,388,0
+D_latch1,"inherited detail, no extra order",Q-frame-base,389,0
+D_latch_M5_1,"inherited detail, no extra order",Q-frame-base,390,0
+D_guide1,"inherited detail, no extra order",Q-frame-base,391,0
+D_M3top00_-8,"inherited detail, no extra order",Q-frame-base,392,0
+D_M3base00_-8,"inherited detail, no extra order",Q-frame-base,393,0
+D_M3top00_8,"inherited detail, no extra order",Q-frame-base,394,0
+D_M3base00_8,"inherited detail, no extra order",Q-frame-base,395,0
+D_M3top01_-8,"inherited detail, no extra order",Q-frame-base,396,0
+D_M3base01_-8,"inherited detail, no extra order",Q-frame-base,397,0
+D_M3top01_8,"inherited detail, no extra order",Q-frame-base,398,0
+D_M3base01_8,"inherited detail, no extra order",Q-frame-base,399,0
+D_bridge0,"inherited detail, no extra order",Q-frame-base,400,0
+D_M3top10_-8,"inherited detail, no extra order",Q-frame-base,401,0
+D_M3base10_-8,"inherited detail, no extra order",Q-frame-base,402,0
+D_M3top10_8,"inherited detail, no extra order",Q-frame-base,403,0
+D_M3base10_8,"inherited detail, no extra order",Q-frame-base,404,0
+D_M3top11_-8,"inherited detail, no extra order",Q-frame-base,405,0
+D_M3base11_-8,"inherited detail, no extra order",Q-frame-base,406,0
+D_M3top11_8,"inherited detail, no extra order",Q-frame-base,407,0
+D_M3base11_8,"inherited detail, no extra order",Q-frame-base,408,0
+D_bridge1,"inherited detail, no extra order",Q-frame-base,409,0
+D_pad,"inherited detail, no extra order",Q-frame-base,410,0
+D_rackbase0_185,"inherited detail, no extra order",Q-frame-base,411,0
+D_racktop0_185,"inherited detail, no extra order",Q-frame-base,412,0
+D_rackbase0_248,"inherited detail, no extra order",Q-frame-base,413,0
+D_racktop0_248,"inherited detail, no extra order",Q-frame-base,414,0
+D_rack0,"inherited detail, no extra order",Q-frame-base,415,0
+D_rackbase1_185,"inherited detail, no extra order",Q-frame-base,416,0
+D_racktop1_185,"inherited detail, no extra order",Q-frame-base,417,0
+D_rackbase1_248,"inherited detail, no extra order",Q-frame-base,418,0
+D_racktop1_248,"inherited detail, no extra order",Q-frame-base,419,0
+D_rack1,"inherited detail, no extra order",Q-frame-base,420,0
+D_isolator,"inherited detail, no extra order",Q-frame-base,421,0
+D_roof,"inherited detail, no extra order",Q-frame-base,422,0
+U_bed-47_192,"inherited detail, no extra order",Q-frame-base,423,0
+U_bed-47_227,"inherited detail, no extra order",Q-frame-base,424,0
+U_bed-47_307,"inherited detail, no extra order",Q-frame-base,425,0
+U_toe-47,"inherited detail, no extra order",Q-frame-base,426,0
+U_toe_M4_-47,"inherited detail, no extra order",Q-frame-base,427,0
+U_wing-47,"inherited detail, no extra order",Q-frame-base,428,0
+U_bed47_192,"inherited detail, no extra order",Q-frame-base,429,0
+U_bed47_227,"inherited detail, no extra order",Q-frame-base,430,0
+U_bed47_307,"inherited detail, no extra order",Q-frame-base,431,0
+U_toe47,"inherited detail, no extra order",Q-frame-base,432,0
+U_toe_M4_47,"inherited detail, no extra order",Q-frame-base,433,0
+U_wing47,"inherited detail, no extra order",Q-frame-base,434,0
+U_base_M4_0_180,"inherited detail, no extra order",Q-frame-base,435,0
+U_base_M4_0_244.5,"inherited detail, no extra order",Q-frame-base,436,0
+U_base_M4_0_309,"inherited detail, no extra order",Q-frame-base,437,0
+U_latch0,"inherited detail, no extra order",Q-frame-base,438,0
+U_latch_M5_0,"inherited detail, no extra order",Q-frame-base,439,0
+U_guide0,"inherited detail, no extra order",Q-frame-base,440,0
+U_base_M4_1_180,"inherited detail, no extra order",Q-frame-base,441,0
+U_base_M4_1_244.5,"inherited detail, no extra order",Q-frame-base,442,0
+U_base_M4_1_309,"inherited detail, no extra order",Q-frame-base,443,0
+U_latch1,"inherited detail, no extra order",Q-frame-base,444,0
+U_latch_M5_1,"inherited detail, no extra order",Q-frame-base,445,0
+U_guide1,"inherited detail, no extra order",Q-frame-base,446,0
+U_M3top00_-8,"inherited detail, no extra order",Q-frame-base,447,0
+U_M3base00_-8,"inherited detail, no extra order",Q-frame-base,448,0
+U_M3top00_8,"inherited detail, no extra order",Q-frame-base,449,0
+U_M3base00_8,"inherited detail, no extra order",Q-frame-base,450,0
+U_M3top01_-8,"inherited detail, no extra order",Q-frame-base,451,0
+U_M3base01_-8,"inherited detail, no extra order",Q-frame-base,452,0
+U_M3top01_8,"inherited detail, no extra order",Q-frame-base,453,0
+U_M3base01_8,"inherited detail, no extra order",Q-frame-base,454,0
+U_bridge0,"inherited detail, no extra order",Q-frame-base,455,0
+U_M3top10_-8,"inherited detail, no extra order",Q-frame-base,456,0
+U_M3base10_-8,"inherited detail, no extra order",Q-frame-base,457,0
+U_M3top10_8,"inherited detail, no extra order",Q-frame-base,458,0
+U_M3base10_8,"inherited detail, no extra order",Q-frame-base,459,0
+U_M3top11_-8,"inherited detail, no extra order",Q-frame-base,460,0
+U_M3base11_-8,"inherited detail, no extra order",Q-frame-base,461,0
+U_M3top11_8,"inherited detail, no extra order",Q-frame-base,462,0
+U_M3base11_8,"inherited detail, no extra order",Q-frame-base,463,0
+U_bridge1,"inherited detail, no extra order",Q-frame-base,464,0
+U_pad,"inherited detail, no extra order",Q-frame-base,465,0
+U_XT60,"inherited detail, no extra order",Q-frame-base,466,0
+S48_lug_0_-42,"inherited detail, no extra order",Q-frame-base,467,0
+S48_lug_0_42,"inherited detail, no extra order",Q-frame-base,468,0
+S48_face_0_0_-30,"inherited detail, no extra order",Q-frame-base,469,0
+S48_face_0_1_-30,"inherited detail, no extra order",Q-frame-base,470,0
+S48_face_0_0_0,"inherited detail, no extra order",Q-frame-base,471,0
+S48_face_0_1_0,"inherited detail, no extra order",Q-frame-base,472,0
+S48_face_0_0_30,"inherited detail, no extra order",Q-frame-base,473,0
+S48_face_0_1_30,"inherited detail, no extra order",Q-frame-base,474,0
+S48_lug_1_-42,"inherited detail, no extra order",Q-frame-base,475,0
+S48_lug_1_42,"inherited detail, no extra order",Q-frame-base,476,0
+S48_face_1_0_-30,"inherited detail, no extra order",Q-frame-base,477,0
+S48_face_1_1_-30,"inherited detail, no extra order",Q-frame-base,478,0
+S48_face_1_0_0,"inherited detail, no extra order",Q-frame-base,479,0
+S48_face_1_1_0,"inherited detail, no extra order",Q-frame-base,480,0
+S48_face_1_0_30,"inherited detail, no extra order",Q-frame-base,481,0
+S48_face_1_1_30,"inherited detail, no extra order",Q-frame-base,482,0
+D_floor,"inherited detail, no extra order",Q-frame-base,483,0
+U_floor,"inherited detail, no extra order",Q-frame-base,484,0
+pack_in_foam,E-B30,Q-frame-base,485,0
+D_strap00,"inherited detail, no extra order",Q-frame-base,486,0
+D_strap01,"inherited detail, no extra order",Q-frame-base,487,0
+D_upperpad0,"inherited detail, no extra order",Q-frame-base,488,0
+D_strap10,"inherited detail, no extra order",Q-frame-base,489,0
+D_strap11,"inherited detail, no extra order",Q-frame-base,490,0
+D_upperpad1,"inherited detail, no extra order",Q-frame-base,491,0
+charge_capped,"inherited detail, no extra order",Q-frame-base,492,0
+charge_tail,"inherited detail, no extra order",Q-frame-base,493,0
+foot151,"inherited detail, no extra order",Q-frame-base,494,0
+foot188,"inherited detail, no extra order",Q-frame-base,495,0
+D_sled,"inherited detail, no extra order",Q-frame-base,496,0
+U_strap00,"inherited detail, no extra order",Q-frame-base,497,0
+U_strap01,"inherited detail, no extra order",Q-frame-base,498,0
+U_upperpad0,"inherited detail, no extra order",Q-frame-base,499,0
+U_strap10,"inherited detail, no extra order",Q-frame-base,500,0
+U_strap11,"inherited detail, no extra order",Q-frame-base,501,0
+U_upperpad1,"inherited detail, no extra order",Q-frame-base,502,0
+U_foam,E-B30,Q-frame-base,503,0
+U_foot149_-232,"inherited detail, no extra order",Q-frame-base,504,0
+U_pan,"inherited detail, no extra order",Q-frame-base,505,0
+U_foot149_-268,"inherited detail, no extra order",Q-frame-base,506,0
+U_foot189_-232,"inherited detail, no extra order",Q-frame-base,507,0
+U_foot189_-268,"inherited detail, no extra order",Q-frame-base,508,0
+U_chg_exit,"inherited detail, no extra order",Q-frame-base,509,0
+D_out212,"inherited detail, no extra order",Q-frame-base,510,0
+D_feed212,"inherited detail, no extra order",Q-frame-base,511,0
+D_out228,"inherited detail, no extra order",Q-frame-base,512,0
+D_feed228,"inherited detail, no extra order",Q-frame-base,513,0
+D_mount339.9,"inherited detail, no extra order",Q-frame-base,514,0
+D_mount320.8,"inherited detail, no extra order",Q-frame-base,515,0
+D_fixed,"inherited detail, no extra order",Q-frame-base,516,0
+D_load,"inherited detail, no extra order",Q-frame-base,517,0
+D_lock255,"inherited detail, no extra order",Q-frame-base,518,0
+D_lock269,"inherited detail, no extra order",Q-frame-base,519,0
+D_fork,"inherited detail, no extra order",Q-frame-base,520,0
+D_back,"inherited detail, no extra order",Q-frame-base,521,0
+U_mount-234.4,"inherited detail, no extra order",Q-frame-base,522,0
+U_mount-253.5,"inherited detail, no extra order",Q-frame-base,523,0
+U_lock149,"inherited detail, no extra order",Q-frame-base,524,0
+U_lock189,"inherited detail, no extra order",Q-frame-base,525,0
+U_gate,"inherited detail, no extra order",Q-frame-base,526,0
+U_fixed,"inherited detail, no extra order",Q-frame-base,527,0
+U_back,"inherited detail, no extra order",Q-frame-base,528,0
+U_load,"inherited detail, no extra order",Q-frame-base,529,0
+U_feed161,"inherited detail, no extra order",Q-frame-base,530,0
+U_out161,"inherited detail, no extra order",Q-frame-base,531,0
+U_feed177,"inherited detail, no extra order",Q-frame-base,532,0
+U_out177,"inherited detail, no extra order",Q-frame-base,533,0
+protect0,space claim only,Q-frame-base,534,0
+protect1,space claim only,Q-frame-base,535,0
+rail49_L0,"inherited detail, no extra order",Q-frame-base,536,0
+tie49_L0,"inherited detail, no extra order",Q-frame-base,537,0
+rail49_L1,"inherited detail, no extra order",Q-frame-base,538,0
+tie49_L1,"inherited detail, no extra order",Q-frame-base,539,0
+link49_L0,"inherited detail, no extra order",Q-frame-base,540,0
+link49_L1,"inherited detail, no extra order",Q-frame-base,541,0
+dog49_L,"inherited detail, no extra order",Q-frame-base,542,0
+lock49_L,"inherited detail, no extra order",Q-frame-base,543,0
+rail49_R0,"inherited detail, no extra order",Q-frame-base,544,0
+tie49_R0,"inherited detail, no extra order",Q-frame-base,545,0
+rail49_R1,"inherited detail, no extra order",Q-frame-base,546,0
+tie49_R1,"inherited detail, no extra order",Q-frame-base,547,0
+link49_R0,"inherited detail, no extra order",Q-frame-base,548,0
+link49_R1,"inherited detail, no extra order",Q-frame-base,549,0
+dog49_R,"inherited detail, no extra order",Q-frame-base,550,0
+lock49_R,"inherited detail, no extra order",Q-frame-base,551,0
+tray49,"inherited detail, no extra order",Q-frame-base,552,0
+B49_M4_0_180,"inherited detail, no extra order",Q-frame-base,553,0
+B49_M4_1_180,"inherited detail, no extra order",Q-frame-base,554,0
+B49_M4_1_244.5,"inherited detail, no extra order",Q-frame-base,555,0
+B49_M4_1_309,"inherited detail, no extra order",Q-frame-base,556,0
+B49_lid,"inherited detail, no extra order",Q-frame-base,557,0
+anchor0,"inherited detail, no extra order",Q-frame-base,558,0
+anchor1,"inherited detail, no extra order",Q-frame-base,559,0
+body_ME1221,"inherited detail, no extra order",Q-frame-base,560,0
+bolt0,"inherited detail, no extra order",Q-frame-base,561,0
+bolt1,"inherited detail, no extra order",Q-frame-base,562,0
+bolt2,"inherited detail, no extra order",Q-frame-base,563,0
+fixed_drilled,"inherited detail, no extra order",Q-frame-base,564,0
+hanger,"inherited detail, no extra order",Q-frame-base,565,0
+locknut0,"inherited detail, no extra order",Q-frame-base,566,0
+locknut1,"inherited detail, no extra order",Q-frame-base,567,0
+locknut2,"inherited detail, no extra order",Q-frame-base,568,0
+rotor,"inherited detail, no extra order",Q-frame-base,569,0
+spacer0,"inherited detail, no extra order",Q-frame-base,570,0
+spacer1,"inherited detail, no extra order",Q-frame-base,571,0
+washer0,"inherited detail, no extra order",Q-frame-base,572,0
+washer1,"inherited detail, no extra order",Q-frame-base,573,0
+washer2,"inherited detail, no extra order",Q-frame-base,574,0
+stator_M25_0,H-stator_M25_,Q-frame-base,575,0
+stator_M25_1,H-stator_M25_,Q-frame-base,576,0
+stator_M25_2,H-stator_M25_,Q-frame-base,577,0
+stator_M25_4,H-stator_M25_,Q-frame-base,578,0
+stator_M25_5,H-stator_M25_,Q-frame-base,579,0
+stator_M25_6,H-stator_M25_,Q-frame-base,580,0
+stator_M25_7,H-stator_M25_,Q-frame-base,581,0
+stator_M25_8,H-stator_M25_,Q-frame-base,582,0
+stator_M25_9,H-stator_M25_,Q-frame-base,583,0
+stator_M25_10,H-stator_M25_,Q-frame-base,584,0
+stator_M25_12,H-stator_M25_,Q-frame-base,585,0
+stator_M25_13,H-stator_M25_,Q-frame-base,586,0
+stator_M25_14,H-stator_M25_,Q-frame-base,587,0
+stator_M25_15,H-stator_M25_,Q-frame-base,588,0
+tube_0,H-tube_,Q-frame-base,589,0
+post_M6_0,H-post_M6_,Q-frame-base,590,0
+tube_1,H-tube_,Q-frame-base,591,0
+post_M6_1,H-post_M6_,Q-frame-base,592,0
+tube_2,H-tube_,Q-frame-base,593,0
+post_M6_2,H-post_M6_,Q-frame-base,594,0
+tube_3,H-tube_,Q-frame-base,595,0
+post_M6_3,H-post_M6_,Q-frame-base,596,0
+tube_4,H-tube_,Q-frame-base,597,0
+post_M6_4,H-post_M6_,Q-frame-base,598,0
+tube_5,H-tube_,Q-frame-base,599,0
+post_M6_5,H-post_M6_,Q-frame-base,600,0
+riser_0,H-riser_,Q-frame-base,601,0
+riser_M5_0,H-riser_M5_,Q-frame-base,602,0
+riser_1,H-riser_,Q-frame-base,603,0
+riser_M5_1,H-riser_M5_,Q-frame-base,604,0
+riser_2,H-riser_,Q-frame-base,605,0
+riser_M5_2,H-riser_M5_,Q-frame-base,606,0
+riser_3,H-riser_,Q-frame-base,607,0
+riser_M5_3,H-riser_M5_,Q-frame-base,608,0
+riser_4,H-riser_,Q-frame-base,609,0
+riser_M5_4,H-riser_M5_,Q-frame-base,610,0
+riser_5,H-riser_,Q-frame-base,611,0
+riser_M5_5,H-riser_M5_,Q-frame-base,612,0
+brake_M4_0,H-brake_M4_,Q-frame-base,613,0
+brake_M4_1,H-brake_M4_,Q-frame-base,614,0
+brake_M4_2,H-brake_M4_,Q-frame-base,615,0
+output_M3_0,H-output_M3_,Q-frame-base,616,0
+output_M3_1,H-output_M3_,Q-frame-base,617,0
+output_M3_2,H-output_M3_,Q-frame-base,618,0
+output_M3_3,H-output_M3_,Q-frame-base,619,0
+output_M3_4,H-output_M3_,Q-frame-base,620,0
+output_M3_5,H-output_M3_,Q-frame-base,621,0
+output_M3_6,H-output_M3_,Q-frame-base,622,0
+output_M3_7,H-output_M3_,Q-frame-base,623,0
+output_M3_8,H-output_M3_,Q-frame-base,624,0
+output_M3_9,H-output_M3_,Q-frame-base,625,0
+output_M3_10,H-output_M3_,Q-frame-base,626,0
+output_M3_11,H-output_M3_,Q-frame-base,627,0
+output_M3_12,H-output_M3_,Q-frame-base,628,0
+output_M3_13,H-output_M3_,Q-frame-base,629,0
+output_M3_14,H-output_M3_,Q-frame-base,630,0
+output_M3_15,H-output_M3_,Q-frame-base,631,0
+cap_M3_0,H-cap_M3_,Q-frame-base,632,0
+lock_M3_1,H-lock_M3_,Q-frame-base,633,0
+cap_M3_2,H-cap_M3_,Q-frame-base,634,0
+cap_M3_3,H-cap_M3_,Q-frame-base,635,0
+cap_M3_4,H-cap_M3_,Q-frame-base,636,0
+lock_M3_5,H-lock_M3_,Q-frame-base,637,0
+cap_M3_6,H-cap_M3_,Q-frame-base,638,0
+AHM,H-AHM,Q-frame-base,639,0
+output,H-AHM,Q-frame-base,640,0
+bridge,H-bridge,Q-frame-base,641,0
+shaft,H-shaft,Q-frame-base,642,0
+upper,H-upper,Q-frame-base,643,0
+seat,H-seat,Q-frame-base,644,0
+key,H-key,Q-frame-base,645,0
+hub,H-lean,Q-frame-base,646,0
+lock,H-lock,Q-frame-base,647,0
+lean,H-lean,Q-frame-base,648,0
+keeper_0,H-keeper_,Q-frame-base,649,0
+cushion_0_0,H-cushion_,Q-frame-base,650,0
+cushion_0_1,H-cushion_,Q-frame-base,651,0
+keeper_1,H-keeper_,Q-frame-base,652,0
+cushion_1_0,H-cushion_,Q-frame-base,653,0
+cushion_1_1,H-cushion_,Q-frame-base,654,0
+keeper_2,H-keeper_,Q-frame-base,655,0
+cushion_2_0,H-cushion_,Q-frame-base,656,0
+cushion_2_1,H-cushion_,Q-frame-base,657,0
+keeper_3,H-keeper_,Q-frame-base,658,0
+cushion_3_0,H-cushion_,Q-frame-base,659,0
+cushion_3_1,H-cushion_,Q-frame-base,660,0
+port_XT30UF,H-AHM,Q-frame-base,661,0
+port_CAN,H-AHM,Q-frame-base,662,0
+port_COMBO,H-AHM,Q-frame-base,663,0
+port_VIO,H-AHM,Q-frame-base,664,0
+port_IO,H-AHM,Q-frame-base,665,0
+rail,H-rail,Q-frame-base,666,0
+C30_crossmember,M-C30,Q-frame-base,667,0
+Lwall,"inherited detail, no extra order",Q-frame-base,668,0
+Rwall,"inherited detail, no extra order",Q-frame-base,669,0
+transverse_0,T-transverse_0,Q-frame-base,670,0
+transverse_1,T-transverse_0,Q-frame-base,671,0
+L_rail,Q-rail,Q-frame-base,672,0
+R_rail,Q-rail,Q-frame-base,673,0

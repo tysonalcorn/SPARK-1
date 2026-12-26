@@ -1,0 +1,10 @@
+id,section,item,quantity,unit,installed,unit_USD,extended_USD,asof,evidence,hold,release
+DPL,study,D 3 mm conductive carrier plate,1,ea,1,TBD,TBD,2026-12-26,assembly.md,replaces two M4 and one lid per active side. Fasteners and edge ligament unqualified,0
+DCV,study,D pod upper return with 2x diameter 16 relief,1,ea,1,TBD,TBD,2026-12-26,assembly.md,replaces two M4 and one lid per active side. Fasteners and edge ligament unqualified,0
+CARD,study,Cincon CFB600-48S48,2,ea,2,245.27,490.54,2026-12-26,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S48/9684482,"indexed single price, insufficient confirmed stock and parts acceptance",0
+SINK,study,Cincon M-B012 HEAT SINK KITS,2,ea,2,13.01,26.02,2026-12-26,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK-KITS/9684754,"indexed single kit, stack and thermal interface pending",0
+CFUSE,study,LP-CC-30 at each CFB input,2,ea,2,98.98,197.96,2026-12-26,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html,"30 A delay basis. Separate protection provision, selectivity versus mains unproven. Price only",0
+DTEP-F,study,20 A fast TEP input protective device,1,ea,1,TBD,TBD,2026-12-26,sources.md,"I2t, DC interruption, holder and cable open",0
+CARD-ASSY,study,"Factory carrier with trim, ripple network, sensed thermal interlock and 220 uF 100 V input allocation",2,lot,2,TBD,TBD,2026-12-26,architecture.md,"estimate only, requires a qualified assembler and controlled drawings",0
+BASE,study,Al carrier plate gauge 124 x 142 x 3 mm,1,set,1,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+STUD,study,M3 full post with two spacers and nuts,4,set,4,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0

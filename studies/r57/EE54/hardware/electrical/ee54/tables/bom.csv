@@ -1,0 +1,45 @@
+key,status,description,qty,unit,unit_USD,extended_USD,asof,source,gate,release
+B30,carry,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,2,ea,649.99,1299.98,2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc,"U and D independent, charger included, exact keyed SKU and orientation held",0
+FMAIN,carry,LP-CC-30,2,ea,98.98,197.96,2026-12-26,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html,Fault SCCR coordination unknown,0
+FMNT,carry,USCC1,2,ea,54.59,109.18,2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,DC pairing and location open,0
+A-AUX,carry,TEP 200-4815WIRCMF,1,ea,265.50,265.50,2026-12-26,https://us.rs-online.com/product/traco-power/tep-200-4815wircmf/70421897/,D aux only. Previous single unit price before freight and stock confirmation,0
+A-CA,carry,CA1-B0-12-620-121-D,2,ea,17.05,34.10,2026-12-26,https://us.rs-online.com/product/carling-technologies/ca1-b0-12-620-121-d/72424815/,Supplementary only. RS attributes inconsistent verify suffix before selection,0
+CHG,carry,54.6 V 5 A OEM charger,2,ea,TBD,TBD,2026-12-26,https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812,"Two physical chargers, included once with vehicle kits",0
+WDRV,carry,iGVD71 BX-CAN-STO P025.027.E201,2,ea,TBD,TBD,2026-12-26,prior.md,"delete 2 and 3 as rack_retire, provisional phase cable and feedback",0
+WH,carry,eWheel X 754 W 48 V GA-05 7360/247,2,ea,TBD,TBD,2026-12-26,prior.md,no added purchase group,0
+SRC,carry,Factory-keyed SB50 discharge and XT60 charge with OEM leads,2,ea,TBD,TBD,2026-12-26,prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+MAIN,carry,"Two-channel interruption, local fusing, precharge, bleed and DC isolator sets",2,ea,TBD,TBD,2026-12-26,prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+RET,carry,"Capture, guard, rail, service support and interlock sets",2,ea,TBD,TBD,2026-12-26,prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+CHOLDER,carry,USCC1 local MPQ fuseholder,2,ea,54.59,109.18,2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,"not placed, SCCR review pending",0
+TERMINAL,carry,"Phoenix 1868076 MKDS 5/2-7,62",4,ea,TBD,TBD,2026-12-26,https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-5-2-762-1868076,backorder reference. Adjacent part prices excluded,0
+WIRE,carry,Alpha Wire 3080,8,stub,TBD,TBD,2026-12-26,https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=3080,four output and four input leads. Complete lengths and ordered spool TBD,0
+FAN-D,carry,Noctua NF-A4x10 24V PWM,2,ea,TBD,TBD,2026-12-26,https://www.noctua.at/en/products/nf-a4x10-24v-pwm/specifications,"40x40x10 mm tach, validate D24 in spec incl startup",0
+FAN-U,carry,Noctua NF-A4x10 5V PWM,2,ea,TBD,TBD,2026-12-26,https://www.noctua.at/en/products/nf-a4x10-5v-pwm/specifications,"separately keyed U5 only, reserve current",0
+TIE,carry,M3 connection at existing holes plus sleeve and nut,4,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+SHIELD,carry,fan guard and mount,2,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+CE,carry,"isolated thermal, bonded shield, harness clamps and barriers",1,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+BUS,carry,U and D reverse isolation plus dump and branch overvoltage interruption,2,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+A-HOLD,carry,two independent power cuts and passive restraint for each of arm and head,2,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+BRAKE,carry,independent dynamic and parking restraint system with monitoring,1,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+SAFE,carry,local fused control power and supervision including LV protection,2,set,TBD,TBD,2026-12-26,prior.md,open drawing and performance,0
+MPQ,replace,Murata MPQ700-50V14-D48NBMC,2,ea,94.52,189.04,2026-12-26,https://www.mouser.com/en/c/power/dc-dc-converters/?output+power=700+W,Distributor listing reference only. Verify exact suffix. Tariff may apply,0
+FAST,replace,KLKR030.T fast CC 300 Vdc,2,ea,32.86,65.72,2026-12-26,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,"US catalogue search result each. Factory pack 10. Verify quantity, holder, selectivity, DC test conditions",0
+TF,replace,KLKR020.T 20 A fast CC + separate matched holder,1,set,TBD,TBD,2026-12-26,evidence.md,"TEP input, holder quantity additional. Verify permitted device",0
+DPL54,new,341 x 100 x 3 D plate replacement,1,ea,TBD,TBD,2026-12-26,review.md,"Retire D_thermal once. EMI, load and drilling schedule open",0
+UDECK,new,124 x 142 x 3 U plate,2,ea,TBD,TBD,2026-12-26,review.md,Bottom bridge and isolated upper spreader. Keep TIE once,0
+TPOST,new,"U posts with 16 mm stand-off, collars and M3 hardware",4,ea,TBD,TBD,2026-12-26,review.md,Remove previous long studs,0
+TBOLT,new,TEP M4 mounting station,4,ea,TBD,TBD,2026-12-26,review.md,Envelope through case only. Check vendor fasteners,0
+CARD54,new,"114 x 82 x 3 insulated carrier, factory assembled",2,ea,TBD,TBD,2026-12-26,review.md,"No routing, production, insulation or component selection approval",0
+MPAD,new,MPQ insulating thermal interface,2,ea,TBD,TBD,2026-12-26,review.md,0.3 mm gauge,0
+HOLE,new,MPQ M3 short case screw station,8,ea,TBD,TBD,2026-12-26,review.md,Engagement and compression gauge only,0
+POST,new,14.7 mm post + M3 through station,8,ea,TBD,TBD,2026-12-26,review.md,Four per carrier,0
+CIN,new,UPM2A271MHD 270 uF 100V,2,ea,TBD,TBD,2026-12-26,review.md,"Case length, offset, ripple and surge unverified",0
+COUT,new,RPF1018331M063K polymer trial quantity,10,ea,TBD,TBD,2026-12-26,review.md,Compare 5 x 330 uF per board. Validate network with supplier,0
+FILT,new,Local capacitor/filter/feedback/trim network,2,ea,TBD,TBD,2026-12-26,review.md,Additional ceramic+tantalum and monitored trim. EMI and inrush qualification required,0
+SENSE,review,"Keyed separated regulatory controls, HV and UV sensors",2,ea,TBD,TBD,2026-12-26,review.md,"Included in protection provision, not duplicate purchase",0
+COV,review,"Tool-safe dielectric disconnection fixture, covers and retention",2,ea,TBD,TBD,2026-12-26,review.md,Open. Insertion gauges not a design,0
+L31,option,"Mayr Lean 100 8982.00101 and hub, control/mount only in head ledger",1,set,TBD,TBD,2026-12-26,evidence.md,L31 electrical sensitivity. Do not duplicate,0
+CRADLE,option,Load-rated arm bed and independent mechanical containment,1,set,TBD,TBD,2026-12-26,review.md,No geometry or capacity credit. Required before any release,0
+CATCH,option,EMKA Basic 3000-U330-01 and catch 3000-78-01KA,1,set,TBD,TBD,2026-12-26,evidence.md,"Storage access trial only, no personnel protection",0
+SENS,option,ifm IE5338 seat proximity,1,ea,TBD,TBD,2026-12-26,evidence.md,Independent veto trial only,0
+LT,option,LiTech LP13S6P50A50AL011,2,ea,TBD,TBD,2026-12-26,evidence.md,Unpriced and too large for unchanged cassette,0

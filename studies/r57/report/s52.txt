@@ -1,0 +1,24 @@
+S52-Q support correction, EE54 and two added bays. Park 5 kg per drive, kg and CG mm 108.99628 9.55626 -25.09055 347.38029
+depth, tail, continuous/grid pairs of 162, grip for all 8.17387 0 [162, 162] 0.59537
+depth, tail, continuous/grid pairs of 162, grip for all 8.17387 1 [96, 96] 0.69639
+depth, tail, continuous/grid pairs of 162, grip for all 6.39534 0 [162, 162] 0.5384
+depth, tail, continuous/grid pairs of 162, grip for all 6.39534 1 [150, 150] 0.61671
+g, FR/FL/fore passes of 243, peak equal sides yaw at target Nm 0.04 243 243 243 2.26317
+common torque lower and upper Nm for a single diagonal left 2.8964 2.89189
+g, FR/FL/fore passes of 243, peak equal sides yaw at target Nm 0.05 243 243 243 2.82897
+common torque lower and upper Nm for a single diagonal left 3.6205 2.72931
+g, FR/FL/fore passes of 243, peak equal sides yaw at target Nm 0.07 241 235 233 3.96055
+common torque lower and upper Nm for a single diagonal left 5.0687 2.40414
+g, FR/FL/fore passes of 243, peak equal sides yaw at target Nm 0.1 197 183 143 5.65793
+common torque lower and upper Nm for a single diagonal left 7.24101 1.9164
+front brake lost limiting g, arm and far 0.06823 0.06019
+front direction, nominal gap and after 1 mm uniform settlement -1 1.3538 0.3538
+back direction, nominal gap and after 1 mm uniform settlement -1 3.1027 2.1027
+bridge direction, nominal gap and after 1 mm uniform settlement -1 0.6016 -0.3984
+front direction, nominal gap and after 1 mm uniform settlement 1 0.5796 -0.4204
+back direction, nominal gap and after 1 mm uniform settlement 1 3.3877 2.3877
+bridge direction, nominal gap and after 1 mm uniform settlement 1 3.0038 2.0038
+arm side gone, intact catches/without centers/without arm bridge (in order), balanced /81 81
+peak drop J, bridge N, linear 2 mm peak N (same event) 3.665 293.188 4251.113
+arm side gone, intact catches/without centers/without arm bridge (in order), balanced /81 81
+arm side gone, intact catches/without centers/without arm bridge (in order), balanced /81 6
