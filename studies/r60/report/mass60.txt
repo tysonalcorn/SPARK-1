@@ -1,0 +1,32 @@
+S55 changes versus S54K, including tire growth and G57B nominal growth difference 1.03259 0.501084 0.438953
+S55 park reference L32, retained 367g, then substituted heads with EE58
+L32 111.89317 112.26017
+F34 head kg 3.683439 arithmetic only kg 109.572978 all-in wheel target at 110kg 5.23203
+light_link head kg 6.971244 arithmetic only kg 112.860783 all-in wheel target at 110kg 4.41008
+A36_link head kg 6.970038 arithmetic only kg 112.859577 all-in wheel target at 110kg 4.41038
+trimmed_link head kg 8.016396 arithmetic only kg 113.905935 all-in wheel target at 110kg 4.14879
+G57B trimmed head with EE58 plus independent 2kg growth 115.25014
+S55 scoped prices only USD_group 11 2726.53
+S55 scoped prices only GBP_group 2 2.28
+groups 139 mapped distinct 363 outside map 2108 unpriced 126
+G56 closed obstructed 6 still blocked when open [('U', '10', 'U_gate')]
+S54 closed obstructed 6 still blocked when open [('U', '10', 'U_gate')]
+spare pair only USD 1299.98 tool D/U masses kg 12.39592519 13.00351439
+capture witness overlap 16 / 16
+guide loading without end barriers overlap 0 / 20
+hub bench overlap 0 / 20
+hub late overlap 18 / 20
+lid direct overlap 2 / 14
+port open overlap 1 / 8
+port shut overlap 8 / 8
+root late overlap 8 / 16
+root open frame overlap 0 / 16
+station slide after doors and roots overlap 12 / 40
+reference one strikes/36 6 max kN 2mm 0.0
+reference two strikes/36 18 max kN 2mm 0.0
+fresh one strikes/36 0 max kN 2mm 4.1993
+fresh two strikes/36 0 max kN 2mm 6.2162
+shared one strikes/36 6 max kN 2mm 0.0
+shared two strikes/36 18 max kN 2mm 0.0
+late one strikes/36 0 max kN 2mm 4.9479
+late two strikes/36 0 max kN 2mm 6.2291

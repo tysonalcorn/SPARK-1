@@ -1,0 +1,5 @@
+id,candidate,demand_count,installed_delta,unit_manual_without_hub_kg,unit_manual_W,unit_static_min_Nm,manual_max_work_J,manual_max_closure_ms,hardware_min_kg,added_nominal_coil_W,ideal_48V_3h_Ah,price,decision,product_reference,release
+E-WH,b-drives S 48 V 400 W GA-05 7360/247,4,0,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TBD,Existing motor-side holding comparison only,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=7,0
+SL09,Kendrion SL 50009A00-0001,4,0,0.53,14,4,250,15,2.12,56,3.5,TBD,Excluded annular envelope conflicts and dynamic response open,https://www.kendrion.com/en/productfinder/group/product/brakes/sl-50009a00-0001,0
+SL10,Kendrion SL 50010A00-0001,3,0,0.68,20,5,300,15,2.04,60,3.75,TBD,Excluded annular envelope conflicts and dynamic response open,https://www.kendrion.com/en/productfinder/group/product/brakes/sl-50010a00-0001,0
+SL12,Kendrion SL 50012A00-0001,2,0,1.7,27.2,8,800,30,3.40,54.4,3.4,TBD,Excluded even generous diagonal stop screen fails and ratings conflict,https://www.kendrion.com/en/productfinder/group/product/brakes/sl-50012a00-0001,0

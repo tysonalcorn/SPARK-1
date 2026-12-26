@@ -1,0 +1,31 @@
+Linked package 6.97004 kg, isolated upper after roof joint loss 2.40749 kg
+Neutral first moment (2.2741,-0.9840) kg mm, polar inertia 0.0357984 kg m2
+Gaze envelope 2.7977 kg mm, e=1.1621 mm, lower J=0.0357542 kg m2
+Driver reservation axial gap 0.30 mm, no credit to upstream brake after detachment
+build: 11.1416 kg mm, adverse 0.6956 Nm, unrestrained 10 deg at 131.29 ms
+  Independent output brake after 30 ms requires 0.740 Nm, equivalent 8.6 N at 86 mm
+  Independent output brake after 40 ms requires 0.774 Nm, equivalent 9.0 N at 86 mm
+  Independent output brake after 60 ms requires 0.891 Nm, equivalent 10.4 N at 86 mm
+  Single axial pad at 0.7 mm gap and 0.5 mm linear stroke 636.5 N, residual 0.3 mm before tilt
+challenge: 49.0703 kg mm, adverse 3.0635 Nm, unrestrained 10 deg at 63.22 ms
+  Independent output brake after 30 ms requires 3.978 Nm, equivalent 46.3 N at 86 mm
+  Independent output brake after 40 ms requires 5.147 Nm, equivalent 59.8 N at 86 mm
+  Independent output brake after 60 ms requires 31.154 Nm, equivalent 362.3 N at 86 mm
+  Single axial pad at 0.7 mm gap and 0.5 mm linear stroke 688.2 N, residual 0.3 mm before tilt
+Challenge, hypothetical 4.4 Nm upper brake: last ideal step 34.57 ms, 30 ms extra torque budget 0.246 Nm
+Challenge, hypothetical 6.0 Nm upper brake: last ideal step 44.04 ms, 30 ms extra torque budget 1.087 Nm
+  10 ms ramp separated, 4.4 Nm: at 20 ms lag 5.270 deg, latest onset 29.62 ms
+  10 ms ramp separated, 6 Nm: at 20 ms lag 3.249 deg, latest onset 39.13 ms
+  10 ms ramp bounded, 4.4 Nm: at 20 ms lag 13.702 deg, latest onset 16.29 ms
+  10 ms ramp bounded, 6 Nm: at 20 ms lag 5.190 deg, latest onset 29.83 ms
+Uncontained 4.95 Nm drive + challenge torque exceeds 6 Nm at all bearing splits.
+  At 20 ms lag and 10 ms build to 4.4 Nm, maximum intact persistent drive contribution 0.462 Nm
+  At 20 ms lag and 10 ms build to 6 Nm, maximum intact persistent drive contribution 1.472 Nm
+Recorded 14 upper M4 tools clear in isolated staging. Optional source geometry verifies these.
+Recorded S5_cap_175 to R9_fore_cap CAD witnesses. Optional source geometry verifies these.
+  yaw=96 deg, y=0, z=0 mm, gap 1.58213 mm, volume 0.00000 mm3
+  yaw=96 deg, y=-3, z=-1.5 mm, gap 1.45868 mm, volume 0.00000 mm3
+  yaw=96 deg, y=-3, z=0 mm, gap 0.00000 mm, volume 0.00799 mm3
+  yaw=96 deg, y=-3, z=1.5 mm, gap 0.00000 mm, volume 7.42431 mm3
+  yaw=98 deg, y=-2, z=0 mm, gap 0.00000 mm, volume 1.22808 mm3
+Detached axis is a conditional boundary only. No steady restraint rating or physical approval.

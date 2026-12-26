@@ -1,0 +1,93 @@
+scene,side,port,stage,mm,narrow,n,block,vol,release
+S54,D,charge_capped,covered,0,2,1,D_fore_lid,1747.2,0
+S54,D,charge_capped,open,0,1,0,,0,0
+S54,D,charge_capped,covered,4,2,1,D_fore_lid,2995.2,0
+S54,D,charge_capped,open,4,1,0,,0,0
+S54,D,charge_capped,covered,10,2,1,D_fore_lid,5542.08123475,0
+S54,D,charge_capped,open,10,1,0,,0,0
+S54,D,D_load,bare plug only,0,1,0,,0,0
+S54,D,D_load,bare plug only,2,1,0,,0,0
+S54,D,D_load,bare plug only,4,1,0,,0,0
+S54,D,D_load,bare plug only,6,1,0,,0,0
+S54,D,D_load,bare plug only,8,1,0,,0,0
+S54,D,D_load,bare plug only,10,1,0,,0,0
+S54,D,D_load,bare plug only,12,1,0,,0,0
+S54,D,D_load,bare plug only,14,1,0,,0,0
+S54,D,D_load,bare plug only,16,1,0,,0,0
+S54,D,D_load,bare plug only,18,1,0,,0,0
+S54,D,D_load,bare plug only,20,2,0,,0,0
+S54,D,D_load,bare plug only,22,2,0,,0,0
+S54,D,D_load,bare plug only,24,2,0,,0,0
+S54,D,D_load,bare plug only,26,2,0,,0,0
+S54,D,D_load,bare plug only,28,2,0,,0,0
+S54,D,D_load,bare plug only,30,2,0,,0,0
+S54,D,D_load,bare plug only,32,2,0,,0,0
+S54,U,U_XT60,covered,0,2,1,U_fore_lid,2035.8,0
+S54,U,U_XT60,open,0,1,0,,0,0
+S54,U,U_XT60,covered,4,3,1,U_fore_lid,3385.5976183,0
+S54,U,U_XT60,open,4,2,0,,0,0
+S54,U,U_XT60,covered,10,4,2,U_fore_lid U_gate,6320.67087592,0
+S54,U,U_XT60,open,10,3,1,U_gate,132.25,0
+S54,U,U_load,bare plug only,0,0,0,,0,0
+S54,U,U_load,bare plug only,2,0,0,,0,0
+S54,U,U_load,bare plug only,4,0,0,,0,0
+S54,U,U_load,bare plug only,6,0,0,,0,0
+S54,U,U_load,bare plug only,8,0,0,,0,0
+S54,U,U_load,bare plug only,10,0,0,,0,0
+S54,U,U_load,bare plug only,12,0,0,,0,0
+S54,U,U_load,bare plug only,14,0,0,,0,0
+S54,U,U_load,bare plug only,16,0,0,,0,0
+S54,U,U_load,bare plug only,18,0,0,,0,0
+S54,U,U_load,bare plug only,20,0,0,,0,0
+S54,U,U_load,bare plug only,22,0,0,,0,0
+S54,U,U_load,bare plug only,24,0,0,,0,0
+S54,U,U_load,bare plug only,26,0,0,,0,0
+S54,U,U_load,bare plug only,28,0,0,,0,0
+S54,U,U_load,bare plug only,30,0,0,,0,0
+S54,U,U_load,bare plug only,32,0,0,,0,0
+G56,D,charge_capped,covered,0,2,1,D_fore_lid,1747.2,0
+G56,D,charge_capped,open,0,1,0,,0,0
+G56,D,charge_capped,covered,4,2,1,D_fore_lid,2995.2,0
+G56,D,charge_capped,open,4,1,0,,0,0
+G56,D,charge_capped,covered,10,2,1,D_fore_lid,5542.08123475,0
+G56,D,charge_capped,open,10,1,0,,0,0
+G56,D,D_load,bare plug only,0,1,0,,0,0
+G56,D,D_load,bare plug only,2,1,0,,0,0
+G56,D,D_load,bare plug only,4,1,0,,0,0
+G56,D,D_load,bare plug only,6,1,0,,0,0
+G56,D,D_load,bare plug only,8,1,0,,0,0
+G56,D,D_load,bare plug only,10,1,0,,0,0
+G56,D,D_load,bare plug only,12,1,0,,0,0
+G56,D,D_load,bare plug only,14,1,0,,0,0
+G56,D,D_load,bare plug only,16,1,0,,0,0
+G56,D,D_load,bare plug only,18,1,0,,0,0
+G56,D,D_load,bare plug only,20,2,0,,0,0
+G56,D,D_load,bare plug only,22,2,0,,0,0
+G56,D,D_load,bare plug only,24,2,0,,0,0
+G56,D,D_load,bare plug only,26,2,0,,0,0
+G56,D,D_load,bare plug only,28,2,0,,0,0
+G56,D,D_load,bare plug only,30,2,0,,0,0
+G56,D,D_load,bare plug only,32,2,0,,0,0
+G56,U,U_XT60,covered,0,2,1,U_fore_lid,2035.8,0
+G56,U,U_XT60,open,0,1,0,,0,0
+G56,U,U_XT60,covered,4,3,1,U_fore_lid,3385.5976183,0
+G56,U,U_XT60,open,4,2,0,,0,0
+G56,U,U_XT60,covered,10,4,2,U_fore_lid U_gate,6320.67087592,0
+G56,U,U_XT60,open,10,3,1,U_gate,132.25,0
+G56,U,U_load,bare plug only,0,0,0,,0,0
+G56,U,U_load,bare plug only,2,0,0,,0,0
+G56,U,U_load,bare plug only,4,0,0,,0,0
+G56,U,U_load,bare plug only,6,0,0,,0,0
+G56,U,U_load,bare plug only,8,0,0,,0,0
+G56,U,U_load,bare plug only,10,0,0,,0,0
+G56,U,U_load,bare plug only,12,0,0,,0,0
+G56,U,U_load,bare plug only,14,0,0,,0,0
+G56,U,U_load,bare plug only,16,0,0,,0,0
+G56,U,U_load,bare plug only,18,0,0,,0,0
+G56,U,U_load,bare plug only,20,0,0,,0,0
+G56,U,U_load,bare plug only,22,0,0,,0,0
+G56,U,U_load,bare plug only,24,0,0,,0,0
+G56,U,U_load,bare plug only,26,0,0,,0,0
+G56,U,U_load,bare plug only,28,0,0,,0,0
+G56,U,U_load,bare plug only,30,0,0,,0,0
+G56,U,U_load,bare plug only,32,0,0,,0,0

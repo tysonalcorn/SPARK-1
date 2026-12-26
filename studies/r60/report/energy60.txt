@@ -1,0 +1,21 @@
+mobile 2 frozen sampled 0/33 all 0/253 []
+mobile 2 goal sampled 1/33 all 1/253 [(9, 9, 6)]
+mobile 2 ambitious sampled 8/33 all 8/253 
+mobile 8 frozen sampled 0/33 all 0/253 []
+mobile 8 goal sampled 0/33 all 0/253 []
+mobile 8 ambitious sampled 5/33 all 5/253 
+base 2 frozen sampled 0/33 all 0/253 []
+base 2 goal sampled 0/33 all 0/253 []
+base 2 ambitious sampled 3/33 all 3/253 [(9, 8, 7), (10, 7, 7), (10, 8, 6)]
+base 8 frozen sampled 0/33 all 0/253 []
+base 8 goal sampled 0/33 all 0/253 []
+base 8 ambitious sampled 0/33 all 0/253 []
+base frozen added continuous DC including pulse, W per rail independently
+U leg Ah [12.0876, 14.66873, 14.17788, 14.56531] V low 40.93629 allow 11.079
+D leg Ah [11.82574, 14.03057, 13.23123, 10.11444] V low 41.17963 allow 18.356
+if incremental 56 W drive during non-desk events, passing legs 2 / 4
+mobile goal added continuous DC including pulse, W per rail independently
+U leg Ah [14.76441, 15.33669, 14.8612] V low 40.58072 allow 1.896
+D leg Ah [14.01328, 14.69764, 11.29918] V low 40.85669 allow 9.102
+if incremental 56 W drive during non-desk events, passing legs 1 / 3
+continuous minutes at start of first failing interval [('guard', 131.5406), ('reserve', 132.37336)]

@@ -1,0 +1,152 @@
+route,variant,i,phase,s,U,D,release_event,release
+mixed3,frozen,0,start,180.0,269.00867876,114.35427049,True,0
+mixed3,frozen,1,localize,43.2,179.9355,114.35427049,False,0
+mixed3,frozen,2,localize,496.8,179.93549999,114.35427049,False,0
+mixed3,frozen,3,interroom,2700.0,179.93549999,304.41537493,False,0
+mixed3,frozen,4,door contact,144.0,362.80767528,114.35427049,False,0
+mixed3,frozen,5,door contact,216.0,362.80767527,114.35427049,False,0
+mixed3,frozen,6,door path,720.0,362.80767527,304.41537493,False,0
+mixed3,frozen,7,pivot,120.0,179.9355,355.82074547,False,0
+mixed3,frozen,8,pivot,240.0,179.93549999,355.82074547,False,0
+mixed3,frozen,9,moving scan,1800.0,192.39731545,304.41537493,False,0
+mixed3,frozen,10,quality check,720.0,179.93549999,114.35427049,False,0
+mixed3,frozen,11,button,54.0,362.80767528,114.35427049,False,0
+mixed3,frozen,12,button,126.0,362.80767527,114.35427049,False,0
+mixed3,frozen,13,restart,540.0,354.17818702,439.41537493,False,0
+mixed3,frozen,14,hold,1740.0,155.85363073,114.35427049,False,0
+mixed3,frozen,15,retreat,540.0,179.93549999,304.41537493,False,0
+mixed3,frozen,16,authorized export,300.0,171.22863073,67.98735529,False,0
+mixed3,frozen,17,isolate,120.0,155.85363073,67.98735529,False,0
+mixed4,frozen,0,start,180.0,269.00867876,114.35427049,True,0
+mixed4,frozen,1,localize,57.6,179.9355,114.35427049,False,0
+mixed4,frozen,2,localize,662.4,179.93549999,114.35427049,False,0
+mixed4,frozen,3,interroom,3600.0,179.93549999,304.41537493,False,0
+mixed4,frozen,4,door contact,192.0,362.80767528,114.35427049,False,0
+mixed4,frozen,5,door contact,288.0,362.80767527,114.35427049,False,0
+mixed4,frozen,6,door path,960.0,362.80767527,304.41537493,False,0
+mixed4,frozen,7,pivot,160.0,179.9355,355.82074547,False,0
+mixed4,frozen,8,pivot,320.0,179.93549999,355.82074547,False,0
+mixed4,frozen,9,moving scan,2400.0,192.39731545,304.41537493,False,0
+mixed4,frozen,10,quality check,960.0,179.93549999,114.35427049,False,0
+mixed4,frozen,11,button,72.0,362.80767528,114.35427049,False,0
+mixed4,frozen,12,button,168.0,362.80767527,114.35427049,False,0
+mixed4,frozen,13,restart,720.0,354.17818702,439.41537493,False,0
+mixed4,frozen,14,hold,2520.0,155.85363073,114.35427049,False,0
+mixed4,frozen,15,retreat,720.0,179.93549999,304.41537493,False,0
+mixed4,frozen,16,authorized export,300.0,171.22863073,67.98735529,False,0
+mixed4,frozen,17,isolate,120.0,155.85363073,67.98735529,False,0
+survey,frozen,0,start,180.0,269.00867876,114.35427049,True,0
+survey,frozen,1,localize,24.0,179.9355,114.35427049,False,0
+survey,frozen,2,localize,276.0,179.93549999,114.35427049,False,0
+survey,frozen,3,interroom,1440.0,179.93549999,304.41537493,False,0
+survey,frozen,4,door contact,720.0,362.80767528,114.35427049,False,0
+survey,frozen,5,door contact,1080.0,362.80767527,114.35427049,False,0
+survey,frozen,6,door wait,420.0,362.80767527,114.35427049,False,0
+survey,frozen,7,door path,4606.852,362.80767527,304.41537493,False,0
+survey,frozen,8,door sill,120.0,362.80767527,703.16537493,False,0
+survey,frozen,9,pivot,360.0,179.9355,355.82074547,False,0
+survey,frozen,10,pivot,720.0,179.93549999,355.82074547,False,0
+survey,frozen,11,moving scan,3600.0,192.39731545,304.41537493,False,0
+survey,frozen,12,quality check,1440.0,179.93549999,114.35427049,False,0
+survey,frozen,13,car approach,287.0,179.93549999,304.41537493,False,0
+survey,frozen,14,car path,61.0,179.93549999,304.41537493,False,0
+survey,frozen,15,car sill,12.0,179.93549999,703.16537493,False,0
+survey,frozen,16,button,36.0,362.80767528,114.35427049,False,0
+survey,frozen,17,button,84.0,362.80767527,114.35427049,False,0
+survey,frozen,18,ride and wait,1980.0,179.93549999,114.35427049,False,0
+survey,frozen,19,moving revisit,1080.0,192.39731545,304.41537493,False,0
+survey,frozen,20,restart,3330.0,354.17818702,439.41537493,False,0
+survey,frozen,21,hold,1800.0,155.85363073,114.35427049,False,0
+survey,frozen,22,extra contact,72.0,362.80767528,114.35427049,False,0
+survey,frozen,23,extra contact,108.0,362.80767527,114.35427049,False,0
+survey,frozen,24,yield,360.0,179.93549999,114.35427049,False,0
+survey,frozen,25,detour,180.0,179.93549999,304.41537493,False,0
+survey,frozen,26,retreat,480.0,179.93549999,304.41537493,False,0
+survey,frozen,27,review,300.0,155.85363073,67.98735529,False,0
+survey,frozen,28,authorized export,2885.86152,171.22863073,67.98735529,False,0
+survey,frozen,29,isolate,120.0,155.85363073,67.98735529,False,0
+survey,goal,0,start,180.0,269.00867876,114.35427049,True,0
+survey,goal,1,localize,24.0,179.9355,114.35427049,False,0
+survey,goal,2,localize,276.0,179.93549999,114.35427049,False,0
+survey,goal,3,interroom,1440.0,179.93549999,304.41537493,False,0
+survey,goal,4,door contact,720.0,362.80767528,114.35427049,False,0
+survey,goal,5,door contact,1080.0,362.80767527,114.35427049,False,0
+survey,goal,6,door wait,420.0,362.80767527,114.35427049,False,0
+survey,goal,7,door path,4606.852,362.80767527,304.41537493,False,0
+survey,goal,8,door sill,120.0,362.80767527,703.16537493,False,0
+survey,goal,9,pivot,360.0,179.9355,355.82074547,False,0
+survey,goal,10,pivot,720.0,179.93549999,355.82074547,False,0
+survey,goal,11,moving scan,2880.0,192.39731545,304.41537493,False,0
+survey,goal,12,quality check,1080.0,179.93549999,114.35427049,False,0
+survey,goal,13,car approach,287.0,179.93549999,304.41537493,False,0
+survey,goal,14,car path,61.0,179.93549999,304.41537493,False,0
+survey,goal,15,car sill,12.0,179.93549999,703.16537493,False,0
+survey,goal,16,button,36.0,362.80767528,114.35427049,False,0
+survey,goal,17,button,84.0,362.80767527,114.35427049,False,0
+survey,goal,18,ride and wait,1980.0,179.93549999,114.35427049,False,0
+survey,goal,19,moving revisit,864.0,192.39731545,304.41537493,False,0
+survey,goal,20,restart,2497.5,354.17818702,439.41537493,False,0
+survey,goal,21,hold,1800.0,155.85363073,114.35427049,False,0
+survey,goal,22,extra contact,72.0,362.80767528,114.35427049,False,0
+survey,goal,23,extra contact,108.0,362.80767527,114.35427049,False,0
+survey,goal,24,yield,360.0,179.93549999,114.35427049,False,0
+survey,goal,25,detour,180.0,179.93549999,304.41537493,False,0
+survey,goal,26,retreat,480.0,179.93549999,304.41537493,False,0
+survey,goal,27,review,300.0,155.85363073,67.98735529,False,0
+survey,goal,28,authorized export,2164.39614,171.22863073,67.98735529,False,0
+survey,goal,29,isolate,120.0,155.85363073,67.98735529,False,0
+survey,ambitious,0,start,180.0,269.00867876,114.35427049,True,0
+survey,ambitious,1,localize,24.0,179.9355,114.35427049,False,0
+survey,ambitious,2,localize,276.0,179.93549999,114.35427049,False,0
+survey,ambitious,3,interroom,1440.0,179.93549999,304.41537493,False,0
+survey,ambitious,4,door contact,720.0,362.80767528,114.35427049,False,0
+survey,ambitious,5,door contact,1080.0,362.80767527,114.35427049,False,0
+survey,ambitious,6,door wait,420.0,362.80767527,114.35427049,False,0
+survey,ambitious,7,door path,4606.852,362.80767527,304.41537493,False,0
+survey,ambitious,8,door sill,120.0,362.80767527,703.16537493,False,0
+survey,ambitious,9,pivot,360.0,179.9355,355.82074547,False,0
+survey,ambitious,10,pivot,720.0,179.93549999,355.82074547,False,0
+survey,ambitious,11,moving scan,1800.0,192.39731545,304.41537493,False,0
+survey,ambitious,12,quality check,720.0,179.93549999,114.35427049,False,0
+survey,ambitious,13,car approach,287.0,179.93549999,304.41537493,False,0
+survey,ambitious,14,car path,61.0,179.93549999,304.41537493,False,0
+survey,ambitious,15,car sill,12.0,179.93549999,703.16537493,False,0
+survey,ambitious,16,button,36.0,362.80767528,114.35427049,False,0
+survey,ambitious,17,button,84.0,362.80767527,114.35427049,False,0
+survey,ambitious,18,ride and wait,1980.0,179.93549999,114.35427049,False,0
+survey,ambitious,19,moving revisit,540.0,192.39731545,304.41537493,False,0
+survey,ambitious,20,restart,1665.0,354.17818702,439.41537493,False,0
+survey,ambitious,21,hold,1800.0,155.85363073,114.35427049,False,0
+survey,ambitious,22,extra contact,72.0,362.80767528,114.35427049,False,0
+survey,ambitious,23,extra contact,108.0,362.80767527,114.35427049,False,0
+survey,ambitious,24,yield,360.0,179.93549999,114.35427049,False,0
+survey,ambitious,25,detour,180.0,179.93549999,304.41537493,False,0
+survey,ambitious,26,retreat,480.0,179.93549999,304.41537493,False,0
+survey,ambitious,27,review,300.0,155.85363073,67.98735529,False,0
+survey,ambitious,28,authorized export,1442.93076,171.22863073,67.98735529,False,0
+survey,ambitious,29,isolate,120.0,155.85363073,67.98735529,False,0
+survey,impossible_floor,0,start,180.0,269.00867876,114.35427049,True,0
+survey,impossible_floor,1,localize,24.0,179.9355,114.35427049,False,0
+survey,impossible_floor,2,localize,276.0,179.93549999,114.35427049,False,0
+survey,impossible_floor,3,interroom,1440.0,179.93549999,304.41537493,False,0
+survey,impossible_floor,4,door contact,720.0,362.80767528,114.35427049,False,0
+survey,impossible_floor,5,door contact,1080.0,362.80767527,114.35427049,False,0
+survey,impossible_floor,6,door wait,420.0,362.80767527,114.35427049,False,0
+survey,impossible_floor,7,door path,4606.852,362.80767527,304.41537493,False,0
+survey,impossible_floor,8,door sill,120.0,362.80767527,703.16537493,False,0
+survey,impossible_floor,9,pivot,360.0,179.9355,355.82074547,False,0
+survey,impossible_floor,10,pivot,720.0,179.93549999,355.82074547,False,0
+survey,impossible_floor,11,car approach,287.0,179.93549999,304.41537493,False,0
+survey,impossible_floor,12,car path,61.0,179.93549999,304.41537493,False,0
+survey,impossible_floor,13,car sill,12.0,179.93549999,703.16537493,False,0
+survey,impossible_floor,14,button,36.0,362.80767528,114.35427049,False,0
+survey,impossible_floor,15,button,84.0,362.80767527,114.35427049,False,0
+survey,impossible_floor,16,ride and wait,1980.0,179.93549999,114.35427049,False,0
+survey,impossible_floor,17,hold,1800.0,155.85363073,114.35427049,False,0
+survey,impossible_floor,18,extra contact,72.0,362.80767528,114.35427049,False,0
+survey,impossible_floor,19,extra contact,108.0,362.80767527,114.35427049,False,0
+survey,impossible_floor,20,yield,360.0,179.93549999,114.35427049,False,0
+survey,impossible_floor,21,detour,180.0,179.93549999,304.41537493,False,0
+survey,impossible_floor,22,retreat,480.0,179.93549999,304.41537493,False,0
+survey,impossible_floor,23,review,300.0,155.85363073,67.98735529,False,0
+survey,impossible_floor,24,isolate,120.0,155.85363073,67.98735529,False,0

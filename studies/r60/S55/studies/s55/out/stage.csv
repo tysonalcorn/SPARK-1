@@ -1,0 +1,71 @@
+source,site,position,also_removed,old_hits,new_hits,obstacles,release
+station slide after doors and roots,LF,0,P9_L_,0,0,,0
+station slide after doors and roots,LF,3.5,P9_L_,0,0,,0
+station slide after doors and roots,LF,6,P9_L_,0,0,,0
+station slide after doors and roots,LF,12,P9_L_,6,0,,0
+station slide after doors and roots,LF,20,P9_L_,9,0,,0
+station slide after doors and roots,LF,35,P9_L_,9,0,,0
+station slide after doors and roots,LF,60,P9_L_,13,0,,0
+station slide after doors and roots,LF,80,P9_L_,8,0,,0
+station slide after doors and roots,LF,110,P9_L_,5,0,,0
+station slide after doors and roots,LF,160,P9_L_,0,0,,0
+root late,LF,B53_LF_bolt0,Lwall F54_ R54_,0,0,,0
+root late,LF,B53_LF_bolt1,Lwall F54_ R54_,0,0,,0
+root late,LF,B53_LF_bolt2,Lwall F54_ R54_,0,0,,0
+root late,LF,B53_LF_bolt3,Lwall F54_ R54_,0,0,,0
+station slide after doors and roots,LB,0,P9_L_,0,0,,0
+station slide after doors and roots,LB,3.5,P9_L_,0,0,,0
+station slide after doors and roots,LB,6,P9_L_,0,0,,0
+station slide after doors and roots,LB,12,P9_L_,0,0,,0
+station slide after doors and roots,LB,20,P9_L_,0,0,,0
+station slide after doors and roots,LB,35,P9_L_,0,0,,0
+station slide after doors and roots,LB,60,P9_L_,0,0,,0
+station slide after doors and roots,LB,80,P9_L_,0,0,,0
+station slide after doors and roots,LB,110,P9_L_,0,0,,0
+station slide after doors and roots,LB,160,P9_L_,0,0,,0
+root late,LB,B53_LB_bolt0,Lwall F54_ R54_,1,0,,0
+root late,LB,B53_LB_bolt1,Lwall F54_ R54_,1,0,,0
+root late,LB,B53_LB_bolt2,Lwall F54_ R54_,1,0,,0
+root late,LB,B53_LB_bolt3,Lwall F54_ R54_,1,0,,0
+station slide after doors and roots,RF,0,P9_R_,0,0,,0
+station slide after doors and roots,RF,3.5,P9_R_,0,0,,0
+station slide after doors and roots,RF,6,P9_R_,0,0,,0
+station slide after doors and roots,RF,12,P9_R_,6,0,,0
+station slide after doors and roots,RF,20,P9_R_,9,0,,0
+station slide after doors and roots,RF,35,P9_R_,9,0,,0
+station slide after doors and roots,RF,60,P9_R_,13,0,,0
+station slide after doors and roots,RF,80,P9_R_,8,0,,0
+station slide after doors and roots,RF,110,P9_R_,5,0,,0
+station slide after doors and roots,RF,160,P9_R_,0,0,,0
+root late,RF,RF_st0root,Lwall F54_ R54_,1,0,,0
+root late,RF,RF_st1root,Lwall F54_ R54_,0,0,,0
+root late,RF,RF_st2root,Lwall F54_ R54_,1,0,,0
+root late,RF,RF_st3root,Lwall F54_ R54_,0,0,,0
+station slide after doors and roots,RB,0,P9_R_,0,0,,0
+station slide after doors and roots,RB,3.5,P9_R_,0,0,,0
+station slide after doors and roots,RB,6,P9_R_,0,0,,0
+station slide after doors and roots,RB,12,P9_R_,0,0,,0
+station slide after doors and roots,RB,20,P9_R_,0,0,,0
+station slide after doors and roots,RB,35,P9_R_,0,0,,0
+station slide after doors and roots,RB,60,P9_R_,0,0,,0
+station slide after doors and roots,RB,80,P9_R_,0,0,,0
+station slide after doors and roots,RB,110,P9_R_,0,0,,0
+station slide after doors and roots,RB,160,P9_R_,0,0,,0
+root late,RB,GR_st0root,Lwall F54_ R54_,1,0,,0
+root late,RB,GR_st1root,Lwall F54_ R54_,0,0,,0
+root late,RB,GR_st2root,Lwall F54_ R54_,1,0,,0
+root late,RB,GR_st3root,Lwall F54_ R54_,0,0,,0
+lid direct,D,2,D_M4shell1_,2,0,,0
+lid direct,D,10,D_M4shell1_,0,0,,0
+lid direct,D,25,D_M4shell1_,0,0,,0
+lid direct,D,50,D_M4shell1_,0,0,,0
+lid direct,D,100,D_M4shell1_,0,0,,0
+lid direct,D,180,D_M4shell1_,0,0,,0
+lid direct,D,240,D_M4shell1_,0,0,,0
+lid direct,U,2,U_M4shell1_,2,0,,0
+lid direct,U,10,U_M4shell1_,0,0,,0
+lid direct,U,25,U_M4shell1_,0,0,,0
+lid direct,U,50,U_M4shell1_,0,0,,0
+lid direct,U,100,U_M4shell1_,0,0,,0
+lid direct,U,180,U_M4shell1_,0,0,,0
+lid direct,U,240,U_M4shell1_,0,0,,0

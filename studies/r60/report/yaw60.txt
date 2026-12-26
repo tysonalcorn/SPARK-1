@@ -1,0 +1,11 @@
+B36 common fastener mass substitution, g -0.585368 vehicle rows 18
+build 0.5 Nm motor residual, minimum ideal output Nm at 30ms 1.357 latest 6Nm step ms 88.976
+build 0.65 Nm motor residual, minimum ideal output Nm at 30ms 1.541 latest 6Nm step ms 82.713
+build 2.2 Nm motor residual, minimum ideal output Nm at 30ms 3.74 latest 6Nm step ms 46.366
+build 4.95 Nm motor residual, minimum ideal output Nm at 30ms 9.683 latest 6Nm step ms 10.628
+challenge 0.5 Nm motor residual, minimum ideal output Nm at 30ms 4.935 latest 6Nm step ms 36.701
+challenge 0.65 Nm motor residual, minimum ideal output Nm at 30ms 5.216 latest 6Nm step ms 34.806
+challenge 2.2 Nm motor residual, minimum ideal output Nm at 30ms 8.692 latest 6Nm step ms 16.079
+challenge 4.95 Nm motor residual, minimum ideal output Nm at 30ms 19.409 latest 6Nm step ms impossible
+bus W 574.18638925 weak loaded V 40.1729 open V needed at 40.5 guard 41.7228
+bus W 673.15931175 weak loaded V 39.9524 open V needed at 40.5 guard 41.9336

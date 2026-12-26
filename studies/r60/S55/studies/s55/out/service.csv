@@ -1,0 +1,179 @@
+stage,site,pose,parts,pairs,hits,mm3,conflicts,release
+station slide after doors and roots,LF,0,16,3,0,0,,0
+station slide after doors and roots,LF,3.5,16,0,0,0,,0
+station slide after doors and roots,LF,6,16,0,0,0,,0
+station slide after doors and roots,LF,12,16,7,6,79.30999445479819,LF_tread~P9_L_back0 LF_tread~P9_L_back2 LF_tread~P9_L_back3 LF_tread~P9_L_lid1 LF_tread~P9_L_lid2 LF_tread~P9_L_lid3,0
+station slide after doors and roots,LF,20,16,11,9,360.78680644279166,LF_tread~P9_L_back0 LF_tread~P9_L_back2 LF_tread~P9_L_back3 LF_tread~P9_L_lid1 LF_tread~P9_L_lid2 LF_tread~P9_L_lid3 LF_tread~P9_L_stop1 LF_tread~P9_L_stop2 LF_tread~P9_L_stop3,0
+station slide after doors and roots,LF,35,16,11,9,441.0747139273676,LF_tread~P9_L_back0 LF_tread~P9_L_back2 LF_tread~P9_L_back3 LF_tread~P9_L_lid1 LF_tread~P9_L_lid2 LF_tread~P9_L_lid3 LF_tread~P9_L_stop1 LF_tread~P9_L_stop2 LF_tread~P9_L_stop3,0
+station slide after doors and roots,LF,60,16,16,13,360.94122260170434,LF_motor~P9_L_back2 LF_motor~P9_L_back3 LF_motor~P9_L_lid2 LF_motor~P9_L_lid3 LF_tread~P9_L_back0 LF_tread~P9_L_back2 LF_tread~P9_L_back3 LF_tread~P9_L_lid1 LF_tread~P9_L_lid2 LF_tread~P9_L_lid3 LF_tread~P9_L_stop1 LF_tread~P9_L_stop2 LF_tread~P9_L_stop3,0
+station slide after doors and roots,LF,80,16,18,8,285.06554362661745,LF_face~P9_L_back2 LF_face~P9_L_lid3 LF_face~P9_L_stop3 LF_motor~P9_L_back3 LF_motor~P9_L_lid2 LF_motor~P9_L_lid3 LF_motor~P9_L_stop2 LF_motor~P9_L_stop3,0
+station slide after doors and roots,LF,110,16,7,5,165.95159977240866,LF_motor~P9_L_back3 LF_motor~P9_L_lid2 LF_motor~P9_L_lid3 LF_motor~P9_L_stop2 LF_motor~P9_L_stop3,0
+station slide after doors and roots,LF,160,16,0,0,0,,0
+hub bench,LF,0,1,1,0,0,,0
+hub bench,LF,1,1,1,0,0,,0
+hub bench,LF,2,1,2,0,0,,0
+hub bench,LF,3,1,2,0,0,,0
+hub bench,LF,4,1,1,0,0,,0
+root open frame,LF,B53_LF_bolt0,1,0,0,0,,0
+root open frame,LF,B53_LF_bolt1,1,0,0,0,,0
+root open frame,LF,B53_LF_bolt2,1,0,0,0,,0
+root open frame,LF,B53_LF_bolt3,1,0,0,0,,0
+hub late,LF,0,1,4,1,108.05548406357639,LF_motorbolt0~B53_arm,0
+hub late,LF,1,1,4,2,650.845476186951,LF_motorbolt1~B53_arm LF_motorbolt1~Lwall,0
+hub late,LF,2,1,4,2,606.2556869556327,LF_motorbolt2~B53_arm LF_motorbolt2~Lwall,0
+hub late,LF,3,1,4,2,606.255686955634,LF_motorbolt3~B53_arm LF_motorbolt3~Lwall,0
+hub late,LF,4,1,4,2,650.8454761869796,LF_motorbolt4~B53_arm LF_motorbolt4~Lwall,0
+root late,LF,B53_LF_bolt0,1,1,0,0,,0
+root late,LF,B53_LF_bolt1,1,1,0,0,,0
+root late,LF,B53_LF_bolt2,1,1,0,0,,0
+root late,LF,B53_LF_bolt3,1,1,0,0,,0
+capture witness,LF,"(0, 0.25)",1,2,1,128.95999999999964,LF_shoe55~LF_saddle55,0
+capture witness,LF,"(0, -0.1)",1,2,1,26.623999999999867,LF_shoe55~LF_saddle55,0
+capture witness,LF,"(0.8, 0)",1,3,1,7.840000000000662,LF_shoe55~LF_face,0
+capture witness,LF,"(-0.8, 0)",1,3,1,10.720000000002425,LF_shoe55~B53_arm,0
+guide loading without end barriers,LF,0,1,1,0,0,,0
+guide loading without end barriers,LF,0.5,1,1,0,0,,0
+guide loading without end barriers,LF,15,1,1,0,0,,0
+guide loading without end barriers,LF,35,1,1,0,0,,0
+guide loading without end barriers,LF,75,1,0,0,0,,0
+station slide after doors and roots,LB,0,16,5,0,0,,0
+station slide after doors and roots,LB,3.5,16,2,0,0,,0
+station slide after doors and roots,LB,6,16,2,0,0,,0
+station slide after doors and roots,LB,12,16,1,0,0,,0
+station slide after doors and roots,LB,20,16,0,0,0,,0
+station slide after doors and roots,LB,35,16,0,0,0,,0
+station slide after doors and roots,LB,60,16,0,0,0,,0
+station slide after doors and roots,LB,80,16,0,0,0,,0
+station slide after doors and roots,LB,110,16,0,0,0,,0
+station slide after doors and roots,LB,160,16,0,0,0,,0
+hub bench,LB,0,1,1,0,0,,0
+hub bench,LB,1,1,1,0,0,,0
+hub bench,LB,2,1,2,0,0,,0
+hub bench,LB,3,1,2,0,0,,0
+hub bench,LB,4,1,1,0,0,,0
+root open frame,LB,B53_LB_bolt0,1,0,0,0,,0
+root open frame,LB,B53_LB_bolt1,1,0,0,0,,0
+root open frame,LB,B53_LB_bolt2,1,0,0,0,,0
+root open frame,LB,B53_LB_bolt3,1,0,0,0,,0
+hub late,LB,0,1,4,1,108.0554840635391,LB_motorbolt0~B53_arm,0
+hub late,LB,1,1,5,2,285.66496552446665,LB_motorbolt1~B53_arm LB_motorbolt1~Lwall,0
+hub late,LB,2,1,4,2,664.195518821954,LB_motorbolt2~B53_arm LB_motorbolt2~Lwall,0
+hub late,LB,3,1,4,2,460.4192406218918,LB_motorbolt3~B53_arm LB_motorbolt3~Lwall,0
+hub late,LB,4,1,4,2,664.195518821954,LB_motorbolt4~B53_arm LB_motorbolt4~Lwall,0
+root late,LB,B53_LB_bolt0,1,1,1,179.3701721348929,B53_LB_bolt0~Lwall,0
+root late,LB,B53_LB_bolt1,1,1,1,179.37017213490796,B53_LB_bolt1~Lwall,0
+root late,LB,B53_LB_bolt2,1,1,1,179.3701721348929,B53_LB_bolt2~Lwall,0
+root late,LB,B53_LB_bolt3,1,1,1,179.37017213489295,B53_LB_bolt3~Lwall,0
+capture witness,LB,"(0, 0.25)",1,2,1,128.95999999999964,LB_shoe55~LB_saddle55,0
+capture witness,LB,"(0, -0.1)",1,2,1,26.623999999999825,LB_shoe55~LB_saddle55,0
+capture witness,LB,"(0.8, 0)",1,3,1,7.840000000000662,LB_shoe55~LB_face,0
+capture witness,LB,"(-0.8, 0)",1,3,1,10.720000000002425,LB_shoe55~B53_arm,0
+guide loading without end barriers,LB,0,1,1,0,0,,0
+guide loading without end barriers,LB,0.5,1,1,0,0,,0
+guide loading without end barriers,LB,15,1,1,0,0,,0
+guide loading without end barriers,LB,35,1,1,0,0,,0
+guide loading without end barriers,LB,75,1,0,0,0,,0
+station slide after doors and roots,RF,0,16,3,0,0,,0
+station slide after doors and roots,RF,3.5,16,0,0,0,,0
+station slide after doors and roots,RF,6,16,0,0,0,,0
+station slide after doors and roots,RF,12,16,7,6,79.30999445478682,RF_tread~P9_R_back0 RF_tread~P9_R_back2 RF_tread~P9_R_back3 RF_tread~P9_R_lid1 RF_tread~P9_R_lid2 RF_tread~P9_R_lid3,0
+station slide after doors and roots,RF,20,16,11,9,360.7868064427524,RF_tread~P9_R_back0 RF_tread~P9_R_back2 RF_tread~P9_R_back3 RF_tread~P9_R_lid1 RF_tread~P9_R_lid2 RF_tread~P9_R_lid3 RF_tread~P9_R_stop1 RF_tread~P9_R_stop2 RF_tread~P9_R_stop3,0
+station slide after doors and roots,RF,35,16,11,9,441.07471392726103,RF_tread~P9_R_back0 RF_tread~P9_R_back2 RF_tread~P9_R_back3 RF_tread~P9_R_lid1 RF_tread~P9_R_lid2 RF_tread~P9_R_lid3 RF_tread~P9_R_stop1 RF_tread~P9_R_stop2 RF_tread~P9_R_stop3,0
+station slide after doors and roots,RF,60,16,16,13,360.94122260165443,RF_motor~P9_R_back2 RF_motor~P9_R_back3 RF_motor~P9_R_lid2 RF_motor~P9_R_lid3 RF_tread~P9_R_back0 RF_tread~P9_R_back2 RF_tread~P9_R_back3 RF_tread~P9_R_lid1 RF_tread~P9_R_lid2 RF_tread~P9_R_lid3 RF_tread~P9_R_stop1 RF_tread~P9_R_stop2 RF_tread~P9_R_stop3,0
+station slide after doors and roots,RF,80,16,18,8,285.0655436265761,RF_face~P9_R_back2 RF_face~P9_R_lid3 RF_face~P9_R_stop3 RF_motor~P9_R_back3 RF_motor~P9_R_lid2 RF_motor~P9_R_lid3 RF_motor~P9_R_stop2 RF_motor~P9_R_stop3,0
+station slide after doors and roots,RF,110,16,7,5,165.95159977239575,RF_motor~P9_R_back3 RF_motor~P9_R_lid2 RF_motor~P9_R_lid3 RF_motor~P9_R_stop2 RF_motor~P9_R_stop3,0
+station slide after doors and roots,RF,160,16,0,0,0,,0
+hub bench,RF,0,1,1,0,0,,0
+hub bench,RF,1,1,1,0,0,,0
+hub bench,RF,2,1,2,0,0,,0
+hub bench,RF,3,1,2,0,0,,0
+hub bench,RF,4,1,1,0,0,,0
+root open frame,RF,RF_st0root,1,0,0,0,,0
+root open frame,RF,RF_st1root,1,0,0,0,,0
+root open frame,RF,RF_st2root,1,0,0,0,,0
+root open frame,RF,RF_st3root,1,0,0,0,,0
+hub late,RF,0,1,3,0,0,,0
+hub late,RF,1,1,3,1,288.5570113749762,RF_motorbolt1~Rwall,0
+hub late,RF,2,1,3,1,243.9672221436578,RF_motorbolt2~Rwall,0
+hub late,RF,3,1,3,1,243.96722214365906,RF_motorbolt3~Rwall,0
+hub late,RF,4,1,3,1,288.5570113750045,RF_motorbolt4~Rwall,0
+root late,RF,RF_st0root,1,3,1,226.43029050748444,RF_st0root~F54_fork,0
+root late,RF,RF_st1root,1,1,0,0,,0
+root late,RF,RF_st2root,1,2,1,59.77065022030766,RF_st2root~F54_TR622102,0
+root late,RF,RF_st3root,1,1,0,0,,0
+capture witness,RF,"(0, 0.25)",1,2,1,193.43999999999932,RF_shoe55~RF_saddle55,0
+capture witness,RF,"(0, -0.1)",1,2,1,39.93599999999979,RF_shoe55~RF_saddle55,0
+capture witness,RF,"(0.8, 0)",1,3,1,7.840000000000662,RF_shoe55~RF_face,0
+capture witness,RF,"(-0.8, 0)",1,3,1,7.839999999999551,RF_shoe55~Rwall,0
+guide loading without end barriers,RF,0,1,1,0,0,,0
+guide loading without end barriers,RF,0.5,1,1,0,0,,0
+guide loading without end barriers,RF,15,1,1,0,0,,0
+guide loading without end barriers,RF,35,1,1,0,0,,0
+guide loading without end barriers,RF,75,1,0,0,0,,0
+station slide after doors and roots,RB,0,16,5,0,0,,0
+station slide after doors and roots,RB,3.5,16,2,0,0,,0
+station slide after doors and roots,RB,6,16,2,0,0,,0
+station slide after doors and roots,RB,12,16,1,0,0,,0
+station slide after doors and roots,RB,20,16,1,0,0,,0
+station slide after doors and roots,RB,35,16,1,0,0,,0
+station slide after doors and roots,RB,60,16,0,0,0,,0
+station slide after doors and roots,RB,80,16,0,0,0,,0
+station slide after doors and roots,RB,110,16,0,0,0,,0
+station slide after doors and roots,RB,160,16,0,0,0,,0
+hub bench,RB,0,1,1,0,0,,0
+hub bench,RB,1,1,1,0,0,,0
+hub bench,RB,2,1,2,0,0,,0
+hub bench,RB,3,1,2,0,0,,0
+hub bench,RB,4,1,1,0,0,,0
+root open frame,RB,GR_st0root,1,0,0,0,,0
+root open frame,RB,GR_st1root,1,0,0,0,,0
+root open frame,RB,GR_st2root,1,0,0,0,,0
+root open frame,RB,GR_st3root,1,0,0,0,,0
+hub late,RB,0,1,3,0,0,,0
+hub late,RB,1,1,4,1,64.178109117422,RB_motorbolt1~Rwall,0
+hub late,RB,2,1,3,1,301.9070540099791,RB_motorbolt2~Rwall,0
+hub late,RB,3,1,3,1,98.1307758099169,RB_motorbolt3~Rwall,0
+hub late,RB,4,1,3,1,301.90705400997916,RB_motorbolt4~Rwall,0
+root late,RB,GR_st0root,1,2,1,60.38141080199583,GR_st0root~R54_TR622102,0
+root late,RB,GR_st1root,1,1,0,0,,0
+root late,RB,GR_st2root,1,3,1,226.4302905074842,GR_st2root~R54_fork,0
+root late,RB,GR_st3root,1,1,0,0,,0
+capture witness,RB,"(0, 0.25)",1,2,1,193.43999999999932,RB_shoe55~RB_saddle55,0
+capture witness,RB,"(0, -0.1)",1,2,1,39.93599999999972,RB_shoe55~RB_saddle55,0
+capture witness,RB,"(0.8, 0)",1,3,1,7.840000000000662,RB_shoe55~RB_face,0
+capture witness,RB,"(-0.8, 0)",1,3,1,7.8399999999995496,RB_shoe55~Rwall,0
+guide loading without end barriers,RB,0,1,1,0,0,,0
+guide loading without end barriers,RB,0.5,1,1,0,0,,0
+guide loading without end barriers,RB,15,1,1,0,0,,0
+guide loading without end barriers,RB,35,1,1,0,0,,0
+guide loading without end barriers,RB,75,1,0,0,0,,0
+port shut,D,0,1,2,1,1747.2000000000153,boot~D_fore_lid,0
+port open,D,0,1,1,0,0,,0
+port shut,D,2,1,2,1,2329.6000000000204,boot~D_fore_lid,0
+port open,D,2,1,1,0,0,,0
+port shut,D,4,1,2,1,2995.200000000026,boot~D_fore_lid,0
+port open,D,4,1,1,0,0,,0
+port shut,D,10,1,2,1,5542.081234745728,boot~D_fore_lid,0
+port open,D,10,1,1,0,0,,0
+lid direct,D,2,1,67,2,112.06060995354784,D_fore_lid~D_M4shell1_240 D_fore_lid~D_M4shell1_369,0
+lid direct,D,10,1,62,0,0,,0
+lid direct,D,25,1,55,0,0,,0
+lid direct,D,50,1,47,0,0,,0
+lid direct,D,100,1,14,0,0,,0
+lid direct,D,180,1,0,0,0,,0
+lid direct,D,240,1,0,0,0,,0
+port shut,U,0,1,2,1,2035.8000000000177,boot~U_fore_lid,0
+port open,U,0,1,1,0,0,,0
+port shut,U,2,1,2,1,2660.763771190774,boot~U_fore_lid,0
+port open,U,2,1,1,0,0,,0
+port shut,U,4,1,3,1,3385.597618304741,boot~U_fore_lid,0
+port open,U,4,1,2,0,0,,0
+port shut,U,10,1,4,2,6320.670875915103,boot~U_fore_lid boot~U_gate,0
+port open,U,10,1,3,1,132.24999999999994,boot~U_gate,0
+lid direct,U,2,1,62,2,112.06060995354804,U_fore_lid~U_M4shell1_240 U_fore_lid~U_M4shell1_309,0
+lid direct,U,10,1,57,0,0,,0
+lid direct,U,25,1,54,0,0,,0
+lid direct,U,50,1,53,0,0,,0
+lid direct,U,100,1,37,0,0,,0
+lid direct,U,180,1,0,0,0,,0
+lid direct,U,240,1,0,0,0,,0

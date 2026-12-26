@@ -1,0 +1,85 @@
+stage,part,possible,near,blocks,against,release
+postpone 1.85,mount_M4_0,257,3,2,"[('E5_fascia', 0.130635), ('R5_lid', 33.331513)]",0
+plate only 1.85,mount_M4_0,48,1,0,[],0
+postpone 3.0,mount_M4_0,257,3,2,"[('E5_fascia', 1.273196), ('R5_lid', 87.650435)]",0
+plate only 3.0,mount_M4_0,48,1,0,[],0
+postpone 5.0,mount_M4_0,257,3,3,"[('E5_fascia', 9.136978), ('R5_lid', 243.473431), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_0,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,mount_M4_1,257,5,1,"[('R5_lid', 33.331513)]",0
+plate only 1.85,mount_M4_1,48,1,0,[],0
+postpone 3.0,mount_M4_1,257,5,2,"[('H9_lid_rim', 0.66725), ('R5_lid', 85.517191)]",0
+plate only 3.0,mount_M4_1,48,1,0,[],0
+postpone 5.0,mount_M4_1,257,6,3,"[('H9_lid_rim', 19.194895), ('R5_lid', 220.174877), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_1,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,mount_M4_2,257,7,2,"[('H9_opticV_duct', 34.277701), ('H9_opticV_grille', 6.161108)]",0
+plate only 1.85,mount_M4_2,48,1,0,[],0
+postpone 3.0,mount_M4_2,257,7,3,"[('H9_opticV_duct', 90.431248), ('H9_opticV_fan_seal', 0.130561), ('H9_opticV_grille', 10.902506)]",0
+plate only 3.0,mount_M4_2,48,1,0,[],0
+postpone 5.0,mount_M4_2,257,7,4,"[('H9_opticV_duct', 231.544226), ('H9_opticV_fan_seal', 8.60459), ('H9_opticV_grille', 34.256373), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_2,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,mount_M4_3,257,7,2,"[('H9_opticV_duct', 46.768227), ('H9_opticV_grille', 6.328461)]",0
+plate only 1.85,mount_M4_3,48,1,0,[],0
+postpone 3.0,mount_M4_3,257,7,2,"[('H9_opticV_duct', 123.565409), ('H9_opticV_grille', 10.894535)]",0
+plate only 3.0,mount_M4_3,48,1,0,[],0
+postpone 5.0,mount_M4_3,257,7,3,"[('H9_opticV_duct', 347.26142), ('H9_opticV_grille', 38.45375), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_3,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,mount_M4_4,257,4,1,"[('R5_lid', 33.331513)]",0
+plate only 1.85,mount_M4_4,48,1,0,[],0
+postpone 3.0,mount_M4_4,257,4,1,"[('R5_lid', 87.650435)]",0
+plate only 3.0,mount_M4_4,48,1,0,[],0
+postpone 5.0,mount_M4_4,257,6,2,"[('R5_lid', 243.473431), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_4,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,mount_M4_5,257,3,2,"[('E5_fascia', 2.857594), ('R5_lid', 33.331513)]",0
+plate only 1.85,mount_M4_5,48,1,0,[],0
+postpone 3.0,mount_M4_5,257,3,2,"[('E5_fascia', 8.226433), ('R5_lid', 87.650435)]",0
+plate only 3.0,mount_M4_5,48,1,0,[],0
+postpone 5.0,mount_M4_5,257,3,3,"[('E5_fascia', 28.482809), ('R5_lid', 243.473431), ('roof', 2.714747)]",0
+plate only 5.0,mount_M4_5,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_0,257,3,0,[],0
+plate only 1.85,topflat_0,48,2,0,[],0
+postpone 3.0,topflat_0,257,3,0,[],0
+plate only 3.0,topflat_0,48,2,0,[],0
+postpone 5.0,topflat_0,257,3,2,"[('P6_saddle', 28.665196), ('roof', 2.714747)]",0
+plate only 5.0,topflat_0,48,2,2,"[('P6_saddle', 28.665196), ('roof', 2.714747)]",0
+postpone 1.85,topflat_1,257,3,1,"[('C7_blind_panel', 28.928975)]",0
+plate only 1.85,topflat_1,48,1,0,[],0
+postpone 3.0,topflat_1,257,3,1,"[('C7_blind_panel', 76.083053)]",0
+plate only 3.0,topflat_1,48,1,0,[],0
+postpone 5.0,topflat_1,257,4,2,"[('C7_blind_panel', 211.420214), ('roof', 2.714747)]",0
+plate only 5.0,topflat_1,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_2,257,2,1,"[('R5_panel_2', 51.326863)]",0
+plate only 1.85,topflat_2,48,1,0,[],0
+postpone 3.0,topflat_2,257,2,1,"[('R5_panel_2', 125.626879)]",0
+plate only 3.0,topflat_2,48,1,0,[],0
+postpone 5.0,topflat_2,257,3,3,"[('R5_lid', 19.176106), ('R5_panel_2', 329.087272), ('roof', 2.714747)]",0
+plate only 5.0,topflat_2,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_3,257,4,1,"[('R5_lid', 33.331513)]",0
+plate only 1.85,topflat_3,48,1,0,[],0
+postpone 3.0,topflat_3,257,4,1,"[('R5_lid', 87.650435)]",0
+plate only 3.0,topflat_3,48,1,0,[],0
+postpone 5.0,topflat_3,257,5,3,"[('H9_panel_3', 0.003746), ('R5_lid', 243.473431), ('roof', 2.714747)]",0
+plate only 5.0,topflat_3,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_4,257,4,1,"[('R5_lid', 44.671414)]",0
+plate only 1.85,topflat_4,48,1,0,[],0
+postpone 3.0,topflat_4,257,5,1,"[('R5_lid', 128.904993)]",0
+plate only 3.0,topflat_4,48,1,0,[],0
+postpone 5.0,topflat_4,257,7,3,"[('R5_lid', 340.25709), ('R5_pickup_6', 16.668671), ('roof', 2.714747)]",0
+plate only 5.0,topflat_4,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_5,257,3,2,"[('R5_lid', 33.331513), ('S5_upper', 4.144468)]",0
+plate only 1.85,topflat_5,48,1,0,[],0
+postpone 3.0,topflat_5,257,3,2,"[('R5_lid', 87.650435), ('S5_upper', 11.237582)]",0
+plate only 3.0,topflat_5,48,1,0,[],0
+postpone 5.0,topflat_5,257,5,3,"[('R5_lid', 243.473431), ('S5_upper', 35.843439), ('roof', 2.714747)]",0
+plate only 5.0,topflat_5,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_6,257,2,1,"[('R5_panel_6', 27.619077)]",0
+plate only 1.85,topflat_6,48,1,0,[],0
+postpone 3.0,topflat_6,257,2,1,"[('R5_panel_6', 72.635601)]",0
+plate only 3.0,topflat_6,48,1,0,[],0
+postpone 5.0,topflat_6,257,2,2,"[('R5_panel_6', 201.820901), ('roof', 2.714747)]",0
+plate only 5.0,topflat_6,48,1,1,"[('roof', 2.714747)]",0
+postpone 1.85,topflat_7,257,3,1,"[('H9_panel_7', 30.071662)]",0
+plate only 1.85,topflat_7,48,1,0,[],0
+postpone 3.0,topflat_7,257,3,1,"[('H9_panel_7', 79.090097)]",0
+plate only 3.0,topflat_7,48,1,0,[],0
+postpone 5.0,topflat_7,257,3,2,"[('H9_panel_7', 219.794092), ('roof', 2.714747)]",0
+plate only 5.0,topflat_7,48,1,1,"[('roof', 2.714747)]",0

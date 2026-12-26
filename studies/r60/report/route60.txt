@@ -1,0 +1,35 @@
+unavailable route rows [('door', 48), ('ride', 6), ('sill', 12)]
+body rows, outline points, dimensions mm 2471 17 630.0 629.7 1219.2
+verified projection rows 108
+760.0 axle symmetric yaw limit deg, 25+10 mm each side infeasible at zero spare at 5 deg -20.64
+760.0 mirror31.85 symmetric yaw limit deg, 25+10 mm each side 6.67 spare at 5 deg 7.282
+760.0 repeat31.85 symmetric yaw limit deg, 25+10 mm each side infeasible at zero spare at 5 deg -52.49
+760.0 minimax symmetric yaw limit deg, 25+10 mm each side 7.159 spare at 5 deg 9.246
+812.8 axle symmetric yaw limit deg, 25+10 mm each side 6.348 spare at 5 deg 5.76
+812.8 mirror31.85 symmetric yaw limit deg, 25+10 mm each side 12.898 spare at 5 deg 33.682
+812.8 repeat31.85 symmetric yaw limit deg, 25+10 mm each side infeasible at zero spare at 5 deg -26.09
+812.8 minimax symmetric yaw limit deg, 25+10 mm each side 13.096 spare at 5 deg 35.646
+900.0 axle symmetric yaw limit deg, 25+10 mm each side 15.535 spare at 5 deg 49.36
+900.0 mirror31.85 symmetric yaw limit deg, 25+10 mm each side 20.0 spare at 5 deg 77.282
+900.0 repeat31.85 symmetric yaw limit deg, 25+10 mm each side 8.769 spare at 5 deg 17.51
+900.0 minimax symmetric yaw limit deg, 25+10 mm each side 20.0 spare at 5 deg 79.246
+S55 2% stack direction, signed rise, paired /27 1 6.35 8
+S55 2% stack direction, signed rise, paired /27 1 12.7 0
+S55 2% stack direction, signed rise, paired /27 1 -6.35 0
+S55 2% stack direction, signed rise, paired /27 1 -12.7 0
+S55 2% stack direction, signed rise, paired /27 -1 6.35 0
+S55 2% stack direction, signed rise, paired /27 -1 12.7 0
+S55 2% stack direction, signed rise, paired /27 -1 -6.35 27
+S55 2% stack direction, signed rise, paired /27 -1 -12.7 0
+S55 leading/trailing groups 80
+G57-elevator same bytes as S55 route evidence False
+G57-edges same bytes as S55 route evidence False
+G57 consistent rows vs S55 route table, changes only [((-1, -12.7, 0.0), 14, 4), ((-1, -12.7, 0.02), 14, 4), ((1, -6.35, 0.0), 48, 40), ((1, -6.35, 0.02), 48, 38)]
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.0 6.35 80 38 40 80
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.0 12.7 4 0 0 4
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.0 -6.35 40 80 80 38
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.0 -12.7 0 4 4 0
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.02 6.35 80 29 38 80
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.02 12.7 4 0 0 4
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.02 -6.35 38 80 80 29
+G57 matched stop grade, car minus landing, board nose/tail, alight nose/tail counts of 80 0.02 -12.7 0 4 4 0

@@ -1,0 +1,8 @@
+18 independent intervals matched, each over 27 poses
+grade 0.0 common applied bounds Nm 1.60656 2.09578 controllable poses 27 midpoint error budget percent 13.214
+grade 0.02 common applied bounds Nm 2.6432 2.93392 controllable poses 27 midpoint error budget percent 5.213
+grade 0.05 common applied bounds Nm 4.39383 4.03337 controllable poses 25 midpoint error budget percent none
+minimum effective rear-right mu for common RF at 2% (RF 0.20) 0.12575
+rear mu 0.2 common range width Nm 0.29071 individually feasible 27
+rear mu 0.18 common range width Nm 0.26029 individually feasible 27
+rear mu 0.16 common range width Nm 0.16433 individually feasible 27

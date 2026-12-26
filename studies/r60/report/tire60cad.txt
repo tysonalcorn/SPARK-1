@@ -1,0 +1,14 @@
+standoff seats checked, unique gap/as-shifted gap/overlap 12 [(0.1767767, 0.0, 0.0)]
+LF_tread 40.50 from lip, gap/overlap (0.0, 22.991173)
+B53_arm 40.50 from lip, gap/overlap (4.3, 0.0)
+source 46.5 sink 1.5 (0.0, 0.360805)
+source 143 sink 1.5 (0.0, 0.774042)
+axle 143 sink 0 (1.511603, 0.0)
+axle 143 sink 1.5 (0.011603, 0.0)
+axle 143 sink 1.6 (0.0, 3.664672)
+BE relief 0 at axle 143 sink 1.6 gap/overlap (2.890576, 0.0)
+BE relief 1 at axle 143 sink 1.6 gap/overlap (2.932432, 0.0)
+Rwall both variants 156.25 sink 0 gap/overlap (2.681785, 0.0)
+Rwall both variants 156.25 sink 1.6 gap/overlap (1.082707, 0.0)
+EE57_plus2 RB face volume inside floor 65.041343
+EE58_plus2 RB face volume inside floor 71.423945

@@ -1,0 +1,29 @@
+S55_updated 111.8931701 kg 75.0 mm
+stop dry single loss with independent modulation 207/216 one survivor Nm required L/R 4.355 5.164 min incipient slide Nm 1.464
+stop poorL single loss with independent modulation 153/216 one survivor Nm required L/R 4.355 5.164 min incipient slide Nm 1.464
+stop poorR single loss with independent modulation 162/216 one survivor Nm required L/R 4.355 5.164 min incipient slide Nm 0.488
+faststop dry single loss with independent modulation 182/216 one survivor Nm required L/R 7.466 8.853 min incipient slide Nm loss of support
+faststop poorL single loss with independent modulation 80/216 one survivor Nm required L/R 7.466 8.853 min incipient slide Nm loss of support
+faststop poorR single loss with independent modulation 108/216 one survivor Nm required L/R 7.466 8.853 min incipient slide Nm loss of support
+park dry single loss with independent modulation 216/216 one survivor Nm required L/R 1.244 1.475 min incipient slide Nm 3.515
+park poorL single loss with independent modulation 216/216 one survivor Nm required L/R 1.244 1.475 min incipient slide Nm 2.772
+park poorR single loss with independent modulation 215/216 one survivor Nm required L/R 1.244 1.475 min incipient slide Nm 1.172
+door dry single loss with independent modulation 208/216 one survivor Nm required L/R 1.101 4.116 min incipient slide Nm 0.836
+door poorL single loss with independent modulation 208/216 one survivor Nm required L/R 1.101 4.116 min incipient slide Nm 0.836
+door poorR single loss with independent modulation 169/216 one survivor Nm required L/R 1.101 4.116 min incipient slide Nm 0.279
+independent bound rows 352 annular reservations blocked 24 / 24
+only an onset screen, assumed 2 percent downhill, net target 0.05g
+0.06 m/s 0 ms 3.671 mm
+0.06 m/s 15 ms 4.962 mm
+0.06 m/s 30 ms 6.314 mm
+0.06 m/s 50 ms 8.214 mm
+0.06 m/s 100 ms 13.443 mm
+0.06 m/s 200 ms 25.96 mm
+0.3 m/s 0 ms 91.774 mm
+0.3 m/s 15 ms 98.105 mm
+0.3 m/s 30 ms 104.497 mm
+0.3 m/s 50 ms 113.116 mm
+0.3 m/s 100 ms 135.145 mm
+0.3 m/s 200 ms 181.26 mm
+0.06 m/s 10 mm additional distance budget, max delay ms 102.04
+0.3 m/s 10 mm additional distance budget, max delay ms 23.628

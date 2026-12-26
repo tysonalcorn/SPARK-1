@@ -1,0 +1,19 @@
+# R60 • EE58 battery service
+
+**Keep both low bays and hold service for a captured workshop fixture.** The digital evidence does not support battery removal, autonomous swapping, charging or powered use. No test was performed on hardware.
+
+## Why the transfer still depends on a separate cradle
+
+- In both bays the lower lips begin 44 mm outboard. The first 4.8 mm at the pan corners is relieved. With a 1.8 mm downward displacement, the pan misses each channel at 48.79 mm travel and intersects at 48.81 mm. Lower returns take up a nominal 1.70 mm drop only after overlap. The raised pan's draw shoulders can move down 4.30 mm in their slots. They are not close-fitting fall arrest.
+- If all ramp support disappears, the lower lips alone cannot bracket the rearmost projected center of gravity until **over 116 mm D or 161 mm U**. This follows from 44 mm plus 75% of the 96 or 156 mm pan depth in the loss study. It is a necessary gravity-only bound, excluding rotation, upper-lip reaction and any residual chassis support. First overlap cannot demonstrate stable capture. Retain a separate secured load path through the entire stroke and return, independent of the bed, screw and channels. Prove a credible single failure at the handoff under maximum eccentric loading before accepting any service sequence.
+- The eight gate lands individually start contacting at 0.30–1.30 mm including position error. As modeled, each pan lug has **2 mm free outward motion** to the saddle even with a stationary carriage. The outward thrust collar has another 0.50 mm gap to its bearing. This is component play, not a prediction of complete pack motion. Pinning the screw cannot by itself witness takeover before keeper release. Require a positively monitored load-bearing handoff, independent travel arrest and an anchored pin reaction. Only 3 of the pedestal's 14 mm length overlaps the bed. Connection hardware and a keyed disk are unproven.
+
+## Registration under load
+
+The jack study uses different spacings than the actual mounted geometry. At simultaneous ±0.35° roll and pitch the maximum differential rises from 3.268 to 3.354 mm. This still fits the proposed adjustment range. The rigid Ø36 mm feet would have 0.311 mm edge-to-edge mismatch on a flat datum if their axes followed the tilted bed. Holding a spindle upright relative to the tilted bed instead gives over 4 mm³ interference in the nominal smooth bore gauge at 0.35° about one axis. Resolve thread engagement and a positively retained articulating support. The drawing does not establish loaded flatness.
+
+Loaded U controls the equal pitch/roll limit. Holding other levelled errors fixed, clearance vanishes at 0.0361° per axis. At 0.02° total deflection must stay below 0.2715 mm including the assumed 0.120 mm, leaving 0.1515 mm before any extra effects. The draw shoulder binds at 0.61 mm relative lateral shift despite 0.801 mm reported **blade** margin. Measure relative draw alignment throughout travel and keep the entire error stack below 0.60 mm with additional operating clearance. These zero-clearance limits are ceilings, not acceptance tolerances.
+
+## Replay
+
+Frozen EE58 SHA-256 `5d382190c1f136958eb7cf875891eec80c8465de67ad7405d6c3c4b7e8ef4cf1`. Run `python3 tilt60.py TABLES` for the numerical replay using `hardware/electrical/ee58/tables/` members mounted58.csv, fastened58.csv, angle_bound.csv, jack_target.csv, loss.csv and new_gap.csv. The relief and slot limits are geometric inputs for this replay. Add `--cad` on the original archive's extracted directory with CadQuery 2.7.0 to recheck 30 solid witnesses using sibling mounted58.step and fastened58.step, including the lug, shoulder, lip and first jack in both bays. The solid tests isolate individual pairs at specified displacements. They do not simulate a complete drop. Review fit.py, checkCAD.py, gate.py and margins.py in that study for the original geometric assumptions.

@@ -1,0 +1,25 @@
+basis,solids,location,SL_size,pivot_deg,datumX,datumZ,OD,ID,axial,outer_abs_y,pairs,hits,overlap_sum_mm3,obstructions,release
+S55,2471,LF,09,-1.09,176.0,75.0,86,43,21,280,10,8,20933.337,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,10,-1.09,176.0,75.0,105,58,21,280,12,11,25143.642,P9_L_back2 P9_L_back3 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,12,-1.09,176.0,75.0,127,63,29.3,288.3,17,14,42280.644,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop1 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,09,0,176.0,75.0,86,43,21,280,10,8,19657.437,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,10,0,176.0,75.0,105,58,21,280,12,11,22390.32,P9_L_back2 P9_L_back3 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,12,0,176.0,75.0,127,63,29.3,288.3,17,10,39065.176,P9_L_back2 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,09,1.09,176.0,75.0,86,43,21,280,12,9,17758.281,P9_L_back3 P9_L_lid2 P9_L_lid3 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,10,1.09,176.0,75.0,105,58,21,280,12,10,20166.229,P9_L_back2 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,LF,12,1.09,176.0,75.0,127,63,29.3,288.3,13,9,36961.98,P9_L_back2 P9_L_lid2 P9_L_lid3 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+S55,2471,RF,09,0,176.0,75.0,86,43,21,280,10,8,19657.437,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+S55,2471,RF,10,0,176.0,75.0,105,58,21,280,12,11,22390.315,P9_R_back2 P9_R_back3 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+S55,2471,RF,12,0,176.0,75.0,127,63,29.3,288.3,17,10,39065.177,P9_R_back2 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+S55,2471,LB,09,-1.09,-198.0,75.0,86,43,21,280,2,2,10818.774,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,10,-1.09,-198.0,75.0,105,58,21,280,2,2,13503.132,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,12,-1.09,-198.0,75.0,127,63,29.3,288.3,2,2,19840.05,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,09,0,-198.0,75.0,86,43,21,280,2,2,11183.847,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,10,0,-198.0,75.0,105,58,21,280,2,2,13787.72,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,12,0,-198.0,75.0,127,63,29.3,288.3,2,2,20295.469,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,09,1.09,-198.0,75.0,86,43,21,280,2,2,11571.837,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,10,1.09,-198.0,75.0,105,58,21,280,2,2,14074.743,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,LB,12,1.09,-198.0,75.0,127,63,29.3,288.3,2,2,20671.615,W9_L_heel_tab W9_L_tail_door,0
+S55,2471,RB,09,0,-198.0,75.0,86,43,21,280,2,2,11183.847,W9_R_heel_tab W9_R_tail_door,0
+S55,2471,RB,10,0,-198.0,75.0,105,58,21,280,2,2,13787.72,W9_R_heel_tab W9_R_tail_door,0
+S55,2471,RB,12,0,-198.0,75.0,127,63,29.3,288.3,2,2,20295.469,W9_R_heel_tab W9_R_tail_door,0

@@ -1,0 +1,17 @@
+lid direct 14 staged overlaps 0
+root late 16 staged overlaps 0
+station slide after doors and roots 40 staged overlaps 0
+lid tool samples 8
+A36 stage plate only 1.85 clear 14 of 14
+A36 stage plate only 3.0 clear 14 of 14
+A36 stage plate only 5.0 clear 0 of 14
+A36 stage postpone 1.85 clear 1 of 14
+A36 stage postpone 3.0 clear 1 of 14
+A36 stage postpone 5.0 clear 0 of 14
+two fixed-height upper M4 seats have positive overlap at 0.05 mm radial shift
+L one shoe upper J within constant 17MPa assumption 2.0583 vs single-shoe allocation J [3.8146, 4.1543, 5.1736]
+L conditional 2mm arrest net bending screen MPa 253.894 at x mm 10
+R one shoe upper J within constant 17MPa assumption 3.0874 vs single-shoe allocation J [3.8146, 4.1543, 5.1736]
+R conditional 2mm arrest net bending screen MPa 170.597 at x mm 10
+shoe overlaps with pivot and idler screens satisfied 16 of 32 selected witnesses
+12.7 rise, nose first, cursor 156, first sampled interference at sink mm 0.7

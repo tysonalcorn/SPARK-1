@@ -1,0 +1,11 @@
+EE58 upright inert screens. Outward and vertical in mm. No release.
+48 keeper first overlaps 0.3003 to 1.3003 mm
+D outward lug float 2.00, added thrust clearance 0.50, pinstand footprint 3.00 of 14.00
+D first lip 48.80, fall 1.70, full CG range inside lower returns only after 116.00 travel
+D base clearance 0.17245, zero at equal roll and pitch 0.04058 deg, total flex ceiling 0.29245
+D jack differential 3.3537 vs table 3.2682, foot edge mismatch 0.3110 at combined tilt
+U outward lug float 2.00, added thrust clearance 0.50, pinstand footprint 3.00 of 14.00
+U first lip 48.80, fall 1.70, full CG range inside lower returns only after 161.00 travel
+U base clearance 0.15150, zero at equal roll and pitch 0.03608 deg, total flex ceiling 0.27150
+U jack differential 3.3537 vs table 3.2682, foot edge mismatch 0.3110 at combined tilt
+Draw shoulder lateral nominal 0.60, down 4.30. No credit for a sliding screw as independent capture.

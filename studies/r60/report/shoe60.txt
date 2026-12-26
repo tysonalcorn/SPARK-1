@@ -1,0 +1,7 @@
+S55 native bodies 2471
+LF_shoe55 mm3 nominal, down 0.01, up 0.14, up 0.16, out 0.69, out 0.71 0.0 2.6624 0.0 12.896 0.0 0.784
+RF_shoe55 mm3 nominal, down 0.01, up 0.14, up 0.16, out 0.69, out 0.71 0.0 3.9936 0.0 19.344 0.0 0.784
+LB_shoe55 mm3 nominal, down 0.01, up 0.14, up 0.16, out 0.69, out 0.71 0.0 2.6624 0.0 12.896 0.0 0.784
+RB_shoe55 mm3 nominal, down 0.01, up 0.14, up 0.16, out 0.69, out 0.71 0.0 3.9936 0.0 19.344 0.0 0.784
+shared loss one LB -24 24 LB_saddle55 floor gap mm and intersection mm3 -5.43915 7162.77136
+shared loss two LF RF -24 -24 B53_arm floor gap mm and intersection mm3 -2.23531 996.9427
