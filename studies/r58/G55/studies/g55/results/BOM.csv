@@ -1,0 +1,34 @@
+path,description,n,net_kg,unit_USD,reference,partial_USD,installed_delta,status,release
+mechanical,6061 34x35x55.9,2,0.3208064,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,6061 bar 24x24x346,1,0.50552666,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,6061 fitted 31.25x31.75x35,2,0.16334806,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,6061 rear ear pair handed 167x16x114,2,0.63706604,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,6061 square tube 38.1x3.175x470,1,0.5443632,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,ISO4762 M8x120 8.8,4,0.21882688,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,ISO7089 M8,12,0.02195148,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,M6x30 socket,8,0.07878368,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,M8 13AF locking gauge 8.4,4,0.02534544,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,M8x22 availability open,4,0.06414992,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,Matching hanger 65x20x120,2,0.35049478,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,One new metal plate 220x270x16,1,1.34642138,TBD,G55 CAD,TBD,yes,unqualified,0
+retire,RETIRE C30_crossmember,1,-1.32849816,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE M53_tube,1,-0.53459037,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE M8x110,4,-0.20304352,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE bush,4,-0.05770624,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE post,4,-0.28381356,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE root boss fastener,8,-0.06102736,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE spacer,8,-0.26281752,TBD,G55 CAD,TBD,yes,replaces prior,0
+retire,RETIRE washer,12,-0.01341588,TBD,G55 CAD,TBD,yes,replaces prior,0
+mechanical,SKF PCM 121412 E,2,0.0072,TBD,G55 CAD,TBD,yes,unqualified,0
+mechanical,custom f7 pin D12x50 M10x14,2,0.14004302,TBD,G55 CAD,TBD,yes,unqualified,0
+all,b-drives eWheel S GA05 48V 400W Ø140x44,4,20,TBD,S,TBD,no,"reference only, excluded and overlapping",0
+all,Blickle HTH 80x30/12-27K retained,2,TBD,103.4,H,206.8,no,"reference only, excluded and overlapping",0
+all,B30 protected 13S6P stationary candidate,2,12,TBD,E,TBD,no,"reference only, excluded and overlapping",0
+material reference,6061-T6511 flat 1x4x12 inch yoke blank only,1,TBD,23.15,Y,23.15,no,"reference only, excluded and overlapping",0
+A,Technosoft P025.027.E201,4,TBD,TBD,T,TBD,no,"reference only, excluded and overlapping",0
+A,Pilz 751500,2,0.514,1043,P,2086,no,"reference only, excluded and overlapping",0
+B,SBLG2360T dual,2,0.43,655,R,1310,no,"reference only, excluded and overlapping",0
+B,SBSM1360V-M1000,4,0.676,315,R,1260,no,"reference only, excluded and overlapping",0
+C,E-2D-F3 dual,2,TBD,TBD,S,TBD,no,"reference only, excluded and overlapping",0
+C,independent brake monitoring and supply,1,TBD,TBD,TBD,TBD,no,"reference only, excluded and overlapping",0
+offboard-only,impact instrumentation and guided safety fixture,1,TBD,TBD,TBD,TBD,no,"reference only, excluded and overlapping",0

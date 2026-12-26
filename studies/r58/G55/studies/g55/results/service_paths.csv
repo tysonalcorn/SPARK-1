@@ -1,0 +1,53 @@
+stage,tool,block,obs,release
+carrier,K55_L0_driver,0,,0
+carrier,K55_L0_socket,0,,0
+carrier,K55_L0_down,0,,0
+carrier,K55_L1_driver,0,,0
+carrier,K55_L1_socket,0,,0
+carrier,K55_L1_down,0,,0
+carrier,K55_R0_driver,0,,0
+carrier,K55_R0_socket,0,,0
+carrier,K55_R0_down,0,,0
+carrier,K55_R1_driver,0,,0
+carrier,K55_R1_socket,0,,0
+carrier,K55_R1_down,0,,0
+carrier,journal_hex_0,0,,0
+carrier,journal_hex_1,0,,0
+carrier,journal_pin_driver,0,,0
+carrier,keeper_hex_0,0,,0
+carrier,keeper_hex_1,0,,0
+carrier,keeper_pin_driver,0,,0
+carrier,LB_driver0,0,,0
+carrier,LB_driver1,0,,0
+carrier,LB_driver2,0,,0
+carrier,LB_driver3,0,,0
+carrier,RB_driver0,0,,0
+carrier,RB_driver1,0,,0
+carrier,RB_driver2,0,,0
+carrier,RB_driver3,0,,0
+frame,K55_L0_driver,5,E54_EE54bridge E54_U_plate rail49_L1 rib-01 tray49,0
+frame,K55_L0_socket,0,,0
+frame,K55_L0_down,6,E54_EE54bridge E54_U_plate J11 rail49_L1 rib-01 tray49,0
+frame,K55_L1_driver,1,rib-01,0
+frame,K55_L1_socket,0,,0
+frame,K55_L1_down,1,rib-01,0
+frame,K55_R0_driver,5,E54_EE54bridge E54_U_plate rail49_R1 rib-01 tray49,0
+frame,K55_R0_socket,0,,0
+frame,K55_R0_down,6,E54_EE54bridge E54_U_plate J1-1 rail49_R1 rib-01 tray49,0
+frame,K55_R1_driver,3,rib-01 rib-01_R_gusset rib-01_R_rail_nut,0
+frame,K55_R1_socket,0,,0
+frame,K55_R1_down,4,rib-01 rib-01_R_gusset rib-01_R_rail_M5 rib-01_R_rail_nut,0
+frame,journal_hex_0,0,,0
+frame,journal_hex_1,3,cold0 rib-00 tray49,0
+frame,journal_pin_driver,0,,0
+frame,keeper_hex_0,0,,0
+frame,keeper_hex_1,4,S48_lug_0_42 cold0 rib-00 tray49,0
+frame,keeper_pin_driver,0,,0
+frame,LB_driver0,1,W9_L_tail_door,0
+frame,LB_driver1,1,W9_L_tail_door,0
+frame,LB_driver2,1,W9_L_mid_door,0
+frame,LB_driver3,1,W9_L_mid_door,0
+frame,RB_driver0,1,W9_R_tail_door,0
+frame,RB_driver1,1,W9_R_tail_door,0
+frame,RB_driver2,1,W9_R_mid_door,0
+frame,RB_driver3,1,W9_R_mid_door,0

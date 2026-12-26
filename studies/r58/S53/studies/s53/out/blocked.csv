@@ -1,0 +1,13 @@
+end,stage,id,obstacle,mm3,release
+bench,late,L_toe_192,L_keeper,1139.0904901,0
+bench,late,L_toe_225,L_keeper,1139.0904901,0
+bench,late,R_toe_192,R_keeper,1139.0904901,0
+bench,late,R_toe_225,R_keeper,1139.0904901,0
+N,shim_rise,N52_L154_shim,S9_cap1,15.0,0
+N,shim_fall,N52_L154_shim,Lwall,9.0,0
+N,shim_rise,N52_L196_shim,S9_cap1,15.0,0
+N,shim_rise,N52_R154_shim,S9_cap0,15.0,0
+N,shim_fall,N52_R154_shim,Rwall,9.0,0
+N,shim_rise,N52_R196_shim,S9_cap0,15.0,0
+A,shim_fall,A52_L-226_shim,Lwall,27.0,0
+A,shim_fall,A52_R-226_shim,Rwall,27.0,0

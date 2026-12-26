@@ -1,0 +1,18 @@
+fill vertical gap, X67 bore flat rim mm 0.0 -0.375
+legacy arm+centres loss static N, gravity J, edge reserve at 6/8/14 mm total drop 806.58684 4.53678 3.01068 2.21099 -0.1881
+extra drop until contact lost mm 7.5296
+2 mm load N and outer drilled section MPa 6149.95 177.08
+seat N/mm, factored bolt N, weighted stroke mm, beam-only linear peak N, bend MPa 90000 14070.9464 1.4853 6988.909 201.2313
+seat N/mm, factored bolt N, weighted stroke mm, beam-only linear peak N, bend MPa 210000 13256.7098 1.4006 7169.9364 206.4436
+seat N/mm, factored bolt N, weighted stroke mm, beam-only linear peak N, bend MPa 600000 12978.9215 1.2874 7439.3998 214.2022
+B30 placed kg, CG mm 110.5056 8.1888 -24.3068 341.0989
+FL air gap, BL movement at tread, keeper travel used vs 1.55 mm 2.0414 -0.0929 0.0262
+pivot Nmm; BL bridge front heel N; grip N vs grade N -2000 6.972 145.476 513.198 417.828 4.183 21.669
+pivot Nmm; BL bridge front heel N; grip N vs grade N 0 14.379 154.725 506.828 407.54 8.628 21.669
+pivot Nmm; BL bridge front heel N; grip N vs grade N 2000 21.787 163.975 500.458 397.253 13.072 21.669
+minimum favorable pivot moment Nm for scalar grade only 5.869
+FL demand N locked vs full keeper travel, unload and keeper limits mm 8.0975 -3.8272 3.7391 5.5063
+placed arm and centers with articulated axle, trial and elastic N, elastic MPa, 65% preload fallback N at assumed 2 mm 7530.0524 7855.635 226.1869 23663.1937
+placed arm and centers with articulated axle, trial and elastic N, elastic MPa, 65% preload fallback N at assumed 2 mm 7530.0524 8375.4151 241.1529 23663.1937
+challenge arm and centers with articulated axle, trial and elastic N, elastic MPa, 65% preload fallback N at assumed 2 mm 7684.6102 7944.6054 228.7486 23866.0508
+challenge arm and centers with articulated axle, trial and elastic N, elastic MPa, 65% preload fallback N at assumed 2 mm 7684.6102 8469.7651 243.8695 23866.0508

@@ -1,0 +1,45 @@
+# Matched drive and restraint comparison
+
+**Keep the 629.7 mm exterior and four powered stations as the common packaging target. Do not select a suspension yet.** The first decision is how to retain two separated, braked reactions during a fault. One-sided traction cannot counter yaw. The passive catches can keep the body upright while unloading the only tire that could still brake it.
+
+## Same challenge for both architectures
+
+[grip58.py](grip58.py) resolves two free longitudinal force components by polygon clipping using four individual tire reactions. This is independent of the studies' force optimizers. At the 6.35 mm rise and 31.75 mm gap it assigns the extra unsupported depression from half the gap, a 7% equivalent longitudinal resistance on level ground, optional uphill grade, and a 1.5 multiplier on tire and drive demands. The model grants continuously adjustable force allocation and no drag at the passive rollers. Each step sweep covers nine parked CG offsets (0 and ±24 mm along both axes), three pivot moments (0 and ±2 N·m), and six entry phases. This is a grid, not a probability distribution.
+
+| 500 g object, four 5 kg drive estimates | S53 side beam | K55 receiver + G55 rear beam |
+|---|---:|---:|
+| Level, grip 0.60 | 162/162 | 149/162 |
+| 2% uphill, grip 0.60 | 97/162 | 131/162 |
+| Minimum uniform grip across level grid | 0.59995 | 0.65997 |
+| Minimum uniform grip across uphill grid | 0.66394 | 0.71390 |
+| 2% descent and 0.05 g stop, one surviving diagonal, grip 0.60 | 45/54 | 54/54 |
+| Same stop with 0.20/0.60 split in either direction | 54/108 | 48/108 |
+| Complete right brake loss, uniform 0.60, all tires touching | 0/27 | 0/27 |
+
+The side beam's full level result disappears when the signed pivot disturbance bound reaches **2.016 N·m**. At 2.0146 N·m it still passes this grid. That leaves only about 0.015 N·m beyond the assumed 2.0, equivalent to 0.07 N at 221 mm. Include bearing friction, harness return, seals, joint preload, inertia and alignment in a single measured budget. Even setting the pivot moment to zero gives only 33/54 uphill for the side beam and 50/54 on level ground for the rear. Favor the side beam only as the next *level* kinematic reference.
+
+### A bound that applies even to a perfect equalizer
+
+At 2% uphill with the CG 24 mm aft of nominal and both rear tires on the compound lip, the S53 source mass requires **65.32% of the normal load on the trailing axle**. Relax all pivot and left-right constraints and assume only the four driven wheels are touching. For a local edge angle with cosine c and sine s, use t = μ / 1.5. The rear axle supplies at most (t c − s) / (c + t s) times its vertical support. The front supplies at most t. At μ = 0.60 the combined upper bound is 0.0682 of normal weight, below the required 0.0900. This reproduces the [source boundary](../S53/studies/s53/out/boundary.csv) without its optimizer. Even a frictionless rear pivot alone cannot close the grade case. It would need at least μ = 0.63592, or a forward shift of 14.815 mm (1.64 kg·m) before imposing the actual linkage. These are necessary limits only. Such a shift could worsen front catch loads or braking. No relocation is assumed.
+
+### When the backup roller hits first
+
+The nominal grid cannot certify a crossing. The [independent lip equilibrium](edge58.txt) reproduced the S53 −1° witness at longitudinal coordinate −201 mm. In the vertical model the front right tire rises **0.512 mm** and the nose carries 482 N. I then moved reactions to the far lip, allowed signed braking and drive on the remaining three tires, and set the freely rolling nose tangent to zero. The lip opposes travel by 0.414 N per newton of vertical load at the nose.
+
+For zero pivot moment and 7% equivalent resistance, ignoring yaw gives a minimum grip coefficient of 0.583. Requiring longitudinal forces to balance yaw raises that to **0.753** with the same 1.5 force reserve. At grip 0.60 every longitudinal allocation leaves at least **13.54 N·m** of yaw moment at zero pivot moment. Even removing the 7% resistance still needs 0.724 for this planar balance. The exercise uses the S53 source mass without the SKF substitution. It excludes tire compliance and lateral tire or roller reactions. A physical design could generate lateral forces, but must show how that extra couple is produced inside the combined grip limit. Moving past the static lip under uncontrolled yaw is unacceptable.
+
+The separate [catch calculation](catch.txt) removes both arm-side ground contacts, keeps both center rollers and the arm-side bridge, and lets the free joint seek equilibrium. At 2% descent under the nominal parked CG, with a favorable 2 N·m pivot moment and grip 0.60, the side design can supply 18.37 N against 21.73 N needed for gravity alone. The rear provides 13.07 N against 21.67 N. The other tire clears the floor by 1.54 or 2.04 mm, respectively. Even granting enough scalar force leaves a yaw deficit near 5.7 N·m. No horizontal restraint is credited to an idler. This is a static counterexample under explicit assumptions, independent of motor capacity.
+
+## Contact, joint travel and real component limits
+
+- The [nose replay](nose.txt) recovers the original grid at its own pitch and checks at 0.01 mm travel spacing. At −1° the side design's leading safety wheel already enters the sill by 0.417 mm in the height construction. The rear design retains 0.066 and 0.053 mm at ±2° on centerlines. A crowned drive contacting at center with the 40 mm wide nose roller contacting at its leading edge gives **−0.145 and −0.163 mm**. Modeling both leading edges instead restores positive values. These are potential extra contacts requiring loaded tread shape and multi-contact analysis, not permitted approach angles. The [Tellure wheel ratings](https://www.tellurerota.com/static/PDF/PDF_EN/scheda_tecnica_622102_en.pdf) do not specify shock absorption here.
+- S53 requires 0.969° of travel. At the aft pin, 0.20 mm adverse registration leaves 0.014 mm, and 0.25 mm binds. The [overtravel table](../S53/studies/s53/out/overtravel.csv) already intersects the rear structure under a negative 0.5 mm aft stroke. The 2 mm trial with a lower 7.03 kN force cannot be assumed available. The nominal aft 0.5 mm case is 14.57 kN and 665 MPa before concentration. Demonstrate controlled energy absorption before interference.
+- [SKF 6004-2Z](https://www.skf.com/uk/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-6004-2Z) is a candidate radial bearing, not an impact-qualified wheel joint. The [earlier data sheet](https://assets.alliedelec.com/image/upload/v1644405381/Datasheets/8f3aae4dfb29364a1dc24bf3d50e4607.pdf#page=1) gives a 23.2–27.1 mm shaft shoulder, 38.8 mm maximum housing abutment and 0.6 mm fillet limit. Nominal abutment diameters alone do not establish clearance or coaxiality. With centers at 158 and 203 mm the outer bearing reaction to a pure vertical force at 236 mm is 1.73 times that force, or 2.22 at 258 mm. This simplified lever check omits unsprung mass and other reactions. Verify both seats, thermal fit, clamp path, axial retention and combined load history.
+- G55's two [PCM 121412 E sleeves](https://www.tme.eu/Document/2f6d25a299334ff0bec0766dec9aec55/206.pdf#page=2) have centers only 12 mm apart. The absolute pitch bound of 81.06 N·m needs a 6.76 kN reaction couple per side. At 6 mm shaft radius, even a 0.03 sliding coefficient gives about 2.43 N·m drag for the couple. At 0.25 it gives 20.3. This upper loading construction exceeds the 59.95 N·m signed solution maximum. Neither value is a measured breakaway moment. Do not assume a ±2 N·m bound. See the [rear receiver analysis](mech55.md).
+- The [b-drives 48 V eWheel S catalog](https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=7) gives 34 N·m nominal and 103 peak. At a trial 65% gearbox efficiency, 7.6 Arms × 0.167 N·m/Arms × 7360/247 gives 24.58 N·m after losses. This conservative cap is separate from rated torque, bus current and parking torque. The [parking function](https://b-drives.com/wp-content/uploads/b-drives_intralogistics_04_2023.pdf#page=11) and family limits cannot substitute for a specified brake variant and dynamic stop rating. Obtain net assembly mass, mounting and pilot drawing, phase and DC curves at crawl, wheel and gearbox side loads, brake application torque versus speed, hot delay, energy per stop, duty, lead exit and loss-of-supply behavior before selecting any option.
+
+## Decisive next gate
+
+Keep the batteries low. A candidate should demonstrate load sharing through the actual permitted stroke, a **second independently braked support on the unloaded side** or equivalent rated restraint with a yaw load path, and a means to stop and remain held after loss of one branch. Model the extra contact and actuator paths with their real clearances and cold supply before revisiting a door, elevator or mission. Use a contained, separately supported qualification plan for later consideration. No drive, bench, assembly or stop test is authorized.
+
+

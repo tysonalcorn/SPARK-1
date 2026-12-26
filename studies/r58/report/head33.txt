@@ -1,0 +1,9 @@
+F bare 3.671340 kg, incl controller allocation 3.671340 kg
+D2 bare 8.277022 kg, incl controller allocation 9.117022 kg
+F inspection: alternating 865.2 N, adjacent 2400.2 N. Without 84 mm shear term 2093.1 N. Above 2 kN 6/20.
+D2 720 stops. Sustained fault, 25 ms and 22 Nm: 38.244 deg, 11.655 J.
+At 0.25 rpm, 25 ms brake step, 11 Nm trial: 12 Nm fault cutoff by 5.510 ms for 10 deg.
+At 0.25 rpm, 25 ms brake step, 16.5 Nm trial: 12 Nm fault cutoff by 9.590 ms for 10 deg.
+At 0.25 rpm, 25 ms brake step, 22 Nm trial: 12 Nm fault cutoff by 12.232 ms for 10 deg.
+D2 gap 0.350 mm, 3/28 in band. +20 K spindle only: 0.00683 mm left, 0.0087 deg allowable cant.
+D2 two surviving M5 stations at 22 Nm: proxy 289.47 N, pure couple 334.26 N each. All release gates held.

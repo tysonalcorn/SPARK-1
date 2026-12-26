@@ -1,0 +1,63 @@
+key,value,unit,screen,release
+outerN,843.5952140484025,N,"over feasible points, no impact",0
+innerN,407.52371322184314,N,"over feasible points, no impact",0
+rootNm,48.7769981389588,Nm,"over feasible points, no impact",0
+nominalMPa,62.10480290399578,MPa,"over feasible points, no impact",0
+pry30N,1625.8999379652932,N,"over feasible points, no impact",0
+C0ratio,5.903305183656798,ratio,"over feasible points, no impact",0
+peak_F0.5,11039.688421408933,N,one stop energy challenge,0
+stress_F0.5,504.2323027732844,MPa,cantilever nominal combined before stress concentrations,0
+peak_F2,4132.708582221514,N,one stop energy challenge,0
+stress_F2,188.75941834221803,MPa,cantilever nominal combined before stress concentrations,0
+peak_B0.5,14568.635377499817,N,one stop energy challenge,0
+stress_B0.5,665.415207771194,MPa,cantilever nominal combined before stress concentrations,0
+peak_B2,7033.748280204453,N,one stop energy challenge,0
+stress_B2,321.26297021003086,MPa,cantilever nominal combined before stress concentrations,0
+fixedFloor0.07,1.5882847850356916,Nm,parked with offsets,0
+fixedTop0.07,1.0268691805609367,Nm,parked with offsets,0
+proportional0.07,2.685022931963268,Nm,parked with offsets,0
+surviving0.07,3.176569570071383,Nm,parked with offsets,0
+all0.07uniform,5,/5,parked adjustable ideal,0
+all0.07split,10,/10,parked adjustable ideal,0
+A0.07uniform,5,/5,parked adjustable ideal,0
+A0.07split,10,/10,parked adjustable ideal,0
+B0.07uniform,3,/5,parked adjustable ideal,0
+B0.07split,0,/10,parked adjustable ideal,0
+left0.07uniform,0,/5,parked adjustable ideal,0
+left0.07split,0,/10,parked adjustable ideal,0
+right0.07uniform,0,/5,parked adjustable ideal,0
+right0.07split,0,/10,parked adjustable ideal,0
+LF0.07uniform,5,/5,parked adjustable ideal,0
+LF0.07split,10,/10,parked adjustable ideal,0
+RF0.07uniform,3,/5,parked adjustable ideal,0
+RF0.07split,3,/10,parked adjustable ideal,0
+LB0.07uniform,5,/5,parked adjustable ideal,0
+LB0.07split,5,/10,parked adjustable ideal,0
+RB0.07uniform,5,/5,parked adjustable ideal,0
+RB0.07split,10,/10,parked adjustable ideal,0
+fixedFloor0.1,2.2689782643367025,Nm,parked with offsets,0
+fixedTop0.1,0.26988354851927127,Nm,parked with offsets,0
+proportional0.1,4.027878686251799,Nm,parked with offsets,0
+surviving0.1,4.537956528673405,Nm,parked with offsets,0
+all0.1uniform,5,/5,parked adjustable ideal,0
+all0.1split,10,/10,parked adjustable ideal,0
+A0.1uniform,5,/5,parked adjustable ideal,0
+A0.1split,3,/10,parked adjustable ideal,0
+B0.1uniform,2,/5,parked adjustable ideal,0
+B0.1split,0,/10,parked adjustable ideal,0
+left0.1uniform,0,/5,parked adjustable ideal,0
+left0.1split,0,/10,parked adjustable ideal,0
+right0.1uniform,0,/5,parked adjustable ideal,0
+right0.1split,0,/10,parked adjustable ideal,0
+LF0.1uniform,5,/5,parked adjustable ideal,0
+LF0.1split,5,/10,parked adjustable ideal,0
+RF0.1uniform,2,/5,parked adjustable ideal,0
+RF0.1split,2,/10,parked adjustable ideal,0
+LB0.1uniform,5,/5,parked adjustable ideal,0
+LB0.1split,5,/10,parked adjustable ideal,0
+RB0.1uniform,5,/5,parked adjustable ideal,0
+RB0.1split,8,/10,parked adjustable ideal,0
+required,0.969249390904065,deg,45 terrain profiles,0
+overTravel,0,/45,rigid height-only geometry,0
+rollers,22,/45,additional contact,0
+plateClear,1.598018188341502,mm,face and arm low corners,0

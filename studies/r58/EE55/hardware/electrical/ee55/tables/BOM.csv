@@ -1,0 +1,59 @@
+id,category,action,description,EE54_qty,trial_qty,unit,stock_pack,USD_each,USD_group,price_basis,source,condition,release
+B30,reference,retain,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,2,2,ea,1,649.99,1299.98,catalog reference 2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc,"U and D independent, charger included, exact keyed SKU and orientation held",0
+FMAIN,branch,retain,LP-CC-30,2,2,ea,1,98.98,197.96,catalog reference 2026-12-26,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html,Fault SCCR coordination unknown,0
+FMNT,branch,retain,USCC1,2,2,ea,1,54.59,109.18,catalog reference 2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,DC pairing and location open,0
+A-AUX,branch,retain,TEP 200-4815WIRCMF,1,1,ea,1,265.50,265.50,catalog reference 2026-12-26,https://us.rs-online.com/product/traco-power/tep-200-4815wircmf/70421897/,D aux only. Previous single unit price before freight and stock confirmation,0
+A-CA,branch,retain,CA1-B0-12-620-121-D,2,2,ea,1,17.05,34.10,catalog reference 2026-12-26,https://us.rs-online.com/product/carling-technologies/ca1-b0-12-620-121-d/72424815/,Supplementary only. RS attributes inconsistent verify suffix before selection,0
+CHG,reference,retain,54.6 V 5 A OEM charger,2,2,ea,TBD,TBD,TBD,open or bundled,https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812,"included with B30, count once per exact pack",0
+WDRV,reference,replace qty,iGVD71 BX-CAN-STO P025.027.E201,2,4,ea,TBD,TBD,TBD,open or bundled,sources.md,four conditional channels already booked in S52 Q. verify variant and heat plate,0
+SRC,reference,retain,Factory-keyed SB50 discharge and XT60 charge with OEM leads,2,2,ea,TBD,TBD,TBD,open or bundled,ee54-prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+MAIN,protection,retain,"Two-channel interruption, local fusing, precharge, bleed and DC isolator sets",2,2,ea,TBD,TBD,TBD,open or bundled,ee54-prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+RET,protection,retain,"Capture, guard, rail, service support and interlock sets",2,2,ea,TBD,TBD,TBD,open or bundled,ee54-prior.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+CHOLDER,branch,retain,USCC1 local MPQ fuseholder,2,2,ea,1,54.59,109.18,catalog reference 2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,one retained U MPQ holder and one redirected to Y local 5 A fuse. Qualification open,0
+TERMINAL,branch,replace qty,"Phoenix 1868076 MKDS 5/2-7,62",4,2,ea,TBD,TBD,TBD,open or bundled,https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-5-2-762-1868076,backorder reference. Adjacent part prices excluded,0
+WIRE,branch,replace qty,Alpha Wire 3080,8,4,stub,TBD,TBD,TBD,open or bundled,https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=3080,short stubs only for retained MPQ. Not full harness,0
+FAN-D,branch,retain,Noctua NF-A4x10 24V PWM,2,2,ea,TBD,TBD,TBD,open or bundled,https://www.noctua.at/en/products/nf-a4x10-24v-pwm/specifications,"40x40x10 mm tach, validate D24 in spec incl startup",0
+FAN-U,branch,retain,Noctua NF-A4x10 5V PWM,2,2,ea,TBD,TBD,TBD,open or bundled,https://www.noctua.at/en/products/nf-a4x10-5v-pwm/specifications,"separately keyed U5 only, reserve current",0
+TIE,branch,retain,M3 connection at existing holes plus sleeve and nut,4,4,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+SHIELD,branch,retain,fan guard and mount,2,2,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+CE,branch,retain,"isolated thermal, bonded shield, harness clamps and barriers",1,1,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+BUS,protection,retain,U and D reverse isolation plus dump and branch overvoltage interruption,2,2,set,TBD,TBD,TBD,open or bundled,wiring.md,bundled protection requirement. Chopper comparison below replaces portion only,0
+A-HOLD,protection,retain,two independent power cuts and passive restraint for each of arm and head,2,2,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+BRAKE,protection,retain,independent dynamic and parking restraint system with monitoring,1,1,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+SAFE,protection,retain,local fused control power and supervision including LV protection,2,2,set,TBD,TBD,TBD,open or bundled,ee54-prior.md,open drawing and performance,0
+MPQ,branch,replace qty,Murata MPQ700-50V14-D48NBMC,2,1,ea,1,94.52,94.52,catalog reference 2026-12-26,https://www.mouser.com/en/c/power/dc-dc-converters/?output+power=700+W,Distributor listing reference only. Verify exact suffix. Tariff may apply,0
+FAST,branch,replace qty,KLKR030.T fast CC 300 Vdc,2,1,ea,1,32.86,32.86,catalog reference 2026-12-26,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,"US catalogue search result each. Factory pack 10. Verify quantity, holder, selectivity, DC test conditions",0
+TF,branch,retain,KLKR020.T 20 A fast CC + separate matched holder,1,1,set,TBD,TBD,TBD,open or bundled,decision.md,"TEP input, holder quantity additional. Verify permitted device",0
+UDECK,branch,retain,124 x 142 x 3 U plate,2,2,ea,TBD,TBD,TBD,open or bundled,decision.md,Bottom bridge and isolated upper spreader. Keep TIE once,0
+TPOST,branch,retain,"U posts with 16 mm stand-off, collars and M3 hardware",4,4,ea,TBD,TBD,TBD,open or bundled,decision.md,Remove previous long studs,0
+TBOLT,branch,replace qty,TEP M4 mounting station,4,8,ea,TBD,TBD,TBD,open or bundled,decision.md,four per TEP. stations include nuts. D and Y,0
+CARD54,branch,replace qty,"114 x 82 x 3 insulated carrier, factory assembled",2,1,ea,TBD,TBD,TBD,open or bundled,decision.md,"No routing, production, insulation or component selection approval",0
+MPAD,branch,replace qty,MPQ insulating thermal interface,2,1,ea,TBD,TBD,TBD,open or bundled,decision.md,0.3 mm gauge,0
+HOLE,branch,replace qty,MPQ M3 short case screw station,8,4,ea,TBD,TBD,TBD,open or bundled,decision.md,Engagement and compression gauge only,0
+POST,branch,replace qty,14.7 mm post + M3 through station,8,4,ea,TBD,TBD,TBD,open or bundled,decision.md,Four per carrier,0
+CIN,branch,replace qty,UPM2A271MHD 270 uF 100V,2,1,ea,TBD,TBD,TBD,open or bundled,decision.md,"Case length, offset, ripple and surge unverified",0
+COUT,branch,replace qty,RPF1018331M063K polymer trial quantity,10,5,ea,TBD,TBD,TBD,open or bundled,decision.md,Compare 5 x 330 uF per board. Validate network with supplier,0
+FILT,branch,replace qty,Local capacitor/filter/feedback/trim network,2,1,ea,TBD,TBD,TBD,open or bundled,decision.md,Additional ceramic+tantalum and monitored trim. EMI and inrush qualification required,0
+SENSE,protection,retain,"Keyed separated regulatory controls, HV and UV sensors",2,2,ea,TBD,TBD,TBD,open or bundled,decision.md,separate D and U supervisory sets with independently fused channel sensing,0
+COV,protection,retain,"Tool-safe dielectric disconnection fixture, covers and retention",2,2,ea,TBD,TBD,TBD,open or bundled,decision.md,Open. Insertion gauges not a design,0
+WH-S,reference,replace pair with four,eWheel S 48 V 400 W GA05 7360/247 D140,2,4,ea,TBD,TBD,TBD,open or bundled,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf,"retire two X and both passive stations. Mass proxy remains. Cable, brake, variant TBD",0
+WH-Malt,alternative,instead of four S,eWheel 293 W 48 V GA05 7360/247 D140 front,-,2,ea,TBD,TBD,TBD,open or bundled,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf,MMLL comparison only,0
+WH-Lalt,alternative,instead of four S,eWheel 503 W 48 V GA05 7360/247 D140 rear,-,2,ea,TBD,TBD,TBD,open or bundled,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf,MMLL comparison only,0
+AX,reference,include in above,OEM power/feedback/brake cord set per wheel,-,4,set,TBD,TBD,TBD,open or bundled,sources.md,separate if not bundled. Fit and crimp TBD,0
+T103,head reference,already in L32,TUAKA ACTECY 103 ratio 50 M1 B R1M,-,1,ea,TBD,TBD,TBD,open or bundled,https://assets.sumitomodrive.com/sites/default/files/2025-06/991540_bro_en_06-2025_tuaka-brochure.pdf#page=19,"head ledger owns, avoid duplicate. one braked servo with RLS. Count family upper 1700 vs 1650 specific. Suffix to confirm",0
+Node,head reference,already in L32,Synapticon SOMANET Node 400 Safety,-,1,ea,TBD,TBD,TBD,open or bundled,https://doc.synapticon.com/node/technical_specs/tech_specs_node.html,"head ledger owns, avoid duplicate. External only. Specify once if already in a factory wired scope",0
+DPL55,made,replace DPL54,3 mm blank with new bore pattern,1,1,ea,TBD,TBD,TBD,open or bundled,plate55.step,"new plate, no reuse of drilled holes",0
+BR55,made,new,formed 2 mm aluminium angle,-,1,ea,TBD,TBD,TBD,open or bundled,plate55.step,bend radii and drill tolerances unqualified,0
+DIN,new bought,new,"TS35x7.5 rail, 38 mm cut with retention",-,1,length,TBD,TBD,TBD,open or bundled,sources.md,vertical orientation and both end retainers blocked,0
+M3,new bought,new,M3 nut and screw stations,-,4,set,TBD,TBD,TBD,open or bundled,plate55.step,two angle two rail. lock and size TBD,0
+Y,new bought,new,TEP 100-4818-CMF,-,1,ea,1,297.27,297.27,catalog reference 2026-12-26,https://www.trcelectronics.com/products/traco-power-tep-100-4818-cmf,separate 48 V. Does not feed wheel or arm,0
+YF,new bought,new,LP-CC-5 provisional delay family,-,1,ea,TBD,TBD,TBD,open or bundled,https://www.eaton.com/us/en-us/skuPage.LP-CC-5.html,verify 5 A slow coordination. holder in CHOLDER,0
+YE,new bought,new,ESX10-TC-101-DC48V-1A,-,1,ea,TBD,TBD,TBD,open or bundled,sources.md,supplement only. No physical isolation,0
+YW,new bought,new,separated input/output return pairs + fault contact pair,-,1,set,TBD,TBD,TBD,open or bundled,wiring.md,"crossfeed, supports, pads, EMC and sheath unplaced",0
+YOV,protection,new,isolated Y load-side independent OV/current interrupter and reverse energy absorber,-,1,set,TBD,TBD,TBD,open or bundled,wiring.md,fault energy and ratings unresolved,0
+DPRO,protection,new,"branch fusing, independent current limits, verified braking and reverse containment",-,4,channels,TBD,TBD,TBD,open or bundled,wiring.md,"four loads, two independent stop groups. allocation within BUS and MAIN, no duplicate pricing",0
+DREG,alternative,inside BUS,BC90100 P038.100.E201 + dump load study,-,1,set,TBD,TBD,TBD,open or bundled,sources.md,not independent on its own,0
+52,alternate 52V,replace B30 pair,BOOANT 52V 30Ah starting listing tier,-,2,ea,1,639.99,1279.98,catalog reference 2026-12-26,https://booant.com/products/52v-30ah-ebike-battery-pvc?country=US&currency=USD&variant=43169761656895,footprint comparison. 30 A tier inadequate. 50 A JBD option price open,0
+40Ah,alternate 40Ah,replace B30 pair,Aegis ABL-048040P,-,2,ea,1,839.99,1679.98,catalog reference 2026-12-26,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,battery only. no charger cost. does not fit,0
+spare,spare,per optional set,two complete B30 kits,-,2,ea,1,649.99,1299.98,catalog reference 2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc,additional pair only. no carrier hardware,0
+test,fixture,exclude,"disconnected fit dummy, capture frame, insulated source/sink and instrumentation",-,1,set,TBD,TBD,TBD,open or bundled,wiring.md,"independent fixture only, no powered release",0

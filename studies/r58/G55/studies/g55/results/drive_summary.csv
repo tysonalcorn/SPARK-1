@@ -1,0 +1,97 @@
+case,mode,h,gap,grade,mu,binding,n,pass_count,failed,maxA,release
+placed,proportional,0,0,0.02,0.6,0,9,9,,0.4766774,0
+placed,proportional,0,0,0.02,0.75,0,9,9,,0.4766774,0
+placed,proportional,3,0,0.02,0.6,0,54,54,,2.6991361,0
+placed,proportional,3,0,0.02,0.75,0,54,54,,2.6991361,0
+placed,proportional,6.35,0,0.02,0.6,0,54,54,,4.22816859,0
+placed,proportional,6.35,0,0.02,0.75,0,54,54,,3.68829214,0
+placed,proportional,6.35,31.75,0,0.6,0,54,54,,4.91836695,0
+placed,proportional,6.35,31.75,0,0.75,0,54,54,,4.23856779,0
+placed,proportional,6.35,31.75,0.02,0.6,0,54,45,LB RB rear,4.41830708,0
+placed,proportional,6.35,31.75,0.02,0.75,0,54,54,,4.986118,0
+placed,proportional,6.35,31.75,0.05,0.6,0,54,36,LB RB rear,4.27080256,0
+placed,proportional,6.35,31.75,0.05,0.75,0,54,54,,6.102313,0
+placed,rocker,0,0,0.02,0.6,1,18,18,,0.4766774,0
+placed,rocker,0,0,0.02,0.75,1,18,18,,0.4766774,0
+placed,rocker,0,0,0.02,0.6,0,27,27,,0.4766774,0
+placed,rocker,0,0,0.02,0.75,0,27,27,,0.4766774,0
+placed,rocker,3,0,0.02,0.6,1,108,108,,3.37790775,0
+placed,rocker,3,0,0.02,0.75,1,108,108,,2.95291022,0
+placed,rocker,3,0,0.02,0.6,0,162,162,,2.73040781,0
+placed,rocker,3,0,0.02,0.75,0,162,162,,2.58325596,0
+placed,rocker,6.35,0,0.02,0.6,1,108,104,LB RB rear,4.87880994,0
+placed,rocker,6.35,0,0.02,0.75,1,108,108,,5.04333128,0
+placed,rocker,6.35,0,0.02,0.6,0,162,162,,4.65639135,0
+placed,rocker,6.35,0,0.02,0.75,0,162,162,,4.20485518,0
+placed,rocker,6.35,31.75,0,0.6,1,108,95,LB RB rear,5.0452742,0
+placed,rocker,6.35,31.75,0,0.75,1,108,108,,5.73781256,0
+placed,rocker,6.35,31.75,0,0.6,0,162,149,LB RB rear,4.66184184,0
+placed,rocker,6.35,31.75,0,0.75,0,162,162,,4.86107302,0
+placed,rocker,6.35,31.75,0.02,0.6,1,108,81,LB LF RB front rear,4.58931657,0
+placed,rocker,6.35,31.75,0.02,0.75,1,108,106,rear,5.97280774,0
+placed,rocker,6.35,31.75,0.02,0.6,0,162,131,LB RB rear,4.51777668,0
+placed,rocker,6.35,31.75,0.02,0.75,0,162,162,,5.52651237,0
+placed,rocker,6.35,31.75,0.05,0.6,1,108,62,LB LF RB RF front rear,4.16082347,0
+placed,rocker,6.35,31.75,0.05,0.75,1,108,97,LB RB rear,6.19690538,0
+placed,rocker,6.35,31.75,0.05,0.6,0,162,98,LB LF RB rear,4.31282256,0
+placed,rocker,6.35,31.75,0.05,0.75,0,162,152,LB RB rear,5.91977496,0
+placed,rigid,0,0,0.02,0.6,0,18,18,,0.4766774,0
+placed,rigid,0,0,0.02,0.75,0,18,18,,0.4766774,0
+placed,rigid,3,0,0.02,0.6,0,108,108,,3.3269784,0
+placed,rigid,3,0,0.02,0.75,0,108,108,,2.95937192,0
+placed,rigid,6.35,0,0.02,0.6,0,108,102,LB rear,5.59967631,0
+placed,rigid,6.35,0,0.02,0.75,0,108,108,,5.05612445,0
+placed,rigid,6.35,31.75,0,0.6,0,108,87,LB LF RB rear,4.87290906,0
+placed,rigid,6.35,31.75,0,0.75,0,108,108,,5.84018793,0
+placed,rigid,6.35,31.75,0.02,0.6,0,108,74,LB LF RB RF front rear,4.65310139,0
+placed,rigid,6.35,31.75,0.02,0.75,0,108,107,rear,6.58741791,0
+placed,rigid,6.35,31.75,0.05,0.6,0,108,57,LB LF RB RF front rear,3.85629339,0
+placed,rigid,6.35,31.75,0.05,0.75,0,108,94,LB RB rear,6.36205613,0
+challenge,proportional,0,0,0.02,0.6,0,9,9,,0.4850759,0
+challenge,proportional,0,0,0.02,0.75,0,9,9,,0.4850759,0
+challenge,proportional,3,0,0.02,0.6,0,54,54,,2.75167594,0
+challenge,proportional,3,0,0.02,0.75,0,54,54,,2.75167594,0
+challenge,proportional,6.35,0,0.02,0.6,0,54,54,,4.33168001,0
+challenge,proportional,6.35,0,0.02,0.75,0,54,54,,3.76138535,0
+challenge,proportional,6.35,31.75,0,0.6,0,54,54,,5.03469651,0
+challenge,proportional,6.35,31.75,0,0.75,0,54,54,,4.34610758,0
+challenge,proportional,6.35,31.75,0.02,0.6,0,54,45,LB RB rear,4.53082461,0
+challenge,proportional,6.35,31.75,0.02,0.75,0,54,54,,5.11236413,0
+challenge,proportional,6.35,31.75,0.05,0.6,0,54,36,LB RB rear,4.3881836,0
+challenge,proportional,6.35,31.75,0.05,0.75,0,54,54,,6.25648916,0
+challenge,rocker,0,0,0.02,0.6,1,18,18,,0.4850759,0
+challenge,rocker,0,0,0.02,0.75,1,18,18,,0.4850759,0
+challenge,rocker,0,0,0.02,0.6,0,27,27,,0.4850759,0
+challenge,rocker,0,0,0.02,0.75,0,27,27,,0.4850759,0
+challenge,rocker,3,0,0.02,0.6,1,108,108,,3.46458925,0
+challenge,rocker,3,0,0.02,0.75,1,108,108,,3.03627348,0
+challenge,rocker,3,0,0.02,0.6,0,162,162,,2.81708931,0
+challenge,rocker,3,0,0.02,0.75,0,162,162,,2.63685513,0
+challenge,rocker,6.35,0,0.02,0.6,1,108,104,LB RB rear,4.9981958,0
+challenge,rocker,6.35,0,0.02,0.75,1,108,108,,5.17081786,0
+challenge,rocker,6.35,0,0.02,0.6,0,162,162,,4.7859594,0
+challenge,rocker,6.35,0,0.02,0.75,0,162,162,,4.33234176,0
+challenge,rocker,6.35,31.75,0,0.6,1,108,95,LB RB rear,5.16767431,0
+challenge,rocker,6.35,31.75,0,0.75,1,108,108,,5.87825179,0
+challenge,rocker,6.35,31.75,0,0.6,0,162,148,LB RB rear,4.68118703,0
+challenge,rocker,6.35,31.75,0,0.75,0,162,162,,5.00151225,0
+challenge,rocker,6.35,31.75,0.02,0.6,1,108,81,LB LF RB front rear,4.7070675,0
+challenge,rocker,6.35,31.75,0.02,0.75,1,108,106,rear,6.12022715,0
+challenge,rocker,6.35,31.75,0.02,0.6,0,162,131,LB RB rear,4.64821956,0
+challenge,rocker,6.35,31.75,0.02,0.75,0,162,162,,5.68441727,0
+challenge,rocker,6.35,31.75,0.05,0.6,1,108,61,LB LF RB RF front rear,4.27422155,0
+challenge,rocker,6.35,31.75,0.05,0.75,1,108,97,LB RB rear,6.35775381,0
+challenge,rocker,6.35,31.75,0.05,0.6,0,162,97,LB LF RB rear,4.32848056,0
+challenge,rocker,6.35,31.75,0.05,0.75,0,162,152,LB RB rear,6.09217545,0
+challenge,rigid,0,0,0.02,0.6,0,18,18,,0.4850759,0
+challenge,rigid,0,0,0.02,0.75,0,18,18,,0.4850759,0
+challenge,rigid,3,0,0.02,0.6,0,108,108,,3.41019386,0
+challenge,rigid,3,0,0.02,0.75,0,108,108,,3.01692546,0
+challenge,rigid,6.35,0,0.02,0.6,0,108,102,LB rear,5.72961119,0
+challenge,rigid,6.35,0,0.02,0.75,0,108,108,,5.18012899,0
+challenge,rigid,6.35,31.75,0,0.6,0,108,87,LB LF RB rear,4.98886456,0
+challenge,rigid,6.35,31.75,0,0.75,0,108,108,,5.97858452,0
+challenge,rigid,6.35,31.75,0.02,0.6,0,108,76,LB LF RB front rear,4.77213746,0
+challenge,rigid,6.35,31.75,0.02,0.75,0,108,107,rear,6.74451468,0
+challenge,rigid,6.35,31.75,0.05,0.6,0,108,56,LB LF RB RF front rear,4.41886195,0
+challenge,rigid,6.35,31.75,0.05,0.75,0,108,94,LB RB rear,6.52344348,0

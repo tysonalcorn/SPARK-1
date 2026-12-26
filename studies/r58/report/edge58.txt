@@ -1,0 +1,24 @@
+height-only replay, RF lift mm 0.511571, nose N 482.382262
+nose horizontal resistance N per N vertical 0.41373
+equivalent resistance 0.00 yaw 0 pivot -2, minimum grip 0.54335, nose vertical 465.72 resisting 192.68
+equivalent resistance 0.00 yaw 0 pivot +0, minimum grip 0.53630, nose vertical 459.33 resisting 190.04
+equivalent resistance 0.00 yaw 0 pivot +2, minimum grip 0.52938, nose vertical 452.95 resisting 187.40
+equivalent resistance 0.00 yaw 1 pivot -2, minimum grip 0.72731, nose vertical 470.18 resisting 194.53
+equivalent resistance 0.00 yaw 1 pivot +0, minimum grip 0.72362, nose vertical 463.92 resisting 191.94
+equivalent resistance 0.00 yaw 1 pivot +2, minimum grip 0.71998, nose vertical 457.66 resisting 189.34
+equivalent resistance 0.03 yaw 0 pivot -2, minimum grip 0.56455, nose vertical 433.19 resisting 179.22
+equivalent resistance 0.03 yaw 0 pivot +0, minimum grip 0.55766, nose vertical 426.80 resisting 176.58
+equivalent resistance 0.03 yaw 0 pivot +2, minimum grip 0.55088, nose vertical 420.41 resisting 173.94
+equivalent resistance 0.03 yaw 1 pivot -2, minimum grip 0.74053, nose vertical 437.70 resisting 181.09
+equivalent resistance 0.03 yaw 1 pivot +0, minimum grip 0.73694, nose vertical 431.44 resisting 178.50
+equivalent resistance 0.03 yaw 1 pivot +2, minimum grip 0.73341, nose vertical 425.18 resisting 175.91
+equivalent resistance 0.07 yaw 0 pivot -2, minimum grip 0.58979, nose vertical 389.82 resisting 161.28
+equivalent resistance 0.07 yaw 0 pivot +0, minimum grip 0.58311, nose vertical 383.43 resisting 158.64
+equivalent resistance 0.07 yaw 0 pivot +2, minimum grip 0.57653, nose vertical 377.05 resisting 155.99
+equivalent resistance 0.07 yaw 1 pivot -2, minimum grip 0.75599, nose vertical 394.39 resisting 163.17
+equivalent resistance 0.07 yaw 1 pivot +0, minimum grip 0.75255, nose vertical 388.13 resisting 160.58
+equivalent resistance 0.07 yaw 1 pivot +2, minimum grip 0.74915, nose vertical 381.87 resisting 157.99
+pivot -2, residual yaw moment range at grip .60 and .07 equivalent N m [-16.005, -13.744]
+pivot +0, residual yaw moment range at grip .60 and .07 equivalent N m [-17.313, -13.540]
+pivot +2, residual yaw moment range at grip .60 and .07 equivalent N m [-18.621, -13.336]
+Planar sensitivity only. No grip credit for caster drag, edge radius, deflection or control.

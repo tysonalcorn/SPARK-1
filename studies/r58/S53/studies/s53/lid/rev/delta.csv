@@ -1,0 +1,9 @@
+old_id,new_id,action,qty,unit,scope,material,part,prior_piece_g,candidate_piece_g,unit_price,ext_price,currency,reference,basis,release
+U_aft_S52,U_aft_S53,replace,1,panel,vehicle,navy polymer,U53,337.376853,342.336706,TBD,TBD,TBD,U53.stl,existing skin lot at solid proxy 1.27 g per cubic cm,0
+U52_button240,U53_button240,move,1,screw,vehicle,A2,SSBA-M4-14-A2-R360,1.5,1.5,TBD,TBD,TBD,https://accu-components.com/pl/button-head-captive-screws/779061-SSBA-M4-14-A2-R360,existing allowance moved out 0.4 mm,0
+U52_button309,U53_button309,move,1,screw,vehicle,A2,SSBA-M4-14-A2-R360,1.5,1.5,TBD,TBD,TBD,https://accu-components.com/pl/button-head-captive-screws/779061-SSBA-M4-14-A2-R360,existing allowance moved out 0.4 mm,0
+U52_keeper240,U53_keeper240,replace,1,keeper,vehicle,A1,WCT-M4-A1,0.046741,0.400769,1.14,1.14,GBP,https://www.vital-parts.co.uk/captive-washers/49377-wct-m4-a1,1 to 199 tier ex VAT 2026-12-26 no freight dimensional proxy 7.95 g per cubic cm,0
+U52_keeper309,U53_keeper309,replace,1,keeper,vehicle,A1,WCT-M4-A1,0.046741,0.400769,1.14,1.14,GBP,https://www.vital-parts.co.uk/captive-washers/49377-wct-m4-a1,1 to 199 tier ex VAT 2026-12-26 no freight dimensional proxy 7.95 g per cubic cm,0
+K52,K53,study,1,coupon,detached,navy polymer,K53,TBD,22.240,TBD,TBD,TBD,K53.stl,exclude from installed mass,0
+U52_flip,U53_flip,exclude,0,panel,comparative,navy polymer,U53_flip,TBD,TBD,TBD,TBD,TBD,U53_flip.stl,excluded second orientation,0
+TBD,guide_and_catcher,hold,1,fixture,offboard,TBD,TBD,TBD,TBD,TBD,TBD,TBD,../README.md,no offboard handling hardware modeled,0

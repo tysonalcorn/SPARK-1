@@ -1,0 +1,23 @@
+side S53
+S53 source grid at 5 offsets /150 150
+same 162, grade, at .60, at .75, grip required all 0 162 162 0.599945
+same 162, grade, at .60, at .75, grip required all 0.02 97 162 0.66394
+grade, maximum symmetric pivot disturbance robust to all 54 (Nm), lower and upper bound 0.0 2.014648 2.015625
+grade, fails at zero pivot disturbance (passed of 54) 0.02 33
+diagonal uniform 0.05g plus 2% 45 / 54
+diagonal split 0.05g plus 2% 54 / 108
+arm side off uniform 0.05g plus 2% 0 / 27
+arm side off split 0.05g plus 2% 0 / 54
+rear G55
+G55 source at grade 0 /162 149
+G55 source at grade 0.02 /162 131
+same 162, grade, at .60, at .75, grip required all 0 149 162 0.659973
+same 162, grade, at .60, at .75, grip required all 0.02 131 162 0.713898
+grade, fails at zero pivot disturbance (passed of 54) 0.0 50
+grade, fails at zero pivot disturbance (passed of 54) 0.02 43
+diagonal uniform 0.05g plus 2% 54 / 54
+diagonal split 0.05g plus 2% 48 / 108
+arm side off uniform 0.05g plus 2% 0 / 27
+arm side off split 0.05g plus 2% 0 / 54
+Optimistic individual tire force trim, 1.5 reserve, both passive stops free. No roller drag, slip transient or brake architecture qualification.
+unconstrained rear, load fraction, available normalized effort, required, minimum grip, necessary forward mm, kg m 0.653156 0.068197 0.09 0.635917 14.814869 1.641472

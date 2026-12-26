@@ -50,6 +50,88 @@ procurement/requirements.csv,5622,29adeb91cccf24fe77dfb1c83ac7a69003810b86fa587a
 procurement/review.csv,327,6d23bb8910b1acb14c89b977303e02d380542f6c16f7b81dcb3f04dabbc2f35c,S30 procurement review
 procurement/sourcing/README.md,4035,ae7e28699d2a03e65e81f1b408525ef1cde518db238ec6007620049387e80aa3,S30 procurement sourcing README
 procurement/sourcing/buy-review.csv,33932,1544d74578b7860b20d35d47b311d849cefc112a70969747a96c022121ecdea6,S30 procurement sourcing buy-review
+studies/r58/EE55/hardware/electrical/ee55/tables/BOM.csv,11565,a2a4f76d1065695d7df0cfb0c3b919cc8fd1fcfc4d6a8aabe16c258628d62667,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/axle.csv,3453,8336481fd47b6c8ce19c525978ceca2a1a19e997d42d6abf61f6e98835d3cbe9,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/delta.csv,1840,0b2808bfa6be37cd2b32664e28bf2157593f2e52bdc821a9581262f2f8ac6318,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/efficiency.csv,7399,f1222b8fd29df064be60b20e2eacff9597b299f6d1c71e9a9b6315f93ddd9f86,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/fit_counts.csv,404,73c10c23022f50a676a64f171fb43681d3465b8d06cadcbc44bde8f9f2b717ee,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/mass.csv,19814,6c2d1e813168878c5b2787fa181fdf8c4c33de4a0605567b371116b46c83291f,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/mission.csv,16811,14d651cc0594c42a98736b90bbae687841872c240bd4db05c921d62d7eb1105d,R58 digital research only. Review evidence
+studies/r58/EE55/hardware/electrical/ee55/tables/phases.csv,122248,5461b04f09576b2a94f74413c7623d4d3c916c44fcdc765a98849587a9e9e94a,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/BOM.csv,2927,79559b6390eb806d233a4f2856a43247e86b70355229202b527dedc160b2eebb,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/brake_summary.csv,11638,980272d1fec4e9f5cc523dd6812b67c6cbd5acda7460e621332469acbdaf483c,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/drive_summary.csv,5913,e382a3165f5eeec1238bc025df97d08e0450bf5a5024eafe6f709045cbbacc3c,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/impact.csv,12991,464e2d8a8bd4f72d5e25cd0f585f9b326f624c7687e3034533284a0573ff824f,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/joint_summary.csv,1939,521af1ce98c7e20d71deee810304e4a866dda90dd9f4669f8f95640ecfd6728d,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/journal_summary.csv,2911,9b52832fd0ddb6b38bc37e16d07e490e5f8e62440ff59cfac645a26cebc42213,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/mass_change.csv,2137,498238c60e7b7bc78b83685fa015bdababf087ca4f4b28416f1bebf33a510f2b,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/moving.csv,1548,d55085706957596b30be4039145d3e0b8bbe787bf6d631321d05aaf0924a72cf,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/part_delta.csv,4304,b54e152fc8e89a01b743b03c1827a049283907ad6d904181fdd96e58d1d95ba1,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/receiver.csv,1905,d51579e4ba57f30f79e9d16a0e8093ce28a9f33faf41f1ec0fbfffeea8f18530,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/rocker_mass.csv,2926,6797657cad0dd8034580b744cc4cfdf5decf6e704eb0c894f6b580ebd27e23b9,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/service_paths.csv,1808,8cbe3ee31d69477282586c65ddb9e91cadc6eaa5205ef4e6bfc42bc1a815e996,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/transitions.csv,14588,776a45d14a41d40ff8654933c0990c5c0fe2626e0c79d900d6300e1a85f807b9,R58 digital research only. Review evidence
+studies/r58/G55/studies/g55/results/updated_joint.csv,2346,6f89091860841a31343d5f2dfdb5c6c204d46c28ce85ee213fe213affd100528,R58 digital research only. Review evidence
+studies/r58/L33/BOM33.csv,5596,6cb633baf0417f788e5b06bc068b48e93473ab185b1fdd9a54ef93ed3b811651,R58 digital research only. Review evidence
+studies/r58/L33/D2_parts.csv,6347,67efb0e0683f8b3c09f5e8472ed9c286020af117cab2b2a6ff7647e76446c89a,R58 digital research only. Review evidence
+studies/r58/L33/assembly33.csv,597,9bdbaa5c184a682984123bf859934a77c4591667d08ab510ab908ad2856acfce,R58 digital research only. Review evidence
+studies/r58/L33/brake_path.csv,5261,ed570d233060839666cb3c4f7c8add49802b8974eab048554d6ef1b3bf7aba8d,R58 digital research only. Review evidence
+studies/r58/L33/gap33.csv,1523,15812104eec4bcd54b7e556ef4434f81fd912d58c392566f2cb2aa9ead76ce8e,R58 digital research only. Review evidence
+studies/r58/L33/post.csv,8155,e357b425ce8818a7db8a3980c7e513f8ed37f3a34cf9e4bb1d8467d5a20314e5,R58 digital research only. Review evidence
+studies/r58/L33/replace33.csv,16596,94e265e1a88d0404e9a3d404269ecb63a9af13ed78cd8e3f547551736e84de47,R58 digital research only. Review evidence
+studies/r58/L33/rotary_budget.csv,5647,1e22802a9a9f15a79293cdd91d2f461098d11c72f421decc75328d9c476855b0,R58 digital research only. Review evidence
+studies/r58/L33/stop33.csv,92971,99ebe97ae29539aeedca8cdda2bc7a6c259e4a660e05febf613327c844fac7e0,R58 digital research only. Review evidence
+studies/r58/README.md,3587,bd998bff819a8dc601f48145256a1f63998a4a159e55d2a5f377024fa7506f43,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/lid/rev/delta.csv,1574,4c178ddd46e52d73d700bb7685452a4906a6774dd45c28fa6611e2e8a340dd2c,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/lid/rev/plates.csv,1019,fb7b4dc18e42f6ba8a002c2d27f33f2657f006f6dfb8dcc3ec6cb9fdd222a7b5,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/lid/rev/registration.csv,39562,cb064555d7755ed734e126d9b196cc74fab7fc4278792fd31a54892224b58d05,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/access.csv,21549,1007b462214b4fbb12f739b131b03334591d43b2fa82c8e29dd9471e192e50a0,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/active.csv,60063,b8ad413481266b5b7668ba9d2a1174ce843bee2b57e4efafbcc2b58a60ec66de,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/bench_mass.csv,636,d74957757fd281059f591d81e087e8e1622ec436fe65e89aff454dfda8e2faa1,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/blocked.csv,534,fc0310fd1ec8e83444c7175927d8acfbf64900407cb59071fffe911ebf9952f4,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/boundary.csv,687,1679e72e3fc85e570de9af5aa864e036a016d29db3bea84a91716882b36dd7b4,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/budget.csv,626,71938e516172168d05b43e40e23da7cbba934cc1f6f371b228eb536bef44f51a,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/comparison.csv,1371,530ea60fdc0054f7d2b0be8b58bf3494d6fdfe2a8a3b2c9adb299f5de03c06ca,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/delta.csv,5994,5258d42c6103e98c3377da03d0abbfb957efe3d49c2720551784da3a28404369,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/lots.csv,24423,cea1343726c3bbc01ec0940f57d74b59d7eea1c26a5985fb44769c3999244e75,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/mass.csv,10241,b4e0ef2694fd919da1e35b7628519672138f3ffc7b743ee70947f278e48e355a,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/mass_delta.csv,8394,78883c81e96aef70b0d19870767ec24947e91592e3c97a732f96130c161b184b,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/metrics.csv,3282,9e32ec92d1923cb356bbd91643555df9d8326325c459092c14309e2353a63a23,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/overtravel.csv,1710,8c33d632815369740359837a9f771376b422aacae7731c9efe476d924292be76,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/passage.csv,2552,62b922eb1d6b0a7f1883e0f31e9032d8a4d7948f0978b0ddf5ee8cb7c1b4b2c7,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/seam.csv,7032,e68b36d4eab708d32bf14edad6bbdfea3b4ae7e022ae868b493496d06586495b,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/out/tolerance.csv,1344,61094d2929fca59f25b8221b8728ff7fef4e3bf1a69c65b4dd86daebe74bf496,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/ratings/envelopes.csv,2899,3967bb71139e09e98d48d5da833e17cdc1c3192324257250d9c39ea95470ded6,R58 digital research only. Review evidence
+studies/r58/S53/studies/s53/ratings/evidence.csv,3567,9d47f724ac6db90509f04dd0bb4478aaf7d03e7d221ee7b3d1f1acee42774fa1,R58 digital research only. Review evidence
+studies/r58/report/REPLAY.md,3971,17a88a021ca0f01021885876e3693b58092af6f544a30151fba9f8c13961c10a,R58 digital research only. Review evidence
+studies/r58/report/assembly.md,7896,437b226f113fa061c6ef6e6ef8d584263787b2a5eb35b81f5794edf5a4ec98f3,R58 digital research only. Review evidence
+studies/r58/report/catch.py,3044,c99e71b4df1f5a5273ece1a4068cdc1a34939fa0c4306663eb978494d4c445c1,R58 digital research only. Offline calculation source
+studies/r58/report/catch.txt,1730,6b215817d71f098d0569e2c4833bf53fbb22efe43c0f00718fc3a29c0af79bb0,R58 digital research only. Review evidence
+studies/r58/report/edge58.py,3312,ea62336580e5eec8a0cb2a09f01eb944d45858232c488a47447340fc072b4160,R58 digital research only. Offline calculation source
+studies/r58/report/edge58.txt,2328,ef67892d402b5492553b5731729f8307a849cbe2259db3499e2be7453d6909cb,R58 digital research only. Review evidence
+studies/r58/report/findings.md,9097,7cd09a6fb85e9a08b2c381fce3a84f8617e245b8d0e29c8098e98697276463fb,R58 digital research only. Review evidence
+studies/r58/report/grip58.py,5089,e63616dc133bdf34bff42c7298a23d3703388014e412f8b34b649e208059987b,R58 digital research only. Offline calculation source
+studies/r58/report/grip58.txt,1329,10ee2fb28b9871746c229efb6a23477ff6f122909a3880dcb53adaf5d312c7c3,R58 digital research only. Review evidence
+studies/r58/report/head33.md,3630,9ea1a144d60a96c780a491dcc8bfb226f43620ed9b3b466f68c304a4a164afd6,R58 digital research only. Review evidence
+studies/r58/report/head33.py,4595,8e0c393946c1f66dd1b7ecdb59e148d911780e927153e7d402e1092140716390,R58 digital research only. Offline calculation source
+studies/r58/report/head33.txt,760,3050c7a845e67b824964a81e25627bad6a3790634b4c1db35fbba135657b4245,R58 digital research only. Review evidence
+studies/r58/report/identities.py,1510,ed6ffeadb5a6d07e416b2331c3d4c9ba60c66c7bb0d6a1be0c491094041f5abe,R58 digital research only. Offline calculation source
+studies/r58/report/identities.txt,199,8869798b3d12170e0439f77ebdb6ddefc9fcafaf9d8373031e4a4bc4514cf061,R58 digital research only. Review evidence
+studies/r58/report/ledger.py,8364,fc8a0fe6bf78b69633b963f68c57e7e113fe887beba5426e83822ccabca55ab3,R58 digital research only. Offline calculation source
+studies/r58/report/ledger.txt,2338,fb9436667ed16eab8135e3e0b84742657633ca74d7cbd34fe8a86bae8dc706f9,R58 digital research only. Review evidence
+studies/r58/report/mech55.md,4100,801aabf10ec0e1185b5de35958b96e2a888081ddba6206d8746b8a4a71325cd5,R58 digital research only. Review evidence
+studies/r58/report/mech55.py,6393,4dc731f17d7f430ebcc8b48d978cdf83b6e634d7ef03af08b581f67557f6915c,R58 digital research only. Offline calculation source
+studies/r58/report/mech55.txt,1894,a11f7d601cc02b5cda367385a2fec7c74b821136497c318ed9ee3304c2d86bf6,R58 digital research only. Review evidence
+studies/r58/report/nose.py,2322,8bc8aa02d3883ca1340c483fc8afe6415f5340c8b3c9d882755a9d9bf8f25a53,R58 digital research only. Offline calculation source
+studies/r58/report/nose.txt,1882,4e7b85ca7aa978095cef5464c4e35b44f4c68199a85ba75a4196c989e3311fa3,R58 digital research only. Review evidence
+studies/r58/report/order.txt,537,283b5a951a3ebc0f50de3a8a9f700f9cded2ca2d1223982a2b72f2baf028b3d2,R58 digital research only. Review evidence
+studies/r58/report/parks.py,4734,c8a67d891dd34c9753af27d5c73eb26d82820ae76bb1065003630d2207e6fdf0,R58 digital research only. Offline calculation source
+studies/r58/report/parks.txt,4481,0644e378d0d619d0bbdd287e420b1f474854d253d4844b1e50192657d351f55d,R58 digital research only. Review evidence
+studies/r58/report/power55.md,2059,a49e184c554011383726b4045bfb7d702b305b6d35c322f40e5b3602425ceb17,R58 digital research only. Review evidence
+studies/r58/report/power55.py,4582,324fb04a3598b42ce4b177d47931b4379bd714afd1d948e147a37cf0dc417d77,R58 digital research only. Offline calculation source
+studies/r58/report/power55.txt,1434,829c9c711cd8a78ba5c2bd7d1958a54dadced3ab11dd2928caeca759cab00f8f,R58 digital research only. Review evidence
+studies/r58/scope.csv,75227,57a1b988e73ee829c3115a45eb8ff6d6d98d3a494ce135d72d0fac50d5bfa1ac,R58 digital research only. Review evidence
+studies/r58/sources.csv,490,d718e5420549e5e412a80a213956c1811167dfda68a9617f666fadcfbe328bc2,R58 digital research only. Review evidence
 tools/bom.py,10378,57014243a35e6a918dddb52ff99a41e2abff7b6bd6531dbffd85e2c864bdf5df,BOM and manifest verification
 tools/check.py,3652,f5364ab264545606dadb462093e649212f8188efbe118876b59faf6d2ca761b6,Project source
 tools/export.py,2058,fae0d4e93964f5004a50c74838f99e1fc07006003c19e082629b52579c1549a3,Project source

@@ -1,0 +1,14 @@
+rear moving kg and Y mm 11.657867 -0.033713 side moving kg and X,Z mm 12.028459 -13.767862 68.637273
+S53+SKF tilt deg, other wheel lifted mm, travel limit deg 0.529246 1.543167 1.1
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed -2000 12.516149 137.379161 510.513531 426.020621 7.509689 21.728589 1.736044
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed 0 21.565923 148.679656 493.914706 422.269178 12.939554 21.728589 1.007543
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed 2000 30.615696 159.98015 477.315881 418.517735 18.369418 21.728589 0.709721
+needed favorable pivot Nm for scalar balance, missing yaw couple Nm 3.237295 5.706546
+G55+K55 tilt deg, other wheel lifted mm, travel limit deg 0.019723 2.041397 1.168532
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed -2000 6.971876 145.551274 513.149701 417.855786 4.183126 21.670573 3.108284
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed 0 14.379283 154.800938 506.77975 407.568665 8.62757 21.670573 1.507069
+pivot Nmm, surviving tire N, bridge, nose, heel, mu .60 cap N, demand N, applied mu needed 2000 21.786691 164.050602 500.409799 397.281545 13.072015 21.670573 0.99467
+needed favorable pivot Nm for scalar balance, missing yaw couple Nm 5.869351 5.750832
+input LF + LB y mm, outboard bearing force ratio, N at C0=5kN, N at illustrative 3x 236 1.733333 2884.615385 961.538462
+input LF + LB y mm, outboard bearing force ratio, N at C0=5kN, N at illustrative 3x 258 2.222222 2250.0 750.0
+No dynamic, loaded roller, emergency stop or brake rating credit.

@@ -1,0 +1,90 @@
+id,group,delta_kg,material,release
+C30_crossmember,RETIRE C30_crossmember,-1.32849816,Al,0
+M53_L_bush0,RETIRE bush,-0.01442656,Al,0
+M53_L_riser0,RETIRE post,-0.07095339,Al,0
+M53_L_M8x110_0,RETIRE M8x110,-0.05076088,steel,0
+M53_L_washer0,RETIRE washer,-0.00182929,steel,0
+M53_L_bush1,RETIRE bush,-0.01442656,Al,0
+M53_L_riser1,RETIRE post,-0.07095339,Al,0
+M53_L_M8x110_1,RETIRE M8x110,-0.05076088,steel,0
+M53_L_washer1,RETIRE washer,-0.00182929,steel,0
+M53_R_bush0,RETIRE bush,-0.01442656,Al,0
+M53_R_riser0,RETIRE post,-0.07095339,Al,0
+M53_R_M8x110_0,RETIRE M8x110,-0.05076088,steel,0
+M53_R_washer0,RETIRE washer,-0.00182929,steel,0
+M53_R_bush1,RETIRE bush,-0.01442656,Al,0
+M53_R_riser1,RETIRE post,-0.07095339,Al,0
+M53_R_M8x110_1,RETIRE M8x110,-0.05076088,steel,0
+M53_R_washer1,RETIRE washer,-0.00182929,steel,0
+M53_tube,RETIRE M53_tube,-0.53459037,Al,0
+K55_L0_bolt,ISO4762 M8x120 8.8,0.05470672,steel,0
+K55_L0_top,ISO7089 M8,0.00182929,steel,0
+K55_L0_low,ISO7089 M8,0.00182929,steel,0
+K55_L0_nut,M8 13AF locking gauge 8.4,0.00633636,steel,0
+K55_L1_bolt,ISO4762 M8x120 8.8,0.05470672,steel,0
+K55_L1_top,ISO7089 M8,0.00182929,steel,0
+K55_L1_low,ISO7089 M8,0.00182929,steel,0
+K55_L1_nut,M8 13AF locking gauge 8.4,0.00633636,steel,0
+K55_L_post,6061 34x35x55.9,0.1604032,Al,0
+K55_L_crush,6061 fitted 31.25x31.75x35,0.08167403,Al,0
+K55_R0_bolt,ISO4762 M8x120 8.8,0.05470672,steel,0
+K55_R0_top,ISO7089 M8,0.00182929,steel,0
+K55_R0_low,ISO7089 M8,0.00182929,steel,0
+K55_R0_nut,M8 13AF locking gauge 8.4,0.00633636,steel,0
+K55_R1_bolt,ISO4762 M8x120 8.8,0.05470672,steel,0
+K55_R1_top,ISO7089 M8,0.00182929,steel,0
+K55_R1_low,ISO7089 M8,0.00182929,steel,0
+K55_R1_nut,M8 13AF locking gauge 8.4,0.00633636,steel,0
+K55_R_post,6061 34x35x55.9,0.1604032,Al,0
+K55_R_crush,6061 fitted 31.25x31.75x35,0.08167403,Al,0
+K55_bar,6061 square tube 38.1x3.175x470,0.5443632,Al,0
+GL_st0washer,RETIRE washer,-0.00076234,steel,0
+GL_st0root,RETIRE root boss fastener,-0.00762842,steel,0
+GL_st1washer,RETIRE washer,-0.00076234,steel,0
+GL_st1root,RETIRE root boss fastener,-0.00762842,steel,0
+GL_st2washer,RETIRE washer,-0.00076234,steel,0
+GL_st2root,RETIRE root boss fastener,-0.00762842,steel,0
+GL_st3washer,RETIRE washer,-0.00076234,steel,0
+GL_st3root,RETIRE root boss fastener,-0.00762842,steel,0
+GR_st0washer,RETIRE washer,-0.00076234,steel,0
+GR_st0root,RETIRE root boss fastener,-0.00762842,steel,0
+GR_st1washer,RETIRE washer,-0.00076234,steel,0
+GR_st1root,RETIRE root boss fastener,-0.00762842,steel,0
+GR_st2washer,RETIRE washer,-0.00076234,steel,0
+GR_st2root,RETIRE root boss fastener,-0.00762842,steel,0
+GR_st3washer,RETIRE washer,-0.00076234,steel,0
+GR_st3root,RETIRE root boss fastener,-0.00762842,steel,0
+LB_st0beam,RETIRE spacer,-0.03285219,Al,0
+LB_st1beam,RETIRE spacer,-0.03285219,Al,0
+LB_st2beam,RETIRE spacer,-0.03285219,Al,0
+LB_st3beam,RETIRE spacer,-0.03285219,Al,0
+RB_st0beam,RETIRE spacer,-0.03285219,Al,0
+RB_st1beam,RETIRE spacer,-0.03285219,Al,0
+RB_st2beam,RETIRE spacer,-0.03285219,Al,0
+RB_st3beam,RETIRE spacer,-0.03285219,Al,0
+journal_M8_0,M8x22 availability open,0.01603748,steel,0
+journal_wash_0,ISO7089 M8,0.00182929,steel,0
+journal_M8_1,M8x22 availability open,0.01603748,steel,0
+journal_wash_1,ISO7089 M8,0.00182929,steel,0
+journal_body,Matching hanger 65x20x120,0.17524739,Al,0
+journal_pin,custom f7 pin D12x50 M10x14,0.07002151,steel,0
+journal_bearing-115,SKF PCM 121412 E,0.0036,PCM,0
+journal_bearing-103,SKF PCM 121412 E,0.0036,PCM,0
+keeper_M8_0,M8x22 availability open,0.01603748,steel,0
+keeper_wash_0,ISO7089 M8,0.00182929,steel,0
+keeper_M8_1,M8x22 availability open,0.01603748,steel,0
+keeper_wash_1,ISO7089 M8,0.00182929,steel,0
+keeper_body,Matching hanger 65x20x120,0.17524739,Al,0
+keeper_pin,custom f7 pin D12x50 M10x14,0.07002151,steel,0
+LB_joint0,M6x30 socket,0.00984796,steel,0
+LB_joint1,M6x30 socket,0.00984796,steel,0
+LB_joint2,M6x30 socket,0.00984796,steel,0
+LB_joint3,M6x30 socket,0.00984796,steel,0
+LB_ear,6061 rear ear pair handed 167x16x114,0.31853302,Al,0
+RB_joint0,M6x30 socket,0.00984796,steel,0
+RB_joint1,M6x30 socket,0.00984796,steel,0
+RB_joint2,M6x30 socket,0.00984796,steel,0
+RB_joint3,M6x30 socket,0.00984796,steel,0
+RB_ear,6061 rear ear pair handed 167x16x114,0.31853302,Al,0
+K55_deck,One new metal plate 220x270x16,1.34642138,Al,0
+R55_span,6061 bar 24x24x346,0.50552666,Al,0

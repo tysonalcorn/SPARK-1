@@ -1,0 +1,18 @@
+# L33 independent head review
+
+**Keep F as a stationary comparison. Hold D2 motion and all physical work.** The signed replacement ledger reconciles to 3.671 kg for F and 8.277 kg for D2, rising to 9.117 kg with the external controller. Add the 0.280 kg rotary provision once for a 9.397 kg comparison. The full 1.129 kg functional provision already contains it, giving a 10.246 kg head challenge. The extra 1.000 kg system growth trial belongs outside this head-only sum. Neither mass establishes a lifting or restraint rating.
+
+## F • Support during service
+
+The alternating three-post sets are the most favorable of the 20 possible triplets. For the 3.182 kg inspection case with 0.25 g lateral acceleration, both reproduce the 865 N full-contact proxy. Six adjacent triplets reach 2,400 N each at the critical station. Even dropping the 84 mm lateral bending term leaves 2,093 N against the 2,000 N preload comparison. Adjacent survivors put the center outside the support triangle. This is an additional sequencing fault screen, not a prediction of joint failure. Require independent restraint through every transition and prove actual joint preload, surface support and plate stiffness before crediting capture. The two tripods share structure.
+
+## D2 • The brake cannot independently protect the head
+
+The [Jenny Science 110-50T4.0 data sheet, p. 12](https://www.jennyscience.com/asset/3351/0f65ba9930792402bee4029e6f45e0fc?origin=/en/download) lists 4 N·m nominal at 25°C convection and 12 N·m peak at 10% duty. The [Kendrion 86 61109H00-0012](https://www.kendrion.com/en/productfinder/group/product/brakes/86-61109h00-0012) lists 22 N·m **static** and 550 J per emergency event. The [operating instructions, pp. 9 and 35–38](https://www.kendrion.com/fileadmin/user_upload/Downloads/Datasheets_Operating_instructions/Industrial_Brakes/Operating-Instructions-permanent-magnet-brake-pm-line-BA-86-611..H00-2022.07.pdf) exclude a safety-brake role. The 25 ms coupling figure is a mean. Switching torque varies with speed and condition.
+
+- **Independent cutoff.** The 720 rows reproduce by work balance. At 0.25 rpm, with 5.461 N·m persistent assist plus a 12 N·m drive fault, an ideal 22 N·m brake step at 25 ms gives 38.24° travel despite only 11.66 J friction work. To stay within 10° in this scenario, motor torque must vanish by 12.23 ms after fault onset, or 5.51 ms with an 11 N·m brake step. These sensitivities grant no stopping credit. Require an independent torque cutoff, measured hot and worn response and load-side restraint surviving a failed spindle or hub.
+- **Retention.** The [type 200 interface, pp. 10–11](https://www.kendrion.com/fileadmin/user_upload/Downloads/Brochures_and_Flyers/Industrial_Brakes/202407_kendrion_ib_broschu__re_pm_line_englisch_low.pdf) requires a nonmagnetic mating hub. The model omits the three armature M5 fasteners. With one absent and no friction credit, the other two alone oppose 22 N·m across a 65.82 mm chord. This needs 334 N each versus 289 N from mean shear. Verify actual fastener, thread engagement, retention and access.
+- **Air gap.** Only 3/28 cases meet 0.30–0.40 mm. If only the 93.85 mm spindle span grows by 23 µm/m/K over 20 K, 0.00683 mm remains at nominal center, equivalent to 0.0087° cant at 45 mm radius. Measure the full differential stack, thermal distortion, runout and wear.
+
+Replay with `python3 head33.py` from the report directory, optionally passing an L33 directory. The script uses only the seven named CSV inputs. The stop replay takes scenario inertia and assist as inputs and checks the resulting kinematics and work.
+

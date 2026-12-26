@@ -1,0 +1,26 @@
+U needs 41.7922 V equivalent source for 40.5 V guard. At 41.40565 V source, loaded 40.1018 V
+D high needs 42.0028 V equivalent source for 40.5 V guard. At 41.40565 V source, loaded 39.8795 V
+quad mixed3 1 1 envelope_only 1 guard loss min -
+  U 12.9049 Ah, endpoint peak 41.9934 V
+  D 14.4144 Ah, endpoint peak 41.2550 V
+adverse mixed3 1 1 envelope_only 0 guard loss min 170.58333333
+  U 14.1450 Ah, endpoint peak 41.3304 V
+  D 15.8382 Ah, endpoint peak 40.2173 V
+adverse survey 3 2 envelope_only 1 guard loss min 160.34362222
+  U 15.2702 Ah, endpoint peak 40.7641 V
+  D guard lost with 2.4167 min remaining
+  D 15.4989 Ah, endpoint peak 40.4146 V
+adverse desk 4 3 envelope_only 0 guard loss min 171.26028889
+  U 16.5872 Ah, endpoint peak 40.0044 V
+  D 16.4194 Ah, endpoint peak 39.8789 V
+mixed3 1 D at 82% = 15.8382 Ah, 40.2173 V
+mixed3 1 D at 88% = 15.1354 Ah, 40.6530 V
+mixed3 1 D at 90% = 14.9235 Ah, 40.7769 V
+  Minimum uniform D auxiliary efficiency 85.787%
+desk 3 D at 82% = 16.4194 Ah, 39.8789 V
+desk 3 D at 88% = 15.7115 Ah, 40.3183 V
+desk 3 D at 90% = 15.4980 Ah, 40.4506 V
+  Minimum uniform D auxiliary efficiency 90.772%
+Adverse 3h, D at 88%, additional 24 V continuous output limit 3.022 W (0.126 A), 15.3857 Ah, 40.5000 V
+At limit and sustained peak 24 V load, maximum thermal resistance at 45 C with 95 C target 2.437 K/W
+At 147.44 W and 6.1 K/W free convection, minimum efficiency for 95 C case at 45 C ambient 94.733%

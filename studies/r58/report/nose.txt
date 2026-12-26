@@ -1,0 +1,23 @@
+S53
+deg 0 source / fine / nose edge / all edges mm 0.62645 0.62645 0.62645 0.62645
+deg 1 source / fine / nose edge / all edges mm 0.64841 0.6433 0.6433 0.64345
+deg -1 source / fine / nose edge / all edges mm -0.4157 -0.41744 -0.56102 -0.40283
+deg 2 source / fine / nose edge / all edges mm 0.03295 0.02433 0.02433 0.02448
+deg -2 source / fine / nose edge / all edges mm -1.4639 -1.47599 -1.69261 -1.45391
+deg 5 source / fine / nose edge / all edges mm -0.32923 -0.32983 -0.32983 -0.32991
+deg -5 source / fine / nose edge / all edges mm -3.49788 -3.49788 -3.57665 -3.48736
+effective half widths drive/nose 0 0 negative and positive absolute contact transition deg 0.6453 2.054
+effective half widths drive/nose 0 20 negative and positive absolute contact transition deg 0.5704 2.054
+effective half widths drive/nose 22 20 negative and positive absolute contact transition deg 0.6538 2.0554
+G55
+deg 0 source / fine / nose edge / all edges mm 0.62645 0.62645 0.62645 0.62645
+deg 1 source / fine / nose edge / all edges mm 0.48541 0.48541 0.36293 0.49724
+deg -1 source / fine / nose edge / all edges mm 0.48031 0.48031 0.35749 0.49216
+deg 2 source / fine / nose edge / all edges mm 0.06627 0.0662 -0.1448 0.08788
+deg -2 source / fine / nose edge / all edges mm 0.05339 0.05333 -0.16324 0.07558
+deg 5 source / fine / nose edge / all edges mm -1.52148 -1.52151 -1.5698 -1.5138
+deg -5 source / fine / nose edge / all edges mm -1.62459 -1.62477 -1.70336 -1.61399
+effective half widths drive/nose 0 0 negative and positive absolute contact transition deg 2.1007 2.1283
+effective half widths drive/nose 0 20 negative and positive absolute contact transition deg 1.7061 1.7316
+effective half widths drive/nose 22 20 negative and positive absolute contact transition deg 2.1428 2.1698
+Wheel compression, roller reaction and oblique scrub unknown. These are contact events, not operating angles.
