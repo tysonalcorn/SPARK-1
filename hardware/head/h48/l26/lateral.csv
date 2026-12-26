@@ -1,0 +1,23 @@
+test,pool,near,count,hits,release
+lead_0,2,1,0,[],0
+lead_1,3,2,0,[],0
+lead_2,4,1,0,[],0
+lead_3,5,1,0,[],0
+lead_4,6,2,0,[],0
+lead_5,7,1,0,[],0
+lead_6,8,2,0,[],0
+lead_7,9,1,0,[],0
+lead_8,10,1,0,[],0
+lead_9,11,2,0,[],0
+trunk_0_4.25,53,25,0,[],0
+terminal0_pull0,53,1,0,[],0
+terminal0_pull12,53,1,0,[],0
+terminal0_pull25,53,1,0,[],0
+terminal0_pull40,53,1,0,[],0
+terminal0_pull60,53,1,1,"[('R5_panel_2', 197.914063)]",0
+trunk_180_4.25,53,25,0,[],0
+terminal180_pull0,53,1,0,[],0
+terminal180_pull12,53,1,0,[],0
+terminal180_pull25,53,1,0,[],0
+terminal180_pull40,53,1,0,[],0
+terminal180_pull60,53,1,1,"[('R5_panel_6', 197.914063)]",0

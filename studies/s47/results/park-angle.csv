@@ -1,0 +1,17 @@
+state,degrees,jaw_sleeve_mm3,tested,hits,closest_park,closest_frame,closest_other,release
+S47-lower-study,1,152.31677239784793,24,3,0.0 G44_USB_grip H27_key,11.499999999999865 G46_output4 R9_aft_cap,>3,0
+S47-lower-study,0,0,23,0,0.0 G44_USB_grip S25_sleeve,11.499999999999893 G46_output12 R9_fore_cap,>3,0
+S47-lower-study,-1,0,26,0,2.6585379172230432 G44_USB_grip S25_sleeve,11.499999999999892 G46_output12 R9_fore_cap,>3,0
+S47-lower-study,-2,0,24,0,51.159131952534985 G44_USB_grip S46_return,11.499999999999854 G46_output12 R9_fore_cap,>3,0
+S47-lower-study,-3,0,24,0,58.68925188545735 G44_USB_grip S46_return,11.4999999999999 G46_output13 R9_fore_cap,>3,0
+S47-lower-study,-4,0,23,0,>3,11.499999999999932 G46_output12 R9_fore_cap,>3,0
+S47-lower-study,-5,0,23,0,>3,11.499999999999808 G46_output10 R9_aft_cap,>3,0
+S47-lower-study,-6,0,23,0,>3,11.499999999999893 G46_output2 R9_fore_cap,>3,0
+S47-wide-D52,1,152.31677239784793,24,3,0.0 G44_USB_grip H27_key,11.499999999999865 G46_output4 R9_aft_cap,>3,0
+S47-wide-D52,0,0,23,0,0.0 G44_USB_grip S25_sleeve,11.499999999999893 G46_output12 R9_fore_cap,>3,0
+S47-wide-D52,-1,0,26,0,2.6585379172230432 G44_USB_grip S25_sleeve,11.499999999999892 G46_output12 R9_fore_cap,>3,0
+S47-wide-D52,-2,0,24,0,51.159131952534985 G44_USB_grip S46_return,11.499999999999854 G46_output12 R9_fore_cap,>3,0
+S47-wide-D52,-3,0,24,0,58.68925188545735 G44_USB_grip S46_return,11.4999999999999 G46_output13 R9_fore_cap,>3,0
+S47-wide-D52,-4,0,23,0,>3,11.499999999999932 G46_output12 R9_fore_cap,>3,0
+S47-wide-D52,-5,0,23,0,>3,11.499999999999808 G46_output10 R9_aft_cap,>3,0
+S47-wide-D52,-6,0,23,0,>3,11.499999999999893 G46_output2 R9_fore_cap,>3,0

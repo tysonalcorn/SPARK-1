@@ -1,0 +1,50 @@
+group,test,pool,near,count,hits,release
+trunk,trunk_0_4.25,2165,23,0,[],0
+trunk,trunk_0_5.00,2165,23,0,[],0
+trunk,trunk_0_6.50,2165,27,0,[],0
+IDC,idc_0_1024,2165,1,0,[],0
+IDC_plus1,idc_0_1024plus,2165,1,0,[],0
+IDC,idc_0_1021,2165,1,0,[],0
+IDC_plus1,idc_0_1021plus,2165,1,0,[],0
+IDC,idc_0_1027,2165,1,0,[],0
+IDC_plus1,idc_0_1027plus,2165,1,0,[],0
+trunk,trunk_90_4.25,2165,26,4,"[('H9_CP_mast_Pololu5671', 0.416223), ('H9_CP_mast_choke_0', 9.429919), ('H9_CP_mast_choke_1', 9.429922), ('H9_CP_mast_cap_6', 140.009775)]",0
+trunk,trunk_90_5.00,2165,27,4,"[('H9_CP_mast_Pololu5671', 8.676317), ('H9_CP_mast_choke_0', 22.38053), ('H9_CP_mast_choke_1', 22.380532), ('H9_CP_mast_cap_6', 170.381745)]",0
+trunk,trunk_90_6.50,2165,28,4,"[('H9_CP_mast_Pololu5671', 70.555444), ('H9_CP_mast_choke_0', 74.305737), ('H9_CP_mast_choke_1', 74.305752), ('H9_CP_mast_cap_6', 211.755086)]",0
+IDC,idc_90_1024,2165,1,0,[],0
+IDC_plus1,idc_90_1024plus,2165,2,0,[],0
+IDC,idc_90_1021,2165,2,0,[],0
+IDC_plus1,idc_90_1021plus,2165,2,0,[],0
+IDC,idc_90_1027,2165,1,0,[],0
+IDC_plus1,idc_90_1027plus,2165,1,0,[],0
+trunk,trunk_180_4.25,2165,23,0,[],0
+trunk,trunk_180_5.00,2165,23,0,[],0
+trunk,trunk_180_6.50,2165,27,0,[],0
+IDC,idc_180_1024,2165,1,0,[],0
+IDC_plus1,idc_180_1024plus,2165,1,0,[],0
+IDC,idc_180_1021,2165,1,0,[],0
+IDC_plus1,idc_180_1021plus,2165,1,0,[],0
+IDC,idc_180_1027,2165,1,0,[],0
+IDC_plus1,idc_180_1027plus,2165,1,0,[],0
+trunk,trunk_270_4.25,2165,28,4,"[('H9_CP_logic_Pololu5671', 0.416223), ('H9_CP_logic_choke_0', 9.429918), ('H9_CP_logic_choke_1', 9.429918), ('H9_CP_logic_cap_6', 140.010619)]",0
+trunk,trunk_270_5.00,2165,29,4,"[('H9_CP_logic_Pololu5671', 8.67632), ('H9_CP_logic_choke_0', 22.380537), ('H9_CP_logic_choke_1', 22.380532), ('H9_CP_logic_cap_6', 170.38158)]",0
+trunk,trunk_270_6.50,2165,30,4,"[('H9_CP_logic_Pololu5671', 70.555736), ('H9_CP_logic_choke_0', 74.30572), ('H9_CP_logic_choke_1', 74.305751), ('H9_CP_logic_cap_6', 211.755047)]",0
+IDC,idc_270_1024,2165,3,0,[],0
+IDC_plus1,idc_270_1024plus,2165,3,0,[],0
+IDC,idc_270_1021,2165,3,0,[],0
+IDC_plus1,idc_270_1021plus,2165,3,0,[],0
+IDC,idc_270_1027,2165,3,0,[],0
+IDC_plus1,idc_270_1027plus,2165,3,0,[],0
+through,unplugged_13,2165,20,0,[],0
+through,IDC_through,2165,18,1,"[('80H_hollow_interface', 437.536037)]",0
+rotary,flanged_QS1,2165,4,0,[],0
+drop,ring_0,2165,4,0,[],0
+drop,ring_5,2165,4,0,[],0
+drop,ring_15,2165,4,0,[],0
+drop,ring_30,2165,4,0,[],0
+drop,ring_45,2165,4,0,[],0
+drop,ring_60,2165,4,0,[],0
+drop,ring_75,2165,8,0,[],0
+drop,ring_90,2165,10,2,"[('E25_SR1', 1025.389847), ('E25_SR2', 1025.389847)]",0
+drop,ring_110,2165,10,2,"[('E25_SR1', 4387.323772), ('E25_SR2', 4387.323772)]",0
+drop,ring_140,2165,6,2,"[('E25_SR1', 8757.936962), ('E25_SR2', 8757.936962)]",0

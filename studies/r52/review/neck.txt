@@ -1,0 +1,28 @@
+STEP views, not installed counts {'base.step': 55, 'facings.step': 48, 'feeds.step': 11, 'link.step': 14, 'mesh-sectors.step': 2, 'section_leads.step': 12, 'sleeves.step': 8} 150
+inherited mesh counts / g / seconds 4 190.55 25028
+volume changes 8 of 2162 table count 698
+removed each mm3 / all g 4.828332598858071 -0.30321928720824476
+head, narrow, wide 6.162282568515085 104.49700593846826 107.05318665603797
+max-head annular area mm2 and MPa per kN if uniform 19.211467395232305 52.05224460096001
+sleeve-to-shank ideal radial play / residual offset after 0.1 nominal, angular allowance over through-land only 0.2 0.1 1.184874561657225
+L0_bushing0 tool, screw, removed-sleeve path {} {} {}
+external tool envelope radius 4.8 {}
+external tool envelope radius 5 {}
+external tool envelope radius 5.5 {'L0_panel': 66.952332}
+external tool envelope radius 6 {'L0_panel': 136.314448}
+L0_bushing1 tool, screw, removed-sleeve path {} {} {}
+L1_bushing0 tool, screw, removed-sleeve path {} {} {}
+L1_bushing1 tool, screw, removed-sleeve path {} {} {}
+L2_bushing0 tool, screw, removed-sleeve path {} {} {}
+L2_bushing1 tool, screw, removed-sleeve path {} {} {}
+L3_bushing0 tool, screw, removed-sleeve path {} {} {}
+L3_bushing1 tool, screw, removed-sleeve path {} {} {}
+fillet and shank checks 96
+side / extra per wall / 40 mm / 60 mm 0 0 {} {'R5_panel_2': 197.914063}
+side / extra per wall / 40 mm / 60 mm 0 1 {} {'R5_panel_2': 272.436028}
+side / extra per wall / 40 mm / 60 mm 0 2 {} {'R5_panel_2': 358.968831}
+first plug hit travel, nominal gauge mm R5_panel_2 41.571044921875 41.5716552734375
+side / extra per wall / 40 mm / 60 mm 180 0 {} {'R5_panel_6': 197.914063}
+side / extra per wall / 40 mm / 60 mm 180 1 {} {'R5_panel_6': 272.436028}
+side / extra per wall / 40 mm / 60 mm 180 2 {} {'R5_panel_6': 358.968831}
+first plug hit travel, nominal gauge mm R5_panel_6 41.571044921875 41.5716552734375

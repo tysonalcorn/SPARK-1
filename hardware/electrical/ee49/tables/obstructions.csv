@@ -1,0 +1,58 @@
+stage,moving,collision,mm3,release
+"known_(0.25, -0.35, 0)",lug_flat-129,D0bed,11.75961361,0
+"known_(0.25, -0.35, 0)",lug_flat-113,D0bed,11.75961361,0
+"known_(0.25, -0.35, 0)",lug_flat81,D0bed,11.75961361,0
+"known_(0.25, -0.35, 0)",lug_flat97,D0bed,11.75961361,0
+"known_(0.25, -0.35, 0)",M4_-159_315_211,D0bed,6.25893618,0
+"known_(0.25, -0.35, 0)",M4_185_315_211,D0bed,6.25893618,0
+"known_(0.25, -0.35, 0)",floor,D0back0,0.53582268,0
+"known_(0.25, -0.35, 0)",floor,D0bed,2271.27248629,0
+"known_(0.25, -0.35, 0)",floor,D0back1,0.53582268,0
+"known_(0.25, -0.35, 0)",floor,Dwing-47_bed312,4.81095767,0
+"known_(0.25, -0.35, 0)",floor,Dwing47_bed312,4.81095767,0
+"known_(0.25, -0.35, 160)",floor,main49_rail,2.7628522,0
+"known_(0.25, -0.35, 160)",floor,main-49_rail,2.7628522,0
+"known_(0.25, -0.35, 240)",floor,main49_rail,2.7628522,0
+"known_(0.25, -0.35, 240)",floor,main-49_rail,2.7628522,0
+"known_(0.25, 0.35, 0)",M4_-159_184_211,D0bed,8.25022929,0
+"known_(0.25, 0.35, 0)",M4_185_184_211,D0bed,8.25022929,0
+"known_(0.25, 0.35, 0)",floor,D0bed,1723.64723714,0
+"known_(0.25, 0.35, 0)",floor,Dwing-47_bed192,5.32496573,0
+"known_(0.25, 0.35, 0)",floor,Dwing47_bed192,5.32496573,0
+"known_(0.25, 0.35, 160)",floor,D0bed,341.13558992,0
+"known_(1.1, -0.35, 0)",floor,D0back0,0.53582268,0
+"known_(1.1, -0.35, 0)",floor,D0back1,0.53582268,0
+"side_('D_AM', 20)",D_AM,D_aft_lid,749.67908768,0
+"side_('D_AM', 20)",D_AM,D_fore_lid,421.57020315,0
+"side_('D_AM', 20)",D_AMends,D_fore_lid,338.051578,0
+"side_('D_AM', 50)",D_AM,D_aft_lid,749.67908768,0
+"side_('D_AM', 50)",D_AM,D_fore_lid,421.57020315,0
+"side_('D_AM', 50)",D_AMends,D_fore_lid,338.051578,0
+"side_('D_AM', 100)",D_AM,D_aft_lid,749.67908768,0
+"side_('D_AM', 100)",D_AM,D_fore_lid,421.57020315,0
+"side_('D_AM', 100)",D_AMends,D_fore_lid,338.051578,0
+radius_34,bend,D_roof,256.02376785,0
+"aligned_(-0.35, 0, 1.0)",screw,block,330.19704247,0
+"fixed_pull_(-0.35, 0, 1.0)",crosshead,D_strap01,259.78429509,0
+"fixed_pull_(-0.35, 0, 1.0)",crosshead,D_strap11,259.78429509,0
+"fixed_pull_(-0.35, 0, 1.0)",coupling-121,D_strap01,38.77988264,0
+"fixed_pull_(-0.35, 0, 1.0)",coupling89,D_strap11,38.77988264,0
+"aligned_(-0.35, 85, 1.0)",screw,block,193.59914393,0
+"fixed_pull_(-0.35, 85, 1.0)",crosshead,D_strap01,259.78429509,0
+"fixed_pull_(-0.35, 85, 1.0)",crosshead,D_strap11,259.78429509,0
+"fixed_pull_(-0.35, 85, 1.0)",coupling-121,D_strap01,38.77988264,0
+"fixed_pull_(-0.35, 85, 1.0)",coupling89,D_strap11,38.77988264,0
+"aligned_(-0.35, 240, 1.0)",screw,block,56.29142717,0
+"fixed_pull_(-0.35, 240, 1.0)",crosshead,D_strap01,259.78429509,0
+"fixed_pull_(-0.35, 240, 1.0)",crosshead,D_strap11,259.78429509,0
+"fixed_pull_(-0.35, 240, 1.0)",coupling-121,D_strap01,38.77988264,0
+"fixed_pull_(-0.35, 240, 1.0)",coupling89,D_strap11,38.77988264,0
+"aligned_(0.35, 0, 1.0)",screw,block,848.75691503,0
+"fixed_pull_(0.35, 0, 1.0)",coupling-121,D_strap01,67.23411821,0
+"fixed_pull_(0.35, 0, 1.0)",coupling89,D_strap11,67.23411821,0
+"aligned_(0.35, 85, 1.0)",screw,block,716.02964645,0
+"fixed_pull_(0.35, 85, 1.0)",coupling-121,D_strap01,67.23411821,0
+"fixed_pull_(0.35, 85, 1.0)",coupling89,D_strap11,67.23411821,0
+"aligned_(0.35, 240, 1.0)",screw,block,470.61392023,0
+"fixed_pull_(0.35, 240, 1.0)",coupling-121,D_strap01,67.23411821,0
+"fixed_pull_(0.35, 240, 1.0)",coupling89,D_strap11,67.23411821,0

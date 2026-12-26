@@ -1,0 +1,34 @@
+# S47 · Independent parked mass and support audit
+
+**Digital hold.** This ledger reconciles the 2,138-solid **G47 parked** file before the G47 guide and connector moves. It retains the L24 head with G46 doors, 90 mm shoulder and two separate B30 packs. Apply the later vehicle, collar, catch and cosmetic changes once in the integration ledger. The parked BREP digest begins b256421e. The later vehicle BREP begins bd79f6f5. Its 309 mm guides and raised boots change mass by −0.7154 g and change vertical moments. Do not combine both assemblies. No hardware is selected or cleared.
+
+| Account | kg |
+|---|---:|
+| 2,138 CAD entries including component allowances and packaging gauges | 68.262191 |
+| 35 off-model allocations including four 5 kg wheel placeholders | 37.996749 |
+| Empty estimate | 106.258940 |
+| 500 g challenge at shoulder | 106.758940 |
+
+The loaded center is X 9.562, Y −15.067, Z 351.069 mm relative to the floor, with X forward and negative Y at the arm. Empty Z is 348.345 mm. The 110 kg comparison leaves 3.241 kg, but just changing the four assumed wheel masses to 7 kg each gives 114.759 kg. Weigh complete modules and all four reactions before relying on any margin.
+
+## Reconciliation
+
+Run `python3 -B replay.py` here. [Inputs](inputs.csv) pin study files and exact extracts. The optional `python3 -B check_brep.py parked.brep` requires CadQuery and the exact G47 parked file. All IDs and ordered solid bounds match within 0.00005 mm. [Material checks](material.csv) reproduce 219 newly assigned metal and polymer masses to 0.0000001 kg from CAD volumes. These are density calculations, not measurements.
+
+[Signed changes](signed.csv) remove the predecessor actually booked before adding its replacement. [Corrections](corrections.csv) show why the source parked total 106.658022 kg is low by 100.918 g. The four old D0/U0 gate locks were steel, removed as aluminum, then aluminum intermediate locks were removed at steel density. The final steel locks are now counted once. Minor T8 row rounding and a retired channel center also differ. EE47 removed the conditional hub. This independent roll-forward keeps its original 128.153497 g once. If the 530 g catalog mass includes it, use 106.630787 kg with challenge. Verify supplier scope.
+
+Sum [occurrences](occurrences.csv) and [off-model terms](reserves.csv) once. The latter includes the test load. [Modules](modules.csv), [bridge](bridge.csv), [classes](classes.csv) and [basis](basis.csv) are alternative views. The old traction 20 kg allowance and H20 cartridge are retired. A separate 20 kg still covers four wheel stations. The 2.10 kg drive protection includes two contactors. A second pair adds 0.92 kg. No second arrest, head, or harness budget is silently credited. Confirm restraint, cooling, conductors, actual drive mass, pack orientation, service travel and charge interfaces. [Catalog comparisons](comparisons.csv) include two pack references, the extra converter and replacement shoulder at $2,362.95 combined before credits, equipment, machining, taxes or freight. Prior converters and rollers stay separate. No public BOM change.
+
+## Support and traction
+
+[Pose sensitivities](poses.csv) transfer S46 middle task moments with corrected rotating shoulder channel and output screws. The five poses use the same planar shoulder geometry and prior load convention. No path or grip is validated. Drawer extension assumes 240 mm before weight transfer, unloaded arm. The 32-ID movable group is 7.382 kg per side, already included in the corresponding pod. A separate supported receiver and anti-runback protection remain necessary.
+
+[Support](support.csv) enumerates all nonnegative three-contact reaction vertices satisfying vertical force and both horizontal moment balances. Wheel centers are X −202 and +176, Y ±236. Front and right totals are 585.96 and 556.89 N. Front-right reactions span 95.91–556.89 N. Losing that wheel leaves the static projection 27.03 mm outside the remaining triangle. A hypothetical roller already at floor level at X25.2, Y±224.2 only adds normal force. At 0.07 g equivalent longitudinal loading (0.05 g stop and 2% slope), one possible distribution after front-right loss leaves no driven right contact, short by 38.98 N to balance yaw with longitudinal tire forces alone. The roller actually starts above the floor. No impact, lateral compensation, brake or stop credit. Pull cases add 22.2 N at Y−263, Z1219 separately. Friction 0.35 and 0.60 are scenarios.
+
+[Lip](lip.csv) uses 1.5 times normal load times √(2Rh−h²) plus factored drag torque, radius 67.5 mm. At a 6.35 mm lip and 5.5% drag the parked upper corner requires 25.33 N·m shared drag or 29.71 N·m concentrated against a [23.6 N·m rating](https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf#page=123). The 19.19 N·m bilinear estimate depends on unproven load sharing. Verify actual low-speed torque, current, tire behavior, restraint, side loss and braking separately.
+
+## Single-wing catch sensitivity
+
+[Pin study](dog.csv) applies 5 g outward to one pre-change loaded drawer, 361.97 N. Two Ø8 spigots with Ø4 bores at 11 mm pitch, X±47 wing centers, absolute Y331.5 and 5 mm pocket engagement carry shear. M4 retainers get no lateral credit. The 3 mm tray edge at Z212.5 leaves a 15.85 N·m pitch couple. X+47 leaves 18.725 N·m yaw. If both react entirely through one stop, yaw alone raises one pin to 1,883 N, 47.1 MPa mean projected bearing and 180–380 MPa bending sensitivity depending on effective reaction plane. The guide must take pitch. A single pin also requires a separate yaw reaction. Slot edge metal is 2.03 mm. The slotted axis permits 0.47 mm relative travel versus 0.35 mm screw radial clearance, so check actual contact order, tolerances and load bypass.
+
+[Wing](wing.csv) explores coincident 1 or 4.5 g vertical pod load and 5 g outward drawer load on one wing using the G47 masses before later geometry changes. It sums separate pitch and yaw demands as a conservative sensitivity, with 5 kN assumed preload and prying factors 1 or 1.5. [Toe](toe.csv) instead takes the larger required external tension allowing a common compression point inside a 42 mm shoe, M6 at X±15 relative to wing, 20 mm above toe. Bolt and pilot shear couple uses √(15²+11²) mm. Even this favorable 1 g and 5 g combination on the D wing with X62 surviving screw gives 11.595 kN equivalent at an ideal edge and 11.857 kN at 0.25 mm inset against [11.6 kN class 8.8 proof](https://media.bossard.com/global-en/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf#page=3). Preload superposition is a screen, not a joint stiffness or torque specification. No single-path qualification. Require independent containment, measured preload, hole and edge stack, bearing, thread, local bending, skew and shock tests on restrained inert hardware before service review.

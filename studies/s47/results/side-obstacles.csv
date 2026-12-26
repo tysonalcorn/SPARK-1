@@ -1,0 +1,55 @@
+side,member,neighbor,overbound_mm3,release
+L,L_post-41,T8_L1_rear_L,0,0
+L,L_post-41,T8_L0_rear_L,1379.2422587153387,0
+L,L_post-41,C30_crossmember,3715.272645289068,0
+L,L_post-41,C30_post_L0,42.82366895825053,0
+L,L_post-41,C30_washer_L00,38.05883312412889,0
+L,L_post-41,C30_M8_L00,149.44516238585464,0
+L,L_post-41,L_rail,0,0
+L,L_post57,T8_L1_front_L,0,0
+L,L_post57,C30_crossmember,3608.545290578106,0
+L,L_post57,C30_post_L1,85.6473379165044,0
+L,L_post57,C30_washer_L10,76.11766624826029,0
+L,L_post57,C30_M8_L10,298.89032477170906,0
+L,L_post57,L_rail,0,0
+L,Lloom,T8_L1_rear_L,0,0
+L,L_post-41_M6_-15 drive,T8_L0_rear_L,0,0
+L,L_post-41_M6_-15 drive,L_post-41,0,0
+L,L_post-41_M6_-15 clear head,T8_L0_rear_L,0,0
+L,L_post-41_M6_-15 clear head,L_post-41,0,0
+L,L_post-41_M6_15 drive,T8_L0_rear_L,0,0
+L,L_post-41_M6_15 drive,L_post-41,0,0
+L,L_post-41_M6_15 clear head,T8_L0_rear_L,69.45002574868822,0
+L,L_post-41_M6_15 clear head,L_post-41,0,0
+L,L_post57_M6_-15 drive,L_post57,0,0
+L,L_post57_M6_-15 clear head,L_post57,0,0
+L,L_post57_M6_15 drive,L_post57,0,0
+L,L_post57_M6_15 clear head,L_post57,0,0
+R,R_post-41,T8_L1_rear_R,0,0
+R,R_post-41,T8_L0_rear_R,1379.2422587147594,0
+R,R_post-41,C30_crossmember,3608.545290578105,0
+R,R_post-41,C30_post_R0,85.64733791650437,0
+R,R_post-41,C30_washer_R01,76.11766624826024,0
+R,R_post-41,C30_M8_R01,298.89032477170895,0
+R,R_post-41,R_rail,0,0
+R,R_post57,T8_L1_front_R,0,0
+R,R_post57,C30_crossmember,3396.097006009074,0
+R,R_post57,C30_post_R1,170.98828283526223,0
+R,R_post57,C30_washer_R10,76.11766624826024,0
+R,R_post57,C30_M8_R10,298.89032477170895,0
+R,R_post57,C30_washer_R11,73.19287656963962,0
+R,R_post57,C30_M8_R11,298.89032477170906,0
+R,R_post57,R_rail,0,0
+R,Rloom,T8_L1_rear_R,0,0
+R,R_post-41_M6_-15 drive,T8_L0_rear_R,0,0
+R,R_post-41_M6_-15 drive,R_post-41,0,0
+R,R_post-41_M6_-15 clear head,T8_L0_rear_R,0,0
+R,R_post-41_M6_-15 clear head,R_post-41,0,0
+R,R_post-41_M6_15 drive,T8_L0_rear_R,0,0
+R,R_post-41_M6_15 drive,R_post-41,0,0
+R,R_post-41_M6_15 clear head,T8_L0_rear_R,69.4500257486003,0
+R,R_post-41_M6_15 clear head,R_post-41,0,0
+R,R_post57_M6_-15 drive,R_post57,0,0
+R,R_post57_M6_-15 clear head,R_post57,0,0
+R,R_post57_M6_15 drive,R_post57,0,0
+R,R_post57_M6_15 clear head,R_post57,0,0

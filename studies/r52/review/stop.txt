@@ -1,0 +1,19 @@
+kg, adverse torque Nm 5.736160539516651 25.322280701696254
+mesh multiplier, moment Nm, bearing static factor 0 90.60609439288322 4.63793930664507
+mesh multiplier, moment Nm, bearing static factor 1 106.49781579519018 3.608442927057078
+mesh multiplier, moment Nm, bearing static factor 1.25 110.47074614576692 3.418726834100448
+mesh multiplier, moment Nm, bearing static factor 1.75 118.41660684692039 3.0934470901375395
+mesh multiplier, moment Nm, bearing static factor 2 122.38953719749713 2.9529650116430433
+shock ratios at pinion contact, upper bearing static load 1.5925 1.8982589222441548
+load, deg before contact, shaft Nm for rest at 150ms 23.78 1.9017929839717704 3.9223708248189255
+fraction, deg, s, yaw rpm at 150ms, shaft J proxy 1 7.643206197801801 0.1411571904069113 0.0 3.6074363147583566
+fraction, deg, s, yaw rpm at 150ms, shaft J proxy 0.8 25.02842004154879 0.48145073908299457 12.469185405860673 11.624710666623185
+load, deg before contact, shaft Nm for rest at 150ms 25.33 1.961384687229162 4.156553145617151
+fraction, deg, s, yaw rpm at 150ms, shaft J proxy 1 9.591967271653605 0.17175637771583668 2.704028852580775 4.794436437967609
+fraction, deg, s, yaw rpm at 150ms, shaft J proxy 0.8 93.39904379211137 1.7429468965293473 16.521848185031413 45.96158049685533
+lost, stroke mm, linear peak kN, M6 nominal MPa -1 0.1 36.678030310861466 1824.7776274060432
+lost, stroke mm, linear peak kN, M6 nominal MPa -1 0.8 9.3445076877343 464.90087998678104
+lost, stroke mm, linear peak kN, M6 nominal MPa 0 0.1 42.7444547396415 2126.5897880418656
+lost, stroke mm, linear peak kN, M6 nominal MPa 0 0.8 11.282990360087169 561.3428039844363
+thermal closure K, seat/pilot/adverse keeper 20.833333333333332 30.555555555555554 32.53857109258511
+coil W at 24V nominal resistance and -8% resistance 12.40043057050592 13.478728880984695

@@ -1,0 +1,81 @@
+side,id,scope,tested,hits,names_mm3,release
+L,C47_L_cap_M4_0,swept box,0,0,,0
+L,C47_L_cap_M4_1,swept box,0,0,,0
+L,C47_L_cap_insert0,swept box,0,0,,0
+L,C47_L_cap_insert1,swept box,0,0,,0
+L,C47_L_ferrule,swept box,0,0,,0
+L,C47_L_lid,swept box,0,0,,0
+L,C47_L_shoe,swept box,0,0,,0
+L,C47_L_wall_M4_0,swept box,0,0,,0
+L,C47_L_wall_M4_1,swept box,0,0,,0
+L,C47_L_wall_insert0,swept box,0,0,,0
+L,C47_L_wall_insert1,swept box,0,0,,0
+L,L_post-41,post cell 0,1,0,,0
+L,L_post-41,post cell 1,0,0,,0
+L,L_post-41,post cell 2,0,0,,0
+L,L_post-41,post cell 3,0,0,,0
+L,L_post-41_M4_191,swept box,0,0,,0
+L,L_post-41_M4_245,swept box,0,0,,0
+L,L_post57,post cell 0,1,0,,0
+L,L_post57,post cell 1,0,0,,0
+L,L_post57,post cell 2,0,0,,0
+L,L_post57,post cell 3,0,0,,0
+L,L_post57_M4_191,swept box,0,0,,0
+L,L_post57_M4_245,swept box,0,0,,0
+L,L_tray,swept box,0,0,,0
+L,La_1290,swept box,0,0,,0
+L,Lf_1290,swept box,0,0,,0
+L,Lflag-1193,swept box,0,0,,0
+L,Lflag-1242,swept box,0,0,,0
+L,Lflag1193,swept box,0,0,,0
+L,Lflag1242,swept box,0,0,,0
+L,Lguard,swept box,0,0,,0
+L,Lloom,swept box,1,0,,0
+L,-56,driver,1,0,,0
+L,-56,screw head,1,0,,0
+L,-26,driver,1,0,,0
+L,-26,screw head,1,0,,0
+L,42,driver,1,0,,0
+L,42,screw head,1,0,,0
+L,72,driver,1,0,,0
+L,72,screw head,1,0,,0
+R,C47_R_cap_M4_0,swept box,0,0,,0
+R,C47_R_cap_M4_1,swept box,0,0,,0
+R,C47_R_cap_insert0,swept box,0,0,,0
+R,C47_R_cap_insert1,swept box,0,0,,0
+R,C47_R_ferrule,swept box,0,0,,0
+R,C47_R_lid,swept box,0,0,,0
+R,C47_R_shoe,swept box,0,0,,0
+R,C47_R_wall_M4_0,swept box,0,0,,0
+R,C47_R_wall_M4_1,swept box,0,0,,0
+R,C47_R_wall_insert0,swept box,0,0,,0
+R,C47_R_wall_insert1,swept box,0,0,,0
+R,R_post-41,post cell 0,1,0,,0
+R,R_post-41,post cell 1,0,0,,0
+R,R_post-41,post cell 2,0,0,,0
+R,R_post-41,post cell 3,0,0,,0
+R,R_post-41_M4_191,swept box,0,0,,0
+R,R_post-41_M4_245,swept box,0,0,,0
+R,R_post57,post cell 0,1,0,,0
+R,R_post57,post cell 1,0,0,,0
+R,R_post57,post cell 2,0,0,,0
+R,R_post57,post cell 3,0,0,,0
+R,R_post57_M4_191,swept box,0,0,,0
+R,R_post57_M4_245,swept box,0,0,,0
+R,R_tray,swept box,0,0,,0
+R,Ra_1290,swept box,0,0,,0
+R,Rf_1290,swept box,0,0,,0
+R,Rflag-1193,swept box,0,0,,0
+R,Rflag-1242,swept box,0,0,,0
+R,Rflag1193,swept box,0,0,,0
+R,Rflag1242,swept box,0,0,,0
+R,Rguard,swept box,0,0,,0
+R,Rloom,swept box,1,0,,0
+R,-56,driver,1,0,,0
+R,-56,screw head,1,0,,0
+R,-26,driver,1,0,,0
+R,-26,screw head,1,0,,0
+R,42,driver,1,0,,0
+R,42,screw head,1,0,,0
+R,72,driver,1,0,,0
+R,72,screw head,1,0,,0

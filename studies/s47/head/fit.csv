@@ -1,0 +1,81 @@
+stage,id,travel_mm,dy_mm,dz_mm,tilt_deg,pool,near,clashes,obstruction_and_mm3,release
+parked,L0_bushing0,0,0,0,0,2102,1,0,,0
+parked,L0_M4x16_0,0,0,0,0,2103,2,0,,0
+parked,L0_bushing1,0,0,0,0,2104,2,0,,0
+parked,L0_M4x16_1,0,0,0,0,2105,4,0,,0
+parked,L0_pad,0,0,0,0,2106,5,0,,0
+parked,L0_0_seat-1,0,0,0,0,2107,0,0,,0
+parked,L0_0_seat1,0,0,0,0,2108,0,0,,0
+parked,L0_0_rail,0,0,0,0,2109,2,0,,0
+parked,L0_1_seat-1,0,0,0,0,2110,0,0,,0
+parked,L0_1_seat1,0,0,0,0,2111,0,0,,0
+parked,L0_1_rail,0,0,0,0,2112,2,0,,0
+parked,L0_panel,0,0,0,0,2113,26,0,,0
+parked,L1_bushing0,0,0,0,0,2114,1,0,,0
+parked,L1_M4x16_0,0,0,0,0,2115,2,0,,0
+parked,L1_bushing1,0,0,0,0,2116,2,0,,0
+parked,L1_M4x16_1,0,0,0,0,2117,4,0,,0
+parked,L1_pad,0,0,0,0,2118,5,0,,0
+parked,L1_0_seat-1,0,0,0,0,2119,0,0,,0
+parked,L1_0_seat1,0,0,0,0,2120,0,0,,0
+parked,L1_0_rail,0,0,0,0,2121,2,0,,0
+parked,L1_1_seat-1,0,0,0,0,2122,0,0,,0
+parked,L1_1_seat1,0,0,0,0,2123,0,0,,0
+parked,L1_1_rail,0,0,0,0,2124,2,0,,0
+parked,L1_panel,0,0,0,0,2125,26,0,,0
+parked,L2_bushing0,0,0,0,0,2126,1,0,,0
+parked,L2_M4x16_0,0,0,0,0,2127,2,0,,0
+parked,L2_bushing1,0,0,0,0,2128,2,0,,0
+parked,L2_M4x16_1,0,0,0,0,2129,4,0,,0
+parked,L2_pad,0,0,0,0,2130,5,0,,0
+parked,L2_0_seat-1,0,0,0,0,2131,0,0,,0
+parked,L2_0_seat1,0,0,0,0,2132,0,0,,0
+parked,L2_0_rail,0,0,0,0,2133,2,0,,0
+parked,L2_1_seat-1,0,0,0,0,2134,0,0,,0
+parked,L2_1_seat1,0,0,0,0,2135,0,0,,0
+parked,L2_1_rail,0,0,0,0,2136,2,0,,0
+parked,L2_panel,0,0,0,0,2137,27,0,,0
+parked,L3_bushing0,0,0,0,0,2138,1,0,,0
+parked,L3_M4x16_0,0,0,0,0,2139,2,0,,0
+parked,L3_bushing1,0,0,0,0,2140,2,0,,0
+parked,L3_M4x16_1,0,0,0,0,2141,4,0,,0
+parked,L3_pad,0,0,0,0,2142,5,0,,0
+parked,L3_0_seat-1,0,0,0,0,2143,0,0,,0
+parked,L3_0_seat1,0,0,0,0,2144,0,0,,0
+parked,L3_0_rail,0,0,0,0,2145,2,0,,0
+parked,L3_1_seat-1,0,0,0,0,2146,0,0,,0
+parked,L3_1_seat1,0,0,0,0,2147,0,0,,0
+parked,L3_1_rail,0,0,0,0,2148,2,0,,0
+parked,L3_panel,0,0,0,0,2149,27,0,,0
+maximum_cap,L0_M4x16_0,0,0,0,0,2155,4,0,,0
+runout,L0_M4x16_0,0,0,0,0,2155,4,1,L0_bushing0 1.072068,0
+fastener_sweep,L0_M4x16_0,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L0_bushing0,0,0,0,0,2154,4,0,,0
+maximum_cap,L0_M4x16_1,0,0,0,0,2155,5,0,,0
+runout,L0_M4x16_1,0,0,0,0,2155,5,1,L0_bushing1 1.072068,0
+fastener_sweep,L0_M4x16_1,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L0_bushing1,0,0,0,0,2154,5,0,,0
+maximum_cap,L1_M4x16_0,0,0,0,0,2155,5,0,,0
+runout,L1_M4x16_0,0,0,0,0,2155,5,1,L1_bushing0 1.072068,0
+fastener_sweep,L1_M4x16_0,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L1_bushing0,0,0,0,0,2154,5,0,,0
+maximum_cap,L1_M4x16_1,0,0,0,0,2155,4,0,,0
+runout,L1_M4x16_1,0,0,0,0,2155,4,1,L1_bushing1 1.072068,0
+fastener_sweep,L1_M4x16_1,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L1_bushing1,0,0,0,0,2154,4,0,,0
+maximum_cap,L2_M4x16_0,0,0,0,0,2155,4,0,,0
+runout,L2_M4x16_0,0,0,0,0,2155,4,1,L2_bushing0 1.072068,0
+fastener_sweep,L2_M4x16_0,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L2_bushing0,0,0,0,0,2154,4,0,,0
+maximum_cap,L2_M4x16_1,0,0,0,0,2155,5,0,,0
+runout,L2_M4x16_1,0,0,0,0,2155,5,1,L2_bushing1 1.072068,0
+fastener_sweep,L2_M4x16_1,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L2_bushing1,0,0,0,0,2154,5,0,,0
+maximum_cap,L3_M4x16_0,0,0,0,0,2155,5,0,,0
+runout,L3_M4x16_0,0,0,0,0,2155,5,1,L3_bushing0 1.072068,0
+fastener_sweep,L3_M4x16_0,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L3_bushing0,0,0,0,0,2154,5,0,,0
+maximum_cap,L3_M4x16_1,0,0,0,0,2155,4,0,,0
+runout,L3_M4x16_1,0,0,0,0,2155,4,1,L3_bushing1 1.072068,0
+fastener_sweep,L3_M4x16_1,0,0,0,0,2155,6,0,,0
+sleeve_sweep,L3_bushing1,0,0,0,0,2154,4,0,,0

@@ -1,0 +1,36 @@
+EE49 input exact L26 snapshot mission.csv
+EE49 input exact L26 snapshot legs.csv
+EE49 input exact L26 snapshot upper.csv
+L26 stress mixed3 45.52484831
+L26 stress mixed4 43.41693708
+L26 stress desk 44.46215863
+44 V upstream screen Counter({'floor_only': 376, 'fails': 192, 'incomplete': 104})
+rated scale weak V minimum 39.16660438
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A G48 park 0 0.31114 0.36804 21.08206 33.7807 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A G48 park 31.75 0.31114 0.32543 22.88494 37.24653 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A G48 tray6 0 0.3299 0.36804 21.91236 33.77981 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A G48 tray6 31.75 0.3299 0.32543 23.82398 37.24552 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A reserve_D49 park 0 0.31138 0.36744 21.11627 33.79334 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A reserve_D49 park 31.75 0.31138 0.3249 22.92255 37.25974 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A reserve_D49 tray6 0 0.33012 0.36744 21.94657 33.79245 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A reserve_D49 tray6 31.75 0.33012 0.3249 23.86159 37.25874 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48 park 0 0.31124 0.36149 21.34854 34.15165 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48 park 31.75 0.31124 0.31964 23.17442 37.65415 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48 tray6 0 0.32977 0.36149 22.17885 34.15076 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48 tray6 31.75 0.32977 0.31964 24.11346 37.65314 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48_and_SD_packing_proxy park 0 0.31102 0.35207 21.72722 34.73579 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48_and_SD_packing_proxy park 31.75 0.31102 0.31131 23.58502 38.29712 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48_and_SD_packing_proxy tray6 0 0.32922 0.35207 22.55752 34.7349 20.83333
+Mass case, motion, gap mm / front share required min / cap / torque limits / peak ratio equivalent torque at 19A D49_extra48_and_SD_packing_proxy tray6 31.75 0.32922 0.31131 24.52406 38.29612 20.83333
+lost fore gap / stroke / 1.25x J / linear spring end N / absorbed J if 1670N linear at 5.8mm 2 4.5179 2.8528 1262.8797 2.9385
+lost fore gap / stroke / 1.25x J / linear spring end N / absorbed J if 1670N linear at 5.8mm 3 3.5187 2.8528 1621.5199 1.7824
+lost aft gap / stroke / 1.25x J / linear spring end N / absorbed J if 1670N linear at 5.8mm 2 2.2059 1.1177 1013.4062 0.7005
+lost aft gap / stroke / 1.25x J / linear spring end N / absorbed J if 1670N linear at 5.8mm 3 1.2067 1.1177 1852.6244 0.2096
+ear force sensitivity kg, equivalent N, min toe mm 15.778576199823313 11687.490958004899 20.269121279077286
+ear force sensitivity kg, equivalent N, min toe mm 15.853910599823312 11734.572180094165 20.413993235892768
+shield face z / nominal planar area mm2 0.0 1953.74
+shield face z / nominal planar area mm2 88.0 31101.83
+B30 one set, two sets (reference only) 1299.98 2599.96
+G48 bay, D49 bracket, kg / moment Nm / M6 eq N, one ear and one remaining bolt D False 13.25272 55.1767 9194.222
+G48 bay, D49 bracket, kg / moment Nm / M6 eq N, one ear and one remaining bolt D True 13.37091 55.6461 9230.214
+G48 bay, D49 bracket, kg / moment Nm / M6 eq N, one ear and one remaining bolt U False 10.45541 56.845 9297.783

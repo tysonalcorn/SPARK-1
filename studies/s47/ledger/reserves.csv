@@ -1,0 +1,37 @@
+id,account,module,basis,from_file,kg,x,y,z,release
+S45-reserve_loom,reserve,growth,reserve,S46-parked,0.67,0.0,0.0,540.0,0
+S45-reserve_receiver,reserve,growth,reserve,S46-parked,1.296,0.0,0.0,375.0,0
+S45-reserve_keeper hardware,reserve,growth,reserve,S46-parked,0.3,40.0,0.0,350.0,0
+S45-reserve_arrest,reserve,growth,reserve,S46-parked,1.32,-12.6,-265.0,900.0,0
+S45-reserve_safety,reserve,growth,reserve,S46-parked,0.75,0.0,0.0,460.0,0
+S45-reserve_survey,reserve,growth,reserve,S46-parked,0.5,0.0,0.0,420.0,0
+S45-reserve_host,reserve,growth,reserve,S46-parked,0.4,0.0,0.0,650.0,0
+S45-reserve_thermal,reserve,growth,reserve,S46-parked,0.3,0.0,0.0,600.0,0
+S45-reserve_finish,reserve,growth,reserve,S46-parked,0.015,200.0,0.0,300.0,0
+S45-local_dummy,reserve,USB,reserve,S46-parked,0.020281446,172.0,-263.0,495.0,0
+S45-upper_wires,reserve,G44,reserve,S46-parked,0.1,-79.162376224,-265.0,787.256523542,0
+S45-fore_wires,reserve,G44,reserve,S46-parked,0.09,4.458429886,-265.0,670.994394178,0
+S45-wrist_plug,reserve,G44,reserve,S46-parked,0.04,164.318488044,-265.0,658.663912221,0
+S45-sensor_balance,reserve,G44,reserve,S46-parked,0.075997297,162.866956671,-263.0,664.485686578,0
+S45-retention_allowance,reserve,G44,reserve,S46-parked,0.18,-141.498569831,-265.0,653.576124954,0
+L24-reserve-ring_with_leads,reserve,head provisions,reserve,S46-parked,0.28,0.0,0.0,821.0,0
+L24-reserve-motor_pigtails,reserve,head provisions,reserve,S46-parked,0.063,0.0,0.0,914.5,0
+L24-reserve-encoder_mount,reserve,head provisions,reserve,S46-parked,0.09,0.0,0.0,951.0,0
+L24-reserve-dedicated_catch,reserve,head provisions,reserve,S46-parked,0.25,0.0,0.0,961.0,0
+L24-reserve-drive_protection,reserve,head provisions,reserve,S46-parked,0.2,0.0,0.0,420.0,0
+L24-reserve-retainers_and_restraints,reserve,head provisions,reserve,S46-parked,0.08,0.0,0.0,940.0,0
+L24-reserve-finish,reserve,head provisions,reserve,S46-parked,0.016,0.0,0.0,1035.0,0
+L24-reserve-thermal,reserve,head provisions,reserve,S46-parked,0.15,0.0,0.0,906.0,0
+supervision-0,reserve,EE46 supervision,reserve,S46-parked,0.85,0.0,0.0,540.0,0
+supervision-1,reserve,EE46 supervision,reserve,S46-parked,0.45,0.0,0.0,441.0,0
+floor balance,reserve,floor remainder,reserve,S46-parked,2.5904706,63.8671738624,0.0,34.163971403,0
+wheel_-202_-236,reserve,wheel stations,placeholder,S46-parked,5.0,-202.0,-236.0,67.5,0
+wheel_-202_236,reserve,wheel stations,placeholder,S46-parked,5.0,-202.0,236.0,67.5,0
+wheel_176_-236,reserve,wheel stations,placeholder,S46-parked,5.0,176.0,-236.0,67.5,0
+wheel_176_236,reserve,wheel stations,placeholder,S46-parked,5.0,176.0,236.0,67.5,0
+object,external,challenge,load,S46-parked,0.5,-12.6,-265.0,930.0,0
+drive_fuses_STO_dump_precharge,reserve,electrical and restraint,planning allowance,EE47-mass,2.1,222.0,0.0,321.0,0
+drive_looms,reserve,electrical and restraint,planning allowance,EE47-mass,1.05,-13.0,0.0,180.0,0
+wheel_restraints,reserve,electrical and restraint,planning allowance,EE47-mass,2.0,-13.0,0.0,115.0,0
+hardware,reserve,electrical and restraint,planning allowance,EE47-mass,0.85,0.0,0.0,230.0,0
+upper GX11 pair,reserve,electrical and restraint,2 x 460 g at provisional location,EE47-contactors,0.92,0.0,0.0,420.0,0

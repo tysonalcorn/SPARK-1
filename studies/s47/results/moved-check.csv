@@ -1,0 +1,89 @@
+stage,key,mm,near,hits,witnesses_mm3,release
+receiver,Dwing-47,0,22,1,jmain-49_rail @ 1022.53002,0
+driver,Dwing-47_M4x14_0,0,2,0,,0
+screw,Dwing-47_M4x14_0,0,4,0,,0
+screw,Dwing-47_M4x14_0,1,4,0,,0
+screw,Dwing-47_M4x14_0,5,2,0,,0
+screw,Dwing-47_M4x14_0,10,1,0,,0
+screw,Dwing-47_M4x14_0,14,1,0,,0
+screw,Dwing-47_M4x14_0,27,1,0,,0
+screw,Dwing-47_M4x14_0,48,1,0,,0
+screw,Dwing-47_M4x14_0,70,0,0,,0
+driver,Dwing-47_M4x14_1,0,2,0,,0
+screw,Dwing-47_M4x14_1,0,4,0,,0
+screw,Dwing-47_M4x14_1,1,4,0,,0
+screw,Dwing-47_M4x14_1,5,2,0,,0
+screw,Dwing-47_M4x14_1,10,1,0,,0
+screw,Dwing-47_M4x14_1,14,1,0,,0
+screw,Dwing-47_M4x14_1,27,1,0,,0
+screw,Dwing-47_M4x14_1,48,1,0,,0
+screw,Dwing-47_M4x14_1,70,0,0,,0
+lift,Dwing-47_dog,0,4,1,jmain-49_rail @ 16.42234,0
+lift,Dwing-47_dog,1,4,1,jmain-49_rail @ 13.80624,0
+lift,Dwing-47_dog,2,4,1,jmain-49_rail @ 11.19015,0
+lift,Dwing-47_dog,3,4,1,jmain-49_rail @ 8.57405,0
+lift,Dwing-47_dog,4,4,1,jmain-49_rail @ 5.95796,0
+lift,Dwing-47_dog,6,3,1,jmain-49_rail @ 0.72577,0
+lift,Dwing-47_dog,8,1,0,,0
+lift,Dwing-47_dog,9,1,0,,0
+lift,Dwing-47_dog,10,1,0,,0
+lift,Dwing-47_dog,11,0,0,,0
+exit,Dwing-47_dog,0,0,0,,0
+exit,Dwing-47_dog,1,0,0,,0
+exit,Dwing-47_dog,4,0,0,,0
+exit,Dwing-47_dog,10,0,0,,0
+exit,Dwing-47_dog,18,0,0,,0
+exit,Dwing-47_dog,35,0,0,,0
+exit,Dwing-47_dog,50,0,0,,0
+exit,Dwing-47_dog,100,0,0,,0
+exit,Dwing-47_dog,175,0,0,,0
+contact after gate loss,Dwing-47_dog,0,1,0,0,0
+contact after gate loss,Dwing-47_dog,1,1,0,0,0
+contact after gate loss,Dwing-47_dog,1.35,1,0,0,0
+contact after gate loss,Dwing-47_dog,1.36,1,1,0.5769212708782833,0
+contact after gate loss,Dwing-47_dog,2,1,1,40.434708621459116,0
+contact after gate loss,Dwing-47_dog,4,1,1,172.0028752058641,0
+receiver,Dwing47,0,18,1,jmain49_rail @ 1022.53002,0
+driver,Dwing47_M4x14_0,0,2,0,,0
+screw,Dwing47_M4x14_0,0,4,0,,0
+screw,Dwing47_M4x14_0,1,4,0,,0
+screw,Dwing47_M4x14_0,5,2,0,,0
+screw,Dwing47_M4x14_0,10,1,0,,0
+screw,Dwing47_M4x14_0,14,1,0,,0
+screw,Dwing47_M4x14_0,27,1,0,,0
+screw,Dwing47_M4x14_0,48,1,0,,0
+screw,Dwing47_M4x14_0,70,0,0,,0
+driver,Dwing47_M4x14_1,0,2,0,,0
+screw,Dwing47_M4x14_1,0,4,0,,0
+screw,Dwing47_M4x14_1,1,4,0,,0
+screw,Dwing47_M4x14_1,5,2,0,,0
+screw,Dwing47_M4x14_1,10,1,0,,0
+screw,Dwing47_M4x14_1,14,1,0,,0
+screw,Dwing47_M4x14_1,27,1,0,,0
+screw,Dwing47_M4x14_1,48,1,0,,0
+screw,Dwing47_M4x14_1,70,0,0,,0
+lift,Dwing47_dog,0,4,1,jmain49_rail @ 16.42234,0
+lift,Dwing47_dog,1,4,1,jmain49_rail @ 13.80624,0
+lift,Dwing47_dog,2,4,1,jmain49_rail @ 11.19015,0
+lift,Dwing47_dog,3,4,1,jmain49_rail @ 8.57405,0
+lift,Dwing47_dog,4,4,1,jmain49_rail @ 5.95796,0
+lift,Dwing47_dog,6,3,1,jmain49_rail @ 0.72577,0
+lift,Dwing47_dog,8,1,0,,0
+lift,Dwing47_dog,9,1,0,,0
+lift,Dwing47_dog,10,1,0,,0
+lift,Dwing47_dog,11,0,0,,0
+exit,Dwing47_dog,0,0,0,,0
+exit,Dwing47_dog,1,0,0,,0
+exit,Dwing47_dog,4,0,0,,0
+exit,Dwing47_dog,10,0,0,,0
+exit,Dwing47_dog,18,0,0,,0
+exit,Dwing47_dog,35,0,0,,0
+exit,Dwing47_dog,50,0,0,,0
+exit,Dwing47_dog,100,0,0,,0
+exit,Dwing47_dog,175,0,0,,0
+contact after gate loss,Dwing47_dog,0,1,0,0,0
+contact after gate loss,Dwing47_dog,1,1,0,0,0
+contact after gate loss,Dwing47_dog,1.35,1,0,0,0
+contact after gate loss,Dwing47_dog,1.36,1,1,0.5769212708782833,0
+contact after gate loss,Dwing47_dog,2,1,1,40.43470862145911,0
+contact after gate loss,Dwing47_dog,4,1,1,172.00287520586403,0

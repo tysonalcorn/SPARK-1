@@ -1,0 +1,43 @@
+group,test,pool,near,count,hits,release
+early_seat,seat_M5_0top,7,1,0,[],0
+late_seat,seat_M5_0installed,2164,7,2,"[('H9_CP_shelf', 65.580444), ('keeper_crown', 69.995333)]",0
+early_seat,seat_M5_1top,7,1,0,[],0
+late_seat,seat_M5_1installed,2164,10,1,"[('keeper_crown', 201.06193)]",0
+early_seat,seat_M5_2top,7,1,0,[],0
+late_seat,seat_M5_2installed,2164,11,4,"[('H9_CP_Pi_support_1', 1.152624), ('H9_CP_Pi_base_M25x5_1', 0.033891), ('H9_CP_shelf', 65.580444), ('keeper_crown', 88.221589)]",0
+early_seat,seat_M5_3top,7,1,0,[],0
+late_seat,seat_M5_3installed,2164,14,8,"[('H9_Pico_insulator_1', 9.764925), ('H9_Pico_M1_6x8_1', 1.718123), ('H9_Pico_USB_audio_board', 50.054056), ('H9_Pico_micro_B', 10.903066), ('H9_CP_Pi_support_0', 1.152624), ('H9_CP_Pi_base_M25x5_0', 0.033891), ('H9_CP_shelf', 65.580444), ('keeper_crown', 157.474299)]",0
+early_seat,seat_M5_4top,7,1,0,[],0
+late_seat,seat_M5_4installed,2164,10,1,"[('keeper_crown', 201.06193)]",0
+early_seat,seat_M5_5top,7,1,0,[],0
+late_seat,seat_M5_5installed,2164,7,2,"[('H9_CP_shelf', 65.580444), ('keeper_crown', 69.995333)]",0
+late_tool,jaw_M6_0_0under,2164,2,0,[],0
+early_tool,jaw_M6_0_0assembly,54,0,0,[],0
+early_shank,jaw_M6_0_0insert,54,5,0,[],0
+late_tool,jaw_M6_0_1under,2164,2,0,[],0
+early_tool,jaw_M6_0_1assembly,54,0,0,[],0
+early_shank,jaw_M6_0_1insert,54,5,0,[],0
+late_tool,jaw_M6_1_0under,2164,2,0,[],0
+early_tool,jaw_M6_1_0assembly,54,0,0,[],0
+early_shank,jaw_M6_1_0insert,54,5,0,[],0
+late_tool,jaw_M6_1_1under,2164,2,0,[],0
+early_tool,jaw_M6_1_1assembly,54,0,0,[],0
+early_shank,jaw_M6_1_1insert,54,5,0,[],0
+late_tool,jaw_M6_2_0under,2164,3,1,"[('E25_WA2', 63.898451)]",0
+early_tool,jaw_M6_2_0assembly,54,0,0,[],0
+early_shank,jaw_M6_2_0insert,54,5,0,[],0
+late_tool,jaw_M6_2_1under,2164,3,1,"[('E25_WA2', 1179.940741)]",0
+early_tool,jaw_M6_2_1assembly,54,0,0,[],0
+early_shank,jaw_M6_2_1insert,54,5,0,[],0
+late_tool,jaw_M6_3_0under,2164,3,1,"[('E25_WB2', 1179.940741)]",0
+early_tool,jaw_M6_3_0assembly,54,0,0,[],0
+early_shank,jaw_M6_3_0insert,54,5,0,[],0
+late_tool,jaw_M6_3_1under,2164,3,1,"[('E25_WB2', 63.898451)]",0
+early_tool,jaw_M6_3_1assembly,54,0,0,[],0
+early_shank,jaw_M6_3_1insert,54,5,0,[],0
+late_brake,brake_B6_0upper,2164,6,1,"[('P6_cup', 43.494311)]",0
+early_brake,brake_B6_0assembly,50,0,0,[],0
+early_shank,brake_B6_0insert,50,3,0,[],0
+late_brake,brake_B6_1upper,2164,7,2,"[('H9_GV_EL_shoe_2', 2.258573), ('P6_cup', 43.494314)]",0
+early_brake,brake_B6_1assembly,50,0,0,[],0
+early_shank,brake_B6_1insert,50,3,0,[],0

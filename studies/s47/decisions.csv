@@ -1,0 +1,18 @@
+group,scope,quantity,unit,change,reference_USD,basis,status
+S47-D,630,4,module,Power-Sonic PSL-SC-1290 series group,971.96,parts/D-delta.csv,verify string cutoff charge balancing
+S47-U,630,1,pack,Aegis ABL-052020P,439.99,parts/U20-reference.csv,held for power and fit
+S47-C20,unfitted sensitivity,2,kit,alternate electrical comparison only,1079.98,parts/choices.csv and parts/EE48-cost.csv,subtract 210 and 3.5 kg from D52 pair only
+S47-B48,714 twin,2,kit,two independent BOOANT 13S6P,1299.98,parts/G47-review-only.csv,replace D and U together
+S47-D52,714 revision,2,kit,one 13S 30Ah upper and one 14S 30Ah traction,1289.98,parts/EE48-cost.csv,replace B48 pair
+S47-R,714 revision,1,converter,MEAN WELL RSD-300C-24 once,203.97,parts/EE48-cost.csv,verify peaks and thermal path
+S47-ARM,shared,1,joint,Leadshine HJ2-90F101D24-BK-EC,859.00,parts/G47-review-only.csv,replace old shoulder with 90 mm once
+S47-W,shared,4,drive,WDG135E-BWW external control,TBD,parts/G47-review-only.csv,need total weight published current and brake evidence
+S47-CTRL,shared,4,controller,P025.027.E201 iGVD71 BX-CAN-STO,TBD,parts/G47-review-only.csv,interface and heat not resolved
+S47-S,630,2,split guide set,retire two glands and revise shield and tray,TBD,cable/delta.csv,terminal slack and gland supplier ratings needed
+S47-L,630 lower,2,roller seat set,per side one M12x30 and one 44x6 spreader and one capture cap and four M5x25,TBD,results/bridge-mass.csv,metal finishing tolerance and secondary proof
+S47-P,630 lower,1,deck set,one plinth and four cold plates and four M5x16 and eight M3x12,TBD,results/bridge-mass.csv,retire preceding support allowances
+S47-K,714,4,stop set,one dog and two M4x14 per wing with integral pilots,TBD,results/key-delta.csv,one pin and common support unresolved
+S47-K2,714 revision,2,revised stops,relocate two D stops with wing changes and slot panel pair,TBD,results/moved-key-mass.csv,replaces two stops and two D covers
+S47-H,shared,1,stationary interface,replace 36 bodies by 48 without 80H,TBD,head/delta.csv,collar tool runout and independent catch
+S47-SKIN,choose one,1,plate list,apply branch list once plus rear pair on lower trial only,TBD,print/index.csv,support removal and coupon fit
+S47-OPEN,all,1,unresolved functions,independent arm and wheel arrest guards loom pack capture interfaces and thermal control,TBD,README.md,excluded from priced subsets

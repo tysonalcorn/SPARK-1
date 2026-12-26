@@ -1,0 +1,75 @@
+side,challenge,witness,overlap_mm3,gap_mm
+L,shield_sweep_mid,0-350,0,3.1999999999999886
+L,shield_sweep_nose,0-350,0,3.1999999999999886
+L,shield_sweep_tail,0-350,0,3.1999999999999886
+L,continuous_tail_prism,0-350,0,19.19999999999999
+L,cap_with_modules_0,a_1290,0,55.326304774492215
+L,cap_with_modules_0,f_1290,0,217.0829334609241
+L,cap_with_modules_0,guard,0,110.19075993003631
+L,cap_with_modules_1,a_1290,0,55.326304774492215
+L,cap_with_modules_1,f_1290,0,217.0829334609241
+L,cap_with_modules_1,guard,0,83.21915255525114
+L,"loom_YZ_(-2, -2)",L_tray,0,0.9689996978196187
+L,"loom_YZ_(-2, -2)",Lguard,0,5.0
+L,"loom_YZ_(-2, -2)",La_1290,0,2.0
+L,"loom_YZ_(-2, 0)",L_tray,0,2.968008187808353
+L,"loom_YZ_(-2, 0)",Lguard,0,3.0
+L,"loom_YZ_(-2, 0)",La_1290,0,4.0
+L,"loom_YZ_(-2, 2)",L_tray,0,4.966951175411605
+L,"loom_YZ_(-2, 2)",Lguard,0,1.0
+L,"loom_YZ_(-2, 2)",La_1290,0,6.0
+L,"loom_YZ_(0, -2)",L_tray,0,1.0
+L,"loom_YZ_(0, -2)",Lguard,0,5.0
+L,"loom_YZ_(0, -2)",La_1290,0,2.0
+L,"loom_YZ_(0, 0)",L_tray,0,3.0
+L,"loom_YZ_(0, 0)",Lguard,0,3.0
+L,"loom_YZ_(0, 0)",La_1290,0,4.0
+L,"loom_YZ_(0, 2)",L_tray,0,5.0
+L,"loom_YZ_(0, 2)",Lguard,0,1.0
+L,"loom_YZ_(0, 2)",La_1290,0,6.0
+L,"loom_YZ_(2, -2)",L_tray,0,0.9689996978196365
+L,"loom_YZ_(2, -2)",Lguard,0,5.0
+L,"loom_YZ_(2, -2)",La_1290,0,2.0
+L,"loom_YZ_(2, 0)",L_tray,0,2.9680081878083446
+L,"loom_YZ_(2, 0)",Lguard,0,3.0
+L,"loom_YZ_(2, 0)",La_1290,0,4.0
+L,"loom_YZ_(2, 2)",L_tray,0,4.966951175411588
+L,"loom_YZ_(2, 2)",Lguard,0,1.0
+L,"loom_YZ_(2, 2)",La_1290,0,6.0
+R,shield_sweep_mid,0-350,0,3.1999999999999886
+R,shield_sweep_nose,0-350,0,3.1999999999999886
+R,shield_sweep_tail,0-350,0,3.1999999999999886
+R,continuous_tail_prism,0-350,0,19.19999999999999
+R,cap_with_modules_0,a_1290,0,55.326304774492215
+R,cap_with_modules_0,f_1290,0,217.0829334609241
+R,cap_with_modules_0,guard,0,110.19075993003631
+R,cap_with_modules_1,a_1290,0,55.326304774492215
+R,cap_with_modules_1,f_1290,0,217.0829334609241
+R,cap_with_modules_1,guard,0,83.21915255525114
+R,"loom_YZ_(-2, -2)",R_tray,0,0.9689996978196386
+R,"loom_YZ_(-2, -2)",Rguard,0,5.0
+R,"loom_YZ_(-2, -2)",Ra_1290,0,2.0
+R,"loom_YZ_(-2, 0)",R_tray,0,2.9680081878083353
+R,"loom_YZ_(-2, 0)",Rguard,0,3.0
+R,"loom_YZ_(-2, 0)",Ra_1290,0,4.0
+R,"loom_YZ_(-2, 2)",R_tray,0,4.966951175411592
+R,"loom_YZ_(-2, 2)",Rguard,0,1.0
+R,"loom_YZ_(-2, 2)",Ra_1290,0,6.0
+R,"loom_YZ_(0, -2)",R_tray,0,1.0
+R,"loom_YZ_(0, -2)",Rguard,0,5.0
+R,"loom_YZ_(0, -2)",Ra_1290,0,2.0
+R,"loom_YZ_(0, 0)",R_tray,0,3.0
+R,"loom_YZ_(0, 0)",Rguard,0,3.0
+R,"loom_YZ_(0, 0)",Ra_1290,0,4.0
+R,"loom_YZ_(0, 2)",R_tray,0,5.0
+R,"loom_YZ_(0, 2)",Rguard,0,1.0
+R,"loom_YZ_(0, 2)",Ra_1290,0,6.0
+R,"loom_YZ_(2, -2)",R_tray,0,0.9689996978196279
+R,"loom_YZ_(2, -2)",Rguard,0,5.0
+R,"loom_YZ_(2, -2)",Ra_1290,0,2.0
+R,"loom_YZ_(2, 0)",R_tray,0,2.96800818780833
+R,"loom_YZ_(2, 0)",Rguard,0,3.0
+R,"loom_YZ_(2, 0)",Ra_1290,0,4.0
+R,"loom_YZ_(2, 2)",R_tray,0,4.966951175411605
+R,"loom_YZ_(2, 2)",Rguard,0,1.0
+R,"loom_YZ_(2, 2)",Ra_1290,0,6.0

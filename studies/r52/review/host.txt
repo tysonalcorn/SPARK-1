@@ -1,0 +1,47 @@
+bridge recovery occurrence count 2159
+wall Y start, end, radius [(115.2, 125.2, 13.15)]
+C47_spreader Y start, end, radius [(109.2, 115.2, 6.6), (109.2, 115.2, 22.0)]
+C47_cap Y start, end, radius [(125.2, 134.9, 20.5), (134.9, 140.2, 15.65)]
+backup_stub Y start, end, radius [(115.4, 125.2, 13.0), (115.4, 190.0, 6.0), (125.2, 134.2, 20.0), (134.2, 204.2, 15.0), (204.2, 244.2, 10.0), (224.2, 244.2, 4.0)]
+backup_HTH Y start, end, radius [(204.2, 244.2, 10.0), (204.2, 244.2, 40.0)]
+backup_keeper Y start, end, radius [(244.2, 248.2, 4.25), (244.2, 248.2, 14.0)]
+backup_inboard Y start, end, radius [(97.2, 109.2, 9.0), (109.2, 139.2, 6.0)]
+backup_end Y start, end, radius [(228.2, 248.2, 4.0), (248.2, 256.2, 6.5)]
+L axial shift common mm3 to cap/spreader [(0, 0, 0), (0.1, 0, 11.7621), (0.69, 0, 81.1586), (0.71, 4.8719, 83.5111)]
+L radial mm / hits mm3 wall cap 0.1 0 0
+L radial mm / hits mm3 wall cap 0.15 0 0
+L radial mm / hits mm3 wall cap 0.16 0.6059 0
+L radial mm / hits mm3 wall cap 0.5 73.5566 0
+L radial mm / hits mm3 wall cap 0.51 76.0031 0.4816
+L radial mm / hits mm3 wall cap 0.65 110.6329 25.0572
+L radial mm / hits mm3 wall cap 0.66 113.1268 27.5999
+L cap over shaft, bare vs fitted roller [(0, 0, 0), (25, 0, 0), (65, 0, 2145.5449), (100, 0, 26840.3393), (125, 0, 0)]
+R axial shift common mm3 to cap/spreader [(0, 0, 0), (0.1, 0, 11.7621), (0.69, 0, 81.1586), (0.71, 4.8719, 83.5111)]
+R radial mm / hits mm3 wall cap 0.1 0 0
+R radial mm / hits mm3 wall cap 0.15 0 0
+R radial mm / hits mm3 wall cap 0.16 0.6059 0
+R radial mm / hits mm3 wall cap 0.5 73.5566 0
+R radial mm / hits mm3 wall cap 0.51 76.0031 0.4816
+R radial mm / hits mm3 wall cap 0.65 110.6329 25.0572
+R radial mm / hits mm3 wall cap 0.66 113.1268 27.5999
+R cap over shaft, bare vs fitted roller [(0, 0, 0), (25, 0, 0), (65, 0, 2145.5449), (100, 0, 26840.3393), (125, 0, 0)]
+D52 model count 2163 BB of lead (206.9999999, 297.0, 270.9999999, 225.0000001, 335.0000001, 339.0)
+lead parked into original substitution {'D0deck': 763.407015, 'Dfore_cover': 407.150408}
+deck volume correction for comparison -1727.999999999709
+substitution D0deck old and new bbox (-194.0, 170.0, 317.0, 257.0, 337.0, 320.0) (-194.0, 170.0, 317.0, 257.0, 337.0, 320.0) volume difference -1727.999999999709
+substitution Dfore_cover old and new bbox (32.19999999999996, 171.9999999, 180.5, 280.0000001, 356.8, 340.0) (32.19999989999999, 171.9999999, 197.49999989999878, 280.0000001, 356.8, 340.0) volume difference -42218.10394555688
+modified deck, original front service skin {'Dfore_cover': 407.150408}
+panel shift, stub overlap 0 407.15041
+panel shift, stub overlap 1 407.15041
+panel shift, stub overlap 5 407.15041
+panel shift, stub overlap 12 407.15041
+panel shift, stub overlap 20 407.15041
+panel shift, stub overlap 30 407.15041
+panel shift, stub overlap 45 407.15041
+panel shift, stub overlap 60 407.15041
+panel shift, stub overlap 80 407.15041
+panel shift, stub overlap 140 407.15041
+panel shift, stub overlap 200 0
+tool padding 0 {}
+tool padding 1 {}
+tool padding 2 {}

@@ -1,0 +1,15 @@
+label,key,other,mm3,hit,release
+D-internal,screw,block,0,0,0
+D-internal,index,screw,0,0,0
+D-internal,lockcheck,index,0,0,0
+D-internal,crosshead,screw,0,0,0
+D-internal,crosshead,lockcheck,0,0,0
+D-internal,coupling-121,crosshead,0,0,0
+D-internal,coupling89,crosshead,0,0,0
+U-internal,screw,block,0,0,0
+U-internal,index,screw,0,0,0
+U-internal,lockcheck,index,0,0,0
+U-internal,crosshead,screw,0,0,0
+U-internal,crosshead,lockcheck,0,0,0
+U-internal,coupling-121,crosshead,0,0,0
+U-internal,coupling89,crosshead,0,0,0

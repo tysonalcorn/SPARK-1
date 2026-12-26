@@ -1,0 +1,141 @@
+tag,label,y,parts,against,near,hit,release
+D,hood keys,0,4,113,8,0,0
+D,hood keys,8,4,113,8,0,0
+D,hood keys,19,4,113,0,0,0
+D,hood keys,45,4,113,0,0,0
+D,hood,0,2,111,14,0,0
+D,hood,2,2,111,14,0,0
+D,hood,12,2,111,14,0,0
+D,hood,35,2,111,12,0,0
+D,hood,75,2,111,12,0,0
+D,hood,150,2,111,0,0,0
+D,lid keys,0,4,107,8,0,0
+D,lid keys,5,4,107,8,0,0
+D,lid keys,18,4,107,0,0,0
+D,lid keys,60,4,107,0,0,0
+D,fore,0,1,106,41,0,0
+D,fore,1,1,106,41,0,0
+D,fore,12,1,106,36,0,0
+D,fore,35,1,106,31,0,0
+D,fore,75,1,106,28,0,0
+D,fore,125,1,106,0,0,0
+D,fore,175,1,106,0,0,0
+D,fore,216,1,106,0,0,0
+D,aft,0,1,105,38,0,0
+D,aft,1,1,105,38,0,0
+D,aft,12,1,105,33,0,0
+D,aft,35,1,105,29,0,0
+D,aft,75,1,105,26,0,0
+D,aft,125,1,105,0,0,0
+D,aft,175,1,105,0,0,0
+D,aft,216,1,105,0,0,0
+D,terminal tool,0,1,103,2,0,0
+D,terminal tool,15,1,103,2,0,0
+D,terminal tool,62,1,103,2,0,0
+D,terminal tool,98,1,103,0,0,0
+D,dock,220,25,105,0,0,0
+D,dock,106,25,105,0,0,0
+D,dock,45,25,105,0,0,0
+D,dock,12,25,105,0,0,0
+D,dock,3,25,105,2,0,0
+D,dock,0,25,105,2,0,0
+D,gate tools,0,4,130,0,0,0
+D,gate tools,10,4,130,0,0,0
+D,latch screws,0,2,128,4,0,0
+D,latch screws,6,2,128,4,0,0
+D,latch screws,17,2,128,4,0,0
+D,latch screws,50,2,128,0,0,0
+D,latch,0,2,126,4,0,0
+D,latch,8,2,126,2,0,0
+D,latch,32,2,126,0,0,0
+D,latch,78,2,126,0,0,0
+D,toe screws,0,2,124,4,0,0
+D,toe screws,6,2,124,4,0,0
+D,toe screws,17,2,124,2,0,0
+D,toe screws,50,2,124,0,0,0
+D,toe,0,2,122,6,0,0
+D,toe,8,2,122,0,0,0
+D,toe,32,2,122,0,0,0
+D,toe,78,2,122,0,0,0
+D,guide installation,225,6,122,0,0,0
+D,guide installation,100,6,122,0,0,0
+D,guide installation,35,6,122,0,0,0
+D,guide installation,3,6,122,0,0,0
+D,guide installation,0,6,122,0,0,0
+D,draw,0,36,92,7,0,0
+D,draw,5,36,92,7,0,0
+D,draw,20,36,92,7,0,0
+D,draw,45,36,92,9,0,0
+D,draw,60,36,92,9,0,0
+D,draw,90,36,92,8,0,0
+D,draw,128,36,92,3,0,0
+D,draw,151,36,92,3,0,0
+D,draw,169,36,92,3,0,0
+D,draw,195,36,92,3,0,0
+D,draw,220,36,92,3,0,0
+D,draw,240,36,92,3,0,0
+U,lid keys,0,4,155,8,0,0
+U,lid keys,5,4,155,8,0,0
+U,lid keys,18,4,155,0,0,0
+U,lid keys,60,4,155,0,0,0
+U,fore,0,1,154,35,0,0
+U,fore,1,1,154,35,0,0
+U,fore,12,1,154,30,0,0
+U,fore,35,1,154,27,0,0
+U,fore,75,1,154,25,0,0
+U,fore,125,1,154,23,0,0
+U,fore,175,1,154,0,0,0
+U,fore,216,1,154,0,0,0
+U,aft,0,1,153,33,0,0
+U,aft,1,1,153,33,0,0
+U,aft,12,1,153,28,0,0
+U,aft,35,1,153,25,0,0
+U,aft,75,1,153,24,0,0
+U,aft,125,1,153,22,0,0
+U,aft,175,1,153,0,0,0
+U,aft,216,1,153,0,0,0
+U,terminal tool,0,1,151,2,0,0
+U,terminal tool,15,1,151,2,0,0
+U,terminal tool,62,1,151,0,0,0
+U,terminal tool,98,1,151,0,0,0
+U,dock,220,25,153,0,0,0
+U,dock,106,25,153,0,0,0
+U,dock,45,25,153,0,0,0
+U,dock,12,25,153,0,0,0
+U,dock,3,25,153,2,0,0
+U,dock,0,25,153,2,0,0
+U,gate tools,0,4,178,0,0,0
+U,gate tools,10,4,178,0,0,0
+U,latch screws,0,2,176,4,0,0
+U,latch screws,6,2,176,4,0,0
+U,latch screws,17,2,176,4,0,0
+U,latch screws,50,2,176,0,0,0
+U,latch,0,2,174,4,0,0
+U,latch,8,2,174,2,0,0
+U,latch,32,2,174,0,0,0
+U,latch,78,2,174,0,0,0
+U,toe screws,0,2,172,4,0,0
+U,toe screws,6,2,172,4,0,0
+U,toe screws,17,2,172,2,0,0
+U,toe screws,50,2,172,0,0,0
+U,toe,0,2,170,6,0,0
+U,toe,8,2,170,0,0,0
+U,toe,32,2,170,0,0,0
+U,toe,78,2,170,0,0,0
+U,guide installation,225,6,170,0,0,0
+U,guide installation,100,6,170,0,0,0
+U,guide installation,35,6,170,0,0,0
+U,guide installation,3,6,170,0,0,0
+U,guide installation,0,6,170,0,0,0
+U,draw,0,36,140,8,0,0
+U,draw,5,36,140,8,0,0
+U,draw,20,36,140,8,0,0
+U,draw,45,36,140,10,0,0
+U,draw,60,36,140,10,0,0
+U,draw,90,36,140,10,0,0
+U,draw,128,36,140,8,0,0
+U,draw,151,36,140,8,0,0
+U,draw,169,36,140,3,0,0
+U,draw,195,36,140,3,0,0
+U,draw,220,36,140,3,0,0
+U,draw,240,36,140,3,0,0

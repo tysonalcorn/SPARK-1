@@ -1,0 +1,14 @@
+study,id,part,qty,comparison,USD_extended,reference,canonical,release
+G46-delta,G46-15,HJ2-90F101D24-BK-EC,1,new reference,859.00,https://store.leadshine.com/products/hj2-90f101d24-bk-ec-harmonic-integrated-actuator,excluded,0
+G46-delta,G46-04,Blickle HTH 80x40/20-40K 467159,2,carried,176.70,https://castercentral.com/products/blickle-casters-hth-80x40-20-40k,excluded,0
+EE47-delta,P1,BOOANT 48V 30Ah PVC 50A SB50 with OEM charge kit,2,new reference,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,excluded,0
+EE47-delta,R1,MEAN WELL RSD-300C-24,1,new reference,203.97,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/,excluded,0
+EE47-delta,R2,MEAN WELL RSD-500C-48,1,carried,294.71,https://us.rs-online.com/product/mean-well/rsd-500c-48/72028529/,excluded,0
+EE47-delta,R3,MEAN WELL RSD-150C-24,1,carried,120.57,https://www.trcelectronics.com/products/mean-well-rsd-150c-24,excluded,0
+EE47-delta,R4,MEAN WELL RSD-60L-5,1,carried,55.99,https://www.trcelectronics.com/products/mean-well-rsd-60l-5,excluded,0
+EE47-delta,D1,MTA WDG135E-BWW,4,open,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf,excluded,0
+EE47-delta,D2,Technosoft P025.027.E201,4,open,TBD,https://technosoftmotion.com/wp-content/uploads/P025.027.E201.DSH_.10G.pdf,excluded,0
+EE47-delta,D3,Sensata GX11TAC,4,open,TBD,https://www.sensata.com/sites/default/files/a/sensata-gigavac-gx11-series-open-contactors-datasheet.pdf,excluded,0
+EE47-delta,D4,Isolated monitor branch fuse precharge bleed and protection,2,open,TBD,study allowance open,excluded,0
+EE47-delta,D5,Independent wheel restraint with feedback,4,open,TBD,study allowance open,excluded,0
+EE47-delta,D6,Independent regen clamp and sink,1,open,TBD,study allowance open,excluded,0

@@ -1,0 +1,47 @@
+id,scope,part,route,qty,unit,currency,pack_qty,order_packs,pack_price,extended,source,note,evidence_date,rollup,release
+G48-01,hardware,BOOANT 48 V 30 Ah 13S6P Samsung 50G 50A reference,compare,2,pack,USD,1,2,649.99,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,"Replaces G47 reference in place. D orientation, model, certification and price option require confirmation. No charger.",2026-12-26,EXCLUDED,0
+G48-02,hardware,"Pack end, protected charge and discharge provisions",hold,2,set,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Three reservations per side. Check supplied pigtails before ordering any cable.,2026-12-26,EXCLUDED,0
+G48-03,hardware,Insulating lower foot and two bridge pads,hold,2,set,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Different D and U thickness stack. Actual compression and creep missing.,2026-12-26,EXCLUDED,0
+G48-04,hardware,D electronics and end allowance,hold,1,assembly,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Retained electronics group. Internal controllers require a separate drive BOM. No price on an envelope.,2026-12-26,EXCLUDED,0
+G48-05,hardware,RSD-300C-24 D-only converter and terminal allowance,reference,1,converter,USD,1,1,203.97,203.97,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/,EE47 and G47 retained price. No separate terminal purchase implied. Derating unresolved.,2026-12-26,EXCLUDED,0
+G48-06,hardware,237 x 100 x 3 control isolator,hold,1,piece,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-07,hardware,D registered Al wings,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-08,hardware,D 451 x 99 x 3 bed and roof,machine,2,plate,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"One each, distinct hole schedules.",2026-12-26,EXCLUDED,0
+G48-09,hardware,D paired metal guides with lock and lid pads,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-10,hardware,D 423 x 96 x 3 sled with integral ribs,machine,1,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-11,hardware,D 30 x 8 x 151 rear tie,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-12,hardware,D 30 x 8 x 151 front tie with draw boss,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-13,hardware,D 30 x 96 x 4 hold-down,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-14,hardware,U registered Al wings,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-15,hardware,U 451 x 159 x 3 bed and roof,machine,2,plate,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"One each, distinct hole schedules.",2026-12-26,EXCLUDED,0
+G48-16,hardware,U paired metal guides with lock and lid pads,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-17,hardware,U 423 x 156 x 3 sled with integral ribs,machine,1,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-18,hardware,U 30 x 8 x 91 rear tie,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-19,hardware,U 30 x 8 x 91 front tie with draw boss,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-20,hardware,U 30 x 156 x 4 hold-down,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-21,hardware,Keyed steel guide stops,machine,4,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-22,hardware,Keyed independent toe plates,machine,4,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-23,hardware,D upper frame risers,machine,2,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-24,hardware,D 341 x 100 x 3 thermal plate,machine,1,part,TBD,TBD,TBD,TBD,TBD,results/hardware.step,Hold dimensions and material condition.,2026-12-26,EXCLUDED,0
+G48-25,hardware,M4 x 10 flat,hold,44,screw,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"Gauge only. Require actual recess, head seat, proof and engagement.",2026-12-26,EXCLUDED,0
+G48-26,hardware,M5 x 16 socket,hold,4,screw,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"Gauge only. Require actual recess, head seat, proof and engagement.",2026-12-26,EXCLUDED,0
+G48-27,hardware,M4 x 14 socket,hold,4,screw,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"Gauge only. Require actual recess, head seat, proof and engagement.",2026-12-26,EXCLUDED,0
+G48-28,hardware,M3 x 10 socket,hold,16,screw,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"Gauge only. Require actual recess, head seat, proof and engagement.",2026-12-26,EXCLUDED,0
+G48-29,hardware,M3 x 10 flat,hold,16,screw,TBD,TBD,TBD,TBD,TBD,results/hardware.step,"Gauge only. Require actual recess, head seat, proof and engagement.",2026-12-26,EXCLUDED,0
+G48-30,covers,M4 x 14 low head,hold,8,screw,TBD,TBD,TBD,TBD,TBD,results/covers.step,Optional recess gauges. Captive detail missing.,2026-12-26,EXCLUDED,0
+G48-31,covers,M4 x 16 low head,hold,4,screw,TBD,TBD,TBD,TBD,TBD,results/covers.step,Optional recess gauges. Captive detail missing.,2026-12-26,EXCLUDED,0
+G48-32,covers,D fore and aft covers,print study,2,half,TBD,TBD,TBD,TBD,TBD,results/covers.step,No plate approval. Don’t add material to a global spool estimate twice.,2026-12-26,EXCLUDED,0
+G48-33,covers,U fore and aft covers,print study,2,half,TBD,TBD,TBD,TBD,TBD,results/covers.step,No plate approval. Don’t add material to a global spool estimate twice.,2026-12-26,EXCLUDED,0
+G48-34,covers,tower fore and aft covers,print study,2,half,TBD,TBD,TBD,TBD,TBD,results/covers.step,No plate approval. Don’t add material to a global spool estimate twice.,2026-12-26,EXCLUDED,0
+G48-35,keeper,Machined Al carrier cheeks with added holes,review,2,part,TBD,TBD,TBD,TBD,TBD,results/keeper.step,"Replaces G47 wall and stub group. Verify actual head, thread and registration.",2026-12-26,EXCLUDED,0
+G48-36,keeper,Registered steel axle and flange,review,2,part,TBD,TBD,TBD,TBD,TBD,results/keeper.step,"Replaces G47 wall and stub group. Verify actual head, thread and registration.",2026-12-26,EXCLUDED,0
+G48-37,keeper,Steel bridge 40 x 52 x 6,review,2,part,TBD,TBD,TBD,TBD,TBD,results/keeper.step,"Replaces G47 wall and stub group. Verify actual head, thread and registration.",2026-12-26,EXCLUDED,0
+G48-38,keeper,"M6 x 25 socket, additional keeper screws only",review,4,screw,TBD,TBD,TBD,TBD,TBD,results/keeper.step,"Replaces G47 wall and stub group. Verify actual head, thread and registration.",2026-12-26,EXCLUDED,0
+G48-39,keeper,"M12 x 30 socket, inner keeper",review,2,screw,TBD,TBD,TBD,TBD,TBD,results/keeper.step,"Replaces G47 wall and stub group. Verify actual head, thread and registration.",2026-12-26,EXCLUDED,0
+G48-40,pilot,P single-piece 17-4 H1075 keeper and register,option,2,keeper,TBD,TBD,TBD,TBD,TBD,https://www.rolledalloys.com/products/stainless-steel/17-4/,"Evaluate certified bar. Alternative to the installed plate, never additive.",2026-12-26,EXCLUDED,0
+G48-41,pilot,P counterbored outer stub,option,2,axle,TBD,TBD,TBD,TBD,TBD,results/pilot.step,Requires P pilot and revised central bolt.,2026-12-26,EXCLUDED,0
+G48-42,pilot,M12 x 40 socket,option,2,screw,TBD,TBD,TBD,TBD,TBD,results/pilot.step,"P only, replaces M12 x 30.",2026-12-26,EXCLUDED,0
+G48-43,deep,Counterbored steel plate 10 thick,rejected,2,keeper,TBD,TBD,TBD,TBD,TBD,results/deep.step,0.9 mm ligament. Excluded alternative.,2026-12-26,EXCLUDED,0
+G48-44,deep,M12 x 35 low head gauge,rejected,2,screw,TBD,TBD,TBD,TBD,TBD,https://www.unbrakousa.com/details/item?itemID=103552,No substitution of proof ratings.,2026-12-26,EXCLUDED,0
+G48-45,receiver,Bench receiver and two rail pairs,fixture,1,fixture,TBD,TBD,TBD,TBD,TBD,results/receiver.step,U configuration shown. D short variant. 31 study bodies. No physical rating or complete accessory list.,2026-12-26,EXCLUDED,0
+G48-46,locator,Guide and pilot replacement sets including jig head,fixture option,2,set,TBD,TBD,TBD,TBD,TBD,results/locator.step,Five replacement parts per side. Tight tolerances remain. Never stack with standard guides.,2026-12-26,EXCLUDED,0

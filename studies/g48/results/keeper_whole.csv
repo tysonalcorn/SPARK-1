@@ -1,0 +1,11 @@
+label,key,other,mm3,hit,release
+body,Lbackup_stub,Lbackup_HTH,0,0,0
+body,Lbackup_stub,Lbackup_end,0,0,0
+body,Lwall,T8_L0_rear_L,0,0,0
+body,Rbackup_stub,Rbackup_HTH,0,0,0
+body,Rbackup_stub,Rbackup_end,0,0,0
+body,Rwall,T8_L0_rear_R,0,0,0
+after,Lbackup_key62,D24_exclusion,3828.43120146,1,0
+after,Lbackup_key12,D24_exclusion,14729.30217848,1,0
+after,Rbackup_key62,D24_exclusion,3828.43120146,1,0
+after,Rbackup_key12,D24_exclusion,14729.30217848,1,0

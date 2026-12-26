@@ -1,0 +1,79 @@
+side,task,item,delta,obstacle,mm3
+D,insulated pull,key,0,D0SB50,38745.0
+D,insulated pull,key,0,D0XT60,27405.0
+D,insulated pull,key,0,D0fence1,516.0
+D,insulated pull,key,1.5,D0SB50,38745.0
+D,insulated pull,key,1.5,D0XT60,27405.0
+D,insulated pull,key,3,D0SB50,38745.0
+D,insulated pull,key,3,D0XT60,27405.0
+D,insulated pull,key,4,D0SB50,38745.0
+D,insulated pull,key,4,D0XT60,27405.0
+D,insulated pull,key,4.5,D0SB50,38745.0
+D,insulated pull,key,4.5,D0XT60,27405.0
+D,insulated pull,key,6,D0SB50,38745.0
+D,insulated pull,key,6,D0XT60,27405.0
+D,through dressed panel,Dwing-47_M4x14_0,0,Daft_cover,53.2783061058124
+D,through dressed panel,Dwing-47_M4x14_1,0,Daft_cover,53.2783061058124
+D,through dressed panel,Dwing47_M4x14_0,0,Dfore_cover,53.2783061058124
+D,through dressed panel,Dwing47_M4x14_1,0,Dfore_cover,53.2783061058124
+D,tray if both standard gates lost,tray,1.36,Dwing-47_dog,0.5769212709720891
+D,tray if both standard gates lost,tray,1.36,Dwing47_dog,0.5769212709720891
+D,tray if both standard gates lost,tray,1.6,Dwing-47_dog,15.09404167746536
+D,tray if both standard gates lost,tray,1.6,Dwing47_dog,15.094041677465363
+D,tray if both standard gates lost,tray,2,Dwing-47_dog,40.434708621525594
+D,tray if both standard gates lost,tray,2,Dwing47_dog,40.434708621525594
+D,tray if both standard gates lost,tray,4,Dwing-47_dog,172.002875205864
+D,tray if both standard gates lost,tray,4,Dwing47_dog,172.00287520586397
+D,tray if both standard gates lost,tray,6,Dwing-47_dog,278.17756450550746
+D,tray if both standard gates lost,tray,6,Dwing47_dog,278.1775645055075
+D,tray if both standard gates lost,tray,8,Dwing-47_dog,366.0443925674409
+D,tray if both standard gates lost,tray,8,Dwing47_dog,366.0443925674409
+D,receiver offset,Dwing47,1.2,jmain49_rail,41.79999999999861
+D,receiver offset,Dwing47,2.5,jmain49_rail,313.500000000001
+D,receiver offset,Dwing-47,1.2,jmain-49_rail,41.80000000000058
+D,receiver offset,Dwing-47,2.5,jmain-49_rail,313.50000000000284
+D,receiver offset,D0bed,1.2,jmain-49_rail,5.560000000000154
+D,receiver offset,D0bed,1.2,jmain49_rail,5.560000000000023
+D,receiver offset,D0bed,2.5,jmain-49_rail,45.90909090909134
+D,receiver offset,D0bed,2.5,jmain49_rail,45.90909090909135
+D,receiver offset,D0bed,2.5,jbackup-83_rail,9.409090909091237
+D,receiver offset,D0bed,2.5,jbackup83_rail,9.409090909091239
+U,insulated pull,key,0,U0SB50,38745.0
+U,insulated pull,key,0,U0XT60,27405.0
+U,insulated pull,key,0,U0fence1,516.0
+U,insulated pull,key,1.5,U0SB50,38745.0
+U,insulated pull,key,1.5,U0XT60,27405.0
+U,insulated pull,key,3,U0SB50,38745.0
+U,insulated pull,key,3,U0XT60,27405.0
+U,insulated pull,key,4,U0SB50,38745.0
+U,insulated pull,key,4,U0XT60,27405.0
+U,insulated pull,key,4.5,U0SB50,38745.0
+U,insulated pull,key,4.5,U0XT60,27405.0
+U,insulated pull,key,6,U0SB50,38745.0
+U,insulated pull,key,6,U0XT60,27405.0
+U,through dressed panel,Uwing-47_M4x14_0,0,Uaft_cover,53.27830610570339
+U,through dressed panel,Uwing-47_M4x14_1,0,Uaft_cover,53.27830610570339
+U,through dressed panel,Uwing47_M4x14_0,0,Ufore_cover,53.27830610570339
+U,through dressed panel,Uwing47_M4x14_1,0,Ufore_cover,53.27830610570339
+U,tray if both standard gates lost,tray,1.36,Uwing-47_dog,0.5769212709720891
+U,tray if both standard gates lost,tray,1.36,Uwing47_dog,0.5769212709720891
+U,tray if both standard gates lost,tray,1.6,Uwing-47_dog,15.09404167746536
+U,tray if both standard gates lost,tray,1.6,Uwing47_dog,15.094041677465363
+U,tray if both standard gates lost,tray,2,Uwing-47_dog,40.434708621525594
+U,tray if both standard gates lost,tray,2,Uwing47_dog,40.434708621525594
+U,tray if both standard gates lost,tray,4,Uwing-47_dog,172.002875205864
+U,tray if both standard gates lost,tray,4,Uwing47_dog,172.00287520586397
+U,tray if both standard gates lost,tray,6,Uwing-47_dog,278.17756450550746
+U,tray if both standard gates lost,tray,6,Uwing47_dog,278.17756450550746
+U,tray if both standard gates lost,tray,8,Uwing-47_dog,366.0443925674409
+U,tray if both standard gates lost,tray,8,Uwing47_dog,366.0443925674409
+U,receiver offset,Uwing47,1.2,jmain49_rail,41.79999999999861
+U,receiver offset,Uwing47,2.5,jmain49_rail,313.500000000001
+U,receiver offset,Uwing-47,1.2,jmain-49_rail,41.80000000000058
+U,receiver offset,Uwing-47,2.5,jmain-49_rail,313.50000000000284
+U,receiver offset,U0bed,1.2,jmain-49_rail,5.560000000000154
+U,receiver offset,U0bed,1.2,jmain49_rail,5.560000000000023
+U,receiver offset,U0bed,2.5,jmain-49_rail,45.90909090909134
+U,receiver offset,U0bed,2.5,jmain49_rail,45.90909090909135
+U,receiver offset,U0bed,2.5,jbackup-83_rail,9.409090909091237
+U,receiver offset,U0bed,2.5,jbackup83_rail,9.409090909091239

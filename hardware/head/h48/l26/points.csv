@@ -1,0 +1,13 @@
+angle,radius,points,inside,solid_ids,first,release
+0,4.25,784,0,{},[],0
+0,5.25,784,0,{},[],0
+0,6.5,784,0,{},[],0
+90,4.25,784,29,"{'H9_CP_mast_choke_1': 6, 'H9_CP_mast_choke_0': 6, 'H9_CP_mast_cap_6': 16, 'H9_CP_mast_Pololu5671': 1}","['[-21.576, 1.594, 1021.036]']",0
+90,5.25,784,29,"{'H9_CP_mast_choke_1': 6, 'H9_CP_mast_choke_0': 6, 'H9_CP_mast_cap_6': 10, 'H9_CP_mast_Pololu5671': 7}","['[-21.123, 1.969, 1021.82]']",0
+90,6.5,784,38,"{'H9_CP_mast_choke_1': 10, 'H9_CP_mast_choke_0': 10, 'H9_CP_mast_cap_6': 5, 'H9_CP_mast_Pololu5671': 13}","['[-19.073, 2.438, 1021.91]']",0
+180,4.25,784,0,{},[],0
+180,5.25,784,0,{},[],0
+180,6.5,784,0,{},[],0
+270,4.25,784,29,"{'H9_CP_logic_choke_1': 6, 'H9_CP_logic_choke_0': 6, 'H9_CP_logic_cap_6': 16, 'H9_CP_logic_Pololu5671': 1}","['[21.576, -1.594, 1021.036]']",0
+270,5.25,784,29,"{'H9_CP_logic_choke_1': 6, 'H9_CP_logic_choke_0': 6, 'H9_CP_logic_cap_6': 10, 'H9_CP_logic_Pololu5671': 7}","['[21.123, -1.969, 1021.82]']",0
+270,6.5,784,38,"{'H9_CP_logic_choke_1': 10, 'H9_CP_logic_choke_0': 10, 'H9_CP_logic_cap_6': 5, 'H9_CP_logic_Pololu5671': 13}","['[19.073, -2.438, 1021.91]']",0

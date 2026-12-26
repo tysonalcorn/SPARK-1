@@ -1,0 +1,3 @@
+id,qty,rotation,mm_xyz,triangles,volume_mm3,mesh_sha256,support,layers,seconds,total_g,support_xy_g,brim_xy_g,xy_minmax_mm,edge_after_half_mm,max_deposited_z,largest_width_tag,tool,prime_tower,first_C,run_C,high_C,bed_C,release
+Dfore_cover,1,"(0, 1, 0) 90",159.500 184.800 247.800,19030,225262.3,9c08e4b813e02b015c3cc57d687d5924b3a95d7418e1dd1c11c3623b4bcec844,auto,1934,29683,250.03,34.69,0.47,45.503 28.582 207.54 224.882,28.082,247.85,0.66529,T0,off,240,235,240,85,0
+Daft_cover,1,"(0, 1, 0) -90",159.500 184.800 247.800,19070,220784.9122,43716f6c410befb577468642322c0942c6019db7ffed5f78f67e26e435925e48,auto,1836,29170,244.09,33.08,0.47,48.46 28.582 210.497 224.882,28.082,247.85,0.67067,T0,off,240,235,240,85,0

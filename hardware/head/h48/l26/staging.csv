@@ -1,0 +1,65 @@
+group,test,pool,near,count,hits,release
+jaw_cap,upper_jaw_0dz0,30,2,0,[],0
+jaw_cap,upper_jaw_0dz0.1,30,2,0,[],0
+jaw_cap,upper_jaw_0dz0.25,30,2,0,[],0
+jaw_cap,upper_jaw_0dz0.4,30,2,0,[],0
+jaw_cap,upper_jaw_0dz1.0,30,2,0,[],0
+jaw_cap,upper_jaw_0dz9.0,30,2,0,[],0
+jaw_cap,upper_jaw_1dz0,30,2,0,[],0
+jaw_cap,upper_jaw_1dz0.1,30,2,0,[],0
+jaw_cap,upper_jaw_1dz0.25,30,2,0,[],0
+jaw_cap,upper_jaw_1dz0.4,30,2,0,[],0
+jaw_cap,upper_jaw_1dz1.0,30,2,0,[],0
+jaw_cap,upper_jaw_1dz9.0,30,2,0,[],0
+jaw_cap,upper_jaw_2dz0,30,2,0,[],0
+jaw_cap,upper_jaw_2dz0.1,30,2,0,[],0
+jaw_cap,upper_jaw_2dz0.25,30,2,0,[],0
+jaw_cap,upper_jaw_2dz0.4,30,2,0,[],0
+jaw_cap,upper_jaw_2dz1.0,30,2,0,[],0
+jaw_cap,upper_jaw_2dz9.0,30,2,0,[],0
+jaw_cap,upper_jaw_3dz0,30,2,0,[],0
+jaw_cap,upper_jaw_3dz0.1,30,2,0,[],0
+jaw_cap,upper_jaw_3dz0.25,30,2,0,[],0
+jaw_cap,upper_jaw_3dz0.4,30,2,0,[],0
+jaw_cap,upper_jaw_3dz1.0,30,2,0,[],0
+jaw_cap,upper_jaw_3dz9.0,30,2,0,[],0
+lift,closed0.33,4,4,0,[],0
+lift,closed0.36,4,4,4,"[('upper_jaw_0', 1.697674), ('upper_jaw_1', 1.697674), ('upper_jaw_2', 1.697674), ('upper_jaw_3', 1.697674)]",0
+lift,closed3,4,4,4,"[('upper_jaw_0', 449.883701), ('upper_jaw_1', 449.883701), ('upper_jaw_2', 449.883701), ('upper_jaw_3', 449.883701)]",0
+lift,closed12,4,4,4,"[('upper_jaw_0', 1247.790643), ('upper_jaw_1', 1247.790643), ('upper_jaw_2', 1247.790643), ('upper_jaw_3', 1247.790643)]",0
+early,80H_hollow_interfacedz0,8,1,0,[],0
+early,keeper_crowndz0,13,6,0,[],0
+early,wheel_162_blankdz0,13,0,0,[],0
+early,load_pilotdz0,13,1,0,[],0
+early,80H_hollow_interfacedz0.1,8,1,1,"[('housing_seat', 190.930294)]",0
+early,keeper_crowndz0.1,13,6,0,[],0
+early,wheel_162_blankdz0.1,13,0,0,[],0
+early,load_pilotdz0.1,13,1,0,[],0
+early,80H_hollow_interfacedz2,8,1,1,"[('housing_seat', 3818.60587)]",0
+early,keeper_crowndz2,13,6,0,[],0
+early,wheel_162_blankdz2,13,0,0,[],0
+early,load_pilotdz2,13,1,0,[],0
+early,80H_hollow_interfacedz6,8,1,1,"[('housing_seat', 8400.932915)]",0
+early,keeper_crowndz6,13,6,0,[],0
+early,wheel_162_blankdz6,13,0,0,[],0
+early,load_pilotdz6,13,1,0,[],0
+early,80H_hollow_interfacedz18,8,1,1,"[('housing_seat', 8400.932915)]",0
+early,keeper_crowndz18,13,2,0,[],0
+early,wheel_162_blankdz18,13,0,0,[],0
+early,load_pilotdz18,13,0,0,[],0
+early,80H_hollow_interfacedz50,8,1,1,"[('housing_seat', 8400.932915)]",0
+early,keeper_crowndz50,13,0,0,[],0
+early,wheel_162_blankdz50,13,0,0,[],0
+early,load_pilotdz50,13,0,0,[],0
+early,80H_hollow_interfacedz96,8,0,0,[],0
+early,keeper_crowndz96,13,0,0,[],0
+early,wheel_162_blankdz96,13,0,0,[],0
+early,load_pilotdz96,13,0,0,[],0
+late,keeper0,24,10,0,[],0
+late,keeper2,24,10,0,[],0
+late,keeper6,24,10,0,[],0
+late,keeper8,24,10,0,[],0
+late,keeper9,24,10,0,[],0
+late,keeper17,24,6,0,[],0
+late,keeper35,24,2,0,[],0
+late,keeper72,24,0,0,[],0

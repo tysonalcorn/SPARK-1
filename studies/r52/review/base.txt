@@ -1,0 +1,15 @@
+Park kg, xyz mm [105.24228   9.22011 -22.31527 354.18065]
+Lip demands above 23.6 Nm, best and concentrated 1 75 of 80
+Largest lower bound Nm, concentrated Nm, pose, bias, drag, step, gap (23.823977035377183, 37.245522562562556, 'tray6', 24.0, 0.07, 6.35, 31.75)
+Exact-demand passes 290 one-sided loss without side force [0, 32] disagreements with capacity []
+Installed bodies 2138 BREP sha256 8daf10c49bae8531e261b63b292ea323ae0305f1987f012019d968ba7efe6a54
+L plate/wall, bolt/plate, flange/wall volumes at 0.05 mm [71.871  5.881 75.602]
+R plate/wall, bolt/plate, flange/wall volumes at 0.05 mm [71.871  5.881 75.602]
+1670 N full M12 share, gross and net-width strip MPa 668.45 997.69
+D sled/floor at +0.35 deg, lift 0.25/0.55 mm [61.628  0.   ] common support loss mm -190.87
+U sled/floor at +0.35 deg, lift 0.25/0.55 mm [1732.677    0.   ] common support loss mm -161.044
+Outer Y bounds mm -346.7 283.0
+fore Rfore_body height at study angle, contact deg, roller compression, CG fall mm [-1.8251  2.2219  4.5179  2.2113]
+fore Rwall height at study angle, contact deg, roller compression, CG fall mm [2.4617 3.1904 7.3494 3.3215]
+aft Raft_body height at study angle, contact deg, roller compression, CG fall mm [-8.1937  2.2219  2.2059  0.8664]
+aft Rwall height at study angle, contact deg, roller compression, CG fall mm [-3.7255  3.1904  4.0305  1.391 ]

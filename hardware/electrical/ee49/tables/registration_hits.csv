@@ -1,0 +1,30 @@
+stage,moving,collision,mm3,release
+"shim_(0, -0.025)",screw,block,42.50301013,0
+"shim_(0, 0.025)",screw,block,42.50617634,0
+"shim_(0, -0.05)",screw,block,84.99544899,0
+"shim_(0, 0.05)",screw,block,85.00811042,0
+"shim_(0, -0.1)",screw,block,169.9180374,0
+"shim_(0, 0.1)",screw,block,169.96862841,0
+"shim_(0, -0.35)",screw,block,591.28480825,0
+"shim_(0, 0.35)",screw,block,591.8944003,0
+"shim_(85, -0.025)",screw,block,32.71240653,0
+"shim_(85, 0.025)",screw,block,32.71557285,0
+"shim_(85, -0.05)",screw,block,65.41840295,0
+"shim_(85, 0.05)",screw,block,65.43106624,0
+"shim_(85, -0.1)",screw,block,130.79724633,0
+"shim_(85, 0.1)",screw,block,130.84786711,0
+"shim_(85, -0.35)",screw,block,456.12123576,0
+"shim_(85, 0.35)",screw,block,456.73535547,0
+"shim_(240, -0.025)",screw,block,14.8582145,0
+"shim_(240, 0.025)",screw,block,14.86138097,0
+"shim_(240, -0.05)",screw,block,29.71317594,0
+"shim_(240, 0.05)",screw,block,29.72584138,0
+"shim_(240, -0.1)",screw,block,59.41204776,0
+"shim_(240, 0.1)",screw,block,59.46270286,0
+"shim_(240, -0.35)",screw,block,207.60170598,0
+"shim_(240, 0.35)",screw,block,208.22100643,0
+slop_0.25,larger_pair,retaining_fork,169.125,0
+slop_0.5,larger_pair,retaining_fork,357.0,0
+slop_1,larger_pair,retaining_fork,792.0,0
+slop_1.5,larger_pair,backing,3655.0,0
+slop_1.5,larger_pair,retaining_fork,1215.0,0

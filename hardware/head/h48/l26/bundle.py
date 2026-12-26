@@ -1,0 +1,147 @@
+from pathlib import Path
+import zipfile,csv,hashlib,math
+paths='''EE-ledger.csv
+EE-phase.csv
+EE48-legs.csv
+EE48-mission.csv
+EE48-peak_upper.csv
+EE48-source.csv
+EE49-legs.csv
+EE49-mission.csv
+EE49-upper.csv
+L23-allowance.csv
+L23-eye.csv
+L24-table-mass.csv
+L25-access2.csv
+L25-drift2.csv
+L25-limits.csv
+L25-orders.csv
+L25-probe.csv
+L25-thread.csv
+L25-totals.csv
+S47-delta.csv
+S47-fit.csv
+S47-occurrences.csv
+S47-poses.csv
+S47-reserves.csv
+S47.zip
+alternative.zip
+bench_skin.png
+capture-mass.csv
+capture.zip
+core.py
+lineage.csv
+neck.py
+oriented.zip
+panel-mass.csv
+panels.zip
+pickup.zip
+plates.csv
+reference.zip
+stages.csv
+table.zip
+README.md
+SERVICE.md
+STOP.md
+LINK.md
+REPLAY.md
+orders.csv
+input.csv
+pins.csv
+source.py
+pins.py
+cross.py
+S48-delta.csv
+SPARK-1-L26-section.png
+SPARK-1-L26-section.svg
+section.png
+jaw-section.json
+draw.py
+section.py
+msect.py
+design.py
+fit.py
+zones.py
+test_access.py
+coupler.py
+close.py
+staging.py
+axial.py
+finalwire.py
+gear.py
+mass.py
+screen.py
+energy.py
+ee49.py
+verify.py
+bundle.py
+replay.log
+mass-loaded.csv
+mass-signed.csv
+host-change.csv
+f-S47.zip
+f-S47-narrow.zip
+base.zip
+base-mass.csv
+L26.zip
+fit-final.csv
+zones.csv
+panels-test.csv
+tools-final.csv
+wires-final.csv
+link.zip
+link-fit.csv
+link-mass.csv
+points.csv
+table26.zip
+stationary26.zip
+reject26.zip
+closed.csv
+staging.csv
+approaches.csv
+lateral.csv
+mesh-gap.csv
+mass.csv
+bearing.csv
+stop.csv
+impact.csv
+shaft.csv
+thermal.csv
+lead.csv
+duty.csv
+mission.csv
+peak.csv
+EE48-combined.csv
+EE49-head.csv
+base.step
+base.txt
+base.brep
+link.step
+link.txt
+link.brep
+sleeves.step
+sleeves.txt
+sleeves.brep
+mesh-sectors.step
+mesh-sectors.txt
+mesh-sectors.brep
+feeds.step
+feeds.txt
+feeds.brep
+facings.step
+facings.txt
+facings.brep
+section_leads.step
+section_leads.txt
+section_leads.brep'''.split()
+out={p:Path(p).read_bytes()for p in paths}
+assert len(out)==len(paths)
+for k,a in out.items():
+    if k.endswith(('.py','.md','.csv','.txt')):
+        for t in ('/w'+'orkspace','pr'+'ivate-archive','li'+'bfile_', 'gh'+'p_', 'gi'+'thub_pat_', 'sk'+'-proj-', 'AK'+'IA', '/h'+'ome/agent'):
+            assert t not in a.decode(),(k,t)
+with zipfile.ZipFile('SPARK-1-L26-review.zip','w')as z,open('SPARK-1-L26-FILES.csv','w')as f:
+    m=csv.writer(f,lineterminator='\n');m.writerow(['file','bytes','sha256','release'])
+    for k,a in sorted(out.items()):
+        z.writestr(zipfile.ZipInfo(k,(2026,12,26,0,0,0)),a,zipfile.ZIP_DEFLATED)
+        m.writerow([k,len(a),hashlib.sha256(a).hexdigest(),0])

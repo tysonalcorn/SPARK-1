@@ -1,0 +1,22 @@
+U integrated Wh 1355.403
+D integrated Wh 1425.458
+desk4 two sets departure 3.75 A 719.397 min
+desk4 two sets departure 3.0 A 902.032 min
+desk4 two sets before_service 3.75 A 749.397 min
+desk4 two sets before_service 3.0 A 947.032 min
+128 schedules, 1132 charge records
+kg bracket / split rail / split plus SD 0.118187 106.55046393 108.49046393
+yaw converter clear / sampled 0 190929
+G48_mixed31 upper Ah 13.35474095
+G48_mixed41 upper Ah 18.19189188
+10 mF at 54.6 V: headroom J, fall J, fraction 4.563 6.6351 0.6877
+10 mF at 58.8 V: headroom J, fall J, fraction 2.1816 6.6351 0.3288
+leg 3 remaining Ah 0.1563 upper bound extra W at 54.6 V 2.802
+G48_desk4 service U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 15.4437 41.6094 22.434 22.9017 23.6835
+G48_desk4 cold U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 16.1478 37.2583 23.9989 24.5081 25.5168
+G48_late6 service U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 12.5025 43.3354 21.4747 21.9217 22.3633
+G48_late6 cold U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 13.0156 40.356 22.6817 23.1611 23.7238
+wide_desk4 service U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 15.4437 41.6094 20.6351 21.2295 21.8572
+wide_desk4 cold U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 16.1478 37.2583 21.882 22.5215 23.3867
+wide_late6 service U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 12.5025 43.3354 19.8169 20.387 20.7749
+wide_late6 cold U Ah, U weakest V at 1.25x, drive A original / adjusted / adjusted 1.25x 13.0156 40.356 20.8178 21.4244 21.9022

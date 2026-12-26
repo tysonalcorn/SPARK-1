@@ -1,0 +1,28 @@
+G48, S47 narrow, recovery counts 2138 2113 2159
+D24 exclusion bbox/bay hits/volumes (-97.5, -96.0, 35.0, 97.5, 96.0, 192.0) 22 3420529.505 drive overlaps [('iGVD0', 0.81953), ('iGVD1', 1.0), ('iGVD2', 1.0), ('iGVD3', 0.69002)]
+G48 new retention has these pairs with D24 {}
+Cross-check G48 keys against alternative S47 low electronics, not simultaneous {'Lbackup_key62': {'service_plinth': 3.562539}, 'Rbackup_key62': {'service_plinth': 3.562539}}
+G48 driver keys intersecting D24 when installed {'Lbackup_key62': 3828.431201, 'Lbackup_key12': 14729.302178, 'Rbackup_key62': 3828.431201, 'Rbackup_key12': 14729.302178}
+Retired S47 trim, studied pairs, nonzero overlaps, trim affected, largest 16 176 99 16 ('W9_R_mid_crown', 'U_B30', 47039.99999999999)
+Door S47 angle / right-left demand from datum [(-5, 361.892, 'TR_pan', 296.041, 'W9_L_tail_door'), (-2, 345.948, 'V25_M25_65_p', 282.929, 'W9_L_heel_flash'), (0, 346.7, 'V25_M25_65_m', 283.0, 'W9_L_hub'), (2, 351.473, 'V25_M25_250_m', 290.401, 'W9_L_hub'), (5, 359.176, 'V25_dist_shell', 300.836, 'W9_L_hub')]
+Bias / side residual after 25 mm / zero-bias residual / conservative continuous over +/-5 30.528 50.036 19.508 49.912
+Axle center bias, sample residual, no bias residual, conservative continuous residual at fixed bias 30.5282 48.9029 18.3747 48.7784
+Door G48 angle / right-left demand from datum [(-5, 363.846, 'U_M4shell1_309', 298.584, 'D_M4shell0_369'), (-2, 351.601, 'U_M4shell1_309', 289.439, 'D_M4shell0_369'), (0, 346.7, 'V25_M25_65_m', 283.0, 'W9_L_hub'), (2, 351.473, 'V25_M25_250_m', 291.638, 'D_M4shell1_369'), (5, 359.176, 'V25_dist_shell', 304.074, 'D_M4shell1_369')]
+Bias / side residual after 25 mm / zero-bias residual / conservative continuous over +/-5 29.886 47.44 17.554 47.315
+Axle center bias, sample residual, no bias residual, conservative continuous residual at fixed bias 29.8858 46.3068 16.421 46.1817
+Combined G48 EE49 after D U removal and replacement 2120 22 7 2149 new conflicts vs retained host {}
+Controller gauges 16 vs all retained and new neighbors {}
+Foam shim limits (other fixed)  pack_in_foam
+axis signed offset mm 0 -0.1 hits 0 clear
+axis signed offset mm 0 0.1 hits 2 ('pack_tail', 17.496437)
+axis signed offset mm 1 -0.1 hits 2 ('D_strap00', 423.0)
+axis signed offset mm 1 0.1 hits 2 ('D_strap01', 423.0)
+axis signed offset mm 2 -0.1 hits 5 ('D_pad', 2400.0)
+axis signed offset mm 2 0.1 hits 6 ('D_upperpad0', 240.0)
+Foam shim limits (other fixed)  U_foam
+axis signed offset mm 0 -0.1 hits 0 clear
+axis signed offset mm 0 0.1 hits 0 clear
+axis signed offset mm 1 -0.1 hits 2 ('U_strap01', 243.0)
+axis signed offset mm 1 0.1 hits 2 ('U_strap00', 243.0)
+axis signed offset mm 2 -0.1 hits 5 ('U_pad', 4200.0)
+axis signed offset mm 2 0.1 hits 6 ('U_upperpad0', 420.0)

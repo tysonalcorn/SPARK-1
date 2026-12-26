@@ -1,0 +1,26 @@
+line,scope,item,unit,quantity,installed,USD_each,USD_reference,basis,account,source
+B1,narrow,B30 JBD50 SB50 13S kit,kit,2,2,649.99,1299.98,listing,one U plus one D replaces EE48 mixed pair,https://booant.com/products/48v-30ah-ebike-battery-pvc
+B2,narrow,54.6 V 5 A OEM charger and extension,set,2,0,included,included,sheet p3,one per kit never another priced line,https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812
+B3,optional-spare,extra U and D kit pair,set,1,0,1299.98,1299.98,listing,one additional set for two-set schedule. Delivery and spare cases excluded,https://booant.com/products/48v-30ah-ebike-battery-pvc
+B4,optional-spare,third two-pack set,set,1,0,1299.98,1299.98,listing,increment after B3 only. No extra charger concurrency credited,https://booant.com/products/48v-30ah-ebike-battery-pvc
+B5,wide-only,D52 JBD60 XT90 and U B30 kit pair,pair,1,0,1289.98,1289.98,EE48,exclusive with B1. Mixed charge hazard,https://booant.com/products/52v-30ah-ebike-battery-pvc
+B6,comparison-only,C20 14S PVC JBD40,kit,2,0,539.99,1079.98,EE48,exclusive with B1 and B5,https://booant.com/products/52v-20ah-ebike-battery-samsung-50g-cells
+F1,inherited,LP-CC-30 time delay,each,2,TBD,TBD,TBD,source fuse study,retain once. Branch protection unresolved,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html
+F2,inherited,USCC1 DIN,each,2,TBD,57.86,115.72,EE48 reference,do not duplicate,https://us.rs-online.com/product/mersen/uscc1/70978838/
+K1,inherited,GX11TAC 24 V NC aux,each,4,TBD,TBD,TBD,allocation only,2 per supply verify existing reserve,https://www.sensata.com/sites/default/files/a/sensata-gigavac-gx11-series-open-contactors-datasheet.pdf
+K2,missing,Independent precharge discharge fault sensing service isolation and lockouts,system,2,TBD,TBD,TBD,engineering hold,qualified source and access needed,power.md
+K3,missing,Branch interrupters and insulated keyed harnesses,harness,TBD,TBD,TBD,TBD,engineering hold,charge and discharge branches separate,power.md
+K4,missing,Drive brake and independent arrest hardware,system,TBD,TBD,TBD,TBD,engineering hold,current and installation unknown,power.md
+M1,mechanical retain,MTA WDG135E-BWW,wheel,4,4,TBD,TBD,G48 study,verify suffix and duty. Replaces prior motor group,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf
+M2,inherited,P025.027.E201 iGVD71 BX-CAN-STO,controller,4,4,TBD,TBD,G48 gauge,do not duplicate thermal stack. Harness unknown,https://technosoftmotion.com/wp-content/uploads/P025.027.E201.DSH_.10G.pdf
+R1,inherited,RSD-300C-24 isolated control,unit,1,1,203.97,203.97,EE48 reference,RSD drive control allocation only,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/
+R2,inherited,Upper AM HC B5 kit,assembly,1,1,TBD,TBD,EE46-48,retained controls. Do not add second AM due to place name,power.md
+R3,conditional,RSD-300C-48 dedicated yaw,unit,1,0,TBD,TBD,EE48 study,neither installed nor rated stop. No confirmed site,https://www.meanwell.com/Upload/PDF/RSD-300/RSD-300-SPEC.PDF
+R4,excluded,SD-1000L-48 regulated traction case,unit,1,0,328.84,328.84,listing,backorder reference only. Rejected placement,https://us.rs-online.com/product/mean-well/sd-1000l-48/70069882/
+R5,conditional,BC72-50 brake chopper,comparison,1,0,TBD,TBD,study per DC motor bus,not qualified for safety. Select only after energy analysis,https://www.nanotec.com/us/en/products/10754-brake-chopper
+C1,conditional,D49 backing with forkB,set,1,1,TBD,TBD,local original,replace original retaining_fork. Locking and thread holds,fit.md
+C2,conditional,M3 face screws nominal 12 mm under head,each,4,4,TBD,TBD,dimensional gauge,driver and thread verification open,fit.md
+C3,conditional,M3 feet nominal 11 mm overall countersunk,each,2,2,TBD,TBD,dimensional gauge,length is not a chosen stock item,fit.md
+C4,conditional,Replacement U and D padded cases and revised straps,cassette,2,2,TBD,TBD,local original,replaces prior retention one time. No hot swap,fit.md
+C5,excluded,Registered puller and guards,fixture,1,0,TBD,TBD,shop comparison only,not a vehicle component. Rejected for binding,fit.md
+C6,missing,Backup restraint and registered support tooling,system,TBD,0,TBD,TBD,hold,required before workshop service,fit.md

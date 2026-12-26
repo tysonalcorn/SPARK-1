@@ -1,0 +1,89 @@
+group,test,pool,near,count,hits,release
+fillet,L0_bushing0tip0,1,1,0,[],0
+shank,L0_bushing0body0,1,1,0,[],0
+fillet,L0_bushing0tip0.1,1,1,0,[],0
+shank,L0_bushing0body0.1,1,1,0,[],0
+fillet,L0_bushing0tip0.2,1,1,0,[],0
+shank,L0_bushing0body0.2,1,1,0,[],0
+fillet,L0_bushing0tip0.3,1,1,1,"[('L0_bushing0', 0.012143)]",0
+shank,L0_bushing0body0.3,1,1,1,"[('L0_bushing0', 1.122699)]",0
+sleeve,L0_bushing0sweep,2163,4,0,[],0
+screw,L0_bushing0screw,2164,6,0,[],0
+tool,L0_bushing0tool,2164,8,0,[],0
+fillet,L0_bushing1tip0,1,1,0,[],0
+shank,L0_bushing1body0,1,1,0,[],0
+fillet,L0_bushing1tip0.1,1,1,0,[],0
+shank,L0_bushing1body0.1,1,1,0,[],0
+fillet,L0_bushing1tip0.2,1,1,0,[],0
+shank,L0_bushing1body0.2,1,1,0,[],0
+fillet,L0_bushing1tip0.3,1,1,1,"[('L0_bushing1', 0.012143)]",0
+shank,L0_bushing1body0.3,1,1,1,"[('L0_bushing1', 1.122699)]",0
+sleeve,L0_bushing1sweep,2163,5,0,[],0
+screw,L0_bushing1screw,2164,6,0,[],0
+tool,L0_bushing1tool,2164,9,0,[],0
+fillet,L1_bushing0tip0,1,1,0,[],0
+shank,L1_bushing0body0,1,1,0,[],0
+fillet,L1_bushing0tip0.1,1,1,0,[],0
+shank,L1_bushing0body0.1,1,1,0,[],0
+fillet,L1_bushing0tip0.2,1,1,0,[],0
+shank,L1_bushing0body0.2,1,1,0,[],0
+fillet,L1_bushing0tip0.3,1,1,1,"[('L1_bushing0', 0.012143)]",0
+shank,L1_bushing0body0.3,1,1,1,"[('L1_bushing0', 1.122699)]",0
+sleeve,L1_bushing0sweep,2163,5,0,[],0
+screw,L1_bushing0screw,2164,6,0,[],0
+tool,L1_bushing0tool,2164,9,0,[],0
+fillet,L1_bushing1tip0,1,1,0,[],0
+shank,L1_bushing1body0,1,1,0,[],0
+fillet,L1_bushing1tip0.1,1,1,0,[],0
+shank,L1_bushing1body0.1,1,1,0,[],0
+fillet,L1_bushing1tip0.2,1,1,0,[],0
+shank,L1_bushing1body0.2,1,1,0,[],0
+fillet,L1_bushing1tip0.3,1,1,1,"[('L1_bushing1', 0.012143)]",0
+shank,L1_bushing1body0.3,1,1,1,"[('L1_bushing1', 1.122699)]",0
+sleeve,L1_bushing1sweep,2163,4,0,[],0
+screw,L1_bushing1screw,2164,6,0,[],0
+tool,L1_bushing1tool,2164,8,0,[],0
+fillet,L2_bushing0tip0,1,1,0,[],0
+shank,L2_bushing0body0,1,1,0,[],0
+fillet,L2_bushing0tip0.1,1,1,0,[],0
+shank,L2_bushing0body0.1,1,1,0,[],0
+fillet,L2_bushing0tip0.2,1,1,0,[],0
+shank,L2_bushing0body0.2,1,1,0,[],0
+fillet,L2_bushing0tip0.3,1,1,1,"[('L2_bushing0', 0.012143)]",0
+shank,L2_bushing0body0.3,1,1,1,"[('L2_bushing0', 1.122699)]",0
+sleeve,L2_bushing0sweep,2163,4,0,[],0
+screw,L2_bushing0screw,2164,6,0,[],0
+tool,L2_bushing0tool,2164,12,0,[],0
+fillet,L2_bushing1tip0,1,1,0,[],0
+shank,L2_bushing1body0,1,1,0,[],0
+fillet,L2_bushing1tip0.1,1,1,0,[],0
+shank,L2_bushing1body0.1,1,1,0,[],0
+fillet,L2_bushing1tip0.2,1,1,0,[],0
+shank,L2_bushing1body0.2,1,1,0,[],0
+fillet,L2_bushing1tip0.3,1,1,1,"[('L2_bushing1', 0.012143)]",0
+shank,L2_bushing1body0.3,1,1,1,"[('L2_bushing1', 1.122699)]",0
+sleeve,L2_bushing1sweep,2163,5,0,[],0
+screw,L2_bushing1screw,2164,6,0,[],0
+tool,L2_bushing1tool,2164,14,0,[],0
+fillet,L3_bushing0tip0,1,1,0,[],0
+shank,L3_bushing0body0,1,1,0,[],0
+fillet,L3_bushing0tip0.1,1,1,0,[],0
+shank,L3_bushing0body0.1,1,1,0,[],0
+fillet,L3_bushing0tip0.2,1,1,0,[],0
+shank,L3_bushing0body0.2,1,1,0,[],0
+fillet,L3_bushing0tip0.3,1,1,1,"[('L3_bushing0', 0.012143)]",0
+shank,L3_bushing0body0.3,1,1,1,"[('L3_bushing0', 1.122699)]",0
+sleeve,L3_bushing0sweep,2163,5,0,[],0
+screw,L3_bushing0screw,2164,6,0,[],0
+tool,L3_bushing0tool,2164,9,0,[],0
+fillet,L3_bushing1tip0,1,1,0,[],0
+shank,L3_bushing1body0,1,1,0,[],0
+fillet,L3_bushing1tip0.1,1,1,0,[],0
+shank,L3_bushing1body0.1,1,1,0,[],0
+fillet,L3_bushing1tip0.2,1,1,0,[],0
+shank,L3_bushing1body0.2,1,1,0,[],0
+fillet,L3_bushing1tip0.3,1,1,1,"[('L3_bushing1', 0.012143)]",0
+shank,L3_bushing1body0.3,1,1,1,"[('L3_bushing1', 1.122699)]",0
+sleeve,L3_bushing1sweep,2163,4,0,[],0
+screw,L3_bushing1screw,2164,6,0,[],0
+tool,L3_bushing1tool,2164,8,0,[],0

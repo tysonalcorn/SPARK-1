@@ -1,0 +1,19 @@
+# R52 independent L26 yaw and retention review
+
+**Reject the moving cartridge.** No fabrication, energized test or operation is released. Run `python3 -B stop.py` here with the adjacent L26 extraction. This checks the published study's step-brake model, five combined bearing loads and all 80 keeper rows. No physical test was performed.
+
+## Timing controls the decision
+
+The [ZeroErr V3.49 manual](https://dl.zeroerr.cn/static/en/eRob%20Rotary%20Actuator%20User%20Manual_V3.49.pdf) §§2 and 7 identifies a friction brake. Correct L26’s “pawl” description. For 80H 17-80, keep 29 N·m rated at 2,000 motor rpm (25 output rpm) distinct from 37.5 rpm maximum. The 56 N·m start/stop rating and 75 N·m static brake test do not establish dynamic arrest. Approximately 150 ms activation is a comparison time, with no guaranteed earliest engagement.
+
+[Kendrion 33008169](https://www.kendrion.com/en/productfinder/group/product/brakes/33008169) is a 4 N·m holding variant with emergency work up to 1,800 J. Its page lists 1,000 events while the [brochure p. 6](https://www.kendrion.com/fileadmin/user_upload/Downloads/Brochures_and_Flyers/Industrial_Brakes_INTORQ/brochure-spring-applied-brake-bfk551-2023.02.pdf#page=6) shows 500. The [installation manual pp. 13–16](https://www.kendrion.com/en/productfinder/group/product?cHash=1b36ced3f5e2cafc1706c8a9873ea283&tx_avsite_directdownload%5Baction%5D=directDownload&tx_avsite_directdownload%5Bcontroller%5D=Download&tx_avsite_directdownload%5Bdownloadfile%5D=1573&type=1646138079) gives **average** 8 + 19 ms for DC switching, warm coil, nominal gap and 0.7 rated current. It calls for hub inertia in addition to the rotor. L26 assumes a lumped load inertia and full effective torque after lag and lash. Exact hot minimum, assembled inertia and worst timing remain open.
+
+With 5 rpm initial yaw, 27 ms, 9:1, 90% transfer and 0.54321 kg·m², the sustained 25.33 N·m challenge needs **4.157 N·m at the brake shaft** to stop by 150 ms. Even 4 N·m leaves 2.70 rpm then, reaching rest at 172 ms after 9.59°. At 80% availability, the isolated model takes 1.743 s and 93.40° with only about 46 J equivalent shaft work. Actual internal brake engagement can interrupt that trajectory. The 23.78 N·m case needs 3.922 N·m by the same comparison time. These constant-load challenges do not predict the duration of a real shock.
+
+## Remaining independent failures
+
+- The 5.736 kg adverse allocation reproduces bearing factors 3.608 at nominal mesh and 2.953 at double mesh. The [KHK pinion’s](https://catalog.khkgears.us/item/spur-gears/ground-spur-gears-msga-msgb/msga1-18) 6.37 N·m surface durability comparison is reached at only 1.593 times the 4 N·m reference, before the study’s upper 608 static rating at 1.898 times. Neither establishes an impact rating for the pair.
+- With 0.35 mm gap, 0.10 mm compression and the extra load, peak linear-spring force rises from **36.68 to 42.74 kN** with one station missing. Three corners allow simultaneous tilt about both axes and center shift. At 0.80 mm stroke, one missing still gives 11.28 kN or 561 MPa on one M6 tensile area before prying. These are single-point sensitivities with assumed lateral travel. There is no qualified independent foundation or available crush stroke.
+- Under L26's adverse expansion assumptions, seat and pilot diametral clearances vanish at 20.8 and 30.6 K differential. With 0.15 mm axial error and 0.10° tilt the keeper closes at 32.5 K. The 24 V coil comparison rises from 12.40 to 13.48 W at the manual’s −8% resistance corner. No temperature field has been verified.
+
+Before further powered consideration, require guaranteed external arrest within a measured safe travel arc and before the earliest internal brake contact, including total power loss. Independently rate the output capture and support for a lost station. Retain stationary geometry as a separate study.

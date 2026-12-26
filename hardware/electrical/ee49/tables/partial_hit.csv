@@ -1,0 +1,192 @@
+case,moving,target,mm3,release
+"harness_(0, -1, 30)",end,J25_-1_315_shoulder,153.11337195,0
+"harness_(0, -1, 30)",end,J25_-1_315_washer,28.23899096,0
+"harness_(0, -1, 30)",end,J25_-1_315_nut,71.58134448,0
+"harness_(0, -1, 30)",end,C30_post_R0,5614.59809996,0
+"harness_(0, -1, 56)",end,J25_-1_315_shoulder,540.70411447,0
+"harness_(0, -1, 56)",end,J25_-1_315_washer,28.23899096,0
+"harness_(0, -1, 56)",end,J25_-1_315_nut,71.58134448,0
+"harness_(0, -1, 56)",end,U24_web_R,10720.4690577,0
+"harness_(0, -1, 56)",end,C30_post_R0,21095.52649398,0
+"harness_(0, 1, 30)",end,U24_LA_key315_shoulder,153.11337195,0
+"harness_(0, 1, 30)",end,U24_LA_key315_washer,28.23899096,0
+"harness_(0, 1, 30)",end,U24_LA_key315_nut,71.58134448,0
+"harness_(0, 1, 30)",end,C30_post_L0,3147.3101976,0
+"harness_(0, 1, 56)",end,U24_LA_key315_shoulder,540.70411447,0
+"harness_(0, 1, 56)",end,U24_LA_key315_washer,28.23899096,0
+"harness_(0, 1, 56)",end,U24_LA_key315_nut,71.58134448,0
+"harness_(0, 1, 56)",end,U24_LA_M5x8_275,163.19270398,0
+"harness_(0, 1, 56)",end,U24_LA_14122_275,92.04756887,0
+"harness_(0, 1, 56)",end,U24_web_L,10686.11574204,0
+"harness_(0, 1, 56)",end,C30_post_L0,9459.45475889,0
+"lift_(0, 51)",iGVD0,rib-10,4064.40884523,0
+"lift_(0, 101)",iGVD0,rib-10,8069.22660177,0
+"lift_(0, 101)",iGVD0,HCplate,6099.0,0
+"lift_(0, 101)",iGVD0,HC,25642.4,0
+"lift_(0, 101)",iGVD0,foot-1,260.0,0
+"lift_(0, 101)",iGVD0,foot1,260.0,0
+"lift_(0, 150)",iGVD0,rib-10,5398.09774435,0
+"lift_(0, 150)",iGVD0,HCplate,6099.0,0
+"lift_(0, 150)",iGVD0,HC,82422.0,0
+"lift_(0, 150)",iGVD0,B5plate,5909.0,0
+"lift_(0, 150)",iGVD0,B5,16066.4,0
+"lift_(0, 150)",iGVD0,foot-1,260.0,0
+"lift_(0, 150)",iGVD0,foot1,260.0,0
+"harness_(1, -1, 30)",end,C30_post_R1,3106.42559941,0
+"harness_(1, -1, 56)",end,U24_tab_L1_front_R_0_post,351.0,0
+"harness_(1, -1, 56)",end,U24_web_R,9183.93052884,0
+"harness_(1, -1, 56)",end,C30_post_R1,7272.69023882,0
+"harness_(1, 1, 56)",end,U24_tab_L1_front_L_0_post,351.0,0
+"harness_(1, 1, 56)",end,U24_web_L,9183.93052884,0
+"lift_(1, 101)",iGVD1,HCplate,8360.0,0
+"lift_(1, 101)",iGVD1,HC,38304.0,0
+"lift_(1, 150)",iGVD1,HCplate,8360.0,0
+"lift_(1, 150)",iGVD1,HC,123120.0,0
+"lift_(1, 150)",iGVD1,B5plate,8360.0,0
+"lift_(1, 150)",iGVD1,B5,29792.0,0
+"harness_(2, -1, 30)",end,J25_1_315_washer,4.08752772,0
+"harness_(2, -1, 30)",end,J24_returnR0_M5x10,0.98360206,0
+"harness_(2, -1, 30)",end,J24_returnR0_nut,5.25,0
+"harness_(2, -1, 30)",end,C30_post_R1,4232.30659941,0
+"harness_(2, -1, 56)",end,U24_RF_M5x8_275,326.38540797,0
+"harness_(2, -1, 56)",end,U24_RF_14122_275,184.09513775,0
+"harness_(2, -1, 56)",end,J25_1_315_shoulder,16.35011088,0
+"harness_(2, -1, 56)",end,J25_1_315_washer,4.08752772,0
+"harness_(2, -1, 56)",end,J24_returnR0_M5x10,114.2393276,0
+"harness_(2, -1, 56)",end,J24_returnR0_nut,79.63737328,0
+"harness_(2, -1, 56)",end,U24_web_R,4620.29336867,0
+"harness_(2, -1, 56)",end,C30_post_R1,16487.88815882,0
+"harness_(2, 1, 30)",end,U24_LF_key315_washer,4.08752772,0
+"harness_(2, 1, 30)",end,J24_returnL0_M5x10,0.98360206,0
+"harness_(2, 1, 30)",end,J24_returnL0_nut,5.25,0
+"harness_(2, 1, 30)",end,C30_post_L1,2929.80659941,0
+"harness_(2, 1, 56)",end,U24_LF_key315_shoulder,16.35011088,0
+"harness_(2, 1, 56)",end,U24_LF_key315_washer,4.08752772,0
+"harness_(2, 1, 56)",end,U24_LF_M5x8_275,5.06649172,0
+"harness_(2, 1, 56)",end,U24_LF_14122_275,13.5,0
+"harness_(2, 1, 56)",end,U24_web_L,1875.6,0
+"harness_(2, 1, 56)",end,J24_returnL0_M5x10,114.2393276,0
+"harness_(2, 1, 56)",end,J24_returnL0_nut,79.63737328,0
+"harness_(2, 1, 56)",end,C30_post_L1,6297.25319882,0
+"lift_(2, 51)",iGVD2,R28_rib,2870.62885743,0
+"lift_(2, 51)",iGVD2,T29_frame,4370.0,0
+"lift_(2, 101)",iGVD2,J24_deck-37_M5x10,5.06649172,0
+"lift_(2, 101)",iGVD2,J24_deck-37_nut,13.5,0
+"lift_(2, 101)",iGVD2,J24_deck37_M5x10,5.06649172,0
+"lift_(2, 101)",iGVD2,J24_deck37_nut,13.5,0
+"lift_(2, 101)",iGVD2,T28_beam1,3306.32520597,0
+"lift_(2, 101)",iGVD2,T28_M6x100_1,1020.70345315,0
+"lift_(2, 101)",iGVD2,T28_beam2,3306.32520597,0
+"lift_(2, 101)",iGVD2,T28_M6x100_2,1020.70345315,0
+"lift_(2, 101)",iGVD2,R28_rib,5741.25771485,0
+"lift_(2, 101)",iGVD2,T29_frame,83506.01720662,0
+"lift_(2, 150)",iGVD2,J24_deck-37_M5x10,5.06649172,0
+"lift_(2, 150)",iGVD2,J24_deck-37_nut,13.5,0
+"lift_(2, 150)",iGVD2,J24_deck37_M5x10,5.06649172,0
+"lift_(2, 150)",iGVD2,J24_deck37_nut,13.5,0
+"lift_(2, 150)",iGVD2,T28_beam1,3306.32520597,0
+"lift_(2, 150)",iGVD2,T28_M6x100_1,1020.70345315,0
+"lift_(2, 150)",iGVD2,T28_beam2,3306.32520597,0
+"lift_(2, 150)",iGVD2,T28_M6x100_2,1020.70345315,0
+"lift_(2, 150)",iGVD2,R28_rib,3265.35385743,0
+"lift_(2, 150)",iGVD2,T29_frame,86997.1156549,0
+"harness_(3, -1, 30)",end,T8_L1_front_R,2707.66960586,0
+"harness_(3, -1, 56)",end,T8_L1_front_R,10704.58912249,0
+"harness_(3, 1, 30)",end,T8_L1_front_L,2707.66960586,0
+"harness_(3, 1, 56)",end,T8_L1_front_L,10704.58912255,0
+"lift_(3, 51)",iGVD3,TR_hatch,2616.3,0
+"lift_(3, 101)",iGVD3,TR_hatch,13910.24482027,0
+"lift_(3, 101)",iGVD3,T28_beam1,6011.5003745,0
+"lift_(3, 101)",iGVD3,T28_M6x100_1,1336.7476741,0
+"lift_(3, 101)",iGVD3,T28_beam2,6011.5003745,0
+"lift_(3, 101)",iGVD3,T28_M6x100_2,1336.7476741,0
+"lift_(3, 101)",iGVD3,T28_M4x16_R448,101.78760198,0
+"lift_(3, 101)",iGVD3,T28_M4x16_R458,101.78760198,0
+"lift_(3, 101)",iGVD3,T28_keeper_R,39.97756749,0
+"lift_(3, 101)",iGVD3,T28_M4x16_L448,101.78760198,0
+"lift_(3, 101)",iGVD3,T28_M4x16_L458,101.78760198,0
+"lift_(3, 101)",iGVD3,T28_keeper_L,39.97756749,0
+"lift_(3, 101)",iGVD3,T29_yoke,49200.53824508,0
+"lift_(3, 150)",iGVD3,TR_hatch,25196.24482027,0
+"lift_(3, 150)",iGVD3,T28_beam1,6011.5003745,0
+"lift_(3, 150)",iGVD3,T28_M6x100_1,1336.7476741,0
+"lift_(3, 150)",iGVD3,T28_beam2,6011.5003745,0
+"lift_(3, 150)",iGVD3,T28_M6x100_2,1336.7476741,0
+"lift_(3, 150)",iGVD3,T28_M4x16_R448,101.78760198,0
+"lift_(3, 150)",iGVD3,T28_M4x16_R458,101.78760198,0
+"lift_(3, 150)",iGVD3,T28_keeper_R,39.97756749,0
+"lift_(3, 150)",iGVD3,T28_M4x16_L448,101.78760198,0
+"lift_(3, 150)",iGVD3,T28_M4x16_L458,101.78760198,0
+"lift_(3, 150)",iGVD3,T28_keeper_L,39.97756749,0
+"lift_(3, 150)",iGVD3,T29_yoke,49390.24732853,0
+"converter_lift_('D_AM', 5)",D_AM,D_thermal,71100.0,0
+"converter_lift_('D_AM', 25)",D_AM,D_thermal,71100.0,0
+"converter_lift_('D_AM', 25)",D_AM,D_DC24,416880.0,0
+"converter_lift_('D_AM', 25)",D_AM,D_DC24ends,40530.0,0
+"converter_lift_('D_AM', 51)",D_AM,D_DC24,729540.0,0
+"converter_lift_('D_AM', 51)",D_AM,D_DC24ends,70927.5,0
+"converter_lift_('D_DC24', 25)",D_DC24,tower_aft_lid,35577.62,0
+"converter_lift_('D_DC24', 25)",D_DC24,tower_fore_lid,18265.52,0
+padded_D_0,pad,D_strap00,2115.0,0
+padded_D_0,pad,D_strap01,2115.0,0
+padded_D_0,pad,D_upperpad0,1200.0,0
+padded_D_0,pad,D_strap10,2115.0,0
+padded_D_0,pad,D_strap11,2115.0,0
+padded_D_0,pad,D_upperpad1,1200.0,0
+padded_D_0,pad,D_pad,12000.0,0
+padded_D_1,pad,D_strap00,6435.0,0
+padded_D_1,pad,D_strap01,6435.0,0
+padded_D_1,pad,D_upperpad0,3600.0,0
+padded_D_1,pad,D_strap10,6435.0,0
+padded_D_1,pad,D_strap11,6435.0,0
+padded_D_1,pad,D_upperpad1,3600.0,0
+padded_D_1,pad,D_pad,36000.0,0
+padded_D_2,pad,D_strap00,10875.0,0
+padded_D_2,pad,D_strap01,10875.0,0
+padded_D_2,pad,D_upperpad0,6000.0,0
+padded_D_2,pad,D_strap10,10875.0,0
+padded_D_2,pad,D_strap11,10875.0,0
+padded_D_2,pad,D_upperpad1,6000.0,0
+padded_D_2,pad,D_pad,60000.0,0
+padded_U_0,pad,U_strap00,1215.0,0
+padded_U_0,pad,U_strap01,1215.0,0
+padded_U_0,pad,U_upperpad0,2100.0,0
+padded_U_0,pad,U_strap10,1215.0,0
+padded_U_0,pad,U_strap11,1215.0,0
+padded_U_0,pad,U_upperpad1,2100.0,0
+padded_U_0,pad,U_pad,21000.0,0
+padded_U_1,pad,U_strap00,3735.0,0
+padded_U_1,pad,U_strap01,3735.0,0
+padded_U_1,pad,U_upperpad0,6300.0,0
+padded_U_1,pad,U_strap10,3735.0,0
+padded_U_1,pad,U_strap11,3735.0,0
+padded_U_1,pad,U_upperpad1,6300.0,0
+padded_U_1,pad,U_pad,63000.0,0
+padded_U_2,pad,U_strap00,6375.0,0
+padded_U_2,pad,U_strap01,6375.0,0
+padded_U_2,pad,U_upperpad0,10500.0,0
+padded_U_2,pad,U_strap10,6375.0,0
+padded_U_2,pad,U_strap11,6375.0,0
+padded_U_2,pad,U_upperpad1,10500.0,0
+padded_U_2,pad,U_pad,105000.0,0
+axial_legacy,SB50pair,D_fore_lid,3090.35527349,0
+sd1000_stack_0,reg,T8_U0_front_L,13073.47607825,0
+sd1000_stack_0,reg,T8_U0_rear_L,13598.19407825,0
+sd1000_stack_0,reg,T9_U0_front_L_0_M3,64.46112636,0
+sd1000_stack_0,reg,T9_U0_front_L_0_clip,8.04753588,0
+sd1000_stack_0,reg,T9_U0_front_L_0_tab,1909.05829801,0
+sd1000_stack_0,reg,T9_U0_rear_L_0_M3,64.46112636,0
+sd1000_stack_0,reg,T9_U0_rear_L_0_clip,8.04753588,0
+sd1000_stack_0,reg,T9_U0_rear_L_0_tab,1909.05829801,0
+sd1000_stack_20,reg,T8_U0_front_L,16348.76030688,0
+sd1000_stack_20,reg,T8_U0_rear_L,15326.003814,0
+sd1000_stack_20,reg,T9_U0_front_L_0_M3,71.95382484,0
+sd1000_stack_20,reg,T9_U0_front_L_0_clip,8.04753588,0
+sd1000_stack_20,reg,T9_U0_front_L_0_tab,6403.31859503,0
+sd1000_stack_20,reg,T9_U0_rear_L_0_M3,71.95382484,0
+sd1000_stack_20,reg,T9_U0_rear_L_0_clip,8.04753588,0
+sd1000_stack_20,reg,T9_U0_rear_L_0_tab,6403.31859503,0
+sd1000_stack_20,reg,U24_tab_U0_rear_L_0_post,940.53122544,0
+sd1000_stack_20,reg,U24_tab_U0_rear_L_0_M3,74.22012644,0
+sd1000_stack_20,reg,U24_tab_U0_front_L_0_post,940.53122544,0
+sd1000_stack_20,reg,U24_tab_U0_front_L_0_M3,74.22012644,0

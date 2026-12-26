@@ -1,0 +1,112 @@
+test,id,travel_mm,hits,parts_mm3,release
+bolt lost stub moves out,Lbackup_stub,0.1,0,,0
+inboard engaged,Lbackup_inboard,0.1,1,LC47_spreader=11.7621,0
+bolt lost stub moves out,Lbackup_stub,0.69,0,,0
+inboard engaged,Lbackup_inboard,0.69,1,LC47_spreader=81.1586,0
+bolt lost stub moves out,Lbackup_stub,0.71,1,LC47_cap=4.8719,0
+inboard engaged,Lbackup_inboard,0.71,1,LC47_spreader=83.5111,0
+bolt lost stub moves out,Lbackup_stub,1,1,LC47_cap=146.1571,0
+inboard engaged,Lbackup_inboard,1,1,LC47_spreader=117.6212,0
+bolt lost stub moves out,Lbackup_stub,2,1,LC47_cap=633.3474,0
+inboard engaged,Lbackup_inboard,2,1,LC47_spreader=235.2425,0
+late driver,LC47_seat0,0,1,Lbackup_HTH=849.4867,0
+early driver,LC47_seat0,0,0,,0
+late driver,LC47_seat1,0,1,Lbackup_HTH=849.4867,0
+early driver,LC47_seat1,0,0,,0
+late driver,LC47_seat2,0,1,Lbackup_HTH=849.4867,0
+early driver,LC47_seat2,0,0,,0
+late driver,LC47_seat3,0,1,Lbackup_HTH=849.4867,0
+early driver,LC47_seat3,0,0,,0
+inboard shaft,Lbackup_inboard,0,1,D24_exclusion=10286.0066,0
+bolt lost stub moves out,Rbackup_stub,0.1,0,,0
+inboard engaged,Rbackup_inboard,0.1,1,RC47_spreader=11.7621,0
+bolt lost stub moves out,Rbackup_stub,0.69,0,,0
+inboard engaged,Rbackup_inboard,0.69,1,RC47_spreader=81.1586,0
+bolt lost stub moves out,Rbackup_stub,0.71,1,RC47_cap=4.8719,0
+inboard engaged,Rbackup_inboard,0.71,1,RC47_spreader=83.5111,0
+bolt lost stub moves out,Rbackup_stub,1,1,RC47_cap=146.1571,0
+inboard engaged,Rbackup_inboard,1,1,RC47_spreader=117.6212,0
+bolt lost stub moves out,Rbackup_stub,2,1,RC47_cap=633.3474,0
+inboard engaged,Rbackup_inboard,2,1,RC47_spreader=235.2425,0
+late driver,RC47_seat0,0,1,Rbackup_HTH=849.4867,0
+early driver,RC47_seat0,0,0,,0
+late driver,RC47_seat1,0,1,Rbackup_HTH=849.4867,0
+early driver,RC47_seat1,0,0,,0
+late driver,RC47_seat2,0,1,Rbackup_HTH=849.4867,0
+early driver,RC47_seat2,0,0,,0
+late driver,RC47_seat3,0,1,Rbackup_HTH=849.4867,0
+early driver,RC47_seat3,0,0,,0
+inboard shaft,Rbackup_inboard,0,1,D24_exclusion=10286.0066,0
+deck late driver,C47deck0_-54,0,0,,0
+deck staged driver,C47deck0_-54,0,0,,0
+deck late driver,C47deck0_54,0,0,,0
+deck staged driver,C47deck0_54,0,0,,0
+deck late driver,C47deck1_-54,0,7,runner_R=367.5663 cassette_floor=42.4115 base=70.6858 pad=70.6858 H20=1441.991 runner_pad-1=183.7832 J3-1=2946.1856,0
+deck staged driver,C47deck1_-54,0,0,,0
+deck late driver,C47deck1_54,0,7,runner_L=367.5663 cassette_floor=42.4115 base=70.6858 pad=70.6858 H20=1441.991 runner_pad1=183.7832 J31=2946.1856,0
+deck staged driver,C47deck1_54,0,0,,0
+cold-offboard,C47lug0_-37,0,0,,0
+early top load,C47lug0_-37,220,0,,0
+cold-offboard,C47lug0_37,0,0,,0
+early top load,C47lug0_37,220,0,,0
+early top load,cold0,220,0,,0
+early top load,iGVD0,220,0,,0
+early top load,J0-1,220,0,,0
+early top load,J01,220,0,,0
+cold-offboard,C47lug1_-37,0,0,,0
+early top load,C47lug1_-37,220,0,,0
+cold-offboard,C47lug1_37,0,0,,0
+early top load,C47lug1_37,220,0,,0
+early top load,cold1,220,0,,0
+early top load,iGVD1,220,0,,0
+early top load,J1-1,220,0,,0
+early top load,J11,220,0,,0
+cold-offboard,C47lug2_-37,0,0,,0
+early top load,C47lug2_-37,220,0,,0
+cold-offboard,C47lug2_37,0,0,,0
+early top load,C47lug2_37,220,0,,0
+early top load,cold2,220,0,,0
+early top load,iGVD2,220,0,,0
+early top load,J2-1,220,0,,0
+early top load,J21,220,0,,0
+cold-offboard,C47lug3_-37,0,0,,0
+early top load,C47lug3_-37,220,0,,0
+cold-offboard,C47lug3_37,0,0,,0
+early top load,C47lug3_37,220,0,,0
+early top load,cold3,220,0,,0
+early top load,iGVD3,220,0,,0
+early top load,J3-1,220,0,,0
+early top load,J31,220,0,,0
+early top load,service_plinth,220,0,,0
+complete straight lift,La_1290,106,3,DC24leg0=2640.0 DC24plate=35640.0 DC24=43872.5,0
+module block after USB removal,La_1290,106,0,,0
+complete straight lift,Lf_1290,106,3,DC24plate=40128.0 DC24=34716.5 DC24ends=23271.5,0
+module block after USB removal,Lf_1290,106,0,,0
+tray post late driver,-56,0,2,P9_L_rail=193.0195 W9_L_mid_door=95.6132,0
+post before tray,-56,0,0,,0
+tray post late driver,-26,0,2,P9_L_rail=193.0195 W9_L_mid_door=95.6132,0
+post before tray,-26,0,0,,0
+tray post late driver,42,0,2,P9_L_rail=193.0195 W9_L_mid_door=95.6132,0
+post before tray,42,0,0,,0
+tray post late driver,72,0,2,P9_L_rail=193.0195 W9_L_mid_door=95.6132,0
+post before tray,72,0,0,,0
+tray before module,L_post-41_M4_191,0,0,,0
+tray before module,L_post-41_M4_245,0,0,,0
+tray before module,L_post57_M4_191,0,0,,0
+tray before module,L_post57_M4_245,0,0,,0
+complete straight lift,Ra_1290,106,9,S25_-72_417_M5x55=74.8102 S25_line=2750.5272 S45_insert_0=23.3233 S45_M4x30_0=97.192 S45_insert_2=23.3233 S45_M4x30_2=97.192 S45_perch=342.233 S46_rear=22803.3801 S46_return=9099.5201,0
+module block after USB removal,Ra_1290,106,0,,0
+complete straight lift,Rf_1290,106,9,S25_72_417_M5x55=74.8102 S25_line=2682.1442 S25_clip_M3_414=60.7119 S25_saddle=9725.4261 S25_cap=1863.6036 S25_lid_M2x12_0=58.1132 S25_lid_M2x12_1=58.1132 S45_perch=346.3168 S46_return=3759.7483,0
+module block after USB removal,Rf_1290,106,0,,0
+tray post late driver,-56,0,2,P9_R_rail=193.0195 W9_R_mid_door=95.6132,0
+post before tray,-56,0,0,,0
+tray post late driver,-26,0,2,P9_R_rail=193.0195 W9_R_mid_door=95.6132,0
+post before tray,-26,0,0,,0
+tray post late driver,42,0,2,P9_R_rail=193.0195 W9_R_mid_door=95.6132,0
+post before tray,42,0,0,,0
+tray post late driver,72,0,2,P9_R_rail=193.0195 W9_R_mid_door=95.6132,0
+post before tray,72,0,0,,0
+tray before module,R_post-41_M4_191,0,0,,0
+tray before module,R_post-41_M4_245,0,0,,0
+tray before module,R_post57_M4_191,0,0,,0
+tray before module,R_post57_M4_245,0,0,,0
