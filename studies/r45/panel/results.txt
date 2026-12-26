@@ -1,0 +1,14 @@
+S40 to S41: 0/21 job changes. R44 recorded rows reused, no slicing. Profile link fixes: 2
+Comparison only: 13 jobs, 965.88 g, 117361 s, edge 36.152 mm, Z 208.45 mm
+S41 vs prior fixture: unchanged volume and bounds in 136 panel station parts including eight skins.
+Driver gauges clear: M3 installed 16/16, M5 before skin 32/32, M5 skin on 0/32.
+M3 draw 4.25 mm: clip hits 0/16, tab hits 0/16.
+M3 draw 4.58 mm: clip hits 16/16, tab hits 0/16.
+Bias 0.00 mm roll 0.0 deg: M5 worst shift 0.000000 mm. Following post hits 0/32 (nut 0), centred hits 0/32. Centred radial tab allowance 0.300000 mm.
+Bias 0.05 mm roll 0.5 deg: M5 worst shift 0.132902 mm. Following post hits 16/32 (nut 0), centred hits 0/32. Centred radial tab allowance 0.167097 mm.
+M4 following stop hits 0/16. M3 and clip translated by bias relative to fixed panel: 0 screw, 0 clip hits in 16.
+Bias 0.15 mm roll 0.9 deg: M5 worst shift 0.299220 mm. Following post hits 16/32 (nut 0), centred hits 0/32. Centred radial tab allowance 0.000778 mm.
+M4 following stop hits 0/16. M3 and clip translated by bias relative to fixed panel: 0 screw, 0 clip hits in 16.
+Minimum drawn screw-to-clip distance at 4.25 mm pull 0.100000 mm. At +0.16 mm tab bias / 0.9 deg roll, post-centred M5 tab hits 16/32.
+Individual panels with two drawn screws and clips, outward 8 then lengthwise 200 mm: 0/104 sampled poses hit. No continuous motion proof.
+Digital clearances only. No released parts or qualified retention, support, torque, thermal or tolerance limit.

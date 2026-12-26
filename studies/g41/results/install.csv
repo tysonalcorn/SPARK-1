@@ -1,0 +1,169 @@
+stage,id,candidates,narrow,hits,objects,release
+parked,Sx-9.5_-1_-1,442,2,0,,0
+parked,Sx9.5_-1_-1,442,2,0,,0
+parked,shear_x-1_-1,442,3,0,,0
+parked,Sy-9.5_-1_-1,442,2,0,,0
+parked,Sy9.5_-1_-1,442,2,0,,0
+parked,shear_y-1_-1,442,3,0,,0
+parked,Sx-9.5_-1_1,442,2,0,,0
+parked,Sx9.5_-1_1,442,2,0,,0
+parked,shear_x-1_1,442,3,0,,0
+parked,Sy-9.5_-1_1,442,2,0,,0
+parked,Sy9.5_-1_1,442,2,0,,0
+parked,shear_y-1_1,442,3,0,,0
+parked,Sx-9.5_1_-1,442,2,0,,0
+parked,Sx9.5_1_-1,442,2,0,,0
+parked,shear_x1_-1,442,3,0,,0
+parked,Sy-9.5_1_-1,442,2,0,,0
+parked,Sy9.5_1_-1,442,2,0,,0
+parked,shear_y1_-1,442,3,0,,0
+parked,Sx-9.5_1_1,442,2,0,,0
+parked,Sx9.5_1_1,442,2,0,,0
+parked,shear_x1_1,442,3,0,,0
+parked,Sy-9.5_1_1,442,2,0,,0
+parked,Sy9.5_1_1,442,2,0,,0
+parked,shear_y1_1,442,3,0,,0
+parked,Ystop-6.4_-1,442,2,0,,0
+parked,Ybar-6.4_-1,442,2,0,,0
+parked,Ystop6.4_-1,442,2,0,,0
+parked,Ybar6.4_-1,442,2,0,,0
+parked,yblock-1,442,2,0,,0
+parked,base-1_-1_-10_-10,442,2,0,,0
+parked,cap-1_-1_-10_-10,442,4,0,,0
+parked,base-1_-1_-10_10,442,2,0,,0
+parked,cap-1_-1_-10_10,442,4,0,,0
+parked,base-1_-1_10_-10,442,2,0,,0
+parked,cap-1_-1_10_-10,442,4,0,,0
+parked,base-1_-1_10_10,442,2,0,,0
+parked,cap-1_-1_10_10,442,4,0,,0
+parked,leg-1_-1,442,8,0,,0
+parked,end-1_-1,442,4,0,,0
+parked,top-1_-1_-9.5,442,3,0,,0
+parked,top-1_-1_9.5,442,3,0,,0
+parked,jaw-1_-1,442,2,0,,0
+parked,base1_-1_-10_-10,442,2,0,,0
+parked,cap1_-1_-10_-10,442,4,0,,0
+parked,base1_-1_-10_10,442,2,0,,0
+parked,cap1_-1_-10_10,442,4,0,,0
+parked,base1_-1_10_-10,442,2,0,,0
+parked,cap1_-1_10_-10,442,4,0,,0
+parked,base1_-1_10_10,442,2,0,,0
+parked,cap1_-1_10_10,442,4,0,,0
+parked,leg1_-1,442,8,0,,0
+parked,end1_-1,442,4,0,,0
+parked,top1_-1_-9.5,442,3,0,,0
+parked,top1_-1_9.5,442,3,0,,0
+parked,jaw1_-1,442,2,0,,0
+parked,under-1,442,14,0,,0
+parked,upper-1,442,12,0,,0
+parked,Ystop-6.4_1,442,2,0,,0
+parked,Ybar-6.4_1,442,2,0,,0
+parked,Ystop6.4_1,442,2,0,,0
+parked,Ybar6.4_1,442,2,0,,0
+parked,yblock1,442,2,0,,0
+parked,base-1_1_-10_-10,442,2,0,,0
+parked,cap-1_1_-10_-10,442,4,0,,0
+parked,base-1_1_-10_10,442,2,0,,0
+parked,cap-1_1_-10_10,442,4,0,,0
+parked,base-1_1_10_-10,442,2,0,,0
+parked,cap-1_1_10_-10,442,4,0,,0
+parked,base-1_1_10_10,442,2,0,,0
+parked,cap-1_1_10_10,442,4,0,,0
+parked,leg-1_1,442,8,0,,0
+parked,end-1_1,442,4,0,,0
+parked,top-1_1_-9.5,442,3,0,,0
+parked,top-1_1_9.5,442,3,0,,0
+parked,jaw-1_1,442,2,0,,0
+parked,base1_1_-10_-10,442,2,0,,0
+parked,cap1_1_-10_-10,442,4,0,,0
+parked,base1_1_-10_10,442,2,0,,0
+parked,cap1_1_-10_10,442,4,0,,0
+parked,base1_1_10_-10,442,2,0,,0
+parked,cap1_1_10_-10,442,4,0,,0
+parked,base1_1_10_10,442,2,0,,0
+parked,cap1_1_10_10,442,4,0,,0
+parked,leg1_1,442,8,0,,0
+parked,end1_1,442,4,0,,0
+parked,top1_1_-9.5,442,3,0,,0
+parked,top1_1_9.5,442,3,0,,0
+parked,jaw1_1,442,2,0,,0
+parked,under1,442,14,0,,0
+parked,upper1,442,12,0,,0
+parked,Ytie,442,8,0,,0
+parked,T_interface,442,28,0,,0
+parked,land-1_-1,442,4,0,,0
+parked,land1_-1,442,4,0,,0
+parked,land-1_1,442,4,0,,0
+parked,land1_1,442,4,0,,0
+tool,Sx-9.5_-1_-1 driver,443,0,0,,0
+tool,Sx9.5_-1_-1 driver,443,0,0,,0
+tool,Sy-9.5_-1_-1 driver,443,0,0,,0
+tool,Sy9.5_-1_-1 driver,443,0,0,,0
+tool,Sx-9.5_-1_1 driver,443,0,0,,0
+tool,Sx9.5_-1_1 driver,443,0,0,,0
+tool,Sy-9.5_-1_1 driver,443,0,0,,0
+tool,Sy9.5_-1_1 driver,443,0,0,,0
+tool,Sx-9.5_1_-1 driver,443,0,0,,0
+tool,Sx9.5_1_-1 driver,443,0,0,,0
+tool,Sy-9.5_1_-1 driver,443,0,0,,0
+tool,Sy9.5_1_-1 driver,443,0,0,,0
+tool,Sx-9.5_1_1 driver,443,0,0,,0
+tool,Sx9.5_1_1 driver,443,0,0,,0
+tool,Sy-9.5_1_1 driver,443,0,0,,0
+tool,Sy9.5_1_1 driver,443,0,0,,0
+tool,Ystop-6.4_-1 driver,443,1,0,,0
+tool,Ybar-6.4_-1 driver,443,2,0,,0
+tool,Ystop6.4_-1 driver,443,1,0,,0
+tool,Ybar6.4_-1 driver,443,2,0,,0
+tool,base-1_-1_-10_-10 driver,443,0,0,,0
+tool,cap-1_-1_-10_-10 driver,443,0,0,,0
+tool,base-1_-1_-10_10 driver,443,0,0,,0
+tool,cap-1_-1_-10_10 driver,443,0,0,,0
+tool,base-1_-1_10_-10 driver,443,0,0,,0
+tool,cap-1_-1_10_-10 driver,443,0,0,,0
+tool,base-1_-1_10_10 driver,443,0,0,,0
+tool,cap-1_-1_10_10 driver,443,0,0,,0
+tool,top-1_-1_-9.5 driver,443,0,0,,0
+tool,top-1_-1_9.5 driver,443,0,0,,0
+tool,base1_-1_-10_-10 driver,443,0,0,,0
+tool,cap1_-1_-10_-10 driver,443,0,0,,0
+tool,base1_-1_-10_10 driver,443,0,0,,0
+tool,cap1_-1_-10_10 driver,443,0,0,,0
+tool,base1_-1_10_-10 driver,443,0,0,,0
+tool,cap1_-1_10_-10 driver,443,0,0,,0
+tool,base1_-1_10_10 driver,443,0,0,,0
+tool,cap1_-1_10_10 driver,443,0,0,,0
+tool,top1_-1_-9.5 driver,443,0,0,,0
+tool,top1_-1_9.5 driver,443,0,0,,0
+tool,Ystop-6.4_1 driver,443,1,0,,0
+tool,Ybar-6.4_1 driver,443,2,0,,0
+tool,Ystop6.4_1 driver,443,1,0,,0
+tool,Ybar6.4_1 driver,443,2,0,,0
+tool,base-1_1_-10_-10 driver,443,0,0,,0
+tool,cap-1_1_-10_-10 driver,443,0,0,,0
+tool,base-1_1_-10_10 driver,443,0,0,,0
+tool,cap-1_1_-10_10 driver,443,0,0,,0
+tool,base-1_1_10_-10 driver,443,0,0,,0
+tool,cap-1_1_10_-10 driver,443,0,0,,0
+tool,base-1_1_10_10 driver,443,0,0,,0
+tool,cap-1_1_10_10 driver,443,0,0,,0
+tool,top-1_1_-9.5 driver,443,0,0,,0
+tool,top-1_1_9.5 driver,443,0,0,,0
+tool,base1_1_-10_-10 driver,443,0,0,,0
+tool,cap1_1_-10_-10 driver,443,0,0,,0
+tool,base1_1_-10_10 driver,443,0,0,,0
+tool,cap1_1_-10_10 driver,443,0,0,,0
+tool,base1_1_10_-10 driver,443,0,0,,0
+tool,cap1_1_10_-10 driver,443,0,0,,0
+tool,base1_1_10_10 driver,443,0,0,,0
+tool,cap1_1_10_10 driver,443,0,0,,0
+tool,top1_1_-9.5 driver,443,0,0,,0
+tool,top1_1_9.5 driver,443,0,0,,0
+M10 190,T_-1_-1_,439,0,0,,0
+M10 50,T_-1_-1_,439,0,0,,0
+M10 190,T_-1_1_,439,0,0,,0
+M10 50,T_-1_1_,439,0,0,,0
+M10 190,T_1_-1_,439,0,0,,0
+M10 50,T_1_-1_,439,0,0,,0
+M10 190,T_1_1_,439,0,0,,0
+M10 50,T_1_1_,439,0,0,,0

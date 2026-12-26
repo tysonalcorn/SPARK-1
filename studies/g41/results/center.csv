@@ -1,0 +1,175 @@
+stage,id,candidates,narrow,hits,objects,release
+static 19.05,under,1086,0,0,,0
+static 19.05,over,1086,4,4,N9_fixed_1_1=903.58815 N9_fixed_-1_-1=1116.15374 N9_fixed_-1_1=903.58815 N9_fixed_1_-1=1116.15374,0
+static 19.05,tie,1086,2,0,,0
+static 19.05,column-1,1086,0,0,,0
+static 19.05,foot-1,1086,0,0,,0
+static 19.05,jaw-1,1086,0,0,,0
+static 19.05,Yguard-1,1086,1,1,seat_-1=340.36000,0
+static 19.05,end-1,1086,0,0,,0
+static 19.05,column1,1086,0,0,,0
+static 19.05,foot1,1086,0,0,,0
+static 19.05,jaw1,1086,0,0,,0
+static 19.05,Yguard1,1086,1,1,seat_1=340.36000,0
+static 19.05,end1,1086,0,0,,0
+error 19.05 -1.0,under,1074,0,0,,0
+error 19.05 -1.0,over,1074,4,4,N9_fixed_1_1=804.76702 N9_fixed_-1_-1=1205.29036 N9_fixed_-1_1=804.76702 N9_fixed_1_-1=1205.29036,0
+error 19.05 -1.0,tie,1074,2,0,,0
+error 19.05 -1.0,column-1,1074,0,0,,0
+error 19.05 -1.0,foot-1,1074,0,0,,0
+error 19.05 -1.0,jaw-1,1074,0,0,,0
+error 19.05 -1.0,Yguard-1,1074,1,1,seat_-1=314.96000,0
+error 19.05 -1.0,end-1,1074,0,0,,0
+error 19.05 -1.0,column1,1074,0,0,,0
+error 19.05 -1.0,foot1,1074,0,0,,0
+error 19.05 -1.0,jaw1,1074,0,0,,0
+error 19.05 -1.0,Yguard1,1074,1,1,seat_1=365.76000,0
+error 19.05 -1.0,end1,1074,0,0,,0
+error 19.05 1.0,under,1074,0,0,,0
+error 19.05 1.0,over,1074,4,4,N9_fixed_1_1=992.72477 N9_fixed_-1_-1=1017.33261 N9_fixed_-1_1=992.72477 N9_fixed_1_-1=1017.33261,0
+error 19.05 1.0,tie,1074,2,0,,0
+error 19.05 1.0,column-1,1074,0,0,,0
+error 19.05 1.0,foot-1,1074,0,0,,0
+error 19.05 1.0,jaw-1,1074,0,0,,0
+error 19.05 1.0,Yguard-1,1074,1,1,seat_-1=365.76000,0
+error 19.05 1.0,end-1,1074,0,0,,0
+error 19.05 1.0,column1,1074,0,0,,0
+error 19.05 1.0,foot1,1074,0,0,,0
+error 19.05 1.0,jaw1,1074,0,0,,0
+error 19.05 1.0,Yguard1,1074,1,1,seat_1=314.96000,0
+error 19.05 1.0,end1,1074,0,0,,0
+static 22,under,1086,0,0,,0
+static 22,over,1086,4,4,N9_fixed_1_1=1030.73908 N9_fixed_-1_-1=1243.30466 N9_fixed_-1_1=1030.73908 N9_fixed_1_-1=1243.30466,0
+static 22,tie,1086,2,0,,0
+static 22,column-1,1086,0,0,,0
+static 22,foot-1,1086,0,0,,0
+static 22,jaw-1,1086,0,0,,0
+static 22,Yguard-1,1086,1,1,seat_-1=340.36000,0
+static 22,end-1,1086,0,0,,0
+static 22,column1,1086,0,0,,0
+static 22,foot1,1086,0,0,,0
+static 22,jaw1,1086,0,0,,0
+static 22,Yguard1,1086,1,1,seat_1=340.36000,0
+static 22,end1,1086,0,0,,0
+error 22 -1.0,under,1074,0,0,,0
+error 22 -1.0,over,1074,4,4,N9_fixed_1_1=950.71369 N9_fixed_-1_-1=1323.34890 N9_fixed_-1_1=950.71369 N9_fixed_1_-1=1323.34890,0
+error 22 -1.0,tie,1074,2,0,,0
+error 22 -1.0,column-1,1074,0,0,,0
+error 22 -1.0,foot-1,1074,0,0,,0
+error 22 -1.0,jaw-1,1074,0,0,,0
+error 22 -1.0,Yguard-1,1074,1,1,seat_-1=314.96000,0
+error 22 -1.0,end-1,1074,0,0,,0
+error 22 -1.0,column1,1074,0,0,,0
+error 22 -1.0,foot1,1074,0,0,,0
+error 22 -1.0,jaw1,1074,0,0,,0
+error 22 -1.0,Yguard1,1074,1,1,seat_1=365.76000,0
+error 22 -1.0,end1,1074,0,0,,0
+error 22 1.0,under,1074,0,0,,0
+error 22 1.0,over,1074,4,4,N9_fixed_1_1=1110.78331 N9_fixed_-1_-1=1163.27927 N9_fixed_-1_1=1110.78331 N9_fixed_1_-1=1163.27927,0
+error 22 1.0,tie,1074,2,0,,0
+error 22 1.0,column-1,1074,0,0,,0
+error 22 1.0,foot-1,1074,0,0,,0
+error 22 1.0,jaw-1,1074,0,0,,0
+error 22 1.0,Yguard-1,1074,1,1,seat_-1=365.76000,0
+error 22 1.0,end-1,1074,0,0,,0
+error 22 1.0,column1,1074,0,0,,0
+error 22 1.0,foot1,1074,0,0,,0
+error 22 1.0,jaw1,1074,0,0,,0
+error 22 1.0,Yguard1,1074,1,1,seat_1=314.96000,0
+error 22 1.0,end1,1074,0,0,,0
+static 25.4,under,1086,0,0,,0
+static 25.4,over,1086,4,4,N9_fixed_1_1=1166.82642 N9_fixed_-1_-1=1379.39200 N9_fixed_-1_1=1166.82642 N9_fixed_1_-1=1379.39200,0
+static 25.4,tie,1086,2,0,,0
+static 25.4,column-1,1086,0,0,,0
+static 25.4,foot-1,1086,0,0,,0
+static 25.4,jaw-1,1086,0,0,,0
+static 25.4,Yguard-1,1086,1,1,seat_-1=340.36000,0
+static 25.4,end-1,1086,0,0,,0
+static 25.4,column1,1086,0,0,,0
+static 25.4,foot1,1086,0,0,,0
+static 25.4,jaw1,1086,0,0,,0
+static 25.4,Yguard1,1086,1,1,seat_1=340.36000,0
+static 25.4,end1,1086,0,0,,0
+error 25.4 -1.0,under,1074,0,0,,0
+error 25.4 -1.0,over,1074,6,6,N9_fixed_1_1=1086.76796 N9_fixed_-1_-1=1459.47227 N9_fixed_-1_1=1086.76796 N9_fixed_1_-1=1459.47227 block_-1=707.13600 under_-1=19.81200,0
+error 25.4 -1.0,tie,1074,2,0,,0
+error 25.4 -1.0,column-1,1074,0,0,,0
+error 25.4 -1.0,foot-1,1074,0,0,,0
+error 25.4 -1.0,jaw-1,1074,0,0,,0
+error 25.4 -1.0,Yguard-1,1074,1,1,seat_-1=314.96000,0
+error 25.4 -1.0,end-1,1074,0,0,,0
+error 25.4 -1.0,column1,1074,0,0,,0
+error 25.4 -1.0,foot1,1074,0,0,,0
+error 25.4 -1.0,jaw1,1074,0,0,,0
+error 25.4 -1.0,Yguard1,1074,1,1,seat_1=365.76000,0
+error 25.4 -1.0,end1,1074,0,0,,0
+error 25.4 1.0,under,1074,0,0,,0
+error 25.4 1.0,over,1074,6,6,N9_fixed_1_1=1246.90668 N9_fixed_-1_-1=1299.33355 N9_fixed_-1_1=1246.90668 N9_fixed_1_-1=1299.33355 block_1=707.13600 under_1=19.81200,0
+error 25.4 1.0,tie,1074,2,0,,0
+error 25.4 1.0,column-1,1074,0,0,,0
+error 25.4 1.0,foot-1,1074,0,0,,0
+error 25.4 1.0,jaw-1,1074,0,0,,0
+error 25.4 1.0,Yguard-1,1074,1,1,seat_-1=365.76000,0
+error 25.4 1.0,end-1,1074,0,0,,0
+error 25.4 1.0,column1,1074,0,0,,0
+error 25.4 1.0,foot1,1074,0,0,,0
+error 25.4 1.0,jaw1,1074,0,0,,0
+error 25.4 1.0,Yguard1,1074,1,1,seat_1=314.96000,0
+error 25.4 1.0,end1,1074,0,0,,0
+static 26,under,1086,0,0,,0
+static 26,over,1086,8,8,N9_fixed_1_1=1190.84813 N9_fixed_-1_-1=1403.41371 N9_fixed_-1_1=1190.84813 N9_fixed_1_-1=1403.41371 block_-1=88.39200 under_-1=2.47650 block_1=88.39200 under_1=2.47650,0
+static 26,tie,1086,2,0,,0
+static 26,column-1,1086,0,0,,0
+static 26,foot-1,1086,0,0,,0
+static 26,jaw-1,1086,0,0,,0
+static 26,Yguard-1,1086,1,1,seat_-1=340.36000,0
+static 26,end-1,1086,0,0,,0
+static 26,column1,1086,0,0,,0
+static 26,foot1,1086,0,0,,0
+static 26,jaw1,1086,0,0,,0
+static 26,Yguard1,1086,1,1,seat_1=340.36000,0
+static 26,end1,1086,0,0,,0
+error 26 -1.0,under,1074,0,0,,0
+error 26 -1.0,over,1074,6,6,N9_fixed_1_1=1110.78331 N9_fixed_-1_-1=1483.50086 N9_fixed_-1_1=1110.78331 N9_fixed_1_-1=1483.50086 block_-1=972.31200 under_-1=27.24150,0
+error 26 -1.0,tie,1074,2,0,,0
+error 26 -1.0,column-1,1074,0,0,,0
+error 26 -1.0,foot-1,1074,0,0,,0
+error 26 -1.0,jaw-1,1074,0,0,,0
+error 26 -1.0,Yguard-1,1074,1,1,seat_-1=314.96000,0
+error 26 -1.0,end-1,1074,0,0,,0
+error 26 -1.0,column1,1074,0,0,,0
+error 26 -1.0,foot1,1074,0,0,,0
+error 26 -1.0,jaw1,1074,0,0,,0
+error 26 -1.0,Yguard1,1074,1,1,seat_1=365.76000,0
+error 26 -1.0,end1,1074,0,0,,0
+error 26 1.0,under,1074,0,0,,0
+error 26 1.0,over,1074,6,6,N9_fixed_1_1=1270.93528 N9_fixed_-1_-1=1323.34890 N9_fixed_-1_1=1270.93528 N9_fixed_1_-1=1323.34890 block_1=972.31200 under_1=27.24150,0
+error 26 1.0,tie,1074,2,0,,0
+error 26 1.0,column-1,1074,0,0,,0
+error 26 1.0,foot-1,1074,0,0,,0
+error 26 1.0,jaw-1,1074,0,0,,0
+error 26 1.0,Yguard-1,1074,1,1,seat_-1=365.76000,0
+error 26 1.0,end-1,1074,0,0,,0
+error 26 1.0,column1,1074,0,0,,0
+error 26 1.0,foot1,1074,0,0,,0
+error 26 1.0,jaw1,1074,0,0,,0
+error 26 1.0,Yguard1,1074,1,1,seat_1=314.96000,0
+error 26 1.0,end1,1074,0,0,,0
+slide 15,under,1074,0,0,,0
+slide 55,under,1074,0,0,,0
+slide 125,under,1074,0,0,,0
+slide 170,under,1074,0,0,,0
+slide 270,under,1074,0,0,,0
+slide 390,under,1074,0,0,,0
+slide 580,under,1074,0,0,,0
+slide 15,over,1074,4,4,N9_fixed_1_1=903.58815 N9_fixed_-1_-1=1116.15374 N9_fixed_-1_1=903.58815 N9_fixed_1_-1=1116.15374,0
+slide 55,over,1074,4,4,N9_fixed_1_1=903.58815 N9_fixed_-1_-1=1116.15374 N9_fixed_-1_1=903.58815 N9_fixed_1_-1=1116.15374,0
+slide 125,over,1074,4,4,N9_fixed_1_1=903.58815 N9_fixed_-1_-1=1104.00414 N9_fixed_-1_1=891.43856 N9_fixed_1_-1=1116.15374,0
+slide 170,over,1074,4,4,N9_fixed_1_1=903.58815 N9_fixed_-1_-1=532.98011 N9_fixed_-1_1=532.98011 N9_fixed_1_-1=1116.15374,0
+slide 270,over,1074,4,2,N9_fixed_1_1=903.58815 N9_fixed_1_-1=1116.15374,0
+slide 390,over,1074,2,2,N9_fixed_1_1=370.60804 N9_fixed_1_-1=583.17363,0
+slide 580,over,1074,0,0,,0
+tool,-258,1074,0,0,,0
+tool,-86.7,1074,8,3,L_crown_plate=314.15927 H9_Touch_insulating_pad=2.76605 H9_1374_touch_PCB=21.20251,0
+tool,86.7,1074,4,1,L_crown_plate=314.15927,0
+tool,258,1074,0,0,,0

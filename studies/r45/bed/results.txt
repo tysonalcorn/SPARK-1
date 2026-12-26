@@ -1,0 +1,19 @@
+S41 bed, digital HOLD 39121fe2dd702beaaa3b7efb63d26131670083da924e2da9b776dfc826714c91
+129 BREP solids. 35 ladder bodies 0.999053 kg, CG -62.0000 0.0000 519.9822 mm. X up.
+Static rigid centerline contacts Z285/790: 5.23854/4.55882 N, total over both posts.
+Static rigid centerline contacts Z261/812: 5.19238/4.60498 N, total over both posts.
+Both primaries lost: 2 mm level fall 19.5947 mJ. 0.1 mm linear stop peak 411.489 N total.
+Lost Z285: 0.21662 deg, CG down 0.98491 mm, 9.6496 mJ. Static catch/pivot 4.8251/4.9722 N. 0.1 mm linear catch peak 202.64 N.
+Lost Z790: 0.21744 deg, CG down 0.85569 mm, 8.3835 mJ. Static catch/pivot 4.1921/5.6053 N. 0.1 mm linear catch peak 176.05 N.
+Ideal energy comparisons assume no rebound or pivot slip. No member or impact capacity inferred.
+Lost Z285 BREP. 1.99 mm edge drop clear, 2.01 mm both posts intersect bed_S261.
+Lost Z790 BREP. 1.99 mm edge drop clear, 2.01 mm both posts intersect bed_S812.
+Whole ladder +X yaw about Y0 Z536.5 0 deg, then Y1.3 Z1.6 mm: 0 hits []
+Whole ladder +X yaw about Y0 Z536.5 0.2 deg, then Y0 Z0 mm: 0 hits []
+Whole ladder +X yaw about Y0 Z536.5 0.2 deg, then Y1.3 Z1.6 mm: 5 hits [('post-1_-1', 'shoe_S261_-125_1', 49.62225), ('post-1_-1', 'shoe_P285_-125_1', 28.73186), ('post-1_1', 'shoe_S261_125_1', 50.00674), ('post-1_1', 'shoe_P285_125_1', 29.10663), ('post-1_1', 'end_B', 5.83257)]
+Detached middle rib 0.10549 kg, 80 mm -X sweep clears all fixture envelopes. Potential change 82.76 mJ. Excludes adjoining clamps and substrate.
+bed_P285 underside X-84.700 mm, bolt projects 17.125 mm below
+bed_S261 underside X-86.700 mm, bolt projects 13.950 mm below
+end_A underside X-81.050 mm
+P285 including 0.4241 kg fixture mass. Symmetric Y±170 point seats 4.699 N each. Loss of one foundation leaves 1.598 N m about the other if the load stays centered.
+No single flat bearing plane. Require stepped open foundations, lower tool access, independent loose-part catch and controlled guidance.

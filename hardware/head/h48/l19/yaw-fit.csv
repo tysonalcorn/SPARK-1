@@ -1,0 +1,112 @@
+control,angle,hits,other,release
+assembly IKO_reserve,0,0,,0
+assembly IKO_reserve,0,0,,0
+assembly IKO_reserve,0,0,,0
+assembly IKO_reserve,0,0,,0
+assembly IKO_reserve,0,0,,0
+assembly stationary_pedestal,0,0,,0
+assembly stationary_pedestal,0,0,,0
+assembly stationary_pedestal,0,0,,0
+assembly stationary_pedestal,0,0,,0
+assembly rotating_bridge,0,0,,0
+assembly rotating_bridge,0,0,,0
+assembly rotating_bridge,0,0,,0
+assembly QTR25_undivided_reserve,0,0,,0
+assembly QTR25_undivided_reserve,0,0,,0
+assembly housing_band,0,0,,0
+outer tool in sequence,0,0,,0
+outer tool late,0,1,rotating_bridge,0
+inner tool in sequence,0,0,,0
+outer tool in sequence,45,0,,0
+outer tool late,45,1,rotating_bridge,0
+inner tool in sequence,45,0,,0
+outer tool in sequence,90,0,,0
+outer tool late,90,1,rotating_bridge,0
+inner tool in sequence,90,0,,0
+outer tool in sequence,135,0,,0
+outer tool late,135,1,rotating_bridge,0
+inner tool in sequence,135,0,,0
+outer tool in sequence,180,0,,0
+outer tool late,180,1,rotating_bridge,0
+inner tool in sequence,180,0,,0
+outer tool in sequence,225,0,,0
+outer tool late,225,1,rotating_bridge,0
+inner tool in sequence,225,0,,0
+outer tool in sequence,270,0,,0
+outer tool late,270,1,rotating_bridge,0
+inner tool in sequence,270,0,,0
+outer tool in sequence,315,0,,0
+outer tool late,315,1,rotating_bridge,0
+inner tool in sequence,315,0,,0
+bridge rotation against fixed bands,0,0,,0
+bridge rotation against fixed bands,5,0,,0
+bridge rotation against fixed bands,10,0,,0
+bridge rotation against fixed bands,15,0,,0
+bridge rotation against fixed bands,20,0,,0
+bridge rotation against fixed bands,25,0,,0
+bridge rotation against fixed bands,30,0,,0
+bridge rotation against fixed bands,35,0,,0
+bridge rotation against fixed bands,40,0,,0
+bridge rotation against fixed bands,45,0,,0
+bridge rotation against fixed bands,50,0,,0
+bridge rotation against fixed bands,55,0,,0
+bridge rotation against fixed bands,60,0,,0
+bridge rotation against fixed bands,65,0,,0
+bridge rotation against fixed bands,70,0,,0
+bridge rotation against fixed bands,75,0,,0
+bridge rotation against fixed bands,80,0,,0
+bridge rotation against fixed bands,85,0,,0
+bridge rotation against fixed bands,90,0,,0
+bridge rotation against fixed bands,95,0,,0
+bridge rotation against fixed bands,100,0,,0
+bridge rotation against fixed bands,105,0,,0
+bridge rotation against fixed bands,110,0,,0
+bridge rotation against fixed bands,115,0,,0
+bridge rotation against fixed bands,120,0,,0
+bridge rotation against fixed bands,125,0,,0
+bridge rotation against fixed bands,130,0,,0
+bridge rotation against fixed bands,135,0,,0
+bridge rotation against fixed bands,140,0,,0
+bridge rotation against fixed bands,145,0,,0
+bridge rotation against fixed bands,150,0,,0
+bridge rotation against fixed bands,155,0,,0
+bridge rotation against fixed bands,160,0,,0
+bridge rotation against fixed bands,165,0,,0
+bridge rotation against fixed bands,170,0,,0
+bridge rotation against fixed bands,175,0,,0
+bridge rotation against fixed bands,180,0,,0
+bridge rotation against fixed bands,185,0,,0
+bridge rotation against fixed bands,190,0,,0
+bridge rotation against fixed bands,195,0,,0
+bridge rotation against fixed bands,200,0,,0
+bridge rotation against fixed bands,205,0,,0
+bridge rotation against fixed bands,210,0,,0
+bridge rotation against fixed bands,215,0,,0
+bridge rotation against fixed bands,220,0,,0
+bridge rotation against fixed bands,225,0,,0
+bridge rotation against fixed bands,230,0,,0
+bridge rotation against fixed bands,235,0,,0
+bridge rotation against fixed bands,240,0,,0
+bridge rotation against fixed bands,245,0,,0
+bridge rotation against fixed bands,250,0,,0
+bridge rotation against fixed bands,255,0,,0
+bridge rotation against fixed bands,260,0,,0
+bridge rotation against fixed bands,265,0,,0
+bridge rotation against fixed bands,270,0,,0
+bridge rotation against fixed bands,275,0,,0
+bridge rotation against fixed bands,280,0,,0
+bridge rotation against fixed bands,285,0,,0
+bridge rotation against fixed bands,290,0,,0
+bridge rotation against fixed bands,295,0,,0
+bridge rotation against fixed bands,300,0,,0
+bridge rotation against fixed bands,305,0,,0
+bridge rotation against fixed bands,310,0,,0
+bridge rotation against fixed bands,315,0,,0
+bridge rotation against fixed bands,320,0,,0
+bridge rotation against fixed bands,325,0,,0
+bridge rotation against fixed bands,330,0,,0
+bridge rotation against fixed bands,335,0,,0
+bridge rotation against fixed bands,340,0,,0
+bridge rotation against fixed bands,345,0,,0
+bridge rotation against fixed bands,350,0,,0
+bridge rotation against fixed bands,355,0,,0

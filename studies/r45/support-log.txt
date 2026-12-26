@@ -1,0 +1,21 @@
+plate 0 kg 8.528505294367136 CoG -1.8682536209345468 0.2510051734877094 400.76196287469867 peak 375.8290610239109 remaining line moment if opposite row lost 79.99894202182732 79.86368172321858
+free tip N about square foot edge 17.963109442908824
+plate 2 kg 10.528505294367148 CoG -5.217588761317412 1.1531265466047547 416.1939800231849 peak 377.67723737006474 remaining line moment if opposite row lost 82.93113037182732 82.51147722321859
+free tip N about square foot edge 21.67419491485317
+post 0 kg 5.227365972581323 CoG -3.0480757473893645 0.40951772178024287 538.4114972663609 peak 592.7769995093824 remaining line moment if opposite row lost 69.0345561580392 72.12886165026443
+post 2 kg 7.227365972581295 CoG -7.600750764823076 1.6798234723496297 522.8009698680364 peak 596.2536151061566 remaining line moment if opposite row lost 70.63304010803917 74.67859065026441
+stop limits 0 0 0 0 0 straight M10 margin 0.25
+stop limits 0 0.065 0 0 0 straight M10 margin 0.185
+stop limits 0 0.075 0 2 4.5719999999958425 straight M10 margin 0.175
+stop limits 0.025 0.05 0 1 10.21316951041081 straight M10 margin 0.12913395725787602
+stop limits 0.04 0 0 4 4.201184483384728 straight M10 margin 0.12165005105971147
+stop limits 0.05 0 0 4 26.994853960287426 straight M10 margin 0.08956256565734078
+stop limits 0.075 0 0 4 104.4268321473194 straight M10 margin 0.009343858031330948
+four unobstructed Ø12 volumes 5745.344644883648 host after hypothetical subtraction True 1
+nearest other G41 body to proposed port mm (23.713757756298673, 'shear_y-1_-1')
+modified G41 vs 95 95 24 0 0 0
+hybrid access 1326 8 0 0 0
+hybrid access 1326 8 0 0 0
+hybrid access 1326 8 0 0 0
+hybrid access 1326 8 0 0 0
+Hypothetical geometry only. No fixture release, bolt capture, hand access or structural credit.

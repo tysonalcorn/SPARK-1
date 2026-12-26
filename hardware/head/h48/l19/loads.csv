@@ -1,0 +1,30 @@
+metric,value,units,notes,release
+W,53.936575,N,"no bracket dynamic, off-axis or impact credit",0
+F1 bracket lower conversion,644.992134,N,"no bracket dynamic, off-axis or impact credit",0
+wall saddle + jack,13.345001,N,"no bracket dynamic, off-axis or impact credit",0
+single side static,67.281576,N,"no bracket dynamic, off-axis or impact credit",0
+at y50 loaded,66.752786,N,"no bracket dynamic, off-axis or impact credit",0
+at y50 lightly loaded head reaction,0.52879,N,"no bracket dynamic, off-axis or impact credit",0
+4.5g single reaction incl 4.5g saddle,302.76709,N,"no bracket dynamic, off-axis or impact credit",0
+4.5g wall couple at 225,68.122595,Nm,"no bracket dynamic, off-axis or impact credit",0
+gap from differential roll 0.10deg,0.178024,mm,"no bracket dynamic, off-axis or impact credit",0
+gap from differential roll 0.25deg,0.445062,mm,"no bracket dynamic, off-axis or impact credit",0
+full turns TR30x4 to consume gap,0.0625,turn,"no bracket dynamic, off-axis or impact credit",0
+crown 4.5g each axis lost corner opening,334.38135,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+crown 4.5g each axis lost corner compression,334.38135,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+crown S41-like 100N at top lost corner opening,89.131603,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+crown S41-like 100N at top lost corner compression,93.592161,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+top beam 4.5g each axis lost corner opening,1353.227177,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+top beam 4.5g each axis lost corner compression,1353.227177,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+top beam S41-like 100N at top lost corner opening,435.854333,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+top beam S41-like 100N at top lost corner compression,444.214994,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+post 4.5g each axis lost corner opening,2626.625948,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+post 4.5g each axis lost corner compression,2626.625948,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+post S41-like 100N at top lost corner opening,795.007293,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+post S41-like 100N at top lost corner compression,795.007293,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+plate 4.5g each axis lost corner opening,1735.782708,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+plate 4.5g each axis lost corner compression,1735.782708,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+plate S41-like 100N at top lost corner opening,499.238556,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+plate S41-like 100N at top lost corner compression,499.238556,N,increment from 5.5 kg alone at z1055 with ±50 mm in each coordinate,0
+points at x0 restraint rank,2,of 3,two vertical contacts cannot restrain moment about Y,0
+remaining three stays around lost crown corner rank,3,of 3,requires intact bolts that can resist tension,0

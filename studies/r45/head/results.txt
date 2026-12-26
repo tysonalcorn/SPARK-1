@@ -1,0 +1,20 @@
+L19 alternate supports, digital HOLD. Assumed head action 5.5 kg at Z1055, |X|=|Y|=50 mm.
+W one saddle with jack 1.36081 kg, whole static load to one side 67.282 N.
+  Illustrative 4.5g, 0.25 mm drop, linear 0.1 mm stop plus local weight 1759.05 N.
+  W only, F1 midspan vertical static reference 644.99 N. No impact rating.
+  Light jack at y50, centerline static reaction 0.529 N.
+  Even crediting full jack radius 25.0 mm, unresolved static X-offset moment >= 1.348 Nm.
+  Lost yoke_M5 station at 16.0/125.0 mm, opposite station opening 2053.37 N.
+  Lost crown_M4 station at 76.0/111.0 mm, opposite station opening 334.38 N.
+C one saddle with jack 1.30594 kg, whole static load to one side 66.743 N.
+  Illustrative 4.5g, 0.25 mm drop, linear 0.1 mm stop plus local weight 1756.63 N.
+  Light jack at y50, centerline static reaction 0.529 N.
+  Even crediting full jack radius 25.0 mm, unresolved static X-offset moment >= 1.348 Nm.
+  Lost yoke_M5 station at 26.0/125.0 mm, opposite station opening 1353.23 N.
+  Lost crown_M4 station at 76.0/111.0 mm, opposite station opening 334.38 N.
+Station results are centered-group equilibrium, not individual fastener capacities. No torso inertia included.
+C upper bar center Y54.0 versus Y51.0 jack. Offset torque 0.200 Nm if centered local mass.
+C lost bar-end support at |X|230.0 leaves 15.351 Nm if centered, before bar weight.
+C retained bar volume 477.31 cm3. At illustrative 2.70 g/cm3 bar + saddle 2.595 kg before other hardware.
+C ledger matches 16 early tool axes to 16 blocked after crown. Independent support must precede closure and persist through reversal.
+C and W are mutually exclusive. No full loaded bridge approach, retention or foundation is qualified.

@@ -1,0 +1,60 @@
+id,stage,targets,hits,other,release
+yoke_M5_-1_-1-1,driver before crown,483,0,,0
+yoke_M5_-1_-1-1,bolt insertion D9.2,483,0,,0
+shoe_M5_(-1_-1_-1),driver before crown,483,0,,0
+shoe_M5_(-1_-1_-1),bolt insertion D9.2,483,0,,0
+yoke_M5_-1_-11,driver before crown,483,0,,0
+yoke_M5_-1_-11,bolt insertion D9.2,483,0,,0
+shoe_M5_(-1_1_-1),driver before crown,483,0,,0
+shoe_M5_(-1_1_-1),bolt insertion D9.2,483,0,,0
+yoke_M5_1_-1-1,driver before crown,483,0,,0
+yoke_M5_1_-1-1,bolt insertion D9.2,483,0,,0
+shoe_M5_(1_-1_-1),driver before crown,483,0,,0
+shoe_M5_(1_-1_-1),bolt insertion D9.2,483,0,,0
+yoke_M5_1_-11,driver before crown,483,0,,0
+yoke_M5_1_-11,bolt insertion D9.2,483,0,,0
+shoe_M5_(1_1_-1),driver before crown,483,0,,0
+shoe_M5_(1_1_-1),bolt insertion D9.2,483,0,,0
+seat_-1,"notched seat descent shifted (0, -1)",457,0,,0
+seat_-1,"notched seat descent shifted (0, 1)",457,0,,0
+seat_-1,"notched seat descent shifted (-1, -1)",457,0,,0
+seat_-1,"notched seat descent shifted (-1, 1)",457,0,,0
+seat_-1,"notched seat descent shifted (1, -1)",457,0,,0
+seat_-1,"notched seat descent shifted (1, 1)",457,0,,0
+under_-1,blocked X shift -4.5,443,1,rib_-1_855,0
+under_-1,blocked X shift 4.5,443,1,rib_1_855,0
+AMF_75788_-1,pre-crown D75 hand gauge,482,0,,0
+yoke_M5_-1_1-1,driver before crown,483,0,,0
+yoke_M5_-1_1-1,bolt insertion D9.2,483,0,,0
+shoe_M5_(-1_-1_1),driver before crown,483,0,,0
+shoe_M5_(-1_-1_1),bolt insertion D9.2,483,0,,0
+yoke_M5_-1_11,driver before crown,483,0,,0
+yoke_M5_-1_11,bolt insertion D9.2,483,0,,0
+shoe_M5_(-1_1_1),driver before crown,483,0,,0
+shoe_M5_(-1_1_1),bolt insertion D9.2,483,0,,0
+yoke_M5_1_1-1,driver before crown,483,0,,0
+yoke_M5_1_1-1,bolt insertion D9.2,483,0,,0
+shoe_M5_(1_-1_1),driver before crown,483,0,,0
+shoe_M5_(1_-1_1),bolt insertion D9.2,483,0,,0
+yoke_M5_1_11,driver before crown,483,0,,0
+yoke_M5_1_11,bolt insertion D9.2,483,0,,0
+shoe_M5_(1_1_1),driver before crown,483,0,,0
+shoe_M5_(1_1_1),bolt insertion D9.2,483,0,,0
+seat_1,"notched seat descent shifted (0, -1)",457,0,,0
+seat_1,"notched seat descent shifted (0, 1)",457,0,,0
+seat_1,"notched seat descent shifted (-1, -1)",457,0,,0
+seat_1,"notched seat descent shifted (-1, 1)",457,0,,0
+seat_1,"notched seat descent shifted (1, -1)",457,0,,0
+seat_1,"notched seat descent shifted (1, 1)",457,0,,0
+under_1,blocked X shift -4.5,443,1,rib_-1_855,0
+under_1,blocked X shift 4.5,443,1,rib_1_855,0
+AMF_75788_1,pre-crown D75 hand gauge,482,0,,0
+G2_M3_1_1_900,collar D3.2 driver,1137,0,,0
+G2_M3_1_1_954,collar D3.2 driver,1137,0,,0
+G2_M3_-1_1_900,collar D3.2 driver,1137,0,,0
+G2_M3_-1_1_954,collar D3.2 driver,1137,0,,0
+G2_M3_1_-1_900,collar D3.2 driver,1137,0,,0
+G2_M3_1_-1_954,collar D3.2 driver,1137,0,,0
+G2_M3_-1_-1_900,collar D3.2 driver,1137,0,,0
+G2_M3_-1_-1_954,collar D3.2 driver,1137,0,,0
+L_crown_plate,bare crown axial envelope,479,0,,0

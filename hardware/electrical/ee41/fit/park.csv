@@ -1,0 +1,13 @@
+state,lift_mm,tool,gap_mm,overlap_mm3,release
+closed,0,pinA,0.0,285.884931,0
+closed,0,pinB,0.0,285.884931,0
+closed,0,lift_pin,0.75,0,0
+raised,40,pinA,16.0,0,0
+raised,40,pinB,7.0,0,0
+raised,40,lift_pin,0.75,0,0
+catch,33,pinA,9.0,0,0
+catch,33,pinB,0.0,0,0
+catch,33,lift_pin,0.75,0,0
+backup,24,pinA,0.0,0,0
+backup,24,pinB,0.0,285.884931,0
+backup,24,lift_pin,0.75,0,0

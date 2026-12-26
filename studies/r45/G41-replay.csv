@@ -1,0 +1,553 @@
+group,stage,id,negative_control,hits,mm3,release
+staged,bar forward,under-1,0,,0,0
+staged,bar forward,under1,0,,0,0
+staged,bar seat,under-1,0,,0,0
+staged,bar seat,under1,0,,0,0
+staged,tie side,Ytie,0,,0,0
+staged,tie seat,Ytie,0,,0,0
+staged,stop side,yblock-1,0,,0,0
+staged,stop seat,yblock-1,0,,0,0
+staged,stop side,yblock1,0,,0,0
+staged,stop seat,yblock1,0,,0,0
+staged,driver,Ystop-6.4_-1 driver,0,,0,0
+staged,driver,Ybar-6.4_-1 driver,0,,0,0
+staged,driver,Ystop6.4_-1 driver,0,,0,0
+staged,driver,Ybar6.4_-1 driver,0,,0,0
+staged,driver,Ystop-6.4_1 driver,0,,0,0
+staged,driver,Ybar-6.4_1 driver,0,,0,0
+staged,driver,Ystop6.4_1 driver,0,,0,0
+staged,driver,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 0,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 0,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 0,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 0,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 0,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 0,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 0,Ystop6.4_1,0,,0,0
+staged,bolt and driver 0,Ybar6.4_1,0,,0,0
+staged,bolt and driver 0,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 0,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 0,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 0,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 0,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 0,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 0,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 0,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 1,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 1,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 1,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 1,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 1,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 1,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 1,Ystop6.4_1,0,,0,0
+staged,bolt and driver 1,Ybar6.4_1,0,,0,0
+staged,bolt and driver 1,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 1,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 1,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 1,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 1,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 1,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 1,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 1,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 10,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 10,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 10,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 10,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 10,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 10,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 10,Ystop6.4_1,0,,0,0
+staged,bolt and driver 10,Ybar6.4_1,0,,0,0
+staged,bolt and driver 10,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 10,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 10,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 10,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 10,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 10,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 10,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 10,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 15,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 15,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 15,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 15,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 15,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 15,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 15,Ystop6.4_1,0,,0,0
+staged,bolt and driver 15,Ybar6.4_1,0,,0,0
+staged,bolt and driver 15,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 15,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 15,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 15,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 15,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 15,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 15,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 15,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 20,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 20,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 20,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 20,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 20,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 20,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 20,Ystop6.4_1,0,,0,0
+staged,bolt and driver 20,Ybar6.4_1,0,,0,0
+staged,bolt and driver 20,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 20,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 20,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 20,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 20,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 20,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 20,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 20,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 25,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 25,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 25,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 25,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 25,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 25,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 25,Ystop6.4_1,0,,0,0
+staged,bolt and driver 25,Ybar6.4_1,0,,0,0
+staged,bolt and driver 25,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 25,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 25,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 25,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 25,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 25,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 25,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 25,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 30,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 30,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 30,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 30,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 30,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 30,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 30,Ystop6.4_1,0,,0,0
+staged,bolt and driver 30,Ybar6.4_1,0,,0,0
+staged,bolt and driver 30,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 30,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 30,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 30,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 30,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 30,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 30,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 30,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 40,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 40,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 40,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 40,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 40,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 40,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 40,Ystop6.4_1,0,,0,0
+staged,bolt and driver 40,Ybar6.4_1,0,,0,0
+staged,bolt and driver 40,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 40,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 40,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 40,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 40,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 40,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 40,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 40,Ybar6.4_1 driver,0,,0,0
+staged,bolt and driver 55,Ystop-6.4_-1,0,,0,0
+staged,bolt and driver 55,Ybar-6.4_-1,0,,0,0
+staged,bolt and driver 55,Ystop6.4_-1,0,,0,0
+staged,bolt and driver 55,Ybar6.4_-1,0,,0,0
+staged,bolt and driver 55,Ystop-6.4_1,0,,0,0
+staged,bolt and driver 55,Ybar-6.4_1,0,,0,0
+staged,bolt and driver 55,Ystop6.4_1,0,,0,0
+staged,bolt and driver 55,Ybar6.4_1,0,,0,0
+staged,bolt and driver 55,Ystop-6.4_-1 driver,0,,0,0
+staged,bolt and driver 55,Ybar-6.4_-1 driver,0,,0,0
+staged,bolt and driver 55,Ystop6.4_-1 driver,0,,0,0
+staged,bolt and driver 55,Ybar6.4_-1 driver,0,,0,0
+staged,bolt and driver 55,Ystop-6.4_1 driver,0,,0,0
+staged,bolt and driver 55,Ybar-6.4_1 driver,0,,0,0
+staged,bolt and driver 55,Ystop6.4_1 driver,0,,0,0
+staged,bolt and driver 55,Ybar6.4_1 driver,0,,0,0
+staged,caps seat,end-1_-1,0,,0,0
+staged,caps seat,jaw-1_-1,0,,0,0
+staged,caps seat,end1_-1,0,,0,0
+staged,caps seat,jaw1_-1,0,,0,0
+staged,caps seat,upper-1,0,,0,0
+staged,caps seat,end-1_1,0,,0,0
+staged,caps seat,jaw-1_1,0,,0,0
+staged,caps seat,end1_1,0,,0,0
+staged,caps seat,jaw1_1,0,,0,0
+staged,caps seat,upper1,0,,0,0
+staged,cap 0,cap-1_-1_-10_-10,0,,0,0
+staged,cap 0,cap-1_-1_-10_10,0,,0,0
+staged,cap 0,cap-1_-1_10_-10,0,,0,0
+staged,cap 0,cap-1_-1_10_10,0,,0,0
+staged,cap 0,top-1_-1_-9.5,0,,0,0
+staged,cap 0,top-1_-1_9.5,0,,0,0
+staged,cap 0,cap1_-1_-10_-10,0,,0,0
+staged,cap 0,cap1_-1_-10_10,0,,0,0
+staged,cap 0,cap1_-1_10_-10,0,,0,0
+staged,cap 0,cap1_-1_10_10,0,,0,0
+staged,cap 0,top1_-1_-9.5,0,,0,0
+staged,cap 0,top1_-1_9.5,0,,0,0
+staged,cap 0,cap-1_1_-10_-10,0,,0,0
+staged,cap 0,cap-1_1_-10_10,0,,0,0
+staged,cap 0,cap-1_1_10_-10,0,,0,0
+staged,cap 0,cap-1_1_10_10,0,,0,0
+staged,cap 0,top-1_1_-9.5,0,,0,0
+staged,cap 0,top-1_1_9.5,0,,0,0
+staged,cap 0,cap1_1_-10_-10,0,,0,0
+staged,cap 0,cap1_1_-10_10,0,,0,0
+staged,cap 0,cap1_1_10_-10,0,,0,0
+staged,cap 0,cap1_1_10_10,0,,0,0
+staged,cap 0,top1_1_-9.5,0,,0,0
+staged,cap 0,top1_1_9.5,0,,0,0
+staged,cap 1,cap-1_-1_-10_-10,0,,0,0
+staged,cap 1,cap-1_-1_-10_10,0,,0,0
+staged,cap 1,cap-1_-1_10_-10,0,,0,0
+staged,cap 1,cap-1_-1_10_10,0,,0,0
+staged,cap 1,top-1_-1_-9.5,0,,0,0
+staged,cap 1,top-1_-1_9.5,0,,0,0
+staged,cap 1,cap1_-1_-10_-10,0,,0,0
+staged,cap 1,cap1_-1_-10_10,0,,0,0
+staged,cap 1,cap1_-1_10_-10,0,,0,0
+staged,cap 1,cap1_-1_10_10,0,,0,0
+staged,cap 1,top1_-1_-9.5,0,,0,0
+staged,cap 1,top1_-1_9.5,0,,0,0
+staged,cap 1,cap-1_1_-10_-10,0,,0,0
+staged,cap 1,cap-1_1_-10_10,0,,0,0
+staged,cap 1,cap-1_1_10_-10,0,,0,0
+staged,cap 1,cap-1_1_10_10,0,,0,0
+staged,cap 1,top-1_1_-9.5,0,,0,0
+staged,cap 1,top-1_1_9.5,0,,0,0
+staged,cap 1,cap1_1_-10_-10,0,,0,0
+staged,cap 1,cap1_1_-10_10,0,,0,0
+staged,cap 1,cap1_1_10_-10,0,,0,0
+staged,cap 1,cap1_1_10_10,0,,0,0
+staged,cap 1,top1_1_-9.5,0,,0,0
+staged,cap 1,top1_1_9.5,0,,0,0
+staged,cap 10,cap-1_-1_-10_-10,0,,0,0
+staged,cap 10,cap-1_-1_-10_10,0,,0,0
+staged,cap 10,cap-1_-1_10_-10,0,,0,0
+staged,cap 10,cap-1_-1_10_10,0,,0,0
+staged,cap 10,top-1_-1_-9.5,0,,0,0
+staged,cap 10,top-1_-1_9.5,0,,0,0
+staged,cap 10,cap1_-1_-10_-10,0,,0,0
+staged,cap 10,cap1_-1_-10_10,0,,0,0
+staged,cap 10,cap1_-1_10_-10,0,,0,0
+staged,cap 10,cap1_-1_10_10,0,,0,0
+staged,cap 10,top1_-1_-9.5,0,,0,0
+staged,cap 10,top1_-1_9.5,0,,0,0
+staged,cap 10,cap-1_1_-10_-10,0,,0,0
+staged,cap 10,cap-1_1_-10_10,0,,0,0
+staged,cap 10,cap-1_1_10_-10,0,,0,0
+staged,cap 10,cap-1_1_10_10,0,,0,0
+staged,cap 10,top-1_1_-9.5,0,,0,0
+staged,cap 10,top-1_1_9.5,0,,0,0
+staged,cap 10,cap1_1_-10_-10,0,,0,0
+staged,cap 10,cap1_1_-10_10,0,,0,0
+staged,cap 10,cap1_1_10_-10,0,,0,0
+staged,cap 10,cap1_1_10_10,0,,0,0
+staged,cap 10,top1_1_-9.5,0,,0,0
+staged,cap 10,top1_1_9.5,0,,0,0
+staged,cap 20,cap-1_-1_-10_-10,0,,0,0
+staged,cap 20,cap-1_-1_-10_10,0,,0,0
+staged,cap 20,cap-1_-1_10_-10,0,,0,0
+staged,cap 20,cap-1_-1_10_10,0,,0,0
+staged,cap 20,top-1_-1_-9.5,0,,0,0
+staged,cap 20,top-1_-1_9.5,0,,0,0
+staged,cap 20,cap1_-1_-10_-10,0,,0,0
+staged,cap 20,cap1_-1_-10_10,0,,0,0
+staged,cap 20,cap1_-1_10_-10,0,,0,0
+staged,cap 20,cap1_-1_10_10,0,,0,0
+staged,cap 20,top1_-1_-9.5,0,,0,0
+staged,cap 20,top1_-1_9.5,0,,0,0
+staged,cap 20,cap-1_1_-10_-10,0,,0,0
+staged,cap 20,cap-1_1_-10_10,0,,0,0
+staged,cap 20,cap-1_1_10_-10,0,,0,0
+staged,cap 20,cap-1_1_10_10,0,,0,0
+staged,cap 20,top-1_1_-9.5,0,,0,0
+staged,cap 20,top-1_1_9.5,0,,0,0
+staged,cap 20,cap1_1_-10_-10,0,,0,0
+staged,cap 20,cap1_1_-10_10,0,,0,0
+staged,cap 20,cap1_1_10_-10,0,,0,0
+staged,cap 20,cap1_1_10_10,0,,0,0
+staged,cap 20,top1_1_-9.5,0,,0,0
+staged,cap 20,top1_1_9.5,0,,0,0
+staged,cap 40,cap-1_-1_-10_-10,0,,0,0
+staged,cap 40,cap-1_-1_-10_10,0,,0,0
+staged,cap 40,cap-1_-1_10_-10,0,,0,0
+staged,cap 40,cap-1_-1_10_10,0,,0,0
+staged,cap 40,top-1_-1_-9.5,0,,0,0
+staged,cap 40,top-1_-1_9.5,0,,0,0
+staged,cap 40,cap1_-1_-10_-10,0,,0,0
+staged,cap 40,cap1_-1_-10_10,0,,0,0
+staged,cap 40,cap1_-1_10_-10,0,,0,0
+staged,cap 40,cap1_-1_10_10,0,,0,0
+staged,cap 40,top1_-1_-9.5,0,,0,0
+staged,cap 40,top1_-1_9.5,0,,0,0
+staged,cap 40,cap-1_1_-10_-10,0,,0,0
+staged,cap 40,cap-1_1_-10_10,0,,0,0
+staged,cap 40,cap-1_1_10_-10,0,,0,0
+staged,cap 40,cap-1_1_10_10,0,,0,0
+staged,cap 40,top-1_1_-9.5,0,,0,0
+staged,cap 40,top-1_1_9.5,0,,0,0
+staged,cap 40,cap1_1_-10_-10,0,,0,0
+staged,cap 40,cap1_1_-10_10,0,,0,0
+staged,cap 40,cap1_1_10_-10,0,,0,0
+staged,cap 40,cap1_1_10_10,0,,0,0
+staged,cap 40,top1_1_-9.5,0,,0,0
+staged,cap 40,top1_1_9.5,0,,0,0
+staged,cap 60,cap-1_-1_-10_-10,0,,0,0
+staged,cap 60,cap-1_-1_-10_10,0,,0,0
+staged,cap 60,cap-1_-1_10_-10,0,,0,0
+staged,cap 60,cap-1_-1_10_10,0,,0,0
+staged,cap 60,top-1_-1_-9.5,0,,0,0
+staged,cap 60,top-1_-1_9.5,0,,0,0
+staged,cap 60,cap1_-1_-10_-10,0,,0,0
+staged,cap 60,cap1_-1_-10_10,0,,0,0
+staged,cap 60,cap1_-1_10_-10,0,,0,0
+staged,cap 60,cap1_-1_10_10,0,,0,0
+staged,cap 60,top1_-1_-9.5,0,,0,0
+staged,cap 60,top1_-1_9.5,0,,0,0
+staged,cap 60,cap-1_1_-10_-10,0,,0,0
+staged,cap 60,cap-1_1_-10_10,0,,0,0
+staged,cap 60,cap-1_1_10_-10,0,,0,0
+staged,cap 60,cap-1_1_10_10,0,,0,0
+staged,cap 60,top-1_1_-9.5,0,,0,0
+staged,cap 60,top-1_1_9.5,0,,0,0
+staged,cap 60,cap1_1_-10_-10,0,,0,0
+staged,cap 60,cap1_1_-10_10,0,,0,0
+staged,cap 60,cap1_1_10_-10,0,,0,0
+staged,cap 60,cap1_1_10_10,0,,0,0
+staged,cap 60,top1_1_-9.5,0,,0,0
+staged,cap 60,top1_1_9.5,0,,0,0
+staged,cap 90,cap-1_-1_-10_-10,0,,0,0
+staged,cap 90,cap-1_-1_-10_10,0,,0,0
+staged,cap 90,cap-1_-1_10_-10,0,,0,0
+staged,cap 90,cap-1_-1_10_10,0,,0,0
+staged,cap 90,top-1_-1_-9.5,0,,0,0
+staged,cap 90,top-1_-1_9.5,0,,0,0
+staged,cap 90,cap1_-1_-10_-10,0,,0,0
+staged,cap 90,cap1_-1_-10_10,0,,0,0
+staged,cap 90,cap1_-1_10_-10,0,,0,0
+staged,cap 90,cap1_-1_10_10,0,,0,0
+staged,cap 90,top1_-1_-9.5,0,,0,0
+staged,cap 90,top1_-1_9.5,0,,0,0
+staged,cap 90,cap-1_1_-10_-10,0,,0,0
+staged,cap 90,cap-1_1_-10_10,0,,0,0
+staged,cap 90,cap-1_1_10_-10,0,,0,0
+staged,cap 90,cap-1_1_10_10,0,,0,0
+staged,cap 90,top-1_1_-9.5,0,,0,0
+staged,cap 90,top-1_1_9.5,0,,0,0
+staged,cap 90,cap1_1_-10_-10,0,,0,0
+staged,cap 90,cap1_1_-10_10,0,,0,0
+staged,cap 90,cap1_1_10_-10,0,,0,0
+staged,cap 90,cap1_1_10_10,0,,0,0
+staged,cap 90,top1_1_-9.5,0,,0,0
+staged,cap 90,top1_1_9.5,0,,0,0
+footing,seat,F-1_-1_225_bolt,0,,0,0
+footing,seat,F-1_-1_225_nut,0,,0,0
+footing,seat,F-1_-1_225_top,0,,0,0
+footing,seat,F-1_-1_225_bottom,0,,0,0
+footing,seat,F-1_-1_263_bolt,0,,0,0
+footing,seat,F-1_-1_263_nut,0,,0,0
+footing,seat,F-1_-1_263_top,0,,0,0
+footing,seat,F-1_-1_263_bottom,0,,0,0
+footing,seat,face-1_-1,0,,0,0
+footing,seat,F-1_0_225_bolt,0,,0,0
+footing,seat,F-1_0_225_nut,0,,0,0
+footing,seat,F-1_0_225_top,0,,0,0
+footing,seat,F-1_0_225_bottom,0,,0,0
+footing,seat,F-1_0_263_bolt,0,,0,0
+footing,seat,F-1_0_263_nut,0,,0,0
+footing,seat,F-1_0_263_top,0,,0,0
+footing,seat,F-1_0_263_bottom,0,,0,0
+footing,seat,face-1_0,0,,0,0
+footing,seat,F-1_1_225_bolt,0,,0,0
+footing,seat,F-1_1_225_nut,0,,0,0
+footing,seat,F-1_1_225_top,0,,0,0
+footing,seat,F-1_1_225_bottom,0,,0,0
+footing,seat,F-1_1_263_bolt,0,,0,0
+footing,seat,F-1_1_263_nut,0,,0,0
+footing,seat,F-1_1_263_top,0,,0,0
+footing,seat,F-1_1_263_bottom,0,,0,0
+footing,seat,face-1_1,0,,0,0
+footing,seat,rail-1,0,,0,0
+footing,seat,F1_-1_225_bolt,0,,0,0
+footing,seat,F1_-1_225_nut,0,,0,0
+footing,seat,F1_-1_225_top,0,,0,0
+footing,seat,F1_-1_225_bottom,0,,0,0
+footing,seat,F1_-1_263_bolt,0,,0,0
+footing,seat,F1_-1_263_nut,0,,0,0
+footing,seat,F1_-1_263_top,0,,0,0
+footing,seat,F1_-1_263_bottom,0,,0,0
+footing,seat,face1_-1,0,,0,0
+footing,seat,F1_0_225_bolt,0,,0,0
+footing,seat,F1_0_225_nut,0,,0,0
+footing,seat,F1_0_225_top,0,,0,0
+footing,seat,F1_0_225_bottom,0,,0,0
+footing,seat,F1_0_263_bolt,0,,0,0
+footing,seat,F1_0_263_nut,0,,0,0
+footing,seat,F1_0_263_top,0,,0,0
+footing,seat,F1_0_263_bottom,0,,0,0
+footing,seat,face1_0,0,,0,0
+footing,seat,F1_1_225_bolt,0,,0,0
+footing,seat,F1_1_225_nut,0,,0,0
+footing,seat,F1_1_225_top,0,,0,0
+footing,seat,F1_1_225_bottom,0,,0,0
+footing,seat,F1_1_263_bolt,0,,0,0
+footing,seat,F1_1_263_nut,0,,0,0
+footing,seat,F1_1_263_top,0,,0,0
+footing,seat,F1_1_263_bottom,0,,0,0
+footing,seat,face1_1,0,,0,0
+footing,seat,rail1,0,,0,0
+footing,withdraw bolt,F-1_-1_225_,0,,0,0
+footing,withdraw nut,F-1_-1_225_,0,,0,0
+controls,blind,F-1_-1_225_,1,F-1_-1_225_bolt,714.71233,0
+footing,withdraw bolt,F-1_-1_263_,0,,0,0
+footing,withdraw nut,F-1_-1_263_,0,,0,0
+controls,blind,F-1_-1_263_,1,F-1_-1_263_bolt,714.71233,0
+footing,withdraw bolt,F-1_0_225_,0,,0,0
+footing,withdraw nut,F-1_0_225_,0,,0,0
+controls,blind,F-1_0_225_,1,F-1_0_225_bolt,714.71233,0
+footing,withdraw bolt,F-1_0_263_,0,,0,0
+footing,withdraw nut,F-1_0_263_,0,,0,0
+controls,blind,F-1_0_263_,1,F-1_0_263_bolt,714.71233,0
+footing,withdraw bolt,F-1_1_225_,0,,0,0
+footing,withdraw nut,F-1_1_225_,0,,0,0
+controls,blind,F-1_1_225_,1,F-1_1_225_bolt,714.71233,0
+footing,withdraw bolt,F-1_1_263_,0,,0,0
+footing,withdraw nut,F-1_1_263_,0,,0,0
+controls,blind,F-1_1_263_,1,F-1_1_263_bolt,714.71233,0
+footing,withdraw bolt,F1_-1_225_,0,,0,0
+footing,withdraw nut,F1_-1_225_,0,,0,0
+controls,blind,F1_-1_225_,1,F1_-1_225_bolt,714.71233,0
+footing,withdraw bolt,F1_-1_263_,0,,0,0
+footing,withdraw nut,F1_-1_263_,0,,0,0
+controls,blind,F1_-1_263_,1,F1_-1_263_bolt,714.71233,0
+footing,withdraw bolt,F1_0_225_,0,,0,0
+footing,withdraw nut,F1_0_225_,0,,0,0
+controls,blind,F1_0_225_,1,F1_0_225_bolt,714.71233,0
+footing,withdraw bolt,F1_0_263_,0,,0,0
+footing,withdraw nut,F1_0_263_,0,,0,0
+controls,blind,F1_0_263_,1,F1_0_263_bolt,714.71233,0
+footing,withdraw bolt,F1_1_225_,0,,0,0
+footing,withdraw nut,F1_1_225_,0,,0,0
+controls,blind,F1_1_225_,1,F1_1_225_bolt,714.71233,0
+footing,withdraw bolt,F1_1_263_,0,,0,0
+footing,withdraw nut,F1_1_263_,0,,0,0
+controls,blind,F1_1_263_,1,F1_1_263_bolt,714.71233,0
+footing,M10 sockets,F-1_-1_225_low,0,,0,0
+footing,M10 sockets,F-1_-1_225_high,0,,0,0
+footing,M10 sockets,F-1_-1_263_low,0,,0,0
+footing,M10 sockets,F-1_-1_263_high,0,,0,0
+footing,M10 sockets,F-1_0_225_low,0,,0,0
+footing,M10 sockets,F-1_0_225_high,0,,0,0
+footing,M10 sockets,F-1_0_263_low,0,,0,0
+footing,M10 sockets,F-1_0_263_high,0,,0,0
+footing,M10 sockets,F-1_1_225_low,0,,0,0
+footing,M10 sockets,F-1_1_225_high,0,,0,0
+footing,M10 sockets,F-1_1_263_low,0,,0,0
+footing,M10 sockets,F-1_1_263_high,0,,0,0
+footing,M10 sockets,F1_-1_225_low,0,,0,0
+footing,M10 sockets,F1_-1_225_high,0,,0,0
+footing,M10 sockets,F1_-1_263_low,0,,0,0
+footing,M10 sockets,F1_-1_263_high,0,,0,0
+footing,M10 sockets,F1_0_225_low,0,,0,0
+footing,M10 sockets,F1_0_225_high,0,,0,0
+footing,M10 sockets,F1_0_263_low,0,,0,0
+footing,M10 sockets,F1_0_263_high,0,,0,0
+footing,M10 sockets,F1_1_225_low,0,,0,0
+footing,M10 sockets,F1_1_225_high,0,,0,0
+footing,M10 sockets,F1_1_263_low,0,,0,0
+footing,M10 sockets,F1_1_263_high,0,,0,0
+footing,M6 low,base-1_-1_-10_-10 driver,0,,0,0
+footing,M6 low,base-1_-1_-10_10 driver,0,,0,0
+footing,M6 low,base-1_-1_10_-10 driver,0,,0,0
+footing,M6 low,base-1_-1_10_10 driver,0,,0,0
+footing,M6 low,base1_-1_-10_-10 driver,0,,0,0
+footing,M6 low,base1_-1_-10_10 driver,0,,0,0
+footing,M6 low,base1_-1_10_-10 driver,0,,0,0
+footing,M6 low,base1_-1_10_10 driver,0,,0,0
+footing,M6 low,base-1_1_-10_-10 driver,0,,0,0
+footing,M6 low,base-1_1_-10_10 driver,0,,0,0
+footing,M6 low,base-1_1_10_-10 driver,0,,0,0
+footing,M6 low,base-1_1_10_10 driver,0,,0,0
+footing,M6 low,base1_1_-10_-10 driver,0,,0,0
+footing,M6 low,base1_1_-10_10 driver,0,,0,0
+footing,M6 low,base1_1_10_-10 driver,0,,0,0
+footing,M6 low,base1_1_10_10 driver,0,,0,0
+footing,other L19 vs footing,F-1_-1_225_bolt,0,,0,0
+footing,other L19 vs footing,F-1_-1_225_nut,0,,0,0
+footing,other L19 vs footing,F-1_-1_225_top,0,,0,0
+footing,other L19 vs footing,F-1_-1_225_bottom,0,,0,0
+footing,other L19 vs footing,F-1_-1_263_bolt,0,,0,0
+footing,other L19 vs footing,F-1_-1_263_nut,0,,0,0
+footing,other L19 vs footing,F-1_-1_263_top,0,,0,0
+footing,other L19 vs footing,F-1_-1_263_bottom,0,,0,0
+footing,other L19 vs footing,face-1_-1,0,,0,0
+footing,other L19 vs footing,F-1_0_225_bolt,0,,0,0
+footing,other L19 vs footing,F-1_0_225_nut,0,,0,0
+footing,other L19 vs footing,F-1_0_225_top,0,,0,0
+footing,other L19 vs footing,F-1_0_225_bottom,0,,0,0
+footing,other L19 vs footing,F-1_0_263_bolt,0,,0,0
+footing,other L19 vs footing,F-1_0_263_nut,0,,0,0
+footing,other L19 vs footing,F-1_0_263_top,0,,0,0
+footing,other L19 vs footing,F-1_0_263_bottom,0,,0,0
+footing,other L19 vs footing,face-1_0,0,,0,0
+footing,other L19 vs footing,F-1_1_225_bolt,0,,0,0
+footing,other L19 vs footing,F-1_1_225_nut,0,,0,0
+footing,other L19 vs footing,F-1_1_225_top,0,,0,0
+footing,other L19 vs footing,F-1_1_225_bottom,0,,0,0
+footing,other L19 vs footing,F-1_1_263_bolt,0,,0,0
+footing,other L19 vs footing,F-1_1_263_nut,0,,0,0
+footing,other L19 vs footing,F-1_1_263_top,0,,0,0
+footing,other L19 vs footing,F-1_1_263_bottom,0,,0,0
+footing,other L19 vs footing,face-1_1,0,,0,0
+footing,other L19 vs footing,rail-1,0,,0,0
+footing,other L19 vs footing,F1_-1_225_bolt,0,,0,0
+footing,other L19 vs footing,F1_-1_225_nut,0,,0,0
+footing,other L19 vs footing,F1_-1_225_top,0,,0,0
+footing,other L19 vs footing,F1_-1_225_bottom,0,,0,0
+footing,other L19 vs footing,F1_-1_263_bolt,0,,0,0
+footing,other L19 vs footing,F1_-1_263_nut,0,,0,0
+footing,other L19 vs footing,F1_-1_263_top,0,,0,0
+footing,other L19 vs footing,F1_-1_263_bottom,0,,0,0
+footing,other L19 vs footing,face1_-1,0,,0,0
+footing,other L19 vs footing,F1_0_225_bolt,0,,0,0
+footing,other L19 vs footing,F1_0_225_nut,0,,0,0
+footing,other L19 vs footing,F1_0_225_top,0,,0,0
+footing,other L19 vs footing,F1_0_225_bottom,0,,0,0
+footing,other L19 vs footing,F1_0_263_bolt,0,,0,0
+footing,other L19 vs footing,F1_0_263_nut,0,,0,0
+footing,other L19 vs footing,F1_0_263_top,0,,0,0
+footing,other L19 vs footing,F1_0_263_bottom,0,,0,0
+footing,other L19 vs footing,face1_0,0,,0,0
+footing,other L19 vs footing,F1_1_225_bolt,0,,0,0
+footing,other L19 vs footing,F1_1_225_nut,0,,0,0
+footing,other L19 vs footing,F1_1_225_top,0,,0,0
+footing,other L19 vs footing,F1_1_225_bottom,0,,0,0
+footing,other L19 vs footing,F1_1_263_bolt,0,,0,0
+footing,other L19 vs footing,F1_1_263_nut,0,,0,0
+footing,other L19 vs footing,F1_1_263_top,0,,0,0
+footing,other L19 vs footing,F1_1_263_bottom,0,,0,0
+footing,other L19 vs footing,face1_1,0,,0,0
+footing,other L19 vs footing,rail1,0,,0,0
+footing,L19 vs socket,F-1_-1_225_low,0,,0,0
+footing,L19 vs socket,F-1_-1_225_high,0,,0,0
+footing,L19 vs socket,F-1_-1_263_low,0,,0,0
+footing,L19 vs socket,F-1_-1_263_high,0,,0,0
+footing,L19 vs socket,F-1_0_225_low,0,,0,0
+footing,L19 vs socket,F-1_0_225_high,0,,0,0
+footing,L19 vs socket,F-1_0_263_low,0,,0,0
+footing,L19 vs socket,F-1_0_263_high,0,,0,0
+footing,L19 vs socket,F-1_1_225_low,0,,0,0
+footing,L19 vs socket,F-1_1_225_high,0,,0,0
+footing,L19 vs socket,F-1_1_263_low,0,,0,0
+footing,L19 vs socket,F-1_1_263_high,0,,0,0
+footing,L19 vs socket,F1_-1_225_low,0,,0,0
+footing,L19 vs socket,F1_-1_225_high,0,,0,0
+footing,L19 vs socket,F1_-1_263_low,0,,0,0
+footing,L19 vs socket,F1_-1_263_high,0,,0,0
+footing,L19 vs socket,F1_0_225_low,0,,0,0
+footing,L19 vs socket,F1_0_225_high,0,,0,0
+footing,L19 vs socket,F1_0_263_low,0,,0,0
+footing,L19 vs socket,F1_0_263_high,0,,0,0
+footing,L19 vs socket,F1_1_225_low,0,,0,0
+footing,L19 vs socket,F1_1_225_high,0,,0,0
+footing,L19 vs socket,F1_1_263_low,0,,0,0
+footing,L19 vs socket,F1_1_263_high,0,,0,0

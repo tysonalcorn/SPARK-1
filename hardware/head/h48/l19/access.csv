@@ -1,0 +1,67 @@
+stage,id,targets,hits,other,mm3,release
+04 top driver D7 before crown,yoke_M5_-1_-1-1,375,0,,0,0
+04 top driver D7 before crown,yoke_M5_-1_-11,375,0,,0,0
+01 inverted seat driver D7,stay_M5_-1_-1,22,0,,0,0
+05 crown D5 before upper,crown_M4_-1_-1,380,0,,0,0
+06 assembled crown D5,crown_M4_-1_-1,1033,3,H9_panel_5 S5_lower S5_upper,75.485927,0
+04 top driver D7 before crown,yoke_M5_1_-1-1,375,0,,0,0
+04 top driver D7 before crown,yoke_M5_1_-11,375,0,,0,0
+01 inverted seat driver D7,stay_M5_1_-1,22,0,,0,0
+05 crown D5 before upper,crown_M4_1_-1,380,0,,0,0
+06 assembled crown D5,crown_M4_1_-1,1033,1,H9_panel_7,91.900797,0
+03 top driver D7 before jack,shoe_M5_(-1_-1_-1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(-1_1_-1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(1_-1_-1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(1_1_-1),373,0,,0,0
+02 strip on lower plate before bracket D5,stop_M4_-1_-1,8,0,,0,0
+02 strip on lower plate before bracket D5,stop_M4_1_-1,8,0,,0,0
+04 top driver D7 before crown,yoke_M5_-1_1-1,375,0,,0,0
+04 top driver D7 before crown,yoke_M5_-1_11,375,0,,0,0
+01 inverted seat driver D7,stay_M5_-1_1,22,0,,0,0
+05 crown D5 before upper,crown_M4_-1_1,380,0,,0,0
+06 assembled crown D5,crown_M4_-1_1,1033,1,H9_panel_3,91.900668,0
+04 top driver D7 before crown,yoke_M5_1_1-1,375,0,,0,0
+04 top driver D7 before crown,yoke_M5_1_11,375,0,,0,0
+01 inverted seat driver D7,stay_M5_1_1,22,0,,0,0
+05 crown D5 before upper,crown_M4_1_1,380,0,,0,0
+06 assembled crown D5,crown_M4_1_1,1033,1,C7_blind_panel,91.900799,0
+03 top driver D7 before jack,shoe_M5_(-1_-1_1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(-1_1_1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(1_-1_1),373,0,,0,0
+03 top driver D7 before jack,shoe_M5_(1_1_1),373,0,,0,0
+02 strip on lower plate before bracket D5,stop_M4_-1_1,8,0,,0,0
+02 strip on lower plate before bracket D5,stop_M4_1_1,8,0,,0,0
+08 keeper strap 18mm rise,strap_-1_-1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_-1_-1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_M5_-1_-1,353,0,,0,0
+08 keeper strap 18mm rise,strap_1_-1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_1_-1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_M5_1_-1,353,0,,0,0
+07 bare seat with legs vertical descent,seat_-1,353,0,,0,0
+08 keeper strap 18mm rise,strap_-1_1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_-1_1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_M5_-1_1,353,0,,0,0
+08 keeper strap 18mm rise,strap_1_1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_1_1,353,0,,0,0
+07 bare seat with legs vertical descent,stay_M5_1_1,353,0,,0,0
+07 bare seat with legs vertical descent,seat_1,353,0,,0,0
+09 axial pilot insertion,AMF_75788_-1,374,0,,0,0
+10 radial hand gauge D75,AMF_75788_-1,374,0,,0,0
+11 final collar adjustment D75,AMF_75788_-1,64,0,,0,0
+12 gap 0.25,AMF_75788_-1,654,0,,0,0
+12 gap 0,AMF_75788_-1,654,0,,0,0
+12 gap -0.1,AMF_75788_-1,654,1,L_crown_plate,196.349541,0
+09 axial pilot insertion,AMF_75788_1,374,0,,0,0
+10 radial hand gauge D75,AMF_75788_1,374,0,,0,0
+11 final collar adjustment D75,AMF_75788_1,64,0,,0,0
+12 gap 0.25,AMF_75788_1,654,0,,0,0
+12 gap 0,AMF_75788_1,654,0,,0,0
+12 gap -0.1,AMF_75788_1,654,1,L_crown_plate,196.349541,0
+13 collar D3.2 driver,G2_M3_1_1_900,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_1_1_954,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_-1_1_900,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_-1_1_954,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_1_-1_900,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_1_-1_954,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_-1_-1_900,1033,0,,0,0
+13 collar D3.2 driver,G2_M3_-1_-1_954,1033,0,,0,0

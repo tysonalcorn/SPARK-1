@@ -1,0 +1,25 @@
+stage,id,candidates,narrow,hits,objects,release
+original bit,floor_M5_-1_-1,347,2,1,T_interface=359.08404,0
+original head entry,floor_M5_-1_-1,347,2,1,T_interface=720.66172,0
+original shank,floor_M5_-1_-1,347,4,1,T_interface=249.36392,0
+port comparison bit,floor_M5_-1_-1,347,2,0,,0
+port comparison head entry,floor_M5_-1_-1,347,2,0,,0
+port comparison shank,floor_M5_-1_-1,347,4,0,,0
+original bit,floor_M5_-1_1,347,2,1,T_interface=359.08404,0
+original head entry,floor_M5_-1_1,347,2,1,T_interface=720.66172,0
+original shank,floor_M5_-1_1,347,4,1,T_interface=249.36392,0
+port comparison bit,floor_M5_-1_1,347,2,0,,0
+port comparison head entry,floor_M5_-1_1,347,2,0,,0
+port comparison shank,floor_M5_-1_1,347,4,0,,0
+original bit,floor_M5_1_-1,347,2,1,T_interface=359.08404,0
+original head entry,floor_M5_1_-1,347,2,1,T_interface=720.66172,0
+original shank,floor_M5_1_-1,347,4,1,T_interface=249.36392,0
+port comparison bit,floor_M5_1_-1,347,2,0,,0
+port comparison head entry,floor_M5_1_-1,347,2,0,,0
+port comparison shank,floor_M5_1_-1,347,4,0,,0
+original bit,floor_M5_1_1,347,2,1,T_interface=359.08404,0
+original head entry,floor_M5_1_1,347,2,1,T_interface=720.66172,0
+original shank,floor_M5_1_1,347,4,1,T_interface=249.36392,0
+port comparison bit,floor_M5_1_1,347,2,0,,0
+port comparison head entry,floor_M5_1_1,347,2,0,,0
+port comparison shank,floor_M5_1_1,347,4,0,,0

@@ -1,0 +1,30 @@
+from pathlib import Path
+import sys,csv,hashlib,io,zipfile,cadquery as cq
+cq.Shape._bool_op.__defaults__=(False,)
+root,geo,out=map(Path,sys.argv[1:])
+def verify(p,h):
+    assert hashlib.sha256(p.read_bytes()).hexdigest()==h
+    return p
+idx=list(csv.DictReader(verify(root/'tower.csv','fb551b281f560124e77376ff85abbc3edd4a2a54cc51b368f00352b073709430').open()))
+with zipfile.ZipFile(verify(root/'tower.zip','defd52fad5092654bc9c91c4a37a15aab9c7bd2fa6d0b99453cedb453d30f329'))as z:
+    tower=dict(zip([r['id']for r in idx],cq.Shape.importBrep(io.BytesIO(z.read('assembly.brep'))).Solids(),strict=True))
+assert len(tower)==348
+B={r['id']:list(map(float,r['bounds'].split()))for r in idx}
+out.mkdir(exist_ok=True)
+T=[]
+for file in ('station','tools'):
+    geom=cq.Shape.importBrep(str(geo/(file+'.brep'))).Solids()
+    for s,r in zip(geom,csv.DictReader((geo/(file+'.csv')).open()),strict=True):
+        k=r['part']
+        if k in ('positive','negative','glove','bad_square'):continue
+        b=s.BoundingBox();a=(b.xmin,b.ymin,b.zmin,b.xmax,b.ymax,b.zmax)
+        hits=[];gap=2.0
+        for n,t in tower.items():
+            v=B[n]
+            if any(a[i]>=v[i+3]+2 or v[i]>=a[i+3]+2 for i in range(3)):continue
+            g=s.distance(t);gap=min(g,gap)
+            if g<1e-6 and sum(abs(p.Volume())for p in s.intersect(t).Solids())>1e-6:hits.append(n)
+        T.append([file,k,len(hits),' '.join(hits),round(gap,5),0])
+with (out/'peer.csv').open('w',newline='')as f:
+    w=csv.writer(f,lineterminator='\n');w.writerow('set gauge hits names gap_capped2 release'.split());w.writerows(T)
+print([q[:4]for q in T if q[2]])

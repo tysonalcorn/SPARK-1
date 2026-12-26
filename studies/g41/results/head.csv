@@ -1,0 +1,305 @@
+stage,id,candidates,narrow,hits,objects,release
+L19 retained,Sx-9.5_-1_-1,702,0,0,,0
+L19 retained,Sx9.5_-1_-1,702,0,0,,0
+L19 retained,shear_x-1_-1,702,0,0,,0
+L19 retained,Sy-9.5_-1_-1,702,0,0,,0
+L19 retained,Sy9.5_-1_-1,702,0,0,,0
+L19 retained,shear_y-1_-1,702,0,0,,0
+L19 retained,Sx-9.5_-1_1,702,0,0,,0
+L19 retained,Sx9.5_-1_1,702,0,0,,0
+L19 retained,shear_x-1_1,702,0,0,,0
+L19 retained,Sy-9.5_-1_1,702,0,0,,0
+L19 retained,Sy9.5_-1_1,702,0,0,,0
+L19 retained,shear_y-1_1,702,0,0,,0
+L19 retained,Sx-9.5_1_-1,702,0,0,,0
+L19 retained,Sx9.5_1_-1,702,0,0,,0
+L19 retained,shear_x1_-1,702,0,0,,0
+L19 retained,Sy-9.5_1_-1,702,0,0,,0
+L19 retained,Sy9.5_1_-1,702,0,0,,0
+L19 retained,shear_y1_-1,702,0,0,,0
+L19 retained,Sx-9.5_1_1,702,0,0,,0
+L19 retained,Sx9.5_1_1,702,0,0,,0
+L19 retained,shear_x1_1,702,0,0,,0
+L19 retained,Sy-9.5_1_1,702,0,0,,0
+L19 retained,Sy9.5_1_1,702,0,0,,0
+L19 retained,shear_y1_1,702,0,0,,0
+L19 retained,Ystop-6.4_-1,702,0,0,,0
+L19 retained,Ybar-6.4_-1,702,1,0,,0
+L19 retained,Ystop6.4_-1,702,0,0,,0
+L19 retained,Ybar6.4_-1,702,1,0,,0
+L19 retained,yblock-1,702,5,3,strap_-1_-1=783.54742 strap_1_-1=783.54742 seat_-1=680.72000,0
+L19 retained,base-1_-1_-10_-10,702,0,0,,0
+L19 retained,cap-1_-1_-10_-10,702,0,0,,0
+L19 retained,base-1_-1_-10_10,702,0,0,,0
+L19 retained,cap-1_-1_-10_10,702,0,0,,0
+L19 retained,base-1_-1_10_-10,702,0,0,,0
+L19 retained,cap-1_-1_10_-10,702,2,2,MT_BR30_-1=705.60171 keeper_-1=27.98307,0
+L19 retained,base-1_-1_10_10,702,0,0,,0
+L19 retained,cap-1_-1_10_10,702,2,2,MT_BR30_-1=705.60171 keeper_-1=63.57660,0
+L19 retained,leg-1_-1,702,1,1,MT_BR30_-1=6273.86000,0
+L19 retained,end-1_-1,702,1,1,MT_BR30_-1=1763.75466,0
+L19 retained,top-1_-1_-9.5,702,3,2,MT_BR30_-1=705.60171 keeper_-1=48.69268,0
+L19 retained,top-1_-1_9.5,702,3,2,MT_BR30_-1=705.60171 keeper_-1=89.77101,0
+L19 retained,jaw-1_-1,702,1,0,,0
+L19 retained,base1_-1_-10_-10,702,0,0,,0
+L19 retained,cap1_-1_-10_-10,702,2,2,MT_BR30_-1=705.60171 keeper_-1=39.18004,0
+L19 retained,base1_-1_-10_10,702,0,0,,0
+L19 retained,cap1_-1_-10_10,702,2,2,MT_BR30_-1=705.60171 keeper_-1=89.77101,0
+L19 retained,base1_-1_10_-10,702,0,0,,0
+L19 retained,cap1_-1_10_-10,702,1,0,,0
+L19 retained,base1_-1_10_10,702,0,0,,0
+L19 retained,cap1_-1_10_10,702,1,0,,0
+L19 retained,leg1_-1,702,1,0,,0
+L19 retained,end1_-1,702,1,0,,0
+L19 retained,top1_-1_-9.5,702,3,2,MT_BR30_-1=705.60171 keeper_-1=48.69268,0
+L19 retained,top1_-1_9.5,702,3,2,MT_BR30_-1=705.60171 keeper_-1=89.77101,0
+L19 retained,jaw1_-1,702,1,0,,0
+L19 retained,under-1,702,1,1,MT_BR30_-1=1866.64035,0
+L19 retained,upper-1,702,5,5,MT_BR30_-1=361854.78163 stop_M4_-1_-1=86.09191 stop_M4_1_-1=86.09191 keeper_-1=37340.61032 under_-1=935.37836,0
+L19 retained,Ystop-6.4_1,702,0,0,,0
+L19 retained,Ybar-6.4_1,702,1,0,,0
+L19 retained,Ystop6.4_1,702,0,0,,0
+L19 retained,Ybar6.4_1,702,1,0,,0
+L19 retained,yblock1,702,5,3,strap_-1_1=783.54742 strap_1_1=783.54742 seat_1=680.72000,0
+L19 retained,base-1_1_-10_-10,702,0,0,,0
+L19 retained,cap-1_1_-10_-10,702,0,0,,0
+L19 retained,base-1_1_-10_10,702,0,0,,0
+L19 retained,cap-1_1_-10_10,702,0,0,,0
+L19 retained,base-1_1_10_-10,702,0,0,,0
+L19 retained,cap-1_1_10_-10,702,2,2,MT_BR30_1=705.60171 keeper_1=63.57660,0
+L19 retained,base-1_1_10_10,702,0,0,,0
+L19 retained,cap-1_1_10_10,702,2,2,MT_BR30_1=705.60171 keeper_1=27.98307,0
+L19 retained,leg-1_1,702,1,1,MT_BR30_1=6273.86000,0
+L19 retained,end-1_1,702,1,1,MT_BR30_1=1763.75466,0
+L19 retained,top-1_1_-9.5,702,3,2,MT_BR30_1=705.60171 keeper_1=89.77101,0
+L19 retained,top-1_1_9.5,702,3,2,MT_BR30_1=705.60171 keeper_1=48.69268,0
+L19 retained,jaw-1_1,702,1,0,,0
+L19 retained,base1_1_-10_-10,702,0,0,,0
+L19 retained,cap1_1_-10_-10,702,2,2,MT_BR30_1=705.60171 keeper_1=89.77101,0
+L19 retained,base1_1_-10_10,702,0,0,,0
+L19 retained,cap1_1_-10_10,702,2,2,MT_BR30_1=705.60171 keeper_1=39.18004,0
+L19 retained,base1_1_10_-10,702,0,0,,0
+L19 retained,cap1_1_10_-10,702,1,0,,0
+L19 retained,base1_1_10_10,702,0,0,,0
+L19 retained,cap1_1_10_10,702,1,0,,0
+L19 retained,leg1_1,702,1,0,,0
+L19 retained,end1_1,702,1,0,,0
+L19 retained,top1_1_-9.5,702,3,2,MT_BR30_1=705.60171 keeper_1=89.77101,0
+L19 retained,top1_1_9.5,702,3,2,MT_BR30_1=705.60171 keeper_1=48.69268,0
+L19 retained,jaw1_1,702,1,0,,0
+L19 retained,under1,702,1,1,MT_BR30_1=1866.64035,0
+L19 retained,upper1,702,5,5,MT_BR30_1=361854.78163 stop_M4_-1_1=86.09191 stop_M4_1_1=86.09191 keeper_1=37340.61032 under_1=935.37836,0
+L19 retained,Ytie,702,2,0,,0
+L19 retained,T_interface,702,0,0,,0
+L19 retained,land-1_-1,702,0,0,,0
+L19 retained,land1_-1,702,0,0,,0
+L19 retained,land-1_1,702,0,0,,0
+L19 retained,land1_1,702,0,0,,0
+L19 tool,Sx-9.5_-1_-1 driver,702,0,0,,0
+L19 tool,Sx9.5_-1_-1 driver,702,0,0,,0
+L19 tool,Sy-9.5_-1_-1 driver,702,0,0,,0
+L19 tool,Sy9.5_-1_-1 driver,702,0,0,,0
+L19 tool,Sx-9.5_-1_1 driver,702,0,0,,0
+L19 tool,Sx9.5_-1_1 driver,702,0,0,,0
+L19 tool,Sy-9.5_-1_1 driver,702,0,0,,0
+L19 tool,Sy9.5_-1_1 driver,702,0,0,,0
+L19 tool,Sx-9.5_1_-1 driver,702,0,0,,0
+L19 tool,Sx9.5_1_-1 driver,702,0,0,,0
+L19 tool,Sy-9.5_1_-1 driver,702,0,0,,0
+L19 tool,Sy9.5_1_-1 driver,702,0,0,,0
+L19 tool,Sx-9.5_1_1 driver,702,0,0,,0
+L19 tool,Sx9.5_1_1 driver,702,0,0,,0
+L19 tool,Sy-9.5_1_1 driver,702,0,0,,0
+L19 tool,Sy9.5_1_1 driver,702,0,0,,0
+L19 tool,Ystop-6.4_-1 driver,702,0,0,,0
+L19 tool,Ybar-6.4_-1 driver,702,1,0,,0
+L19 tool,Ystop6.4_-1 driver,702,0,0,,0
+L19 tool,Ybar6.4_-1 driver,702,1,0,,0
+L19 tool,base-1_-1_-10_-10 driver,702,0,0,,0
+L19 tool,cap-1_-1_-10_-10 driver,702,0,0,,0
+L19 tool,base-1_-1_-10_10 driver,702,0,0,,0
+L19 tool,cap-1_-1_-10_10 driver,702,0,0,,0
+L19 tool,base-1_-1_10_-10 driver,702,0,0,,0
+L19 tool,cap-1_-1_10_-10 driver,702,0,0,,0
+L19 tool,base-1_-1_10_10 driver,702,0,0,,0
+L19 tool,cap-1_-1_10_10 driver,702,0,0,,0
+L19 tool,top-1_-1_-9.5 driver,702,5,2,L_crown_plate=111.33019 H9_Antenna_riser=159.27194,0
+L19 tool,top-1_-1_9.5 driver,702,4,1,L_crown_plate=111.33019,0
+L19 tool,base1_-1_-10_-10 driver,702,0,0,,0
+L19 tool,cap1_-1_-10_-10 driver,702,0,0,,0
+L19 tool,base1_-1_-10_10 driver,702,0,0,,0
+L19 tool,cap1_-1_-10_10 driver,702,0,0,,0
+L19 tool,base1_-1_10_-10 driver,702,0,0,,0
+L19 tool,cap1_-1_10_-10 driver,702,0,0,,0
+L19 tool,base1_-1_10_10 driver,702,0,0,,0
+L19 tool,cap1_-1_10_10 driver,702,0,0,,0
+L19 tool,top1_-1_-9.5 driver,702,4,0,,0
+L19 tool,top1_-1_9.5 driver,702,4,0,,0
+L19 tool,Ystop-6.4_1 driver,702,0,0,,0
+L19 tool,Ybar-6.4_1 driver,702,1,0,,0
+L19 tool,Ystop6.4_1 driver,702,0,0,,0
+L19 tool,Ybar6.4_1 driver,702,1,0,,0
+L19 tool,base-1_1_-10_-10 driver,702,0,0,,0
+L19 tool,cap-1_1_-10_-10 driver,702,0,0,,0
+L19 tool,base-1_1_-10_10 driver,702,0,0,,0
+L19 tool,cap-1_1_-10_10 driver,702,0,0,,0
+L19 tool,base-1_1_10_-10 driver,702,0,0,,0
+L19 tool,cap-1_1_10_-10 driver,702,0,0,,0
+L19 tool,base-1_1_10_10 driver,702,0,0,,0
+L19 tool,cap-1_1_10_10 driver,702,0,0,,0
+L19 tool,top-1_1_-9.5 driver,702,3,1,L_crown_plate=111.33019,0
+L19 tool,top-1_1_9.5 driver,702,3,1,L_crown_plate=111.33019,0
+L19 tool,base1_1_-10_-10 driver,702,0,0,,0
+L19 tool,cap1_1_-10_-10 driver,702,0,0,,0
+L19 tool,base1_1_-10_10 driver,702,0,0,,0
+L19 tool,cap1_1_-10_10 driver,702,0,0,,0
+L19 tool,base1_1_10_-10 driver,702,0,0,,0
+L19 tool,cap1_1_10_-10 driver,702,0,0,,0
+L19 tool,base1_1_10_10 driver,702,0,0,,0
+L19 tool,cap1_1_10_10 driver,702,0,0,,0
+L19 tool,top1_1_-9.5 driver,702,4,0,,0
+L19 tool,top1_1_9.5 driver,702,4,0,,0
+S41 bracket vs L19,rib_218_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_218_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_218_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_218_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_218_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_415_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_415_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_415_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_415_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_855_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,rib_855_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,rib_855_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,rib_855_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_218_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_218_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_218_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_218_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_415_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_415_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_415_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_415_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_855_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,beam_855_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,beam_855_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,beam_855_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_1_gusset,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_-1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_1_-1_gusset,702,0,0,,0
+S41 bracket vs L19,heel_198_1_-1_rail_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_1_-1_rail_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_1_-1_wall_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_1_-1_wall_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_1_1_gusset,702,0,0,,0
+S41 bracket vs L19,heel_198_1_1_rail_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_1_1_rail_nut,702,0,0,,0
+S41 bracket vs L19,heel_198_1_1_wall_M5,702,0,0,,0
+S41 bracket vs L19,heel_198_1_1_wall_nut,702,0,0,,0
+S41 bracket vs L19,T_-1_-1_nut,702,0,0,,0
+S41 bracket vs L19,T_-1_1_nut,702,0,0,,0
+S41 bracket vs L19,T_1_-1_nut,702,0,0,,0
+S41 bracket vs L19,T_1_1_nut,702,0,0,,0

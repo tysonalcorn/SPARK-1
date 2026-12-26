@@ -1,0 +1,17 @@
+id,part,buy,unit,application,unit_usd,extended_usd,source,scope,canonical,release
+A1,1185,2,48 inch,4 bars + 4 jaws + 8 stops,92.96,185.92,https://www.onlinemetals.com/en/buy/aluminum/1-x-1-5-aluminum-rectangle-bar-6061-t6511-extruded/pid/1185,Per length 2x504 + 2x24 + 4x14.5,EXCLUDED,0
+A2,1118,4,36 inch,4 legs + 4 ends,108.12,432.48,https://www.onlinemetals.com/en/buy/aluminum/1-5-aluminum-square-bar-6061-t6511-extruded/pid/1118,Per length 642.3 + 24,EXCLUDED,0
+A3,1116,1,24 inch,1 tie + 2 guards,33.32,33.32,https://www.onlinemetals.com/en/buy/aluminum/1-aluminum-square-bar-6061-t6511-extruded/pid/1116,330 + 2x49.4,EXCLUDED,0
+S1,7509,1,48 inch,2 rails + 6 foundation interfaces,84.47,84.47,https://www.onlinemetals.com/en/buy/carbon-steel/0-5-x-3-carbon-steel-rectangle-bar-1018-cold-finish/pid/7509,2x304.8 + 6x50.8 includes local 1018 interface gauges only,EXCLUDED,0
+F25,31312625,16,each,M6x25,0.22,3.52,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312625.htm,12.9 SHCS comparison for stop verify length and head seat,EXCLUDED,0
+F30,31312630,16,each,M6x30,0.29,4.64,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312630.htm,12.9 SHCS comparison for leg base verify length and head seat,EXCLUDED,0
+F40,31312640,8,each,M6x40,0.29,2.32,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312640.htm,12.9 SHCS comparison for tie and Y stops verify length and head seat,EXCLUDED,0
+F65,31312665,8,each,M6x65,0.58,4.64,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312665.htm,12.9 SHCS comparison for jaw verify length and head seat,EXCLUDED,0
+F90,31312690,16,each,M6x90,0.72,11.52,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312690.htm,12.9 SHCS comparison for leg cap verify length and head seat,EXCLUDED,0
+B1,BR10X50FCLZ,12,each,12 local M10x50,TBD,TBD,https://belmetric.com/content/A-PDF_Drawings/BR10X50FCLZ.pdf,8.8 hex separate side foundations only,EXCLUDED,0
+B2,WFHV10CLZ,24,each,24 washers,TBD,TBD,https://belmetric.com/content/A-PDF_Drawings/WFHV10CLZ.pdf,Two per local M10,EXCLUDED,0
+B3,HNHN-M10-C10-Z,12,each,12 locknuts,TBD,TBD,https://accu-components.com/us/high-nylon-locking-nuts/495564-HNHN-M10-C10-Z,DIN 982 class 10 proxy verify prevailing element and thread length,EXCLUDED,0
+J1,T_interface,1,replacement,400x400x12.7 steel plate,TBD,TBD,fixture.py,Replaces one S41 table gauge. Four S41 central fastener sets reused in model only,EXCLUDED,0
+J2,Shop,1,lot,Machining and inspection,TBD,TBD,foot.py,Datum milling and truing plus jig drilling tapping fit inspection certification and surface finish,EXCLUDED,0
+J3,Structure,TBD,lot,Separate anchor beds and capture,TBD,TBD,anchorage.py,No substrate or positive external support selected,EXCLUDED,0
+J4,Service,TBD,lot,Guard and handling fixtures,TBD,TBD,sequence.py,Retained setup transfer and failure enclosure unspecified,EXCLUDED,0

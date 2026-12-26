@@ -1,0 +1,209 @@
+minus_y_mm,id,hits,names,gap_capped2,release
+0,socket,0,,2.0,0
+0,plug,0,,2.0,0
+0,cradle,0,,0.0,0
+0,datum,0,,2.0,0
+0,tail23,0,,2.0,0
+0,tail33,0,,2.0,0
+0,positive,0,,2.0,0
+0,negative,0,,2.0,0
+2,socket,0,,2.0,0
+2,plug,0,,2.0,0
+2,cradle,0,,2.0,0
+2,datum,0,,2.0,0
+2,tail23,0,,2.0,0
+2,tail33,0,,2.0,0
+2,positive,0,,2.0,0
+2,negative,0,,2.0,0
+4,socket,0,,2.0,0
+4,plug,0,,2.0,0
+4,cradle,0,,2.0,0
+4,datum,0,,2.0,0
+4,tail23,0,,2.0,0
+4,tail33,0,,2.0,0
+4,positive,0,,2.0,0
+4,negative,0,,2.0,0
+6,socket,0,,2.0,0
+6,plug,0,,2.0,0
+6,cradle,0,,2.0,0
+6,datum,0,,2.0,0
+6,tail23,0,,2.0,0
+6,tail33,0,,2.0,0
+6,positive,0,,2.0,0
+6,negative,0,,2.0,0
+8,socket,0,,2.0,0
+8,plug,0,,2.0,0
+8,cradle,0,,2.0,0
+8,datum,0,,2.0,0
+8,tail23,0,,2.0,0
+8,tail33,0,,2.0,0
+8,positive,0,,2.0,0
+8,negative,0,,2.0,0
+10,socket,0,,2.0,0
+10,plug,0,,2.0,0
+10,cradle,0,,2.0,0
+10,datum,0,,2.0,0
+10,tail23,0,,2.0,0
+10,tail33,0,,2.0,0
+10,positive,0,,2.0,0
+10,negative,0,,2.0,0
+12,socket,0,,2.0,0
+12,plug,0,,2.0,0
+12,cradle,0,,2.0,0
+12,datum,0,,2.0,0
+12,tail23,0,,2.0,0
+12,tail33,0,,2.0,0
+12,positive,0,,2.0,0
+12,negative,0,,2.0,0
+14,socket,0,,2.0,0
+14,plug,0,,2.0,0
+14,cradle,0,,2.0,0
+14,datum,0,,2.0,0
+14,tail23,0,,2.0,0
+14,tail33,0,,2.0,0
+14,positive,0,,2.0,0
+14,negative,0,,2.0,0
+16,socket,0,,2.0,0
+16,plug,0,,2.0,0
+16,cradle,0,,2.0,0
+16,datum,0,,2.0,0
+16,tail23,0,,2.0,0
+16,tail33,0,,2.0,0
+16,positive,0,,2.0,0
+16,negative,0,,2.0,0
+18,socket,0,,2.0,0
+18,plug,0,,2.0,0
+18,cradle,0,,2.0,0
+18,datum,0,,2.0,0
+18,tail23,0,,2.0,0
+18,tail33,0,,0.775,0
+18,positive,0,,2.0,0
+18,negative,0,,2.0,0
+20,socket,0,,2.0,0
+20,plug,0,,2.0,0
+20,cradle,0,,2.0,0
+20,datum,0,,2.0,0
+20,tail23,0,,2.0,0
+20,tail33,2,F39_foot1 F39_lug1,0.0,0
+20,positive,0,,2.0,0
+20,negative,0,,2.0,0
+22,socket,0,,2.0,0
+22,plug,0,,2.0,0
+22,cradle,0,,2.0,0
+22,datum,0,,2.0,0
+22,tail23,0,,2.0,0
+22,tail33,2,F39_foot1 F39_lug1,0.0,0
+22,positive,0,,2.0,0
+22,negative,0,,2.0,0
+24,socket,0,,2.0,0
+24,plug,0,,2.0,0
+24,cradle,0,,2.0,0
+24,datum,0,,2.0,0
+24,tail23,0,,1.125,0
+24,tail33,2,F39_foot1 F39_lug1,0.0,0
+24,positive,0,,2.0,0
+24,negative,0,,2.0,0
+26,socket,0,,2.0,0
+26,plug,0,,2.0,0
+26,cradle,0,,2.0,0
+26,datum,0,,2.0,0
+26,tail23,2,F39_foot1 F39_column1,0.0,0
+26,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+26,positive,0,,2.0,0
+26,negative,0,,2.0,0
+28,socket,0,,2.0,0
+28,plug,0,,2.0,0
+28,cradle,0,,2.0,0
+28,datum,0,,2.0,0
+28,tail23,2,F39_foot1 F39_column1,0.0,0
+28,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+28,positive,0,,2.0,0
+28,negative,0,,2.0,0
+30,socket,0,,2.0,0
+30,plug,0,,2.0,0
+30,cradle,0,,2.0,0
+30,datum,0,,2.0,0
+30,tail23,2,F39_foot1 F39_column1,0.0,0
+30,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+30,positive,0,,2.0,0
+30,negative,0,,2.0,0
+32,socket,0,,2.0,0
+32,plug,0,,2.0,0
+32,cradle,0,,2.0,0
+32,datum,0,,2.0,0
+32,tail23,2,F39_foot1 F39_column1,0.0,0
+32,tail33,4,F39_railbolt1 F39_foot1 F39_column1 F39_lug1,0.0,0
+32,positive,0,,2.0,0
+32,negative,0,,2.0,0
+34,socket,0,,2.0,0
+34,plug,0,,2.0,0
+34,cradle,0,,2.0,0
+34,datum,0,,2.0,0
+34,tail23,5,F39_b_1_18.6 F39_b_1_28.4 F39_foot1 F39_column1 face_M5_63_446,0.0,0
+34,tail33,5,F39_railbolt1 F39_b_1_28.4 F39_foot1 F39_column1 F39_lug1,0.0,0
+34,positive,0,,2.0,0
+34,negative,0,,2.0,0
+36,socket,0,,2.0,0
+36,plug,0,,2.0,0
+36,cradle,0,,2.0,0
+36,datum,0,,2.0,0
+36,tail23,5,F39_b_1_18.6 F39_b_1_28.4 F39_foot1 F39_column1 face_M5_63_446,0.0,0
+36,tail33,5,F39_railbolt1 F39_b_1_28.4 F39_foot1 F39_column1 F39_lug1,0.0,0
+36,positive,0,,2.0,0
+36,negative,0,,2.0,0
+38,socket,0,,2.0,0
+38,plug,0,,2.0,0
+38,cradle,0,,2.0,0
+38,datum,0,,2.0,0
+38,tail23,5,F39_b_1_18.6 F39_b_1_28.4 F39_foot1 F39_column1 face_M5_63_446,0.0,0
+38,tail33,5,F39_railbolt1 F39_b_1_28.4 F39_foot1 F39_column1 F39_lug1,0.0,0
+38,positive,0,,2.0,0
+38,negative,0,,2.0,0
+40,socket,0,,2.0,0
+40,plug,0,,2.0,0
+40,cradle,0,,2.0,0
+40,datum,0,,2.0,0
+40,tail23,4,F39_b_1_18.6 F39_foot1 F39_column1 face_M5_63_446,0.0,0
+40,tail33,5,F39_railbolt1 F39_b_1_28.4 F39_foot1 F39_column1 F39_lug1,0.0,0
+40,positive,0,,2.0,0
+40,negative,0,,2.0,0
+42,socket,0,,2.0,0
+42,plug,0,,2.0,0
+42,cradle,0,,2.0,0
+42,datum,0,,2.0,0
+42,tail23,2,F39_foot1 F39_column1,0.0,0
+42,tail33,4,F39_railbolt1 F39_foot1 F39_column1 F39_lug1,0.0,0
+42,positive,0,,2.0,0
+42,negative,0,,2.0,0
+44,socket,0,,2.0,0
+44,plug,0,,2.0,0
+44,cradle,0,,2.0,0
+44,datum,0,,2.0,0
+44,tail23,2,F39_foot1 F39_column1,0.0,0
+44,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+44,positive,0,,2.0,0
+44,negative,0,,2.0,0
+46,socket,0,,2.0,0
+46,plug,0,,2.0,0
+46,cradle,0,,2.0,0
+46,datum,0,,2.0,0
+46,tail23,2,F39_foot1 F39_column1,0.0,0
+46,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+46,positive,0,,2.0,0
+46,negative,0,,2.0,0
+48,socket,0,,2.0,0
+48,plug,0,,2.0,0
+48,cradle,0,,2.0,0
+48,datum,0,,2.0,0
+48,tail23,2,F39_foot1 F39_column1,0.0,0
+48,tail33,3,F39_foot1 F39_column1 F39_lug1,0.0,0
+48,positive,0,,2.0,0
+48,negative,0,,2.0,0
+50,socket,0,,2.0,0
+50,plug,0,,2.0,0
+50,cradle,0,,2.0,0
+50,datum,0,,2.0,0
+50,tail23,0,,1.625,0
+50,tail33,2,F39_foot1 F39_lug1,0.0,0
+50,positive,0,,2.0,0
+50,negative,0,,2.0,0

@@ -1,0 +1,6 @@
+STEP-BREP Cradle 96 max delta volume and box 4.922208063362632e-07 1.1368683772161603e-13
+STEP-BREP Footing 56 max delta volume and box 4.288447144062957e-07 8.711253940418828e-11
+STEP-BREP CenterSpace 13 max delta volume and box 4.656612873077393e-10 1.1368683772161603e-13
+STEP-BREP Aperture 13 max delta volume and box 4.656612873077393e-10 1.1368683772161603e-13
+stages 340 conflicts 0
+S41 with G41 443 footing replaces 4 with 56 total 495 L19 trial 1137 extra 694 Counter({('staged', False): 340, ('footing', False): 200, ('controls', True): 12})

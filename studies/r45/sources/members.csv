@@ -1,0 +1,318 @@
+source,input_path,bytes,sha256,candidate_path,decision,ref,ordinal
+S41,BOM.csv,280024,5f50574148171629cc54b30f80777dc9c4de240417d5c4955c954813700c8107,BOM.csv,parent,self,0
+S41,LICENSE,1068,c68dec552dacdd19a22253f2854746494e390a82100ebc4a44377fb174337592,LICENSE,parent,self,1
+S41,procurement/filament/prices.csv,1153,c70cc0171f0e7deb058af582f185b513a66d303044984e79d03939074b66fcb6,procurement/filament/prices.csv,parent,self,2
+S41,studies/s39/README.md,5277,b9c20514d4b47e4b91d2591873627b853693a3179a6e9bddda201e76bab85d26,studies/s39/README.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,3
+S41,studies/s39/access.py,6496,f3fd250362fa05ea886a2fb3629266f69c0ae1d99ac8b3be00c86c46c08561a4,studies/s39/access.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,4
+S41,studies/s39/assembly.md,9088,ff03ef1196d529eb2c8d5c22e7a498c9beea9dee03487487f37c847205ccff9e,studies/s39/assembly.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,5
+S41,studies/s39/core.py,3645,600bb7a5bc7e57c0a7b8c5a0bf1ac3ce7ca5f6908c95b0868200c808be630bf1,studies/s39/core.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,6
+S41,studies/s39/details.py,5597,682039b2b12724fe00f2ad0c7bedfa70e441491f82a7661860df3389b667b308,studies/s39/details.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,7
+S41,studies/s39/frame.py,6658,4eba4a7911fa9e56e8a15a51bfbcff0bd577f98d5e3d465c96a152979b5429c2,studies/s39/frame.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,8
+S41,studies/s39/interfaces.md,9069,3c053e929887c5cbf6087c9e8ea41c0b408fa6adbea1dcbd02b024c92612b564,studies/s39/interfaces.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,9
+S41,studies/s39/interfaces.py,6293,8b674abd61f371b8cbe651fa84ae520ad8e5e0976fdc07997ec47aaa04144204,studies/s39/interfaces.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,10
+S41,studies/s39/ledger.py,11263,33f82c13fe85186fb778ace616f411db6111165abe9e4492c9dccbbd2f983a42,studies/s39/ledger.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,11
+S41,studies/s39/mesh.py,2075,da20b5d7702db35dd9db30316cf230e827b8f07f56f9111d2e5f751c75b0537c,studies/s39/mesh.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,12
+S41,studies/s39/order.py,3467,9c6a05865ec613c1b8f0394579bdedbf8dadcfe9b04ac1ec054ee89a4ec8b10c,studies/s39/order.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,13
+S41,studies/s39/replay.md,6130,53dea2a37da84d406dfb10030f9f7b8778e88b682aa9b66d5b8c3f1f739d284a,studies/s39/replay.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,14
+S41,studies/s39/results/Fixture39-step.csv,18386,597cc2c2b58e6cc22d22cbe16b00a0de6309fc70aea7e7ad76acea98bda2f8ad,studies/s39/results/Fixture39-step.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,15
+S41,studies/s39/results/Fixture39.zip,3665809,d209aa0540fd6ffa52e4fbb190ea6e7e078b9083a08b755c0f418f4128bf8deb,studies/s39/results/Fixture39.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,16
+S41,studies/s39/results/access.csv,20155,03010e9bfee7a598d93c2a54d802fc020466b9b5d25b3ecdd99f0c3e3f09f784,studies/s39/results/access.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,17
+S41,studies/s39/results/basis.csv,210675,2a8f7a42f0482a1c17d149814a84dd8da90c076d6e5c3e3473d5cdfcaca33a09,studies/s39/results/basis.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,18
+S41,studies/s39/results/change-mass.csv,152,07f1d10cc3918ed39f866d6d62a89a65efb0b33cf75bfea160d201137726af5a,studies/s39/results/change-mass.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,19
+S41,studies/s39/results/change-set-step.csv,2186,1f7864fa9f5a075ebbfe58bea6114bf419fbabc16ae0b1f63779337ccf66ef58,studies/s39/results/change-set-step.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,20
+S41,studies/s39/results/change-set.zip,352146,e05f7f260b857efd2ba614b8b355681fd42fc6182734b897ec23eeccab076634,studies/s39/results/change-set.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,21
+S41,studies/s39/results/combined.csv,216469,e96cff524af32fb02304e52e77962a9fbc68f1e0e2694ac7c2238ba649d62e0a,studies/s39/results/combined.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,22
+S41,studies/s39/results/contact.csv,3154,e2fa3fc8b9084fe2fddcd2587dded5047b8fe0b00a053d99f9a68515643b2d77,studies/s39/results/contact.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,23
+S41,studies/s39/results/cuts.csv,221,4ebc0f3e48ac918b406932a91a2bd89289394247c1c25ddac323bd075c156fba,studies/s39/results/cuts.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,24
+S41,studies/s39/results/details.png,176174,18d561d1e17209fc0a50a6770de00dafc5f0b27288aa8a895663cd0df0adaca2,studies/s39/results/details.png,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,25
+S41,studies/s39/results/filament.csv,354,b3c073367c84adf5cdaa228f7fd631defd44607a915d02be24d093f185546b86,studies/s39/results/filament.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,26
+S41,studies/s39/results/flex.csv,348,eb645b13ba06e0d1d3d23769e7af26aaebeb5bf247490db1c670b4a29aa55533,studies/s39/results/flex.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,27
+S41,studies/s39/results/front.csv,7919,29812f1622332147d3a67f45623827bdbe68d14ea4f6720c9f4a669bc291ffa6,studies/s39/results/front.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,28
+S41,studies/s39/results/inputs.csv,928,b1f7b3c55018e9ceb36be2fff3731bb3b94832b1f768d70c84b04471ac9728c2,studies/s39/results/inputs.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,29
+S41,studies/s39/results/interface.csv,6256,f90ea9fbc631df445453d56f4007f1ccc0b29e6a8ccfdf5d70a7e4ed3bd4c0d5,studies/s39/results/interface.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,30
+S41,studies/s39/results/loads.csv,2679,e029f3093919b9355c6d5e8c27d3b74147ffb271cff4c14426474d00dda64fb0,studies/s39/results/loads.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,31
+S41,studies/s39/results/lots.csv,10093,376def462e5ae30d2af269ed792e845e0ebeca33861824fc216741565c485363,studies/s39/results/lots.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,32
+S41,studies/s39/results/order.csv,5710,622134c896637fc1043b263377e8a9b628eadea4572d8bf8200a944aa8b89bd0,studies/s39/results/order.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,33
+S41,studies/s39/results/parked.zip,4757269,894927d48fbc5611517a5a6c7407492db77a5d15ded50149ec5e818d70860020,studies/s39/results/parked.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,34
+S41,studies/s39/results/parts.csv,35542,34dcdeb3bf10a65bd1359d0b990de535a200d823066ef150dc71c9ea29e55a40,studies/s39/results/parts.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,35
+S41,studies/s39/results/replacement.csv,6683,01d83e0c8d260e6a062ebd2b59ca36caf744b6565fa51233298ba682997ceff9,studies/s39/results/replacement.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,36
+S41,studies/s39/results/seat-sensitivity.csv,475,f46515ef64ba9d8132dd5008dd03fc509fcd85070950a4f9ec8f9bf8f8cf753b,studies/s39/results/seat-sensitivity.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,37
+S41,studies/s39/results/seat.csv,13451,dc2605910e4a1639aa946bec751640b55a042e8bc86a3bf75ffc6e8b8b8e34ed,studies/s39/results/seat.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,38
+S41,studies/s39/results/seed.zip,119426,ffb5625085a67baac81ba5f474ffb5b3d1fe87bc9fbdf3578555392458a1014f,studies/s39/results/seed.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,39
+S41,studies/s39/results/sequence.png,232941,f42436e0249a7eed06886e01c283051bc265fcae18f70e7c625515bdbdce939c,studies/s39/results/sequence.png,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,40
+S41,studies/s39/results/skin.csv,2154,d343f7c028daaa6d63d84a135898653ce2dcc83b23c33d09ba5e3e71702c37e2,studies/s39/results/skin.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,41
+S41,studies/s39/results/skin.zip,629113,99b04ba7b746d4e6d04d312e72a35f30fef3eb106da162e2e71540572aed7e3d,studies/s39/results/skin.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,42
+S41,studies/s39/results/stations.csv,857,628252b94de7d672bb758ea55abd5042c1a33cde68122f2ca45d0f66f85f08e8,studies/s39/results/stations.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,43
+S41,studies/s39/results/stock.csv,1076,bae0deba26dbdb2c5a4f2d216f6a83026109d6d32508ffb993a7e9462dd8ac49,studies/s39/results/stock.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,44
+S41,studies/s39/vehicle-delta.csv,2252,afc002b6b5537efbd143347fc8a2b536f854e9fce3f7cf8f09bb76b9a4bc9ccf,studies/s39/vehicle-delta.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,45
+S41,studies/s39/verify.py,3819,da802052a727101823a8c9d3ee2ae1f4771e87517b06919788798c4f481f5aa4,studies/s39/verify.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,46
+S41,studies/s39/views.py,4676,2341359c6777d551f2df628edd1835fdef67c914c5a24ea524bba93764f16d26,studies/s39/views.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,47
+S41,studies/s39-kit/README.md,14004,84dab73fdb304a8a215381b4ab53362ad4bbaefa5553c33559ad32f458fef9ee,studies/s39-kit/README.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,48
+S41,studies/s39-kit/S40-review.pdf,325136,38b1d64e9c53c67d8d7093542c8bcb09b2c9fdf6ccb6aaab8def5c215db474ed,studies/s39-kit/S40-review.pdf,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,49
+S41,studies/s39-kit/book.py,15799,c1d056143b0a9d33adf0ebdc2eb7693e88c02c43285d124a2b25f65a77ad4781,studies/s39-kit/book.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,50
+S41,studies/s39-kit/inventory.py,6755,a38b7044598b344d3100813a72512f6cf0fcc253e04c8574f5f90b41c51c1611,studies/s39-kit/inventory.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,51
+S41,studies/s39-kit/joints.py,2626,5dcc77a5863231f8014ba9cc8c740f0216d746cb2050914b8314295e52752a74,studies/s39-kit/joints.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,52
+S41,studies/s39-kit/manifest.csv,81157,32994ecf06599694b11f87b28d6d7f6e39d21a70cf47eb73d39cd0a0eff350e9,studies/s39-kit/manifest.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,53
+S41,studies/s39-kit/plates.py,4225,0a21d695c55e7807601fdf4d52dfd6dedc5be68ca973ca851a1535fa616aad87,studies/s39-kit/plates.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,54
+S41,studies/s39-kit/printing.md,6229,1c2da659fb0cbd2a96ad1f31d6c83efeb74c23f3ae206759549956421af1321c,studies/s39-kit/printing.md,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,55
+S41,studies/s39-kit/reassess.py,4228,09381f9727ea313e6e69b80dfd7f31acb353adbfc075770381977b7b4e8857d0,studies/s39-kit/reassess.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,56
+S41,studies/s39-kit/results/clip.csv,2471,ccf7d781ee5c2a7c80a34bc1e80b1dc3501f4089ef020fa1fad7955061cca6c6,studies/s39-kit/results/clip.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,57
+S41,studies/s39-kit/results/head-challenge.csv,6390,9fc7ffc9270518c2ece464b4e8f24867facd1ae701af791be998696b77837c63,studies/s39-kit/results/head-challenge.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,58
+S41,studies/s39-kit/results/plates.csv,3841,8e0b94cbd9924ed0d86b4d935c457a2d745d08434d2d95fca60cdf3c5dde6db2,studies/s39-kit/results/plates.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,59
+S41,studies/s39-kit/results/post-angle.csv,5336,7dfcd5f6676d3916517319ca45c6eb52be27cc631ee36ada5488027ffcf50e09,studies/s39-kit/results/post-angle.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,60
+S41,studies/s39-kit/results/presets.csv,3517,296a4f67db4048934e02ac29330ba651bed5e532b3fbbf5902d37b06cf0631e5,studies/s39-kit/results/presets.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,61
+S41,studies/s39-kit/results/sections.csv,584,77b1884ca92fba733f5979ba14de407dac79c87131b0dc701f8e1641e13e3caf,studies/s39-kit/results/sections.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,62
+S41,studies/s39-kit/results/sections.zip,161987,be74731767c19406db33b34937a8a26e8d5dfaea69b01acf96868d2536f19e4a,studies/s39-kit/results/sections.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,63
+S41,studies/s39-kit/results/separate-saddle.csv,356,df69654ac7718ea0dccaabd6cdbb20fe391688ac351b3bd0b9dc304b0062b60f,studies/s39-kit/results/separate-saddle.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,64
+S41,studies/s39-kit/results/support.csv,12192,b703ef6eba8dae71e74817f4114ffad4b4495f3310fb7dedd73b1c8d715d545b,studies/s39-kit/results/support.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,65
+S41,studies/s39-kit/results/tolerance.csv,10460,2c9b2071d14a16141701acf24fba645cc179e47793d6a8cdd1ee0709876af592,studies/s39-kit/results/tolerance.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,66
+S41,studies/s39-kit/results/unmodified.csv,297,7b225178caa19751164150ff95cdd5fc22983788e27493b783122f2e366214bf,studies/s39-kit/results/unmodified.csv,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,67
+S41,studies/s39-kit/results/upright.zip,528524,4a3cda331889c31a3375ce8649d0f86f1c219387dbac9535ad0b8e8be60c964d,studies/s39-kit/results/upright.zip,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,68
+S41,studies/s39-kit/sections.py,1753,c800187eb857f7c8c7f9919108d7258df62dc61560593219f26990e6dfdd31aa,studies/s39-kit/sections.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,69
+S41,studies/s39-kit/upright.py,1165,f8eb71afbf0415c42f37b602494e2373fc2bafa4116dd8f70118c541e7fa3cf3,studies/s39-kit/upright.py,pinned R44,7093402d2629b4ead178030757c29a369f8724f4,70
+S41,studies/s41/README.md,15371,35cc70bd4c952a967a88cc35c865e8c882784c8773962dfc0d248bce910d9e24,studies/s41/README.md,preserved,self,71
+S41,studies/s41/S41-review.pdf,915041,95bbe15a28adba0e724e87b5f6e786b43ec1ec1b226ddf6cbd5ebe1fc872e2b5,studies/s41/S41-review.pdf,preserved,self,72
+S41,studies/s41/bed.py,6674,c650add1fc51aac7381ca9a5410b15042859fbabe162ed474a745601d008220e,studies/s41/bed.py,preserved,self,73
+S41,studies/s41/book.py,10024,81cbb4355508cb4a2f6aa7a3a13c0abc13d10c0b793ade085b19e9913f3fe48b,studies/s41/book.py,preserved,self,74
+S41,studies/s41/exchange.py,946,8569a1f062c0c55eecbcaaceb971e309c5ecda299487526ba97b1e9542ec8b87,studies/s41/exchange.py,preserved,self,75
+S41,studies/s41/fit.py,3422,2229fb5b7ddaae4d1c93c2bfe0b8f54a03092760683d40d79011986c38634468,studies/s41/fit.py,preserved,self,76
+S41,studies/s41/inventory.csv,75596,f4db933afcb126948974aec6defd8c0445aa40988b8b2a996f5aa812a78e1059,studies/s41/inventory.csv,preserved,self,77
+S41,studies/s41/inventory.py,5759,3c84b55bbb1e3aab827808a552a11fa0d39dea20c5d1896d5d7dd643715209bf,studies/s41/inventory.py,preserved,self,78
+S41,studies/s41/peers.py,1514,0cc0c86edbbcfb246d7afd60e7562c66d738b3bc79a087a5a542019732b4032d,studies/s41/peers.py,preserved,self,79
+S41,studies/s41/ports.py,1736,5a2a89d2147061e81bfde3acc893a7bb3189836526ec920e1f5780d1ab9a7da7,studies/s41/ports.py,preserved,self,80
+S41,studies/s41/qualification.csv,1973,0101b7be72cd4cc35dc8139c553e611b9712c685204baf9933ac841bf0b374d2,studies/s41/qualification.csv,preserved,self,81
+S41,studies/s41/results/all-tabs.csv,11440,6d082ce98e7a091da3b8fb2030895ba4bf7f17954348b963751793ea12d0ec5c,studies/s41/results/all-tabs.csv,preserved,self,82
+S41,studies/s41/results/alternate-port.csv,165,8f1e25916d30c74b59bd3433413d02f0be6dac6b9d4f5080850f9cab64734236,studies/s41/results/alternate-port.csv,preserved,self,83
+S41,studies/s41/results/alternate-port.zip,10762,d1b03e94fca60b4d0dc0c225b0ba1485960110c78fce21f58f6f25c27c95718f,studies/s41/results/alternate-port.zip,preserved,self,84
+S41,studies/s41/results/angle0.png,49179,e62ab82b2fe94c717e66fd6759e7772dcbbd7cc40162a81c0728191fa7d4de55,studies/s41/results/angle0.png,preserved,self,85
+S41,studies/s41/results/angle1.png,58374,d5aaf08eb2cc3eb927335ed08faedd20324d5481953185136aa0bce0899230a6,studies/s41/results/angle1.png,preserved,self,86
+S41,studies/s41/results/axis.csv,386,9c8b06fd3fea0c1a77d80a3433987cf86708a139175bee8d97d2b63f53794573,studies/s41/results/axis.csv,preserved,self,87
+S41,studies/s41/results/bed-access.csv,4280,9aadd2f2bbd98aa1f6ddb9465944605ffd1f64b6dbbcffdf132ba10614ad69a7,studies/s41/results/bed-access.csv,preserved,self,88
+S41,studies/s41/results/bed-limits.csv,1516,debe7fd0adb4c5b580b7f31fb22246cbdba2ab906c801b12aa479818fadad938,studies/s41/results/bed-limits.csv,preserved,self,89
+S41,studies/s41/results/bed-seat.csv,4479,676be32e7198bf70a4655b0fbb6f138b81155abbd172543087623b8ff31ef459,studies/s41/results/bed-seat.csv,preserved,self,90
+S41,studies/s41/results/bed.csv,15038,410fc05048b4c716cbd9649d173567385a39880a9517130fce760c8bd43dc551,studies/s41/results/bed.csv,preserved,self,91
+S41,studies/s41/results/bed.zip,893955,513298fd0c238435d027206b0308c437d06f23de24c7e0cd28289564dff2305c,studies/s41/results/bed.zip,preserved,self,92
+S41,studies/s41/results/bolt-stack.csv,13067,4d66f7f0e3f894a4c1dfcee589d66d7cb1353359af4d9eb9bb1a3ee4c1637a76,studies/s41/results/bolt-stack.csv,preserved,self,93
+S41,studies/s41/results/captive.png,108777,20ebe5a2c8b3e9a6a6d06ee32732b42f75f1a11ea0cd85f699062883aa22513a,studies/s41/results/captive.png,preserved,self,94
+S41,studies/s41/results/detail.png,94700,6cc998f12a31d7fbc043e3fe105dc8b90c78096cc8ad31753e2f70472248e194,studies/s41/results/detail.png,preserved,self,95
+S41,studies/s41/results/exchange.csv,17531,a0c609a711efc0e889ef9ab60b5d9dfd39f1026e7007ac230c2cb668ad529cb5,studies/s41/results/exchange.csv,preserved,self,96
+S41,studies/s41/results/external.csv,1145,1a625294d7ec4907f12508bad31b9fd8ed00b949151041f359de8ea517cde211,studies/s41/results/external.csv,preserved,self,97
+S41,studies/s41/results/fall.csv,221,5236794cbb735fbec1c7ea05b9d738e547f266c70afa859af89b0663fcf4f07e,studies/s41/results/fall.csv,preserved,self,98
+S41,studies/s41/results/flanks.csv,3224,4202d35e293bc7435316443eb6495635310879b6fc90c8507a5ad71168c9b387,studies/s41/results/flanks.csv,preserved,self,99
+S41,studies/s41/results/floor-access.csv,1368,6b2f45bd0ceeecc7587939725d20afb2ade69bafc8420e4e9dd2be07f4a1ec7c,studies/s41/results/floor-access.csv,preserved,self,100
+S41,studies/s41/results/foot.png,100457,85dd20baa7819a808552d84d50efb10aec3a2aa20332b42dad00deeede5667b5,studies/s41/results/foot.png,preserved,self,101
+S41,studies/s41/results/frame.png,94650,c5b5937dad184eca13a5444a8f2f3a83ef493f95c7ab391f0690c3373c8e5c98,studies/s41/results/frame.png,preserved,self,102
+S41,studies/s41/results/line-reactions.csv,470,a614a732113e6a73e18b0e6a1d76c71c34b570974052c9b99144a4c3bf5e5383,studies/s41/results/line-reactions.csv,preserved,self,103
+S41,studies/s41/results/options.csv,9656,34c29cb0517c4c6baf8b005b1e99d98d435dab2ce9340b2b3956f3ff77f613b0,studies/s41/results/options.csv,preserved,self,104
+S41,studies/s41/results/peer-cross.csv,91313,f274820a8c4267cac16eef8c1ae3f1c6ccd42b5d83995cecbba752225f92aa6f,studies/s41/results/peer-cross.csv,preserved,self,105
+S41,studies/s41/results/peer-inputs.csv,358,a0f97f1f7683dc08675a7d42c4be58ac68fd38fb5ad09c74d6e1ba8a0fc544d4,studies/s41/results/peer-inputs.csv,preserved,self,106
+S41,studies/s41/results/profile-urls.csv,3499,502fc589dce770eeb55d245382d5dc460c7cb47b83cd6c79346c5e6ee503652f,studies/s41/results/profile-urls.csv,preserved,self,107
+S41,studies/s41/results/rock.csv,1268,a9828084d7799754fa6e7551d06af2e9634f8ccfaad61ac919e2afe942494593,studies/s41/results/rock.csv,preserved,self,108
+S41,studies/s41/results/seat-centering.csv,2234,f9e1f90579637bf1812f8e10af2ab0da5bbff0ff1d5e72df3ad0e321de5f381a,studies/s41/results/seat-centering.csv,preserved,self,109
+S41,studies/s41/results/seats.png,116849,3a4bad1b2012fc35e9f6418a428e593a30e78b01fe04fe427cc09577ea5fc3ea,studies/s41/results/seats.png,preserved,self,110
+S41,studies/s41/results/skin.png,100982,4f333825021c39d00fc66117edac21795754905b77a22dadc8e8c4b377caa02f,studies/s41/results/skin.png,preserved,self,111
+S41,studies/s41/results/supports.png,44520,f39a6e5655996114c2823397984715c196c5941554c6c2a7bac2ac108880ec02,studies/s41/results/supports.png,preserved,self,112
+S41,studies/s41/results/table-datum.csv,571,1f8aaaeedfdfb5931f82efdb4f6a0351c404b039e67575bd26c9ba9416111057,studies/s41/results/table-datum.csv,preserved,self,113
+S41,studies/s41/results/table-stack.csv,558,fa8fb67d53172e5ba1e6bf4962515dac6b4cc5d8cdad2f9c48e26c986d5bda0c,studies/s41/results/table-stack.csv,preserved,self,114
+S41,studies/s41/results/tools.csv,9662,8916e366e9a90ee05b674314a29d39d10768eb7a2d5f0af7009420f96d05e4ec,studies/s41/results/tools.csv,preserved,self,115
+S41,studies/s41/results/tower-seat.csv,13047,2814929d20b8251cc94e1261fd7085652ebc7bfdc745f499b78c9ae529b06703,studies/s41/results/tower-seat.csv,preserved,self,116
+S41,studies/s41/results/tower.csv,41977,fb551b281f560124e77376ff85abbc3edd4a2a54cc51b368f00352b073709430,studies/s41/results/tower.csv,preserved,self,117
+S41,studies/s41/results/tower.zip,2510306,defd52fad5092654bc9c91c4a37a15aab9c7bd2fa6d0b99453cedb453d30f329,studies/s41/results/tower.zip,preserved,self,118
+S41,studies/s41/stage.py,2718,c66973e5801e8ae3cef351fcf0d59b334dc8de33f9b7985b3d5eb40bc6d54938,studies/s41/stage.py,preserved,self,119
+S41,studies/s41/tower.py,4702,225c424150d58db4e34342a585b315cd1d688632a5cb450a792c67261fc7fee8,studies/s41/tower.py,preserved,self,120
+S41,studies/s41/views.py,4316,24de358626dbd2941289629360445aa6bb11f4e0e9edbd43b0a355ae79952a7e,studies/s41/views.py,preserved,self,121
+G41,studies/g41/README.md,3466,125c9e54304cd7f6f693a10cc88b8d7e0782f8ed1d6c195ab24232dbba54eb43,studies/g41/README.md,preserved,self,0
+G41,studies/g41/anchorage.py,3833,4fc257721397cfa808e0333fb61ea3f2eff6bffbadef8d0170b133c8a609dd74,studies/g41/anchorage.py,preserved,self,1
+G41,studies/g41/aperture.py,2257,4f56afa207aa6b347d2c96ac477117f46f44415ed868217c07720e397b9a9ade,studies/g41/aperture.py,preserved,self,2
+G41,studies/g41/comparison.csv,2925,a348b6e40d55f84ec31c4331b50560bffd5083cd35ea54d1cd6ee324949af0a3,studies/g41/comparison.csv,preserved,self,3
+G41,studies/g41/diagram.py,3807,b4a85c1f1f70d5d3e7946700836fa0679315933ad3a84483101163eb782bc4c5,studies/g41/diagram.py,preserved,self,4
+G41,studies/g41/drive-review.md,10660,1910b2ac4336940f4cc2f6c3b19bb26c42b76febe79eb0e11c53859cc70348ca,studies/g41/drive-review.md,preserved,self,5
+G41,studies/g41/fixture-review.md,13719,9c94ee1d6fca9654d6c05bb5bd49fd0e3bca54ccc0d702198ac8ce23adbc8fab,studies/g41/fixture-review.md,preserved,self,6
+G41,studies/g41/fixture.py,4928,2d3d974137f0a796c234cfc302e0b7f35b4dd81b74b155bd13e2df8a8469a50f,studies/g41/fixture.py,preserved,self,7
+G41,studies/g41/foot.py,2895,e513cdb5a13ddaef1477ddfd631acb0f371dda21f19544adafb1f51278c7b3ea,studies/g41/foot.py,preserved,self,8
+G41,studies/g41/footing.png,136007,f5a1ba504c50db9bb7ee6b616a486278485a5434aa6efce634aef2d2418a45e6,studies/g41/footing.png,preserved,self,9
+G41,studies/g41/loads.py,5074,ae32db982509eff50d6ed4d31b06d51aa708b7169793b063397e53f9f29d5191,studies/g41/loads.py,preserved,self,10
+G41,studies/g41/mobility.py,7352,af038ca16489520908dafbac34a5901d4741fdef23073fa9bd3c3ec3e884369e,studies/g41/mobility.py,preserved,self,11
+G41,studies/g41/model.py,1774,04c6cbb52dc9eb0734e60845a0fa4cbb2d2181c170a7ef43e43f22f0298bed57,studies/g41/model.py,preserved,self,12
+G41,studies/g41/peer.py,2058,c22aab60c79ee99e59ac1d83e610bcc48784a2049573d5e600f5a3cc3d03fb65,studies/g41/peer.py,preserved,self,13
+G41,studies/g41/replay.md,3637,eb3933ed9c314affd3ef96c5c39dd0085f8bb5dccff30b5e03c9690aa6c1f90f,studies/g41/replay.md,preserved,self,14
+G41,studies/g41/results/Aperture.csv,1052,a8c28a8869fd42412efec381b1b31684c810c5dffaf4f72c9e52f8595f25af0e,studies/g41/results/Aperture.csv,preserved,self,15
+G41,studies/g41/results/Aperture.zip,43348,6a4675ae25e2069d7c8489b6bff827ff8b37f625e5f2b8f67f6ff777d0787f7d,studies/g41/results/Aperture.zip,preserved,self,16
+G41,studies/g41/results/CenterSpace.csv,1052,6a62fba648521cb06ac06fcb8c71d4865b1c9a4abf15b859bb28fc9490c7474d,studies/g41/results/CenterSpace.csv,preserved,self,17
+G41,studies/g41/results/CenterSpace.zip,43330,904d58a1d0634d6872a701b1129aa476addfd014e141ed01b48f57f0c6e9bc52,studies/g41/results/CenterSpace.zip,preserved,self,18
+G41,studies/g41/results/Cradle.csv,8584,9a65e212fd09bdefeb3967a533113ec61de9e4452c7c60a22633ad35911aa1cd,studies/g41/results/Cradle.csv,preserved,self,19
+G41,studies/g41/results/Cradle.zip,436789,4002ec7b09bd00bfc012a7f04bbad13ea0e1030a37e2f8fd4da5076ade97e687,studies/g41/results/Cradle.zip,preserved,self,20
+G41,studies/g41/results/Footing.csv,5158,9523a01c69ef75c6a63b01e288b05372a4f3677a98e677ff789da9ab72a705ee,studies/g41/results/Footing.csv,preserved,self,21
+G41,studies/g41/results/Footing.zip,234774,56aa43c3d09218aa5d8fbb906e0666275115ae03b6ea6acbb57adc190b8252aa,studies/g41/results/Footing.zip,preserved,self,22
+G41,studies/g41/results/anchor.csv,3862,3c6587543efb1a0ef57195906fe20fb17a60c726a72110b6a1d4e922321be1d6,studies/g41/results/anchor.csv,preserved,self,23
+G41,studies/g41/results/approach.csv,10539,6af0692c3f33f7721f2c5ddf1715fec4e533afee92557ce2e7d6126b5efccb17,studies/g41/results/approach.csv,preserved,self,24
+G41,studies/g41/results/catch.csv,6242,94ca63a668f5f26a7af46edf641cafb9e82eed8e8d9ce216c064ffe21065f7cb,studies/g41/results/catch.csv,preserved,self,25
+G41,studies/g41/results/center.csv,7889,83f185a638c78f9a88e73f57961d846f2a9ff2d02604b4ae64bdc3a219d7492e,studies/g41/results/center.csv,preserved,self,26
+G41,studies/g41/results/contact.csv,5949,a33e86dc6ff0392155c4f862a241687e05fa2598345b10eb34edf569e8332385,studies/g41/results/contact.csv,preserved,self,27
+G41,studies/g41/results/datum.csv,1561,3e1a4f4422c81a577371370a4b079eeda26cd11a0c5ba5dbdd251271df746e8c,studies/g41/results/datum.csv,preserved,self,28
+G41,studies/g41/results/endgroup.csv,1665,621bc860cc85f402a39d5f83a717425547c2a806a3048f8e513e6189cc6ba2aa,studies/g41/results/endgroup.csv,preserved,self,29
+G41,studies/g41/results/fit-stack.csv,14128,5cdda9cba817d271800cd8cb203c66c9b7c913c76aa47d60ed6514bcfec144c2,studies/g41/results/fit-stack.csv,preserved,self,30
+G41,studies/g41/results/float.csv,6704,3275b960e501491cbf88feafef8a9cdc3b2ed5e8a8ef728d0aa054270a1d19d3,studies/g41/results/float.csv,preserved,self,31
+G41,studies/g41/results/foot-access.csv,8250,91ead3f7889c2b01c27abf80a7a86f5f4ef3ba3c5aef5af3542b5f0af9b211bd,studies/g41/results/foot-access.csv,preserved,self,32
+G41,studies/g41/results/foot-mass.csv,1720,5f8c5a3af6ba772ebd9242aca50b254ecc70b36adac0d145a932bba469249ca7,studies/g41/results/foot-mass.csv,preserved,self,33
+G41,studies/g41/results/four-climb.csv,11045,3db3d7065a97847c1753377693c2cc08e4f9e6e6b55f7f6dbcf027ca61aedbad,studies/g41/results/four-climb.csv,preserved,self,34
+G41,studies/g41/results/four-stop.csv,506575,eecec0e5e09d96e23e14de348799856bbc9fa8d2a48399ef4b9703542af6bbba,studies/g41/results/four-stop.csv,preserved,self,35
+G41,studies/g41/results/head.csv,14708,5a45629f9b65f3a55ba867860b8302a4e2d7482a13aa1b4e85a88cc4692b07d0,studies/g41/results/head.csv,preserved,self,36
+G41,studies/g41/results/install.csv,5501,1a6ea6c224375c2b5c0c7d3368f73e651dab427c0926236e1baa97d98644cdb6,studies/g41/results/install.csv,preserved,self,37
+G41,studies/g41/results/nut-land.csv,31521,84121b5b0068f2726328378068e1d79909e8daee09047da5eb14fbce05b20c54,studies/g41/results/nut-land.csv,preserved,self,38
+G41,studies/g41/results/passive-window.csv,2836,582e35f9b61988866b2979b4cb93413478d48adea180b4e37acf124b4acfc8e0,studies/g41/results/passive-window.csv,preserved,self,39
+G41,studies/g41/results/passive.csv,159814,9690f284dc3a86bc158e83e816795f940936fdf08ec3c6f1ac1e4fe00c9da6a6,studies/g41/results/passive.csv,preserved,self,40
+G41,studies/g41/results/plate-loss.csv,757,ca2f5f0dc74530ab34d58ee85b9fa64e2f5061ea03c0bc0d1352c2df067fccc2,studies/g41/results/plate-loss.csv,preserved,self,41
+G41,studies/g41/results/portal.csv,1738,0256533a91bba8c2c4610b7953fa49067a311cb6f773c3a0a012e5c2d82a8fc9,studies/g41/results/portal.csv,preserved,self,42
+G41,studies/g41/results/prying.csv,2016,af2cd97c7bcd15c61cbbd7fb454dc98fa41539ffce19a6e77b3557875920a454,studies/g41/results/prying.csv,preserved,self,43
+G41,studies/g41/results/radial.csv,22332,170abd9d4d6a99665f2210270cc955a5cfa1cbb4dda6c59da16f74f57d8dbfa1,studies/g41/results/radial.csv,preserved,self,44
+G41,studies/g41/results/reduced.csv,7396,075eefcd374113d6c5957aefccecf48e6825535bfbce779feadad79ff9430c2b,studies/g41/results/reduced.csv,preserved,self,45
+G41,studies/g41/results/registration.csv,2069,b5eec82bfd1d5ac9bc53cdae63904050bd1719f499f77e878ab8d6712a4f1429,studies/g41/results/registration.csv,preserved,self,46
+G41,studies/g41/results/sequence.csv,13314,502e9b20eab62d7595e7bcd7e99c58b068b2c465fc9ae107bb77bb30bdfa27d3,studies/g41/results/sequence.csv,preserved,self,47
+G41,studies/g41/results/shoulder.csv,689,1eb8e4183bc2c47862d7836f31cc93765736259a80c5b59e7dac4971303e748e,studies/g41/results/shoulder.csv,preserved,self,48
+G41,studies/g41/results/stock.csv,7706,a783fbd3a22c31b43e8f7f8b9942ab470ab4c601b251c5164e3c69a54ee2c104,studies/g41/results/stock.csv,preserved,self,49
+G41,studies/g41/results/stop-summary.csv,4771,82364c7935747c120f25d99b71420be93c5286cb61a6fe53d10984a8e1c917b0,studies/g41/results/stop-summary.csv,preserved,self,50
+G41,studies/g41/results/threads.csv,1134,5814b40a1636acd0d5634e5fd0121f11ab9ace39fbb4dfd6dba45fe4a7fa0406,studies/g41/results/threads.csv,preserved,self,51
+G41,studies/g41/results/trial.csv,26891,ea51a47264c13a0d268c622c2c2f7265130f60bda2e130e4b5660ec04a04ce43,studies/g41/results/trial.csv,preserved,self,52
+G41,studies/g41/results/twist.csv,4142,14a505a379a4088e5b7f15fcc47f2cf25c01d88f4fabe8e3354485da2ec5880a,studies/g41/results/twist.csv,preserved,self,53
+G41,studies/g41/results/two-reference.csv,771,86a08f42114a361606d5e3133430a34e1ef4db85098e9d658a066a70e1d01419,studies/g41/results/two-reference.csv,preserved,self,54
+G41,studies/g41/sequence.py,1981,e849d02add68bc8c0af7c9965ce1388b0322bd07aa712e35137f6a12311abbbc,studies/g41/sequence.py,preserved,self,55
+G41,studies/g41/verify.py,4254,83128c032410a182d164b6d688d39f721109b97866847cbb05658b48296bc83c,studies/g41/verify.py,preserved,self,56
+EE41,hardware/electrical/ee41/README.md,8266,814f2424d4d4b70e22ff95b26eee4680cb48c0e8cd33fa36f60a7afe51c19387,hardware/electrical/ee41/README.md,preserved,self,0
+EE41,hardware/electrical/ee41/budget.py,1878,40abf8eba80cea212ce850d3357efacbdbb61828c6f940b5142eaf9b2408c065,hardware/electrical/ee41/budget.py,preserved,self,1
+EE41,hardware/electrical/ee41/delta.csv,3995,e833b87ecab5b220f94007b522ea64c3e516baf5c8437dd45514c6ea199d2160,hardware/electrical/ee41/delta.csv,preserved,self,2
+EE41,hardware/electrical/ee41/drive.py,5381,72668be18eacdc1fb45228e5964ed883c646733d27be3a9bc56dfca96e016155,hardware/electrical/ee41/drive.py,preserved,self,3
+EE41,hardware/electrical/ee41/fit/inside.csv,751,3a90be9df0c064f3acb703efbd0945877188e5e9b4eda5d855c8b2cdf57ac92e,hardware/electrical/ee41/fit/inside.csv,preserved,self,4
+EE41,hardware/electrical/ee41/fit/margins.csv,383,341f44dc79f4264bdfa3282685cc00ae5c8c1b00ad38f5c56fc4bae5f900c4b2,hardware/electrical/ee41/fit/margins.csv,preserved,self,5
+EE41,hardware/electrical/ee41/fit/outer.csv,1052,4137d8327c51a490a2cd778cd5bc068076b829e96e53d53a1a703208f64b13cc,hardware/electrical/ee41/fit/outer.csv,preserved,self,6
+EE41,hardware/electrical/ee41/fit/pack_near.csv,34616,a815d3a3c6f8555500862c301856cf809258e5a0b3bd409e1451bcedf3c8a5f8,hardware/electrical/ee41/fit/pack_near.csv,preserved,self,7
+EE41,hardware/electrical/ee41/fit/packs.csv,484,1a25d737d77e9edfe7e638b1e53f1870cc899604dfc668009819939f2bb23170,hardware/electrical/ee41/fit/packs.csv,preserved,self,8
+EE41,hardware/electrical/ee41/fit/park.csv,364,324f7cb0d2b5069ff3aa54774917b268c337c3474b2ef4a0abd1d15a16ff6913,hardware/electrical/ee41/fit/park.csv,preserved,self,9
+EE41,hardware/electrical/ee41/fit/references.brep,22001,b799e527fb301f3f55030d8a11f676f57f8f67537622f6fc2342e59ad8dbbf5d,hardware/electrical/ee41/fit/references.brep,preserved,self,10
+EE41,hardware/electrical/ee41/fit/references.csv,483,5977cd18b6ae7cae4189eaece8f2276176b1c3a99fdcee0a26116d89721fe5f5,hardware/electrical/ee41/fit/references.csv,preserved,self,11
+EE41,hardware/electrical/ee41/fit/route.csv,3014,4bc89d0f95a8cbfe7ea77e56a32041ca05cdae697662610d7c85f30e3bd492ec,hardware/electrical/ee41/fit/route.csv,preserved,self,12
+EE41,hardware/electrical/ee41/fit/route_near.csv,355,8ff97cbcb1429378bd9910f624ba7b4c4222e549e9e526cccd9198bd2eea49de,hardware/electrical/ee41/fit/route_near.csv,preserved,self,13
+EE41,hardware/electrical/ee41/fit/station.brep,102892,d1965cb5b54b3f82da2612e6891609bccb8bce8e7337dacfe83a969a123a4f02,hardware/electrical/ee41/fit/station.brep,preserved,self,14
+EE41,hardware/electrical/ee41/fit/station.csv,817,a3017167d458f82a1582a89343ec44cf9b1f730766e59ac09d27f6194504d50c,hardware/electrical/ee41/fit/station.csv,preserved,self,15
+EE41,hardware/electrical/ee41/fit/station.step,468974,4b4815367150d76bb742fa68c727b83c49f12dd28ff4082b976578a134f18f36,hardware/electrical/ee41/fit/station.step,preserved,self,16
+EE41,hardware/electrical/ee41/fit/stroke.csv,1355,62e4301d0a62becc9a6a57d978e024c31547131644b8d781da9b074fe0cecc2d,hardware/electrical/ee41/fit/stroke.csv,preserved,self,17
+EE41,hardware/electrical/ee41/fit/tools.brep,39248,01d555bedee3983627f7f91b930750136b937e4e69ba7e421944d89bb8aab014,hardware/electrical/ee41/fit/tools.brep,preserved,self,18
+EE41,hardware/electrical/ee41/fit/tools.csv,1211,66aac343c5579183b4e019d232a40ee36505a68f3c58f4fcf3cd091815212b68,hardware/electrical/ee41/fit/tools.csv,preserved,self,19
+EE41,hardware/electrical/ee41/fixture.py,6688,514880de1e993a28ca44790be53bc518c9607fe50d3e0bb2ee729b521d956870,hardware/electrical/ee41/fixture.py,preserved,self,20
+EE41,hardware/electrical/ee41/g41/demand.csv,68298,40a9e9146b3ade35a243d03afaa16078469375e71cc4276c27a7278a54b65e25,hardware/electrical/ee41/g41/demand.csv,preserved,self,21
+EE41,hardware/electrical/ee41/g41/stop.csv,9038,56db2dccd1a838b6122d60eff6e8289c3f06870249afce2c675896c99269bb67,hardware/electrical/ee41/g41/stop.csv,preserved,self,22
+EE41,hardware/electrical/ee41/g41/upper.csv,2103,6dd726976f7674d54ba99863013033068b10b75d99761614dbb748467d638bdf,hardware/electrical/ee41/g41/upper.csv,preserved,self,23
+EE41,hardware/electrical/ee41/geometry.py,11597,5ec87d95131b590cd45d4c6d9320716a7e855c43b225ba1eac7069bc530b9c0c,hardware/electrical/ee41/geometry.py,preserved,self,24
+EE41,hardware/electrical/ee41/joint.py,2903,3e9bb2bca940a3f4baca342e3ff634e7cb00300de832a8623d8b83816df24044,hardware/electrical/ee41/joint.py,preserved,self,25
+EE41,hardware/electrical/ee41/mission/events.csv,31015,259e3c419e855c3445a8b029e60fab9a9959b72d583fd26b1cec3757cb64fcc1,hardware/electrical/ee41/mission/events.csv,preserved,self,26
+EE41,hardware/electrical/ee41/mission/fallback.csv,8410,7b954f6574352369405e5546c17e68958ceaa7df0dc6bf102a84a82a95e9f4ff,hardware/electrical/ee41/mission/fallback.csv,preserved,self,27
+EE41,hardware/electrical/ee41/mission/replacement.csv,1211,37958d08f94772d87960689470ba51030ecd762ad1615315f8801776386a9679,hardware/electrical/ee41/mission/replacement.csv,preserved,self,28
+EE41,hardware/electrical/ee41/mission/sorties.csv,29023,a584251570bd85e369d2a9026e62e885baf7e868392d8d83e725e914a0449bf2,hardware/electrical/ee41/mission/sorties.csv,preserved,self,29
+EE41,hardware/electrical/ee41/mission.py,5623,86300559b3f2af74eb5583869dbb777c8a277bc8ea161178255b6f8e98d1fd0b,hardware/electrical/ee41/mission.py,preserved,self,30
+EE41,hardware/electrical/ee41/peer/center.csv,809,05af70c4d12303052842a4e1b7d8c0a80e72df6f0b2b87ee9be1554c004c5368,hardware/electrical/ee41/peer/center.csv,preserved,self,31
+EE41,hardware/electrical/ee41/peer/combined.csv,2126,a8638cf6aa21a546a4bd00a7b21673e0c726403c01af486f1a394b18470b5b06,hardware/electrical/ee41/peer/combined.csv,preserved,self,32
+EE41,hardware/electrical/ee41/peer/entry.csv,742,c442e74e736697ca6610071d73fd85493b17865cb97d4b91179b043f3effd3d9,hardware/electrical/ee41/peer/entry.csv,preserved,self,33
+EE41,hardware/electrical/ee41/peer/inert.step,391843,7ebf94abf6793c9fcdfdb74de8df7d6885f1ba3241bc748591d8d3a162794c97,hardware/electrical/ee41/peer/inert.step,preserved,self,34
+EE41,hardware/electrical/ee41/peer/open.step,409899,6a5b6443193857254ff55e5e7a037c0a905f19be34c34b4e2d2a9c63a74e9ebe,hardware/electrical/ee41/peer/open.step,preserved,self,35
+EE41,hardware/electrical/ee41/peer/parked.step,403870,e973984f2d275a41e289b6265d36b33ac13499c1d591a53370451cdc0eedd36f,hardware/electrical/ee41/peer/parked.step,preserved,self,36
+EE41,hardware/electrical/ee41/peer/peer.csv,794,93e5153fb53fa544a6f93062f7001f8a0afb90eb353deafe81626d13ef054db9,hardware/electrical/ee41/peer/peer.csv,preserved,self,37
+EE41,hardware/electrical/ee41/peer/seat.csv,4960,0e98888417c70dad80b9041ae52c381eaa26c86c12e452ed3130b2d1ad245375,hardware/electrical/ee41/peer/seat.csv,preserved,self,38
+EE41,hardware/electrical/ee41/peer/states.csv,1354,7d8d1af41bb07a21800e96b92fdf6bc84fa8ced293df9d80cb905477fe7b370d,hardware/electrical/ee41/peer/states.csv,preserved,self,39
+EE41,hardware/electrical/ee41/peer.py,1620,4393211f987294cb97f842437cb3633eb6944c1b3ce7bd778fd760f19e82c7e8,hardware/electrical/ee41/peer.py,preserved,self,40
+EE41,hardware/electrical/ee41/power.md,11679,bf6b41faf8bd01aaabc4ed5fac9189a07334502042ea42610c68ba1af52f0052,hardware/electrical/ee41/power.md,preserved,self,41
+EE41,hardware/electrical/ee41/service.md,7609,6aa12c1790b1ad5e19593f37bde2308887c75f1a84765b74e2fb99a7b319baff,hardware/electrical/ee41/service.md,preserved,self,42
+EE41,hardware/electrical/ee41/verify.py,3552,157a13bd4c309164bfff3e28d820ffbe3c2d79ae8be8b24804c2935fb3bb09c3,hardware/electrical/ee41/verify.py,preserved,self,43
+L19,G41-delta.brep,1794262,48396382119cc00f47e0a5a76026f7d6063c2b1e1b181e21dd9db202bc61b58b,hardware/head/h48/l19/G41-delta.brep,preserved,self,0
+L19,G41-delta.step,4794935,7c18b6912c192f34d312c63a0aa4768a79184ed3f82a879d63fb24f1753526eb,hardware/head/h48/l19/G41-delta.step,preserved,self,1
+L19,G41-delta.txt,405,cb20ec438db0ecc287df54a896da8c41b3655291ba6cb21e9d3d845c448da83d,hardware/head/h48/l19/G41-delta.txt,preserved,self,2
+L19,G41-exchange.csv,1978,34291ff5f45ae04da1669fcb467699c99a3c8a1e6135784c97f303cd1d377020,hardware/head/h48/l19/G41-exchange.csv,preserved,self,3
+L19,G41-fit.csv,27857,3ad2101cf11bdaa34ad81469221647f6c4d31458f3272875c2e0f0d06e9c2d81,hardware/head/h48/l19/G41-fit.csv,preserved,self,4
+L19,G41-installed.csv,3921,0377efc430da6770e628b7f3d89b6b860b890caa9aefe20b10cfda7248ab798d,hardware/head/h48/l19/G41-installed.csv,preserved,self,5
+L19,G41-sequence.csv,2824,5dc885260afa5f67c9ed750a5b762a065e60d8d2fbd87804a9bfeafb1468fe2d,hardware/head/h48/l19/G41-sequence.csv,preserved,self,6
+L19,G41-trial.zip,2524894,d8fee88115031dc967bc014780424be96281e2d09162e7da9d04eea3da3e76c0,hardware/head/h48/l19/G41-trial.zip,preserved,self,7
+L19,INTERFACE.md,1564,5b10c338c1222bab586f918be7aad837a9fadb3454cf9c4e7fb2de1d98df31af,hardware/head/h48/l19/INTERFACE.md,preserved,self,8
+L19,README.md,5595,cab53e007c037904435df4d4c8540b8c513cd74ffef020f40e6364f3a678776e,hardware/head/h48/l19/README.md,preserved,self,9
+L19,REPLAY.md,4520,1683fd0b0b3703498b6f1be916d894317a36644cbcbca834657b12009f585dda,,excluded,,10
+L19,SERVICE.md,10345,dda4ead6b9aec31039440e57693654f96a7a88167da486f772470a0d6f9797a7,hardware/head/h48/l19/SERVICE.md,preserved,self,11
+L19,SPARK-1-L19-G41.png,335964,4896f51cda2fad14f0071126dad6270cab8ea9a50eafcdc7ddb4ff907fe8190e,hardware/head/h48/l19/SPARK-1-L19-G41.png,preserved,self,12
+L19,SPARK-1-L19.png,324065,80c374301230e934d540aedd4ab6b0d98a830a423934cf6c0635e0621914d085,hardware/head/h48/l19/SPARK-1-L19.png,preserved,self,13
+L19,YAW.md,7053,af983446be1ce852484e516560406b39fa14f5cdafd913d4d70509bc64bc9134,hardware/head/h48/l19/YAW.md,preserved,self,14
+L19,access.csv,3639,1e1f6a769e21d58dc32b136027828d9468bf6c3b9a19f93c1ad2b4eae9efbb0d,hardware/head/h48/l19/access.csv,preserved,self,15
+L19,adapter.py,4901,b7fbe55adb5a1dbb10b168744fd7afd5611048c8c3a083e63ee1f2957ce9231a,hardware/head/h48/l19/adapter.py,preserved,self,16
+L19,adaptive.csv,1149,8ebed4f5da33946943dcf8025ac54689cd4f84a4ece04e1e88b61c4bb3b670d5,hardware/head/h48/l19/adaptive.csv,preserved,self,17
+L19,adaptive.py,799,40bea3de4ac947d92b840e87e72a4b05ba20c6f48a1b3c49b74bcb82c634ca98,hardware/head/h48/l19/adaptive.py,preserved,self,18
+L19,bearing.csv,905,0076114cd2cd8195f1f8891d637ce7d3c3491732b55656ffa86fb75d6173f2fb,hardware/head/h48/l19/bearing.csv,preserved,self,19
+L19,core.py,3253,44cec6479d07d05c018911f37f7b385007decdb32b41e4242e4113fd77de7e00,hardware/head/h48/l19/core.py,preserved,self,20
+L19,delta.csv,7269,c9948f0a67b372dce6cb83dfffbe97ad1e7a38b14ae183b57e481dd29eb57edb,hardware/head/h48/l19/delta.csv,preserved,self,21
+L19,delta.py,3853,46a803b21ebe7ec3b478c0c8a5312da0af6d1da503b5c39c290dfbdab5693c5e,hardware/head/h48/l19/delta.py,preserved,self,22
+L19,exchange.csv,2411,ae38d86387efccdccacd98eb9fa417efdd694408a6d42b7ab125bc6d0255e668,hardware/head/h48/l19/exchange.csv,preserved,self,23
+L19,fit.csv,6330,d21830da4d353b3b0f26d16821ff77684cfa403bcb23720e093af247b53f233f,hardware/head/h48/l19/fit.csv,preserved,self,24
+L19,gap.csv,1203,9c1c24c83c03962191882c3c64739a68ec55dbfba7018f4b9daa00f83667e87e,hardware/head/h48/l19/gap.csv,preserved,self,25
+L19,hardware.brep,2184040,d0968810e290ccd9c261dda5bf81d5d5908fbfdfe85b4be39e5f9d45460b9aea,hardware/head/h48/l19/hardware.brep,preserved,self,26
+L19,hardware.step,6143340,a3cb741f86fe16b66df4a377aecaca5fd42e46dcfadd29a55c9d4b678574f453,hardware/head/h48/l19/hardware.step,preserved,self,27
+L19,hardware.txt,638,72ebca3c133914d7af6116ea70bcd2c03181d66a7c148cbcc6de82ff63365a78,hardware/head/h48/l19/hardware.txt,preserved,self,28
+L19,installed.csv,4896,07a21145356cd113ae91a532bae11ff6e5edc3c2ff5d73ca38d5f08423095be1,hardware/head/h48/l19/installed.csv,preserved,self,29
+L19,integrated.zip,2647839,4d9c4e8b2eb78cab5b657fd78bc69a706f3c643d47221206f41c01bbbb7291ad,hardware/head/h48/l19/integrated.zip,preserved,self,30
+L19,loads.csv,3285,7706e28ec59fa2d48366a39fc7bb82fb845e8aa866a3c2e06c6210a79a5208e6,hardware/head/h48/l19/loads.csv,preserved,self,31
+L19,mass.csv,1344,c820636b50e5ba471d59257150cfa0939e3e343b8d84a03f85e1258f84fed05d,hardware/head/h48/l19/mass.csv,preserved,self,32
+L19,model.py,5663,dc81d72f938f390dec712b2b9e1c51d752baba3c98e598fa671045f4f917b43a,hardware/head/h48/l19/model.py,preserved,self,33
+L19,modified.csv,291,2a226130cf87435f62e0a1ad6867def13d0f8f4ce489c67a3b35c357b47ca454,hardware/head/h48/l19/modified.csv,preserved,self,34
+L19,motor.csv,576,87626f88ebc6c054d9f56b29667cd7975458dd851430cd6030a2e6dafb9819be,hardware/head/h48/l19/motor.csv,preserved,self,35
+L19,peer.csv,47449,01ffc92f3b186f038cea5736d41556154ea1b39d9814426ad0f88915868acf6f,hardware/head/h48/l19/peer.csv,preserved,self,36
+L19,peers/Cradle.csv,8584,9a65e212fd09bdefeb3967a533113ec61de9e4452c7c60a22633ad35911aa1cd,studies/g41/results/Cradle.csv,same study set,self,37
+L19,peers/Cradle.zip,436789,4002ec7b09bd00bfc012a7f04bbad13ea0e1030a37e2f8fd4da5076ade97e687,studies/g41/results/Cradle.zip,same study set,self,38
+L19,peers/tower.csv,41977,fb551b281f560124e77376ff85abbc3edd4a2a54cc51b368f00352b073709430,studies/s41/results/tower.csv,same study set,self,39
+L19,peers/tower.zip,2510306,defd52fad5092654bc9c91c4a37a15aab9c7bd2fa6d0b99453cedb453d30f329,studies/s41/results/tower.zip,same study set,self,40
+L19,retained.zip,2571287,558d43a77d5c2c85e68187f00dc0463b0b1b115dbf47131299cdce2384037ced,hardware/head/h48/l19/retained.zip,preserved,self,41
+L19,screen.py,5009,790f90f4df68170dfba72f40bb31c156d29f1d99bc1c3cb8da7b84a66c6ba815,hardware/head/h48/l19/screen.py,preserved,self,42
+L19,sequence.py,2362,e1fc643da29e9a70c2b95e651a39244ac357d870f60a62b5bbc1629df475b08b,hardware/head/h48/l19/sequence.py,preserved,self,43
+L19,upper-source.csv,26043,7456e92babc276311bf43b6921f5e68ae2881ec5297ff9778c3654bd97a9963f,hardware/head/h48/l13/results/old.csv,pinned R39,242759aabd9d43e75986785785afe4fbe366af1d,44
+L19,validate.py,5311,e736ebbe1a9854481051f95bace292864989593a6a8633a42392db677a3dabde,hardware/head/h48/l19/validate.py,preserved,self,45
+L19,verify.py,692,2bbe2c59098bb72005bd3c4e34496dc9f023592841ac0860a48b8c652cff87b8,hardware/head/h48/l19/verify.py,preserved,self,46
+L19,view.py,4053,a4c161756ad5d265f1ae5fca8bc3d94adc99caf335bcbc7cd353f1d15778c56f,hardware/head/h48/l19/view.py,preserved,self,47
+L19,viewG.py,4213,30bc6c077af440a4ad56830157c019678d2f4c2f1a102d583b8e7ae669c1ce6c,hardware/head/h48/l19/viewG.py,preserved,self,48
+L19,yaw-fit.csv,4560,aaa7ee431e37b11fae047b51120ebe97425fb68421b951f7f089dcfad0d45136,hardware/head/h48/l19/yaw-fit.csv,preserved,self,49
+L19,yaw-reserves.brep,99187,c2022fc55830e1b80be7a2b58976d3ae8863b2e2666994f75fb6ec3a44ba1f7b,hardware/head/h48/l19/yaw-reserves.brep,preserved,self,50
+L19,yaw-reserves.step,222794,7f3514da71bac9139997647374a1f4de5c3526813d64b970c9f9be5b22154249,hardware/head/h48/l19/yaw-reserves.step,preserved,self,51
+L19,yaw-reserves.txt,99,ab24ea0557196a0f872bcef3c2bbcb1ec2a1a30f201b3ba8e4c8a78d859bac52,hardware/head/h48/l19/yaw-reserves.txt,preserved,self,52
+L19,yaw.py,2042,05272cdc757a1d29eb22c4272b9f2e069509c19d97cb9a16452a3ad8d5026cc8,hardware/head/h48/l19/yaw.py,preserved,self,53
+R45,G41-replay.csv,22782,fac4b8e5018ec9cb37040896d9523a27653abf13cd02f8cb2ad16824469203d2,studies/r45/G41-replay.csv,preserved,self,0
+R45,HANDOFF.md,6291,0a2bdca84a1016de2718289533e1095adb212760fc06812beff2306adc66ef44,studies/r45/HANDOFF.md,preserved,self,1
+R45,README.md,3987,4eea17c59eb9876bc87533b4561a406bd06966fdb19a252b409cd330114636a0,studies/r45/README.md,preserved,self,2
+R45,SHA256SUMS,3093,7c4f41bf3fee47e3dbed2528eda8ef54eabd44cfcec9f0598746c25963831c1d,studies/r45/SHA256SUMS,preserved,self,3
+R45,access.csv,1544,f556c2039967f632fc797be23c545660b29b5fbbe36638f28c07299f68aba4ec,studies/r45/access.csv,preserved,self,4
+R45,bed/audit.py,5882,3916578c8b5b93e7afcd99b99020e51c4398de89238bb4eabb14e4de82d42c4f,studies/r45/bed/audit.py,preserved,self,5
+R45,bed/results.txt,1963,0451447026f6202c6ddd77b456d26e9c5a6c278073bbf8079f57b96c9fe4007a,studies/r45/bed/results.txt,preserved,self,6
+R45,cross.csv,1857,877bbe836ff735b04011f510b9db7a12aef2ea2658699bb5548ff7009c659c17,studies/r45/cross.csv,preserved,self,7
+R45,electrical/check.py,4823,fb04b31ae800e26a445e9cf7d4c13ad11793fd201fc4dbaed5f72e1210048454,studies/r45/electrical/check.py,preserved,self,8
+R45,electrical/results.md,3741,0423258340fd82f770e0217db0883f34c42b26de2e837c25e7c418ac3c168d36,studies/r45/electrical/results.md,preserved,self,9
+R45,g-log.txt,552,656c6f9ab2474b50f3ce5d8aec0dda233486d1f289f8b0197ff1aee67efcee6a,studies/r45/g-log.txt,preserved,self,10
+R45,gates.py,3778,49d18fe24bac9dd67eee5cc92f5b75ad60f696cffa02dcd2e8d36b81091b61b0,studies/r45/gates.py,preserved,self,11
+R45,gates.txt,981,fbb9539f7e656d9920789a98ac7278e3b70bfcbc90ce23094fa7cf50263a848c,studies/r45/gates.txt,preserved,self,12
+R45,gcheck.py,4455,3541fc446642ab3dbc91287d75eba2cc1792914498792efa212c8e2a14024f0f,studies/r45/gcheck.py,preserved,self,13
+R45,hcheck.py,1108,10dd6da40bf2eceb8f26c708c32effc3c27064dfb8b2ce89c8a117d0169a8662,studies/r45/hcheck.py,preserved,self,14
+R45,head/audit.py,3271,50bbc42220031cdc8c6025f5046efeaf50b9bc6f82dd3277570222c6d0c90660,studies/r45/head/audit.py,preserved,self,15
+R45,head/brep.txt,515,0dac7c1031c4434d93c556b470dcfe507acf5e80c6583bb4618f7d43291d3fa6,studies/r45/head/brep.txt,preserved,self,16
+R45,head/limits.csv,327,6e551c75604aa05dd4d0670ed2fc9b1f9b05539314a5a9c83fc6e3961063f808,studies/r45/head/limits.csv,preserved,self,17
+R45,head/results.txt,1711,5059e9905fb85a664dd204d2b04457bb25034c3293115e341aaf9f77ec3a8295,studies/r45/head/results.txt,preserved,self,18
+R45,host.csv,633,1c567c2ad6393f2a5b2344a9f85aba70569172183ab1938063d6a5389401f7d5,studies/r45/host.csv,preserved,self,19
+R45,inputs.csv,1261,ef60b485659b8e63458630c9bf74b86fd437c399c9bcf539cbcd442175b7f733,studies/r45/inputs.csv,preserved,self,20
+R45,joint/check.py,4685,0b0166c9c7310b9352d28144120d5e61fd449a90c68bf4e8d2ab2e2452811439,studies/r45/joint/check.py,preserved,self,21
+R45,joint/results.md,4201,793ae512c30af7da75cc93ac67dd78f55ccdee73178260ad2b0e06da323be108,studies/r45/joint/results.md,preserved,self,22
+R45,lower-fit.csv,280,0e470e4445f5caf1fa87083d60846cef108c1dffadf2968af218d4556e1b48cb,studies/r45/lower-fit.csv,preserved,self,23
+R45,pack-witnesses.csv,369,276c8e9e55fd14faf248e26d7d5392008a2cf8e8d3a5ed594fcc799040842415,studies/r45/pack-witnesses.csv,preserved,self,24
+R45,packet.py,2573,07abaee14c68851d36082a480233ee49829ba27ab9917b63bd61824793bf81e2,studies/r45/packet.py,preserved,self,25
+R45,packfit.py,1375,4d43ea4ac784d70087958df2f7332590ce335e606cd9379a6f0d6b9b0f1fe783,studies/r45/packfit.py,preserved,self,26
+R45,packfit.txt,603,16fa07112402d02b89849b328a3aa87914816afd340602d6f2b4acf964ad70ef,studies/r45/packfit.txt,preserved,self,27
+R45,panel/check.py,7907,49b60af232e14f023993b2e97308ee1d7240ecac4cac6d23a4379888e1bcb908,studies/r45/panel/check.py,preserved,self,28
+R45,panel/results.txt,1504,97658f05f2fd2ed14a4d7602f1bee4de647615e592bdcd503bdd20c4234ac466,studies/r45/panel/results.txt,preserved,self,29
+R45,peer-log.txt,433,7298c8a24e4cb64d5cb67b11416ed3307647c95d13418919b6f503236029ff09,studies/r45/peer-log.txt,preserved,self,30
+R45,peers.py,4203,d22b5893d0d34e96753296f461c98345d035dab543f2e24cd5f43bb7f8475be4,studies/r45/peers.py,preserved,self,31
+R45,remote.csv,10605,89b69b7a63c95e16f8757cc022ddbf2861f1788af022eb64576d01f18d7e83f6,studies/r45/remote.csv,preserved,self,32
+R45,service/check.py,5035,5ce5ab130e466961d2d0db207a99bda93f32f148ec566541c5e6642df8b6fa80,studies/r45/service/check.py,preserved,self,33
+R45,service/results.txt,1864,49a476457d33f73be7eff5e07c5a244ed232bdb068ea7c102c5076254c7046ce,studies/r45/service/results.txt,preserved,self,34
+R45,sources.md,4361,c3e9111002272b8a9967a6fcb2fc6b45236ffa1b48b85ed51657e5b0ff51a2eb,studies/r45/sources.md,preserved,self,35
+R45,support-log.txt,1778,ecf983b3cd7687cf5c21184c6d67b6e3866f3aaf6b0c4b8774bef136462a3e34,studies/r45/support-log.txt,preserved,self,36
+R45,support.csv,452,86f9e86b4bff17b62d843505e10313a12b89a343503abd9e4300e3cf51f09ca2,studies/r45/support.csv,preserved,self,37
+R45,support.py,3741,63892d09949f550ee11e1e8f871d4b56e147ac7eeb755346fb99ea3ac605f2ba,studies/r45/support.py,preserved,self,38
+R45,verify.py,2568,2660b16b6ef7947ebe265ca59ac2d9f6a75d0de2aeef9e54952ea4f6dbede992,studies/r45/verify.py,preserved,self,39

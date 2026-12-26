@@ -1,0 +1,543 @@
+scope,type,id,lot,qty,unit,reference_USD,detail,basis,sha256,release
+U,LOT,P1,,1,each,TBD,"6061 plate 300 x 300 x 12.7 / flatness and capture, through holes and underside spot faces",studies/s39/results/parts.csv,,0
+U,LOT,P2,,4,each,TBD,"M5 x 40 socket reference / 14 gross engagement, 4 mm nominal hole remainder, end tap and ligament open",studies/s39/results/parts.csv,,0
+U,LOT,R1,,5200,mm,68.12,"20-2020 slotted section, stock mm / 18 local cuts. Compare profile and fit. Add three cut charges separately.",https://8020.net/20-2020.html,,0
+U,LOT,R2,,28,each,36.68,14060 corner reference / independent dimension and tool confirmation including tabs,https://8020.net/14060.html,,0
+U,LOT,R3,,56,set,50.40,"75-3581 M5 with 14122, pair / 112 installed pieces in 56 packs, verify screw, no extra nuts",https://8020.net/75-3581.html,,0
+U,LOT,S1,,16,each,TBD,"16 repeated aluminum blocks 15.6 x 31.36 x 30 / match drilling jig and clamping seat, treat all as single fabrication lot",studies/s39/results/stations.csv,,0
+U,LOT,S2,,16,each,TBD,"SHF-M4-25-A2 transverse locating stud comparison / no shear rating credit, confirm root and projection, seat jam and torque",https://accu-components.com/us/torx-head-flat-point-set-grub-screws/658485-SHF-M4-25-A2,,0
+U,LOT,S3,,32,each,TBD,"M5 x 30 button fastener / gauge only, 9.32 x 2.75 head, verify engagement at slot",studies/s39/results/parts.csv,,0
+U,LOT,S4,,36,each,13.32,"14122 slot nut reference outside R3 / 32 tab plus four carrier, check thickness and pullout",https://8020.net/14122.html,,0
+U,LOT,S5,,8,each,TBD,"eight original PETG exterior mesh studies / same geometry once, weighed yield, supports and slicer open",studies/s39/results/skin.csv,,0
+U,LOT,S6,,16,each,TBD,"captive M3 special 11 overall, major 3.5 / reduced shank 2, head 6 x 1, no generic matching fastener verified",studies/s39/results/parts.csv,,0
+U,LOT,S7,,16,each,TBD,retainer OD 5.6 x 0.45 / mate S6 only after retention and removal tests,studies/s39/results/parts.csv,,0
+U,LOT,C1,,1,each,TBD,"controller backing 215 x 106 x 6 / machine spot and tap loose, gauge heads before trial",studies/s39/results/parts.csv,,0
+U,LOT,C2,,2,each,TBD,19.05 x 19.05 x 96 upright / cross-axis blind depth and runout review,studies/s39/results/parts.csv,,0
+U,LOT,C3,,2,each,TBD,124 x 31.75 x 4 relieved strap / machine as pair and check head lands,studies/s39/results/parts.csv,,0
+U,LOT,C4,,2,each,TBD,"20 x 31.75 x 20 front lug / two offset through taps per lug, no central vertical tap",studies/s39/results/parts.csv,,0
+U,LOT,C5,,8,each,TBD,"pgb 007991101004000123 M4 x 12 010.9 / HEX2.5 reduced head capacity, dimensions only, purchase qty here is loose demand",https://www.pgb-europe.com/en-gb/204575/hex-sock-scr-010-9-iso10642-m4x12-zp,,0
+U,LOT,C6,,2,each,TBD,pgb 007991100005000103 M5 x 10 010.9 / HEX3 same restrictions,https://www.pgb-europe.com/en-gb/204157/hex-socket-scr-010-9-ft-iso10642-m5x10,,0
+U,LOT,C7,,4,each,TBD,"pgb 007991100005000163 M5 x 16 010.9 / HEX3 same restrictions, carton 500 not costed",https://www.pgb-europe.com/en-gb/204163/innensechsschraube-010-9-vg-d7991-m-5x16,,0
+U,LOT,C8,,2,each,TBD,"M5 x 25 socket envelope / M5 head 8.75 x 5, verify against slot and driver",studies/s39/results/parts.csv,,0
+U,LOT,C9,,4,each,TBD,"M4 x 8 socket envelope / 5 nominal engagement, 1 bottom margin only",studies/s39/results/parts.csv,,0
+U,LOT,C10,,1,each,TBD,"unpowered E-2D-F3 fit dummy only / mechanical blank to represent assumed depth, no purchase of controller",https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=12,,0
+U,BLANK,24273,P1,1,blank,224.3,"300 square by 12.7. Edge stock 4.8 total, thickness assumed as delivered.",https://www.onlinemetals.com/en/buy/aluminum/0-5-aluminum-plate-6061-t651-domestic/pid/24273,,0
+U,BLANK,1174,S1,1,blank,29.06,"16 x 30, 3 kerf each leaves 81.6. Confirm nominal 0.275 and 0.39 total cross trim.",https://www.onlinemetals.com/en/buy/aluminum/0-625-x-1-25-aluminum-rectangle-bar-6061-t6511-extruded/pid/1174,,0
+U,BLANK,24271,C1 + C3,1,blank,112.15,"215 x 106 and two 124 x 31.75 rows, machine 6 and 4 thick.",https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-6061-t651-domestic/pid/24271,,0
+U,BLANK,1115,C2,1,blank,10.28,2 x 96. Nominal 19.05 faces without cleanup.,https://www.onlinemetals.com/en/buy/aluminum/0-75-aluminum-square-bar-6061-t6511-extruded/pid/1115,,0
+U,BLANK,17673,C4,1,blank,23.02,2 x 20. Trim 25.4 to 20. Check as received width 31.75.,https://www.onlinemetals.com/en/buy/aluminum/1-x-1-25-alum-rectangle-bar-6061-t6511-extruded/pid/17673,,0
+U,CUT,1,R1,1,supplier cut,3.00,Planned local cuts in mm 657 657 230 230,studies/s39/results/cuts.csv,,0
+U,CUT,2,R1,1,supplier cut,3.00,Planned local cuts in mm 657 657 230 230,studies/s39/results/cuts.csv,,0
+U,CUT,3,R1,1,supplier cut,3.00,Planned local cuts in mm 230 230 220 220 104 104 104 104 104 104,studies/s39/results/cuts.csv,,0
+PETG,PLATE,practice_34_R_-Y,offboard,1,mesh,,practice_34_R.stl / 5.14 g / 700 s / tool T0,studies/s39/results/skin.zip,891bef6c991ffdff8ce8fb47fdc5e6cfe4bd67b195f4531d12658f86bcdef821,0
+PETG,PLATE,practice_85_L_+Y,offboard,1,mesh,,practice_85_L.stl / 9.05 g / 1097 s / tool T0,studies/s39/results/skin.zip,ee0aea8ccde6945daf1df0e230076ea0f945048c43405e35937685177a2f080b,0
+PETG,PLATE,Fit_IO14_S_skin_L_+Z,S5,1,mesh,,Fit_IO14_S_skin_L.stl / 105.92 g / 11715 s / tool T0,studies/s39-kit/results/upright.zip,07bdddaab7bf1eac8fb570d4af50d28dac9e3e736e762866960fb7e637835d7b,0
+PETG,PLATE,Fit_IO14_S_skin_R_+Z,S5,1,mesh,,Fit_IO14_S_skin_R.stl / 105.89 g / 11621 s / tool T0,studies/s39-kit/results/upright.zip,9a2484c6ad22dab4ac674cb91efdbf421815d6660df5172f9c3ebf74356d3619,0
+PETG,PLATE,Fit_T8_U1_front_L_+Z,S5,1,mesh,,Fit_T8_U1_front_L.stl / 102.15 g / 11490 s / tool T0,studies/s39-kit/results/upright.zip,014e64ecd002502a6a7e5ea1551743cb8528b0aaaad266587ce3040a0a62e6bb,0
+PETG,PLATE,Fit_T8_U1_front_R_+Z,S5,1,mesh,,Fit_T8_U1_front_R.stl / 101.98 g / 11644 s / tool T0,studies/s39-kit/results/upright.zip,229dc49ecf51b8da9288f8ec07d9b0d2d60b41911034487b59f527b809d048eb,0
+PETG,PLATE,J11_SL_panel_+Z,S5,1,mesh,,J11_SL_panel.stl / 159.95 g / 17052 s / tool T0,studies/s39-kit/results/upright.zip,89dd9fcf874d76e2041e376f5c735db9705e086fea5a12e398646d60202f8e8c,0
+PETG,PLATE,J11_TL_panel_+Z,S5,1,mesh,,J11_TL_panel.stl / 94.17 g / 10521 s / tool T0,studies/s39-kit/results/upright.zip,3b05d3ce7f39035b61b568f559dff2a73736263702bfe7c49d2537551058d056,0
+PETG,PLATE,J11_SR_panel_+Z,S5,1,mesh,,J11_SR_panel.stl / 160.07 g / 17380 s / tool T0,studies/s39-kit/results/upright.zip,4f217c22fe9bb2443ce2dccfce2d42301d5404a2fa9f7969fb275e441dd1ec47,0
+PETG,PLATE,J11_TR_panel_+Z,S5,1,mesh,,J11_TR_panel.stl / 93.51 g / 10563 s / tool T0,studies/s39-kit/results/upright.zip,f9514c12eb1c96580205f5eeccc1792497472dae6ab16f92dd307a457edfa613,0
+PETG,PLATE,section_34_+Z,offboard,1,mesh,,section_34.stl / 6.12 g / 2880 s / tool T0,studies/s39-kit/results/sections.zip,dbc27450485da71cd518eade5572117c35c9fcfc5b08b7aa192610a7f4126be5,0
+PETG,PLATE,section_85_+Z,offboard,1,mesh,,section_85.stl / 10.5 g / 5113 s / tool T0,studies/s39-kit/results/sections.zip,a45c0937c49abbaeb521ddf6f4f252d1da4d34f549fcd2decd6a1f0e1e1a1e02,0
+PETG,PLATE,section_96_+Z,offboard,1,mesh,,section_96.stl / 11.43 g / 5585 s / tool T0,studies/s39-kit/results/sections.zip,67f9127756e60f1c946dac658f49bbf59ed36463b2b69ce9ad41354591b31489,0
+PETG,SCENARIO,PETG,S5 and coupons,2,kg spool,43.98,"USD 43.98 one color with 20% excess, material only. Print rejects, color and real supports open.",procurement/filament/prices.csv,,0
+U,LOT,A0,,1,each,TBD,"400 square ×12.7 host patch, 4 holes Ø10.5, no substrate",,,0
+U,LOT,A1,,4,each,TBD,M10×50 ISO coarse 8.8 hex BR10X50FCLZ,https://belmetric.com/content/A-PDF_Drawings/BR10X50FCLZ.pdf,,0
+U,LOT,A2,,8,each,TBD,"M10 hardened plain washer WFHV10CLZ, one each side",https://belmetric.com/content/A-PDF_Drawings/WFHV10CLZ.pdf,,0
+U,LOT,A3,,4,each,TBD,"M10 prevailing hex, grade 10, height 11.5 proxy HNHN-M10-C10-Z",https://accu-components.com/us/high-nylon-locking-nuts/495564-HNHN-M10-C10-Z,,0
+B,LOT,R1,,2100,mm,27.51,"One 2100 stock. 657 ×2, 230 ×3, kerf 3 ×5, 81 offcut",https://8020.net/20-2020.html,,0
+B,LOT,R2,,6,each,7.86,14060 angle envelopes,https://8020.net/14060.html,,0
+B,LOT,R3,,12,set,10.80,One M5×8 plus one slide nut each,https://8020.net/75-3581.html,,0
+B,LOT,CUT,,1,cut,3.00,Supplier cut per stock length,https://8020.net/20-2020.html,,0
+B,LOT,bed,,4,each,TBD,"380 × 19.05 × 12.7 rails, two primary and two separate catches",results/bed.csv,,0
+B,LOT,end,,2,each,TBD,380 × 19.05 × 38.1 opposed end stops,results/bed.csv,,0
+B,LOT,cap,,8,each,TBD,60 × 19.05 × 6.35 bridges,results/bed.csv,,0
+B,LOT,shoe_P,,8,each,TBD,22.225 × 15.875 × 19.05 spacers,results/bed.csv,,0
+B,LOT,shoe_S,,8,each,TBD,25.4 × 15.875 × 19.05 spacers,results/bed.csv,,0
+B,LOT,bolt,,16,each,TBD,"M6 ×60 hex across flats 10 height 4, thread start TBD",results/bed.csv,,0
+B,LOT,over,,16,each,TBD,M6 upper washer Ø6.4 ×12 ×1.6,results/bed.csv,,0
+B,LOT,under,,16,each,TBD,M6 lower washer Ø6.4 ×12 ×1.6,results/bed.csv,,0
+B,LOT,nut,,16,each,TBD,"M6 hex 10 AF ×6, locking unresolved",results/bed.csv,,0
+U,CAD,post-1_-1,R1,1,solid,,tower 1 / frame / -72.00000 -135.00000 208.00000 -52.00000 -115.00000 865.00000,results/tower.csv,,0
+U,CAD,floor_M5_-1_-1,P2,1,solid,,tower 2 / base / -66.25000 -129.25000 177.00000 -57.75000 -120.75000 222.00000,results/tower.csv,,0
+U,CAD,post-1_1,R1,1,solid,,tower 3 / frame / -72.00000 115.00000 208.00000 -52.00000 135.00000 865.00000,results/tower.csv,,0
+U,CAD,floor_M5_-1_1,P2,1,solid,,tower 4 / base / -66.25000 120.75000 177.00000 -57.75000 129.25000 222.00000,results/tower.csv,,0
+U,CAD,post1_-1,R1,1,solid,,tower 5 / frame / 52.00000 -135.00000 208.00000 72.00000 -115.00000 865.00000,results/tower.csv,,0
+U,CAD,floor_M5_1_-1,P2,1,solid,,tower 6 / base / 57.75000 -129.25000 177.00000 66.25000 -120.75000 222.00000,results/tower.csv,,0
+U,CAD,post1_1,R1,1,solid,,tower 7 / frame / 52.00000 115.00000 208.00000 72.00000 135.00000 865.00000,results/tower.csv,,0
+U,CAD,floor_M5_1_1,P2,1,solid,,tower 8 / base / 57.75000 120.75000 177.00000 66.25000 129.25000 222.00000,results/tower.csv,,0
+U,CAD,bench_plate,P1,1,solid,,tower 9 / base / -150.00000 -150.00000 175.30000 150.00000 150.00000 188.00000,results/tower.csv,,0
+U,CAD,skid-1,R1,1,solid,,tower 10 / base / -110.00000 -135.00000 188.00000 110.00000 -115.00000 208.00000,results/tower.csv,,0
+U,CAD,skid1,R1,1,solid,,tower 11 / base / -110.00000 115.00000 188.00000 110.00000 135.00000 208.00000,results/tower.csv,,0
+U,CAD,rib_-1_218,R1,1,solid,,tower 12 / frame / -72.00000 -115.00000 208.00000 -52.00000 115.00000 228.00000,results/tower.csv,,0
+U,CAD,beam_-1_218,R1,1,solid,,tower 13 / frame / -52.00000 -135.00000 208.00000 52.00000 -115.00000 228.00000,results/tower.csv,,0
+U,CAD,rib_1_218,R1,1,solid,,tower 14 / frame / 52.00000 -115.00000 208.00000 72.00000 115.00000 228.00000,results/tower.csv,,0
+U,CAD,beam_1_218,R1,1,solid,,tower 15 / frame / -52.00000 115.00000 208.00000 52.00000 135.00000 228.00000,results/tower.csv,,0
+U,CAD,rib_-1_415,R1,1,solid,,tower 16 / frame / -72.00000 -115.00000 405.00000 -52.00000 115.00000 425.00000,results/tower.csv,,0
+U,CAD,beam_-1_415,R1,1,solid,,tower 17 / frame / -52.00000 -135.00000 405.00000 52.00000 -115.00000 425.00000,results/tower.csv,,0
+U,CAD,rib_1_415,R1,1,solid,,tower 18 / frame / 52.00000 -115.00000 405.00000 72.00000 115.00000 425.00000,results/tower.csv,,0
+U,CAD,beam_1_415,R1,1,solid,,tower 19 / frame / -52.00000 115.00000 405.00000 52.00000 135.00000 425.00000,results/tower.csv,,0
+U,CAD,rib_-1_855,R1,1,solid,,tower 20 / frame / -72.00000 -115.00000 845.00000 -52.00000 115.00000 865.00000,results/tower.csv,,0
+U,CAD,beam_-1_855,R1,1,solid,,tower 21 / frame / -52.00000 -135.00000 845.00000 52.00000 -115.00000 865.00000,results/tower.csv,,0
+U,CAD,rib_1_855,R1,1,solid,,tower 22 / frame / 52.00000 -115.00000 845.00000 72.00000 115.00000 865.00000,results/tower.csv,,0
+U,CAD,beam_1_855,R1,1,solid,,tower 23 / frame / -52.00000 115.00000 845.00000 52.00000 135.00000 865.00000,results/tower.csv,,0
+U,CAD,rib_218_-1_-1_gusset,R2,1,solid,,tower 24 / bracket / -71.00000 -117.00000 226.00000 -53.00000 -97.00000 246.00000,results/tower.csv,,0
+U,CAD,rib_218_-1_-1_rail_M5,R3,1,solid,,tower 25 / bracket / -66.66000 -109.01000 223.00000 -57.34000 -99.69000 233.63000,results/tower.csv,,0
+U,CAD,rib_218_-1_-1_rail_nut,R3,1,solid,,tower 26 / bracket / -66.50000 -108.85000 223.50000 -57.50000 -99.85000 226.50000,results/tower.csv,,0
+U,CAD,rib_218_-1_-1_wall_M5,R3,1,solid,,tower 27 / bracket / -66.66000 -120.00000 233.99000 -57.34000 -109.37000 243.31000,results/tower.csv,,0
+U,CAD,rib_218_-1_-1_wall_nut,R3,1,solid,,tower 28 / bracket / -66.50000 -119.50000 234.15000 -57.50000 -116.50000 243.15000,results/tower.csv,,0
+U,CAD,rib_218_-1_1_gusset,R2,1,solid,,tower 29 / bracket / -71.00000 97.00000 226.00000 -53.00000 117.00000 246.00000,results/tower.csv,,0
+U,CAD,rib_218_-1_1_rail_M5,R3,1,solid,,tower 30 / bracket / -66.66000 99.69000 223.00000 -57.34000 109.01000 233.63000,results/tower.csv,,0
+U,CAD,rib_218_-1_1_rail_nut,R3,1,solid,,tower 31 / bracket / -66.50000 99.85000 223.50000 -57.50000 108.85000 226.50000,results/tower.csv,,0
+U,CAD,rib_218_-1_1_wall_M5,R3,1,solid,,tower 32 / bracket / -66.66000 109.37000 233.99000 -57.34000 120.00000 243.31000,results/tower.csv,,0
+U,CAD,rib_218_-1_1_wall_nut,R3,1,solid,,tower 33 / bracket / -66.50000 116.50000 234.15000 -57.50000 119.50000 243.15000,results/tower.csv,,0
+U,CAD,rib_218_1_-1_gusset,R2,1,solid,,tower 34 / bracket / 53.00000 -117.00000 226.00000 71.00000 -97.00000 246.00000,results/tower.csv,,0
+U,CAD,rib_218_1_-1_rail_M5,R3,1,solid,,tower 35 / bracket / 57.34000 -109.01000 223.00000 66.66000 -99.69000 233.63000,results/tower.csv,,0
+U,CAD,rib_218_1_-1_rail_nut,R3,1,solid,,tower 36 / bracket / 57.50000 -108.85000 223.50000 66.50000 -99.85000 226.50000,results/tower.csv,,0
+U,CAD,rib_218_1_-1_wall_M5,R3,1,solid,,tower 37 / bracket / 57.34000 -120.00000 233.99000 66.66000 -109.37000 243.31000,results/tower.csv,,0
+U,CAD,rib_218_1_-1_wall_nut,R3,1,solid,,tower 38 / bracket / 57.50000 -119.50000 234.15000 66.50000 -116.50000 243.15000,results/tower.csv,,0
+U,CAD,rib_218_1_1_gusset,R2,1,solid,,tower 39 / bracket / 53.00000 97.00000 226.00000 71.00000 117.00000 246.00000,results/tower.csv,,0
+U,CAD,rib_218_1_1_rail_M5,R3,1,solid,,tower 40 / bracket / 57.34000 99.69000 223.00000 66.66000 109.01000 233.63000,results/tower.csv,,0
+U,CAD,rib_218_1_1_rail_nut,R3,1,solid,,tower 41 / bracket / 57.50000 99.85000 223.50000 66.50000 108.85000 226.50000,results/tower.csv,,0
+U,CAD,rib_218_1_1_wall_M5,R3,1,solid,,tower 42 / bracket / 57.34000 109.37000 233.99000 66.66000 120.00000 243.31000,results/tower.csv,,0
+U,CAD,rib_218_1_1_wall_nut,R3,1,solid,,tower 43 / bracket / 57.50000 116.50000 234.15000 66.50000 119.50000 243.15000,results/tower.csv,,0
+U,CAD,rib_415_-1_-1_gusset,R2,1,solid,,tower 44 / bracket / -71.00000 -117.00000 387.00000 -53.00000 -97.00000 407.00000,results/tower.csv,,0
+U,CAD,rib_415_-1_-1_rail_M5,R3,1,solid,,tower 45 / bracket / -66.66000 -109.01000 399.37000 -57.34000 -99.69000 410.00000,results/tower.csv,,0
+U,CAD,rib_415_-1_-1_rail_nut,R3,1,solid,,tower 46 / bracket / -66.50000 -108.85000 406.50000 -57.50000 -99.85000 409.50000,results/tower.csv,,0
+U,CAD,rib_415_-1_-1_wall_M5,R3,1,solid,,tower 47 / bracket / -66.66000 -120.00000 389.69000 -57.34000 -109.37000 399.01000,results/tower.csv,,0
+U,CAD,rib_415_-1_-1_wall_nut,R3,1,solid,,tower 48 / bracket / -66.50000 -119.50000 389.85000 -57.50000 -116.50000 398.85000,results/tower.csv,,0
+U,CAD,rib_415_-1_1_gusset,R2,1,solid,,tower 49 / bracket / -71.00000 97.00000 387.00000 -53.00000 117.00000 407.00000,results/tower.csv,,0
+U,CAD,rib_415_-1_1_rail_M5,R3,1,solid,,tower 50 / bracket / -66.66000 99.69000 399.37000 -57.34000 109.01000 410.00000,results/tower.csv,,0
+U,CAD,rib_415_-1_1_rail_nut,R3,1,solid,,tower 51 / bracket / -66.50000 99.85000 406.50000 -57.50000 108.85000 409.50000,results/tower.csv,,0
+U,CAD,rib_415_-1_1_wall_M5,R3,1,solid,,tower 52 / bracket / -66.66000 109.37000 389.69000 -57.34000 120.00000 399.01000,results/tower.csv,,0
+U,CAD,rib_415_-1_1_wall_nut,R3,1,solid,,tower 53 / bracket / -66.50000 116.50000 389.85000 -57.50000 119.50000 398.85000,results/tower.csv,,0
+U,CAD,rib_415_1_-1_gusset,R2,1,solid,,tower 54 / bracket / 53.00000 -117.00000 387.00000 71.00000 -97.00000 407.00000,results/tower.csv,,0
+U,CAD,rib_415_1_-1_rail_M5,R3,1,solid,,tower 55 / bracket / 57.34000 -109.01000 399.37000 66.66000 -99.69000 410.00000,results/tower.csv,,0
+U,CAD,rib_415_1_-1_rail_nut,R3,1,solid,,tower 56 / bracket / 57.50000 -108.85000 406.50000 66.50000 -99.85000 409.50000,results/tower.csv,,0
+U,CAD,rib_415_1_-1_wall_M5,R3,1,solid,,tower 57 / bracket / 57.34000 -120.00000 389.69000 66.66000 -109.37000 399.01000,results/tower.csv,,0
+U,CAD,rib_415_1_-1_wall_nut,R3,1,solid,,tower 58 / bracket / 57.50000 -119.50000 389.85000 66.50000 -116.50000 398.85000,results/tower.csv,,0
+U,CAD,rib_415_1_1_gusset,R2,1,solid,,tower 59 / bracket / 53.00000 97.00000 387.00000 71.00000 117.00000 407.00000,results/tower.csv,,0
+U,CAD,rib_415_1_1_rail_M5,R3,1,solid,,tower 60 / bracket / 57.34000 99.69000 399.37000 66.66000 109.01000 410.00000,results/tower.csv,,0
+U,CAD,rib_415_1_1_rail_nut,R3,1,solid,,tower 61 / bracket / 57.50000 99.85000 406.50000 66.50000 108.85000 409.50000,results/tower.csv,,0
+U,CAD,rib_415_1_1_wall_M5,R3,1,solid,,tower 62 / bracket / 57.34000 109.37000 389.69000 66.66000 120.00000 399.01000,results/tower.csv,,0
+U,CAD,rib_415_1_1_wall_nut,R3,1,solid,,tower 63 / bracket / 57.50000 116.50000 389.85000 66.50000 119.50000 398.85000,results/tower.csv,,0
+U,CAD,rib_855_-1_-1_gusset,R2,1,solid,,tower 64 / bracket / -71.00000 -117.00000 827.00000 -53.00000 -97.00000 847.00000,results/tower.csv,,0
+U,CAD,rib_855_-1_-1_rail_M5,R3,1,solid,,tower 65 / bracket / -66.66000 -109.01000 839.37000 -57.34000 -99.69000 850.00000,results/tower.csv,,0
+U,CAD,rib_855_-1_-1_rail_nut,R3,1,solid,,tower 66 / bracket / -66.50000 -108.85000 846.50000 -57.50000 -99.85000 849.50000,results/tower.csv,,0
+U,CAD,rib_855_-1_-1_wall_M5,R3,1,solid,,tower 67 / bracket / -66.66000 -120.00000 829.69000 -57.34000 -109.37000 839.01000,results/tower.csv,,0
+U,CAD,rib_855_-1_-1_wall_nut,R3,1,solid,,tower 68 / bracket / -66.50000 -119.50000 829.85000 -57.50000 -116.50000 838.85000,results/tower.csv,,0
+U,CAD,rib_855_-1_1_gusset,R2,1,solid,,tower 69 / bracket / -71.00000 97.00000 827.00000 -53.00000 117.00000 847.00000,results/tower.csv,,0
+U,CAD,rib_855_-1_1_rail_M5,R3,1,solid,,tower 70 / bracket / -66.66000 99.69000 839.37000 -57.34000 109.01000 850.00000,results/tower.csv,,0
+U,CAD,rib_855_-1_1_rail_nut,R3,1,solid,,tower 71 / bracket / -66.50000 99.85000 846.50000 -57.50000 108.85000 849.50000,results/tower.csv,,0
+U,CAD,rib_855_-1_1_wall_M5,R3,1,solid,,tower 72 / bracket / -66.66000 109.37000 829.69000 -57.34000 120.00000 839.01000,results/tower.csv,,0
+U,CAD,rib_855_-1_1_wall_nut,R3,1,solid,,tower 73 / bracket / -66.50000 116.50000 829.85000 -57.50000 119.50000 838.85000,results/tower.csv,,0
+U,CAD,rib_855_1_-1_gusset,R2,1,solid,,tower 74 / bracket / 53.00000 -117.00000 827.00000 71.00000 -97.00000 847.00000,results/tower.csv,,0
+U,CAD,rib_855_1_-1_rail_M5,R3,1,solid,,tower 75 / bracket / 57.34000 -109.01000 839.37000 66.66000 -99.69000 850.00000,results/tower.csv,,0
+U,CAD,rib_855_1_-1_rail_nut,R3,1,solid,,tower 76 / bracket / 57.50000 -108.85000 846.50000 66.50000 -99.85000 849.50000,results/tower.csv,,0
+U,CAD,rib_855_1_-1_wall_M5,R3,1,solid,,tower 77 / bracket / 57.34000 -120.00000 829.69000 66.66000 -109.37000 839.01000,results/tower.csv,,0
+U,CAD,rib_855_1_-1_wall_nut,R3,1,solid,,tower 78 / bracket / 57.50000 -119.50000 829.85000 66.50000 -116.50000 838.85000,results/tower.csv,,0
+U,CAD,rib_855_1_1_gusset,R2,1,solid,,tower 79 / bracket / 53.00000 97.00000 827.00000 71.00000 117.00000 847.00000,results/tower.csv,,0
+U,CAD,rib_855_1_1_rail_M5,R3,1,solid,,tower 80 / bracket / 57.34000 99.69000 839.37000 66.66000 109.01000 850.00000,results/tower.csv,,0
+U,CAD,rib_855_1_1_rail_nut,R3,1,solid,,tower 81 / bracket / 57.50000 99.85000 846.50000 66.50000 108.85000 849.50000,results/tower.csv,,0
+U,CAD,rib_855_1_1_wall_M5,R3,1,solid,,tower 82 / bracket / 57.34000 109.37000 829.69000 66.66000 120.00000 839.01000,results/tower.csv,,0
+U,CAD,rib_855_1_1_wall_nut,R3,1,solid,,tower 83 / bracket / 57.50000 116.50000 829.85000 66.50000 119.50000 838.85000,results/tower.csv,,0
+U,CAD,beam_218_-1_-1_gusset,R2,1,solid,,tower 84 / bracket / -54.00000 -134.00000 226.00000 -34.00000 -116.00000 246.00000,results/tower.csv,,0
+U,CAD,beam_218_-1_-1_rail_M5,R3,1,solid,,tower 85 / bracket / -46.01000 -129.66000 223.00000 -36.69000 -120.34000 233.63000,results/tower.csv,,0
+U,CAD,beam_218_-1_-1_rail_nut,R3,1,solid,,tower 86 / bracket / -45.85000 -129.50000 223.50000 -36.85000 -120.50000 226.50000,results/tower.csv,,0
+U,CAD,beam_218_-1_-1_wall_M5,R3,1,solid,,tower 87 / bracket / -57.00000 -129.66000 233.99000 -46.37000 -120.34000 243.31000,results/tower.csv,,0
+U,CAD,beam_218_-1_-1_wall_nut,R3,1,solid,,tower 88 / bracket / -56.50000 -129.50000 234.15000 -53.50000 -120.50000 243.15000,results/tower.csv,,0
+U,CAD,beam_218_-1_1_gusset,R2,1,solid,,tower 89 / bracket / -54.00000 116.00000 226.00000 -34.00000 134.00000 246.00000,results/tower.csv,,0
+U,CAD,beam_218_-1_1_rail_M5,R3,1,solid,,tower 90 / bracket / -46.01000 120.34000 223.00000 -36.69000 129.66000 233.63000,results/tower.csv,,0
+U,CAD,beam_218_-1_1_rail_nut,R3,1,solid,,tower 91 / bracket / -45.85000 120.50000 223.50000 -36.85000 129.50000 226.50000,results/tower.csv,,0
+U,CAD,beam_218_-1_1_wall_M5,R3,1,solid,,tower 92 / bracket / -57.00000 120.34000 233.99000 -46.37000 129.66000 243.31000,results/tower.csv,,0
+U,CAD,beam_218_-1_1_wall_nut,R3,1,solid,,tower 93 / bracket / -56.50000 120.50000 234.15000 -53.50000 129.50000 243.15000,results/tower.csv,,0
+U,CAD,beam_218_1_-1_gusset,R2,1,solid,,tower 94 / bracket / 34.00000 -134.00000 226.00000 54.00000 -116.00000 246.00000,results/tower.csv,,0
+U,CAD,beam_218_1_-1_rail_M5,R3,1,solid,,tower 95 / bracket / 36.69000 -129.66000 223.00000 46.01000 -120.34000 233.63000,results/tower.csv,,0
+U,CAD,beam_218_1_-1_rail_nut,R3,1,solid,,tower 96 / bracket / 36.85000 -129.50000 223.50000 45.85000 -120.50000 226.50000,results/tower.csv,,0
+U,CAD,beam_218_1_-1_wall_M5,R3,1,solid,,tower 97 / bracket / 46.37000 -129.66000 233.99000 57.00000 -120.34000 243.31000,results/tower.csv,,0
+U,CAD,beam_218_1_-1_wall_nut,R3,1,solid,,tower 98 / bracket / 53.50000 -129.50000 234.15000 56.50000 -120.50000 243.15000,results/tower.csv,,0
+U,CAD,beam_218_1_1_gusset,R2,1,solid,,tower 99 / bracket / 34.00000 116.00000 226.00000 54.00000 134.00000 246.00000,results/tower.csv,,0
+U,CAD,beam_218_1_1_rail_M5,R3,1,solid,,tower 100 / bracket / 36.69000 120.34000 223.00000 46.01000 129.66000 233.63000,results/tower.csv,,0
+U,CAD,beam_218_1_1_rail_nut,R3,1,solid,,tower 101 / bracket / 36.85000 120.50000 223.50000 45.85000 129.50000 226.50000,results/tower.csv,,0
+U,CAD,beam_218_1_1_wall_M5,R3,1,solid,,tower 102 / bracket / 46.37000 120.34000 233.99000 57.00000 129.66000 243.31000,results/tower.csv,,0
+U,CAD,beam_218_1_1_wall_nut,R3,1,solid,,tower 103 / bracket / 53.50000 120.50000 234.15000 56.50000 129.50000 243.15000,results/tower.csv,,0
+U,CAD,beam_415_-1_-1_gusset,R2,1,solid,,tower 104 / bracket / -54.00000 -134.00000 423.00000 -34.00000 -116.00000 443.00000,results/tower.csv,,0
+U,CAD,beam_415_-1_-1_rail_M5,R3,1,solid,,tower 105 / bracket / -46.01000 -129.66000 420.00000 -36.69000 -120.34000 430.63000,results/tower.csv,,0
+U,CAD,beam_415_-1_-1_rail_nut,R3,1,solid,,tower 106 / bracket / -45.85000 -129.50000 420.50000 -36.85000 -120.50000 423.50000,results/tower.csv,,0
+U,CAD,beam_415_-1_-1_wall_M5,R3,1,solid,,tower 107 / bracket / -57.00000 -129.66000 430.99000 -46.37000 -120.34000 440.31000,results/tower.csv,,0
+U,CAD,beam_415_-1_-1_wall_nut,R3,1,solid,,tower 108 / bracket / -56.50000 -129.50000 431.15000 -53.50000 -120.50000 440.15000,results/tower.csv,,0
+U,CAD,beam_415_-1_1_gusset,R2,1,solid,,tower 109 / bracket / -54.00000 116.00000 423.00000 -34.00000 134.00000 443.00000,results/tower.csv,,0
+U,CAD,beam_415_-1_1_rail_M5,R3,1,solid,,tower 110 / bracket / -46.01000 120.34000 420.00000 -36.69000 129.66000 430.63000,results/tower.csv,,0
+U,CAD,beam_415_-1_1_rail_nut,R3,1,solid,,tower 111 / bracket / -45.85000 120.50000 420.50000 -36.85000 129.50000 423.50000,results/tower.csv,,0
+U,CAD,beam_415_-1_1_wall_M5,R3,1,solid,,tower 112 / bracket / -57.00000 120.34000 430.99000 -46.37000 129.66000 440.31000,results/tower.csv,,0
+U,CAD,beam_415_-1_1_wall_nut,R3,1,solid,,tower 113 / bracket / -56.50000 120.50000 431.15000 -53.50000 129.50000 440.15000,results/tower.csv,,0
+U,CAD,beam_415_1_-1_gusset,R2,1,solid,,tower 114 / bracket / 34.00000 -134.00000 423.00000 54.00000 -116.00000 443.00000,results/tower.csv,,0
+U,CAD,beam_415_1_-1_rail_M5,R3,1,solid,,tower 115 / bracket / 36.69000 -129.66000 420.00000 46.01000 -120.34000 430.63000,results/tower.csv,,0
+U,CAD,beam_415_1_-1_rail_nut,R3,1,solid,,tower 116 / bracket / 36.85000 -129.50000 420.50000 45.85000 -120.50000 423.50000,results/tower.csv,,0
+U,CAD,beam_415_1_-1_wall_M5,R3,1,solid,,tower 117 / bracket / 46.37000 -129.66000 430.99000 57.00000 -120.34000 440.31000,results/tower.csv,,0
+U,CAD,beam_415_1_-1_wall_nut,R3,1,solid,,tower 118 / bracket / 53.50000 -129.50000 431.15000 56.50000 -120.50000 440.15000,results/tower.csv,,0
+U,CAD,beam_415_1_1_gusset,R2,1,solid,,tower 119 / bracket / 34.00000 116.00000 423.00000 54.00000 134.00000 443.00000,results/tower.csv,,0
+U,CAD,beam_415_1_1_rail_M5,R3,1,solid,,tower 120 / bracket / 36.69000 120.34000 420.00000 46.01000 129.66000 430.63000,results/tower.csv,,0
+U,CAD,beam_415_1_1_rail_nut,R3,1,solid,,tower 121 / bracket / 36.85000 120.50000 420.50000 45.85000 129.50000 423.50000,results/tower.csv,,0
+U,CAD,beam_415_1_1_wall_M5,R3,1,solid,,tower 122 / bracket / 46.37000 120.34000 430.99000 57.00000 129.66000 440.31000,results/tower.csv,,0
+U,CAD,beam_415_1_1_wall_nut,R3,1,solid,,tower 123 / bracket / 53.50000 120.50000 431.15000 56.50000 129.50000 440.15000,results/tower.csv,,0
+U,CAD,beam_855_-1_-1_gusset,R2,1,solid,,tower 124 / bracket / -54.00000 -134.00000 827.00000 -34.00000 -116.00000 847.00000,results/tower.csv,,0
+U,CAD,beam_855_-1_-1_rail_M5,R3,1,solid,,tower 125 / bracket / -46.01000 -129.66000 839.37000 -36.69000 -120.34000 850.00000,results/tower.csv,,0
+U,CAD,beam_855_-1_-1_rail_nut,R3,1,solid,,tower 126 / bracket / -45.85000 -129.50000 846.50000 -36.85000 -120.50000 849.50000,results/tower.csv,,0
+U,CAD,beam_855_-1_-1_wall_M5,R3,1,solid,,tower 127 / bracket / -57.00000 -129.66000 829.69000 -46.37000 -120.34000 839.01000,results/tower.csv,,0
+U,CAD,beam_855_-1_-1_wall_nut,R3,1,solid,,tower 128 / bracket / -56.50000 -129.50000 829.85000 -53.50000 -120.50000 838.85000,results/tower.csv,,0
+U,CAD,beam_855_-1_1_gusset,R2,1,solid,,tower 129 / bracket / -54.00000 116.00000 827.00000 -34.00000 134.00000 847.00000,results/tower.csv,,0
+U,CAD,beam_855_-1_1_rail_M5,R3,1,solid,,tower 130 / bracket / -46.01000 120.34000 839.37000 -36.69000 129.66000 850.00000,results/tower.csv,,0
+U,CAD,beam_855_-1_1_rail_nut,R3,1,solid,,tower 131 / bracket / -45.85000 120.50000 846.50000 -36.85000 129.50000 849.50000,results/tower.csv,,0
+U,CAD,beam_855_-1_1_wall_M5,R3,1,solid,,tower 132 / bracket / -57.00000 120.34000 829.69000 -46.37000 129.66000 839.01000,results/tower.csv,,0
+U,CAD,beam_855_-1_1_wall_nut,R3,1,solid,,tower 133 / bracket / -56.50000 120.50000 829.85000 -53.50000 129.50000 838.85000,results/tower.csv,,0
+U,CAD,beam_855_1_-1_gusset,R2,1,solid,,tower 134 / bracket / 34.00000 -134.00000 827.00000 54.00000 -116.00000 847.00000,results/tower.csv,,0
+U,CAD,beam_855_1_-1_rail_M5,R3,1,solid,,tower 135 / bracket / 36.69000 -129.66000 839.37000 46.01000 -120.34000 850.00000,results/tower.csv,,0
+U,CAD,beam_855_1_-1_rail_nut,R3,1,solid,,tower 136 / bracket / 36.85000 -129.50000 846.50000 45.85000 -120.50000 849.50000,results/tower.csv,,0
+U,CAD,beam_855_1_-1_wall_M5,R3,1,solid,,tower 137 / bracket / 46.37000 -129.66000 829.69000 57.00000 -120.34000 839.01000,results/tower.csv,,0
+U,CAD,beam_855_1_-1_wall_nut,R3,1,solid,,tower 138 / bracket / 53.50000 -129.50000 829.85000 56.50000 -120.50000 838.85000,results/tower.csv,,0
+U,CAD,beam_855_1_1_gusset,R2,1,solid,,tower 139 / bracket / 34.00000 116.00000 827.00000 54.00000 134.00000 847.00000,results/tower.csv,,0
+U,CAD,beam_855_1_1_rail_M5,R3,1,solid,,tower 140 / bracket / 36.69000 120.34000 839.37000 46.01000 129.66000 850.00000,results/tower.csv,,0
+U,CAD,beam_855_1_1_rail_nut,R3,1,solid,,tower 141 / bracket / 36.85000 120.50000 846.50000 45.85000 129.50000 849.50000,results/tower.csv,,0
+U,CAD,beam_855_1_1_wall_M5,R3,1,solid,,tower 142 / bracket / 46.37000 120.34000 829.69000 57.00000 129.66000 839.01000,results/tower.csv,,0
+U,CAD,beam_855_1_1_wall_nut,R3,1,solid,,tower 143 / bracket / 53.50000 120.50000 829.85000 56.50000 129.50000 838.85000,results/tower.csv,,0
+U,CAD,heel_198_-1_-1_gusset,R2,1,solid,,tower 144 / bracket / -90.00000 -134.00000 206.00000 -70.00000 -116.00000 226.00000,results/tower.csv,,0
+U,CAD,heel_198_-1_-1_rail_M5,R3,1,solid,,tower 145 / bracket / -87.31000 -129.66000 203.00000 -77.99000 -120.34000 213.63000,results/tower.csv,,0
+U,CAD,heel_198_-1_-1_rail_nut,R3,1,solid,,tower 146 / bracket / -87.15000 -129.50000 203.50000 -78.15000 -120.50000 206.50000,results/tower.csv,,0
+U,CAD,heel_198_-1_-1_wall_M5,R3,1,solid,,tower 147 / bracket / -77.63000 -129.66000 213.99000 -67.00000 -120.34000 223.31000,results/tower.csv,,0
+U,CAD,heel_198_-1_-1_wall_nut,R3,1,solid,,tower 148 / bracket / -70.50000 -129.50000 214.15000 -67.50000 -120.50000 223.15000,results/tower.csv,,0
+U,CAD,heel_198_-1_1_gusset,R2,1,solid,,tower 149 / bracket / -90.00000 116.00000 206.00000 -70.00000 134.00000 226.00000,results/tower.csv,,0
+U,CAD,heel_198_-1_1_rail_M5,R3,1,solid,,tower 150 / bracket / -87.31000 120.34000 203.00000 -77.99000 129.66000 213.63000,results/tower.csv,,0
+U,CAD,heel_198_-1_1_rail_nut,R3,1,solid,,tower 151 / bracket / -87.15000 120.50000 203.50000 -78.15000 129.50000 206.50000,results/tower.csv,,0
+U,CAD,heel_198_-1_1_wall_M5,R3,1,solid,,tower 152 / bracket / -77.63000 120.34000 213.99000 -67.00000 129.66000 223.31000,results/tower.csv,,0
+U,CAD,heel_198_-1_1_wall_nut,R3,1,solid,,tower 153 / bracket / -70.50000 120.50000 214.15000 -67.50000 129.50000 223.15000,results/tower.csv,,0
+U,CAD,heel_198_1_-1_gusset,R2,1,solid,,tower 154 / bracket / 70.00000 -134.00000 206.00000 90.00000 -116.00000 226.00000,results/tower.csv,,0
+U,CAD,heel_198_1_-1_rail_M5,R3,1,solid,,tower 155 / bracket / 77.99000 -129.66000 203.00000 87.31000 -120.34000 213.63000,results/tower.csv,,0
+U,CAD,heel_198_1_-1_rail_nut,R3,1,solid,,tower 156 / bracket / 78.15000 -129.50000 203.50000 87.15000 -120.50000 206.50000,results/tower.csv,,0
+U,CAD,heel_198_1_-1_wall_M5,R3,1,solid,,tower 157 / bracket / 67.00000 -129.66000 213.99000 77.63000 -120.34000 223.31000,results/tower.csv,,0
+U,CAD,heel_198_1_-1_wall_nut,R3,1,solid,,tower 158 / bracket / 67.50000 -129.50000 214.15000 70.50000 -120.50000 223.15000,results/tower.csv,,0
+U,CAD,heel_198_1_1_gusset,R2,1,solid,,tower 159 / bracket / 70.00000 116.00000 206.00000 90.00000 134.00000 226.00000,results/tower.csv,,0
+U,CAD,heel_198_1_1_rail_M5,R3,1,solid,,tower 160 / bracket / 77.99000 120.34000 203.00000 87.31000 129.66000 213.63000,results/tower.csv,,0
+U,CAD,heel_198_1_1_rail_nut,R3,1,solid,,tower 161 / bracket / 78.15000 120.50000 203.50000 87.15000 129.50000 206.50000,results/tower.csv,,0
+U,CAD,heel_198_1_1_wall_M5,R3,1,solid,,tower 162 / bracket / 67.00000 120.34000 213.99000 77.63000 129.66000 223.31000,results/tower.csv,,0
+U,CAD,heel_198_1_1_wall_nut,R3,1,solid,,tower 163 / bracket / 67.50000 120.50000 214.15000 70.50000 129.50000 223.15000,results/tower.csv,,0
+U,CAD,T9_U0_front_L_0_M3,S6,1,solid,,tower 164 / skin_hardware / 59.00000 157.94000 502.00000 65.00000 168.94000 508.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_L_0_-9,S3,1,solid,,tower 165 / mount / 57.34000 129.50000 490.84000 66.66000 162.25000 500.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_L_0_-9,S4,1,solid,,tower 166 / mount / 57.50000 130.50000 491.00000 66.50000 133.50000 500.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_L_0_9,S3,1,solid,,tower 167 / mount / 57.34000 129.50000 509.84000 66.66000 162.25000 519.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_L_0_9,S4,1,solid,,tower 168 / mount / 57.50000 130.50000 510.00000 66.50000 133.50000 519.00000,results/tower.csv,,0
+U,CAD,stop_U0_front_L_0,S2,1,solid,,tower 169 / stop / 60.00000 119.00000 503.00000 64.00000 144.00000 507.00000,results/tower.csv,,0
+U,CAD,tab_U0_front_L_0,S1,1,solid,,tower 170 / tab / 54.20000 135.00000 490.00000 69.80000 166.36000 520.00000,results/tower.csv,,0
+U,CAD,T9_U0_front_L_0_clip,S7,1,solid,,tower 171 / skin_hardware / 59.20000 166.01000 502.20000 64.80000 166.46000 507.67415,results/tower.csv,,0
+U,CAD,T9_U0_front_L_1_M3,S6,1,solid,,tower 172 / skin_hardware / 59.00000 157.94000 587.00000 65.00000 168.94000 593.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_L_1_-9,S3,1,solid,,tower 173 / mount / 57.34000 129.50000 575.84000 66.66000 162.25000 585.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_L_1_-9,S4,1,solid,,tower 174 / mount / 57.50000 130.50000 576.00000 66.50000 133.50000 585.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_L_1_9,S3,1,solid,,tower 175 / mount / 57.34000 129.50000 594.84000 66.66000 162.25000 604.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_L_1_9,S4,1,solid,,tower 176 / mount / 57.50000 130.50000 595.00000 66.50000 133.50000 604.00000,results/tower.csv,,0
+U,CAD,stop_U0_front_L_1,S2,1,solid,,tower 177 / stop / 60.00000 119.00000 588.00000 64.00000 144.00000 592.00000,results/tower.csv,,0
+U,CAD,tab_U0_front_L_1,S1,1,solid,,tower 178 / tab / 54.20000 135.00000 575.00000 69.80000 166.36000 605.00000,results/tower.csv,,0
+U,CAD,T9_U0_front_L_1_clip,S7,1,solid,,tower 179 / skin_hardware / 59.20000 166.01000 587.20000 64.80000 166.46000 592.67415,results/tower.csv,,0
+U,CAD,T9_U0_front_R_0_M3,S6,1,solid,,tower 180 / skin_hardware / 59.00000 -168.94000 502.00000 65.00000 -157.94000 508.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_R_0_-9,S3,1,solid,,tower 181 / mount / 57.34000 -162.25000 490.84000 66.66000 -129.50000 500.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_R_0_-9,S4,1,solid,,tower 182 / mount / 57.50000 -133.50000 491.00000 66.50000 -130.50000 500.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_R_0_9,S3,1,solid,,tower 183 / mount / 57.34000 -162.25000 509.84000 66.66000 -129.50000 519.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_R_0_9,S4,1,solid,,tower 184 / mount / 57.50000 -133.50000 510.00000 66.50000 -130.50000 519.00000,results/tower.csv,,0
+U,CAD,stop_U0_front_R_0,S2,1,solid,,tower 185 / stop / 60.00000 -144.00000 503.00000 64.00000 -119.00000 507.00000,results/tower.csv,,0
+U,CAD,tab_U0_front_R_0,S1,1,solid,,tower 186 / tab / 54.20000 -166.36000 490.00000 69.80000 -135.00000 520.00000,results/tower.csv,,0
+U,CAD,T9_U0_front_R_0_clip,S7,1,solid,,tower 187 / skin_hardware / 59.20000 -166.46000 502.20000 64.80000 -166.01000 507.67415,results/tower.csv,,0
+U,CAD,T9_U0_front_R_1_M3,S6,1,solid,,tower 188 / skin_hardware / 59.00000 -168.94000 587.00000 65.00000 -157.94000 593.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_R_1_-9,S3,1,solid,,tower 189 / mount / 57.34000 -162.25000 575.84000 66.66000 -129.50000 585.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_R_1_-9,S4,1,solid,,tower 190 / mount / 57.50000 -133.50000 576.00000 66.50000 -130.50000 585.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_front_R_1_9,S3,1,solid,,tower 191 / mount / 57.34000 -162.25000 594.84000 66.66000 -129.50000 604.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_front_R_1_9,S4,1,solid,,tower 192 / mount / 57.50000 -133.50000 595.00000 66.50000 -130.50000 604.00000,results/tower.csv,,0
+U,CAD,stop_U0_front_R_1,S2,1,solid,,tower 193 / stop / 60.00000 -144.00000 588.00000 64.00000 -119.00000 592.00000,results/tower.csv,,0
+U,CAD,tab_U0_front_R_1,S1,1,solid,,tower 194 / tab / 54.20000 -166.36000 575.00000 69.80000 -135.00000 605.00000,results/tower.csv,,0
+U,CAD,T9_U0_front_R_1_clip,S7,1,solid,,tower 195 / skin_hardware / 59.20000 -166.46000 587.20000 64.80000 -166.01000 592.67415,results/tower.csv,,0
+U,CAD,T9_U0_rear_L_0_M3,S6,1,solid,,tower 196 / skin_hardware / -65.00000 157.94000 502.00000 -59.00000 168.94000 508.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_L_0_-9,S3,1,solid,,tower 197 / mount / -66.66000 129.50000 490.84000 -57.34000 162.25000 500.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_L_0_-9,S4,1,solid,,tower 198 / mount / -66.50000 130.50000 491.00000 -57.50000 133.50000 500.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_L_0_9,S3,1,solid,,tower 199 / mount / -66.66000 129.50000 509.84000 -57.34000 162.25000 519.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_L_0_9,S4,1,solid,,tower 200 / mount / -66.50000 130.50000 510.00000 -57.50000 133.50000 519.00000,results/tower.csv,,0
+U,CAD,stop_U0_rear_L_0,S2,1,solid,,tower 201 / stop / -64.00000 119.00000 503.00000 -60.00000 144.00000 507.00000,results/tower.csv,,0
+U,CAD,tab_U0_rear_L_0,S1,1,solid,,tower 202 / tab / -69.80000 135.00000 490.00000 -54.20000 166.36000 520.00000,results/tower.csv,,0
+U,CAD,T9_U0_rear_L_0_clip,S7,1,solid,,tower 203 / skin_hardware / -64.80000 166.01000 502.20000 -59.20000 166.46000 507.67415,results/tower.csv,,0
+U,CAD,T9_U0_rear_L_1_M3,S6,1,solid,,tower 204 / skin_hardware / -65.00000 157.94000 587.00000 -59.00000 168.94000 593.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_L_1_-9,S3,1,solid,,tower 205 / mount / -66.66000 129.50000 575.84000 -57.34000 162.25000 585.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_L_1_-9,S4,1,solid,,tower 206 / mount / -66.50000 130.50000 576.00000 -57.50000 133.50000 585.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_L_1_9,S3,1,solid,,tower 207 / mount / -66.66000 129.50000 594.84000 -57.34000 162.25000 604.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_L_1_9,S4,1,solid,,tower 208 / mount / -66.50000 130.50000 595.00000 -57.50000 133.50000 604.00000,results/tower.csv,,0
+U,CAD,stop_U0_rear_L_1,S2,1,solid,,tower 209 / stop / -64.00000 119.00000 588.00000 -60.00000 144.00000 592.00000,results/tower.csv,,0
+U,CAD,tab_U0_rear_L_1,S1,1,solid,,tower 210 / tab / -69.80000 135.00000 575.00000 -54.20000 166.36000 605.00000,results/tower.csv,,0
+U,CAD,T9_U0_rear_L_1_clip,S7,1,solid,,tower 211 / skin_hardware / -64.80000 166.01000 587.20000 -59.20000 166.46000 592.67415,results/tower.csv,,0
+U,CAD,T9_U0_rear_R_0_M3,S6,1,solid,,tower 212 / skin_hardware / -65.00000 -168.94000 502.00000 -59.00000 -157.94000 508.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_R_0_-9,S3,1,solid,,tower 213 / mount / -66.66000 -162.25000 490.84000 -57.34000 -129.50000 500.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_R_0_-9,S4,1,solid,,tower 214 / mount / -66.50000 -133.50000 491.00000 -57.50000 -130.50000 500.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_R_0_9,S3,1,solid,,tower 215 / mount / -66.66000 -162.25000 509.84000 -57.34000 -129.50000 519.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_R_0_9,S4,1,solid,,tower 216 / mount / -66.50000 -133.50000 510.00000 -57.50000 -130.50000 519.00000,results/tower.csv,,0
+U,CAD,stop_U0_rear_R_0,S2,1,solid,,tower 217 / stop / -64.00000 -144.00000 503.00000 -60.00000 -119.00000 507.00000,results/tower.csv,,0
+U,CAD,tab_U0_rear_R_0,S1,1,solid,,tower 218 / tab / -69.80000 -166.36000 490.00000 -54.20000 -135.00000 520.00000,results/tower.csv,,0
+U,CAD,T9_U0_rear_R_0_clip,S7,1,solid,,tower 219 / skin_hardware / -64.80000 -166.46000 502.20000 -59.20000 -166.01000 507.67415,results/tower.csv,,0
+U,CAD,T9_U0_rear_R_1_M3,S6,1,solid,,tower 220 / skin_hardware / -65.00000 -168.94000 587.00000 -59.00000 -157.94000 593.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_R_1_-9,S3,1,solid,,tower 221 / mount / -66.66000 -162.25000 575.84000 -57.34000 -129.50000 585.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_R_1_-9,S4,1,solid,,tower 222 / mount / -66.50000 -133.50000 576.00000 -57.50000 -130.50000 585.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U0_rear_R_1_9,S3,1,solid,,tower 223 / mount / -66.66000 -162.25000 594.84000 -57.34000 -129.50000 604.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U0_rear_R_1_9,S4,1,solid,,tower 224 / mount / -66.50000 -133.50000 595.00000 -57.50000 -130.50000 604.00000,results/tower.csv,,0
+U,CAD,stop_U0_rear_R_1,S2,1,solid,,tower 225 / stop / -64.00000 -144.00000 588.00000 -60.00000 -119.00000 592.00000,results/tower.csv,,0
+U,CAD,tab_U0_rear_R_1,S1,1,solid,,tower 226 / tab / -69.80000 -166.36000 575.00000 -54.20000 -135.00000 605.00000,results/tower.csv,,0
+U,CAD,T9_U0_rear_R_1_clip,S7,1,solid,,tower 227 / skin_hardware / -64.80000 -166.46000 587.20000 -59.20000 -166.01000 592.67415,results/tower.csv,,0
+U,CAD,T9_U1_front_L_0_M3,S6,1,solid,,tower 228 / skin_hardware / 59.00000 157.94000 634.00000 65.00000 168.94000 640.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_L_0_-9,S3,1,solid,,tower 229 / mount / 57.34000 129.50000 622.84000 66.66000 162.25000 632.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_L_0_-9,S4,1,solid,,tower 230 / mount / 57.50000 130.50000 623.00000 66.50000 133.50000 632.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_L_0_9,S3,1,solid,,tower 231 / mount / 57.34000 129.50000 641.84000 66.66000 162.25000 651.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_L_0_9,S4,1,solid,,tower 232 / mount / 57.50000 130.50000 642.00000 66.50000 133.50000 651.00000,results/tower.csv,,0
+U,CAD,stop_U1_front_L_0,S2,1,solid,,tower 233 / stop / 60.00000 119.00000 635.00000 64.00000 144.00000 639.00000,results/tower.csv,,0
+U,CAD,tab_U1_front_L_0,S1,1,solid,,tower 234 / tab / 54.20000 135.00000 622.00000 69.80000 166.36000 652.00000,results/tower.csv,,0
+U,CAD,T9_U1_front_L_0_clip,S7,1,solid,,tower 235 / skin_hardware / 59.20000 166.01000 634.20000 64.80000 166.46000 639.67415,results/tower.csv,,0
+U,CAD,T9_U1_front_L_1_M3,S6,1,solid,,tower 236 / skin_hardware / 59.00000 157.94000 730.00000 65.00000 168.94000 736.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_L_1_-9,S3,1,solid,,tower 237 / mount / 57.34000 129.50000 718.84000 66.66000 162.25000 728.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_L_1_-9,S4,1,solid,,tower 238 / mount / 57.50000 130.50000 719.00000 66.50000 133.50000 728.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_L_1_9,S3,1,solid,,tower 239 / mount / 57.34000 129.50000 737.84000 66.66000 162.25000 747.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_L_1_9,S4,1,solid,,tower 240 / mount / 57.50000 130.50000 738.00000 66.50000 133.50000 747.00000,results/tower.csv,,0
+U,CAD,stop_U1_front_L_1,S2,1,solid,,tower 241 / stop / 60.00000 119.00000 731.00000 64.00000 144.00000 735.00000,results/tower.csv,,0
+U,CAD,tab_U1_front_L_1,S1,1,solid,,tower 242 / tab / 54.20000 135.00000 718.00000 69.80000 166.36000 748.00000,results/tower.csv,,0
+U,CAD,T9_U1_front_L_1_clip,S7,1,solid,,tower 243 / skin_hardware / 59.20000 166.01000 730.20000 64.80000 166.46000 735.67415,results/tower.csv,,0
+U,CAD,T9_U1_front_R_0_M3,S6,1,solid,,tower 244 / skin_hardware / 59.00000 -168.94000 634.00000 65.00000 -157.94000 640.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_R_0_-9,S3,1,solid,,tower 245 / mount / 57.34000 -162.25000 622.84000 66.66000 -129.50000 632.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_R_0_-9,S4,1,solid,,tower 246 / mount / 57.50000 -133.50000 623.00000 66.50000 -130.50000 632.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_R_0_9,S3,1,solid,,tower 247 / mount / 57.34000 -162.25000 641.84000 66.66000 -129.50000 651.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_R_0_9,S4,1,solid,,tower 248 / mount / 57.50000 -133.50000 642.00000 66.50000 -130.50000 651.00000,results/tower.csv,,0
+U,CAD,stop_U1_front_R_0,S2,1,solid,,tower 249 / stop / 60.00000 -144.00000 635.00000 64.00000 -119.00000 639.00000,results/tower.csv,,0
+U,CAD,tab_U1_front_R_0,S1,1,solid,,tower 250 / tab / 54.20000 -166.36000 622.00000 69.80000 -135.00000 652.00000,results/tower.csv,,0
+U,CAD,T9_U1_front_R_0_clip,S7,1,solid,,tower 251 / skin_hardware / 59.20000 -166.46000 634.20000 64.80000 -166.01000 639.67415,results/tower.csv,,0
+U,CAD,T9_U1_front_R_1_M3,S6,1,solid,,tower 252 / skin_hardware / 59.00000 -168.94000 730.00000 65.00000 -157.94000 736.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_R_1_-9,S3,1,solid,,tower 253 / mount / 57.34000 -162.25000 718.84000 66.66000 -129.50000 728.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_R_1_-9,S4,1,solid,,tower 254 / mount / 57.50000 -133.50000 719.00000 66.50000 -130.50000 728.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_front_R_1_9,S3,1,solid,,tower 255 / mount / 57.34000 -162.25000 737.84000 66.66000 -129.50000 747.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_front_R_1_9,S4,1,solid,,tower 256 / mount / 57.50000 -133.50000 738.00000 66.50000 -130.50000 747.00000,results/tower.csv,,0
+U,CAD,stop_U1_front_R_1,S2,1,solid,,tower 257 / stop / 60.00000 -144.00000 731.00000 64.00000 -119.00000 735.00000,results/tower.csv,,0
+U,CAD,tab_U1_front_R_1,S1,1,solid,,tower 258 / tab / 54.20000 -166.36000 718.00000 69.80000 -135.00000 748.00000,results/tower.csv,,0
+U,CAD,T9_U1_front_R_1_clip,S7,1,solid,,tower 259 / skin_hardware / 59.20000 -166.46000 730.20000 64.80000 -166.01000 735.67415,results/tower.csv,,0
+U,CAD,T9_U1_rear_L_0_M3,S6,1,solid,,tower 260 / skin_hardware / -65.00000 157.94000 634.00000 -59.00000 168.94000 640.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_L_0_-9,S3,1,solid,,tower 261 / mount / -66.66000 129.50000 622.84000 -57.34000 162.25000 632.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_L_0_-9,S4,1,solid,,tower 262 / mount / -66.50000 130.50000 623.00000 -57.50000 133.50000 632.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_L_0_9,S3,1,solid,,tower 263 / mount / -66.66000 129.50000 641.84000 -57.34000 162.25000 651.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_L_0_9,S4,1,solid,,tower 264 / mount / -66.50000 130.50000 642.00000 -57.50000 133.50000 651.00000,results/tower.csv,,0
+U,CAD,stop_U1_rear_L_0,S2,1,solid,,tower 265 / stop / -64.00000 119.00000 635.00000 -60.00000 144.00000 639.00000,results/tower.csv,,0
+U,CAD,tab_U1_rear_L_0,S1,1,solid,,tower 266 / tab / -69.80000 135.00000 622.00000 -54.20000 166.36000 652.00000,results/tower.csv,,0
+U,CAD,T9_U1_rear_L_0_clip,S7,1,solid,,tower 267 / skin_hardware / -64.80000 166.01000 634.20000 -59.20000 166.46000 639.67415,results/tower.csv,,0
+U,CAD,T9_U1_rear_L_1_M3,S6,1,solid,,tower 268 / skin_hardware / -65.00000 157.94000 730.00000 -59.00000 168.94000 736.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_L_1_-9,S3,1,solid,,tower 269 / mount / -66.66000 129.50000 718.84000 -57.34000 162.25000 728.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_L_1_-9,S4,1,solid,,tower 270 / mount / -66.50000 130.50000 719.00000 -57.50000 133.50000 728.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_L_1_9,S3,1,solid,,tower 271 / mount / -66.66000 129.50000 737.84000 -57.34000 162.25000 747.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_L_1_9,S4,1,solid,,tower 272 / mount / -66.50000 130.50000 738.00000 -57.50000 133.50000 747.00000,results/tower.csv,,0
+U,CAD,stop_U1_rear_L_1,S2,1,solid,,tower 273 / stop / -64.00000 119.00000 731.00000 -60.00000 144.00000 735.00000,results/tower.csv,,0
+U,CAD,tab_U1_rear_L_1,S1,1,solid,,tower 274 / tab / -69.80000 135.00000 718.00000 -54.20000 166.36000 748.00000,results/tower.csv,,0
+U,CAD,T9_U1_rear_L_1_clip,S7,1,solid,,tower 275 / skin_hardware / -64.80000 166.01000 730.20000 -59.20000 166.46000 735.67415,results/tower.csv,,0
+U,CAD,T9_U1_rear_R_0_M3,S6,1,solid,,tower 276 / skin_hardware / -65.00000 -168.94000 696.00000 -59.00000 -157.94000 702.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_R_0_-9,S3,1,solid,,tower 277 / mount / -66.66000 -162.25000 684.84000 -57.34000 -129.50000 694.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_R_0_-9,S4,1,solid,,tower 278 / mount / -66.50000 -133.50000 685.00000 -57.50000 -130.50000 694.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_R_0_9,S3,1,solid,,tower 279 / mount / -66.66000 -162.25000 703.84000 -57.34000 -129.50000 713.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_R_0_9,S4,1,solid,,tower 280 / mount / -66.50000 -133.50000 704.00000 -57.50000 -130.50000 713.00000,results/tower.csv,,0
+U,CAD,stop_U1_rear_R_0,S2,1,solid,,tower 281 / stop / -64.00000 -144.00000 697.00000 -60.00000 -119.00000 701.00000,results/tower.csv,,0
+U,CAD,tab_U1_rear_R_0,S1,1,solid,,tower 282 / tab / -69.80000 -166.36000 684.00000 -54.20000 -135.00000 714.00000,results/tower.csv,,0
+U,CAD,T9_U1_rear_R_0_clip,S7,1,solid,,tower 283 / skin_hardware / -64.80000 -166.46000 696.20000 -59.20000 -166.01000 701.67415,results/tower.csv,,0
+U,CAD,T9_U1_rear_R_1_M3,S6,1,solid,,tower 284 / skin_hardware / -65.00000 -168.94000 730.00000 -59.00000 -157.94000 736.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_R_1_-9,S3,1,solid,,tower 285 / mount / -66.66000 -162.25000 718.84000 -57.34000 -129.50000 728.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_R_1_-9,S4,1,solid,,tower 286 / mount / -66.50000 -133.50000 719.00000 -57.50000 -130.50000 728.00000,results/tower.csv,,0
+U,CAD,spacer_M5_U1_rear_R_1_9,S3,1,solid,,tower 287 / mount / -66.66000 -162.25000 737.84000 -57.34000 -129.50000 747.16000,results/tower.csv,,0
+U,CAD,spacer_nut_U1_rear_R_1_9,S4,1,solid,,tower 288 / mount / -66.50000 -133.50000 738.00000 -57.50000 -130.50000 747.00000,results/tower.csv,,0
+U,CAD,stop_U1_rear_R_1,S2,1,solid,,tower 289 / stop / -64.00000 -144.00000 731.00000 -60.00000 -119.00000 735.00000,results/tower.csv,,0
+U,CAD,tab_U1_rear_R_1,S1,1,solid,,tower 290 / tab / -69.80000 -166.36000 718.00000 -54.20000 -135.00000 748.00000,results/tower.csv,,0
+U,CAD,T9_U1_rear_R_1_clip,S7,1,solid,,tower 291 / skin_hardware / -64.80000 -166.46000 730.20000 -59.20000 -166.01000 735.67415,results/tower.csv,,0
+U,CAD,Fit_IO14_S_skin_L,S5,1,solid,,tower 292 / panel / -156.42000 0.40000 614.35000 -0.40000 169.06000 751.27500,results/tower.csv,,0
+U,CAD,Fit_IO14_S_skin_R,S5,1,solid,,tower 293 / panel / -156.42000 -169.06000 614.35000 -0.40000 -0.40000 751.27500,results/tower.csv,,0
+U,CAD,Fit_T8_U1_front_L,S5,1,solid,,tower 294 / panel / 0.40000 0.40000 614.35000 151.68000 169.06000 751.27500,results/tower.csv,,0
+U,CAD,Fit_T8_U1_front_R,S5,1,solid,,tower 295 / panel / 0.40000 -169.06000 614.35000 151.68000 -0.40000 751.27500,results/tower.csv,,0
+U,CAD,J11_SL_panel,S5,1,solid,,tower 296 / panel / -156.42000 0.40000 405.00000 -0.40000 169.06000 613.55000,results/tower.csv,,0
+U,CAD,J11_TL_panel,S5,1,solid,,tower 297 / panel / 0.40000 111.71600 405.00000 151.06467 169.06000 613.55000,results/tower.csv,,0
+U,CAD,J11_SR_panel,S5,1,solid,,tower 298 / panel / -156.42000 -169.06000 405.00000 -0.40000 -0.40000 613.55000,results/tower.csv,,0
+U,CAD,J11_TR_panel,S5,1,solid,,tower 299 / panel / 0.40000 -169.06000 405.00000 151.06467 -111.71600 613.55000,results/tower.csv,,0
+U,CAD,D39_-76_436,C9,1,solid,,tower 300 / controller / 1.00000 -79.50000 432.50000 13.00000 -72.50000 439.50000,results/tower.csv,,0
+U,CAD,D39_-76_528,C9,1,solid,,tower 301 / controller / 1.00000 -79.50000 524.50000 13.00000 -72.50000 531.50000,results/tower.csv,,0
+U,CAD,D39_86_436,C9,1,solid,,tower 302 / controller / 1.00000 82.50000 432.50000 13.00000 89.50000 439.50000,results/tower.csv,,0
+U,CAD,D39_86_528,C9,1,solid,,tower 303 / controller / 1.00000 82.50000 524.50000 13.00000 89.50000 531.50000,results/tower.csv,,0
+U,CAD,C39_ctrl,C10,1,solid,,tower 304 / controller / -47.00000 -101.00000 431.00000 8.00000 111.00000 533.00000,results/tower.csv,,0
+U,CAD,F39_tnut-1,S4,1,solid,,tower 305 / carrier / -66.50000 -67.50000 420.50000 -57.50000 -58.50000 423.50000,results/tower.csv,,0
+U,CAD,F39_railbolt-1,C8,1,solid,,tower 306 / carrier / 27.00000 -67.37500 410.62500 57.00000 -58.62500 419.37500,results/tower.csv,,0
+U,CAD,F39_slot-1,S4,1,solid,,tower 307 / carrier / 53.50000 -67.50000 410.50000 56.50000 -58.50000 419.50000,results/tower.csv,,0
+U,CAD,F39_tnut1,S4,1,solid,,tower 308 / carrier / -66.50000 58.50000 420.50000 -57.50000 67.50000 423.50000,results/tower.csv,,0
+U,CAD,F39_railbolt1,C8,1,solid,,tower 309 / carrier / 27.00000 58.62500 410.62500 57.00000 67.37500 419.37500,results/tower.csv,,0
+U,CAD,F39_slot1,S4,1,solid,,tower 310 / carrier / 53.50000 58.50000 410.50000 56.50000 67.50000 419.50000,results/tower.csv,,0
+U,CAD,F39_screw-1,C6,1,solid,,tower 311 / carrier / -67.00000 -68.00000 418.90000 -57.00000 -58.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_lugbolt_-1_-9,C5,1,solid,,tower 312 / carrier / 37.00000 -76.00000 416.90000 45.00000 -68.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_lugbolt_-1_9,C5,1,solid,,tower 313 / carrier / 37.00000 -58.00000 416.90000 45.00000 -50.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_b_-1_18.6,C5,1,solid,,tower 314 / carrier / 14.60000 -67.00000 425.10000 22.60000 -59.00000 437.10000,results/tower.csv,,0
+U,CAD,F39_b_-1_28.4,C5,1,solid,,tower 315 / carrier / 24.40000 -67.00000 425.10000 32.40000 -59.00000 437.10000,results/tower.csv,,0
+U,CAD,F39_foot-1,C3,1,solid,,tower 316 / carrier / -74.00000 -78.87500 425.00000 50.00000 -47.12500 429.00000,results/tower.csv,,0
+U,CAD,F39_column-1,C2,1,solid,,tower 317 / carrier / 14.00000 -72.52500 429.00000 33.05000 -53.47500 525.00000,results/tower.csv,,0
+U,CAD,F39_lug-1,C4,1,solid,,tower 318 / carrier / 32.00000 -78.87500 405.00000 52.00000 -47.12500 425.00000,results/tower.csv,,0
+U,CAD,F39_screw1,C6,1,solid,,tower 319 / carrier / -67.00000 58.00000 418.90000 -57.00000 68.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_lugbolt_1_-9,C5,1,solid,,tower 320 / carrier / 37.00000 50.00000 416.90000 45.00000 58.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_lugbolt_1_9,C5,1,solid,,tower 321 / carrier / 37.00000 68.00000 416.90000 45.00000 76.00000 428.90000,results/tower.csv,,0
+U,CAD,F39_b_1_18.6,C5,1,solid,,tower 322 / carrier / 14.60000 59.00000 425.10000 22.60000 67.00000 437.10000,results/tower.csv,,0
+U,CAD,F39_b_1_28.4,C5,1,solid,,tower 323 / carrier / 24.40000 59.00000 425.10000 32.40000 67.00000 437.10000,results/tower.csv,,0
+U,CAD,F39_foot1,C3,1,solid,,tower 324 / carrier / -74.00000 47.12500 425.00000 50.00000 78.87500 429.00000,results/tower.csv,,0
+U,CAD,F39_column1,C2,1,solid,,tower 325 / carrier / 14.00000 53.47500 429.00000 33.05000 72.52500 525.00000,results/tower.csv,,0
+U,CAD,F39_lug1,C4,1,solid,,tower 326 / carrier / 32.00000 47.12500 405.00000 52.00000 78.87500 425.00000,results/tower.csv,,0
+U,CAD,face_M5_-63_446,C7,1,solid,,tower 327 / carrier / 8.10000 -68.00000 441.00000 24.10000 -58.00000 451.00000,results/tower.csv,,0
+U,CAD,face_M5_-63_510,C7,1,solid,,tower 328 / carrier / 8.10000 -68.00000 505.00000 24.10000 -58.00000 515.00000,results/tower.csv,,0
+U,CAD,face_M5_63_446,C7,1,solid,,tower 329 / carrier / 8.10000 58.00000 441.00000 24.10000 68.00000 451.00000,results/tower.csv,,0
+U,CAD,face_M5_63_510,C7,1,solid,,tower 330 / carrier / 8.10000 58.00000 505.00000 24.10000 68.00000 515.00000,results/tower.csv,,0
+U,CAD,carrier_plate,C1,1,solid,,tower 331 / carrier / 8.00000 -103.00000 429.00000 14.00000 112.00000 535.00000,results/tower.csv,,0
+U,CAD,T_-1_-1_bolt,A1,1,solid,,tower 332 / table / -139.81495 -138.50000 140.00000 -120.18505 -121.50000 196.40000,results/tower.csv,,0
+U,CAD,T_-1_-1_nut,A3,1,solid,,tower 333 / table / -139.81495 -138.50000 149.10000 -120.18505 -121.50000 160.60000,results/tower.csv,,0
+U,CAD,T_-1_-1_top,A2,1,solid,,tower 334 / table / -140.00000 -140.00000 188.00000 -120.00000 -120.00000 190.00000,results/tower.csv,,0
+U,CAD,T_-1_-1_bottom,A2,1,solid,,tower 335 / table / -140.00000 -140.00000 160.60000 -120.00000 -120.00000 162.60000,results/tower.csv,,0
+U,CAD,T_-1_1_bolt,A1,1,solid,,tower 336 / table / -139.81495 121.50000 140.00000 -120.18505 138.50000 196.40000,results/tower.csv,,0
+U,CAD,T_-1_1_nut,A3,1,solid,,tower 337 / table / -139.81495 121.50000 149.10000 -120.18505 138.50000 160.60000,results/tower.csv,,0
+U,CAD,T_-1_1_top,A2,1,solid,,tower 338 / table / -140.00000 120.00000 188.00000 -120.00000 140.00000 190.00000,results/tower.csv,,0
+U,CAD,T_-1_1_bottom,A2,1,solid,,tower 339 / table / -140.00000 120.00000 160.60000 -120.00000 140.00000 162.60000,results/tower.csv,,0
+U,CAD,T_1_-1_bolt,A1,1,solid,,tower 340 / table / 120.18505 -138.50000 140.00000 139.81495 -121.50000 196.40000,results/tower.csv,,0
+U,CAD,T_1_-1_nut,A3,1,solid,,tower 341 / table / 120.18505 -138.50000 149.10000 139.81495 -121.50000 160.60000,results/tower.csv,,0
+U,CAD,T_1_-1_top,A2,1,solid,,tower 342 / table / 120.00000 -140.00000 188.00000 140.00000 -120.00000 190.00000,results/tower.csv,,0
+U,CAD,T_1_-1_bottom,A2,1,solid,,tower 343 / table / 120.00000 -140.00000 160.60000 140.00000 -120.00000 162.60000,results/tower.csv,,0
+U,CAD,T_1_1_bolt,A1,1,solid,,tower 344 / table / 120.18505 121.50000 140.00000 139.81495 138.50000 196.40000,results/tower.csv,,0
+U,CAD,T_1_1_nut,A3,1,solid,,tower 345 / table / 120.18505 121.50000 149.10000 139.81495 138.50000 160.60000,results/tower.csv,,0
+U,CAD,T_1_1_top,A2,1,solid,,tower 346 / table / 120.00000 120.00000 188.00000 140.00000 140.00000 190.00000,results/tower.csv,,0
+U,CAD,T_1_1_bottom,A2,1,solid,,tower 347 / table / 120.00000 120.00000 160.60000 140.00000 140.00000 162.60000,results/tower.csv,,0
+U,CAD,T_interface,A0,1,solid,,tower 348 / table / -200.00000 -200.00000 162.60000 200.00000 200.00000 175.30000,results/tower.csv,,0
+B,CAD,post-1_-1,R1,1,solid,,bed 1 / ladder / -72.00000 -135.00000 208.00000 -52.00000 -115.00000 865.00000,results/bed.csv,,0
+B,CAD,post-1_1,R1,1,solid,,bed 2 / ladder / -72.00000 115.00000 208.00000 -52.00000 135.00000 865.00000,results/bed.csv,,0
+B,CAD,rib_-1_218,R1,1,solid,,bed 3 / ladder / -72.00000 -115.00000 208.00000 -52.00000 115.00000 228.00000,results/bed.csv,,0
+B,CAD,rib_-1_415,R1,1,solid,,bed 4 / ladder / -72.00000 -115.00000 405.00000 -52.00000 115.00000 425.00000,results/bed.csv,,0
+B,CAD,rib_-1_855,R1,1,solid,,bed 5 / ladder / -72.00000 -115.00000 845.00000 -52.00000 115.00000 865.00000,results/bed.csv,,0
+B,CAD,rib_218_-1_-1_gusset,R2,1,solid,,bed 6 / ladder / -71.00000 -117.00000 226.00000 -53.00000 -97.00000 246.00000,results/bed.csv,,0
+B,CAD,rib_218_-1_-1_rail_M5,R3,1,solid,,bed 7 / ladder / -66.66000 -109.01000 223.00000 -57.34000 -99.69000 233.63000,results/bed.csv,,0
+B,CAD,rib_218_-1_-1_rail_nut,R3,1,solid,,bed 8 / ladder / -66.50000 -108.85000 223.50000 -57.50000 -99.85000 226.50000,results/bed.csv,,0
+B,CAD,rib_218_-1_-1_wall_M5,R3,1,solid,,bed 9 / ladder / -66.66000 -120.00000 233.99000 -57.34000 -109.37000 243.31000,results/bed.csv,,0
+B,CAD,rib_218_-1_-1_wall_nut,R3,1,solid,,bed 10 / ladder / -66.50000 -119.50000 234.15000 -57.50000 -116.50000 243.15000,results/bed.csv,,0
+B,CAD,rib_218_-1_1_gusset,R2,1,solid,,bed 11 / ladder / -71.00000 97.00000 226.00000 -53.00000 117.00000 246.00000,results/bed.csv,,0
+B,CAD,rib_218_-1_1_rail_M5,R3,1,solid,,bed 12 / ladder / -66.66000 99.69000 223.00000 -57.34000 109.01000 233.63000,results/bed.csv,,0
+B,CAD,rib_218_-1_1_rail_nut,R3,1,solid,,bed 13 / ladder / -66.50000 99.85000 223.50000 -57.50000 108.85000 226.50000,results/bed.csv,,0
+B,CAD,rib_218_-1_1_wall_M5,R3,1,solid,,bed 14 / ladder / -66.66000 109.37000 233.99000 -57.34000 120.00000 243.31000,results/bed.csv,,0
+B,CAD,rib_218_-1_1_wall_nut,R3,1,solid,,bed 15 / ladder / -66.50000 116.50000 234.15000 -57.50000 119.50000 243.15000,results/bed.csv,,0
+B,CAD,rib_415_-1_-1_gusset,R2,1,solid,,bed 16 / ladder / -71.00000 -117.00000 387.00000 -53.00000 -97.00000 407.00000,results/bed.csv,,0
+B,CAD,rib_415_-1_-1_rail_M5,R3,1,solid,,bed 17 / ladder / -66.66000 -109.01000 399.37000 -57.34000 -99.69000 410.00000,results/bed.csv,,0
+B,CAD,rib_415_-1_-1_rail_nut,R3,1,solid,,bed 18 / ladder / -66.50000 -108.85000 406.50000 -57.50000 -99.85000 409.50000,results/bed.csv,,0
+B,CAD,rib_415_-1_-1_wall_M5,R3,1,solid,,bed 19 / ladder / -66.66000 -120.00000 389.69000 -57.34000 -109.37000 399.01000,results/bed.csv,,0
+B,CAD,rib_415_-1_-1_wall_nut,R3,1,solid,,bed 20 / ladder / -66.50000 -119.50000 389.85000 -57.50000 -116.50000 398.85000,results/bed.csv,,0
+B,CAD,rib_415_-1_1_gusset,R2,1,solid,,bed 21 / ladder / -71.00000 97.00000 387.00000 -53.00000 117.00000 407.00000,results/bed.csv,,0
+B,CAD,rib_415_-1_1_rail_M5,R3,1,solid,,bed 22 / ladder / -66.66000 99.69000 399.37000 -57.34000 109.01000 410.00000,results/bed.csv,,0
+B,CAD,rib_415_-1_1_rail_nut,R3,1,solid,,bed 23 / ladder / -66.50000 99.85000 406.50000 -57.50000 108.85000 409.50000,results/bed.csv,,0
+B,CAD,rib_415_-1_1_wall_M5,R3,1,solid,,bed 24 / ladder / -66.66000 109.37000 389.69000 -57.34000 120.00000 399.01000,results/bed.csv,,0
+B,CAD,rib_415_-1_1_wall_nut,R3,1,solid,,bed 25 / ladder / -66.50000 116.50000 389.85000 -57.50000 119.50000 398.85000,results/bed.csv,,0
+B,CAD,rib_855_-1_-1_gusset,R2,1,solid,,bed 26 / ladder / -71.00000 -117.00000 827.00000 -53.00000 -97.00000 847.00000,results/bed.csv,,0
+B,CAD,rib_855_-1_-1_rail_M5,R3,1,solid,,bed 27 / ladder / -66.66000 -109.01000 839.37000 -57.34000 -99.69000 850.00000,results/bed.csv,,0
+B,CAD,rib_855_-1_-1_rail_nut,R3,1,solid,,bed 28 / ladder / -66.50000 -108.85000 846.50000 -57.50000 -99.85000 849.50000,results/bed.csv,,0
+B,CAD,rib_855_-1_-1_wall_M5,R3,1,solid,,bed 29 / ladder / -66.66000 -120.00000 829.69000 -57.34000 -109.37000 839.01000,results/bed.csv,,0
+B,CAD,rib_855_-1_-1_wall_nut,R3,1,solid,,bed 30 / ladder / -66.50000 -119.50000 829.85000 -57.50000 -116.50000 838.85000,results/bed.csv,,0
+B,CAD,rib_855_-1_1_gusset,R2,1,solid,,bed 31 / ladder / -71.00000 97.00000 827.00000 -53.00000 117.00000 847.00000,results/bed.csv,,0
+B,CAD,rib_855_-1_1_rail_M5,R3,1,solid,,bed 32 / ladder / -66.66000 99.69000 839.37000 -57.34000 109.01000 850.00000,results/bed.csv,,0
+B,CAD,rib_855_-1_1_rail_nut,R3,1,solid,,bed 33 / ladder / -66.50000 99.85000 846.50000 -57.50000 108.85000 849.50000,results/bed.csv,,0
+B,CAD,rib_855_-1_1_wall_M5,R3,1,solid,,bed 34 / ladder / -66.66000 109.37000 829.69000 -57.34000 120.00000 839.01000,results/bed.csv,,0
+B,CAD,rib_855_-1_1_wall_nut,R3,1,solid,,bed 35 / ladder / -66.50000 116.50000 829.85000 -57.50000 119.50000 838.85000,results/bed.csv,,0
+B,CAD,shoe_S261_-125_-1,shoe_S,1,solid,,bed 36 / shoe / -74.00000 -152.93750 251.47500 -48.60000 -137.06250 270.52500,results/bed.csv,,0
+B,CAD,bolt_S261_-125_-1,bolt,1,solid,,bed 37 / bolt / -100.65000 -150.00000 255.22650 -36.65000 -140.00000 266.77350,results/bed.csv,,0
+B,CAD,nut_S261_-125_-1,nut,1,solid,,bed 38 / nut / -94.30000 -150.00000 255.22650 -88.30000 -140.00000 266.77350,results/bed.csv,,0
+B,CAD,under_S261_-125_-1,under,1,solid,,bed 39 / under / -88.30000 -151.00000 255.00000 -86.70000 -139.00000 267.00000,results/bed.csv,,0
+B,CAD,over_S261_-125_-1,over,1,solid,,bed 40 / over / -42.25000 -151.00000 255.00000 -40.65000 -139.00000 267.00000,results/bed.csv,,0
+B,CAD,shoe_S261_-125_1,shoe_S,1,solid,,bed 41 / shoe / -74.00000 -112.93750 251.47500 -48.60000 -97.06250 270.52500,results/bed.csv,,0
+B,CAD,bolt_S261_-125_1,bolt,1,solid,,bed 42 / bolt / -100.65000 -110.00000 255.22650 -36.65000 -100.00000 266.77350,results/bed.csv,,0
+B,CAD,nut_S261_-125_1,nut,1,solid,,bed 43 / nut / -94.30000 -110.00000 255.22650 -88.30000 -100.00000 266.77350,results/bed.csv,,0
+B,CAD,under_S261_-125_1,under,1,solid,,bed 44 / under / -88.30000 -111.00000 255.00000 -86.70000 -99.00000 267.00000,results/bed.csv,,0
+B,CAD,over_S261_-125_1,over,1,solid,,bed 45 / over / -42.25000 -111.00000 255.00000 -40.65000 -99.00000 267.00000,results/bed.csv,,0
+B,CAD,cap_S261_-125,cap,1,solid,,bed 46 / cap / -48.60000 -155.00000 251.47500 -42.25000 -95.00000 270.52500,results/bed.csv,,0
+B,CAD,shoe_S261_125_-1,shoe_S,1,solid,,bed 47 / shoe / -74.00000 97.06250 251.47500 -48.60000 112.93750 270.52500,results/bed.csv,,0
+B,CAD,bolt_S261_125_-1,bolt,1,solid,,bed 48 / bolt / -100.65000 100.00000 255.22650 -36.65000 110.00000 266.77350,results/bed.csv,,0
+B,CAD,nut_S261_125_-1,nut,1,solid,,bed 49 / nut / -94.30000 100.00000 255.22650 -88.30000 110.00000 266.77350,results/bed.csv,,0
+B,CAD,under_S261_125_-1,under,1,solid,,bed 50 / under / -88.30000 99.00000 255.00000 -86.70000 111.00000 267.00000,results/bed.csv,,0
+B,CAD,over_S261_125_-1,over,1,solid,,bed 51 / over / -42.25000 99.00000 255.00000 -40.65000 111.00000 267.00000,results/bed.csv,,0
+B,CAD,shoe_S261_125_1,shoe_S,1,solid,,bed 52 / shoe / -74.00000 137.06250 251.47500 -48.60000 152.93750 270.52500,results/bed.csv,,0
+B,CAD,bolt_S261_125_1,bolt,1,solid,,bed 53 / bolt / -100.65000 140.00000 255.22650 -36.65000 150.00000 266.77350,results/bed.csv,,0
+B,CAD,nut_S261_125_1,nut,1,solid,,bed 54 / nut / -94.30000 140.00000 255.22650 -88.30000 150.00000 266.77350,results/bed.csv,,0
+B,CAD,under_S261_125_1,under,1,solid,,bed 55 / under / -88.30000 139.00000 255.00000 -86.70000 151.00000 267.00000,results/bed.csv,,0
+B,CAD,over_S261_125_1,over,1,solid,,bed 56 / over / -42.25000 139.00000 255.00000 -40.65000 151.00000 267.00000,results/bed.csv,,0
+B,CAD,cap_S261_125,cap,1,solid,,bed 57 / cap / -48.60000 95.00000 251.47500 -42.25000 155.00000 270.52500,results/bed.csv,,0
+B,CAD,bed_S261,bed,1,solid,,bed 58 / bed / -86.70000 -190.00000 251.47500 -74.00000 190.00000 270.52500,results/bed.csv,,0
+B,CAD,shoe_P285_-125_-1,shoe_P,1,solid,,bed 59 / shoe / -72.00000 -152.93750 275.47500 -49.77500 -137.06250 294.52500,results/bed.csv,,0
+B,CAD,bolt_P285_-125_-1,bolt,1,solid,,bed 60 / bolt / -101.82500 -150.00000 279.22650 -37.82500 -140.00000 290.77350,results/bed.csv,,0
+B,CAD,nut_P285_-125_-1,nut,1,solid,,bed 61 / nut / -92.30000 -150.00000 279.22650 -86.30000 -140.00000 290.77350,results/bed.csv,,0
+B,CAD,under_P285_-125_-1,under,1,solid,,bed 62 / under / -86.30000 -151.00000 279.00000 -84.70000 -139.00000 291.00000,results/bed.csv,,0
+B,CAD,over_P285_-125_-1,over,1,solid,,bed 63 / over / -43.42500 -151.00000 279.00000 -41.82500 -139.00000 291.00000,results/bed.csv,,0
+B,CAD,shoe_P285_-125_1,shoe_P,1,solid,,bed 64 / shoe / -72.00000 -112.93750 275.47500 -49.77500 -97.06250 294.52500,results/bed.csv,,0
+B,CAD,bolt_P285_-125_1,bolt,1,solid,,bed 65 / bolt / -101.82500 -110.00000 279.22650 -37.82500 -100.00000 290.77350,results/bed.csv,,0
+B,CAD,nut_P285_-125_1,nut,1,solid,,bed 66 / nut / -92.30000 -110.00000 279.22650 -86.30000 -100.00000 290.77350,results/bed.csv,,0
+B,CAD,under_P285_-125_1,under,1,solid,,bed 67 / under / -86.30000 -111.00000 279.00000 -84.70000 -99.00000 291.00000,results/bed.csv,,0
+B,CAD,over_P285_-125_1,over,1,solid,,bed 68 / over / -43.42500 -111.00000 279.00000 -41.82500 -99.00000 291.00000,results/bed.csv,,0
+B,CAD,cap_P285_-125,cap,1,solid,,bed 69 / cap / -49.77500 -155.00000 275.47500 -43.42500 -95.00000 294.52500,results/bed.csv,,0
+B,CAD,shoe_P285_125_-1,shoe_P,1,solid,,bed 70 / shoe / -72.00000 97.06250 275.47500 -49.77500 112.93750 294.52500,results/bed.csv,,0
+B,CAD,bolt_P285_125_-1,bolt,1,solid,,bed 71 / bolt / -101.82500 100.00000 279.22650 -37.82500 110.00000 290.77350,results/bed.csv,,0
+B,CAD,nut_P285_125_-1,nut,1,solid,,bed 72 / nut / -92.30000 100.00000 279.22650 -86.30000 110.00000 290.77350,results/bed.csv,,0
+B,CAD,under_P285_125_-1,under,1,solid,,bed 73 / under / -86.30000 99.00000 279.00000 -84.70000 111.00000 291.00000,results/bed.csv,,0
+B,CAD,over_P285_125_-1,over,1,solid,,bed 74 / over / -43.42500 99.00000 279.00000 -41.82500 111.00000 291.00000,results/bed.csv,,0
+B,CAD,shoe_P285_125_1,shoe_P,1,solid,,bed 75 / shoe / -72.00000 137.06250 275.47500 -49.77500 152.93750 294.52500,results/bed.csv,,0
+B,CAD,bolt_P285_125_1,bolt,1,solid,,bed 76 / bolt / -101.82500 140.00000 279.22650 -37.82500 150.00000 290.77350,results/bed.csv,,0
+B,CAD,nut_P285_125_1,nut,1,solid,,bed 77 / nut / -92.30000 140.00000 279.22650 -86.30000 150.00000 290.77350,results/bed.csv,,0
+B,CAD,under_P285_125_1,under,1,solid,,bed 78 / under / -86.30000 139.00000 279.00000 -84.70000 151.00000 291.00000,results/bed.csv,,0
+B,CAD,over_P285_125_1,over,1,solid,,bed 79 / over / -43.42500 139.00000 279.00000 -41.82500 151.00000 291.00000,results/bed.csv,,0
+B,CAD,cap_P285_125,cap,1,solid,,bed 80 / cap / -49.77500 95.00000 275.47500 -43.42500 155.00000 294.52500,results/bed.csv,,0
+B,CAD,bed_P285,bed,1,solid,,bed 81 / bed / -84.70000 -190.00000 275.47500 -72.00000 190.00000 294.52500,results/bed.csv,,0
+B,CAD,shoe_P790_-125_-1,shoe_P,1,solid,,bed 82 / shoe / -72.00000 -152.93750 780.47500 -49.77500 -137.06250 799.52500,results/bed.csv,,0
+B,CAD,bolt_P790_-125_-1,bolt,1,solid,,bed 83 / bolt / -101.82500 -150.00000 784.22650 -37.82500 -140.00000 795.77350,results/bed.csv,,0
+B,CAD,nut_P790_-125_-1,nut,1,solid,,bed 84 / nut / -92.30000 -150.00000 784.22650 -86.30000 -140.00000 795.77350,results/bed.csv,,0
+B,CAD,under_P790_-125_-1,under,1,solid,,bed 85 / under / -86.30000 -151.00000 784.00000 -84.70000 -139.00000 796.00000,results/bed.csv,,0
+B,CAD,over_P790_-125_-1,over,1,solid,,bed 86 / over / -43.42500 -151.00000 784.00000 -41.82500 -139.00000 796.00000,results/bed.csv,,0
+B,CAD,shoe_P790_-125_1,shoe_P,1,solid,,bed 87 / shoe / -72.00000 -112.93750 780.47500 -49.77500 -97.06250 799.52500,results/bed.csv,,0
+B,CAD,bolt_P790_-125_1,bolt,1,solid,,bed 88 / bolt / -101.82500 -110.00000 784.22650 -37.82500 -100.00000 795.77350,results/bed.csv,,0
+B,CAD,nut_P790_-125_1,nut,1,solid,,bed 89 / nut / -92.30000 -110.00000 784.22650 -86.30000 -100.00000 795.77350,results/bed.csv,,0
+B,CAD,under_P790_-125_1,under,1,solid,,bed 90 / under / -86.30000 -111.00000 784.00000 -84.70000 -99.00000 796.00000,results/bed.csv,,0
+B,CAD,over_P790_-125_1,over,1,solid,,bed 91 / over / -43.42500 -111.00000 784.00000 -41.82500 -99.00000 796.00000,results/bed.csv,,0
+B,CAD,cap_P790_-125,cap,1,solid,,bed 92 / cap / -49.77500 -155.00000 780.47500 -43.42500 -95.00000 799.52500,results/bed.csv,,0
+B,CAD,shoe_P790_125_-1,shoe_P,1,solid,,bed 93 / shoe / -72.00000 97.06250 780.47500 -49.77500 112.93750 799.52500,results/bed.csv,,0
+B,CAD,bolt_P790_125_-1,bolt,1,solid,,bed 94 / bolt / -101.82500 100.00000 784.22650 -37.82500 110.00000 795.77350,results/bed.csv,,0
+B,CAD,nut_P790_125_-1,nut,1,solid,,bed 95 / nut / -92.30000 100.00000 784.22650 -86.30000 110.00000 795.77350,results/bed.csv,,0
+B,CAD,under_P790_125_-1,under,1,solid,,bed 96 / under / -86.30000 99.00000 784.00000 -84.70000 111.00000 796.00000,results/bed.csv,,0
+B,CAD,over_P790_125_-1,over,1,solid,,bed 97 / over / -43.42500 99.00000 784.00000 -41.82500 111.00000 796.00000,results/bed.csv,,0
+B,CAD,shoe_P790_125_1,shoe_P,1,solid,,bed 98 / shoe / -72.00000 137.06250 780.47500 -49.77500 152.93750 799.52500,results/bed.csv,,0
+B,CAD,bolt_P790_125_1,bolt,1,solid,,bed 99 / bolt / -101.82500 140.00000 784.22650 -37.82500 150.00000 795.77350,results/bed.csv,,0
+B,CAD,nut_P790_125_1,nut,1,solid,,bed 100 / nut / -92.30000 140.00000 784.22650 -86.30000 150.00000 795.77350,results/bed.csv,,0
+B,CAD,under_P790_125_1,under,1,solid,,bed 101 / under / -86.30000 139.00000 784.00000 -84.70000 151.00000 796.00000,results/bed.csv,,0
+B,CAD,over_P790_125_1,over,1,solid,,bed 102 / over / -43.42500 139.00000 784.00000 -41.82500 151.00000 796.00000,results/bed.csv,,0
+B,CAD,cap_P790_125,cap,1,solid,,bed 103 / cap / -49.77500 95.00000 780.47500 -43.42500 155.00000 799.52500,results/bed.csv,,0
+B,CAD,bed_P790,bed,1,solid,,bed 104 / bed / -84.70000 -190.00000 780.47500 -72.00000 190.00000 799.52500,results/bed.csv,,0
+B,CAD,shoe_S812_-125_-1,shoe_S,1,solid,,bed 105 / shoe / -74.00000 -152.93750 802.47500 -48.60000 -137.06250 821.52500,results/bed.csv,,0
+B,CAD,bolt_S812_-125_-1,bolt,1,solid,,bed 106 / bolt / -100.65000 -150.00000 806.22650 -36.65000 -140.00000 817.77350,results/bed.csv,,0
+B,CAD,nut_S812_-125_-1,nut,1,solid,,bed 107 / nut / -94.30000 -150.00000 806.22650 -88.30000 -140.00000 817.77350,results/bed.csv,,0
+B,CAD,under_S812_-125_-1,under,1,solid,,bed 108 / under / -88.30000 -151.00000 806.00000 -86.70000 -139.00000 818.00000,results/bed.csv,,0
+B,CAD,over_S812_-125_-1,over,1,solid,,bed 109 / over / -42.25000 -151.00000 806.00000 -40.65000 -139.00000 818.00000,results/bed.csv,,0
+B,CAD,shoe_S812_-125_1,shoe_S,1,solid,,bed 110 / shoe / -74.00000 -112.93750 802.47500 -48.60000 -97.06250 821.52500,results/bed.csv,,0
+B,CAD,bolt_S812_-125_1,bolt,1,solid,,bed 111 / bolt / -100.65000 -110.00000 806.22650 -36.65000 -100.00000 817.77350,results/bed.csv,,0
+B,CAD,nut_S812_-125_1,nut,1,solid,,bed 112 / nut / -94.30000 -110.00000 806.22650 -88.30000 -100.00000 817.77350,results/bed.csv,,0
+B,CAD,under_S812_-125_1,under,1,solid,,bed 113 / under / -88.30000 -111.00000 806.00000 -86.70000 -99.00000 818.00000,results/bed.csv,,0
+B,CAD,over_S812_-125_1,over,1,solid,,bed 114 / over / -42.25000 -111.00000 806.00000 -40.65000 -99.00000 818.00000,results/bed.csv,,0
+B,CAD,cap_S812_-125,cap,1,solid,,bed 115 / cap / -48.60000 -155.00000 802.47500 -42.25000 -95.00000 821.52500,results/bed.csv,,0
+B,CAD,shoe_S812_125_-1,shoe_S,1,solid,,bed 116 / shoe / -74.00000 97.06250 802.47500 -48.60000 112.93750 821.52500,results/bed.csv,,0
+B,CAD,bolt_S812_125_-1,bolt,1,solid,,bed 117 / bolt / -100.65000 100.00000 806.22650 -36.65000 110.00000 817.77350,results/bed.csv,,0
+B,CAD,nut_S812_125_-1,nut,1,solid,,bed 118 / nut / -94.30000 100.00000 806.22650 -88.30000 110.00000 817.77350,results/bed.csv,,0
+B,CAD,under_S812_125_-1,under,1,solid,,bed 119 / under / -88.30000 99.00000 806.00000 -86.70000 111.00000 818.00000,results/bed.csv,,0
+B,CAD,over_S812_125_-1,over,1,solid,,bed 120 / over / -42.25000 99.00000 806.00000 -40.65000 111.00000 818.00000,results/bed.csv,,0
+B,CAD,shoe_S812_125_1,shoe_S,1,solid,,bed 121 / shoe / -74.00000 137.06250 802.47500 -48.60000 152.93750 821.52500,results/bed.csv,,0
+B,CAD,bolt_S812_125_1,bolt,1,solid,,bed 122 / bolt / -100.65000 140.00000 806.22650 -36.65000 150.00000 817.77350,results/bed.csv,,0
+B,CAD,nut_S812_125_1,nut,1,solid,,bed 123 / nut / -94.30000 140.00000 806.22650 -88.30000 150.00000 817.77350,results/bed.csv,,0
+B,CAD,under_S812_125_1,under,1,solid,,bed 124 / under / -88.30000 139.00000 806.00000 -86.70000 151.00000 818.00000,results/bed.csv,,0
+B,CAD,over_S812_125_1,over,1,solid,,bed 125 / over / -42.25000 139.00000 806.00000 -40.65000 151.00000 818.00000,results/bed.csv,,0
+B,CAD,cap_S812_125,cap,1,solid,,bed 126 / cap / -48.60000 95.00000 802.47500 -42.25000 155.00000 821.52500,results/bed.csv,,0
+B,CAD,bed_S812,bed,1,solid,,bed 127 / bed / -86.70000 -190.00000 802.47500 -74.00000 190.00000 821.52500,results/bed.csv,,0
+B,CAD,end_A,end,1,solid,,bed 128 / end / -81.05000 -190.00000 186.95000 -42.95000 190.00000 206.00000,results/bed.csv,,0
+B,CAD,end_B,end,1,solid,,bed 129 / end / -81.05000 -190.00000 867.00000 -42.95000 190.00000 886.05000,results/bed.csv,,0
+B,HOLD,"Independent rated primary and catch foundations, 12 holes total, containment for loose parts, restraint during loading and handling",,TBD,excluded,TBD,No credited capacity or inclusion,,,0
+U,HOLD,"Anchored substrate and independent catch, loose assembly support, post thread and load approval",,TBD,excluded,TBD,No credited capacity or inclusion,,,0
+U,HOLD,"Actual head or arm, motion hardware, power and sensors excluded",,TBD,excluded,TBD,No credited capacity or inclusion,,,0
+B,HOLD,"No table, upright, shell, head, arm, dummy or attached wiring allowed",,TBD,excluded,TBD,No credited capacity or inclusion,,,0

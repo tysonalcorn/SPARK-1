@@ -1,0 +1,69 @@
+stage,id,candidates,narrow,hits,objects,release
+plate 0,bench_plate,280,4,0,,0
+plate 0,bench_plate,280,4,0,,0
+plate 0,bench_plate,280,4,0,,0
+plate 0,bench_plate,280,4,0,,0
+plate 0.05,bench_plate,280,4,0,,0
+plate 0.05,bench_plate,280,4,0,,0
+plate 0.05,bench_plate,280,4,0,,0
+plate 0.05,bench_plate,280,4,0,,0
+plate 0.069,bench_plate,280,4,0,,0
+plate 0.069,bench_plate,280,4,0,,0
+plate 0.069,bench_plate,280,4,0,,0
+plate 0.069,bench_plate,280,4,0,,0
+plate 0.071,bench_plate,280,8,4,shear_x-1_-1=0.45720 shear_y-1_-1=0.45720 shear_x-1_1=0.45720 shear_y-1_1=0.45720,0
+plate 0.071,bench_plate,280,8,4,shear_x-1_-1=0.45720 shear_x-1_1=0.45720 shear_y1_-1=0.45720 shear_y1_1=0.45720,0
+plate 0.071,bench_plate,280,8,4,shear_y-1_-1=0.45720 shear_y-1_1=0.45720 shear_x1_-1=0.45720 shear_x1_1=0.45720,0
+plate 0.071,bench_plate,280,8,4,shear_x1_-1=0.45720 shear_y1_-1=0.45720 shear_x1_1=0.45720 shear_y1_1=0.45720,0
+plate 0.1,bench_plate,280,8,4,shear_x-1_-1=13.71600 shear_y-1_-1=13.71600 shear_x-1_1=13.71600 shear_y-1_1=13.71600,0
+plate 0.1,bench_plate,280,8,4,shear_x-1_-1=13.71600 shear_x-1_1=13.71600 shear_y1_-1=13.71600 shear_y1_1=13.71600,0
+plate 0.1,bench_plate,280,8,4,shear_y-1_-1=13.71600 shear_y-1_1=13.71600 shear_x1_-1=13.71600 shear_x1_1=13.71600,0
+plate 0.1,bench_plate,280,8,4,shear_x1_-1=13.71600 shear_y1_-1=13.71600 shear_x1_1=13.71600 shear_y1_1=13.71600,0
+plate 0.2,bench_plate,280,8,8,T_-1_-1_bolt=1.38118 T_-1_1_bolt=1.38118 T_1_-1_bolt=1.38118 T_1_1_bolt=1.38118 shear_x-1_-1=59.43600 shear_y-1_-1=59.43600 shear_x-1_1=59.43600 shear_y-1_1=59.43600,0
+plate 0.2,bench_plate,280,8,8,T_-1_-1_bolt=1.38118 T_-1_1_bolt=1.38118 T_1_-1_bolt=1.38118 T_1_1_bolt=1.38118 shear_x-1_-1=59.43600 shear_x-1_1=59.43600 shear_y1_-1=59.43600 shear_y1_1=59.43600,0
+plate 0.2,bench_plate,280,8,8,T_-1_-1_bolt=1.38118 T_-1_1_bolt=1.38118 T_1_-1_bolt=1.38118 T_1_1_bolt=1.38118 shear_y-1_-1=59.43600 shear_y-1_1=59.43600 shear_x1_-1=59.43600 shear_x1_1=59.43600,0
+plate 0.2,bench_plate,280,8,8,T_-1_-1_bolt=1.38118 T_-1_1_bolt=1.38118 T_1_-1_bolt=1.38118 T_1_1_bolt=1.38118 shear_x1_-1=59.43600 shear_y1_-1=59.43600 shear_x1_1=59.43600 shear_y1_1=59.43600,0
+plate 0.24,bench_plate,280,8,8,T_-1_-1_bolt=5.70721 T_-1_1_bolt=5.70721 T_1_-1_bolt=5.70721 T_1_1_bolt=5.70721 shear_x-1_-1=77.72400 shear_y-1_-1=77.72400 shear_x-1_1=77.72400 shear_y-1_1=77.72400,0
+plate 0.24,bench_plate,280,8,8,T_-1_-1_bolt=5.70721 T_-1_1_bolt=5.70721 T_1_-1_bolt=5.70721 T_1_1_bolt=5.70721 shear_x-1_-1=77.72400 shear_x-1_1=77.72400 shear_y1_-1=77.72400 shear_y1_1=77.72400,0
+plate 0.24,bench_plate,280,8,8,T_-1_-1_bolt=5.70721 T_-1_1_bolt=5.70721 T_1_-1_bolt=5.70721 T_1_1_bolt=5.70721 shear_y-1_-1=77.72400 shear_y-1_1=77.72400 shear_x1_-1=77.72400 shear_x1_1=77.72400,0
+plate 0.24,bench_plate,280,8,8,T_-1_-1_bolt=5.70721 T_-1_1_bolt=5.70721 T_1_-1_bolt=5.70721 T_1_1_bolt=5.70721 shear_x1_-1=77.72400 shear_y1_-1=77.72400 shear_x1_1=77.72400 shear_y1_1=77.72400,0
+plate 0.26,bench_plate,280,8,8,T_-1_-1_bolt=8.30637 T_-1_1_bolt=8.30637 T_1_-1_bolt=8.30637 T_1_1_bolt=8.30637 shear_x-1_-1=86.86800 shear_y-1_-1=86.86800 shear_x-1_1=86.86800 shear_y-1_1=86.86800,0
+plate 0.26,bench_plate,280,8,8,T_-1_-1_bolt=8.30637 T_-1_1_bolt=8.30637 T_1_-1_bolt=8.30637 T_1_1_bolt=8.30637 shear_x-1_-1=86.86800 shear_x-1_1=86.86800 shear_y1_-1=86.86800 shear_y1_1=86.86800,0
+plate 0.26,bench_plate,280,8,8,T_-1_-1_bolt=8.30637 T_-1_1_bolt=8.30637 T_1_-1_bolt=8.30637 T_1_1_bolt=8.30637 shear_y-1_-1=86.86800 shear_y-1_1=86.86800 shear_x1_-1=86.86800 shear_x1_1=86.86800,0
+plate 0.26,bench_plate,280,8,8,T_-1_-1_bolt=8.30637 T_-1_1_bolt=8.30637 T_1_-1_bolt=8.30637 T_1_1_bolt=8.30637 shear_x1_-1=86.86800 shear_y1_-1=86.86800 shear_x1_1=86.86800 shear_y1_1=86.86800,0
+plate 0.3,bench_plate,280,8,8,T_-1_-1_bolt=14.00085 T_-1_1_bolt=14.00085 T_1_-1_bolt=14.00085 T_1_1_bolt=14.00085 shear_x-1_-1=105.15600 shear_y-1_-1=105.15600 shear_x-1_1=105.15600 shear_y-1_1=105.15600,0
+plate 0.3,bench_plate,280,8,8,T_-1_-1_bolt=14.00085 T_-1_1_bolt=14.00085 T_1_-1_bolt=14.00085 T_1_1_bolt=14.00085 shear_x-1_-1=105.15600 shear_x-1_1=105.15600 shear_y1_-1=105.15600 shear_y1_1=105.15600,0
+plate 0.3,bench_plate,280,8,8,T_-1_-1_bolt=14.00085 T_-1_1_bolt=14.00085 T_1_-1_bolt=14.00085 T_1_1_bolt=14.00085 shear_y-1_-1=105.15600 shear_y-1_1=105.15600 shear_x1_-1=105.15600 shear_x1_1=105.15600,0
+plate 0.3,bench_plate,280,8,8,T_-1_-1_bolt=14.00085 T_-1_1_bolt=14.00085 T_1_-1_bolt=14.00085 T_1_1_bolt=14.00085 shear_x1_-1=105.15600 shear_y1_-1=105.15600 shear_x1_1=105.15600 shear_y1_1=105.15600,0
+plate 0.45,bench_plate,280,8,8,T_-1_-1_bolt=38.16033 T_-1_1_bolt=38.16033 T_1_-1_bolt=38.16033 T_1_1_bolt=38.16033 shear_x-1_-1=173.73600 shear_y-1_-1=173.73600 shear_x-1_1=173.73600 shear_y-1_1=173.73600,0
+plate 0.45,bench_plate,280,8,8,T_-1_-1_bolt=38.16033 T_-1_1_bolt=38.16033 T_1_-1_bolt=38.16033 T_1_1_bolt=38.16033 shear_x-1_-1=173.73600 shear_x-1_1=173.73600 shear_y1_-1=173.73600 shear_y1_1=173.73600,0
+plate 0.45,bench_plate,280,8,8,T_-1_-1_bolt=38.16033 T_-1_1_bolt=38.16033 T_1_-1_bolt=38.16033 T_1_1_bolt=38.16033 shear_y-1_-1=173.73600 shear_y-1_1=173.73600 shear_x1_-1=173.73600 shear_x1_1=173.73600,0
+plate 0.45,bench_plate,280,8,8,T_-1_-1_bolt=38.16033 T_-1_1_bolt=38.16033 T_1_-1_bolt=38.16033 T_1_1_bolt=38.16033 shear_x1_-1=173.73600 shear_y1_-1=173.73600 shear_x1_1=173.73600 shear_y1_1=173.73600,0
+shank 0,T_-1_-1_bolt,6,2,0,,0
+shank 0,T_-1_1_bolt,6,2,0,,0
+shank 0,T_1_-1_bolt,6,2,0,,0
+shank 0,T_1_1_bolt,6,2,0,,0
+shank 0.1,T_-1_-1_bolt,6,2,0,,0
+shank 0.1,T_-1_1_bolt,6,2,0,,0
+shank 0.1,T_1_-1_bolt,6,2,0,,0
+shank 0.1,T_1_1_bolt,6,2,0,,0
+shank 0.2,T_-1_-1_bolt,6,2,0,,0
+shank 0.2,T_-1_1_bolt,6,2,0,,0
+shank 0.2,T_1_-1_bolt,6,2,0,,0
+shank 0.2,T_1_1_bolt,6,2,0,,0
+shank 0.25,T_-1_-1_bolt,6,2,0,,0
+shank 0.25,T_-1_1_bolt,6,2,0,,0
+shank 0.25,T_1_-1_bolt,6,2,0,,0
+shank 0.25,T_1_1_bolt,6,2,0,,0
+shank 0.27,T_-1_-1_bolt,6,2,2,bench_plate=0.67034 T_interface=0.67034,0
+shank 0.27,T_-1_1_bolt,6,2,2,bench_plate=0.67034 T_interface=0.67034,0
+shank 0.27,T_1_-1_bolt,6,2,2,bench_plate=0.67034 T_interface=0.67034,0
+shank 0.27,T_1_1_bolt,6,2,2,bench_plate=0.67034 T_interface=0.67034,0
+shank 0.3,T_-1_-1_bolt,6,2,2,bench_plate=2.52574 T_interface=2.52574,0
+shank 0.3,T_-1_1_bolt,6,2,2,bench_plate=2.52574 T_interface=2.52574,0
+shank 0.3,T_1_-1_bolt,6,2,2,bench_plate=2.52574 T_interface=2.52574,0
+shank 0.3,T_1_1_bolt,6,2,2,bench_plate=2.52574 T_interface=2.52574,0
+shank 0.35,T_-1_-1_bolt,6,2,2,bench_plate=6.65550 T_interface=6.65550,0
+shank 0.35,T_-1_1_bolt,6,2,2,bench_plate=6.65550 T_interface=6.65550,0
+shank 0.35,T_1_-1_bolt,6,2,2,bench_plate=6.65550 T_interface=6.65550,0
+shank 0.35,T_1_1_bolt,6,2,2,bench_plate=6.65550 T_interface=6.65550,0

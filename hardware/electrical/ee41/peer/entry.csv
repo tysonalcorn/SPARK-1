@@ -1,0 +1,25 @@
+phase,id,hits,names,gap_capped2,release
+rear,socket,1,leg-1_1,0.0,0
+advance,socket,0,,2.0,0
+rear,plug,1,leg-1_1,0.0,0
+advance,plug,0,,2.0,0
+screw_rear,seat338,0,,2.0,0
+screw_advance,seat338,1,post1_1,0.0,0
+screw_rear,washer338,0,,2.0,0
+screw_advance,washer338,0,,2.0,0
+screw_rear,seat368,0,,2.0,0
+screw_advance,seat368,1,post1_1,0.0,0
+screw_rear,washer368,0,,2.0,0
+screw_advance,washer368,0,,2.0,0
+rear,cradle,1,leg-1_1,0.0,0
+advance,cradle,2,post1_1 rib_415_1_1_gusset,0.0,0
+rear,datum,1,leg-1_1,0.0,0
+advance,datum,0,,2.0,0
+rear,tail23,1,leg-1_1,0.0,0
+advance,tail23,0,,2.0,0
+rear,tail33,1,leg-1_1,0.0,0
+advance,tail33,0,,2.0,0
+rear,positive,1,leg-1_1,0.0,0
+advance,positive,0,,2.0,0
+rear,negative,1,leg-1_1,0.0,0
+advance,negative,0,,2.0,0

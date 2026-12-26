@@ -1,0 +1,21 @@
+S41, G41, union with G41 table: 348 96 443
+positive nominal complete 4.2 mm route conflicts ['bench_plate', 'T_interface']
+negative nominal complete 4.2 mm route conflicts ['bench_plate', 'T_interface']
+Seated inert station against structure, collisions: []
+Entry at Y offset -105 mm, sweeps blocked 0 /30: []
+Entry at Y offset -50 mm, sweeps blocked 15 /30: [('socket', 'X', ['leg-1_1']), ('plug', 'X', ['leg-1_1']), ('seat338', 'X', ['leg-1_1']), ('seat338', 'X', ['leg-1_1']), ('washer338', 'X', ['leg-1_1']), ('seat368', 'X', ['leg-1_1']), ('seat368', 'X', ['leg-1_1']), ('washer368', 'X', ['leg-1_1']), ('cradle', 'X', ['leg-1_1']), ('cradle', 'X', ['leg-1_1']), ('datum', 'X', ['leg-1_1']), ('tail23', 'X', ['leg-1_1']), ('tail33', 'X', ['leg-1_1']), ('positive', 'X', ['leg-1_1']), ('negative', 'X', ['leg-1_1'])]
+Driver 338 mm from Y -10 hits []
+Driver 338 mm from Y -310 hits ['post1_-1']
+Driver 368 mm from Y -10 hits []
+Driver 368 mm from Y -310 hits ['post1_-1']
+Lift, press, keeper allowances vs structure and wall {'lift_allowance': [], 'press_allowance': [], 'pin_bound26': [], 'pin_bound29': []}
+Lift 0 mm, nominal pin collisions ['pin26', 'pin29'] upper/lower gap mm 0.0 0.0
+Lift 24 mm, nominal pin collisions ['pin29'] upper/lower gap mm 0.0 0.0
+Lift 33 mm, nominal pin collisions [] upper/lower gap mm 0.0 9.0
+Lift 40 mm, nominal pin collisions [] upper/lower gap mm 7.0 16.0
+Parked blank at -26 mm Y hits ['F39_railbolt1', 'F39_lug1'] so transverse escape is not established.
+pin26 +40 mm axial removal sweep hits []
+pin29 +40 mm axial removal sweep hits []
+After axial loss of both keepers, clearance of 33 mm vertical return envelope: [] (socket contact at endpoint).
+Socket cross index straight -40 mm withdrawal sweep hits []
+Digital veto. Fit does not establish capture, latch actuation, usable access, reaction capacity or authorization.

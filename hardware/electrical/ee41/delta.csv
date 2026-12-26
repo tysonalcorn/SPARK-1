@@ -1,0 +1,21 @@
+option,group,replaces_or_covers,part,quantity,unit,unit_USD,extended_USD,source,limit,reference_utc,canonical,release
+N40,one of three,PWR-01,ABL-048040P,1,each,839.99,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,pack only no carrier,2026-12-26,EXCLUDED,0
+N50,one of three,PWR-01,ABL-048050P,1,each,889.99,889.99,https://www.aegisbattery.com/products/aegis-48v-50ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,pack only no carrier,2026-12-26,EXCLUDED,0
+N60,one of three,PWR-01,ABL-048060P,1,each,1239.99,1239.99,https://www.aegisbattery.com/products/aegis-48v-60ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,pack only no carrier,2026-12-26,EXCLUDED,0
+SPARE,optional cold offboard,PWR-01,ABL-048040P,1,each,839.99,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,future N40 only no live exchange,2026-12-26,EXCLUDED,0
+CH,shared external,PWR-03,CRG-04810M,1,each,89.99,89.99,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,check identity and line rating,2026-12-26,EXCLUDED,0
+BAY,redesign,LOT-BATTERY + S-B24 group,retention and assisted service fixture,1,set,TBD,TBD,service.md,replace legacy allowance after design,2026-12-26,EXCLUDED,0
+M,four-wheel only,E-MOTOR + E-X1 + E-X2,Nidec SU-160 48V 400W 28:1 with feedback and output restraint,4,each,TBD,TBD,https://www.nidec-dtc.com/wp-content/uploads/2024/12/SU-Manual.pdf,quote and new cords needed front and rear,2026-12-26,EXCLUDED,0
+C,four-wheel only,PWR-04 + E-BASE-DC,FBLG2360T,2,each,915,1830.00,https://www.roboteq.com/products/products-brushless-dc-motor-controllers/fbl-family/fblg2360t-detail,controller comparison only no approval,2026-12-26,EXCLUDED,0
+ALT,self-powered only,M + C + traction battery allocation,MiR250,1,platform,TBD,TBD,https://mobile-industrial-robots.com/products/robots/mir250/specifications,reject doorway width,2026-12-26,EXCLUDED,0
+BRAKE,all vehicle,E-BASE-STOP + E-ARREST + LOOM-05,independent mechanical arrest and feedback,1,system,TBD,TBD,power.md,site thresholds fail,2026-12-26,EXCLUDED,0
+Q,vehicle study,PWR-15 + E-Q,ED252 with blowouts,1,each,TBD,TBD,https://www.albrightinternational.com/products/ed252/,no-load isolation and emergency only,2026-12-26,EXCLUDED,0
+K,vehicle study,PWR-11,SW60 with blowouts,2,each,TBD,TBD,https://www.albrightinternational.com/products/sw60/,coil interrupt and feedback held,2026-12-26,EXCLUDED,0
+DIST,vehicle study,E-DIST + E-F0 + PWR-05/16/17/18/19,OEM DC protection and distribution,1,set,TBD,TBD,power.md,qualified branch protection and absorber unknown,2026-12-26,EXCLUDED,0
+SIGNAL,vehicle study,LOOM-01 + E-LOOM,0428160212 + 0428180212 plus two contacts each housing,1,pair,TBD,TBD,https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/428/42815/PS-42815-001-001.pdf,no purchased contacts in fixture,2026-12-26,EXCLUDED,0
+W60704,vehicle study,LOOM-01 + E-LOOM,HELUKABEL 60704,0.596885,m centerline,TBD,TBD,https://assets-cdn.helukabel.com/suppliers/Helukabel/documents/db/HELUKABEL_M60100_EN_GB.pdf,not cut quantity,2026-12-26,EXCLUDED,0
+W60701,vehicle study,LOOM-01 + E-LOOM,HELUKABEL 60701,0.651132,m centerline,TBD,TBD,https://assets-cdn.helukabel.com/suppliers/Helukabel/documents/db/HELUKABEL_M60100_EN_GB.pdf,not cut quantity,2026-12-26,EXCLUDED,0
+T,gauge only,replace earlier nut comparison,80/20 14159,2,each,0.37,0.74,https://8020.net/14159.html,preload before rail closure,2026-12-26,EXCLUDED,0
+G,gauge only,no vehicle cost,blank cradle dummy pair two tails two stubs and index,1,set,TBD,TBD,peer/states.csv,count one state only,2026-12-26,EXCLUDED,0
+FIX,gauge only,no vehicle cost,M4x8 plus 0.8 washer,2,pairs,TBD,TBD,fit/station.csv,proof of thread pending,2026-12-26,EXCLUDED,0
+JIG,gauge only,no vehicle cost,independent lifting restraint round tool and two keepers,1,set,TBD,TBD,service.md,no load rating,2026-12-26,EXCLUDED,0

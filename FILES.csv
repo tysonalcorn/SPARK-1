@@ -23,6 +23,99 @@ docs/frame-section.png,242602,77cf5bfc41e968363d2fcbdc1ed3b295aeebbb3d6deaf9bdfa
 docs/images/assembly.png,473488,7937ce92ab86b968a87fbeb6b26a633bdd4109fc29e66737fc6d0d8b8598577d,Project-rendered illustration
 docs/images/eye-module.jpg,243086,478180b20b0e20ecdb623cc110c4dd3da142a7c28254498b433451d4e6350b01,Project-rendered illustration
 docs/images/spark-1.jpg,504036,9a050ab77928a5d0d06aee828c733f48836d8f7f02945fc2a04ed6e9ae0fd891,Project-rendered illustration
+hardware/electrical/ee41/README.md,8266,814f2424d4d4b70e22ff95b26eee4680cb48c0e8cd33fa36f60a7afe51c19387,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/budget.py,1878,40abf8eba80cea212ce850d3357efacbdbb61828c6f940b5142eaf9b2408c065,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/delta.csv,3995,e833b87ecab5b220f94007b522ea64c3e516baf5c8437dd45514c6ea199d2160,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/drive.py,5381,72668be18eacdc1fb45228e5964ed883c646733d27be3a9bc56dfca96e016155,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/inside.csv,751,3a90be9df0c064f3acb703efbd0945877188e5e9b4eda5d855c8b2cdf57ac92e,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/margins.csv,383,341f44dc79f4264bdfa3282685cc00ae5c8c1b00ad38f5c56fc4bae5f900c4b2,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/outer.csv,1052,4137d8327c51a490a2cd778cd5bc068076b829e96e53d53a1a703208f64b13cc,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/pack_near.csv,34616,a815d3a3c6f8555500862c301856cf809258e5a0b3bd409e1451bcedf3c8a5f8,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/packs.csv,484,1a25d737d77e9edfe7e638b1e53f1870cc899604dfc668009819939f2bb23170,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/park.csv,364,324f7cb0d2b5069ff3aa54774917b268c337c3474b2ef4a0abd1d15a16ff6913,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/references.brep,22001,b799e527fb301f3f55030d8a11f676f57f8f67537622f6fc2342e59ad8dbbf5d,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/references.csv,483,5977cd18b6ae7cae4189eaece8f2276176b1c3a99fdcee0a26116d89721fe5f5,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/route.csv,3014,4bc89d0f95a8cbfe7ea77e56a32041ca05cdae697662610d7c85f30e3bd492ec,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/route_near.csv,355,8ff97cbcb1429378bd9910f624ba7b4c4222e549e9e526cccd9198bd2eea49de,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/station.brep,102892,d1965cb5b54b3f82da2612e6891609bccb8bce8e7337dacfe83a969a123a4f02,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/station.csv,817,a3017167d458f82a1582a89343ec44cf9b1f730766e59ac09d27f6194504d50c,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/station.step,468974,4b4815367150d76bb742fa68c727b83c49f12dd28ff4082b976578a134f18f36,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/stroke.csv,1355,62e4301d0a62becc9a6a57d978e024c31547131644b8d781da9b074fe0cecc2d,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/tools.brep,39248,01d555bedee3983627f7f91b930750136b937e4e69ba7e421944d89bb8aab014,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fit/tools.csv,1211,66aac343c5579183b4e019d232a40ee36505a68f3c58f4fcf3cd091815212b68,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/fixture.py,6688,514880de1e993a28ca44790be53bc518c9607fe50d3e0bb2ee729b521d956870,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/g41/demand.csv,68298,40a9e9146b3ade35a243d03afaa16078469375e71cc4276c27a7278a54b65e25,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/g41/stop.csv,9038,56db2dccd1a838b6122d60eff6e8289c3f06870249afce2c675896c99269bb67,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/g41/upper.csv,2103,6dd726976f7674d54ba99863013033068b10b75d99761614dbb748467d638bdf,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/geometry.py,11597,5ec87d95131b590cd45d4c6d9320716a7e855c43b225ba1eac7069bc530b9c0c,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/joint.py,2903,3e9bb2bca940a3f4baca342e3ff634e7cb00300de832a8623d8b83816df24044,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/mission.py,5623,86300559b3f2af74eb5583869dbb777c8a277bc8ea161178255b6f8e98d1fd0b,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/mission/events.csv,31015,259e3c419e855c3445a8b029e60fab9a9959b72d583fd26b1cec3757cb64fcc1,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/mission/fallback.csv,8410,7b954f6574352369405e5546c17e68958ceaa7df0dc6bf102a84a82a95e9f4ff,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/mission/replacement.csv,1211,37958d08f94772d87960689470ba51030ecd762ad1615315f8801776386a9679,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/mission/sorties.csv,29023,a584251570bd85e369d2a9026e62e885baf7e868392d8d83e725e914a0449bf2,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer.py,1620,4393211f987294cb97f842437cb3633eb6944c1b3ce7bd778fd760f19e82c7e8,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/center.csv,809,05af70c4d12303052842a4e1b7d8c0a80e72df6f0b2b87ee9be1554c004c5368,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/combined.csv,2126,a8638cf6aa21a546a4bd00a7b21673e0c726403c01af486f1a394b18470b5b06,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/entry.csv,742,c442e74e736697ca6610071d73fd85493b17865cb97d4b91179b043f3effd3d9,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/inert.step,391843,7ebf94abf6793c9fcdfdb74de8df7d6885f1ba3241bc748591d8d3a162794c97,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/open.step,409899,6a5b6443193857254ff55e5e7a037c0a905f19be34c34b4e2d2a9c63a74e9ebe,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/parked.step,403870,e973984f2d275a41e289b6265d36b33ac13499c1d591a53370451cdc0eedd36f,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/peer.csv,794,93e5153fb53fa544a6f93062f7001f8a0afb90eb353deafe81626d13ef054db9,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/seat.csv,4960,0e98888417c70dad80b9041ae52c381eaa26c86c12e452ed3130b2d1ad245375,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/peer/states.csv,1354,7d8d1af41bb07a21800e96b92fdf6bc84fa8ced293df9d80cb905477fe7b370d,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/power.md,11679,bf6b41faf8bd01aaabc4ed5fac9189a07334502042ea42610c68ba1af52f0052,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/service.md,7609,6aa12c1790b1ad5e19593f37bde2308887c75f1a84765b74e2fb99a7b319baff,EE41 electrical and inert interface study on hold
+hardware/electrical/ee41/verify.py,3552,157a13bd4c309164bfff3e28d820ffbe3c2d79ae8be8b24804c2935fb3bb09c3,EE41 electrical and inert interface study on hold
+hardware/head/h48/l19/G41-delta.brep,1794262,48396382119cc00f47e0a5a76026f7d6063c2b1e1b181e21dd9db202bc61b58b,L19 head support study on hold
+hardware/head/h48/l19/G41-delta.step,4794935,7c18b6912c192f34d312c63a0aa4768a79184ed3f82a879d63fb24f1753526eb,L19 head support study on hold
+hardware/head/h48/l19/G41-delta.txt,405,cb20ec438db0ecc287df54a896da8c41b3655291ba6cb21e9d3d845c448da83d,L19 head support study on hold
+hardware/head/h48/l19/G41-exchange.csv,1978,34291ff5f45ae04da1669fcb467699c99a3c8a1e6135784c97f303cd1d377020,L19 head support study on hold
+hardware/head/h48/l19/G41-fit.csv,27857,3ad2101cf11bdaa34ad81469221647f6c4d31458f3272875c2e0f0d06e9c2d81,L19 head support study on hold
+hardware/head/h48/l19/G41-installed.csv,3921,0377efc430da6770e628b7f3d89b6b860b890caa9aefe20b10cfda7248ab798d,L19 head support study on hold
+hardware/head/h48/l19/G41-sequence.csv,2824,5dc885260afa5f67c9ed750a5b762a065e60d8d2fbd87804a9bfeafb1468fe2d,L19 head support study on hold
+hardware/head/h48/l19/G41-trial.zip,2524894,d8fee88115031dc967bc014780424be96281e2d09162e7da9d04eea3da3e76c0,L19 head support study on hold
+hardware/head/h48/l19/INTERFACE.md,1564,5b10c338c1222bab586f918be7aad837a9fadb3454cf9c4e7fb2de1d98df31af,L19 head support study on hold
+hardware/head/h48/l19/README.md,5595,cab53e007c037904435df4d4c8540b8c513cd74ffef020f40e6364f3a678776e,L19 head support study on hold
+hardware/head/h48/l19/REPLAY.md,1812,a45264ec9a302308d5f4bda05f8cf55b0ee437fce2296a424fa935aa0ebf10bf,R45 public research notes and offline replay
+hardware/head/h48/l19/SERVICE.md,10345,dda4ead6b9aec31039440e57693654f96a7a88167da486f772470a0d6f9797a7,L19 head support study on hold
+hardware/head/h48/l19/SPARK-1-L19-G41.png,335964,4896f51cda2fad14f0071126dad6270cab8ea9a50eafcdc7ddb4ff907fe8190e,L19 head support study on hold
+hardware/head/h48/l19/SPARK-1-L19.png,324065,80c374301230e934d540aedd4ab6b0d98a830a423934cf6c0635e0621914d085,L19 head support study on hold
+hardware/head/h48/l19/YAW.md,7053,af983446be1ce852484e516560406b39fa14f5cdafd913d4d70509bc64bc9134,L19 head support study on hold
+hardware/head/h48/l19/access.csv,3639,1e1f6a769e21d58dc32b136027828d9468bf6c3b9a19f93c1ad2b4eae9efbb0d,L19 head support study on hold
+hardware/head/h48/l19/adapter.py,4901,b7fbe55adb5a1dbb10b168744fd7afd5611048c8c3a083e63ee1f2957ce9231a,L19 head support study on hold
+hardware/head/h48/l19/adaptive.csv,1149,8ebed4f5da33946943dcf8025ac54689cd4f84a4ece04e1e88b61c4bb3b670d5,L19 head support study on hold
+hardware/head/h48/l19/adaptive.py,799,40bea3de4ac947d92b840e87e72a4b05ba20c6f48a1b3c49b74bcb82c634ca98,L19 head support study on hold
+hardware/head/h48/l19/bearing.csv,905,0076114cd2cd8195f1f8891d637ce7d3c3491732b55656ffa86fb75d6173f2fb,L19 head support study on hold
+hardware/head/h48/l19/core.py,3253,44cec6479d07d05c018911f37f7b385007decdb32b41e4242e4113fd77de7e00,L19 head support study on hold
+hardware/head/h48/l19/delta.csv,7269,c9948f0a67b372dce6cb83dfffbe97ad1e7a38b14ae183b57e481dd29eb57edb,L19 head support study on hold
+hardware/head/h48/l19/delta.py,3853,46a803b21ebe7ec3b478c0c8a5312da0af6d1da503b5c39c290dfbdab5693c5e,L19 head support study on hold
+hardware/head/h48/l19/exchange.csv,2411,ae38d86387efccdccacd98eb9fa417efdd694408a6d42b7ab125bc6d0255e668,L19 head support study on hold
+hardware/head/h48/l19/fit.csv,6330,d21830da4d353b3b0f26d16821ff77684cfa403bcb23720e093af247b53f233f,L19 head support study on hold
+hardware/head/h48/l19/gap.csv,1203,9c1c24c83c03962191882c3c64739a68ec55dbfba7018f4b9daa00f83667e87e,L19 head support study on hold
+hardware/head/h48/l19/hardware.brep,2184040,d0968810e290ccd9c261dda5bf81d5d5908fbfdfe85b4be39e5f9d45460b9aea,L19 head support study on hold
+hardware/head/h48/l19/hardware.step,6143340,a3cb741f86fe16b66df4a377aecaca5fd42e46dcfadd29a55c9d4b678574f453,L19 head support study on hold
+hardware/head/h48/l19/hardware.txt,638,72ebca3c133914d7af6116ea70bcd2c03181d66a7c148cbcc6de82ff63365a78,L19 head support study on hold
+hardware/head/h48/l19/installed.csv,4896,07a21145356cd113ae91a532bae11ff6e5edc3c2ff5d73ca38d5f08423095be1,L19 head support study on hold
+hardware/head/h48/l19/integrated.zip,2647839,4d9c4e8b2eb78cab5b657fd78bc69a706f3c643d47221206f41c01bbbb7291ad,L19 head support study on hold
+hardware/head/h48/l19/loads.csv,3285,7706e28ec59fa2d48366a39fc7bb82fb845e8aa866a3c2e06c6210a79a5208e6,L19 head support study on hold
+hardware/head/h48/l19/mass.csv,1344,c820636b50e5ba471d59257150cfa0939e3e343b8d84a03f85e1258f84fed05d,L19 head support study on hold
+hardware/head/h48/l19/model.py,5663,dc81d72f938f390dec712b2b9e1c51d752baba3c98e598fa671045f4f917b43a,L19 head support study on hold
+hardware/head/h48/l19/modified.csv,291,2a226130cf87435f62e0a1ad6867def13d0f8f4ce489c67a3b35c357b47ca454,L19 head support study on hold
+hardware/head/h48/l19/motor.csv,576,87626f88ebc6c054d9f56b29667cd7975458dd851430cd6030a2e6dafb9819be,L19 head support study on hold
+hardware/head/h48/l19/peer.csv,47449,01ffc92f3b186f038cea5736d41556154ea1b39d9814426ad0f88915868acf6f,L19 head support study on hold
+hardware/head/h48/l19/retained.zip,2571287,558d43a77d5c2c85e68187f00dc0463b0b1b115dbf47131299cdce2384037ced,L19 head support study on hold
+hardware/head/h48/l19/screen.py,5009,790f90f4df68170dfba72f40bb31c156d29f1d99bc1c3cb8da7b84a66c6ba815,L19 head support study on hold
+hardware/head/h48/l19/sequence.py,2362,e1fc643da29e9a70c2b95e651a39244ac357d870f60a62b5bbc1629df475b08b,L19 head support study on hold
+hardware/head/h48/l19/validate.py,5311,e736ebbe1a9854481051f95bace292864989593a6a8633a42392db677a3dabde,L19 head support study on hold
+hardware/head/h48/l19/verify.py,692,2bbe2c59098bb72005bd3c4e34496dc9f023592841ac0860a48b8c652cff87b8,L19 head support study on hold
+hardware/head/h48/l19/view.py,4053,a4c161756ad5d265f1ae5fca8bc3d94adc99caf335bcbc7cd353f1d15778c56f,L19 head support study on hold
+hardware/head/h48/l19/viewG.py,4213,30bc6c077af440a4ad56830157c019678d2f4c2f1a102d583b8e7ae669c1ce6c,L19 head support study on hold
+hardware/head/h48/l19/yaw-fit.csv,4560,aaa7ee431e37b11fae047b51120ebe97425fb68421b951f7f089dcfad0d45136,L19 head support study on hold
+hardware/head/h48/l19/yaw-reserves.brep,99187,c2022fc55830e1b80be7a2b58976d3ae8863b2e2666994f75fb6ec3a44ba1f7b,L19 head support study on hold
+hardware/head/h48/l19/yaw-reserves.step,222794,7f3514da71bac9139997647374a1f4de5c3526813d64b970c9f9be5b22154249,L19 head support study on hold
+hardware/head/h48/l19/yaw-reserves.txt,99,ab24ea0557196a0f872bcef3c2bbcb1ec2a1a30f201b3ba8e4c8a78d859bac52,L19 head support study on hold
+hardware/head/h48/l19/yaw.py,2042,05272cdc757a1d29eb22c4272b9f2e069509c19d97cb9a16452a3ad8d5026cc8,L19 head support study on hold
 print/README.md,2848,440e78300fa701dd8e198ed4c1670c3adae0929236c529288d1c7fe0a1e71e11,Review documentation
 print/index.csv,15251,66785695716d1050e89a5ece0ca963e1045f2d80d574aa72b736d83d1e82d1ca,Print occurrence register
 print/mesh-01.zip,1251738,00e6709b9a21eda1ddd03ed59be416a0b816aefd710740948c48cfed2963a46a,Geometry-only oriented 3MF group
@@ -50,6 +143,163 @@ procurement/requirements.csv,5622,29adeb91cccf24fe77dfb1c83ac7a69003810b86fa587a
 procurement/review.csv,327,6d23bb8910b1acb14c89b977303e02d380542f6c16f7b81dcb3f04dabbc2f35c,S30 procurement review
 procurement/sourcing/README.md,4035,ae7e28699d2a03e65e81f1b408525ef1cde518db238ec6007620049387e80aa3,S30 procurement sourcing README
 procurement/sourcing/buy-review.csv,33932,1544d74578b7860b20d35d47b311d849cefc112a70969747a96c022121ecdea6,S30 procurement sourcing buy-review
+studies/README.md,3741,0aa6a33065ee17b509320fd204c3579fad58fa1a3a1ebb56d9cd8a87b60ea2fb,R45 public research notes and offline replay
+studies/g41/README.md,3466,125c9e54304cd7f6f693a10cc88b8d7e0782f8ed1d6c195ab24232dbba54eb43,G41 load and mobility study on hold
+studies/g41/anchorage.py,3833,4fc257721397cfa808e0333fb61ea3f2eff6bffbadef8d0170b133c8a609dd74,G41 load and mobility study on hold
+studies/g41/aperture.py,2257,4f56afa207aa6b347d2c96ac477117f46f44415ed868217c07720e397b9a9ade,G41 load and mobility study on hold
+studies/g41/comparison.csv,2925,a348b6e40d55f84ec31c4331b50560bffd5083cd35ea54d1cd6ee324949af0a3,G41 load and mobility study on hold
+studies/g41/diagram.py,3807,b4a85c1f1f70d5d3e7946700836fa0679315933ad3a84483101163eb782bc4c5,G41 load and mobility study on hold
+studies/g41/drive-review.md,10660,1910b2ac4336940f4cc2f6c3b19bb26c42b76febe79eb0e11c53859cc70348ca,G41 load and mobility study on hold
+studies/g41/fixture-review.md,13719,9c94ee1d6fca9654d6c05bb5bd49fd0e3bca54ccc0d702198ac8ce23adbc8fab,G41 load and mobility study on hold
+studies/g41/fixture.py,4928,2d3d974137f0a796c234cfc302e0b7f35b4dd81b74b155bd13e2df8a8469a50f,G41 load and mobility study on hold
+studies/g41/foot.py,2895,e513cdb5a13ddaef1477ddfd631acb0f371dda21f19544adafb1f51278c7b3ea,G41 load and mobility study on hold
+studies/g41/footing.png,136007,f5a1ba504c50db9bb7ee6b616a486278485a5434aa6efce634aef2d2418a45e6,G41 load and mobility study on hold
+studies/g41/loads.py,5074,ae32db982509eff50d6ed4d31b06d51aa708b7169793b063397e53f9f29d5191,G41 load and mobility study on hold
+studies/g41/mobility.py,7352,af038ca16489520908dafbac34a5901d4741fdef23073fa9bd3c3ec3e884369e,G41 load and mobility study on hold
+studies/g41/model.py,1774,04c6cbb52dc9eb0734e60845a0fa4cbb2d2181c170a7ef43e43f22f0298bed57,G41 load and mobility study on hold
+studies/g41/peer.py,2058,c22aab60c79ee99e59ac1d83e610bcc48784a2049573d5e600f5a3cc3d03fb65,G41 load and mobility study on hold
+studies/g41/replay.md,3637,eb3933ed9c314affd3ef96c5c39dd0085f8bb5dccff30b5e03c9690aa6c1f90f,G41 load and mobility study on hold
+studies/g41/results/Aperture.csv,1052,a8c28a8869fd42412efec381b1b31684c810c5dffaf4f72c9e52f8595f25af0e,G41 load and mobility study on hold
+studies/g41/results/Aperture.zip,43348,6a4675ae25e2069d7c8489b6bff827ff8b37f625e5f2b8f67f6ff777d0787f7d,G41 load and mobility study on hold
+studies/g41/results/CenterSpace.csv,1052,6a62fba648521cb06ac06fcb8c71d4865b1c9a4abf15b859bb28fc9490c7474d,G41 load and mobility study on hold
+studies/g41/results/CenterSpace.zip,43330,904d58a1d0634d6872a701b1129aa476addfd014e141ed01b48f57f0c6e9bc52,G41 load and mobility study on hold
+studies/g41/results/Cradle.csv,8584,9a65e212fd09bdefeb3967a533113ec61de9e4452c7c60a22633ad35911aa1cd,G41 load and mobility study on hold
+studies/g41/results/Cradle.zip,436789,4002ec7b09bd00bfc012a7f04bbad13ea0e1030a37e2f8fd4da5076ade97e687,G41 load and mobility study on hold
+studies/g41/results/Footing.csv,5158,9523a01c69ef75c6a63b01e288b05372a4f3677a98e677ff789da9ab72a705ee,G41 load and mobility study on hold
+studies/g41/results/Footing.zip,234774,56aa43c3d09218aa5d8fbb906e0666275115ae03b6ea6acbb57adc190b8252aa,G41 load and mobility study on hold
+studies/g41/results/anchor.csv,3862,3c6587543efb1a0ef57195906fe20fb17a60c726a72110b6a1d4e922321be1d6,G41 load and mobility study on hold
+studies/g41/results/approach.csv,10539,6af0692c3f33f7721f2c5ddf1715fec4e533afee92557ce2e7d6126b5efccb17,G41 load and mobility study on hold
+studies/g41/results/catch.csv,6242,94ca63a668f5f26a7af46edf641cafb9e82eed8e8d9ce216c064ffe21065f7cb,G41 load and mobility study on hold
+studies/g41/results/center.csv,7889,83f185a638c78f9a88e73f57961d846f2a9ff2d02604b4ae64bdc3a219d7492e,G41 load and mobility study on hold
+studies/g41/results/contact.csv,5949,a33e86dc6ff0392155c4f862a241687e05fa2598345b10eb34edf569e8332385,G41 load and mobility study on hold
+studies/g41/results/datum.csv,1561,3e1a4f4422c81a577371370a4b079eeda26cd11a0c5ba5dbdd251271df746e8c,G41 load and mobility study on hold
+studies/g41/results/endgroup.csv,1665,621bc860cc85f402a39d5f83a717425547c2a806a3048f8e513e6189cc6ba2aa,G41 load and mobility study on hold
+studies/g41/results/fit-stack.csv,14128,5cdda9cba817d271800cd8cb203c66c9b7c913c76aa47d60ed6514bcfec144c2,G41 load and mobility study on hold
+studies/g41/results/float.csv,6704,3275b960e501491cbf88feafef8a9cdc3b2ed5e8a8ef728d0aa054270a1d19d3,G41 load and mobility study on hold
+studies/g41/results/foot-access.csv,8250,91ead3f7889c2b01c27abf80a7a86f5f4ef3ba3c5aef5af3542b5f0af9b211bd,G41 load and mobility study on hold
+studies/g41/results/foot-mass.csv,1720,5f8c5a3af6ba772ebd9242aca50b254ecc70b36adac0d145a932bba469249ca7,G41 load and mobility study on hold
+studies/g41/results/four-climb.csv,11045,3db3d7065a97847c1753377693c2cc08e4f9e6e6b55f7f6dbcf027ca61aedbad,G41 load and mobility study on hold
+studies/g41/results/four-stop.csv,506575,eecec0e5e09d96e23e14de348799856bbc9fa8d2a48399ef4b9703542af6bbba,G41 load and mobility study on hold
+studies/g41/results/head.csv,14708,5a45629f9b65f3a55ba867860b8302a4e2d7482a13aa1b4e85a88cc4692b07d0,G41 load and mobility study on hold
+studies/g41/results/install.csv,5501,1a6ea6c224375c2b5c0c7d3368f73e651dab427c0926236e1baa97d98644cdb6,G41 load and mobility study on hold
+studies/g41/results/nut-land.csv,31521,84121b5b0068f2726328378068e1d79909e8daee09047da5eb14fbce05b20c54,G41 load and mobility study on hold
+studies/g41/results/passive-window.csv,2836,582e35f9b61988866b2979b4cb93413478d48adea180b4e37acf124b4acfc8e0,G41 load and mobility study on hold
+studies/g41/results/passive.csv,159814,9690f284dc3a86bc158e83e816795f940936fdf08ec3c6f1ac1e4fe00c9da6a6,G41 load and mobility study on hold
+studies/g41/results/plate-loss.csv,757,ca2f5f0dc74530ab34d58ee85b9fa64e2f5061ea03c0bc0d1352c2df067fccc2,G41 load and mobility study on hold
+studies/g41/results/portal.csv,1738,0256533a91bba8c2c4610b7953fa49067a311cb6f773c3a0a012e5c2d82a8fc9,G41 load and mobility study on hold
+studies/g41/results/prying.csv,2016,af2cd97c7bcd15c61cbbd7fb454dc98fa41539ffce19a6e77b3557875920a454,G41 load and mobility study on hold
+studies/g41/results/radial.csv,22332,170abd9d4d6a99665f2210270cc955a5cfa1cbb4dda6c59da16f74f57d8dbfa1,G41 load and mobility study on hold
+studies/g41/results/reduced.csv,7396,075eefcd374113d6c5957aefccecf48e6825535bfbce779feadad79ff9430c2b,G41 load and mobility study on hold
+studies/g41/results/registration.csv,2069,b5eec82bfd1d5ac9bc53cdae63904050bd1719f499f77e878ab8d6712a4f1429,G41 load and mobility study on hold
+studies/g41/results/sequence.csv,13314,502e9b20eab62d7595e7bcd7e99c58b068b2c465fc9ae107bb77bb30bdfa27d3,G41 load and mobility study on hold
+studies/g41/results/shoulder.csv,689,1eb8e4183bc2c47862d7836f31cc93765736259a80c5b59e7dac4971303e748e,G41 load and mobility study on hold
+studies/g41/results/stock.csv,7706,a783fbd3a22c31b43e8f7f8b9942ab470ab4c601b251c5164e3c69a54ee2c104,G41 load and mobility study on hold
+studies/g41/results/stop-summary.csv,4771,82364c7935747c120f25d99b71420be93c5286cb61a6fe53d10984a8e1c917b0,G41 load and mobility study on hold
+studies/g41/results/threads.csv,1134,5814b40a1636acd0d5634e5fd0121f11ab9ace39fbb4dfd6dba45fe4a7fa0406,G41 load and mobility study on hold
+studies/g41/results/trial.csv,26891,ea51a47264c13a0d268c622c2c2f7265130f60bda2e130e4b5660ec04a04ce43,G41 load and mobility study on hold
+studies/g41/results/twist.csv,4142,14a505a379a4088e5b7f15fcc47f2cf25c01d88f4fabe8e3354485da2ec5880a,G41 load and mobility study on hold
+studies/g41/results/two-reference.csv,771,86a08f42114a361606d5e3133430a34e1ef4db85098e9d658a066a70e1d01419,G41 load and mobility study on hold
+studies/g41/sequence.py,1981,e849d02add68bc8c0af7c9965ce1388b0322bd07aa712e35137f6a12311abbbc,G41 load and mobility study on hold
+studies/g41/verify.py,4254,83128c032410a182d164b6d688d39f721109b97866847cbb05658b48296bc83c,G41 load and mobility study on hold
+studies/r45/G41-replay.csv,22782,fac4b8e5018ec9cb37040896d9523a27653abf13cd02f8cb2ad16824469203d2,R45 independent digital review
+studies/r45/HANDOFF.md,6291,0a2bdca84a1016de2718289533e1095adb212760fc06812beff2306adc66ef44,R45 independent digital review
+studies/r45/PUBLIC.md,3616,77391e1f29328c03201f6a4e0c537edac2c1460d7b7b8a0b276502c552f697e4,R45 public research notes and offline replay
+studies/r45/README.md,3987,4eea17c59eb9876bc87533b4561a406bd06966fdb19a252b409cd330114636a0,R45 independent digital review
+studies/r45/SHA256SUMS,3093,7c4f41bf3fee47e3dbed2528eda8ef54eabd44cfcec9f0598746c25963831c1d,R45 independent digital review
+studies/r45/access.csv,1544,f556c2039967f632fc797be23c545660b29b5fbbe36638f28c07299f68aba4ec,R45 independent digital review
+studies/r45/bed/audit.py,5882,3916578c8b5b93e7afcd99b99020e51c4398de89238bb4eabb14e4de82d42c4f,R45 independent digital review
+studies/r45/bed/results.txt,1963,0451447026f6202c6ddd77b456d26e9c5a6c278073bbf8079f57b96c9fe4007a,R45 independent digital review
+studies/r45/cross.csv,1857,877bbe836ff735b04011f510b9db7a12aef2ea2658699bb5548ff7009c659c17,R45 independent digital review
+studies/r45/electrical/check.py,4823,fb04b31ae800e26a445e9cf7d4c13ad11793fd201fc4dbaed5f72e1210048454,R45 independent digital review
+studies/r45/electrical/results.md,3741,0423258340fd82f770e0217db0883f34c42b26de2e837c25e7c418ac3c168d36,R45 independent digital review
+studies/r45/g-log.txt,552,656c6f9ab2474b50f3ce5d8aec0dda233486d1f289f8b0197ff1aee67efcee6a,R45 independent digital review
+studies/r45/gates.py,3778,49d18fe24bac9dd67eee5cc92f5b75ad60f696cffa02dcd2e8d36b81091b61b0,R45 independent digital review
+studies/r45/gates.txt,981,fbb9539f7e656d9920789a98ac7278e3b70bfcbc90ce23094fa7cf50263a848c,R45 independent digital review
+studies/r45/gcheck.py,4455,3541fc446642ab3dbc91287d75eba2cc1792914498792efa212c8e2a14024f0f,R45 independent digital review
+studies/r45/hcheck.py,1108,10dd6da40bf2eceb8f26c708c32effc3c27064dfb8b2ce89c8a117d0169a8662,R45 independent digital review
+studies/r45/head/audit.py,3271,50bbc42220031cdc8c6025f5046efeaf50b9bc6f82dd3277570222c6d0c90660,R45 independent digital review
+studies/r45/head/brep.txt,515,0dac7c1031c4434d93c556b470dcfe507acf5e80c6583bb4618f7d43291d3fa6,R45 independent digital review
+studies/r45/head/limits.csv,327,6e551c75604aa05dd4d0670ed2fc9b1f9b05539314a5a9c83fc6e3961063f808,R45 independent digital review
+studies/r45/head/results.txt,1711,5059e9905fb85a664dd204d2b04457bb25034c3293115e341aaf9f77ec3a8295,R45 independent digital review
+studies/r45/host.csv,633,1c567c2ad6393f2a5b2344a9f85aba70569172183ab1938063d6a5389401f7d5,R45 independent digital review
+studies/r45/inputs.csv,1261,ef60b485659b8e63458630c9bf74b86fd437c399c9bcf539cbcd442175b7f733,R45 independent digital review
+studies/r45/joint/check.py,4685,0b0166c9c7310b9352d28144120d5e61fd449a90c68bf4e8d2ab2e2452811439,R45 independent digital review
+studies/r45/joint/results.md,4201,793ae512c30af7da75cc93ac67dd78f55ccdee73178260ad2b0e06da323be108,R45 independent digital review
+studies/r45/lower-fit.csv,280,0e470e4445f5caf1fa87083d60846cef108c1dffadf2968af218d4556e1b48cb,R45 independent digital review
+studies/r45/pack-witnesses.csv,369,276c8e9e55fd14faf248e26d7d5392008a2cf8e8d3a5ed594fcc799040842415,R45 independent digital review
+studies/r45/packet.py,2573,07abaee14c68851d36082a480233ee49829ba27ab9917b63bd61824793bf81e2,R45 independent digital review
+studies/r45/packfit.py,1375,4d43ea4ac784d70087958df2f7332590ce335e606cd9379a6f0d6b9b0f1fe783,R45 independent digital review
+studies/r45/packfit.txt,603,16fa07112402d02b89849b328a3aa87914816afd340602d6f2b4acf964ad70ef,R45 independent digital review
+studies/r45/panel/check.py,7907,49b60af232e14f023993b2e97308ee1d7240ecac4cac6d23a4379888e1bcb908,R45 independent digital review
+studies/r45/panel/results.txt,1504,97658f05f2fd2ed14a4d7602f1bee4de647615e592bdcd503bdd20c4234ac466,R45 independent digital review
+studies/r45/peer-log.txt,433,7298c8a24e4cb64d5cb67b11416ed3307647c95d13418919b6f503236029ff09,R45 independent digital review
+studies/r45/peers.py,4203,d22b5893d0d34e96753296f461c98345d035dab543f2e24cd5f43bb7f8475be4,R45 independent digital review
+studies/r45/prepare_public.py,5847,0bbed24f68aad06d729124a81358d5fe85e9f57fd37ecf06fdbf276d125f4e5d,R45 public research notes and offline replay
+studies/r45/remote.csv,10605,89b69b7a63c95e16f8757cc022ddbf2861f1788af022eb64576d01f18d7e83f6,R45 independent digital review
+studies/r45/service/check.py,5035,5ce5ab130e466961d2d0db207a99bda93f32f148ec566541c5e6642df8b6fa80,R45 independent digital review
+studies/r45/service/results.txt,1864,49a476457d33f73be7eff5e07c5a244ed232bdb068ea7c102c5076254c7046ce,R45 independent digital review
+studies/r45/sources.md,4361,c3e9111002272b8a9967a6fcb2fc6b45236ffa1b48b85ed51657e5b0ff51a2eb,R45 independent digital review
+studies/r45/sources/EE41-FILES.csv,5063,7a6b3173100070c917d9bfdd8da006c12f0a094c460880252e78a20610e1279e,R45 research provenance and pinned inputs
+studies/r45/sources/SPARK-1-G41-FILES.csv,5739,9eb3cabd0348045e19f46f8cc7653d00b4fa9d559f01b31bf94cb28282ac3953,R45 research provenance and pinned inputs
+studies/r45/sources/SPARK-1-L19-FILES.csv,4626,0881410595e20057a6c2a8424c97cf8e511b3ef6de7b603c9b0bcf339774bd55,R45 research provenance and pinned inputs
+studies/r45/sources/SPARK-1-S41-manifest.csv,14070,f0020eed17bfaf692995d5a9bfa322b8b5c63f9731b99c39e9b1e1c435ce5146,R45 research provenance and pinned inputs
+studies/r45/sources/archives.csv,917,1600236f52aaaaa2a888b75a669e0b482057470a3d277c7d11f1e5f8eac16628,R45 research provenance and pinned inputs
+studies/r45/sources/members.csv,50138,6547c7d4a30b337013a27ebed70c486775656dd282fa279f24ef165ca5f264dc,R45 research provenance and pinned inputs
+studies/r45/support-log.txt,1778,ecf983b3cd7687cf5c21184c6d67b6e3866f3aaf6b0c4b8774bef136462a3e34,R45 independent digital review
+studies/r45/support.csv,452,86f9e86b4bff17b62d843505e10313a12b89a343503abd9e4300e3cf51f09ca2,R45 independent digital review
+studies/r45/support.py,3741,63892d09949f550ee11e1e8f871d4b56e147ac7eeb755346fb99ea3ac605f2ba,R45 independent digital review
+studies/r45/verify.py,2568,2660b16b6ef7947ebe265ca59ac2d9f6a75d0de2aeef9e54952ea4f6dbede992,R45 independent digital review
+studies/s41/README.md,15371,35cc70bd4c952a967a88cc35c865e8c882784c8773962dfc0d248bce910d9e24,S41 stationary fixture research on hold
+studies/s41/S41-review.pdf,915041,95bbe15a28adba0e724e87b5f6e786b43ec1ec1b226ddf6cbd5ebe1fc872e2b5,S41 stationary fixture research on hold
+studies/s41/bed.py,6674,c650add1fc51aac7381ca9a5410b15042859fbabe162ed474a745601d008220e,S41 stationary fixture research on hold
+studies/s41/book.py,10024,81cbb4355508cb4a2f6aa7a3a13c0abc13d10c0b793ade085b19e9913f3fe48b,S41 stationary fixture research on hold
+studies/s41/exchange.py,946,8569a1f062c0c55eecbcaaceb971e309c5ecda299487526ba97b1e9542ec8b87,S41 stationary fixture research on hold
+studies/s41/fit.py,3422,2229fb5b7ddaae4d1c93c2bfe0b8f54a03092760683d40d79011986c38634468,S41 stationary fixture research on hold
+studies/s41/inventory.csv,75596,f4db933afcb126948974aec6defd8c0445aa40988b8b2a996f5aa812a78e1059,S41 stationary fixture research on hold
+studies/s41/inventory.py,5759,3c84b55bbb1e3aab827808a552a11fa0d39dea20c5d1896d5d7dd643715209bf,S41 stationary fixture research on hold
+studies/s41/peers.py,1514,0cc0c86edbbcfb246d7afd60e7562c66d738b3bc79a087a5a542019732b4032d,S41 stationary fixture research on hold
+studies/s41/ports.py,1736,5a2a89d2147061e81bfde3acc893a7bb3189836526ec920e1f5780d1ab9a7da7,S41 stationary fixture research on hold
+studies/s41/qualification.csv,1973,0101b7be72cd4cc35dc8139c553e611b9712c685204baf9933ac841bf0b374d2,S41 stationary fixture research on hold
+studies/s41/results/all-tabs.csv,11440,6d082ce98e7a091da3b8fb2030895ba4bf7f17954348b963751793ea12d0ec5c,S41 stationary fixture research on hold
+studies/s41/results/alternate-port.csv,165,8f1e25916d30c74b59bd3433413d02f0be6dac6b9d4f5080850f9cab64734236,S41 stationary fixture research on hold
+studies/s41/results/alternate-port.zip,10762,d1b03e94fca60b4d0dc0c225b0ba1485960110c78fce21f58f6f25c27c95718f,S41 stationary fixture research on hold
+studies/s41/results/angle0.png,49179,e62ab82b2fe94c717e66fd6759e7772dcbbd7cc40162a81c0728191fa7d4de55,S41 stationary fixture research on hold
+studies/s41/results/angle1.png,58374,d5aaf08eb2cc3eb927335ed08faedd20324d5481953185136aa0bce0899230a6,S41 stationary fixture research on hold
+studies/s41/results/axis.csv,386,9c8b06fd3fea0c1a77d80a3433987cf86708a139175bee8d97d2b63f53794573,S41 stationary fixture research on hold
+studies/s41/results/bed-access.csv,4280,9aadd2f2bbd98aa1f6ddb9465944605ffd1f64b6dbbcffdf132ba10614ad69a7,S41 stationary fixture research on hold
+studies/s41/results/bed-limits.csv,1516,debe7fd0adb4c5b580b7f31fb22246cbdba2ab906c801b12aa479818fadad938,S41 stationary fixture research on hold
+studies/s41/results/bed-seat.csv,4479,676be32e7198bf70a4655b0fbb6f138b81155abbd172543087623b8ff31ef459,S41 stationary fixture research on hold
+studies/s41/results/bed.csv,15038,410fc05048b4c716cbd9649d173567385a39880a9517130fce760c8bd43dc551,S41 stationary fixture research on hold
+studies/s41/results/bed.zip,893955,513298fd0c238435d027206b0308c437d06f23de24c7e0cd28289564dff2305c,S41 stationary fixture research on hold
+studies/s41/results/bolt-stack.csv,13067,4d66f7f0e3f894a4c1dfcee589d66d7cb1353359af4d9eb9bb1a3ee4c1637a76,S41 stationary fixture research on hold
+studies/s41/results/captive.png,108777,20ebe5a2c8b3e9a6a6d06ee32732b42f75f1a11ea0cd85f699062883aa22513a,S41 stationary fixture research on hold
+studies/s41/results/detail.png,94700,6cc998f12a31d7fbc043e3fe105dc8b90c78096cc8ad31753e2f70472248e194,S41 stationary fixture research on hold
+studies/s41/results/exchange.csv,17531,a0c609a711efc0e889ef9ab60b5d9dfd39f1026e7007ac230c2cb668ad529cb5,S41 stationary fixture research on hold
+studies/s41/results/external.csv,1145,1a625294d7ec4907f12508bad31b9fd8ed00b949151041f359de8ea517cde211,S41 stationary fixture research on hold
+studies/s41/results/fall.csv,221,5236794cbb735fbec1c7ea05b9d738e547f266c70afa859af89b0663fcf4f07e,S41 stationary fixture research on hold
+studies/s41/results/flanks.csv,3224,4202d35e293bc7435316443eb6495635310879b6fc90c8507a5ad71168c9b387,S41 stationary fixture research on hold
+studies/s41/results/floor-access.csv,1368,6b2f45bd0ceeecc7587939725d20afb2ade69bafc8420e4e9dd2be07f4a1ec7c,S41 stationary fixture research on hold
+studies/s41/results/foot.png,100457,85dd20baa7819a808552d84d50efb10aec3a2aa20332b42dad00deeede5667b5,S41 stationary fixture research on hold
+studies/s41/results/frame.png,94650,c5b5937dad184eca13a5444a8f2f3a83ef493f95c7ab391f0690c3373c8e5c98,S41 stationary fixture research on hold
+studies/s41/results/line-reactions.csv,470,a614a732113e6a73e18b0e6a1d76c71c34b570974052c9b99144a4c3bf5e5383,S41 stationary fixture research on hold
+studies/s41/results/options.csv,9656,34c29cb0517c4c6baf8b005b1e99d98d435dab2ce9340b2b3956f3ff77f613b0,S41 stationary fixture research on hold
+studies/s41/results/peer-cross.csv,91313,f274820a8c4267cac16eef8c1ae3f1c6ccd42b5d83995cecbba752225f92aa6f,S41 stationary fixture research on hold
+studies/s41/results/peer-inputs.csv,358,a0f97f1f7683dc08675a7d42c4be58ac68fd38fb5ad09c74d6e1ba8a0fc544d4,S41 stationary fixture research on hold
+studies/s41/results/profile-urls.csv,3499,502fc589dce770eeb55d245382d5dc460c7cb47b83cd6c79346c5e6ee503652f,S41 stationary fixture research on hold
+studies/s41/results/rock.csv,1268,a9828084d7799754fa6e7551d06af2e9634f8ccfaad61ac919e2afe942494593,S41 stationary fixture research on hold
+studies/s41/results/seat-centering.csv,2234,f9e1f90579637bf1812f8e10af2ab0da5bbff0ff1d5e72df3ad0e321de5f381a,S41 stationary fixture research on hold
+studies/s41/results/seats.png,116849,3a4bad1b2012fc35e9f6418a428e593a30e78b01fe04fe427cc09577ea5fc3ea,S41 stationary fixture research on hold
+studies/s41/results/skin.png,100982,4f333825021c39d00fc66117edac21795754905b77a22dadc8e8c4b377caa02f,S41 stationary fixture research on hold
+studies/s41/results/supports.png,44520,f39a6e5655996114c2823397984715c196c5941554c6c2a7bac2ac108880ec02,S41 stationary fixture research on hold
+studies/s41/results/table-datum.csv,571,1f8aaaeedfdfb5931f82efdb4f6a0351c404b039e67575bd26c9ba9416111057,S41 stationary fixture research on hold
+studies/s41/results/table-stack.csv,558,fa8fb67d53172e5ba1e6bf4962515dac6b4cc5d8cdad2f9c48e26c986d5bda0c,S41 stationary fixture research on hold
+studies/s41/results/tools.csv,9662,8916e366e9a90ee05b674314a29d39d10768eb7a2d5f0af7009420f96d05e4ec,S41 stationary fixture research on hold
+studies/s41/results/tower-seat.csv,13047,2814929d20b8251cc94e1261fd7085652ebc7bfdc745f499b78c9ae529b06703,S41 stationary fixture research on hold
+studies/s41/results/tower.csv,41977,fb551b281f560124e77376ff85abbc3edd4a2a54cc51b368f00352b073709430,S41 stationary fixture research on hold
+studies/s41/results/tower.zip,2510306,defd52fad5092654bc9c91c4a37a15aab9c7bd2fa6d0b99453cedb453d30f329,S41 stationary fixture research on hold
+studies/s41/stage.py,2718,c66973e5801e8ae3cef351fcf0d59b334dc8de33f9b7985b3d5eb40bc6d54938,S41 stationary fixture research on hold
+studies/s41/tower.py,4702,225c424150d58db4e34342a585b315cd1d688632a5cb450a792c67261fc7fee8,S41 stationary fixture research on hold
+studies/s41/views.py,4316,24de358626dbd2941289629360445aa6bb11f4e0e9edbd43b0a355ae79952a7e,S41 stationary fixture research on hold
 tools/bom.py,10378,57014243a35e6a918dddb52ff99a41e2abff7b6bd6531dbffd85e2c864bdf5df,BOM and manifest verification
 tools/check.py,3652,f5364ab264545606dadb462093e649212f8188efbe118876b59faf6d2ca761b6,Project source
 tools/export.py,2058,fae0d4e93964f5004a50c74838f99e1fc07006003c19e082629b52579c1549a3,Project source

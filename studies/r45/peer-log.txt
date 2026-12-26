@@ -1,0 +1,9 @@
+S41 / G41 / L19 total / new 348 96 1033 702
+cradle vs torso 33312 4 0 0 0
+head extra vs bracket 98280 0 0 0 0
+head extra vs cradle 67392 84 54 16 837194.55153
+matches 54
+extra L19 vs S41 table only 11934 0 0 0 0
+blocked Counter({'S41 bit': 4, 'G41 bit': 4, 'S41 head': 4, 'G41 head': 4, 'S41 shank': 4, 'G41 shank': 4, 'tall Ø28': 2})
+S41 port host vs G41 95 24 24 1 23731.66688
+host collisions Counter({'fastener': 16, 'shoe': 8})

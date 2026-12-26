@@ -1,0 +1,341 @@
+stage,id,candidates,narrow,hits,objects,release
+bar positive X,under-1,396,0,0,,0
+bar positive X,under1,396,0,0,,0
+bar lower,under-1,396,0,0,,0
+bar lower,under1,396,0,0,,0
+center positive Y,Ytie,398,0,0,,0
+center raise,Ytie,398,0,0,,0
+stop outward,yblock-1,399,0,0,,0
+stop settle,yblock-1,399,0,0,,0
+stop outward,yblock1,399,0,0,,0
+stop settle,yblock1,399,0,0,,0
+low approach,Ystop-6.4_-1 driver,409,1,0,,0
+low approach,Ybar-6.4_-1 driver,409,2,0,,0
+low approach,Ystop6.4_-1 driver,409,1,0,,0
+low approach,Ybar6.4_-1 driver,409,2,0,,0
+low approach,Ystop-6.4_1 driver,409,1,0,,0
+low approach,Ybar-6.4_1 driver,409,2,0,,0
+low approach,Ystop6.4_1 driver,409,1,0,,0
+low approach,Ybar6.4_1 driver,409,2,0,,0
+low screws 0,Ystop-6.4_-1,401,2,0,,0
+low screws 0,Ybar-6.4_-1,401,2,0,,0
+low screws 0,Ystop6.4_-1,401,2,0,,0
+low screws 0,Ybar6.4_-1,401,2,0,,0
+low screws 0,Ystop-6.4_1,401,2,0,,0
+low screws 0,Ybar-6.4_1,401,2,0,,0
+low screws 0,Ystop6.4_1,401,2,0,,0
+low screws 0,Ybar6.4_1,401,2,0,,0
+low drivers 0,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 0,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 0,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 0,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 0,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 0,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 0,Ystop6.4_1 driver,401,1,0,,0
+low drivers 0,Ybar6.4_1 driver,401,2,0,,0
+low screws 1,Ystop-6.4_-1,401,2,0,,0
+low screws 1,Ybar-6.4_-1,401,2,0,,0
+low screws 1,Ystop6.4_-1,401,2,0,,0
+low screws 1,Ybar6.4_-1,401,2,0,,0
+low screws 1,Ystop-6.4_1,401,2,0,,0
+low screws 1,Ybar-6.4_1,401,2,0,,0
+low screws 1,Ystop6.4_1,401,2,0,,0
+low screws 1,Ybar6.4_1,401,2,0,,0
+low drivers 1,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 1,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 1,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 1,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 1,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 1,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 1,Ystop6.4_1 driver,401,1,0,,0
+low drivers 1,Ybar6.4_1 driver,401,2,0,,0
+low screws 10,Ystop-6.4_-1,401,2,0,,0
+low screws 10,Ybar-6.4_-1,401,2,0,,0
+low screws 10,Ystop6.4_-1,401,2,0,,0
+low screws 10,Ybar6.4_-1,401,2,0,,0
+low screws 10,Ystop-6.4_1,401,2,0,,0
+low screws 10,Ybar-6.4_1,401,2,0,,0
+low screws 10,Ystop6.4_1,401,2,0,,0
+low screws 10,Ybar6.4_1,401,2,0,,0
+low drivers 10,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 10,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 10,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 10,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 10,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 10,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 10,Ystop6.4_1 driver,401,1,0,,0
+low drivers 10,Ybar6.4_1 driver,401,2,0,,0
+low screws 15,Ystop-6.4_-1,401,1,0,,0
+low screws 15,Ybar-6.4_-1,401,1,0,,0
+low screws 15,Ystop6.4_-1,401,1,0,,0
+low screws 15,Ybar6.4_-1,401,1,0,,0
+low screws 15,Ystop-6.4_1,401,1,0,,0
+low screws 15,Ybar-6.4_1,401,1,0,,0
+low screws 15,Ystop6.4_1,401,1,0,,0
+low screws 15,Ybar6.4_1,401,1,0,,0
+low drivers 15,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 15,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 15,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 15,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 15,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 15,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 15,Ystop6.4_1 driver,401,1,0,,0
+low drivers 15,Ybar6.4_1 driver,401,2,0,,0
+low screws 20,Ystop-6.4_-1,401,1,0,,0
+low screws 20,Ybar-6.4_-1,401,1,0,,0
+low screws 20,Ystop6.4_-1,401,1,0,,0
+low screws 20,Ybar6.4_-1,401,1,0,,0
+low screws 20,Ystop-6.4_1,401,1,0,,0
+low screws 20,Ybar-6.4_1,401,1,0,,0
+low screws 20,Ystop6.4_1,401,1,0,,0
+low screws 20,Ybar6.4_1,401,1,0,,0
+low drivers 20,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 20,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 20,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 20,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 20,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 20,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 20,Ystop6.4_1 driver,401,1,0,,0
+low drivers 20,Ybar6.4_1 driver,401,2,0,,0
+low screws 25,Ystop-6.4_-1,401,1,0,,0
+low screws 25,Ybar-6.4_-1,401,1,0,,0
+low screws 25,Ystop6.4_-1,401,1,0,,0
+low screws 25,Ybar6.4_-1,401,1,0,,0
+low screws 25,Ystop-6.4_1,401,1,0,,0
+low screws 25,Ybar-6.4_1,401,1,0,,0
+low screws 25,Ystop6.4_1,401,1,0,,0
+low screws 25,Ybar6.4_1,401,1,0,,0
+low drivers 25,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 25,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 25,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 25,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 25,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 25,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 25,Ystop6.4_1 driver,401,1,0,,0
+low drivers 25,Ybar6.4_1 driver,401,2,0,,0
+low screws 30,Ystop-6.4_-1,401,1,0,,0
+low screws 30,Ybar-6.4_-1,401,1,0,,0
+low screws 30,Ystop6.4_-1,401,1,0,,0
+low screws 30,Ybar6.4_-1,401,1,0,,0
+low screws 30,Ystop-6.4_1,401,1,0,,0
+low screws 30,Ybar-6.4_1,401,1,0,,0
+low screws 30,Ystop6.4_1,401,1,0,,0
+low screws 30,Ybar6.4_1,401,1,0,,0
+low drivers 30,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 30,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 30,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 30,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 30,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 30,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 30,Ystop6.4_1 driver,401,1,0,,0
+low drivers 30,Ybar6.4_1 driver,401,2,0,,0
+low screws 40,Ystop-6.4_-1,401,1,0,,0
+low screws 40,Ybar-6.4_-1,401,2,0,,0
+low screws 40,Ystop6.4_-1,401,1,0,,0
+low screws 40,Ybar6.4_-1,401,2,0,,0
+low screws 40,Ystop-6.4_1,401,1,0,,0
+low screws 40,Ybar-6.4_1,401,2,0,,0
+low screws 40,Ystop6.4_1,401,1,0,,0
+low screws 40,Ybar6.4_1,401,2,0,,0
+low drivers 40,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 40,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 40,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 40,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 40,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 40,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 40,Ystop6.4_1 driver,401,1,0,,0
+low drivers 40,Ybar6.4_1 driver,401,2,0,,0
+low screws 55,Ystop-6.4_-1,401,1,0,,0
+low screws 55,Ybar-6.4_-1,401,2,0,,0
+low screws 55,Ystop6.4_-1,401,1,0,,0
+low screws 55,Ybar6.4_-1,401,2,0,,0
+low screws 55,Ystop-6.4_1,401,1,0,,0
+low screws 55,Ybar-6.4_1,401,2,0,,0
+low screws 55,Ystop6.4_1,401,1,0,,0
+low screws 55,Ybar6.4_1,401,2,0,,0
+low drivers 55,Ystop-6.4_-1 driver,401,1,0,,0
+low drivers 55,Ybar-6.4_-1 driver,401,2,0,,0
+low drivers 55,Ystop6.4_-1 driver,401,1,0,,0
+low drivers 55,Ybar6.4_-1 driver,401,2,0,,0
+low drivers 55,Ystop-6.4_1 driver,401,1,0,,0
+low drivers 55,Ybar-6.4_1 driver,401,2,0,,0
+low drivers 55,Ystop6.4_1 driver,401,1,0,,0
+low drivers 55,Ybar6.4_1 driver,401,2,0,,0
+cap down,end-1_-1,409,0,0,,0
+cap down,jaw-1_-1,409,0,0,,0
+cap down,end1_-1,409,0,0,,0
+cap down,jaw1_-1,409,0,0,,0
+cap down,upper-1,409,0,0,,0
+cap down,end-1_1,409,0,0,,0
+cap down,jaw-1_1,409,0,0,,0
+cap down,end1_1,409,0,0,,0
+cap down,jaw1_1,409,0,0,,0
+cap down,upper1,409,0,0,,0
+cap screws 0,cap-1_-1_-10_-10,419,4,0,,0
+cap screws 0,cap-1_-1_-10_10,419,4,0,,0
+cap screws 0,cap-1_-1_10_-10,419,4,0,,0
+cap screws 0,cap-1_-1_10_10,419,4,0,,0
+cap screws 0,top-1_-1_-9.5,419,3,0,,0
+cap screws 0,top-1_-1_9.5,419,3,0,,0
+cap screws 0,cap1_-1_-10_-10,419,4,0,,0
+cap screws 0,cap1_-1_-10_10,419,4,0,,0
+cap screws 0,cap1_-1_10_-10,419,4,0,,0
+cap screws 0,cap1_-1_10_10,419,4,0,,0
+cap screws 0,top1_-1_-9.5,419,3,0,,0
+cap screws 0,top1_-1_9.5,419,3,0,,0
+cap screws 0,cap-1_1_-10_-10,419,4,0,,0
+cap screws 0,cap-1_1_-10_10,419,4,0,,0
+cap screws 0,cap-1_1_10_-10,419,4,0,,0
+cap screws 0,cap-1_1_10_10,419,4,0,,0
+cap screws 0,top-1_1_-9.5,419,3,0,,0
+cap screws 0,top-1_1_9.5,419,3,0,,0
+cap screws 0,cap1_1_-10_-10,419,4,0,,0
+cap screws 0,cap1_1_-10_10,419,4,0,,0
+cap screws 0,cap1_1_10_-10,419,4,0,,0
+cap screws 0,cap1_1_10_10,419,4,0,,0
+cap screws 0,top1_1_-9.5,419,3,0,,0
+cap screws 0,top1_1_9.5,419,3,0,,0
+cap screws 1,cap-1_-1_-10_-10,419,4,0,,0
+cap screws 1,cap-1_-1_-10_10,419,4,0,,0
+cap screws 1,cap-1_-1_10_-10,419,4,0,,0
+cap screws 1,cap-1_-1_10_10,419,4,0,,0
+cap screws 1,top-1_-1_-9.5,419,3,0,,0
+cap screws 1,top-1_-1_9.5,419,3,0,,0
+cap screws 1,cap1_-1_-10_-10,419,4,0,,0
+cap screws 1,cap1_-1_-10_10,419,4,0,,0
+cap screws 1,cap1_-1_10_-10,419,4,0,,0
+cap screws 1,cap1_-1_10_10,419,4,0,,0
+cap screws 1,top1_-1_-9.5,419,3,0,,0
+cap screws 1,top1_-1_9.5,419,3,0,,0
+cap screws 1,cap-1_1_-10_-10,419,4,0,,0
+cap screws 1,cap-1_1_-10_10,419,4,0,,0
+cap screws 1,cap-1_1_10_-10,419,4,0,,0
+cap screws 1,cap-1_1_10_10,419,4,0,,0
+cap screws 1,top-1_1_-9.5,419,3,0,,0
+cap screws 1,top-1_1_9.5,419,3,0,,0
+cap screws 1,cap1_1_-10_-10,419,4,0,,0
+cap screws 1,cap1_1_-10_10,419,4,0,,0
+cap screws 1,cap1_1_10_-10,419,4,0,,0
+cap screws 1,cap1_1_10_10,419,4,0,,0
+cap screws 1,top1_1_-9.5,419,3,0,,0
+cap screws 1,top1_1_9.5,419,3,0,,0
+cap screws 10,cap-1_-1_-10_-10,419,4,0,,0
+cap screws 10,cap-1_-1_-10_10,419,4,0,,0
+cap screws 10,cap-1_-1_10_-10,419,4,0,,0
+cap screws 10,cap-1_-1_10_10,419,4,0,,0
+cap screws 10,top-1_-1_-9.5,419,3,0,,0
+cap screws 10,top-1_-1_9.5,419,3,0,,0
+cap screws 10,cap1_-1_-10_-10,419,4,0,,0
+cap screws 10,cap1_-1_-10_10,419,4,0,,0
+cap screws 10,cap1_-1_10_-10,419,4,0,,0
+cap screws 10,cap1_-1_10_10,419,4,0,,0
+cap screws 10,top1_-1_-9.5,419,3,0,,0
+cap screws 10,top1_-1_9.5,419,3,0,,0
+cap screws 10,cap-1_1_-10_-10,419,4,0,,0
+cap screws 10,cap-1_1_-10_10,419,4,0,,0
+cap screws 10,cap-1_1_10_-10,419,4,0,,0
+cap screws 10,cap-1_1_10_10,419,4,0,,0
+cap screws 10,top-1_1_-9.5,419,3,0,,0
+cap screws 10,top-1_1_9.5,419,3,0,,0
+cap screws 10,cap1_1_-10_-10,419,4,0,,0
+cap screws 10,cap1_1_-10_10,419,4,0,,0
+cap screws 10,cap1_1_10_-10,419,4,0,,0
+cap screws 10,cap1_1_10_10,419,4,0,,0
+cap screws 10,top1_1_-9.5,419,3,0,,0
+cap screws 10,top1_1_9.5,419,3,0,,0
+cap screws 20,cap-1_-1_-10_-10,419,3,0,,0
+cap screws 20,cap-1_-1_-10_10,419,3,0,,0
+cap screws 20,cap-1_-1_10_-10,419,3,0,,0
+cap screws 20,cap-1_-1_10_10,419,3,0,,0
+cap screws 20,top-1_-1_-9.5,419,2,0,,0
+cap screws 20,top-1_-1_9.5,419,2,0,,0
+cap screws 20,cap1_-1_-10_-10,419,3,0,,0
+cap screws 20,cap1_-1_-10_10,419,3,0,,0
+cap screws 20,cap1_-1_10_-10,419,3,0,,0
+cap screws 20,cap1_-1_10_10,419,3,0,,0
+cap screws 20,top1_-1_-9.5,419,2,0,,0
+cap screws 20,top1_-1_9.5,419,2,0,,0
+cap screws 20,cap-1_1_-10_-10,419,3,0,,0
+cap screws 20,cap-1_1_-10_10,419,3,0,,0
+cap screws 20,cap-1_1_10_-10,419,3,0,,0
+cap screws 20,cap-1_1_10_10,419,3,0,,0
+cap screws 20,top-1_1_-9.5,419,2,0,,0
+cap screws 20,top-1_1_9.5,419,2,0,,0
+cap screws 20,cap1_1_-10_-10,419,3,0,,0
+cap screws 20,cap1_1_-10_10,419,3,0,,0
+cap screws 20,cap1_1_10_-10,419,3,0,,0
+cap screws 20,cap1_1_10_10,419,3,0,,0
+cap screws 20,top1_1_-9.5,419,2,0,,0
+cap screws 20,top1_1_9.5,419,2,0,,0
+cap screws 40,cap-1_-1_-10_-10,419,3,0,,0
+cap screws 40,cap-1_-1_-10_10,419,3,0,,0
+cap screws 40,cap-1_-1_10_-10,419,3,0,,0
+cap screws 40,cap-1_-1_10_10,419,3,0,,0
+cap screws 40,top-1_-1_-9.5,419,1,0,,0
+cap screws 40,top-1_-1_9.5,419,1,0,,0
+cap screws 40,cap1_-1_-10_-10,419,3,0,,0
+cap screws 40,cap1_-1_-10_10,419,3,0,,0
+cap screws 40,cap1_-1_10_-10,419,3,0,,0
+cap screws 40,cap1_-1_10_10,419,3,0,,0
+cap screws 40,top1_-1_-9.5,419,1,0,,0
+cap screws 40,top1_-1_9.5,419,1,0,,0
+cap screws 40,cap-1_1_-10_-10,419,3,0,,0
+cap screws 40,cap-1_1_-10_10,419,3,0,,0
+cap screws 40,cap-1_1_10_-10,419,3,0,,0
+cap screws 40,cap-1_1_10_10,419,3,0,,0
+cap screws 40,top-1_1_-9.5,419,1,0,,0
+cap screws 40,top-1_1_9.5,419,1,0,,0
+cap screws 40,cap1_1_-10_-10,419,3,0,,0
+cap screws 40,cap1_1_-10_10,419,3,0,,0
+cap screws 40,cap1_1_10_-10,419,3,0,,0
+cap screws 40,cap1_1_10_10,419,3,0,,0
+cap screws 40,top1_1_-9.5,419,1,0,,0
+cap screws 40,top1_1_9.5,419,1,0,,0
+cap screws 60,cap-1_-1_-10_-10,419,2,0,,0
+cap screws 60,cap-1_-1_-10_10,419,2,0,,0
+cap screws 60,cap-1_-1_10_-10,419,2,0,,0
+cap screws 60,cap-1_-1_10_10,419,2,0,,0
+cap screws 60,top-1_-1_-9.5,419,1,0,,0
+cap screws 60,top-1_-1_9.5,419,1,0,,0
+cap screws 60,cap1_-1_-10_-10,419,2,0,,0
+cap screws 60,cap1_-1_-10_10,419,2,0,,0
+cap screws 60,cap1_-1_10_-10,419,2,0,,0
+cap screws 60,cap1_-1_10_10,419,2,0,,0
+cap screws 60,top1_-1_-9.5,419,1,0,,0
+cap screws 60,top1_-1_9.5,419,1,0,,0
+cap screws 60,cap-1_1_-10_-10,419,2,0,,0
+cap screws 60,cap-1_1_-10_10,419,2,0,,0
+cap screws 60,cap-1_1_10_-10,419,2,0,,0
+cap screws 60,cap-1_1_10_10,419,2,0,,0
+cap screws 60,top-1_1_-9.5,419,1,0,,0
+cap screws 60,top-1_1_9.5,419,1,0,,0
+cap screws 60,cap1_1_-10_-10,419,2,0,,0
+cap screws 60,cap1_1_-10_10,419,2,0,,0
+cap screws 60,cap1_1_10_-10,419,2,0,,0
+cap screws 60,cap1_1_10_10,419,2,0,,0
+cap screws 60,top1_1_-9.5,419,1,0,,0
+cap screws 60,top1_1_9.5,419,1,0,,0
+cap screws 90,cap-1_-1_-10_-10,419,0,0,,0
+cap screws 90,cap-1_-1_-10_10,419,0,0,,0
+cap screws 90,cap-1_-1_10_-10,419,0,0,,0
+cap screws 90,cap-1_-1_10_10,419,0,0,,0
+cap screws 90,top-1_-1_-9.5,419,0,0,,0
+cap screws 90,top-1_-1_9.5,419,0,0,,0
+cap screws 90,cap1_-1_-10_-10,419,0,0,,0
+cap screws 90,cap1_-1_-10_10,419,0,0,,0
+cap screws 90,cap1_-1_10_-10,419,0,0,,0
+cap screws 90,cap1_-1_10_10,419,0,0,,0
+cap screws 90,top1_-1_-9.5,419,0,0,,0
+cap screws 90,top1_-1_9.5,419,0,0,,0
+cap screws 90,cap-1_1_-10_-10,419,0,0,,0
+cap screws 90,cap-1_1_-10_10,419,0,0,,0
+cap screws 90,cap-1_1_10_-10,419,0,0,,0
+cap screws 90,cap-1_1_10_10,419,0,0,,0
+cap screws 90,top-1_1_-9.5,419,0,0,,0
+cap screws 90,top-1_1_9.5,419,0,0,,0
+cap screws 90,cap1_1_-10_-10,419,0,0,,0
+cap screws 90,cap1_1_-10_10,419,0,0,,0
+cap screws 90,cap1_1_10_-10,419,0,0,,0
+cap screws 90,cap1_1_10_10,419,0,0,,0
+cap screws 90,top1_1_-9.5,419,0,0,,0
+cap screws 90,top1_1_9.5,419,0,0,,0

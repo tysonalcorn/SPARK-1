@@ -1,0 +1,213 @@
+stage,id,candidates,narrow,hits,objects,release
+seat,F-1_-1_225_bolt,494,5,0,,0
+seat,F-1_-1_225_nut,494,1,0,,0
+seat,F-1_-1_225_top,494,1,0,,0
+seat,F-1_-1_225_bottom,494,1,0,,0
+seat,F-1_-1_263_bolt,494,5,0,,0
+seat,F-1_-1_263_nut,494,1,0,,0
+seat,F-1_-1_263_top,494,1,0,,0
+seat,F-1_-1_263_bottom,494,1,0,,0
+seat,face-1_-1,494,2,0,,0
+seat,F-1_0_225_bolt,494,5,0,,0
+seat,F-1_0_225_nut,494,1,0,,0
+seat,F-1_0_225_top,494,1,0,,0
+seat,F-1_0_225_bottom,494,1,0,,0
+seat,F-1_0_263_bolt,494,5,0,,0
+seat,F-1_0_263_nut,494,1,0,,0
+seat,F-1_0_263_top,494,1,0,,0
+seat,F-1_0_263_bottom,494,1,0,,0
+seat,face-1_0,494,2,0,,0
+seat,F-1_1_225_bolt,494,5,0,,0
+seat,F-1_1_225_nut,494,1,0,,0
+seat,F-1_1_225_top,494,1,0,,0
+seat,F-1_1_225_bottom,494,1,0,,0
+seat,F-1_1_263_bolt,494,5,0,,0
+seat,F-1_1_263_nut,494,1,0,,0
+seat,F-1_1_263_top,494,1,0,,0
+seat,F-1_1_263_bottom,494,1,0,,0
+seat,face-1_1,494,2,0,,0
+seat,rail-1,494,14,0,,0
+seat,F1_-1_225_bolt,494,5,0,,0
+seat,F1_-1_225_nut,494,1,0,,0
+seat,F1_-1_225_top,494,1,0,,0
+seat,F1_-1_225_bottom,494,1,0,,0
+seat,F1_-1_263_bolt,494,5,0,,0
+seat,F1_-1_263_nut,494,1,0,,0
+seat,F1_-1_263_top,494,1,0,,0
+seat,F1_-1_263_bottom,494,1,0,,0
+seat,face1_-1,494,2,0,,0
+seat,F1_0_225_bolt,494,5,0,,0
+seat,F1_0_225_nut,494,1,0,,0
+seat,F1_0_225_top,494,1,0,,0
+seat,F1_0_225_bottom,494,1,0,,0
+seat,F1_0_263_bolt,494,5,0,,0
+seat,F1_0_263_nut,494,1,0,,0
+seat,F1_0_263_top,494,1,0,,0
+seat,F1_0_263_bottom,494,1,0,,0
+seat,face1_0,494,2,0,,0
+seat,F1_1_225_bolt,494,5,0,,0
+seat,F1_1_225_nut,494,1,0,,0
+seat,F1_1_225_top,494,1,0,,0
+seat,F1_1_225_bottom,494,1,0,,0
+seat,F1_1_263_bolt,494,5,0,,0
+seat,F1_1_263_nut,494,1,0,,0
+seat,F1_1_263_top,494,1,0,,0
+seat,F1_1_263_bottom,494,1,0,,0
+seat,face1_1,494,2,0,,0
+seat,rail1,494,14,0,,0
+M10 two ends,F-1_-1_225_below,495,2,0,,0
+M10 two ends,F-1_-1_225_above,495,1,0,,0
+M10 two ends,F-1_-1_263_below,495,2,0,,0
+M10 two ends,F-1_-1_263_above,495,1,0,,0
+M10 two ends,F-1_0_225_below,495,2,0,,0
+M10 two ends,F-1_0_225_above,495,1,0,,0
+M10 two ends,F-1_0_263_below,495,2,0,,0
+M10 two ends,F-1_0_263_above,495,1,0,,0
+M10 two ends,F-1_1_225_below,495,2,0,,0
+M10 two ends,F-1_1_225_above,495,1,0,,0
+M10 two ends,F-1_1_263_below,495,2,0,,0
+M10 two ends,F-1_1_263_above,495,1,0,,0
+M10 two ends,F1_-1_225_below,495,2,0,,0
+M10 two ends,F1_-1_225_above,495,1,0,,0
+M10 two ends,F1_-1_263_below,495,2,0,,0
+M10 two ends,F1_-1_263_above,495,1,0,,0
+M10 two ends,F1_0_225_below,495,2,0,,0
+M10 two ends,F1_0_225_above,495,1,0,,0
+M10 two ends,F1_0_263_below,495,2,0,,0
+M10 two ends,F1_0_263_above,495,1,0,,0
+M10 two ends,F1_1_225_below,495,2,0,,0
+M10 two ends,F1_1_225_above,495,1,0,,0
+M10 two ends,F1_1_263_below,495,2,0,,0
+M10 two ends,F1_1_263_above,495,1,0,,0
+blind socket controls,F-1_-1_225_,495,1,1,F-1_-1_225_bolt=714.71233,0
+blind socket controls,F-1_-1_263_,495,1,1,F-1_-1_263_bolt=714.71233,0
+blind socket controls,F-1_0_225_,495,1,1,F-1_0_225_bolt=714.71233,0
+blind socket controls,F-1_0_263_,495,1,1,F-1_0_263_bolt=714.71233,0
+blind socket controls,F-1_1_225_,495,1,1,F-1_1_225_bolt=714.71233,0
+blind socket controls,F-1_1_263_,495,1,1,F-1_1_263_bolt=714.71233,0
+blind socket controls,F1_-1_225_,495,1,1,F1_-1_225_bolt=714.71233,0
+blind socket controls,F1_-1_263_,495,1,1,F1_-1_263_bolt=714.71233,0
+blind socket controls,F1_0_225_,495,1,1,F1_0_225_bolt=714.71233,0
+blind socket controls,F1_0_263_,495,1,1,F1_0_263_bolt=714.71233,0
+blind socket controls,F1_1_225_,495,1,1,F1_1_225_bolt=714.71233,0
+blind socket controls,F1_1_263_,495,1,1,F1_1_263_bolt=714.71233,0
+M6 underside,base-1_-1_-10_-10 driver,495,0,0,,0
+M6 underside,base-1_-1_-10_10 driver,495,0,0,,0
+M6 underside,base-1_-1_10_-10 driver,495,0,0,,0
+M6 underside,base-1_-1_10_10 driver,495,0,0,,0
+M6 underside,base1_-1_-10_-10 driver,495,0,0,,0
+M6 underside,base1_-1_-10_10 driver,495,0,0,,0
+M6 underside,base1_-1_10_-10 driver,495,0,0,,0
+M6 underside,base1_-1_10_10 driver,495,0,0,,0
+M6 underside,base-1_1_-10_-10 driver,495,0,0,,0
+M6 underside,base-1_1_-10_10 driver,495,0,0,,0
+M6 underside,base-1_1_10_-10 driver,495,0,0,,0
+M6 underside,base-1_1_10_10 driver,495,0,0,,0
+M6 underside,base1_1_-10_-10 driver,495,0,0,,0
+M6 underside,base1_1_-10_10 driver,495,0,0,,0
+M6 underside,base1_1_10_-10 driver,495,0,0,,0
+M6 underside,base1_1_10_10 driver,495,0,0,,0
+withdraw M10,F-1_-1_225_,491,0,0,,0
+nut M10,F-1_-1_225_,491,0,0,,0
+withdraw M10,F-1_-1_263_,491,0,0,,0
+nut M10,F-1_-1_263_,491,0,0,,0
+withdraw M10,F-1_0_225_,491,0,0,,0
+nut M10,F-1_0_225_,491,0,0,,0
+withdraw M10,F-1_0_263_,491,0,0,,0
+nut M10,F-1_0_263_,491,0,0,,0
+withdraw M10,F-1_1_225_,491,0,0,,0
+nut M10,F-1_1_225_,491,0,0,,0
+withdraw M10,F-1_1_263_,491,0,0,,0
+nut M10,F-1_1_263_,491,0,0,,0
+withdraw M10,F1_-1_225_,491,0,0,,0
+nut M10,F1_-1_225_,491,0,0,,0
+withdraw M10,F1_-1_263_,491,0,0,,0
+nut M10,F1_-1_263_,491,0,0,,0
+withdraw M10,F1_0_225_,491,0,0,,0
+nut M10,F1_0_225_,491,0,0,,0
+withdraw M10,F1_0_263_,491,0,0,,0
+nut M10,F1_0_263_,491,0,0,,0
+withdraw M10,F1_1_225_,491,0,0,,0
+nut M10,F1_1_225_,491,0,0,,0
+withdraw M10,F1_1_263_,491,0,0,,0
+nut M10,F1_1_263_,491,0,0,,0
+saddle bodies,F-1_-1_225_bolt,694,0,0,,0
+saddle bodies,F-1_-1_225_nut,694,0,0,,0
+saddle bodies,F-1_-1_225_top,694,0,0,,0
+saddle bodies,F-1_-1_225_bottom,694,0,0,,0
+saddle bodies,F-1_-1_263_bolt,694,0,0,,0
+saddle bodies,F-1_-1_263_nut,694,0,0,,0
+saddle bodies,F-1_-1_263_top,694,0,0,,0
+saddle bodies,F-1_-1_263_bottom,694,0,0,,0
+saddle bodies,face-1_-1,694,0,0,,0
+saddle bodies,F-1_0_225_bolt,694,0,0,,0
+saddle bodies,F-1_0_225_nut,694,0,0,,0
+saddle bodies,F-1_0_225_top,694,0,0,,0
+saddle bodies,F-1_0_225_bottom,694,0,0,,0
+saddle bodies,F-1_0_263_bolt,694,0,0,,0
+saddle bodies,F-1_0_263_nut,694,0,0,,0
+saddle bodies,F-1_0_263_top,694,0,0,,0
+saddle bodies,F-1_0_263_bottom,694,0,0,,0
+saddle bodies,face-1_0,694,0,0,,0
+saddle bodies,F-1_1_225_bolt,694,0,0,,0
+saddle bodies,F-1_1_225_nut,694,0,0,,0
+saddle bodies,F-1_1_225_top,694,0,0,,0
+saddle bodies,F-1_1_225_bottom,694,0,0,,0
+saddle bodies,F-1_1_263_bolt,694,0,0,,0
+saddle bodies,F-1_1_263_nut,694,0,0,,0
+saddle bodies,F-1_1_263_top,694,0,0,,0
+saddle bodies,F-1_1_263_bottom,694,0,0,,0
+saddle bodies,face-1_1,694,0,0,,0
+saddle bodies,rail-1,694,0,0,,0
+saddle bodies,F1_-1_225_bolt,694,0,0,,0
+saddle bodies,F1_-1_225_nut,694,0,0,,0
+saddle bodies,F1_-1_225_top,694,0,0,,0
+saddle bodies,F1_-1_225_bottom,694,0,0,,0
+saddle bodies,F1_-1_263_bolt,694,0,0,,0
+saddle bodies,F1_-1_263_nut,694,0,0,,0
+saddle bodies,F1_-1_263_top,694,0,0,,0
+saddle bodies,F1_-1_263_bottom,694,0,0,,0
+saddle bodies,face1_-1,694,0,0,,0
+saddle bodies,F1_0_225_bolt,694,0,0,,0
+saddle bodies,F1_0_225_nut,694,0,0,,0
+saddle bodies,F1_0_225_top,694,0,0,,0
+saddle bodies,F1_0_225_bottom,694,0,0,,0
+saddle bodies,F1_0_263_bolt,694,0,0,,0
+saddle bodies,F1_0_263_nut,694,0,0,,0
+saddle bodies,F1_0_263_top,694,0,0,,0
+saddle bodies,F1_0_263_bottom,694,0,0,,0
+saddle bodies,face1_0,694,0,0,,0
+saddle bodies,F1_1_225_bolt,694,0,0,,0
+saddle bodies,F1_1_225_nut,694,0,0,,0
+saddle bodies,F1_1_225_top,694,0,0,,0
+saddle bodies,F1_1_225_bottom,694,0,0,,0
+saddle bodies,F1_1_263_bolt,694,0,0,,0
+saddle bodies,F1_1_263_nut,694,0,0,,0
+saddle bodies,F1_1_263_top,694,0,0,,0
+saddle bodies,F1_1_263_bottom,694,0,0,,0
+saddle bodies,face1_1,694,0,0,,0
+saddle bodies,rail1,694,0,0,,0
+saddle M10 tools,F-1_-1_225_below,694,0,0,,0
+saddle M10 tools,F-1_-1_225_above,694,0,0,,0
+saddle M10 tools,F-1_-1_263_below,694,0,0,,0
+saddle M10 tools,F-1_-1_263_above,694,0,0,,0
+saddle M10 tools,F-1_0_225_below,694,0,0,,0
+saddle M10 tools,F-1_0_225_above,694,0,0,,0
+saddle M10 tools,F-1_0_263_below,694,0,0,,0
+saddle M10 tools,F-1_0_263_above,694,0,0,,0
+saddle M10 tools,F-1_1_225_below,694,0,0,,0
+saddle M10 tools,F-1_1_225_above,694,0,0,,0
+saddle M10 tools,F-1_1_263_below,694,0,0,,0
+saddle M10 tools,F-1_1_263_above,694,0,0,,0
+saddle M10 tools,F1_-1_225_below,694,0,0,,0
+saddle M10 tools,F1_-1_225_above,694,0,0,,0
+saddle M10 tools,F1_-1_263_below,694,0,0,,0
+saddle M10 tools,F1_-1_263_above,694,0,0,,0
+saddle M10 tools,F1_0_225_below,694,0,0,,0
+saddle M10 tools,F1_0_225_above,694,0,0,,0
+saddle M10 tools,F1_0_263_below,694,0,0,,0
+saddle M10 tools,F1_0_263_above,694,0,0,,0
+saddle M10 tools,F1_1_225_below,694,0,0,,0
+saddle M10 tools,F1_1_225_above,694,0,0,,0
+saddle M10 tools,F1_1_263_below,694,0,0,,0
+saddle M10 tools,F1_1_263_above,694,0,0,,0
