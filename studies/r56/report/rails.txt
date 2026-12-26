@@ -1,0 +1,17 @@
+wired mixed3 service Ah (12.7906, 12.6757) first reserve min None first burst miss min None
+wired mixed3 cold Ah (13.3249, 13.2069) first reserve min None first burst miss min 178.267
+wired cold endpoint U,D burst V (39.9316, 40.2324)
+wiredLatch mixed3 service Ah (11.17, 12.6757) first reserve min None first burst miss min None
+wiredLatch mixed3 cold Ah (11.6101, 13.2069) first reserve min None first burst miss min None
+wiredLatch cold endpoint U,D burst V (41.1254, 40.2324)
+wired mixed4 service Ah (17.403, 17.3386) first reserve min 208.812 first burst miss min 239.233
+wired mixed4 cold Ah (18.2409, 18.1778) first reserve min 190.29 first burst miss min 168.233
+cold first 180 min Ah (14.7093, 15.2142)
+service survey minutes reserve, last integration, first 40V burst miss (143.269, 222.0475, 163.8809)
+cold survey minutes reserve, last integration, first 40V burst miss (137.9782, 173.2809, 120.6205)
+rear grip <=.60 0 of 144
+front controller W, max Arms, card W, pack W, loaded V, pack A (509.1856, 20.6247, 522.8704, 717.7369, 39.9868, 17.9494)
+paired front controller W, max Arms, card W, pack W, loaded V, pack A (397.6319, 20.6247, 408.3186, 595.2427, 40.2271, 14.797)
+shared controller W, max Arms, card W, pack W, loaded V, pack A (443.6387, 15.1573, 455.5619, 644.9406, 40.13, 16.0713)
+one controller W, max Arms, card W, pack W, loaded V, pack A (811.2281, 30.3146, 833.0307, 1058.0795, 39.3027, 26.9213)
+desk cold passes 2 of 4, smallest Ah headroom 0.0314

@@ -1,0 +1,37 @@
+lot,qty,description,kg,occurrences,source,each_AUD,lot_AUD,open,release
+centre,2,R2-1278-__28-010 95A 127 × 51 hex 19,0.72,QL_centre QR_centre,https://www.rotacaster.com.au/shop-product/127mm-omni-wheels/127mm-omni-wheel,42.74,85.48,"manual duty only, validate hub and powered use",0
+aft,2,R2-1278 steel bearing option 95A swept,0.72,QL_aft QR_aft,https://www.rotacaster.com.au/shop-product/robotic-wheels/127mm-omni-wheel-bearings,46.2,92.4,"check bore Ø12, manual duty only, roller and bearing load",0
+coil,2,BXR-06-10-005 24 V hold brake,1.8,QL_coil QR_coil,https://www.mikipulley-us.com/electromagnetic-brakes-e.m./spring-actuated-brakes/bxr-model-brake/bxr-square-hub/bxr-06-10,TBD,TBD,"exact shaft, key, timing, wire outlet, 3 hole pattern and dynamic duty open",0
+spring,4,V16-038 D16 × 38 free,0.168,QL_spring0 QL_spring1 QR_spring0 QR_spring1,https://www.berger-tools.co.uk/Die_Springs/V_-_Green_Die_Spring_Iso10243_Light_Load/PartPage/V16-038/,TBD,TBD,"stroke life, guided cassette, fail-safe compression tooling open",0
+wall,2,aluminum shop blank per STEP,1.9682197,QL_wall QR_wall,rail.py,TBD,TBD,"alloy/temper, net section, stock, machining, proof and datum report required",0
+carrier,2,aluminum shop blank per STEP,0.5674455,QL_carrier QR_carrier,rail.py,TBD,TBD,"alloy/temper, net section, stock, machining, proof and datum report required",0
+bridge,2,aluminum shop blank per STEP,0.2306169,QL_bridge QR_bridge,rail.py,TBD,TBD,"alloy/temper, net section, stock, machining, proof and datum report required",0
+cheek,2,aluminum shop blank per STEP,0.6594143,QL_cheek QR_cheek,rail.py,TBD,TBD,"alloy/temper, net section, stock, machining, proof and datum report required",0
+heel,2,aluminum shop blank per STEP,0.9429865,QL_heel QR_heel,rail.py,TBD,TBD,"alloy/temper, net section, stock, machining, proof and datum report required",0
+guide,8,"steel turned, milled or ground per STEP",0.0716935,QL_guide00 QL_guide01 QL_guide10 QL_guide11 QR_guide00 QR_guide01 QR_guide10 QR_guide11,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+strap,4,"steel turned, milled or ground per STEP",0.5206465,QL_strap0 QL_strap1 QR_strap0 QR_strap1,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+nutplate,2,"steel turned, milled or ground per STEP",0.4232017,QL_nutplate QR_nutplate,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+shaft,2,"steel turned, milled or ground per STEP",0.4855921,QL_shaft QR_shaft,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+key,2,"steel turned, milled or ground per STEP",0.011304,QL_key QR_key,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+distance,2,"steel turned, milled or ground per STEP",0.023129,QL_distance QR_distance,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+backCap,2,"steel turned, milled or ground per STEP",0.0197446,QL_backCap QR_backCap,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+hubCap,2,"steel turned, milled or ground per STEP",0.1222871,QL_hubCap QR_hubCap,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+rearPin,2,"steel turned, milled or ground per STEP",0.1510976,QL_rearPin QR_rearPin,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+rearSpacer,2,"steel turned, milled or ground per STEP",0.0462477,QL_rearSpacer QR_rearSpacer,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+aftDisc,2,"steel turned, milled or ground per STEP",0.0408572,QL_aftDisc QR_aftDisc,rail.py,TBD,TBD,"shop geometry only, specify alloy, corrosion pair, seats, fit, runout and inspection",0
+axis,8,M8 × 35 socket envelope,0.1693366,QL_axis00 QL_axis01 QL_axis10 QL_axis11 QR_axis00 QR_axis01 QR_axis10 QR_axis11,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+lidBolt,4,M8 × 30 socket envelope,0.0767766,QL_lidBolt0 QL_lidBolt1 QR_lidBolt0 QR_lidBolt1,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+post,8,M6 × 30 socket envelope,0.0787837,QL_post00 QL_post01 QL_post10 QL_post11 QR_post00 QR_post01 QR_post10 QR_post11,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+coilStud,6,M4 × 33 socket envelope,0.0260482,QL_coilStud0 QL_coilStud1 QL_coilStud2 QR_coilStud0 QR_coilStud1 QR_coilStud2,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+keeper,2,M6 × 25 socket envelope,0.0174764,QL_keeper QR_keeper,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+capture,2,M6 × 14 socket envelope,0.0104672,QL_capture QR_capture,rail.py,TBD,TBD,"grade, procurement, seat, thread class, length, anti-rotation and installation load TBD",0
+bearing,4,20 × 37 × 9 rolling ring,0.152,QL_bearing0 QL_bearing1 QR_bearing0 QR_bearing1,rail.py,TBD,TBD,6904 class only. Validate fits and radial/axial ratings,0
+rearBR,4,12 × 28 × 8 wheel bearing allowance,0.096,QL_rearBR0 QL_rearBR1 QR_rearBR0 QR_rearBR1,rail.py,TBD,bundled?,included in aft wheel price only if exact option available,0
+root,8,inherited M6 × 20 8.8,kept,GL_st0root GL_st1root GL_st2root GL_st3root GR_st0root GR_st1root GR_st2root GR_st3root,in/G50-bom.csv,TBD,retained,verify new heel path and depth,0
+washer,8,Ø12 × 1.2 envelope,kept,GL_st0washer GL_st1washer GL_st2washer GL_st3washer GR_st0washer GR_st1washer GR_st2washer GR_st3washer,out/body.csv,TBD,retained,seat and bearing area,0
+drive,2,b-drives GA-05 7360/247 48 V front drive comparison,10 nominal kept,RF_* LF_*,in/SOURCES.md,TBD,retained,"weighed unit, load and dynamic braking unavailable",0
+cover,1,replace U_aft_lid52 in place,no saving taken,U_aft_S51,skin/delta.csv,TBD,TBD,"filament, support, service and occupancy qualification",0
+coilSupply,1,independent 24 V protected branches,unassigned,unplaced,out/coils.csv,TBD,TBD,"fail-safe control, status, wires, line protection, conversion and thermal path",0
+arrest,1,side-loss arrest and independent support,unassigned,unplaced,JOINTS.md,TBD,TBD,not selected or credited,0
+coupon,1,separate K51 fit section,external,K51,skin/delta.csv,TBD,TBD,not installed,0
+station,1,external plate support only,external,stage/Coupon.step,stage/stock.csv,TBD,excluded,USD 55.55 raw stock subset only,0

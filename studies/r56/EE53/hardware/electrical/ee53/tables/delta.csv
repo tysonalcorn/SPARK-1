@@ -1,0 +1,52 @@
+id,section,item,quantity,unit,installed,unit_USD,extended_USD,asof,evidence,hold,release
+B30,study,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,2,ea,2,649.99,1299.98,2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc,"U and D independent, charger included, exact keyed SKU and orientation held",0
+FMAIN,study,LP-CC-30,2,ea,2,98.98,197.96,2026-12-26,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html,Fault SCCR coordination unknown,0
+FMNT,study,USCC1,2,ea,2,54.59,109.18,2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,DC pairing and location open,0
+A-AUX,study,TEP 200-4815WIRCMF,1,ea,1,265.50,265.50,2026-12-26,https://us.rs-online.com/product/traco-power/tep-200-4815wircmf/70421897/,D aux only. Previous single unit price before freight and stock confirmation,0
+A-CA,study,CA1-B0-12-620-121-D,2,ea,2,17.05,34.10,2026-12-26,https://us.rs-online.com/product/carling-technologies/ca1-b0-12-620-121-d/72424815/,Supplementary only. RS attributes inconsistent verify suffix before selection,0
+CHG,study,54.6 V 5 A OEM charger,2,ea,2,TBD,TBD,2026-12-26,https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812,"Two physical chargers, included once with vehicle kits",0
+WDRV,study,iGVD71 BX-CAN-STO P025.027.E201,2,ea,2,TBD,TBD,2026-12-26,sources.md,"delete 2 and 3 as rack_retire, provisional phase cable and feedback",0
+WH,study,eWheel X 754 W 48 V GA-05 7360/247,2,ea,2,TBD,TBD,2026-12-26,sources.md,no added purchase group,0
+DPL,study,D 3 mm conductive carrier plate,1,ea,1,TBD,TBD,2026-12-26,assembly.md,replaces two M4 and one lid per active side. Fasteners and edge ligament unqualified,0
+DCV,study,D pod upper return with 2x diameter 16 relief,1,ea,1,TBD,TBD,2026-12-26,assembly.md,replaces two M4 and one lid per active side. Fasteners and edge ligament unqualified,0
+SRC,study,Factory-keyed SB50 discharge and XT60 charge with OEM leads,2,ea,2,TBD,TBD,2026-12-26,architecture.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+MAIN,study,"Two-channel interruption, local fusing, precharge, bleed and DC isolator sets",2,ea,2,TBD,TBD,2026-12-26,architecture.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+RET,study,"Capture, guard, rail, service support and interlock sets",2,ea,2,TBD,TBD,2026-12-26,architecture.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+CARD,study,Cincon CFB600-48S48,2,ea,2,245.27,490.54,2026-12-26,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S48/9684482,"indexed single price, insufficient confirmed stock and parts acceptance",0
+SINK,study,Cincon M-B012 HEAT SINK KITS,2,ea,2,13.01,26.02,2026-12-26,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK-KITS/9684754,"indexed single kit, stack and thermal interface pending",0
+CFUSE,study,LP-CC-30 at each CFB input,2,ea,2,98.98,197.96,2026-12-26,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html,"30 A delay basis. Separate protection provision, selectivity versus mains unproven. Price only",0
+CHOLDER,study,USCC1 local CFB fuseholder,2,ea,2,54.59,109.18,2026-12-26,https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1,"not placed, SCCR review pending",0
+DTEP-F,study,20 A fast TEP input protective device,1,ea,1,TBD,TBD,2026-12-26,sources.md,"I2t, DC interruption, holder and cable open",0
+TERMINAL,study,"Phoenix 1868076 MKDS 5/2-7,62",4,ea,4,TBD,TBD,2026-12-26,https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-5-2-762-1868076,backorder reference. Adjacent part prices excluded,0
+WIRE,study,Alpha Wire 3080,8,stub,8,TBD,TBD,2026-12-26,https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=3080,four output and four input leads. Complete lengths and ordered spool TBD,0
+CARD-ASSY,study,"Factory carrier with trim, ripple network, sensed thermal interlock and 220 uF 100 V input allocation",2,lot,2,TBD,TBD,2026-12-26,architecture.md,"estimate only, requires a qualified assembler and controlled drawings",0
+FAN-D,study,Noctua NF-A4x10 24V PWM,2,ea,2,TBD,TBD,2026-12-26,https://www.noctua.at/en/products/nf-a4x10-24v-pwm/specifications,"40x40x10 mm tach, validate D24 in spec incl startup",0
+FAN-U,study,Noctua NF-A4x10 5V PWM,2,ea,2,TBD,TBD,2026-12-26,https://www.noctua.at/en/products/nf-a4x10-5v-pwm/specifications,"separately keyed U5 only, reserve current",0
+BASE,study,Al carrier plate gauge 124 x 142 x 3 mm,1,set,1,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+TIE,study,M3 connection at existing holes plus sleeve and nut,4,set,4,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+STUD,study,M3 full post with two spacers and nuts,4,set,4,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+SHIELD,study,fan guard and mount,2,set,2,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+CE,study,"isolated thermal, bonded shield, harness clamps and barriers",1,set,1,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+BUS,study,U and D reverse isolation plus dump and branch overvoltage interruption,2,set,2,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+A-HOLD,study,two independent power cuts and passive restraint for each of arm and head,2,set,2,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+BRAKE,study,independent dynamic and parking restraint system with monitoring,1,set,1,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+SAFE,study,local fused control power and supervision including LV protection,2,set,2,TBD,TBD,2026-12-26,architecture.md,open drawing and performance,0
+A-ARM,excluded,RSD-300C-48,1,ea,excluded,178.99,178.99,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+D48,excluded,RSD-500C-48 replaces A-DRIVE within D26 allocation,1,ea,excluded,316.47,316.47,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+YAUX,excluded,TEP 200-4815WIRCMF in place of EE51 U48,1,ea,excluded,265.50,265.50,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+YDR,excluded,iPOS4808 BX-CAN-STO P027.314.E201,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+J1,excluded,Molex 39-03-9042,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+J2,excluded,Molex 39-03-9102,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+JC,excluded,Molex 45750-1111,14,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+YSB,excluded,mayr ROBA-SBCplus 021.100.2,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+YBR,excluded,8981.29001 size 100 brake and TBM2G axis as L28,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+CAB,excluded,"IP54 housing, TS35, adapter, cable set",1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+UCV,excluded,U pod upper return with 2x diameter 16 relief,1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+LINE,excluded,"Dedicated TEP fast 20 A fuse circuit, terminal and cover",2,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+ABS,excluded,Independent drive/arm dissipation and stop protection,2,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+YSINK,excluded,"Independent local yaw overvoltage, absorption and passive arrest kit",1,ea,excluded,TBD,TBD,2026-12-26,EE52 delta,prior alternative only. Not cost credit,0
+H30,cross-reference,AHM-080-069-R51-B and revised link,1,ea,excluded,TBD,TBD,2026-12-26,sources.md,owned by L30 BOM30. All head safety functions remain required,0
+V36,alternative,Vicor V48A36C500BG,1,ea,excluded,608.93,608.93,2026-12-26,https://www.vicorpower.com/documents/datasheets/ds_48vin-maxi-family.pdf,"part of L30 three-part comparison 712.95, not cumulative",0
+BOX,alternative,Bel VFK600-D48-S48,2,ea,excluded,449.22,898.44,2026-12-26,https://www.digikey.com/en/products/detail/bel-power-solutions/VFK600-D48-S48/2770684,former tower geometry conflict,0
+B40,alternative,Aegis ABL-048040P,2,ea,excluded,839.99,1679.98,2026-12-26,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,"larger fixed enclosure needed. No charger double count, configuration and charge lead unverified",0
+SPARE,spare,BOOANT B30 including matched charger,2,ea,excluded,649.99,1299.98,2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc,one additional offboard pair. Calendar only uses one charger for each domain,0

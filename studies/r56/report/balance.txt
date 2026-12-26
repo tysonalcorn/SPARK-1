@@ -1,0 +1,24 @@
+EE52 drive and controller adjustment 38 -1.2468
+L30 subset 73 2.638863
+L30 support and panel corrections 17 0.058496
+carrier pair 41 1.584761
+margin 2 0.5
+prior controller and converter reservations 5 -2.846544
+replace L29 subset 79 -2.926476
+mass rows 48 signed delta kg -2.237699
+priced partial (separate configurations) delta 9 2730.42
+priced partial (separate configurations) BOM30 3 712.95
+reference 96.44211674243344 41.48206901969624 -30.693991030509856 377.1500243516817
+loss FR axial/30deg/normal mm -14.9261 -26.6543 -32.5239 extra rear mm of 6 kg for normal at fixed YZ 1357.934
+loss FL axial/30deg/normal mm 34.0622 22.5297 17.0253 extra rear mm of 6 kg for normal at fixed YZ -676.397
+on_deck 96.44211674243344 39.677878009821384 -1.515867457016455 392.51675467716757
+loss FR axial/30deg/normal mm 12.5793 0.8512 -5.0184 extra rear mm of 6 kg for normal at fixed YZ 209.529
+loss FL axial/30deg/normal mm 7.9844 -3.5482 -9.0525 extra rear mm of 6 kg for normal at fixed YZ 359.645
+at copper temp C, roundtrip ohm, current A, load V, lead heat W 20 0.25731 3.27867 17.15635 2.76603
+at copper temp C, roundtrip ohm, current A, load V, lead heat W 80 0.31799 3.31968 16.94438 3.50432
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -45 507.5 30 180.515 -1.3586
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -45 507.5 90 183.71 -7.0447
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -126.0 76.5 30 181.471 0.8428
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -126.0 76.5 90 184.666 -4.8433
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -282.0 0.0 30 183.152 4.7123
+optimistic XZ, load cone, ideal U pack Y, worst common planar mm -282.0 0.0 90 186.347 -0.9738

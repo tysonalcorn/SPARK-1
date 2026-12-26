@@ -1,0 +1,13 @@
+# S51 six-contact review with EE53 reference mass
+
+**Hold mobility.** Spring tuning and fore-aft mass changes alone cannot close both screens. This comparison uses the reference pack placement, two 5 kg drive allowances and 500 g test load, X forward in mm. It does not transfer G52 contact geometry.
+
+* **Rear sill.** Let f, m and r be the front, middle and rear normal fractions. The study's vertical moment equation gives f = (202 + X − 239.5m)/378. For the 6.35 mm lip plus 31.75 mm gap, the modeled force deficit divided by weight is 1.5(0.57142r + 0.07) − 0.60f. Its derivative with respect to m is +0.06610. Even allowing zero middle load, X must reach 47.59 mm, hence **nominal X ≥71.59 mm** with ±24 mm uncertainty. The current 29.68 mm parked case has at least 159.72 N deficit at the aft extreme. This bound assumes the study's quasi-static axle coordinates, drag and 1.5 factor. It excludes actual pitch transfer and edge impacts.
+* **Front-right loss.** At adverse Y the line from right middle to left front limits the projected X. Under +0.10g and +24 mm X error the parked limit is **nominal X ≤28.39 mm**, 43.20 mm short of the sill requirement. The current parked and extended planar thresholds are 0.0964g and 0.0527g. Investigate a different driven contact distribution or avoid this transition before pursuing another mass offset.
+* **Stop.** With the two middle brakes alone, balancing the parked 0.10g challenge at adverse Y requires 3.89 and 2.39 N·m if grip permits. Fully transmitting both static 5 N·m values would give 58.62 N excess and 8.39 N·m yaw. Losing a front contact and its same-side middle brake leaves only opposite-side reactions, at least 16.68 N·m yaw at target with longitudinal braking alone. Static torque provides no evidence of dynamic or fault performance.
+
+## Separate offboard plate
+
+At 2g vertical and 1g along each horizontal axis with one rail missing, the 510 g coupon bound reproduces 25.09 N seat pull and 0.460 mm lateral flex. The 4.27 kg sensitivity reaches 358.61 N and 3.849 mm. The keys provide no uplift credit. The prism test reproduces 42/80 about key midpoint X62, dropping to 36/80 if yaw is referenced instead to tie center X84.5 without adjusting the translation bounds. Record the datum explicitly. A 0.5 mm lateral placement error can clear the keys yet exceed the centered shank allowance by 0.10 mm. Verify registration and independent support before relying on any tie.
+
+Run `python3 six.py` with `../S51/studies/s51/out/cross53.csv` and `../S51/studies/s51/stage/loads.csv`. Digital comparisons only. No fabrication or operation approved.

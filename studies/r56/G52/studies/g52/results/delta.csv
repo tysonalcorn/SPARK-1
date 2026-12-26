@@ -1,0 +1,18 @@
+change,quantity,unit,item,make_buy,source_key,order_multiple,delta_kg,components,price_USD,included_in_procurement,hold,release
+retire,2,each,HTH backup idlers,remove if superseded,S49 S50A,TBD,-1.286,Lbackup_HTH Rbackup_HTH,TBD,0,weight swap only,0
+retire,2,each,"G49 backup receivers with their hardware, kits",remove if superseded,S49 S50A,TBD,-2.0355688,Lbackup_-20_25_bolt Lbackup_-20_25_washer Lbackup_-20_63_bolt Lbackup_-20_63_washer Lbackup_0_25_bolt Lbackup_0_25_washer Lbackup_0_63_bolt Lbackup_0_63_washer Lbackup_20_25_bolt Lbackup_20_25_washer Lbackup_20_63_bolt Lbackup_20_63_washer Lbackup_cap Lbackup_end Lbackup_ring Lbackup_stub Lbackup_thrust Rbackup_-20_25_bolt Rbackup_-20_25_washer Rbackup_-20_63_bolt Rbackup_-20_63_washer Rbackup_0_25_bolt Rbackup_0_25_washer Rbackup_0_63_bolt Rbackup_0_63_washer Rbackup_20_25_bolt Rbackup_20_25_washer Rbackup_20_63_bolt Rbackup_20_63_washer Rbackup_cap Rbackup_end Rbackup_ring Rbackup_stub Rbackup_thrust,TBD,0,"34 mapped details, two kits, no salvage credit",0
+change,2,each,"transverse 0/1, new shop bores on 236.4 x 50 x 18 stock",modify,CAD,TBD,-0.02387958,transverse_0 transverse_1,TBD,0,"debited drill volume only, no duplicate stock",0
+add,1,each,65 reach fork 6061-T6,machine,CAD,TBD,0.16387536,F52_fork,TBD,0,mill to issued drawing only after review,0
+add,1,each,96 reach fork 6061-T6,machine,CAD,TBD,0.21750282,R52_fork,TBD,0,"stress raisers, fillets and link to ties unresolved",0
+add,2,each,622102 wheel,buy,TR,TBD,0.96,F52_TR622102 R52_TR622102,TBD,0,"hub, race stack, impact rating, rolling duty require confirmation",0
+add,2,each,steel shoulder pin 15 x 58.2 plus flange,machine,CAD,TBD,0.16742448,F52_pin R52_pin,TBD,0,"finish, steel, end and locking spec open",0
+add,4,each,steel inner spacers 19 / 15.2 x 1.5,machine,CAD,TBD,0.00480752,F52_spacer0 F52_spacer1 R52_spacer0 R52_spacer1,TBD,0,confirm race contact only and actual widths,0
+add,2,each,end disc 22 / 6.4 x 2.5,machine,CAD,TBD,0.01365754,F52_disc R52_disc,TBD,0,positive retention after fastener loss open,0
+add,2,each,M6x1 x18 socket cap 8.8,buy,B,TBD,0.01436904,F52_M6 R52_M6,TBD,0,check stock length and locking,0
+add,4,each,M8x1.25 x20 socket cap 8.8,buy,B,TBD,0.06001428,F52_M8_0 F52_M8_1 F52_M8_2 F52_M8_3,TBD,0,"ISO 4762 geometry assumption, torque proof and alloy threads unresolved",0
+add,4,each,M8x1.25 x25 socket cap 8.8,buy,B,TBD,0.06790596,R52_M8_0 R52_M8_1 R52_M8_2 R52_M8_3,TBD,0,"ISO 4762 geometry assumption, torque proof and alloy threads unresolved",0
+retain,2,each,GA05 48V eWheel X candidate,ref,E,TBD,see linked study,,TBD,0,"5 kg allowance each, no immobilization credit",0
+retain,2,each,Colson 2.03356.95,ref,C,TBD,see linked study,,TBD,0,powered service not confirmed,0
+exclude,2,each,BFK551-05 33008178,comparison,K,TBD,see linked study,,TBD,0,"interference, inadequate independent torque",0
+exclude,2,each,GAJSD-60-ASF-HUD,comparison,G,TBD,see linked study,,TBD,0,"common plate, height conflict",0
+open,TBD,each,"independent restraint and reaction path, foundation and assembly jig",not designed,CAD,TBD,see linked study,,TBD,0,"no mass credit, unpriced, blocks release",0

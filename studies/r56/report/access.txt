@@ -1,0 +1,28 @@
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live 0 0 0
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live 0.01 0 0
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live 0.05 0 0
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live 0.1 0.599198 0
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live -0.1 0.599198 0
+front R, 0.1 outward, vertical mm, contact mm3 sleeve and live 0.6 9.14605 3.529329
+straight axis, WB1 overlap anchor0 726.587549
+straight axis, WB1 overlap anchor1 0
+nominal top and first contact offset predicted from Z mm E25_SR1 728.5 39.9
+E25_SR1 drop mm, overlap mm3 34 0
+E25_SR1 drop mm, overlap mm3 36 0
+E25_SR1 drop mm, overlap mm3 38 0
+E25_SR1 drop mm, overlap mm3 39 0
+E25_SR1 drop mm, overlap mm3 40 16.80967
+E25_SR1 drop mm, overlap mm3 43 521.09976
+nominal top and first contact offset predicted from Z mm E25_SR2 728.5 39.9
+E25_SR2 drop mm, overlap mm3 34 0
+E25_SR2 drop mm, overlap mm3 36 0
+E25_SR2 drop mm, overlap mm3 38 0
+E25_SR2 drop mm, overlap mm3 39 0
+E25_SR2 drop mm, overlap mm3 40 16.80967
+E25_SR2 drop mm, overlap mm3 43 521.09976
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 -62.0 125.0 T8_U2_rear_L 32.94718
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 -72.0 -125.0 T8_U2_rear_R 32.05649
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 -52.0 -125.0 T8_U2_rear_R 34.03264
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 62.0 125.0 T8_U2_front_L 32.50317
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 52.0 -125.0 T8_U2_front_R 33.49107
+closed nominal 3.6 x 3 key arm at socket mm, panel, common volume mm3 72.0 -125.0 T8_U2_front_R 31.69165

@@ -1,0 +1,8 @@
+# SPARK-1 • R56 independent research
+
+**Digital comparisons only. No configuration is selected. No authority to purchase, fabricate, assemble, lift, charge, connect, power or operate.** The parked public design and canonical procurement register remain unchanged. Preserve the sculpted pods, 629.7 × 630 × 1,219.2 mm exterior, arm, tray and expressive head as constraints.
+
+1. [Decision and next architecture](report/architecture.md) compares S51's six contacts with G52's two catches, resolves mass boundaries and tests the proposed braking load. Address trailing traction and independent arrest first.
+2. [G52, L30 and EE53](report/DECISIONS.md) distinguishes the two electrical options, corrects an overwritten bridge and checks the battery relocation against oblique arm loads. The alternate guard penetrates both tower lids.
+3. [Support](report/support.md), [mass moment](report/shift.md), [head restraint](report/head.md), [electrical reserve](report/rails.md), [six-contact bounds](report/six.md) and [fixture](report/bench.md) give the limitations. No three-hour stress guarantee, four-hour duty or uninterrupted autonomous survey is established. Keep survey gaps and inaccessible routes explicit.
+4. [Replay](report/REPLAY.md) uses separate pinned public R54 and R55 inputs. The [source hashes](sources.csv), [member inventory](scope.csv) and [native CAD mapping](native.csv) identify the original materials and exclusions. Prior public copies are referenced by path. The complete input archives, documents, rendered images and private replay contexts are excluded. Included component geometry is original study geometry. It cannot be substituted for a manufacturer's mounting drawing or print release.

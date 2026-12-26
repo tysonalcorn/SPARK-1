@@ -1,0 +1,48 @@
+reconstructed ids 2380 support items valid 24
+archive different ID, bounds or volume 0 []
+archive STEP valid and matched 24
+mm width length mast 629.7 630.0 1219.2
+F52_ rotation axis XZ 182 51.5
+pull 3.5 [] []
+pull 3.6 [('RF_motor', 38.013)] []
+pull 58.2 [('RF_motor', 20793.259)] [('RF_motor', 9224.501)]
+pull 62 [('RF_motor', 22237.764)] [('RF_motor', 9896.017)]
+pull 92.5 [('RF_motor', 33831.811)] [('RF_motor', 15285.812)]
+keeper 18.5 mm stroke [('LF_motor', 879.646)]
+center drift mm, pin to wheel and fork overlap mm3 0.001 0.6 0
+center drift mm, pin to wheel and fork overlap mm3 0.02 12.0 0
+center drift mm, pin to wheel and fork overlap mm3 0.05 29.99994 0
+center drift mm, pin to wheel and fork overlap mm3 0.06 35.9999 0.87635
+pin vertical sweep after 62, hits [('RF_motor', 45833.291)]
+wheel vertical, indexed hits [(0, []), (1, []), (6, []), (20, []), (45, []), (70, []), (95, []), (120, [])]
+tie driver Ltie_1_26 []
+tie driver Ltie_1_54 [('LF_tread', 931.254)]
+tie driver Rtie_1_26 []
+tie driver Rtie_1_54 [('RF_tread', 931.254)]
+bar and catch module vertical mm, contacts 1 [('transverse_1', ('Lwall', 50.709)), ('transverse_1', ('Rwall', 50.709))]
+bar and catch module vertical mm, contacts 12 [('transverse_1', ('Lwall', 342.74)), ('transverse_1', ('Rwall', 342.74))]
+bar and catch module vertical mm, contacts 45 [('transverse_1', ('Lwall', 25.558)), ('transverse_1', ('Rwall', 25.558))]
+bar and catch module vertical mm, contacts 90 []
+bar and catch module vertical mm, contacts 145 []
+R52_ rotation axis XZ -229 53.5
+pull 3.5 [] []
+pull 3.6 [] []
+pull 58.2 [] []
+pull 62 [] []
+pull 92.5 [('V50R_angle', 179.385)] [('V50R_angle', 2.35)]
+keeper 18.5 mm stroke []
+center drift mm, pin to wheel and fork overlap mm3 0.001 0.6 0
+center drift mm, pin to wheel and fork overlap mm3 0.02 12.0 0
+center drift mm, pin to wheel and fork overlap mm3 0.05 29.99994 0
+center drift mm, pin to wheel and fork overlap mm3 0.06 35.9999 0.87635
+pin vertical sweep after 62, hits []
+wheel vertical, indexed hits [(0, []), (1, []), (6, []), (20, []), (45, []), (70, []), (95, []), (120, [])]
+tie driver Ltie_0_26 []
+tie driver Ltie_0_54 []
+tie driver Rtie_0_26 []
+tie driver Rtie_0_54 []
+bar and catch module vertical mm, contacts 1 [('transverse_0', ('Lwall', 50.709)), ('transverse_0', ('Rwall', 50.709))]
+bar and catch module vertical mm, contacts 12 [('transverse_0', ('Lwall', 342.74)), ('transverse_0', ('Rwall', 342.74))]
+bar and catch module vertical mm, contacts 45 [('transverse_0', ('Lwall', 25.558)), ('transverse_0', ('Rwall', 25.558))]
+bar and catch module vertical mm, contacts 90 []
+bar and catch module vertical mm, contacts 145 []

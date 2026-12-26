@@ -1,0 +1,28 @@
+static successes, complete arm side failures, disturbed failures, brake, press 5184 1296 88 40 48
+side demands, robust at mu 0.60, min/max yaw Nm one survivor, peak paired wheel Nm, one-side force-only, force+yaw 3456 2572 12.325981224494662 20.11190128881656 2.982697225036354 1844 0
+lost FR heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front -67.3574 0 8.9394 [1, 1, 1, 0]
+lost FR heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front -67.3574 -30 -2.5193 [0, 0, 0, 0]
+lost FR heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front -67.3574 -60 -8.0239 [0, 0, 0, 0]
+lost FR heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front -67.3574 -67.3574 -8.254 [0, 0, 0, 0]
+force normal at planar edge after +2 kg m 15.645434139409598
+lost FL heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front 66.1349 0 11.9013 [1, 1, 1, 1]
+lost FL heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front 66.1349 30 0.6337 [0, 0, 0, 0]
+lost FL heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front 66.1349 60 -4.584 [0, 0, 0, 0]
+lost FL heading, push direction, planar mm, tilt OK at 1.5/2.5/3.5/5.5 front 66.1349 66.1349 -4.7441 [0, 0, 0, 0]
+force normal at planar edge after +2 kg m 18.432655114828272
+lateral first moment kg m needed > FR and < FL at adverse oblique load [2.8827969184701634, 1.487924056614237]
+30 degree lateral first moment kg m needed > FR and < FL [2.2694470868069034, 2.0684047924517643]
+catch 4 static J,N 0.9948674000502308 672.8500704581369
+stroke, same-event peak N, tie-side shear N, 8.8 proof ratio equally shared vs one end 1 3335.434941016735 10018.036935504759 0.6855485801248702 0.9861072065677758
+axle-to-face lever mm, root concentrated combined proof fraction 65 1.1024833846586226
+legacy single M8 root, tie ratios 1.350102282449728 1.398959782093777
+stroke, same-event peak N, tie-side shear N, 8.8 proof ratio equally shared vs one end 2 2340.5675409665046 7029.935372775823 0.6204589274726584 0.7952214299942413
+axle-to-face lever mm, root concentrated combined proof fraction 65 0.93652694974273
+legacy single M8 root, tie ratios 1.1106521059159906 1.145738710151241
+catch 5 static J,N 0.5426264314913265 177.20832738157753
+stroke, same-event peak N, tie-side shear N, 8.8 proof ratio equally shared vs one end 1 1439.669517745808 5937.443732885178 0.6011061518014452 0.7333583182416138
+axle-to-face lever mm, root concentrated combined proof fraction 96 0.8941799721844003
+stroke, same-event peak N, tie-side shear N, 8.8 proof ratio equally shared vs one end 2 897.0430862544815 3699.5593675895607 0.5703855320797506 0.627581565076286
+axle-to-face lever mm, root concentrated combined proof fraction 96 0.764087608259474
+110 kg 2% descent remaining brake factor, net decel m/s2 1 0.06360725974025971
+110 kg 2% descent remaining brake factor, net decel m/s2 0.7 -0.014314818181818206

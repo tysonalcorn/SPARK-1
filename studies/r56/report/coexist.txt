@@ -1,0 +1,9 @@
+count, new, checks, hits 2390 92 606 []
+count, new, checks, hits 2377 13 70 []
+archive common counts, changed, old-only, new-only 2355 ['transverse_0', 'transverse_1'] 36 22
+count, new, checks, hits 2380 3 0 []
+width length height mm 629.7 630.0 1219.2
+pin_and_board (151.56, -327.92, 329.0, 207.44, -211.08, 345.38)
+5 mm allowance witness pin_and_board (0, 0, 1) -5 [('U_fore_lid', 13058.0384)]
+body (151.56, -327.92, 345.38, 207.44, -211.08, 358.08)
+pad_sink (151.56, -327.92, 358.08, 207.44, -211.08, 381.94)

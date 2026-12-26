@@ -1,0 +1,30 @@
+contact X, fascia, gap mm and overlap cubic mm 182 D14_R_fascia 12.0 0
+contact X, fascia, gap mm and overlap cubic mm 194 D14_R_fascia 0.0 0
+contact X, fascia, gap mm and overlap cubic mm 196 D14_R_fascia 0.0 876.875335
+contact X, fascia, gap mm and overlap cubic mm 198 D14_R_fascia 0.0 2253.354037
+contact X, fascia, gap mm and overlap cubic mm 200 D14_R_fascia 0.0 2986.2662
+contact X, fascia, gap mm and overlap cubic mm 203 D14_R_fascia 0.0 3576.689421
+contact X, fascia, gap mm and overlap cubic mm 205.256 D14_R_fascia 0.0 3918.246931
+contact X, fascia, gap mm and overlap cubic mm 212.935 D14_R_fascia 0.0 4753.892808
+contact X, fascia, gap mm and overlap cubic mm 182 D14_L_fascia 12.0 0
+contact X, fascia, gap mm and overlap cubic mm 194 D14_L_fascia 0.0 0
+contact X, fascia, gap mm and overlap cubic mm 196 D14_L_fascia 0.0 505.177201
+contact X, fascia, gap mm and overlap cubic mm 198 D14_L_fascia 0.0 1292.195276
+contact X, fascia, gap mm and overlap cubic mm 200 D14_L_fascia 0.0 1711.726504
+contact X, fascia, gap mm and overlap cubic mm 203 D14_L_fascia 0.0 2060.172995
+contact X, fascia, gap mm and overlap cubic mm 205.256 D14_L_fascia 0.0 2261.747919
+contact X, fascia, gap mm and overlap cubic mm 212.935 D14_L_fascia 0.0 2754.915978
+R52 sensitivity shifted hub gap to pin and spacers
+axial 0 mm 0 0
+axial 0.02 mm 0 2.04141
+axial 0.1 mm 0 10.20703
+F52 sensitivity shifted hub gap to pin and spacers
+axial 0 mm 0 0
+axial 0.02 mm 0 2.04141
+axial 0.1 mm 0 10.20703
+after 62 bare rear clearance to fork and wall mm 3.80033 16.7
+isotropic carried envelope excess, rear fork, wall 2 0 0
+isotropic carried envelope excess, rear fork, wall 5 828.86 0
+isotropic carried envelope excess, rear fork, wall 10 5376.436 0
+isotropic carried envelope excess, rear fork, wall 14 7595.79 0
+isotropic carried envelope excess, rear fork, wall 20 9289.401 6151.364

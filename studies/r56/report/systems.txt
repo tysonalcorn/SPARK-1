@@ -1,0 +1,10 @@
+added, valid 89 89
+count, new, checks, hits 2421 89 340 []
+bridge locations Z (946.2, 958.2) (254.0, 257.0)
+archive 2421 id, bounds or volume differences 0 [] []
+width, length, height mm 629.7 630.0 1219.2
+undertray driver 63 -42 [('C30_crossmember', 1017.876), ('rib-01', 362.196)]
+undertray driver 63 42 [('C30_crossmember', 1017.876), ('rib-01', 362.196)]
+undertray driver 127 -42 [('S9_cap0', 190.852)]
+undertray driver 127 42 [('S9_cap1', 190.852)]
+EE53 relocated guard rectangle [('tower_aft_lid', 54332.823), ('tower_fore_lid', 21458.32)]

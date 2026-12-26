@@ -1,0 +1,39 @@
+Two updated vs native receiver stubs, kg difference 0.545864
+retire BOM lots, detail IDs, signed kg 2 36 -3.321569
+add BOM lots, detail IDs, signed kg 9 22 1.669557
+change BOM lots, detail IDs, signed kg 1 2 -0.02388
+S50 fixed, L29 increment, EE52 future delta, G52 total kg, Y mm, target shift mm 98.811032 1.544675 0.030096 98.709911 -25.885777 20.26139
+Parked Y limits mm -346.7 283.0
+Rigid groups, envelope counts, kg, optimistic Y travel mm, kg m
+AD 69 0.174922 181.126 0.031683
+B5 6 0.372242 203.0 0.075565
+C24 71 0.483375 150.0 0.072506
+E25 13 1.877796 179.5 0.337064
+HC 8 0.830683 176.0 0.1462
+IO14 22 0.442922 217.0 0.096114
+J24 5 0.06679 221.0 0.014761
+drive rack 53 2.195496 187.0 0.410558
+D26 2 1.53 10.0 0.0153
+Uarm 2 1.27 13.5 0.017145
+U carrier 12 0.38809 505.0 0.195985
+D carrier 12 0.368083 505.0 0.185882
+cabinet + drive 6 0.893231 198.0 0.17686
+All grouped kg m, excluding E25 and IO14, also holding drive rack and yaw cabinet fixed 1.775623 1.342445 0.755027
+trial Pi 23 0.136299 70 0.009541
+trial HC 8 0.830683 25 0.020767
+trial B5 6 0.372242 50 0.018612
+trial combined kg m, mm CG shift, remaining kg on a 400 mm move 0.04892 0.49559 4.8777
+G52 FR input kg m / edge mm / tilted misses 0 -9.76 12
+G52 FR input kg m / edge mm / tilted misses 1 -0.41 3
+G52 FR input kg m / edge mm / tilted misses 1.5 4.265 0
+G52 FR input kg m / edge mm / tilted misses 2 8.939 0
+G52 FR input kg m / edge mm / tilted misses 2.5 13.614 0
+G52 FR input kg m / edge mm / tilted misses 3 18.289 0
+local nominal contacts mm3 Pi 0 []
+local nominal contacts mm3 Pi 70 [('C24_tray', 9.817), ('C24_tray', 9.817), ('C24_tray', 9.817), ('C24_tray', 9.817)]
+local nominal contacts mm3 HC 0 []
+local nominal contacts mm3 HC 25 []
+local nominal contacts mm3 HC 30 [('U24_web_L', 112.223)]
+local nominal contacts mm3 B5 0 []
+local nominal contacts mm3 B5 50 []
+local nominal contacts mm3 B5 60 [('U24_web_L', 339.283)]

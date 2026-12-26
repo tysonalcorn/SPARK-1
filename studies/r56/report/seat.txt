@@ -1,0 +1,22 @@
+QL_bridge projected seat mm2 2392.765
+QL_nutplate projected seat mm2 2182.765
+QL_strap0 projected seat mm2 1248.765
+QL_strap1 projected seat mm2 1248.765
+QL_heel projected seat mm2 4117.549
+QL_guide00 projected seat mm2 49.48
+QL_guide01 projected seat mm2 49.48
+QL_guide10 projected seat mm2 49.48
+QL_guide11 projected seat mm2 49.48
+QR_bridge projected seat mm2 2392.765
+QR_nutplate projected seat mm2 2182.765
+QR_strap0 projected seat mm2 1248.765
+QR_strap1 projected seat mm2 1248.765
+QR_heel projected seat mm2 4117.549
+QR_guide00 projected seat mm2 49.48
+QR_guide01 projected seat mm2 49.48
+QR_guide10 projected seat mm2 49.48
+QR_guide11 projected seat mm2 49.48
+heel lost stations 22 affected poses of 28 19
+slot lost stations 12 affected poses of 28 6
+either fails with errors shared 19 of 28
+pure clock and pure translation misses [(-0.25, 0), (0, 0.15), (0.25, 0)]
