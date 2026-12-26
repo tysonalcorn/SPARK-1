@@ -1,0 +1,42 @@
+id,compared_to,component,qty,unit,reference_usd_each,extension_usd,source_or_geometry,restriction,cost_scope,release
+W01,G45,MTA WDG135E-BWW,4,external-controller wheel module,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf#page=123,12 envelopes in CAD grouped into four modules. Rated torque only. Exact harness thermal and braking unsettled.,carry only,0
+W02,G45,WDG interface harness,4,M16 power and signal pair,TBD,TBD,results/index.csv,8 axial reservations. Bend strain and external controller unselected.,carry only,0
+W03,G45,108 and -124 transverses,2,metal pilot tie,TBD,TBD,mechanics/metal.csv,236.4 x 18 x 50. Integral end pilots. Grade and effective shear unresolved.,replace G45 foundation,0
+W04,G45,Rwall and Lwall,2,cheek backbone,TBD,TBD,exchange/core-low.step,482 x 18.2 x 138. Remove four separate plates. Machine and inspect.,replace G45 foundation,0
+W05,G45,M8-1.25 x30 class 8.8 comparison,8,ISO4762 screw,TBD,TBD,mechanics/tie.csv,Two per end. No released torque.,comparison,0
+W06,G45,HTH 80x40/20-40K 467159,2,backup roller,88.35,176.70,https://castercentral.com/products/blickle-casters-hth-80x40-20-40k,Passive. Impact and safe capture unproven.,G46-04 once,0
+W07,G45,OD40 stepped stub,2,metal part,TBD,TBD,mechanics/metal.csv,128.8 mm. Bearing fits open.,comparison,0
+W08,G45,OD28 x4 keeper,2,metal part,TBD,TBD,mechanics/metal.csv,Race seat open.,comparison,0
+W09,G45,M12 x25 inboard,2,ISO4762 screw,TBD,TBD,exchange/core-low.step,Independent locking and grade TBD.,comparison,0
+W10,G45,M8 x20 end,2,ISO4762 screw,TBD,TBD,exchange/core-low.step,No impact retention credit.,comparison,0
+W11,G45,K29 through hardware,4,sets,TBD,TBD,mechanics/metal.csv,16 items carried. Do not add twice.,carry only,0
+W12,G45,M6 wheel positions,8,attachment,TBD,TBD,mechanics/tie.csv,Grip and grade unverified.,carry only,0
+W13,G45,Independent stop and braking,TBD,system,TBD,TBD,mechanics/brake.csv,Controller isolation and wheel-loss protection outside parked integration.,unresolved need,0
+W14,G45,Left and right rails,2,part,TBD,TBD,mechanics/metal.csv,Retained rail pair. C30 is upper structure.,carry only,0
+P01,earlier supply,Aegis ABL-052020P H20,1,1040 Wh pack,439.99,439.99,https://www.aegisbattery.com/products/aegis-52v-20ah-lithium-ion-battery-pack-nmc-52v-lithium-battery,EE46 U20 upper-body study. Inert gauge only. Retire older pack.,alternative to PWR-01,0
+P02,earlier supply,CRG-5205M listing,1,offboard charger,54.99,54.99,https://www.aegisbattery.com/products/58-8v-5a-li-ion-battery-charger-for-52v-batteries,Variant mismatch. No charging.,separate comparison replaces PWR-03,0
+P03,EE46,H20 support assembly,1,cart and access set,TBD,TBD,results/service-groups.csv,31 cart solids include P01. Bed fixtures excluded.,carry only,0
+P04,EE46,D20 alternate traction H20,1,extra protected pack,439.99,439.99,https://www.aegisbattery.com/products/aegis-52v-20ah-lithium-ion-battery-pack-nmc-52v-lithium-battery,Mutually exclusive layouts. Unselected. Hardware not costed.,not installed,0
+P05,P04,Alternative receiver and transfer capture,1,system,TBD,TBD,traction/receiver.csv,No load margin or independent stop established.,not installed,0
+P06,P04,Power-Sonic PSL-SC-1290 F2 LIC1290,4,module,242.99,971.96,https://southernele.com/power-sonic-psl-sc-1290-f2-12-8v-9ah-deep-cycle-lithium-battery/,"G46-22 and EE47-D identical reference once only. FR, terminal and series compatibility unverified.",not installed,0
+C01,L24,J24 upper Q sectors,4,printed shell,TBD,TBD,print/plates.csv,Retire earlier upper leaves. M4 main door bolts retained.,print allocation only,0
+C02,L24,16 x 9 x 5 backing strip,8,threaded steel plate,TBD,TBD,collar/guard_mass.csv,Not the positive key comparison.,G46-11 once,0
+C03,L24,M3-0.5 x8 button,8,plate lock screw,TBD,TBD,collar/guard_mass.csv,One per backing. Index retention fails.,G46-12 once,0
+C04,L24,M4-0.7 x8 blank,8,screw,TBD,TBD,collar/guard_mass.csv,Replaceable witness blanks. Pickup eyes not installed.,G46-13 once,0
+C05,L24,Service aid and independent catch,TBD,fixture,TBD,TBD,collar/README.md,Clevis gauges and positive key prototype excluded.,unresolved need,0
+S01,S45,Four vented pod returns,4,printed door,TBD,TBD,results/pod-groups.csv,Replaces nose and tail doors. Centre panels and 12 captives carried once.,print allocation only,0
+S02,S45,Return rear and apron,3,printed shell,TBD,TBD,loop/README.md,Replaces keel and tray trim. Reuses four M4 and three M3.,print allocation only,0
+S03,G44,Curved jaws,2,printed jaw,TBD,TBD,parts/jaw.zip,Replaces prior fingers. Grip and arrest open.,print allocation only,0
+S04,S01 S02 S03 C01,PETG sliced total,0.79762,kg,TBD,TBD,print/plates.csv,Process basis only including brim and support. No stock buy or duplicate spool costing.,allocation only,0
+D-TE,P06 accessory,TE 3-520132-2,8,terminal,0.48,3.84,https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/3-520132-2/288012,cut tape single-unit reference use OEM termination,"EE47-D only, excluded",0
+D-SB,P06 accessory,Anderson B02265G4,4,housing half,TBD,TBD,https://www.digikey.com/en/products/detail/anderson-power-products-inc/B02265G4/10650127,bulk 100 vs 4 retail hold key and strain pending,"EE47-D only, excluded",0
+D-CT,P06 accessory,Anderson 1331-BK,8,contact,0.45,3.60,https://www.digikey.com/en/products/detail/anderson-power-products-inc/1331-BK/10650602,14 AWG design gauge only use OEM terminated,"EE47-D only, excluded",0
+D-CH,P06 accessory,Matched series or isolated charger,TBD,system,TBD,TBD,https://www.power-sonic.com/wp-content/uploads/datasheets/psl-sc-1290.pdf,verify sub-C/4 profile and isolation first,"EE47-D only, excluded",0
+D-CONV,P06 accessory,MEAN WELL RSD-300C-24,1,unit,203.97,203.97,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/,replacement comparison do not add again to R1,"EE47-D only, excluded",0
+D-SIDE,P06 accessory,Positively secured pod with protected keyed harness,2,assembly,TBD,TBD,NARROW.md,includes thermal sensors insulated fuse barrier and independent locking,"EE47-D only, excluded",0
+D-SVC,P06 accessory,Series service box + interruption + regen + bleed,1,assembly,TBD,TBD,NARROW.md,review only arm and wheel drive blockers carry over,"EE47-D only, excluded",0
+D-DRV,P06 accessory,Four controller set and restraint hardware plus isolation,1,set,TBD,TBD,INTERFACE.md,carry shared D1-D8 once if qualified panel placement conflicts,"EE47-D only, excluded",0
+D-RAIL,G46 and D-SIDE,Relieved rails and T8 rear local changes,2,pairs,TBD,TBD,results/split-step.csv,Rework or replace before side racks. Shop fit unresolved.,detail of D-SIDE,0
+D-MOUNT,D-SIDE,Two trays and four posts with eight M4 and eight M6 positions,1,set,TBD,TBD,split/rack_mass.csv,"Require a separate capture, slot capacity and terminal support review.",detail of D-SIDE,0
+D-CROWN,four G46 cover blocks,Six printable crowns with ten finish regions,6,plate jobs,TBD,TBD,split/plates.csv,"0.74337kg simulated, reuse 12 fastener axes. Excludes hardware, new fabrication and qualification.",detail of D-SIDE,0
+D-HJ90,HJ2-80 and G46-15,HJ2-90F101D24-BK-EC,1,joint,859,859,https://store.leadshine.com/products/hj2-90f101d24-bk-ec-harmonic-integrated-actuator,Increment $60 compared to $799. No independent arrest or hardware included.,uninstalled alternative only,0

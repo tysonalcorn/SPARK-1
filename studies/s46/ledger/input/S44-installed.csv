@@ -1,0 +1,27 @@
+id,module,source,x,y,z,ext_x,ext_y,ext_z,low_g,mid_g,high_g,notes,release
+1736-E25_UA,04-systems,retained,-20.0,0.0,471.3,-20.0,0.0,471.3,810.0,900.0,990.0,E-UA,0
+1737-E25_UB,04-systems,retained,-24.2,-55.5,554.0,-24.2,-55.5,554.0,180.0,200.0,220.0,E-UB,0
+1738-E25_UL,04-systems,retained,-24.2,55.5,554.0,-24.2,55.5,554.0,180.0,200.0,220.0,E-UL-US,0
+1739-E25_back_A,04-systems,retained,-40.0,-0.0,554.0,-40.0,-0.0,554.0,72.430732,81.484574,86.011494,S-E25_back_A,0
+1740-E25_US,04-systems,retained,34.8,-55.5,554.0,34.8,-55.5,554.0,180.0,200.0,220.0,E-UL-US,0
+1741-E25_UM,04-systems,retained,37.85,55.0,554.0,37.85,55.0,554.0,270.0,300.0,330.0,E-UM,0
+1742-E25_back_B,04-systems,retained,19.0,0.28489,554.0,19.0,0.28489,554.0,72.535234,81.602138,86.13559,S-E25_back_A,0
+rear_pad,added cassette,new,-103.0,0.0,323.0,-103.0,0.0,323.0,5.84,11.68,23.36,"liner factors (0.5, 1, 2)",0
+side_liner_-1,added cassette,new,50.0,-90.5,322.5,50.0,-90.5,322.5,10.725,21.45,42.9,"liner factors (0.5, 1, 2)",0
+foot_-1_-78,added cassette,new,-60.0,-43.0,245.0,-60.0,-43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_-1_-78,added cassette,new,-60.0,-43.0,400.25,-60.0,-43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+foot_-1_55,added cassette,new,73.0,-43.0,245.0,73.0,-43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_-1_55,added cassette,new,73.0,-43.0,400.25,73.0,-43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+foot_-1_158,added cassette,new,176.0,-43.0,245.0,176.0,-43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_-1_158,added cassette,new,176.0,-43.0,400.25,176.0,-43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+side_liner_1,added cassette,new,50.0,90.5,322.5,50.0,90.5,322.5,10.725,21.45,42.9,"liner factors (0.5, 1, 2)",0
+foot_1_-78,added cassette,new,-60.0,43.0,245.0,-60.0,43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_1_-78,added cassette,new,-60.0,43.0,400.25,-60.0,43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+foot_1_55,added cassette,new,73.0,43.0,245.0,73.0,43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_1_55,added cassette,new,73.0,43.0,400.25,73.0,43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+foot_1_158,added cassette,new,176.0,43.0,245.0,176.0,43.0,245.0,0.63,1.26,2.52,"liner factors (0.5, 1, 2)",0
+pad_1_158,added cassette,new,176.0,43.0,400.25,176.0,43.0,400.25,0.567,1.134,2.268,"liner factors (0.5, 1, 2)",0
+B60_volume,added cassette,new,50.0,0.0,322.5,50.0,0.0,322.5,12500,12500,12500,"pvc pack factors (1, 1, 1)",0
+isolated_breakout,added protected volume,new,215.5,0.0,316.5,215.5,0.0,316.5,46.0,92,184,"TBD factors (0.5, 1, 2)",0
+SB120_space,added protected volume,new,244.0,0.0,326.5,244.0,0.0,326.5,73.5,147,294,"TBD factors (0.5, 1, 2)",0
+charge_space,added protected volume,new,244.0,-0.0,288.5,244.0,-0.0,288.5,29.0,58,116,"TBD factors (0.5, 1, 2)",0

@@ -1,0 +1,46 @@
+placement,remaining_mm,shell_overlap_mm3,release
+center,25,0,0
+center,8,0,0
+center,3.5,0,0
+center,3,0,0
+center,2.6,0,0
+center,2.5,0,0
+center,1,0,0
+center,0.05,0,0
+center,0,0,0
+register -.1,25,0,0
+register -.1,8,0,0
+register -.1,3.5,0,0
+register -.1,3,0,0
+register -.1,2.6,0,0
+register -.1,2.5,0,0
+register -.1,1,0,0
+register -.1,0.05,0,0
+register -.1,0,0,0
+register +.1,25,0,0
+register +.1,8,0,0
+register +.1,3.5,0,0
+register +.1,3,0,0
+register +.1,2.6,0,0
+register +.1,2.5,0,0
+register +.1,1,0,0
+register +.1,0.05,0,0
+register +.1,0,0,0
+register +.13,25,0,0
+register +.13,8,0,0
+register +.13,3.5,0,0
+register +.13,3,0,0
+register +.13,2.6,0,0
+register +.13,2.5,3.267e-05,0
+register +.13,1,0.01230795,0
+register +.13,0.05,0.0200823,0
+register +.13,0,0.02049148,0
+vertical +.13,25,0,0
+vertical +.13,8,0,0
+vertical +.13,3.5,0,0
+vertical +.13,3,0,0
+vertical +.13,2.6,0,0
+vertical +.13,2.5,4.189e-05,0
+vertical +.13,1,0.01577781,0
+vertical +.13,0.05,0.0257439,0
+vertical +.13,0,0.02626843,0

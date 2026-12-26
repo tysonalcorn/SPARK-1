@@ -1,0 +1,17 @@
+S46 to L25 panel, to yaw 2035 2047 2024 removed/added (36, 48) (44, 21)
+EE47 predecessor distinct, removed/added vs S46 ['G44_hi', 'G44_lo'] ['G46_hi', 'G46_lo']
+L25 4 oriented meshes, min edge after 0.5 mm, worst abs fractional volume error (45.99199999999999, 'L0_panel') (0.0005702661022083388, 'L2_panel')
+Recorded dry totals g, seconds 190.55 25028
+panels.step max volume difference, absolute mm3, relative 0.002327186375623569 4.841301426417033e-08
+pickup.step max volume difference, absolute mm3, relative 2.1995219867676497e-08 5.800027125246743e-12
+48 + 24 panel/shoe STEP solids valid
+hit quadrants 0 3 xyz 2.0 -1.25 1.5 mm3 46.70803
+hit quadrants 0 3 xyz 2.0 -1.25 -1.5 mm3 32.2662
+hit quadrants 1 2 xyz -2.0 -1.25 1.5 mm3 4.8295
+hit quadrants 2 1 xyz -2.0 1.25 -1.5 mm3 3.63014
+hit quadrants 3 0 xyz 2.0 1.25 1.5 mm3 21.11862
+hit quadrants 3 0 xyz 2.0 1.25 -1.5 mm3 51.52721
+Targeted panel seam, clear and interference Counter({('near', False): 80, ('wide', False): 26, ('wide', True): 6})
+Stored full regression near 80, other small 128, larger 32, failures 6
+Pad envelope at guide 0.1 8.156 39.902
+Pad envelope at guide 0.45 -10.597 57.512

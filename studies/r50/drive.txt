@@ -1,0 +1,33 @@
+results/S46-full.zip 2035 gear bounds or volume change from 68 []
+L roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+R roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+split/S46-split.zip 2063 gear bounds or volume change from 68 ['L_rail', 'R_rail']
+L roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+R roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+split/electrical-alternate.zip 2077 gear bounds or volume change from 68 ['L_rail', 'R_rail']
+L roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+R roller floor, M12 head OD, head-wall and head-stub min gaps, max wall intrusion on outward samples mm3 2.0 18.0 4.15 0.0 0
+G46 0 0 catch True min mm 23.7298 negative 0 / 80
+G46 0.05 0 catch True min mm 5.7931 negative 0 / 80
+G46 0.1 0 catch True min mm -12.1436 negative 20 / 80
+G46 0 22.2 catch True min mm -16.0523 negative 37 / 80
+G46 0 0 catch False min mm -81.4522 negative 64 / 80
+S46-D80 parked 0 0 catch True min mm 34.3335 negative 0 / 4
+S46-D80 parked 0.05 0 catch True min mm 16.5107 negative 0 / 4
+S46-D80 parked 0.1 0 catch True min mm -1.312 negative 2 / 4
+S46-D80 parked 0 22.2 catch True min mm -5.6302 negative 2 / 4
+S46-D80 parked 0 0 catch False min mm -70.6683 negative 4 / 4
+S46-D90 sensitivity parked 0 0 catch True min mm 33.8124 negative 0 / 4
+S46-D90 sensitivity parked 0.05 0 catch True min mm 15.7928 negative 0 / 4
+S46-D90 sensitivity parked 0.1 0 catch True min mm -2.2269 negative 2 / 4
+S46-D90 sensitivity parked 0 22.2 catch True min mm -5.8788 negative 2 / 4
+S46-D90 sensitivity parked 0 0 catch False min mm -71.5566 negative 4 / 4
+S46-D shoulder 80 no roller front-right loss miss mm 33.368 FR share limit 0.542232 critical share 0.509374 Nm at share .53 24.498
+S46-D shoulder 90 no roller front-right loss miss mm 34.217 FR share limit 0.545583 critical share 0.50568 Nm at share .53 24.667
+preliminary impact force from stored energy and roller reaction N 4940.61240159
+sill deg 0 min mm 6.06627
+sill deg 10 min mm 0.36349
+sill deg 15 min mm -0.28373
+rail zero ms, yaw deg/s, additional 50 ms mismatch drift deg, static yaw Nm 12.605010655934118 8.926014536016048 0.3337882184592973 23.570533822499996
+tie share 0.75 M6 equiv N 11934.98 open cheek flex mm 0.5582
+tie share 1 M6 equiv N 5685.39 open cheek flex mm 0.7443

@@ -1,0 +1,18 @@
+Assembly lengths 2035 2077
+print 13 oriented meshes, min edge after 0.5 mm, worst abs fractional volume error (18.952, 'W9_L_nose_door') (0.0005170024759377778, 'Q1_shell')
+Recorded dry totals g, seconds 797.62 97085
+split 6 oriented meshes, min edge after 0.5 mm, worst abs fractional volume error (18.482, 'W9_L_nose_crown') (0.00013071186078827957, 'W9_R_nose_crown')
+Recorded dry totals g, seconds 743.37 72291
+base bounds [(-282.0, 348.0), (-346.7, 283.0), (0.0, 1219.2)]
+base high bodies [(1219.2, 'H9_Integral_antenna_cap'), (1206.7, 'H9_Mast_touch_braid'), (1206.7, 'H9_Flexible_antenna_stem'), (1194.7, 'H9_Mast_touch_lead'), (1141.35, 'R5_button_6'), (1141.35, 'R5_button_2')]
+base pod crowns [('W9_L_mid_crown', 334.8), ('W9_L_nose_crown', 334.8), ('W9_L_tail_crown', 332.433)]
+split bounds [(-282.0, 348.0), (-346.7, 283.0), (0.0, 1219.2)]
+split high bodies [(1219.2, 'H9_Integral_antenna_cap'), (1206.7, 'H9_Mast_touch_braid'), (1206.7, 'H9_Flexible_antenna_stem'), (1194.7, 'H9_Mast_touch_lead'), (1141.35, 'R5_button_6'), (1141.35, 'R5_button_2')]
+split pod crowns [('W9_L_mid_crown', 339.0), ('W9_L_nose_crown', 339.0), ('W9_L_tail_crown', 339.0)]
+All 702 adjusted head IDs retained with matching bounds and volumes
+core-high.step 609 max relative volume, dimensional difference 5.2127e-07 1e-07
+core-low.step 289 max relative volume, dimensional difference 4.2911e-12 1.6783e-11
+core-mid.step 647 max relative volume, dimensional difference 4.9469e-12 1e-07
+skin-high.step 157 max relative volume, dimensional difference 1.119e-05 1e-07
+skin-low.step 188 max relative volume, dimensional difference 2.9523e-11 1.5632e-13
+skin-mid.step 143 max relative volume, dimensional difference 2.6461e-09 1.0002e-07

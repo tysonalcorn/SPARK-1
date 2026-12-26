@@ -1,0 +1,32 @@
+Park mass and CG incl retained hub, panel allowance [107.4671584, 11.423223821979782, -12.823928829754328, 350.81540965407805]
+New D and breakout etc kg, panel kg 0.8098522 0.02440194
+R, max arm W in this screen, difference to 240W 0.15 242.3748066620929 2.374806662092908
+eff proxy, electrical floor W, W left for other joints before drive loss 0.52 131.26540750591568 111.10939915617723
+eff proxy, electrical floor W, W left for other joints before drive loss 0.4 170.64502975769037 71.72977690440254
+R, max arm W in this screen, difference to 240W 0.22 234.35253738874997 -5.647462611250035
+eff proxy, electrical floor W, W left for other joints before drive loss 0.52 131.26540750591568 103.08712988283429
+eff proxy, electrical floor W, W left for other joints before drive loss 0.4 170.64502975769037 63.7075076310596
+Whole root, moving portion, delta all, delta moving kg 2.606212851230316 0.39149619698040733 0.7110913612303162 0.040458856980407354
+Two fingers only, kg total and increase 0.025097888127185247 0.009614048127185247
+Boundary separation mm G28_R_web-1 G23_tie 0.0
+Boundary separation mm G28_R_web-1 G46_cup 0.0
+Boundary separation mm G28_R_web-1 Y_plate 5.564171097297422
+Boundary separation mm G28_R_web1 G23_tie 5.329070518200751e-15
+Boundary separation mm G28_R_web1 G46_cup 0.0
+Boundary separation mm G28_R_web1 Y_plate 27.13963890695674
+Shoulder deg / obstruction / common mm3 0 S25_sleeve 0
+Shoulder deg / obstruction / common mm3 0 S25_dummy 0
+Shoulder deg / obstruction / common mm3 0 G44_USB_grip 0
+Shoulder deg / obstruction / common mm3 0.25 S25_sleeve 0
+Shoulder deg / obstruction / common mm3 0.25 S25_dummy 0
+Shoulder deg / obstruction / common mm3 0.25 G44_USB_grip 0
+Shoulder deg / obstruction / common mm3 0.5 S25_sleeve 0
+Shoulder deg / obstruction / common mm3 0.5 S25_dummy 0
+Shoulder deg / obstruction / common mm3 0.5 G44_USB_grip 0
+Shoulder deg / obstruction / common mm3 1 S25_sleeve 152.316772
+Shoulder deg / obstruction / common mm3 1 S25_dummy 0
+Shoulder deg / obstruction / common mm3 1 G44_USB_grip 0
+Shoulder deg / obstruction / common mm3 2 S25_sleeve 685.85264
+Shoulder deg / obstruction / common mm3 2 S25_dummy 0
+Shoulder deg / obstruction / common mm3 2 G44_USB_grip 65.242958
+Vertical separation, parked jaws to U deck mm 182.22263540193546

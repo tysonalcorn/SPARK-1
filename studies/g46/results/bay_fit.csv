@@ -1,0 +1,96 @@
+label,key,other,mm3,hit,release
+stock crown,Lf_1290,W9_L_mid_crown,0,0,0
+stock crown,Lf_1290,W9_L_nose_crown,0,0,0
+stock crown,La_1290,W9_L_mid_crown,0,0,0
+stock crown,La_1290,W9_L_tail_crown,0,0,0
+stock crown,L_space,W9_L_mid_crown,22227.86911422,1,0
+stock crown,L_space,W9_L_nose_crown,7677.93923591,1,0
+stock crown,L_space,W9_L_tail_crown,15494.75851894,1,0
+stock crown,L_tray,W9_L_mid_crown,0,0,0
+stock crown,L_tray,W9_L_nose_crown,0,0,0
+stock crown,L_tray,W9_L_tail_crown,640.76447325,1,0
+stock crown,L_tray,Lf_1290,0,0,0
+stock crown,L_tray,La_1290,0,0,0
+stock crown,L_tray,L_space,0,0,0
+stock crown,Rf_1290,W9_R_mid_crown,0,0,0
+stock crown,Rf_1290,W9_R_nose_crown,0,0,0
+stock crown,Ra_1290,W9_R_mid_crown,0,0,0
+stock crown,Ra_1290,W9_R_tail_crown,0,0,0
+stock crown,R_space,W9_R_mid_crown,22227.86911422,1,0
+stock crown,R_space,W9_R_nose_crown,7677.93923591,1,0
+stock crown,R_space,W9_R_tail_crown,15494.75851894,1,0
+stock crown,R_tray,W9_R_mid_crown,0,0,0
+stock crown,R_tray,W9_R_nose_crown,0,0,0
+stock crown,R_tray,W9_R_tail_crown,640.76447325,1,0
+stock crown,R_tray,Rf_1290,0,0,0
+stock crown,R_tray,Ra_1290,0,0,0
+stock crown,R_tray,R_space,0,0,0
+saddles,L_tray,Lf_1290,0,0,0
+saddles,L_tray,La_1290,0,0,0
+saddles,L_tray,L_space,0,0,0
+saddles,R_tray,Rf_1290,0,0,0
+saddles,R_tray,Ra_1290,0,0,0
+saddles,R_tray,R_space,0,0,0
+fairing,L_cover-1,La_1290,0,0,0
+fairing,L_cover-1,L_space,0,0,0
+fairing,L_cover-1,L_tray,0,0,0
+fairing,L_cover1,Lf_1290,0,0,0
+fairing,L_cover1,L_space,0,0,0
+fairing,L_cover1,L_tray,0,0,0
+fairing,R_cover-1,Ra_1290,0,0,0
+fairing,R_cover-1,R_space,0,0,0
+fairing,R_cover-1,R_tray,0,0,0
+fairing,R_cover1,Rf_1290,0,0,0
+fairing,R_cover1,R_space,0,0,0
+fairing,R_cover1,R_tray,0,0,0
+slide L 25,Lf_1290,W9_L_flash,242.33333333,1,0
+slide L 25,Lf_1290,W9_L_mid_sweep,16684.2,1,0
+slide L 25,Lf_1290,W9_L_nose_sweep,10624.58910446,1,0
+slide L 25,La_1290,W9_L_flash,4347.5,1,0
+slide L 25,La_1290,W9_L_mid_sweep,16646.61437955,1,0
+slide L 25,La_1290,W9_L_tail_sweep,9255.82810654,1,0
+slide L 25,L_tray,W9_L_flash,1007.29017857,1,0
+slide L 25,L_tray,W9_L_mid_sweep,538.2,1,0
+slide L 25,L_tray,W9_L_nose_sweep,691.32664723,1,0
+slide L 25,L_tray,W9_L_tail_sweep,402.33988953,1,0
+slide L 75,Lf_1290,W9_L_flash,242.33333333,1,0
+slide L 75,Lf_1290,W9_L_mid_sweep,16684.2,1,0
+slide L 75,Lf_1290,W9_L_nose_sweep,10624.58910446,1,0
+slide L 75,La_1290,W9_L_flash,4347.5,1,0
+slide L 75,La_1290,W9_L_mid_sweep,16646.61437955,1,0
+slide L 75,La_1290,W9_L_tail_sweep,9255.82810654,1,0
+slide L 75,L_tray,W9_L_flash,1007.29017857,1,0
+slide L 75,L_tray,W9_L_mid_sweep,538.2,1,0
+slide L 75,L_tray,W9_L_nose_sweep,691.32664723,1,0
+slide L 75,L_tray,W9_L_tail_sweep,402.33988953,1,0
+slide R 25,Rf_1290,W9_R_flash,242.33333333,1,0
+slide R 25,Rf_1290,W9_R_mid_sweep,16684.2,1,0
+slide R 25,Rf_1290,W9_R_nose_sweep,10624.58910447,1,0
+slide R 25,Ra_1290,W9_R_flash,4347.5,1,0
+slide R 25,Ra_1290,W9_R_mid_sweep,16646.61437955,1,0
+slide R 25,Ra_1290,W9_R_tail_sweep,9255.82810654,1,0
+slide R 25,R_tray,W9_R_flash,1007.29017857,1,0
+slide R 25,R_tray,W9_R_mid_sweep,538.2,1,0
+slide R 25,R_tray,W9_R_nose_sweep,691.32664723,1,0
+slide R 25,R_tray,W9_R_tail_sweep,402.33988953,1,0
+slide R 75,Rf_1290,W9_R_flash,242.33333333,1,0
+slide R 75,Rf_1290,W9_R_mid_sweep,16684.2,1,0
+slide R 75,Rf_1290,W9_R_nose_sweep,10624.58910447,1,0
+slide R 75,Ra_1290,W9_R_flash,4347.5,1,0
+slide R 75,Ra_1290,W9_R_mid_sweep,16646.61437955,1,0
+slide R 75,Ra_1290,W9_R_tail_sweep,9255.82810654,1,0
+slide R 75,R_tray,W9_R_flash,1007.29017857,1,0
+slide R 75,R_tray,W9_R_mid_sweep,538.2,1,0
+slide R 75,R_tray,W9_R_nose_sweep,691.32664723,1,0
+slide R 75,R_tray,W9_R_tail_sweep,402.33988953,1,0
+different battery,BLF_left,T8_L1_front_L,7422.5787002,1,0
+different battery,BLF_left,T8_L1_rear_L,8083.26874886,1,0
+different battery,BLF_left,W9_L_flash,2518.48486796,1,0
+different battery,BLF_left,W9_L_mid_sweep,29745.352,1,0
+different battery,BLF_left,W9_L_nose_sweep,9689.39659257,1,0
+different battery,BLF_left,W9_L_tail_sweep,9022.82376145,1,0
+different battery,BLF_center,D24_exclusion,1832996.334,1,0
+different battery,BLF_center,T8_L0_rear_L,13095.56573138,1,0
+different battery,BLF_center,T8_L0_rear_R,13095.56573138,1,0
+different battery,BLF_center,Lfore_0_plug,0,0,0
+different battery,BLF_center,Rfore_0_plug,0,0,0

@@ -1,0 +1,10 @@
+id,part,installed,unit,date,USD_each,USD_ext,source,basis,canonical,release
+G46-22,Power-Sonic PSL-SC-1290 FR F2 LIC1290,4,module,2026-12-26,242.99,971.96,https://southernele.com/power-sonic-psl-sc-1290-f2-12-8v-9ah-deep-cycle-lithium-battery/,reuse G46 F2 reference once exact FR variant unresolved,EXCLUDED,0
+D-TE,TE 3-520132-2,8,terminal,2026-12-26,0.48,3.84,https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/3-520132-2/288012,cut tape single-unit reference use OEM termination,EXCLUDED,0
+D-SB,Anderson B02265G4,4,housing half,2026-12-26,TBD,TBD,https://www.digikey.com/en/products/detail/anderson-power-products-inc/B02265G4/10650127,bulk 100 vs 4 retail hold key and strain pending,EXCLUDED,0
+D-CT,Anderson 1331-BK,8,contact,2026-12-26,0.45,3.60,https://www.digikey.com/en/products/detail/anderson-power-products-inc/1331-BK/10650602,14 AWG design gauge only use OEM terminated,EXCLUDED,0
+D-CH,Matched series or isolated charger,TBD,system,2026-12-26,TBD,TBD,https://www.power-sonic.com/wp-content/uploads/datasheets/psl-sc-1290.pdf,verify sub-C/4 profile and isolation first,EXCLUDED,0
+D-CONV,MEAN WELL RSD-300C-24,1,unit,2026-12-26,203.97,203.97,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/,replacement comparison do not add again to R1,EXCLUDED,0
+D-SIDE,Positively secured pod with protected keyed harness,2,assembly,2026-12-26,TBD,TBD,NARROW.md,includes thermal sensors insulated fuse barrier and independent locking,EXCLUDED,0
+D-SVC,Series service box + interruption + regen + bleed,1,assembly,2026-12-26,TBD,TBD,NARROW.md,review only arm and wheel drive blockers carry over,EXCLUDED,0
+D-DRV,Four controller set and restraint hardware plus isolation,1,set,2026-12-26,TBD,TBD,INTERFACE.md,carry shared D1-D8 once if qualified panel placement conflicts,EXCLUDED,0

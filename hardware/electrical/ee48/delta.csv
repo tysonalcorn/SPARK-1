@@ -1,0 +1,19 @@
+line,part,U_qty,D_qty,unit,USD_each,USD_ext,account,source
+P1,BOOANT 13S 30Ah JBD50 with 54.6V charger,1,0,kit,649.99,649.99,retain one G47 U,https://booant.com/products/48v-30ah-ebike-battery-pvc
+P2,BOOANT 14S 30Ah JBD60 with 58.8V charger,0,1,kit,639.99,639.99,replaces second G47 B30 subject to OEM option,https://booant.com/products/52v-30ah-ebike-battery-pvc
+R1,MEAN WELL RSD-300C-24,0,1,unit,203.97,203.97,retain once,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/
+F1,USCC1,1,1,holder,57.86,115.72,part of prior unpriced protection,https://us.rs-online.com/product/mersen/uscc1/70978838/
+F2,LP-CC-30,1,1,fuse,TBD,TBD,per source pending coordination,https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html
+X1,AMASS XT90H-F and M,0,1,set,TBD,TBD,confirm included factory variant no double charge,https://www.triopak.fi/files/product/Amass/XT90H%20SPEC.pdf
+X2,OEM SB50 B30 D omitted U retained,1,0,set,TBD,TBD,confirm OEM set,https://www.andersonpower.com/content/dam/app/ecommerce/product-pdfs/DS-SB50.pdf
+R2,RSD-300C-48,1,0,unit,TBD,TBD,alternative for L25 only,https://us.rs-online.com/product/mean-well/rsd-300c-48/70273003/
+A1,Grin 52V20Ah DP9C,0,1,kit,660.00,660.00,comparison replaces P2,https://ebikes.ca/ebike-parts/battery-stuff/batteries/52v-20ah-downtube-battery.html
+A2,Grin ST3 58.8V 2A,0,1,charger,47.50,47.50,A1 only,https://ebikes.ca/52v-2a-st3-charger.html
+S1,P1 and P2 spare pair,1,1,matched pair,1289.98,1289.98,optional cold stop model kits include chargers,sources.md
+M1,D saddle 33 solids including pack envelope,0,1,assembly net of P2 and X1,TBD,TBD,retire prior D only,tables/payload.csv
+M2,edge protection notch covers and harness restraint,0,1,set,TBD,TBD,pricing and retention unresolved,EE48-exit.step
+M3,independent receiver and assisted transfer device,0,1,fixture,TBD,TBD,shared service offboard,EE48-transfer.step
+M4,upper and traction keyed charge bays,1,1,fixture,TBD,TBD,physical exclusion offboard,INTERFACE.md
+F3,supervised precharge UV OV branch protection and feedback,1,1,set,TBD,TBD,unpriced portion of prior protection,INTERFACE.md
+F4,independent brake stop dump and protection,1,1,set,TBD,TBD,reuse EE47 role no duplicate accrual,INTERFACE.md
+A3,BOOANT C20 JBD40 kits with included 58.8 V 5A chargers,1,1,kit,539.99,1079.98,narrow alternative replaces P1 and P2,https://booant.com/products/52v-20ah-ebike-battery-samsung-50g-cells

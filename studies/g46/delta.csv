@@ -1,0 +1,32 @@
+"id","scope","part","route","qty","unit","currency","pack_qty","order_packs","pack_price","extended","source","note","evidence_date","rollup","release"
+"G46-01","Drive","Full cheek backbones 482 x 18.2 x 138","machine",2,"each","TBD","TBD","TBD","TBD","TBD","results/gear.step","Replace all four G45 plates. 10 mm web before pilots.","2026-12-26","EXCLUDED",0
+"G46-02","Drive","Double end-piloted transverse tie 236.4 x 18 x 50","machine",2,"each","TBD","TBD","TBD","TBD","TBD","results/gear.step","230.4 between walls. Material grade and radii open.","2026-12-26","EXCLUDED",0
+"G46-03","Drive","M8-1.25 x30 ISO4762 class 8.8 comparison","source",8,"screw","TBD","TBD","TBD","TBD","TBD","results/gear.step","Thread strength and retained preload unknown.","2026-12-26","EXCLUDED",0
+"G46-04","Drive","Blickle HTH 80x40/20-40K 467159","compare",2,"roller","USD",1,2,88.35,"176.70","https://castercentral.com/products/blickle-casters-hth-80x40-20-40k","Not an impact arrest rating. US reference only.","2026-12-26","EXCLUDED",0
+"G46-05","Drive","Shouldered stub OD40 x128.8","machine",2,"each","TBD","TBD","TBD","TBD","TBD","results/gear.step","Hardened shoulder and fit TBD.","2026-12-26","EXCLUDED",0
+"G46-06","Drive","OD28 x4 end keeper","machine",2,"each","TBD","TBD","TBD","TBD","TBD","results/gear.step","Race land and wear open.","2026-12-26","EXCLUDED",0
+"G46-07","Drive","M12 x25 ISO4762","source",2,"screw","TBD","TBD","TBD","TBD","TBD","results/gear.step","Secondary locking TBD.","2026-12-26","EXCLUDED",0
+"G46-08","Drive","M8 x20 ISO4762","source",2,"screw","TBD","TBD","TBD","TBD","TBD","results/gear.step","Secondary locking TBD.","2026-12-26","EXCLUDED",0
+"G46-09","Drive","Shaft lock and dynamic restraint","open","TBD","set","TBD","TBD","TBD","TBD","TBD","drive.md","Not represented by MTA brake.","2026-12-26","EXCLUDED",0
+"G46-10","Guard","Relieved J24 quadrants","print candidate",4,"each","TBD","TBD","TBD","TBD","TBD","results/panel.step","Replace four L24 doors. No print release.","2026-12-26","EXCLUDED",0
+"G46-11","Guard","Twin threaded steel strip 16 x 9 x 5","machine",8,"each","TBD","TBD","TBD","TBD","TBD","results/panel.step","M3 and M4 bore through plate. Positive wire lock open.","2026-12-26","EXCLUDED",0
+"G46-12","Guard","M3 x8 button M3-0.5","compare",8,"screw","TBD","TBD","TBD","TBD","TBD","results/panel.step","Plate retention.","2026-12-26","EXCLUDED",0
+"G46-13","Guard","M4 x8 button M4-0.7","compare",8,"screw","TBD","TBD","TBD","TBD","TBD","results/panel.step","Blank only.","2026-12-26","EXCLUDED",0
+"G46-14","Shop","Cross drilled tab M4x8 working reach","fixture",2,"tab","TBD","TBD","TBD","TBD","TBD","results/service.step","One pair reused quadrant by quadrant. Eight gauges. Thread clocking and support TBD.","2026-12-26","EXCLUDED",0
+"G46-15","Shoulder","HJ2-90F101D24-BK-EC","alternate",1,"joint","USD",1,1,859,"859.00","https://store.leadshine.com/products/hj2-90f101d24-bk-ec-harmonic-integrated-actuator","Replaces HJ2-80 shoulder only. Confirm drawing and US availability.","2026-12-26","EXCLUDED",0
+"G46-16","Shoulder","Slotted upper arm link with Ø75 output land","machine",1,"each","TBD","TBD","TBD","TBD","TBD","results/conversion.step","Replace G28 U channel.","2026-12-26","EXCLUDED",0
+"G46-17","Shoulder","OD102 stationary socket","machine",1,"each","TBD","TBD","TBD","TBD","TBD","results/conversion.step","Replace root ring and cup. Reuse four web screws only conditionally.","2026-12-26","EXCLUDED",0
+"G46-18","Shoulder","OD102 ID71 x3 close plate","machine",1,"each","TBD","TBD","TBD","TBD","TBD","results/conversion.step","M3 clearance holes. Root strength TBD.","2026-12-26","EXCLUDED",0
+"G46-19","Shoulder","M3 x10 button 2AF","source",24,"screw","TBD","TBD","TBD","TBD","TBD","results/conversion.step","12 case plus 12 retainer. Old body screws not reused.","2026-12-26","EXCLUDED",0
+"G46-20","Shoulder","M3 x16 ISO4762","source",16,"screw","TBD","TBD","TBD","TBD","TBD","results/conversion.step","5.5 mm purchase nominal. Output stack not approved.","2026-12-26","EXCLUDED",0
+"G46-21","Shoulder","Passive fall arrest","open","TBD","set","TBD","TBD","TBD","TBD","TBD","arm.md","Mounted joint brake cannot be credited.","2026-12-26","EXCLUDED",0
+"G46-22","Energy","Power-Sonic PSL-SC-1290 FR F2 LIC1290","alternate",4,"battery","USD",1,4,242.99,"971.96","https://southernele.com/power-sonic-psl-sc-1290-f2-12-8v-9ah-deep-cycle-lithium-battery/","Series traction only. F2 listing reference. FR variant matching unresolved.","2026-12-26","EXCLUDED",0
+"G46-23","Energy","Saddle with separator and two walls","machine",2,"each","TBD","TBD","TBD","TBD","TBD","results/side_pack.step","3mm wall geometry. Bend and joint process TBD.","2026-12-26","EXCLUDED",0
+"G46-24","Energy","Saddle rail replacement and two tapped pairs","remachine",2,"rail","TBD","TBD","TBD","TBD","TBD","results/side_pack.step","Supersedes two G45 rails if selected.","2026-12-26","EXCLUDED",0
+"G46-25","Energy","Rear panel relief T8_L0","revise",2,"panel","TBD","TBD","TBD","TBD","TBD","results/side_pack.step","Replace if relief needed.","2026-12-26","EXCLUDED",0
+"G46-26","Energy","Two-post outboard arm x 2 per side","machine",4,"each","TBD","TBD","TBD","TBD","TBD","results/side_pack.step","Metal only.","2026-12-26","EXCLUDED",0
+"G46-27","Energy","M6-1 x25 Fastenal 86042 comparison","source",8,"screw","TBD","TBD","TBD","TBD","TBD","https://www.fastenal.com/product/details/86042","Incremental saddle screws only. Original 8 station screws remain.","2026-12-26","EXCLUDED",0
+"G46-28","Energy","M4 x12 countersunk","source",8,"screw","TBD","TBD","TBD","TBD","TBD","results/side_pack.step","Cone and small head geometry not confirmed.","2026-12-26","EXCLUDED",0
+"G46-29","Energy","Split cover","print candidate",4,"section","TBD","TBD","TBD","TBD","TBD","results/fairing.step","Retire crowns and sweeps only with re-integrated trim and backing.","2026-12-26","EXCLUDED",0
+"G46-30","Energy","Terminal guard strain relief and top capture","open","TBD","set","TBD","TBD","TBD","TBD","TBD","energy.md","Isolation charging and wiring not released.","2026-12-26","EXCLUDED",0
+"G46-31","Energy","Bioenno BLF-4810A","reject",1,"battery","TBD","TBD","TBD","TBD","TBD","https://www.bioennopower.com/products/48v-10ah-lfp-battery-black-a-pvc-pack","Two envelope studies of a single unit. Both conflict.","2026-12-26","EXCLUDED",0

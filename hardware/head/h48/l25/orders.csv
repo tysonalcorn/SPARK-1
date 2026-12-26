@@ -1,0 +1,23 @@
+group,item,description,qty,unit,basis,pack_qty,price_unit,currency,price_ref,checked_utc,source,gating,release
+panel,P01,L25 four distinct upper sectors,4,panel,Print,1,spool,USD,TBD,2026-12-26,plates.csv,190.55 g total includes supports and brim. Credit shared PETG stock,0
+panel,P02,6061 backer with integral threaded shoes,8,part,Machine,TBD,part,USD,TBD,2026-12-26,panels.step,Datum pair inline with 27.2 pitch retainers. Verify thread depth,0
+panel,P03,M3x10 button socket ISO 7380-1 geometry target,16,ea,Buy,TBD,pack,USD,TBD,2026-12-26,thread.csv,Match 5.7 head and 2 AF plus torque and retention,0
+panel,P04,Stepped steel bushing 6.4 OD 4.4 bore 9.2 flange,8,part,Machine,TBD,part,USD,TBD,2026-12-26,panels.step,Machine relief to measured screw fillet. Gauge depth,0
+panel,P05,HT-800 compression pad selected 1.59 nominal,4,pad,Cut,TBD,sheet,USD,TBD,2026-12-26,https://www.rogerscorp.com/elastomeric-material-solutions/bisco-silicones/bisco-ht-800-medium-silicone-foam,Effective thickness including bond must meet inspection,0
+panel,P06,M4016CSP class 12.9 M4x16 ISO 4762,8,ea,Buy,100,box,USD,36.74,2026-12-26,https://www.mfsupply.com/Socket_Head_Cap_Screws_p/scm4x16d.htm,Box quantity inferred from 0.36744 per item. Reconcile existing stock. Fillet relief required,0
+service,F01,Temporary metal shoe,8,ea,Machine,TBD,part,USD,TBD,2026-12-26,pickup.step,Full four station pairs modeled. One pair active. Do not add to vehicle,0
+service,F02,M4x16 shoe screws,16,ea,From P06,100,box,USD,shared,2026-12-26,pickup.step,Four required for active pair. Do not buy twice,0
+service,F03,Independent support and catcher with two shoe reaction mounts,1,system,Open,TBD,system,USD,TBD,2026-12-26,SERVICE.md,Unmodeled and unrated,0
+trial,A01,Braked eRob80H V5 80 to 1 hollow shaft,1,assembly,Buy,TBD,assembly,USD,TBD,2026-12-26,https://dl.zeroerr.cn/static/en/eRob%20Rotary%20Actuator%20User%20Manual_V3.49.pdf,SKU application compatibility and attachment drawing open,0
+trial,A02,New yoke opened to 91,1,part,Machine,TBD,part,USD,TBD,2026-12-26,capture.step,Load paths and seat open,0
+trial,A03,New crown and integral guard skirt,1,part,Machine,TBD,part,USD,TBD,2026-12-26,capture.step,Coaxiality thermal and retention open,0
+trial,A04,Output adapter with capture shoulder,1,part,Machine,TBD,part,USD,TBD,2026-12-26,capture.step,Pilot overlaps existing bolt circle. Incomplete,0
+trial,A05,Hoop with top lip and foot,1,part,Machine,TBD,part,USD,TBD,2026-12-26,capture.step,Rejected as rated arrest,0
+trial,A06,11 OD 5.8 ID aluminum posts L82,4,part,Machine,TBD,part,USD,TBD,2026-12-26,capture.step,Wall and length match limits open,0
+trial,A07,M5x105 full or verified threaded end socket ties,4,ea,Buy,TBD,pack,USD,TBD,2026-12-26,thread.csv,Proof load and grip open,0
+trial,A08,M5 washers 10 OD x 1,4,ea,Buy,TBD,pack,USD,TBD,2026-12-26,capture.step,Check bearing area,0
+trial,A09,M5 locking nut AF8 x5.2 envelope,4,ea,Buy,TBD,pack,USD,TBD,2026-12-26,capture.step,Actual prevailing torque and load path open,0
+missing,A10,Precision actuator seat and fastening group,1,set,Open,TBD,set,USD,TBD,2026-12-26,MOTION.md,350 g sensitivity only,0
+missing,A11,RX-ETH001-QS1-06004S trial,1,assembly,Buy,TBD,assembly,USD,TBD,2026-12-26,https://www.rotarx.com/en/produkt/ethernet-slip-ring-rx-eth001-qs1-06004s/,Custom cable exit plus drive spline and electrical qualification open,0
+missing,A12,Independent arrest and controlled deceleration path,1,system,Open,TBD,system,USD,TBD,2026-12-26,MOTION.md,No passing design. Avoid double counting reserve,0
+missing,A13,Regulated protected yaw supply and thermal hardware,1,set,Open,TBD,set,USD,TBD,2026-12-26,INTERFACE.md,Coordinate common electrical lines,0

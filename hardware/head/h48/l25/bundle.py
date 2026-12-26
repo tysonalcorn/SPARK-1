@@ -1,0 +1,124 @@
+from pathlib import Path
+import zipfile,csv,hashlib,math
+paths='''README.md
+MOTION.md
+INTERFACE.md
+SERVICE.md
+REPLAY.md
+orders.csv
+S47-delta.csv
+handoff.py
+SPARK-1-L25-Table.png
+SPARK-1-L25-Table.svg
+SPARK-1-L25-Service.png
+SPARK-1-L25-Service.svg
+bench_skin.png
+bench_open.png
+section.png
+engage.png
+colours.npz
+colours.csv
+draw.py
+coat.py
+msect.py
+section.py
+viewer.py
+core.py
+neck.py
+L24-shield.py
+rotary.brep
+rotary.txt
+rear.brep
+rear.txt
+L23-profiles.csv
+L24-slice.py
+L24-core24.zip
+L24-table-mass.csv
+L24-bench.zip
+L24-joint.zip
+L24-centres.csv
+L24-route24.brep
+L24-route24.txt
+L23-allowance.csv
+L21-mass.csv
+L23-eye.csv
+L24-shield.zip
+S46.zip
+S46-decision.csv
+S46-joined-ids.csv
+EE-phase.csv
+EE-ledger.csv
+EE-contactors.csv
+EE-legs.csv
+EE-D_energy.csv
+EE-D_totals.csv
+alternative.zip
+reference.zip
+table.zip
+pickup.zip
+panels.zip
+capture.zip
+oriented.zip
+panels.py
+preform.py
+inspect25.py
+capture.py
+bend.py
+screen.py
+narrow.py
+ledger.py
+slice.py
+verify.py
+inputs.py
+bundle.py
+D-legs.csv
+D-mass.csv
+access2.csv
+arrest.csv
+bearing.csv
+capture-mass.csv
+drift2.csv
+energy.csv
+entry-rejected.csv
+entry.csv
+inputs.csv
+legs.csv
+limits.csv
+lineage.csv
+pads.csv
+panel-mass.csv
+plates.csv
+probe-rejected.csv
+probe.csv
+routes.csv
+seat.csv
+static.csv
+thread.csv
+totals.csv
+replay.log
+panels.brep
+panels.step
+panels.txt
+pickup.brep
+pickup.step
+pickup.txt
+capture.brep
+capture.step
+capture.txt
+witnesses.brep
+witnesses.step
+witnesses.txt
+bend.brep
+bend.step
+bend.txt'''.split()
+out={p:Path(p).read_bytes()for p in paths}
+assert len(out)==len(paths)
+for k,a in out.items():
+    if k.endswith(('.py','.md','.csv','.txt')):
+        for t in ('/w'+'orkspace','pr'+'ivate-archive','li'+'bfile_', 'gh'+'p_', 'gi'+'thub_pat_', 'sk'+'-proj-', 'AK'+'IA', '/h'+'ome/agent'):
+            assert t not in a.decode(),(k,t)
+with zipfile.ZipFile('SPARK-1-L25-review.zip','w')as z,open('SPARK-1-L25-FILES.csv','w')as f:
+    m=csv.writer(f,lineterminator='\n');m.writerow(['file','bytes','sha256','release'])
+    for k,a in sorted(out.items()):
+        z.writestr(zipfile.ZipInfo(k,(2026,12,26,0,0,0)),a,zipfile.ZIP_DEFLATED)
+        m.writerow([k,len(a),hashlib.sha256(a).hexdigest(),0])

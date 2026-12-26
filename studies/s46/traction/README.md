@@ -1,0 +1,39 @@
+# S46 · Separate traction supply
+
+**Decision — keep the drive supply unselected.** An enclosed second H20 can sit outside the original search box. The aft bay keeps width, the left flat bay counterbalances the arm, and turning that left pack on edge retains the original footprint. None has a qualified receiver, power path or stop. Keep all three out of the installed CAD, procurement and build sequence. The physical work, service and motion holds apply even to an empty vehicle.
+
+## What changes
+
+These are mutually exclusive layout studies. Each ZIP contains an ordered BREP in vehicle coordinates (mm, +X forward, +Y opposite the arm). Add exactly one to the retained assembly. The optional edge variant turns the flat pack 90° about X. Both lateral variants require **replacing S9_cap1** with [this relieved panel](side-only-replaces.zip). The plate loses a 22 × 22 mm opening at X210…232, Y108…130. The measured CAD removal is 1,452 mm³. Keep the full old plate mass conservatively and require a closing boot and panel strength review. No changes to the arm, parked tray, pod shells, head, 1,219.2 mm mast height, upper H20, D24 or drive hardware.
+
+| Option | L × W mm | Module kg | Loaded X, Y, Z mm | 6.35 mm lip, one-wheel drag N·m | Opening side margin at 5° |
+|---|---:|---:|---:|---:|---:|
+| [Low transverse rear](aft.zip) | 791 × 629.7 | 8.822 | −20.69, −23.66, 342.27 | 24.30 | 58.28 mm |
+| [Flat over left pod](flat.zip) | 630 × 713.7 | 9.072 | 3.40, −0.42, 357.58 | 23.39 | 23.45 mm |
+| [Left pod on edge](edge.zip) | 630 × 629.7 | 8.860 | 3.30, −4.93, 361.25 | 23.71 | 65.29 mm |
+
+All use the same 103.355 kg S46 ledger including 500 g parked challenge. Debit each module from the existing **20 kg** drive allowance at (0,0,205). Keep its remaining 10.93–11.18 kg at that original centre for braking, protection, controls and mounting still to be packaged. The additional 4 kg sensitivity is beyond that allocation. Unverified purchased and CAD masses are estimates. [Parts](parts.csv) count one additional 31-solid EE46 capped cartridge copied by rigid transform, hollow support studies, 3 mm floor, perimeter shell, two closed access windows and pads. Densities 2.70, 1.20, 0.25 g/cm³ for metal, windows and pad gauges. The extra cart uses the EE46 individual mass assignments. Adhesives, finish, positive joints and secondary restraints receive no strength credit. This is a dimensional model with loose interfaces, not a manufacturing assembly.
+
+## Service and safety findings
+
+* [453 adjacent solid checks](interference.csv) agree in the 2,010-body carrier and 2,035-body final assemblies. Two deliberate old-cap challenges each collide by 336 mm³. After the above replacement no other checked pair has positive volume above 0.0001 mm³. All 139 variant bodies reimport. No visibility tricks or supplier CAD.
+* [534 sweep rows](sweep.csv) cover 450 mm rearward or 420 mm outboard withdrawal of the moving package against vehicle bounds at 0/2/5 mm growth, the existing 500 mm upper cart lane, four rear electronics gauges, 12 G46 tool reservations and 85 mm straight connector lanes. [22 rear rail flags](swept-rail.csv) resolve against exact rails with ≥17 mm clearance at the screened positions. The fastener and shoe contacts and deliberate floor-to-runner seats are outside this sweep proof. Connector lanes assume both insulated access windows removed and caps disengaged. Opposing plug, harness path, side removal tools, plug sealing, lead retention, panel reassembly, secondary keeper and isolation remain undefined. Do not use a wheel pod or service fixture as a support.
+* [Receiver study](receiver.csv) shows why simply placing the frame on the Z169 rail seats fails. Loaded gravity alone demands 7.62 / 12.68 / 8.38 N·m beyond the available bearing edges. Even with full 83 / 16 / 16 mm couples, required tensile reactions are at least 92 / 792 / 524 N. One lost lateral frame can add 25.11 N·m about the survivor. There are no bolt or catch ratings. Moving masses 8.62–8.78 kg reach the edge of a passive runner after only 50–97 mm under ideal gravity. This is a tipping boundary, never an allowed stroke. A future path needs two independently anchored supports through the whole transfer before any release, keyed positive hold-down and anti-runback, insulated disconnects, proof of bus discharge and separate restraint. No live exchange.
+* [Support loss and grade](contacts.csv) retain EE46A geometry X −202/+176 and Y ±236, 1.5 × bilinear load-share screen, 1.5 torque factor, rolling coefficient .055 and wheel radius 67.5 mm. Worst lost-corner misses for parked load are 20.79 / 13.07 / 15.80 mm. Only flat meets the 23.6 N·m level comparison. With 1% grade the flat case needs 23.695 N·m. Adding an adverse 22.2 N longitudinal contact at 1,016 mm raises this to 25.617. At level +4 kg gives 24.784. These are adverse sensitivities without yaw, impact, slip or brake credit. [Passage](passage.csv) bounds a centred rectangular projection across an illustrative 812.8 mm clear opening. At 10° flat has just 0.27 mm per side. Door swing, head and arm motion, clearance under deflection, blind sectors and elevators need fresh checks.
+* If exterior continuity takes priority, seek explicit side-orientation approval and a wider two-plane receiver for the edge concept before any further model. That preserves width while still requiring improved torque and independent braking. If denied, keep the aft option only as a length comparison. Neither case resolves fall arrest or powered door contact.
+
+## Energy and scope
+
+EE46A data in [energy-in.csv](energy-in.csv) and [per-leg screens](energy.csv) use independent upper and drive stores. No paralleling or transferable residual energy. Each [ABL-052020P](https://www.aegisbattery.com/products/aegis-52v-20ah-lithium-ion-battery-pack-nmc-52v-lithium-battery) uses the conservative 282 × 166 × 74 mm EE46 envelope, 5.8 kg, 1,040 Wh, 10 A rated, 20 A continuous maximum. The second pack alone adds a historical $439.99 reference, and a separately qualified second charger would add a $54.99 reference. Neither is selected. Verify chemistry, approved orientation, mobile environment, connector coordinates, incident containment, thermal path and [charger identity](https://www.aegisbattery.com/products/58-8v-5a-li-ion-battery-charger-for-52v-batteries) before selection. The published 58.8 V and charger naming conflicts remain open.
+
+At 75% usable and 20% dispatch reserve, each pack can budget 12 Ah. At constant 42 V, +3 W growth warm three hours takes 9.26/5.00 Ah upper/drive. Four hours needs 12.28/6.69. The 469-minute 24-room mission needs 30.01/13.56, stressed 43.37/22.90. Neither uninterrupted case passes. Linked three-leg warm at 42 V still needs 12.30 Ah upper on the worst leg. No cold exchange solution is assumed. EE46A upper 39.633 V warm and 39.185 V stressed miss the 40 V floor. Energy alone gives no power permission. Preserve the multi-floor, door, lift, tray and authorized host tasks. No test of these was performed.
+
+## Reproduction
+
+Use CadQuery 2.7 and Python 3.12. In a separate copy run `python -B compare.py path/to/S46-full.zip`, `python -B limits.py`, then `python -B verify.py path/to/S46-full.zip`. Substitute parts/carried.zip to reproduce the earlier interference table and use the reference mass rows. The latter has the older 617.5 mm length. Use the final-only passage table for S46. Inputs are the supplied EE46 cart subset, source G46 tools, EE46A energy table and S46 ledger decision snapshot. Files are original study geometry under the project license. No live access, fabrication or purchases.
+
+| Input | SHA-256 |
+|---|---|
+| S46-full.zip | 70772036e3aba338971540f8f2e038910d70fc0bcb636e705dd1d5c0b4af9fc8 |
+| carried.zip | 108583c4f13abf53bfa72e78cb082298eb18e949491122c8158d1f2659d33fe6 |
+| EE46A study | e751afed8d9888c8adbcd3b400eb54d46b76571c01e33422e30b16bc3a7ed420 |

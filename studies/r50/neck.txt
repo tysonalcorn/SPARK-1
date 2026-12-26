@@ -1,0 +1,15 @@
+Reference head kg 6.1381838432
+reference 2047 6.162586 kg
+alternative 2024 4.762181 kg
+Mount + local provisions, upper kg excluding remote 0.35 0.929 6.041181
+Fr, rpm, bearing moment Nm, P0 N, static factor, L10 hours, delay deg 280.0 3.0 69.012 2686.88 6.0665 12951 2.6999999999999997
+Fr, rpm, bearing moment Nm, P0 N, static factor, L10 hours, delay deg 280.0 5.0 69.012 2686.88 6.0665 7771 4.5
+Fr, rpm, bearing moment Nm, P0 N, static factor, L10 hours, delay deg 320.0 3.0 79.648 3095.933 5.265 8076 2.6999999999999997
+Fr, rpm, bearing moment Nm, P0 N, static factor, L10 hours, delay deg 320.0 5.0 79.648 3095.933 5.265 4845 4.5
+80:1 rated rpm, strict dynamic speed boundary rpm, torque sensitivity Nm, factory lower bound V 25.0 3.75 5.6 44
+Peak N, local N, top strip MPa, one tie MPa 6292 7112 2742.92 500.85
+IDC diagonal mm, overlap mm3 20.2277 284.7622
+Gauge OD, inner radius, tabulated clashes +Y/-X/-Y/+X 6 39.0 [0, 3, 0, 3]
+Gauge OD, inner radius, tabulated clashes +Y/-X/-Y/+X 10.5 36.75 [0, 4, 0, 4]
+Gauge OD, inner radius, tabulated clashes +Y/-X/-Y/+X 13 35.5 [0, 4, 0, 4]
+No operation, component release or physical qualification.

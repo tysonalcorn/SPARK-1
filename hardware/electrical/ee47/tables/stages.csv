@@ -1,0 +1,1247 @@
+mode,route,n,j,stage,s,yaw_W,coil_W,U_W,D_W,release
+warm,mixed3,1,1,start,180.0,0,0,194.48035399,28.0,0
+warm,mixed3,1,1,localize,43.2,45.08365311,14,151.24700894,28.0,0
+warm,mixed3,1,1,localize,496.8,0,0,88.57350136,28.0,0
+warm,mixed3,1,1,interroom,2700.0,0,0,88.57350136,85.0,0
+warm,mixed3,1,1,door contact,144.0,45.08365311,14,276.20525571,28.0,0
+warm,mixed3,1,1,door contact,216.0,0,0,211.37476502,28.0,0
+warm,mixed3,1,1,door path,720.0,0,0,211.37476502,85.0,0
+warm,mixed3,1,1,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,mixed3,1,1,pivot,240.0,0,0,88.57350136,85.0,0
+warm,mixed3,1,1,moving scan,1800.0,45.08365311,14,162.46727089,85.0,0
+warm,mixed3,1,1,quality check,720.0,0,0,88.57350136,28.0,0
+warm,mixed3,1,1,button,54.0,45.08365311,14,276.20525571,28.0,0
+warm,mixed3,1,1,button,126.0,0,0,211.37476502,28.0,0
+warm,mixed3,1,1,restart,540.0,0,0,267.64346848,160.0,0
+warm,mixed3,1,1,hold,1740.0,0,0,67.34789323,28.0,0
+warm,mixed3,1,1,retreat,540.0,0,0,88.57350136,85.0,0
+warm,mixed3,1,1,authorized export,300.0,0,0,81.65021881,10.0,0
+warm,mixed3,1,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,mixed4,1,1,start,180.0,0,0,194.48035399,28.0,0
+warm,mixed4,1,1,localize,57.6,45.08365311,14,151.24700894,28.0,0
+warm,mixed4,1,1,localize,662.4,0,0,88.57350136,28.0,0
+warm,mixed4,1,1,interroom,3600.0,0,0,88.57350136,85.0,0
+warm,mixed4,1,1,door contact,192.0,45.08365311,14,276.20525571,28.0,0
+warm,mixed4,1,1,door contact,288.0,0,0,211.37476502,28.0,0
+warm,mixed4,1,1,door path,960.0,0,0,211.37476502,85.0,0
+warm,mixed4,1,1,pivot,160.0,45.08365311,14,151.24700894,85.0,0
+warm,mixed4,1,1,pivot,320.0,0,0,88.57350136,85.0,0
+warm,mixed4,1,1,moving scan,2400.0,45.08365311,14,162.46727089,85.0,0
+warm,mixed4,1,1,quality check,960.0,0,0,88.57350136,28.0,0
+warm,mixed4,1,1,button,72.0,45.08365311,14,276.20525571,28.0,0
+warm,mixed4,1,1,button,168.0,0,0,211.37476502,28.0,0
+warm,mixed4,1,1,restart,720.0,0,0,267.64346848,160.0,0
+warm,mixed4,1,1,hold,2520.0,0,0,67.34789323,28.0,0
+warm,mixed4,1,1,retreat,720.0,0,0,88.57350136,85.0,0
+warm,mixed4,1,1,authorized export,300.0,0,0,81.65021881,10.0,0
+warm,mixed4,1,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,1,1,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,1,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,1,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,1,1,interroom,1440.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,door contact,720.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,1,1,door contact,1080.0,0,0,211.37476502,28.0,0
+warm,survey,1,1,door wait,420.0,0,0,211.37476502,28.0,0
+warm,survey,1,1,door path,4606.852,0,0,211.37476502,85.0,0
+warm,survey,1,1,door sill,120.0,0,0,211.37476502,320.0,0
+warm,survey,1,1,pivot,360.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,1,1,pivot,720.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,moving scan,3600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,1,1,quality check,1440.0,0,0,88.57350136,28.0,0
+warm,survey,1,1,car approach,287.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,car path,61.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,car sill,12.0,0,0,88.57350136,320.0,0
+warm,survey,1,1,button,36.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,1,1,button,84.0,0,0,211.37476502,28.0,0
+warm,survey,1,1,ride and wait,1980.0,0,0,88.57350136,28.0,0
+warm,survey,1,1,moving revisit,1080.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,1,1,restart,3330.0,0,0,267.64346848,160.0,0
+warm,survey,1,1,hold,1800.0,0,0,67.34789323,28.0,0
+warm,survey,1,1,extra contact,72.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,1,1,extra contact,108.0,0,0,211.37476502,28.0,0
+warm,survey,1,1,yield,360.0,0,0,88.57350136,28.0,0
+warm,survey,1,1,detour,180.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,1,1,review,300.0,0,0,67.34789323,10.0,0
+warm,survey,1,1,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,survey,1,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,2,1,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,2,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,2,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,2,1,interroom,720.0,0,0,88.57350136,85.0,0
+warm,survey,2,1,door contact,360.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,1,door contact,540.0,0,0,211.37476502,28.0,0
+warm,survey,2,1,door wait,210.0,0,0,211.37476502,28.0,0
+warm,survey,2,1,door path,2303.426,0,0,211.37476502,85.0,0
+warm,survey,2,1,door sill,60.0,0,0,211.37476502,320.0,0
+warm,survey,2,1,pivot,180.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,2,1,pivot,360.0,0,0,88.57350136,85.0,0
+warm,survey,2,1,moving scan,1800.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,2,1,quality check,720.0,0,0,88.57350136,28.0,0
+warm,survey,2,1,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,2,1,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,2,1,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,2,1,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,1,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,2,1,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,2,1,moving revisit,540.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,2,1,restart,1650.0,0,0,267.64346848,160.0,0
+warm,survey,2,1,hold,900.0,0,0,67.34789323,28.0,0
+warm,survey,2,1,extra contact,36.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,1,extra contact,54.0,0,0,211.37476502,28.0,0
+warm,survey,2,1,yield,180.0,0,0,88.57350136,28.0,0
+warm,survey,2,1,detour,90.0,0,0,88.57350136,85.0,0
+warm,survey,2,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,2,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,2,2,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,2,2,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,2,2,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,2,2,interroom,720.0,0,0,88.57350136,85.0,0
+warm,survey,2,2,door contact,360.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,2,door contact,540.0,0,0,211.37476502,28.0,0
+warm,survey,2,2,door wait,210.0,0,0,211.37476502,28.0,0
+warm,survey,2,2,door path,2303.426,0,0,211.37476502,85.0,0
+warm,survey,2,2,door sill,60.0,0,0,211.37476502,320.0,0
+warm,survey,2,2,pivot,180.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,2,2,pivot,360.0,0,0,88.57350136,85.0,0
+warm,survey,2,2,moving scan,1800.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,2,2,quality check,720.0,0,0,88.57350136,28.0,0
+warm,survey,2,2,car approach,191.33333333,0,0,88.57350136,85.0,0
+warm,survey,2,2,car path,40.66666667,0,0,88.57350136,85.0,0
+warm,survey,2,2,car sill,8.0,0,0,88.57350136,320.0,0
+warm,survey,2,2,button,24.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,2,button,56.0,0,0,211.37476502,28.0,0
+warm,survey,2,2,ride and wait,1320.0,0,0,88.57350136,28.0,0
+warm,survey,2,2,moving revisit,540.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,2,2,restart,1800.0,0,0,267.64346848,160.0,0
+warm,survey,2,2,hold,900.0,0,0,67.34789323,28.0,0
+warm,survey,2,2,extra contact,36.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,2,2,extra contact,54.0,0,0,211.37476502,28.0,0
+warm,survey,2,2,yield,180.0,0,0,88.57350136,28.0,0
+warm,survey,2,2,detour,90.0,0,0,88.57350136,85.0,0
+warm,survey,2,2,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,2,2,review,300.0,0,0,67.34789323,10.0,0
+warm,survey,2,2,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,survey,2,2,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,2,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,2,2,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,3,1,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,3,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,3,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,3,1,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,1,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,1,door contact,360.0,0,0,211.37476502,28.0,0
+warm,survey,3,1,door wait,140.0,0,0,211.37476502,28.0,0
+warm,survey,3,1,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,survey,3,1,door sill,40.0,0,0,211.37476502,320.0,0
+warm,survey,3,1,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,3,1,pivot,240.0,0,0,88.57350136,85.0,0
+warm,survey,3,1,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,1,quality check,480.0,0,0,88.57350136,28.0,0
+warm,survey,3,1,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,3,1,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,3,1,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,3,1,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,1,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,3,1,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,3,1,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,1,restart,1110.0,0,0,267.64346848,160.0,0
+warm,survey,3,1,hold,600.0,0,0,67.34789323,28.0,0
+warm,survey,3,1,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,1,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,survey,3,1,yield,120.0,0,0,88.57350136,28.0,0
+warm,survey,3,1,detour,60.0,0,0,88.57350136,85.0,0
+warm,survey,3,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,3,2,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,3,2,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,3,2,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,3,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,2,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,2,door contact,360.0,0,0,211.37476502,28.0,0
+warm,survey,3,2,door wait,140.0,0,0,211.37476502,28.0,0
+warm,survey,3,2,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,survey,3,2,door sill,40.0,0,0,211.37476502,320.0,0
+warm,survey,3,2,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,3,2,pivot,240.0,0,0,88.57350136,85.0,0
+warm,survey,3,2,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,2,quality check,480.0,0,0,88.57350136,28.0,0
+warm,survey,3,2,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,3,2,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,3,2,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,3,2,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,2,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,3,2,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,3,2,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,2,restart,1230.0,0,0,267.64346848,160.0,0
+warm,survey,3,2,hold,600.0,0,0,67.34789323,28.0,0
+warm,survey,3,2,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,2,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,survey,3,2,yield,120.0,0,0,88.57350136,28.0,0
+warm,survey,3,2,detour,60.0,0,0,88.57350136,85.0,0
+warm,survey,3,2,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,2,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,3,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,2,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,3,3,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,3,3,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,3,3,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,3,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,3,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,3,door contact,360.0,0,0,211.37476502,28.0,0
+warm,survey,3,3,door wait,140.0,0,0,211.37476502,28.0,0
+warm,survey,3,3,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,survey,3,3,door sill,40.0,0,0,211.37476502,320.0,0
+warm,survey,3,3,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,3,3,pivot,240.0,0,0,88.57350136,85.0,0
+warm,survey,3,3,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,3,quality check,480.0,0,0,88.57350136,28.0,0
+warm,survey,3,3,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,3,3,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,3,3,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,3,3,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,3,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,3,3,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,3,3,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,3,3,restart,1230.0,0,0,267.64346848,160.0,0
+warm,survey,3,3,hold,600.0,0,0,67.34789323,28.0,0
+warm,survey,3,3,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,3,3,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,survey,3,3,yield,120.0,0,0,88.57350136,28.0,0
+warm,survey,3,3,detour,60.0,0,0,88.57350136,85.0,0
+warm,survey,3,3,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,3,review,300.0,0,0,67.34789323,10.0,0
+warm,survey,3,3,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,survey,3,3,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,3,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,3,3,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,6,1,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,1,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,1,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,1,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,1,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,1,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,1,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,1,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,1,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,1,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,1,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,1,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,1,restart,540.0,0,0,267.64346848,160.0,0
+warm,survey,6,1,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,1,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,1,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,1,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,1,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,2,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,2,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,2,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,2,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,2,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,2,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,2,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,2,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,2,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,2,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,2,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,2,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,2,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,2,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,6,2,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,6,2,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,6,2,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,2,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,6,2,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,6,2,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,2,restart,690.0,0,0,267.64346848,160.0,0
+warm,survey,6,2,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,2,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,2,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,2,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,2,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,2,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,2,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,2,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,6,3,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,3,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,3,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,3,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,3,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,3,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,3,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,3,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,3,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,3,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,3,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,3,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,3,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,3,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,3,restart,660.0,0,0,267.64346848,160.0,0
+warm,survey,6,3,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,3,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,3,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,3,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,3,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,3,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,3,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,3,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,6,4,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,4,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,4,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,4,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,4,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,4,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,4,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,4,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,4,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,4,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,4,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,4,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,4,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,4,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,6,4,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,6,4,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,6,4,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,4,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,6,4,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,6,4,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,4,restart,690.0,0,0,267.64346848,160.0,0
+warm,survey,6,4,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,4,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,4,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,4,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,4,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,4,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,4,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,4,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,4,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,6,5,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,5,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,5,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,5,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,5,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,5,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,5,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,5,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,5,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,5,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,5,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,5,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,5,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,5,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,5,restart,660.0,0,0,267.64346848,160.0,0
+warm,survey,6,5,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,5,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,5,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,5,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,5,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,5,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,5,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,5,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,5,quality check,120.0,0,0,88.57350136,28.0,0
+warm,survey,6,6,start,180.0,0,0,194.48035399,28.0,0
+warm,survey,6,6,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,survey,6,6,localize,276.0,0,0,88.57350136,28.0,0
+warm,survey,6,6,interroom,240.0,0,0,88.57350136,85.0,0
+warm,survey,6,6,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,6,door contact,180.0,0,0,211.37476502,28.0,0
+warm,survey,6,6,door wait,70.0,0,0,211.37476502,28.0,0
+warm,survey,6,6,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,survey,6,6,door sill,20.0,0,0,211.37476502,320.0,0
+warm,survey,6,6,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,survey,6,6,pivot,120.0,0,0,88.57350136,85.0,0
+warm,survey,6,6,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,6,quality check,240.0,0,0,88.57350136,28.0,0
+warm,survey,6,6,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,survey,6,6,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,survey,6,6,car sill,4.0,0,0,88.57350136,320.0,0
+warm,survey,6,6,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,6,button,28.0,0,0,211.37476502,28.0,0
+warm,survey,6,6,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,survey,6,6,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,survey,6,6,restart,690.0,0,0,267.64346848,160.0,0
+warm,survey,6,6,hold,300.0,0,0,67.34789323,28.0,0
+warm,survey,6,6,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,survey,6,6,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,survey,6,6,yield,60.0,0,0,88.57350136,28.0,0
+warm,survey,6,6,detour,30.0,0,0,88.57350136,85.0,0
+warm,survey,6,6,retreat,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,6,review,300.0,0,0,67.34789323,10.0,0
+warm,survey,6,6,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,survey,6,6,isolate,120.0,0,0,67.34789323,10.0,0
+warm,survey,6,6,interroom,480.0,0,0,88.57350136,85.0,0
+warm,survey,6,6,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,3,1,start,180.0,0,0,194.48035399,28.0,0
+warm,late,3,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,3,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,3,1,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,3,1,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,1,door contact,360.0,0,0,211.37476502,28.0,0
+warm,late,3,1,door wait,140.0,0,0,211.37476502,28.0,0
+warm,late,3,1,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,late,3,1,door sill,40.0,0,0,211.37476502,320.0,0
+warm,late,3,1,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,late,3,1,pivot,240.0,0,0,88.57350136,85.0,0
+warm,late,3,1,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,1,quality check,480.0,0,0,88.57350136,28.0,0
+warm,late,3,1,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,3,1,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,3,1,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,3,1,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,1,button,28.0,0,0,211.37476502,28.0,0
+warm,late,3,1,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,3,1,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,1,restart,1110.0,0,0,267.64346848,160.0,0
+warm,late,3,1,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,1,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,late,3,1,yield,120.0,0,0,88.57350136,28.0,0
+warm,late,3,1,detour,60.0,0,0,88.57350136,85.0,0
+warm,late,3,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,3,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,3,2,start,180.0,0,0,194.48035399,28.0,0
+warm,late,3,2,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,3,2,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,3,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,3,2,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,2,door contact,360.0,0,0,211.37476502,28.0,0
+warm,late,3,2,door wait,140.0,0,0,211.37476502,28.0,0
+warm,late,3,2,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,late,3,2,door sill,40.0,0,0,211.37476502,320.0,0
+warm,late,3,2,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,late,3,2,pivot,240.0,0,0,88.57350136,85.0,0
+warm,late,3,2,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,2,quality check,480.0,0,0,88.57350136,28.0,0
+warm,late,3,2,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,3,2,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,3,2,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,3,2,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,2,button,28.0,0,0,211.37476502,28.0,0
+warm,late,3,2,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,3,2,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,2,restart,1230.0,0,0,267.64346848,160.0,0
+warm,late,3,2,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,2,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,late,3,2,yield,120.0,0,0,88.57350136,28.0,0
+warm,late,3,2,detour,60.0,0,0,88.57350136,85.0,0
+warm,late,3,2,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,3,2,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,3,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,3,2,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,3,3,start,180.0,0,0,194.48035399,28.0,0
+warm,late,3,3,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,3,3,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,3,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,3,3,door contact,240.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,3,door contact,360.0,0,0,211.37476502,28.0,0
+warm,late,3,3,door wait,140.0,0,0,211.37476502,28.0,0
+warm,late,3,3,door path,1535.61733333,0,0,211.37476502,85.0,0
+warm,late,3,3,door sill,40.0,0,0,211.37476502,320.0,0
+warm,late,3,3,pivot,120.0,45.08365311,14,151.24700894,85.0,0
+warm,late,3,3,pivot,240.0,0,0,88.57350136,85.0,0
+warm,late,3,3,moving scan,1200.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,3,quality check,480.0,0,0,88.57350136,28.0,0
+warm,late,3,3,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,3,3,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,3,3,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,3,3,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,3,button,28.0,0,0,211.37476502,28.0,0
+warm,late,3,3,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,3,3,moving revisit,360.0,45.08365311,14,162.46727089,85.0,0
+warm,late,3,3,restart,1230.0,0,0,267.64346848,160.0,0
+warm,late,3,3,hold,1800.0,0,0,67.34789323,28.0,0
+warm,late,3,3,extra contact,24.0,45.08365311,14,276.20525571,28.0,0
+warm,late,3,3,extra contact,36.0,0,0,211.37476502,28.0,0
+warm,late,3,3,yield,120.0,0,0,88.57350136,28.0,0
+warm,late,3,3,detour,60.0,0,0,88.57350136,85.0,0
+warm,late,3,3,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,3,3,review,300.0,0,0,67.34789323,10.0,0
+warm,late,3,3,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,late,3,3,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,3,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,3,3,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,6,1,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,1,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,1,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,1,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,1,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,1,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,1,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,1,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,1,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,1,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,1,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,1,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,1,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,1,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,1,restart,540.0,0,0,267.64346848,160.0,0
+warm,late,6,1,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,1,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,1,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,1,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,1,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,1,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,2,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,2,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,2,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,2,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,2,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,2,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,2,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,2,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,2,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,2,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,2,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,2,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,2,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,2,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,6,2,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,6,2,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,6,2,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,2,button,28.0,0,0,211.37476502,28.0,0
+warm,late,6,2,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,6,2,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,2,restart,690.0,0,0,267.64346848,160.0,0
+warm,late,6,2,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,2,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,2,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,2,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,2,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,2,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,2,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,6,2,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,6,3,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,3,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,3,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,3,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,3,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,3,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,3,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,3,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,3,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,3,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,3,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,3,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,3,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,3,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,3,restart,660.0,0,0,267.64346848,160.0,0
+warm,late,6,3,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,3,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,3,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,3,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,3,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,3,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,3,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,6,3,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,6,4,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,4,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,4,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,4,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,4,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,4,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,4,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,4,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,4,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,4,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,4,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,4,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,4,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,4,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,6,4,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,6,4,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,6,4,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,4,button,28.0,0,0,211.37476502,28.0,0
+warm,late,6,4,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,6,4,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,4,restart,690.0,0,0,267.64346848,160.0,0
+warm,late,6,4,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,4,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,4,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,4,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,4,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,4,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,4,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,6,4,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,6,5,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,5,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,5,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,5,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,5,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,5,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,5,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,5,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,5,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,5,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,5,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,5,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,5,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,5,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,5,restart,660.0,0,0,267.64346848,160.0,0
+warm,late,6,5,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,5,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,5,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,5,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,5,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,5,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,5,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,6,5,quality check,120.0,0,0,88.57350136,28.0,0
+warm,late,6,6,start,180.0,0,0,194.48035399,28.0,0
+warm,late,6,6,localize,24.0,45.08365311,14,151.24700894,28.0,0
+warm,late,6,6,localize,276.0,0,0,88.57350136,28.0,0
+warm,late,6,6,interroom,240.0,0,0,88.57350136,85.0,0
+warm,late,6,6,door contact,120.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,6,door contact,180.0,0,0,211.37476502,28.0,0
+warm,late,6,6,door wait,70.0,0,0,211.37476502,28.0,0
+warm,late,6,6,door path,767.80866667,0,0,211.37476502,85.0,0
+warm,late,6,6,door sill,20.0,0,0,211.37476502,320.0,0
+warm,late,6,6,pivot,60.0,45.08365311,14,151.24700894,85.0,0
+warm,late,6,6,pivot,120.0,0,0,88.57350136,85.0,0
+warm,late,6,6,moving scan,600.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,6,quality check,240.0,0,0,88.57350136,28.0,0
+warm,late,6,6,car approach,95.66666667,0,0,88.57350136,85.0,0
+warm,late,6,6,car path,20.33333333,0,0,88.57350136,85.0,0
+warm,late,6,6,car sill,4.0,0,0,88.57350136,320.0,0
+warm,late,6,6,button,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,6,button,28.0,0,0,211.37476502,28.0,0
+warm,late,6,6,ride and wait,660.0,0,0,88.57350136,28.0,0
+warm,late,6,6,moving revisit,180.0,45.08365311,14,162.46727089,85.0,0
+warm,late,6,6,restart,690.0,0,0,267.64346848,160.0,0
+warm,late,6,6,hold,1800.0,0,0,67.34789323,28.0,0
+warm,late,6,6,extra contact,12.0,45.08365311,14,276.20525571,28.0,0
+warm,late,6,6,extra contact,18.0,0,0,211.37476502,28.0,0
+warm,late,6,6,yield,60.0,0,0,88.57350136,28.0,0
+warm,late,6,6,detour,30.0,0,0,88.57350136,85.0,0
+warm,late,6,6,retreat,480.0,0,0,88.57350136,85.0,0
+warm,late,6,6,review,300.0,0,0,67.34789323,10.0,0
+warm,late,6,6,authorized export,2885.86152,0,0,81.65021881,10.0,0
+warm,late,6,6,isolate,120.0,0,0,67.34789323,10.0,0
+warm,late,6,6,interroom,480.0,0,0,88.57350136,85.0,0
+warm,late,6,6,quality check,120.0,0,0,88.57350136,28.0,0
+stress,mixed3,1,1,start,180.0,0,0,220.96429539,50.0,0
+stress,mixed3,1,1,localize,43.2,75.94398326,14,241.9580923,50.0,0
+stress,mixed3,1,1,localize,496.8,0,0,133.81908832,50.0,0
+stress,mixed3,1,1,interroom,2700.0,0,0,133.81908832,145.0,0
+stress,mixed3,1,1,door contact,144.0,75.94398326,14,425.06559004,50.0,0
+stress,mixed3,1,1,door contact,216.0,0,0,314.9509763,50.0,0
+stress,mixed3,1,1,door path,720.0,0,0,314.9509763,145.0,0
+stress,mixed3,1,1,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,mixed3,1,1,pivot,240.0,0,0,133.81908832,145.0,0
+stress,mixed3,1,1,moving scan,1800.0,75.94398326,14,254.41990775,145.0,0
+stress,mixed3,1,1,quality check,720.0,0,0,133.81908832,50.0,0
+stress,mixed3,1,1,button,54.0,75.94398326,14,425.06559004,50.0,0
+stress,mixed3,1,1,button,126.0,0,0,314.9509763,50.0,0
+stress,mixed3,1,1,restart,540.0,0,0,306.33014905,280.0,0
+stress,mixed3,1,1,hold,1740.0,0,0,109.73721906,50.0,0
+stress,mixed3,1,1,retreat,540.0,0,0,133.81908832,145.0,0
+stress,mixed3,1,1,authorized export,300.0,0,0,125.11221906,10.0,0
+stress,mixed3,1,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,mixed4,1,1,start,180.0,0,0,220.96429539,50.0,0
+stress,mixed4,1,1,localize,57.6,75.94398326,14,241.9580923,50.0,0
+stress,mixed4,1,1,localize,662.4,0,0,133.81908832,50.0,0
+stress,mixed4,1,1,interroom,3600.0,0,0,133.81908832,145.0,0
+stress,mixed4,1,1,door contact,192.0,75.94398326,14,425.06559004,50.0,0
+stress,mixed4,1,1,door contact,288.0,0,0,314.9509763,50.0,0
+stress,mixed4,1,1,door path,960.0,0,0,314.9509763,145.0,0
+stress,mixed4,1,1,pivot,160.0,75.94398326,14,241.9580923,145.0,0
+stress,mixed4,1,1,pivot,320.0,0,0,133.81908832,145.0,0
+stress,mixed4,1,1,moving scan,2400.0,75.94398326,14,254.41990775,145.0,0
+stress,mixed4,1,1,quality check,960.0,0,0,133.81908832,50.0,0
+stress,mixed4,1,1,button,72.0,75.94398326,14,425.06559004,50.0,0
+stress,mixed4,1,1,button,168.0,0,0,314.9509763,50.0,0
+stress,mixed4,1,1,restart,720.0,0,0,306.33014905,280.0,0
+stress,mixed4,1,1,hold,2520.0,0,0,109.73721906,50.0,0
+stress,mixed4,1,1,retreat,720.0,0,0,133.81908832,145.0,0
+stress,mixed4,1,1,authorized export,300.0,0,0,125.11221906,10.0,0
+stress,mixed4,1,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,1,1,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,1,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,1,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,1,1,interroom,1440.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,door contact,720.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,1,1,door contact,1080.0,0,0,314.9509763,50.0,0
+stress,survey,1,1,door wait,420.0,0,0,314.9509763,50.0,0
+stress,survey,1,1,door path,4606.852,0,0,314.9509763,145.0,0
+stress,survey,1,1,door sill,120.0,0,0,314.9509763,420.0,0
+stress,survey,1,1,pivot,360.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,1,1,pivot,720.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,moving scan,3600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,1,1,quality check,1440.0,0,0,133.81908832,50.0,0
+stress,survey,1,1,car approach,287.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,car path,61.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,car sill,12.0,0,0,133.81908832,420.0,0
+stress,survey,1,1,button,36.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,1,1,button,84.0,0,0,314.9509763,50.0,0
+stress,survey,1,1,ride and wait,1980.0,0,0,133.81908832,50.0,0
+stress,survey,1,1,moving revisit,1080.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,1,1,restart,3330.0,0,0,306.33014905,280.0,0
+stress,survey,1,1,hold,1800.0,0,0,109.73721906,50.0,0
+stress,survey,1,1,extra contact,72.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,1,1,extra contact,108.0,0,0,314.9509763,50.0,0
+stress,survey,1,1,yield,360.0,0,0,133.81908832,50.0,0
+stress,survey,1,1,detour,180.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,1,1,review,300.0,0,0,109.73721906,10.0,0
+stress,survey,1,1,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,survey,1,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,2,1,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,2,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,2,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,2,1,interroom,720.0,0,0,133.81908832,145.0,0
+stress,survey,2,1,door contact,360.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,1,door contact,540.0,0,0,314.9509763,50.0,0
+stress,survey,2,1,door wait,210.0,0,0,314.9509763,50.0,0
+stress,survey,2,1,door path,2303.426,0,0,314.9509763,145.0,0
+stress,survey,2,1,door sill,60.0,0,0,314.9509763,420.0,0
+stress,survey,2,1,pivot,180.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,2,1,pivot,360.0,0,0,133.81908832,145.0,0
+stress,survey,2,1,moving scan,1800.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,2,1,quality check,720.0,0,0,133.81908832,50.0,0
+stress,survey,2,1,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,2,1,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,2,1,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,2,1,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,1,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,2,1,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,2,1,moving revisit,540.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,2,1,restart,1650.0,0,0,306.33014905,280.0,0
+stress,survey,2,1,hold,900.0,0,0,109.73721906,50.0,0
+stress,survey,2,1,extra contact,36.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,1,extra contact,54.0,0,0,314.9509763,50.0,0
+stress,survey,2,1,yield,180.0,0,0,133.81908832,50.0,0
+stress,survey,2,1,detour,90.0,0,0,133.81908832,145.0,0
+stress,survey,2,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,2,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,2,2,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,2,2,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,2,2,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,2,2,interroom,720.0,0,0,133.81908832,145.0,0
+stress,survey,2,2,door contact,360.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,2,door contact,540.0,0,0,314.9509763,50.0,0
+stress,survey,2,2,door wait,210.0,0,0,314.9509763,50.0,0
+stress,survey,2,2,door path,2303.426,0,0,314.9509763,145.0,0
+stress,survey,2,2,door sill,60.0,0,0,314.9509763,420.0,0
+stress,survey,2,2,pivot,180.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,2,2,pivot,360.0,0,0,133.81908832,145.0,0
+stress,survey,2,2,moving scan,1800.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,2,2,quality check,720.0,0,0,133.81908832,50.0,0
+stress,survey,2,2,car approach,191.33333333,0,0,133.81908832,145.0,0
+stress,survey,2,2,car path,40.66666667,0,0,133.81908832,145.0,0
+stress,survey,2,2,car sill,8.0,0,0,133.81908832,420.0,0
+stress,survey,2,2,button,24.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,2,button,56.0,0,0,314.9509763,50.0,0
+stress,survey,2,2,ride and wait,1320.0,0,0,133.81908832,50.0,0
+stress,survey,2,2,moving revisit,540.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,2,2,restart,1800.0,0,0,306.33014905,280.0,0
+stress,survey,2,2,hold,900.0,0,0,109.73721906,50.0,0
+stress,survey,2,2,extra contact,36.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,2,2,extra contact,54.0,0,0,314.9509763,50.0,0
+stress,survey,2,2,yield,180.0,0,0,133.81908832,50.0,0
+stress,survey,2,2,detour,90.0,0,0,133.81908832,145.0,0
+stress,survey,2,2,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,2,2,review,300.0,0,0,109.73721906,10.0,0
+stress,survey,2,2,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,survey,2,2,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,2,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,2,2,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,3,1,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,3,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,3,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,3,1,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,1,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,1,door contact,360.0,0,0,314.9509763,50.0,0
+stress,survey,3,1,door wait,140.0,0,0,314.9509763,50.0,0
+stress,survey,3,1,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,survey,3,1,door sill,40.0,0,0,314.9509763,420.0,0
+stress,survey,3,1,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,3,1,pivot,240.0,0,0,133.81908832,145.0,0
+stress,survey,3,1,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,1,quality check,480.0,0,0,133.81908832,50.0,0
+stress,survey,3,1,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,3,1,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,3,1,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,3,1,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,1,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,3,1,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,3,1,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,1,restart,1110.0,0,0,306.33014905,280.0,0
+stress,survey,3,1,hold,600.0,0,0,109.73721906,50.0,0
+stress,survey,3,1,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,1,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,survey,3,1,yield,120.0,0,0,133.81908832,50.0,0
+stress,survey,3,1,detour,60.0,0,0,133.81908832,145.0,0
+stress,survey,3,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,3,2,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,3,2,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,3,2,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,3,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,2,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,2,door contact,360.0,0,0,314.9509763,50.0,0
+stress,survey,3,2,door wait,140.0,0,0,314.9509763,50.0,0
+stress,survey,3,2,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,survey,3,2,door sill,40.0,0,0,314.9509763,420.0,0
+stress,survey,3,2,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,3,2,pivot,240.0,0,0,133.81908832,145.0,0
+stress,survey,3,2,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,2,quality check,480.0,0,0,133.81908832,50.0,0
+stress,survey,3,2,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,3,2,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,3,2,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,3,2,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,2,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,3,2,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,3,2,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,2,restart,1230.0,0,0,306.33014905,280.0,0
+stress,survey,3,2,hold,600.0,0,0,109.73721906,50.0,0
+stress,survey,3,2,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,2,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,survey,3,2,yield,120.0,0,0,133.81908832,50.0,0
+stress,survey,3,2,detour,60.0,0,0,133.81908832,145.0,0
+stress,survey,3,2,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,2,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,3,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,2,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,3,3,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,3,3,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,3,3,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,3,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,3,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,3,door contact,360.0,0,0,314.9509763,50.0,0
+stress,survey,3,3,door wait,140.0,0,0,314.9509763,50.0,0
+stress,survey,3,3,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,survey,3,3,door sill,40.0,0,0,314.9509763,420.0,0
+stress,survey,3,3,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,3,3,pivot,240.0,0,0,133.81908832,145.0,0
+stress,survey,3,3,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,3,quality check,480.0,0,0,133.81908832,50.0,0
+stress,survey,3,3,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,3,3,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,3,3,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,3,3,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,3,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,3,3,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,3,3,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,3,3,restart,1230.0,0,0,306.33014905,280.0,0
+stress,survey,3,3,hold,600.0,0,0,109.73721906,50.0,0
+stress,survey,3,3,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,3,3,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,survey,3,3,yield,120.0,0,0,133.81908832,50.0,0
+stress,survey,3,3,detour,60.0,0,0,133.81908832,145.0,0
+stress,survey,3,3,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,3,review,300.0,0,0,109.73721906,10.0,0
+stress,survey,3,3,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,survey,3,3,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,3,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,3,3,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,6,1,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,1,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,1,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,1,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,1,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,1,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,1,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,1,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,1,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,1,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,1,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,1,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,1,restart,540.0,0,0,306.33014905,280.0,0
+stress,survey,6,1,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,1,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,1,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,1,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,1,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,2,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,2,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,2,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,2,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,2,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,2,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,2,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,2,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,2,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,2,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,2,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,2,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,2,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,2,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,6,2,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,6,2,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,6,2,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,2,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,6,2,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,6,2,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,2,restart,690.0,0,0,306.33014905,280.0,0
+stress,survey,6,2,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,2,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,2,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,2,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,2,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,2,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,2,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,2,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,6,3,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,3,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,3,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,3,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,3,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,3,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,3,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,3,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,3,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,3,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,3,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,3,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,3,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,3,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,3,restart,660.0,0,0,306.33014905,280.0,0
+stress,survey,6,3,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,3,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,3,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,3,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,3,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,3,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,3,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,3,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,6,4,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,4,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,4,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,4,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,4,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,4,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,4,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,4,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,4,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,4,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,4,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,4,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,4,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,4,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,6,4,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,6,4,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,6,4,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,4,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,6,4,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,6,4,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,4,restart,690.0,0,0,306.33014905,280.0,0
+stress,survey,6,4,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,4,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,4,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,4,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,4,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,4,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,4,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,4,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,4,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,6,5,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,5,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,5,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,5,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,5,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,5,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,5,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,5,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,5,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,5,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,5,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,5,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,5,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,5,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,5,restart,660.0,0,0,306.33014905,280.0,0
+stress,survey,6,5,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,5,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,5,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,5,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,5,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,5,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,5,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,5,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,5,quality check,120.0,0,0,133.81908832,50.0,0
+stress,survey,6,6,start,180.0,0,0,220.96429539,50.0,0
+stress,survey,6,6,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,survey,6,6,localize,276.0,0,0,133.81908832,50.0,0
+stress,survey,6,6,interroom,240.0,0,0,133.81908832,145.0,0
+stress,survey,6,6,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,6,door contact,180.0,0,0,314.9509763,50.0,0
+stress,survey,6,6,door wait,70.0,0,0,314.9509763,50.0,0
+stress,survey,6,6,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,survey,6,6,door sill,20.0,0,0,314.9509763,420.0,0
+stress,survey,6,6,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,survey,6,6,pivot,120.0,0,0,133.81908832,145.0,0
+stress,survey,6,6,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,6,quality check,240.0,0,0,133.81908832,50.0,0
+stress,survey,6,6,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,survey,6,6,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,survey,6,6,car sill,4.0,0,0,133.81908832,420.0,0
+stress,survey,6,6,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,6,button,28.0,0,0,314.9509763,50.0,0
+stress,survey,6,6,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,survey,6,6,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,survey,6,6,restart,690.0,0,0,306.33014905,280.0,0
+stress,survey,6,6,hold,300.0,0,0,109.73721906,50.0,0
+stress,survey,6,6,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,survey,6,6,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,survey,6,6,yield,60.0,0,0,133.81908832,50.0,0
+stress,survey,6,6,detour,30.0,0,0,133.81908832,145.0,0
+stress,survey,6,6,retreat,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,6,review,300.0,0,0,109.73721906,10.0,0
+stress,survey,6,6,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,survey,6,6,isolate,120.0,0,0,109.73721906,10.0,0
+stress,survey,6,6,interroom,480.0,0,0,133.81908832,145.0,0
+stress,survey,6,6,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,3,1,start,180.0,0,0,220.96429539,50.0,0
+stress,late,3,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,3,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,3,1,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,3,1,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,1,door contact,360.0,0,0,314.9509763,50.0,0
+stress,late,3,1,door wait,140.0,0,0,314.9509763,50.0,0
+stress,late,3,1,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,late,3,1,door sill,40.0,0,0,314.9509763,420.0,0
+stress,late,3,1,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,late,3,1,pivot,240.0,0,0,133.81908832,145.0,0
+stress,late,3,1,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,1,quality check,480.0,0,0,133.81908832,50.0,0
+stress,late,3,1,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,3,1,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,3,1,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,3,1,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,1,button,28.0,0,0,314.9509763,50.0,0
+stress,late,3,1,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,3,1,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,1,restart,1110.0,0,0,306.33014905,280.0,0
+stress,late,3,1,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,1,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,late,3,1,yield,120.0,0,0,133.81908832,50.0,0
+stress,late,3,1,detour,60.0,0,0,133.81908832,145.0,0
+stress,late,3,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,3,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,3,2,start,180.0,0,0,220.96429539,50.0,0
+stress,late,3,2,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,3,2,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,3,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,3,2,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,2,door contact,360.0,0,0,314.9509763,50.0,0
+stress,late,3,2,door wait,140.0,0,0,314.9509763,50.0,0
+stress,late,3,2,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,late,3,2,door sill,40.0,0,0,314.9509763,420.0,0
+stress,late,3,2,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,late,3,2,pivot,240.0,0,0,133.81908832,145.0,0
+stress,late,3,2,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,2,quality check,480.0,0,0,133.81908832,50.0,0
+stress,late,3,2,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,3,2,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,3,2,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,3,2,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,2,button,28.0,0,0,314.9509763,50.0,0
+stress,late,3,2,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,3,2,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,2,restart,1230.0,0,0,306.33014905,280.0,0
+stress,late,3,2,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,2,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,late,3,2,yield,120.0,0,0,133.81908832,50.0,0
+stress,late,3,2,detour,60.0,0,0,133.81908832,145.0,0
+stress,late,3,2,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,3,2,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,3,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,3,2,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,3,3,start,180.0,0,0,220.96429539,50.0,0
+stress,late,3,3,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,3,3,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,3,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,3,3,door contact,240.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,3,door contact,360.0,0,0,314.9509763,50.0,0
+stress,late,3,3,door wait,140.0,0,0,314.9509763,50.0,0
+stress,late,3,3,door path,1535.61733333,0,0,314.9509763,145.0,0
+stress,late,3,3,door sill,40.0,0,0,314.9509763,420.0,0
+stress,late,3,3,pivot,120.0,75.94398326,14,241.9580923,145.0,0
+stress,late,3,3,pivot,240.0,0,0,133.81908832,145.0,0
+stress,late,3,3,moving scan,1200.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,3,quality check,480.0,0,0,133.81908832,50.0,0
+stress,late,3,3,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,3,3,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,3,3,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,3,3,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,3,button,28.0,0,0,314.9509763,50.0,0
+stress,late,3,3,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,3,3,moving revisit,360.0,75.94398326,14,254.41990775,145.0,0
+stress,late,3,3,restart,1230.0,0,0,306.33014905,280.0,0
+stress,late,3,3,hold,1800.0,0,0,109.73721906,50.0,0
+stress,late,3,3,extra contact,24.0,75.94398326,14,425.06559004,50.0,0
+stress,late,3,3,extra contact,36.0,0,0,314.9509763,50.0,0
+stress,late,3,3,yield,120.0,0,0,133.81908832,50.0,0
+stress,late,3,3,detour,60.0,0,0,133.81908832,145.0,0
+stress,late,3,3,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,3,3,review,300.0,0,0,109.73721906,10.0,0
+stress,late,3,3,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,late,3,3,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,3,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,3,3,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,6,1,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,1,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,1,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,1,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,1,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,1,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,1,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,1,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,1,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,1,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,1,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,1,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,1,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,1,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,1,restart,540.0,0,0,306.33014905,280.0,0
+stress,late,6,1,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,1,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,1,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,1,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,1,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,1,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,2,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,2,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,2,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,2,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,2,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,2,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,2,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,2,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,2,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,2,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,2,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,2,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,2,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,2,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,6,2,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,6,2,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,6,2,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,2,button,28.0,0,0,314.9509763,50.0,0
+stress,late,6,2,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,6,2,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,2,restart,690.0,0,0,306.33014905,280.0,0
+stress,late,6,2,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,2,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,2,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,2,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,2,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,2,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,2,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,6,2,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,6,3,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,3,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,3,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,3,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,3,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,3,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,3,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,3,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,3,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,3,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,3,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,3,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,3,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,3,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,3,restart,660.0,0,0,306.33014905,280.0,0
+stress,late,6,3,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,3,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,3,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,3,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,3,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,3,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,3,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,6,3,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,6,4,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,4,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,4,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,4,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,4,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,4,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,4,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,4,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,4,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,4,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,4,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,4,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,4,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,4,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,6,4,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,6,4,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,6,4,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,4,button,28.0,0,0,314.9509763,50.0,0
+stress,late,6,4,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,6,4,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,4,restart,690.0,0,0,306.33014905,280.0,0
+stress,late,6,4,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,4,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,4,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,4,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,4,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,4,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,4,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,6,4,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,6,5,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,5,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,5,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,5,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,5,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,5,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,5,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,5,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,5,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,5,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,5,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,5,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,5,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,5,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,5,restart,660.0,0,0,306.33014905,280.0,0
+stress,late,6,5,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,5,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,5,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,5,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,5,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,5,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,5,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,6,5,quality check,120.0,0,0,133.81908832,50.0,0
+stress,late,6,6,start,180.0,0,0,220.96429539,50.0,0
+stress,late,6,6,localize,24.0,75.94398326,14,241.9580923,50.0,0
+stress,late,6,6,localize,276.0,0,0,133.81908832,50.0,0
+stress,late,6,6,interroom,240.0,0,0,133.81908832,145.0,0
+stress,late,6,6,door contact,120.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,6,door contact,180.0,0,0,314.9509763,50.0,0
+stress,late,6,6,door wait,70.0,0,0,314.9509763,50.0,0
+stress,late,6,6,door path,767.80866667,0,0,314.9509763,145.0,0
+stress,late,6,6,door sill,20.0,0,0,314.9509763,420.0,0
+stress,late,6,6,pivot,60.0,75.94398326,14,241.9580923,145.0,0
+stress,late,6,6,pivot,120.0,0,0,133.81908832,145.0,0
+stress,late,6,6,moving scan,600.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,6,quality check,240.0,0,0,133.81908832,50.0,0
+stress,late,6,6,car approach,95.66666667,0,0,133.81908832,145.0,0
+stress,late,6,6,car path,20.33333333,0,0,133.81908832,145.0,0
+stress,late,6,6,car sill,4.0,0,0,133.81908832,420.0,0
+stress,late,6,6,button,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,6,button,28.0,0,0,314.9509763,50.0,0
+stress,late,6,6,ride and wait,660.0,0,0,133.81908832,50.0,0
+stress,late,6,6,moving revisit,180.0,75.94398326,14,254.41990775,145.0,0
+stress,late,6,6,restart,690.0,0,0,306.33014905,280.0,0
+stress,late,6,6,hold,1800.0,0,0,109.73721906,50.0,0
+stress,late,6,6,extra contact,12.0,75.94398326,14,425.06559004,50.0,0
+stress,late,6,6,extra contact,18.0,0,0,314.9509763,50.0,0
+stress,late,6,6,yield,60.0,0,0,133.81908832,50.0,0
+stress,late,6,6,detour,30.0,0,0,133.81908832,145.0,0
+stress,late,6,6,retreat,480.0,0,0,133.81908832,145.0,0
+stress,late,6,6,review,300.0,0,0,109.73721906,10.0,0
+stress,late,6,6,authorized export,2885.86152,0,0,125.11221906,10.0,0
+stress,late,6,6,isolate,120.0,0,0,109.73721906,10.0,0
+stress,late,6,6,interroom,480.0,0,0,133.81908832,145.0,0
+stress,late,6,6,quality check,120.0,0,0,133.81908832,50.0,0

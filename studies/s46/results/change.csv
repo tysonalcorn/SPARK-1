@@ -1,0 +1,52 @@
+id,disposition
+S45_keel,retire or replace
+trim_tray,retire or replace
+G44_hi,retire or replace
+G44_lo,retire or replace
+J24_door0,retire or replace
+J24_door1,retire or replace
+J24_door2,retire or replace
+J24_door3,retire or replace
+W9_L_nose_door,retire or replace
+W9_L_tail_door,retire or replace
+W9_R_nose_door,retire or replace
+W9_R_tail_door,retire or replace
+rotor,retire or replace
+Q0_0_lock,substitute
+Q0_0_strip,substitute
+Q0_1_lock,substitute
+Q0_1_strip,substitute
+Q0_shell,substitute
+Q1_0_lock,substitute
+Q1_0_strip,substitute
+Q1_1_lock,substitute
+Q1_1_strip,substitute
+Q1_shell,substitute
+Q2_0_lock,substitute
+Q2_0_strip,substitute
+Q2_1_lock,substitute
+Q2_1_strip,substitute
+Q2_shell,substitute
+Q3_0_lock,substitute
+Q3_0_strip,substitute
+Q3_1_lock,substitute
+Q3_1_strip,substitute
+Q3_shell,substitute
+Q0_0_blank,substitute
+Q0_1_blank,substitute
+Q1_0_blank,substitute
+Q1_1_blank,substitute
+Q2_0_blank,substitute
+Q2_1_blank,substitute
+Q3_0_blank,substitute
+Q3_1_blank,substitute
+rotor,substitute
+W9_L_nose_door,substitute
+W9_L_tail_door,substitute
+W9_R_nose_door,substitute
+W9_R_tail_door,substitute
+S46_rear,substitute
+S46_return,substitute
+S46_apron,substitute
+G46_hi,substitute
+G46_lo,substitute

@@ -1,0 +1,46 @@
+check,result,release
+gear BREP,reproduced,0
+gear STEP,reproduced,0
+panel BREP,reproduced,0
+panel STEP,reproduced,0
+service BREP,reproduced,0
+service STEP,reproduced,0
+conversion BREP,reproduced,0
+conversion STEP,reproduced,0
+side_pack BREP,reproduced,0
+side_pack STEP,reproduced,0
+tray_pair BREP,reproduced,0
+tray_pair STEP,reproduced,0
+holder_pair BREP,reproduced,0
+holder_pair STEP,reproduced,0
+internal internal,reproduced,0
+internal installed tools,reproduced,0
+synchronized shoulder,reproduced,0
+synchronized wheel,reproduced,0
+synchronized draw,reproduced,0
+synchronized tool,reproduced,0
+synchronized service eyes,reproduced,0
+rack_fit seated,reproduced,0
+rack_fit late drivers,reproduced,0
+rack_fit bench drivers,reproduced,0
+rack_fit lateral draw fixture,reproduced,0
+guard_check installed,reproduced,0
+guard_check restrained,reproduced,0
+fit90 revised,reproduced,0
+fit90 case,reproduced,0
+fit90 retainer,reproduced,0
+fit90 output,reproduced,0
+guard perturbation,reproduced,0
+retained contacts,reproduced,0
+gear matrix,reproduced,0
+arm speed,reproduced,0
+paired current,reproduced,0
+registered negative results,reproduced,0
+final rotor,reproduced,0
+head sectors,reproduced,0
+base and shoulder alternative,reproduced,0
+reference bodies,reproduced,0
+membership,reproduced,0
+released nothing,reproduced,0
+exterior input,reproduced,0
+reimport,reproduced,0

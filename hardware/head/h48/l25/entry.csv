@@ -1,0 +1,92 @@
+label,id,against,broad_hits,clashes,details,release
+R42,bend_0_3.0,2024,21,0,[],0
+R42,bend_0_5.25,2024,21,0,[],0
+R42,bend_0_6.5,2024,25,0,[],0
+R42,bend_90_3.0,2024,24,3,"[('H9_CP_mast_choke_0', 9.6514), ('H9_CP_mast_choke_1', 9.6514), ('H9_CP_mast_cap_6', 128.3373)]",0
+R42,bend_90_5.25,2024,26,4,"[('H9_CP_mast_Pololu5671', 51.2997), ('H9_CP_mast_choke_0', 77.9839), ('H9_CP_mast_choke_1', 77.9839), ('H9_CP_mast_cap_6', 211.6236)]",0
+R42,bend_90_6.5,2024,27,4,"[('H9_CP_mast_Pololu5671', 133.7676), ('H9_CP_mast_choke_0', 155.4157), ('H9_CP_mast_choke_1', 155.4157), ('H9_CP_mast_cap_6', 215.0648)]",0
+R42,bend_180_3.0,2024,21,0,[],0
+R42,bend_180_5.25,2024,21,0,[],0
+R42,bend_180_6.5,2024,25,0,[],0
+R42,bend_270_3.0,2024,24,3,"[('H9_CP_logic_choke_0', 9.6514), ('H9_CP_logic_choke_1', 9.6514), ('H9_CP_logic_cap_6', 128.3369)]",0
+R42,bend_270_5.25,2024,26,4,"[('H9_CP_logic_Pololu5671', 51.2998), ('H9_CP_logic_choke_0', 77.9839), ('H9_CP_logic_choke_1', 77.9839), ('H9_CP_logic_cap_6', 211.6237)]",0
+R42,bend_270_6.5,2024,27,4,"[('H9_CP_logic_Pololu5671', 133.7666), ('H9_CP_logic_choke_0', 155.4157), ('H9_CP_logic_choke_1', 155.4156), ('H9_CP_logic_cap_6', 215.0648)]",0
+early below,nut0,16,0,0,[],0
+early above,tie0,17,1,0,[],0
+early shank,insert0,16,4,0,[],0
+early below,nut1,16,0,0,[],0
+early above,tie1,17,1,0,[],0
+early shank,insert1,16,4,0,[],0
+early below,nut2,16,0,0,[],0
+early above,tie2,17,1,0,[],0
+early shank,insert2,16,4,0,[],0
+early below,nut3,16,0,0,[],0
+early above,tie3,17,1,0,[],0
+early shank,insert3,16,4,0,[],0
+seat actuator,settle_0,18,9,0,[],0
+seat actuator,settle_-0.2,18,9,0,[],0
+as axial withdrawal,trap_-0.2,2015,23,0,[],0
+seat actuator,settle_-0.8,18,9,0,[],0
+as axial withdrawal,trap_-0.8,2015,23,0,[],0
+seat actuator,settle_-1.5,18,9,0,[],0
+as axial withdrawal,trap_-1.5,2015,21,0,[],0
+seat actuator,settle_-2,18,9,0,[],0
+as axial withdrawal,trap_-2,2015,21,0,[],0
+seat actuator,settle_-5,18,9,0,[],0
+as axial withdrawal,trap_-5,2015,21,0,[],0
+seat actuator,settle_-10,18,10,0,[],0
+as axial withdrawal,trap_-10,2015,22,0,[],0
+seat actuator,settle_-20,18,10,0,[],0
+as axial withdrawal,trap_-20,2015,22,0,[],0
+seat actuator,settle_-42,18,17,0,[],0
+as axial withdrawal,trap_-42,2015,29,0,[],0
+seat actuator,settle_-65,18,17,0,[],0
+as axial withdrawal,trap_-65,2015,25,0,[],0
+seat actuator,settle_-80,18,17,0,[],0
+as axial withdrawal,trap_-80,2015,25,0,[],0
+seat actuator,settle_-98,18,17,0,[],0
+as axial withdrawal,trap_-98,2015,21,0,[],0
+seat actuator,settle_-120,18,8,0,[],0
+as axial withdrawal,trap_-120,2015,12,0,[],0
+seat actuator,settle_-150,18,0,0,[],0
+as axial withdrawal,trap_-150,2015,8,0,[],0
+Y plate,d0.00_0,1,1,0,[],0
+Y plate,d0.00_1,1,1,0,[],0
+Y plate,d0.00_2,1,1,0,[],0
+Y plate,d0.00_3,1,1,0,[],0
+Y plate,d0.00_4,1,1,0,[],0
+Y plate,d0.00_5,1,1,0,[],0
+Y plate,d0.00_6,1,1,0,[],0
+Y plate,d0.00_7,1,1,0,[],0
+Y plate,d0.25_0,1,1,0,[],0
+Y plate,d0.25_1,1,1,0,[],0
+Y plate,d0.25_2,1,1,0,[],0
+Y plate,d0.25_3,1,1,0,[],0
+Y plate,d0.25_4,1,1,0,[],0
+Y plate,d0.25_5,1,1,0,[],0
+Y plate,d0.25_6,1,1,0,[],0
+Y plate,d0.25_7,1,1,0,[],0
+Y plate,d0.50_0,1,1,0,[],0
+Y plate,d0.50_1,1,1,0,[],0
+Y plate,d0.50_2,1,1,0,[],0
+Y plate,d0.50_3,1,1,0,[],0
+Y plate,d0.50_4,1,1,0,[],0
+Y plate,d0.50_5,1,1,0,[],0
+Y plate,d0.50_6,1,1,0,[],0
+Y plate,d0.50_7,1,1,0,[],0
+Y plate,d1.00_0,1,1,0,[],0
+Y plate,d1.00_1,1,1,0,[],0
+Y plate,d1.00_2,1,1,0,[],0
+Y plate,d1.00_3,1,1,0,[],0
+Y plate,d1.00_4,1,1,0,[],0
+Y plate,d1.00_5,1,1,0,[],0
+Y plate,d1.00_6,1,1,0,[],0
+Y plate,d1.00_7,1,1,0,[],0
+Y plate,d2.00_0,1,1,0,[],0
+Y plate,d2.00_1,1,1,0,[],0
+Y plate,d2.00_2,1,1,0,[],0
+Y plate,d2.00_3,1,1,0,[],0
+Y plate,d2.00_4,1,1,0,[],0
+Y plate,d2.00_5,1,1,0,[],0
+Y plate,d2.00_6,1,1,0,[],0
+Y plate,d2.00_7,1,1,0,[],0

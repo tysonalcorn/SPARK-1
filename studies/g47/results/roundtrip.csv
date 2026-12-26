@@ -1,0 +1,9 @@
+file,solids,error,invalid,release
+alternates.step,4,0.0,0,0
+box.step,114,0.00795334,0,0
+draw_lugs.step,4,2e-08,0,0
+guard.step,12,2e-08,0,0
+guide.step,16,3e-08,0,0
+pod.step,38,0.01932283,0,0
+ports.step,4,0.0,0,0
+receiver.step,31,3e-08,0,0

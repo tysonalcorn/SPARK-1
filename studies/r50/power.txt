@@ -1,0 +1,12 @@
+reconstructed 1246 stages 46 legs
+D aggregate V/I passes failing weak 10 V witness {'fails Ah': 8, 'also meets Ah': 2}
+mixed3 D traction Ah +3 W total / +3 W each wheel: 4.4193 5.0011
+mixed4 D traction Ah +3 W total / +3 W each wheel: 5.9072 6.6829
+survey D traction Ah +3 W total / +3 W each wheel: 11.9993 13.5184
+D 3 warm late maxima 12.864 4.998
+D 6 stress late maxima 12.783 5.426
+S46 separate H20 rows 192
+warm upper V/A 39.6326 13.5161
+stress upper V/A 39.1853 16.4979
+Full rating V/I only passes of 60 per case {'A': 0, 'B': 30, 'C': 14}
+A stress field plus attended desk max Ah, elapsed minutes 16.5288 818.023

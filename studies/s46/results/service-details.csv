@@ -1,0 +1,1014 @@
+test,roll,dy,dz,id,other,mm3
+pair first adverse,0,0,0,B5,ESX_AM12_5,25625.0
+pair first adverse,0,0,0,B5,ESX_B5_3,25625.0
+pair first adverse,0,0,0,B5,ESX_HC6,25625.0
+pair first adverse,0,0,0,B5,TS35,870.0
+pair first adverse,0,0,0,B5plate,ESX_AM12_5,2050.0
+pair first adverse,0,0,0,B5plate,ESX_B5_3,2050.0
+pair first adverse,0,0,0,B5plate,ESX_HC6,2050.0
+pair first adverse,0,0,0,B5plate,TS35,870.0
+pair first adverse,0,0,0,HC,ESX_AM12_5,36900.0
+pair first adverse,0,0,0,HC,ESX_B5_3,36900.0
+pair first adverse,0,0,0,HC,ESX_HC6,36900.0
+pair first adverse,0,0,0,HC,TS35,8700.0
+pair first adverse,0,0,0,HCplate,ESX_AM12_5,2050.0
+pair first adverse,0,0,0,HCplate,ESX_B5_3,2050.0
+pair first adverse,0,0,0,HCplate,ESX_HC6,2050.0
+front closed,0,0,0,H20,J24_rearL0,0
+front closed,0,0,0,H20,J24_rearR0,0
+front closed,0,0,0,H20,T8_L1_rear_L,0
+front closed,0,0,0,H20,T8_L1_rear_R,0
+front closed,0,0,0,H20,bumper_-1_259,7168.0
+front closed,0,0,0,H20,bumper_1_259,7168.0
+front closed,0,0,0,H20,cheek_-1,0
+front closed,0,0,0,H20,cheek_1,0
+front closed,0,0,0,H20,keeper_259,27138.672588
+front closed,0,0,0,H20,runner_L,0
+front closed,0,0,0,H20,runner_R,0
+front closed,0,0,0,H20,stop,9936.0
+front closed,0,0,0,base,J24_rearL0,0
+front closed,0,0,0,base,J24_rearR0,0
+front closed,0,0,0,base,T8_L1_rear_L,0
+front closed,0,0,0,base,T8_L1_rear_R,0
+front closed,0,0,0,base,bumper_-1_259,768.0
+front closed,0,0,0,base,bumper_1_259,768.0
+front closed,0,0,0,base,cheek_-1,0
+front closed,0,0,0,base,cheek_1,0
+front closed,0,0,0,base,keeper_259,4785.0
+front closed,0,0,0,base,runner_L,0
+front closed,0,0,0,base,runner_R,0
+front closed,0,0,0,deck,T8_L1_rear_L,0
+front closed,0,0,0,deck,T8_L1_rear_R,0
+front closed,0,0,0,deck,cheek_-1,0
+front closed,0,0,0,deck,cheek_1,0
+front closed,0,0,0,deck,stop,1656.0
+front closed,0,0,0,heel_rest,J24_rearL0,0
+front closed,0,0,0,heel_rest,J24_rearR0,0
+front closed,0,0,0,heel_rest,T8_L1_rear_L,0
+front closed,0,0,0,heel_rest,T8_L1_rear_R,0
+front closed,0,0,0,heel_rest,bumper_-1_259,7168.0
+front closed,0,0,0,heel_rest,bumper_1_259,7168.0
+front closed,0,0,0,heel_rest,cheek_-1,0
+front closed,0,0,0,heel_rest,cheek_1,0
+front closed,0,0,0,heel_rest,keeper_259,27138.672588
+front closed,0,0,0,heel_rest,runner_L,0
+front closed,0,0,0,heel_rest,runner_R,0
+front closed,0,0,0,heel_rest,stop,9936.0
+front closed,0,0,0,nose,bumper_-1_259,8448.0
+front closed,0,0,0,nose,bumper_1_259,8448.0
+front closed,0,0,0,nose,cheek_-1,0
+front closed,0,0,0,nose,cheek_1,0
+front closed,0,0,0,nose,keeper_259,33243.672588
+front closed,0,0,0,nose,runner_L,0
+front closed,0,0,0,nose,runner_R,0
+front closed,0,0,0,nose,stop,12420.0
+front closed,0,0,0,nose_rest,bumper_-1_259,7168.0
+front closed,0,0,0,nose_rest,bumper_1_259,7168.0
+front closed,0,0,0,nose_rest,cheek_-1,0
+front closed,0,0,0,nose_rest,cheek_1,0
+front closed,0,0,0,nose_rest,keeper_259,27138.672588
+front closed,0,0,0,nose_rest,runner_L,0
+front closed,0,0,0,nose_rest,runner_R,0
+front closed,0,0,0,nose_rest,stop,9936.0
+front closed,0,0,0,pad,J24_rearL0,0
+front closed,0,0,0,pad,J24_rearR0,0
+front closed,0,0,0,pad,T8_L1_rear_L,0
+front closed,0,0,0,pad,T8_L1_rear_R,0
+front closed,0,0,0,pad,bumper_-1_259,1280.0
+front closed,0,0,0,pad,bumper_1_259,1280.0
+front closed,0,0,0,pad,cheek_-1,0
+front closed,0,0,0,pad,cheek_1,0
+front closed,0,0,0,pad,keeper_259,4620.0
+front closed,0,0,0,pad,runner_L,0
+front closed,0,0,0,pad,runner_R,0
+front closed,0,0,0,rear,J24_rearL0,0
+front closed,0,0,0,rear,J24_rearR0,0
+front closed,0,0,0,rear,T8_L1_rear_L,0
+front closed,0,0,0,rear,T8_L1_rear_R,0
+front closed,0,0,0,rear,bumper_-1_259,8448.0
+front closed,0,0,0,rear,bumper_1_259,8448.0
+front closed,0,0,0,rear,cheek_-1,0
+front closed,0,0,0,rear,cheek_1,0
+front closed,0,0,0,rear,keeper_259,32858.672588
+front closed,0,0,0,rear,runner_L,0
+front closed,0,0,0,rear,runner_R,0
+front closed,0,0,0,rear,stop,12420.0
+front closed,0,0,0,side-1,J24_rearR0,0
+front closed,0,0,0,side-1,T8_L1_rear_R,0
+front closed,0,0,0,side-1,cheek_-1,0
+front closed,0,0,0,side-1,keeper_259,288.75
+front closed,0,0,0,side1,J24_rearL0,0
+front closed,0,0,0,side1,T8_L1_rear_L,0
+front closed,0,0,0,side1,cheek_1,0
+front closed,0,0,0,side1,keeper_259,288.75
+front closed,0,0,0,sidepad-1,J24_rearR0,0
+front closed,0,0,0,sidepad-1,T8_L1_rear_R,0
+front closed,0,0,0,sidepad-1,cheek_-1,0
+front closed,0,0,0,sidepad-1,keeper_259,412.5
+front closed,0,0,0,sidepad1,J24_rearL0,0
+front closed,0,0,0,sidepad1,T8_L1_rear_L,0
+front closed,0,0,0,sidepad1,cheek_1,0
+front closed,0,0,0,sidepad1,keeper_259,412.5
+front closed,0,0,0,toppad-1_-65,T8_L1_rear_R,0
+front closed,0,0,0,toppad-1_-65,stop,1134.0
+front closed,0,0,0,toppad-1_130,stop,1134.0
+front closed,0,0,0,toppad-1_30,stop,1134.0
+front closed,0,0,0,toppad1_-65,T8_L1_rear_L,0
+front closed,0,0,0,toppad1_-65,stop,1134.0
+front closed,0,0,0,toppad1_130,stop,1134.0
+front closed,0,0,0,toppad1_30,stop,1134.0
+secondary only,0,0,0,H20,J24_rearL0,0
+secondary only,0,0,0,H20,J24_rearR0,0
+secondary only,0,0,0,H20,T8_L1_rear_L,0
+secondary only,0,0,0,H20,T8_L1_rear_R,0
+secondary only,0,0,0,H20,bumper_-1_259,7168.0
+secondary only,0,0,0,H20,bumper_1_259,7168.0
+secondary only,0,0,0,H20,cheek_-1,0
+secondary only,0,0,0,H20,cheek_1,0
+secondary only,0,0,0,H20,keeper_259,27138.672588
+secondary only,0,0,0,H20,runner_L,0
+secondary only,0,0,0,H20,runner_R,0
+secondary only,0,0,0,base,J24_rearL0,0
+secondary only,0,0,0,base,J24_rearR0,0
+secondary only,0,0,0,base,T8_L1_rear_L,0
+secondary only,0,0,0,base,T8_L1_rear_R,0
+secondary only,0,0,0,base,bumper_-1_259,768.0
+secondary only,0,0,0,base,bumper_1_259,768.0
+secondary only,0,0,0,base,cheek_-1,0
+secondary only,0,0,0,base,cheek_1,0
+secondary only,0,0,0,base,keeper_259,4785.0
+secondary only,0,0,0,base,runner_L,0
+secondary only,0,0,0,base,runner_R,0
+secondary only,0,0,0,deck,T8_L1_rear_L,0
+secondary only,0,0,0,deck,T8_L1_rear_R,0
+secondary only,0,0,0,deck,cheek_-1,0
+secondary only,0,0,0,deck,cheek_1,0
+secondary only,0,0,0,heel_rest,J24_rearL0,0
+secondary only,0,0,0,heel_rest,J24_rearR0,0
+secondary only,0,0,0,heel_rest,T8_L1_rear_L,0
+secondary only,0,0,0,heel_rest,T8_L1_rear_R,0
+secondary only,0,0,0,heel_rest,bumper_-1_259,7168.0
+secondary only,0,0,0,heel_rest,bumper_1_259,7168.0
+secondary only,0,0,0,heel_rest,cheek_-1,0
+secondary only,0,0,0,heel_rest,cheek_1,0
+secondary only,0,0,0,heel_rest,keeper_259,27138.672588
+secondary only,0,0,0,heel_rest,runner_L,0
+secondary only,0,0,0,heel_rest,runner_R,0
+secondary only,0,0,0,nose,bumper_-1_259,8448.0
+secondary only,0,0,0,nose,bumper_1_259,8448.0
+secondary only,0,0,0,nose,cheek_-1,0
+secondary only,0,0,0,nose,cheek_1,0
+secondary only,0,0,0,nose,keeper_259,33243.672588
+secondary only,0,0,0,nose,runner_L,0
+secondary only,0,0,0,nose,runner_R,0
+secondary only,0,0,0,nose_rest,bumper_-1_259,7168.0
+secondary only,0,0,0,nose_rest,bumper_1_259,7168.0
+secondary only,0,0,0,nose_rest,cheek_-1,0
+secondary only,0,0,0,nose_rest,cheek_1,0
+secondary only,0,0,0,nose_rest,keeper_259,27138.672588
+secondary only,0,0,0,nose_rest,runner_L,0
+secondary only,0,0,0,nose_rest,runner_R,0
+secondary only,0,0,0,pad,J24_rearL0,0
+secondary only,0,0,0,pad,J24_rearR0,0
+secondary only,0,0,0,pad,T8_L1_rear_L,0
+secondary only,0,0,0,pad,T8_L1_rear_R,0
+secondary only,0,0,0,pad,bumper_-1_259,1280.0
+secondary only,0,0,0,pad,bumper_1_259,1280.0
+secondary only,0,0,0,pad,cheek_-1,0
+secondary only,0,0,0,pad,cheek_1,0
+secondary only,0,0,0,pad,keeper_259,4620.0
+secondary only,0,0,0,pad,runner_L,0
+secondary only,0,0,0,pad,runner_R,0
+secondary only,0,0,0,rear,J24_rearL0,0
+secondary only,0,0,0,rear,J24_rearR0,0
+secondary only,0,0,0,rear,T8_L1_rear_L,0
+secondary only,0,0,0,rear,T8_L1_rear_R,0
+secondary only,0,0,0,rear,bumper_-1_259,8448.0
+secondary only,0,0,0,rear,bumper_1_259,8448.0
+secondary only,0,0,0,rear,cheek_-1,0
+secondary only,0,0,0,rear,cheek_1,0
+secondary only,0,0,0,rear,keeper_259,32858.672588
+secondary only,0,0,0,rear,runner_L,0
+secondary only,0,0,0,rear,runner_R,0
+secondary only,0,0,0,side-1,J24_rearR0,0
+secondary only,0,0,0,side-1,T8_L1_rear_R,0
+secondary only,0,0,0,side-1,cheek_-1,0
+secondary only,0,0,0,side-1,keeper_259,288.75
+secondary only,0,0,0,side1,J24_rearL0,0
+secondary only,0,0,0,side1,T8_L1_rear_L,0
+secondary only,0,0,0,side1,cheek_1,0
+secondary only,0,0,0,side1,keeper_259,288.75
+secondary only,0,0,0,sidepad-1,J24_rearR0,0
+secondary only,0,0,0,sidepad-1,T8_L1_rear_R,0
+secondary only,0,0,0,sidepad-1,cheek_-1,0
+secondary only,0,0,0,sidepad-1,keeper_259,412.5
+secondary only,0,0,0,sidepad1,J24_rearL0,0
+secondary only,0,0,0,sidepad1,T8_L1_rear_L,0
+secondary only,0,0,0,sidepad1,cheek_1,0
+secondary only,0,0,0,sidepad1,keeper_259,412.5
+secondary only,0,0,0,toppad-1_-65,T8_L1_rear_R,0
+secondary only,0,0,0,toppad1_-65,T8_L1_rear_L,0
+primary only,0,0,0,H20,J24_rearL0,0
+primary only,0,0,0,H20,J24_rearR0,0
+primary only,0,0,0,H20,T8_L1_rear_L,0
+primary only,0,0,0,H20,T8_L1_rear_R,0
+primary only,0,0,0,H20,cheek_-1,0
+primary only,0,0,0,H20,cheek_1,0
+primary only,0,0,0,H20,runner_L,0
+primary only,0,0,0,H20,runner_R,0
+primary only,0,0,0,H20,stop,9936.0
+primary only,0,0,0,base,J24_rearL0,0
+primary only,0,0,0,base,J24_rearR0,0
+primary only,0,0,0,base,T8_L1_rear_L,0
+primary only,0,0,0,base,T8_L1_rear_R,0
+primary only,0,0,0,base,cheek_-1,0
+primary only,0,0,0,base,cheek_1,0
+primary only,0,0,0,base,runner_L,0
+primary only,0,0,0,base,runner_R,0
+primary only,0,0,0,deck,T8_L1_rear_L,0
+primary only,0,0,0,deck,T8_L1_rear_R,0
+primary only,0,0,0,deck,cheek_-1,0
+primary only,0,0,0,deck,cheek_1,0
+primary only,0,0,0,deck,stop,1656.0
+primary only,0,0,0,heel_rest,J24_rearL0,0
+primary only,0,0,0,heel_rest,J24_rearR0,0
+primary only,0,0,0,heel_rest,T8_L1_rear_L,0
+primary only,0,0,0,heel_rest,T8_L1_rear_R,0
+primary only,0,0,0,heel_rest,cheek_-1,0
+primary only,0,0,0,heel_rest,cheek_1,0
+primary only,0,0,0,heel_rest,runner_L,0
+primary only,0,0,0,heel_rest,runner_R,0
+primary only,0,0,0,heel_rest,stop,9936.0
+primary only,0,0,0,nose,cheek_-1,0
+primary only,0,0,0,nose,cheek_1,0
+primary only,0,0,0,nose,runner_L,0
+primary only,0,0,0,nose,runner_R,0
+primary only,0,0,0,nose,stop,12420.0
+primary only,0,0,0,nose_rest,cheek_-1,0
+primary only,0,0,0,nose_rest,cheek_1,0
+primary only,0,0,0,nose_rest,runner_L,0
+primary only,0,0,0,nose_rest,runner_R,0
+primary only,0,0,0,nose_rest,stop,9936.0
+primary only,0,0,0,pad,J24_rearL0,0
+primary only,0,0,0,pad,J24_rearR0,0
+primary only,0,0,0,pad,T8_L1_rear_L,0
+primary only,0,0,0,pad,T8_L1_rear_R,0
+primary only,0,0,0,pad,cheek_-1,0
+primary only,0,0,0,pad,cheek_1,0
+primary only,0,0,0,pad,runner_L,0
+primary only,0,0,0,pad,runner_R,0
+primary only,0,0,0,rear,J24_rearL0,0
+primary only,0,0,0,rear,J24_rearR0,0
+primary only,0,0,0,rear,T8_L1_rear_L,0
+primary only,0,0,0,rear,T8_L1_rear_R,0
+primary only,0,0,0,rear,cheek_-1,0
+primary only,0,0,0,rear,cheek_1,0
+primary only,0,0,0,rear,runner_L,0
+primary only,0,0,0,rear,runner_R,0
+primary only,0,0,0,rear,stop,12420.0
+primary only,0,0,0,side-1,J24_rearR0,0
+primary only,0,0,0,side-1,T8_L1_rear_R,0
+primary only,0,0,0,side-1,cheek_-1,0
+primary only,0,0,0,side1,J24_rearL0,0
+primary only,0,0,0,side1,T8_L1_rear_L,0
+primary only,0,0,0,side1,cheek_1,0
+primary only,0,0,0,sidepad-1,J24_rearR0,0
+primary only,0,0,0,sidepad-1,T8_L1_rear_R,0
+primary only,0,0,0,sidepad-1,cheek_-1,0
+primary only,0,0,0,sidepad1,J24_rearL0,0
+primary only,0,0,0,sidepad1,T8_L1_rear_L,0
+primary only,0,0,0,sidepad1,cheek_1,0
+primary only,0,0,0,toppad-1_-65,T8_L1_rear_R,0
+primary only,0,0,0,toppad-1_-65,stop,1134.0
+primary only,0,0,0,toppad-1_130,stop,1134.0
+primary only,0,0,0,toppad-1_30,stop,1134.0
+primary only,0,0,0,toppad1_-65,T8_L1_rear_L,0
+primary only,0,0,0,toppad1_-65,stop,1134.0
+primary only,0,0,0,toppad1_130,stop,1134.0
+primary only,0,0,0,toppad1_30,stop,1134.0
+upper cart isolated,0,0,0,H20,J24_rearL0,0
+upper cart isolated,0,0,0,H20,J24_rearR0,0
+upper cart isolated,0,0,0,H20,T8_L1_rear_L,0
+upper cart isolated,0,0,0,H20,T8_L1_rear_R,0
+upper cart isolated,0,0,0,H20,cheek_-1,0
+upper cart isolated,0,0,0,H20,cheek_1,0
+upper cart isolated,0,0,0,H20,runner_L,0
+upper cart isolated,0,0,0,H20,runner_R,0
+upper cart isolated,0,0,0,base,J24_rearL0,0
+upper cart isolated,0,0,0,base,J24_rearR0,0
+upper cart isolated,0,0,0,base,T8_L1_rear_L,0
+upper cart isolated,0,0,0,base,T8_L1_rear_R,0
+upper cart isolated,0,0,0,base,cheek_-1,0
+upper cart isolated,0,0,0,base,cheek_1,0
+upper cart isolated,0,0,0,base,runner_L,0
+upper cart isolated,0,0,0,base,runner_R,0
+upper cart isolated,0,0,0,deck,T8_L1_rear_L,0
+upper cart isolated,0,0,0,deck,T8_L1_rear_R,0
+upper cart isolated,0,0,0,deck,cheek_-1,0
+upper cart isolated,0,0,0,deck,cheek_1,0
+upper cart isolated,0,0,0,heel_rest,J24_rearL0,0
+upper cart isolated,0,0,0,heel_rest,J24_rearR0,0
+upper cart isolated,0,0,0,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0,0,0,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0,0,0,heel_rest,cheek_-1,0
+upper cart isolated,0,0,0,heel_rest,cheek_1,0
+upper cart isolated,0,0,0,heel_rest,runner_L,0
+upper cart isolated,0,0,0,heel_rest,runner_R,0
+upper cart isolated,0,0,0,nose,cheek_-1,0
+upper cart isolated,0,0,0,nose,cheek_1,0
+upper cart isolated,0,0,0,nose,runner_L,0
+upper cart isolated,0,0,0,nose,runner_R,0
+upper cart isolated,0,0,0,nose_rest,cheek_-1,0
+upper cart isolated,0,0,0,nose_rest,cheek_1,0
+upper cart isolated,0,0,0,nose_rest,runner_L,0
+upper cart isolated,0,0,0,nose_rest,runner_R,0
+upper cart isolated,0,0,0,pad,J24_rearL0,0
+upper cart isolated,0,0,0,pad,J24_rearR0,0
+upper cart isolated,0,0,0,pad,T8_L1_rear_L,0
+upper cart isolated,0,0,0,pad,T8_L1_rear_R,0
+upper cart isolated,0,0,0,pad,cheek_-1,0
+upper cart isolated,0,0,0,pad,cheek_1,0
+upper cart isolated,0,0,0,pad,runner_L,0
+upper cart isolated,0,0,0,pad,runner_R,0
+upper cart isolated,0,0,0,rear,J24_rearL0,0
+upper cart isolated,0,0,0,rear,J24_rearR0,0
+upper cart isolated,0,0,0,rear,T8_L1_rear_L,0
+upper cart isolated,0,0,0,rear,T8_L1_rear_R,0
+upper cart isolated,0,0,0,rear,cheek_-1,0
+upper cart isolated,0,0,0,rear,cheek_1,0
+upper cart isolated,0,0,0,rear,runner_L,0
+upper cart isolated,0,0,0,rear,runner_R,0
+upper cart isolated,0,0,0,side-1,J24_rearR0,0
+upper cart isolated,0,0,0,side-1,T8_L1_rear_R,0
+upper cart isolated,0,0,0,side-1,cheek_-1,0
+upper cart isolated,0,0,0,side1,J24_rearL0,0
+upper cart isolated,0,0,0,side1,T8_L1_rear_L,0
+upper cart isolated,0,0,0,side1,cheek_1,0
+upper cart isolated,0,0,0,sidepad-1,J24_rearR0,0
+upper cart isolated,0,0,0,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0,0,0,sidepad-1,cheek_-1,0
+upper cart isolated,0,0,0,sidepad1,J24_rearL0,0
+upper cart isolated,0,0,0,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0,0,0,sidepad1,cheek_1,0
+upper cart isolated,0,0,0,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0,0,0,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,H20,J24_rearL0,0
+upper cart isolated,0.35,0,0,H20,J24_rearR0,0
+upper cart isolated,0.35,0,0,H20,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,H20,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,H20,cheek_-1,0
+upper cart isolated,0.35,0,0,H20,cheek_1,0
+upper cart isolated,0.35,0,0,H20,runner_L,0
+upper cart isolated,0.35,0,0,H20,runner_R,0
+upper cart isolated,0.35,0,0,base,J24_rearL0,0
+upper cart isolated,0.35,0,0,base,J24_rearR0,0
+upper cart isolated,0.35,0,0,base,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,base,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,base,cheek_-1,0
+upper cart isolated,0.35,0,0,base,cheek_1,0
+upper cart isolated,0.35,0,0,base,runner_L,0
+upper cart isolated,0.35,0,0,base,runner_R,0
+upper cart isolated,0.35,0,0,base,runner_pad-1,8668.42627
+upper cart isolated,0.35,0,0,base,runner_pad1,8668.42627
+upper cart isolated,0.35,0,0,deck,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,deck,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,deck,cheek_-1,0
+upper cart isolated,0.35,0,0,deck,cheek_1,0
+upper cart isolated,0.35,0,0,heel_rest,J24_rearL0,0
+upper cart isolated,0.35,0,0,heel_rest,J24_rearR0,0
+upper cart isolated,0.35,0,0,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,heel_rest,cheek_-1,0
+upper cart isolated,0.35,0,0,heel_rest,cheek_1,0
+upper cart isolated,0.35,0,0,heel_rest,runner_L,0
+upper cart isolated,0.35,0,0,heel_rest,runner_R,0
+upper cart isolated,0.35,0,0,nose,cheek_-1,0
+upper cart isolated,0.35,0,0,nose,cheek_1,0
+upper cart isolated,0.35,0,0,nose,runner_L,0
+upper cart isolated,0.35,0,0,nose,runner_R,0
+upper cart isolated,0.35,0,0,nose_rest,cheek_-1,0
+upper cart isolated,0.35,0,0,nose_rest,cheek_1,0
+upper cart isolated,0.35,0,0,nose_rest,runner_L,0
+upper cart isolated,0.35,0,0,nose_rest,runner_R,0
+upper cart isolated,0.35,0,0,pad,J24_rearL0,0
+upper cart isolated,0.35,0,0,pad,J24_rearR0,0
+upper cart isolated,0.35,0,0,pad,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,pad,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,pad,cheek_-1,0
+upper cart isolated,0.35,0,0,pad,cheek_1,0
+upper cart isolated,0.35,0,0,pad,runner_L,0
+upper cart isolated,0.35,0,0,pad,runner_R,0
+upper cart isolated,0.35,0,0,rear,J24_rearL0,0
+upper cart isolated,0.35,0,0,rear,J24_rearR0,0
+upper cart isolated,0.35,0,0,rear,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,rear,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,rear,cheek_-1,0
+upper cart isolated,0.35,0,0,rear,cheek_1,0
+upper cart isolated,0.35,0,0,rear,runner_L,0
+upper cart isolated,0.35,0,0,rear,runner_R,0
+upper cart isolated,0.35,0,0,side-1,J24_rearR0,0
+upper cart isolated,0.35,0,0,side-1,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,side-1,cheek_-1,0
+upper cart isolated,0.35,0,0,side1,J24_rearL0,0
+upper cart isolated,0.35,0,0,side1,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,side1,cheek_1,0
+upper cart isolated,0.35,0,0,sidepad-1,J24_rearR0,0
+upper cart isolated,0.35,0,0,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,sidepad-1,cheek_-1,0
+upper cart isolated,0.35,0,0,sidepad1,J24_rearL0,0
+upper cart isolated,0.35,0,0,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0.35,0,0,sidepad1,cheek_1,0
+upper cart isolated,0.35,0,0,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0.35,0,0,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,H20,J24_rearL0,0
+upper cart isolated,-0.35,0,0,H20,J24_rearR0,0
+upper cart isolated,-0.35,0,0,H20,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,H20,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,H20,cheek_-1,0
+upper cart isolated,-0.35,0,0,H20,cheek_1,0
+upper cart isolated,-0.35,0,0,H20,runner_L,0
+upper cart isolated,-0.35,0,0,H20,runner_R,0
+upper cart isolated,-0.35,0,0,base,J24_rearL0,0
+upper cart isolated,-0.35,0,0,base,J24_rearR0,0
+upper cart isolated,-0.35,0,0,base,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,base,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,base,cheek_-1,0
+upper cart isolated,-0.35,0,0,base,cheek_1,0
+upper cart isolated,-0.35,0,0,base,runner_L,0
+upper cart isolated,-0.35,0,0,base,runner_R,0
+upper cart isolated,-0.35,0,0,base,runner_pad-1,8668.42627
+upper cart isolated,-0.35,0,0,base,runner_pad1,8668.42627
+upper cart isolated,-0.35,0,0,deck,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,deck,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,deck,cheek_-1,0
+upper cart isolated,-0.35,0,0,deck,cheek_1,0
+upper cart isolated,-0.35,0,0,heel_rest,J24_rearL0,0
+upper cart isolated,-0.35,0,0,heel_rest,J24_rearR0,0
+upper cart isolated,-0.35,0,0,heel_rest,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,heel_rest,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,heel_rest,cheek_-1,0
+upper cart isolated,-0.35,0,0,heel_rest,cheek_1,0
+upper cart isolated,-0.35,0,0,heel_rest,runner_L,0
+upper cart isolated,-0.35,0,0,heel_rest,runner_R,0
+upper cart isolated,-0.35,0,0,nose,cheek_-1,0
+upper cart isolated,-0.35,0,0,nose,cheek_1,0
+upper cart isolated,-0.35,0,0,nose,runner_L,0
+upper cart isolated,-0.35,0,0,nose,runner_R,0
+upper cart isolated,-0.35,0,0,nose_rest,cheek_-1,0
+upper cart isolated,-0.35,0,0,nose_rest,cheek_1,0
+upper cart isolated,-0.35,0,0,nose_rest,runner_L,0
+upper cart isolated,-0.35,0,0,nose_rest,runner_R,0
+upper cart isolated,-0.35,0,0,pad,J24_rearL0,0
+upper cart isolated,-0.35,0,0,pad,J24_rearR0,0
+upper cart isolated,-0.35,0,0,pad,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,pad,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,pad,cheek_-1,0
+upper cart isolated,-0.35,0,0,pad,cheek_1,0
+upper cart isolated,-0.35,0,0,pad,runner_L,0
+upper cart isolated,-0.35,0,0,pad,runner_R,0
+upper cart isolated,-0.35,0,0,rear,J24_rearL0,0
+upper cart isolated,-0.35,0,0,rear,J24_rearR0,0
+upper cart isolated,-0.35,0,0,rear,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,rear,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,rear,cheek_-1,0
+upper cart isolated,-0.35,0,0,rear,cheek_1,0
+upper cart isolated,-0.35,0,0,rear,runner_L,0
+upper cart isolated,-0.35,0,0,rear,runner_R,0
+upper cart isolated,-0.35,0,0,side-1,J24_rearR0,0
+upper cart isolated,-0.35,0,0,side-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,side-1,cheek_-1,0
+upper cart isolated,-0.35,0,0,side1,J24_rearL0,0
+upper cart isolated,-0.35,0,0,side1,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,side1,cheek_1,0
+upper cart isolated,-0.35,0,0,sidepad-1,J24_rearR0,0
+upper cart isolated,-0.35,0,0,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,sidepad-1,cheek_-1,0
+upper cart isolated,-0.35,0,0,sidepad1,J24_rearL0,0
+upper cart isolated,-0.35,0,0,sidepad1,T8_L1_rear_L,0
+upper cart isolated,-0.35,0,0,sidepad1,cheek_1,0
+upper cart isolated,-0.35,0,0,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,-0.35,0,0,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,H20,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,H20,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,H20,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,H20,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,base,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,base,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,base,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,base,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,base,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,base,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,deck,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,deck,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,nose,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,nose,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,nose,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,nose,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,pad,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,pad,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,pad,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,pad,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,rear,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,rear,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,rear,runner_L,0
+upper cart isolated,-0.65,-1.1,1.25,rear,runner_R,0
+upper cart isolated,-0.65,-1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,-0.65,-1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,side1,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,-0.65,-1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,-0.65,-1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,-0.65,-1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,-0.65,-1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,-0.65,-1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,H20,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,H20,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,H20,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,H20,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,base,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,base,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,base,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,base,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,base,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,base,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,deck,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,deck,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,nose,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,nose,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,nose,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,nose,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,pad,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,pad,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,pad,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,pad,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,rear,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,rear,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,rear,runner_L,0
+upper cart isolated,-0.65,1.1,1.25,rear,runner_R,0
+upper cart isolated,-0.65,1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,-0.65,1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,side1,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,-0.65,1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,-0.65,1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,-0.65,1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,-0.65,1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,-0.65,1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,H20,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,H20,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,H20,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,H20,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,base,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,base,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,base,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,base,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,base,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,base,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,deck,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,deck,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,nose,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,nose,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,nose,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,nose,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,pad,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,pad,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,pad,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,pad,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,rear,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,rear,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,rear,runner_L,0
+upper cart isolated,-0.35,-1.1,1.25,rear,runner_R,0
+upper cart isolated,-0.35,-1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,side1,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,-0.35,-1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,-0.35,-1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,-0.35,-1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,H20,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,H20,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,H20,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,H20,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,base,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,base,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,base,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,base,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,base,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,base,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,deck,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,deck,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,nose,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,nose,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,nose,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,nose,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,pad,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,pad,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,pad,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,pad,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,rear,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,rear,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,rear,runner_L,0
+upper cart isolated,-0.35,1.1,1.25,rear,runner_R,0
+upper cart isolated,-0.35,1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,side1,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,-0.35,1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,-0.35,1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,-0.35,1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,-0.35,1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,-0.35,1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,-0.35,1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,H20,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,H20,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,H20,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,H20,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,base,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,base,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,base,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,base,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,base,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,base,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,deck,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,deck,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,nose,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,nose,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,nose,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,nose,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,pad,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,pad,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,pad,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,pad,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,rear,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,rear,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,rear,runner_L,0
+upper cart isolated,0.35,-1.1,1.25,rear,runner_R,0
+upper cart isolated,0.35,-1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,side1,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,0.35,-1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,0.35,-1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,0.35,-1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0.35,-1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,0.35,-1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0.35,-1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,H20,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,H20,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,H20,runner_L,0
+upper cart isolated,0.35,1.1,1.25,H20,runner_R,0
+upper cart isolated,0.35,1.1,1.25,base,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,base,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,base,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,base,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,base,runner_L,0
+upper cart isolated,0.35,1.1,1.25,base,runner_R,0
+upper cart isolated,0.35,1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,deck,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,deck,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,0.35,1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,0.35,1.1,1.25,nose,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,nose,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,nose,runner_L,0
+upper cart isolated,0.35,1.1,1.25,nose,runner_R,0
+upper cart isolated,0.35,1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,0.35,1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,0.35,1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,pad,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,pad,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,pad,runner_L,0
+upper cart isolated,0.35,1.1,1.25,pad,runner_R,0
+upper cart isolated,0.35,1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,rear,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,rear,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,rear,runner_L,0
+upper cart isolated,0.35,1.1,1.25,rear,runner_R,0
+upper cart isolated,0.35,1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,side1,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,0.35,1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,0.35,1.1,1.25,sidepad1,J24_rearL0,0
+upper cart isolated,0.35,1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0.35,1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,0.35,1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0.35,1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,H20,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,H20,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,H20,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,H20,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,base,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,base,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,base,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,base,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,base,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,base,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,deck,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,deck,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,nose,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,nose,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,nose,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,nose,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,pad,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,pad,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,pad,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,pad,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,rear,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,rear,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,rear,runner_L,0
+upper cart isolated,0.65,-1.1,1.25,rear,runner_R,0
+upper cart isolated,0.65,-1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,0.65,-1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,side1,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,0.65,-1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,0.65,-1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0.65,-1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,0.65,-1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0.65,-1.1,1.25,toppad1_-65,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,H20,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,H20,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,H20,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,H20,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,H20,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,H20,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,H20,runner_L,0
+upper cart isolated,0.65,1.1,1.25,H20,runner_R,0
+upper cart isolated,0.65,1.1,1.25,base,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,base,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,base,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,base,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,base,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,base,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,base,runner_L,0
+upper cart isolated,0.65,1.1,1.25,base,runner_R,0
+upper cart isolated,0.65,1.1,1.25,deck,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,deck,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,deck,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,deck,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,runner_L,0
+upper cart isolated,0.65,1.1,1.25,heel_rest,runner_R,0
+upper cart isolated,0.65,1.1,1.25,nose,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,nose,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,nose,runner_L,0
+upper cart isolated,0.65,1.1,1.25,nose,runner_R,0
+upper cart isolated,0.65,1.1,1.25,nose_rest,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,nose_rest,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,nose_rest,runner_L,0
+upper cart isolated,0.65,1.1,1.25,nose_rest,runner_R,0
+upper cart isolated,0.65,1.1,1.25,pad,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,pad,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,pad,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,pad,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,pad,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,pad,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,pad,runner_L,0
+upper cart isolated,0.65,1.1,1.25,pad,runner_R,0
+upper cart isolated,0.65,1.1,1.25,rear,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,rear,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,rear,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,rear,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,rear,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,rear,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,rear,runner_L,0
+upper cart isolated,0.65,1.1,1.25,rear,runner_R,0
+upper cart isolated,0.65,1.1,1.25,side-1,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,side-1,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,side-1,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,side1,J24_rearL0,0
+upper cart isolated,0.65,1.1,1.25,side1,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,side1,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,sidepad-1,J24_rearR0,0
+upper cart isolated,0.65,1.1,1.25,sidepad-1,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,sidepad-1,cheek_-1,0
+upper cart isolated,0.65,1.1,1.25,sidepad1,T8_L1_rear_L,0
+upper cart isolated,0.65,1.1,1.25,sidepad1,cheek_1,0
+upper cart isolated,0.65,1.1,1.25,toppad-1_-65,T8_L1_rear_R,0
+upper cart isolated,0.65,1.1,1.25,toppad1_-65,T8_L1_rear_L,0

@@ -1,0 +1,21 @@
+stage,lane,setback_mm,close,hits,witnesses,release
+installed,radial,12.5,3,1,G28_R_web-1 9.26452 mm3,0
+installed,negative_tangent_260,12.5,8,1,G28_R_web-1 9.26452 mm3,0
+before_shoulder_and_T8_U2,radial,12.5,2,0,,0
+before_shoulder_and_T8_U2,negative_tangent_260,12.5,7,0,,0
+installed,radial,13.5,3,1,G28_R_web-1 9.26452 mm3,0
+installed,negative_tangent_260,13.5,8,1,G28_R_web-1 9.26452 mm3,0
+before_shoulder_and_T8_U2,radial,13.5,2,0,,0
+before_shoulder_and_T8_U2,negative_tangent_260,13.5,7,0,,0
+installed,radial,16,3,1,G28_R_web-1 9.26452 mm3,0
+installed,negative_tangent_260,16,8,1,G28_R_web-1 9.26452 mm3,0
+before_shoulder_and_T8_U2,radial,16,2,0,,0
+before_shoulder_and_T8_U2,negative_tangent_260,16,7,0,,0
+installed,radial,20,3,1,G28_R_web-1 9.26452 mm3,0
+installed,negative_tangent_260,20,8,1,G28_R_web-1 9.26452 mm3,0
+before_shoulder_and_T8_U2,radial,20,2,0,,0
+before_shoulder_and_T8_U2,negative_tangent_260,20,7,0,,0
+installed,radial,25,3,1,G28_R_web-1 9.26452 mm3,0
+installed,negative_tangent_260,25,8,1,G28_R_web-1 9.26452 mm3,0
+before_shoulder_and_T8_U2,radial,25,2,0,,0
+before_shoulder_and_T8_U2,negative_tangent_260,25,7,0,,0

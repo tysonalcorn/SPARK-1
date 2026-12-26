@@ -1,0 +1,22 @@
+id,part,A_qty,B_qty,C_qty,unit,reference_USD,pricing_group,condition,canonical,A_ext_USD,B_ext_USD,C_ext_USD,date,reference
+P1,BOOANT 48V 30Ah PVC 50A SB50 with OEM charge kit,2,1,3,kit,649.99,installed comparison,product reference option price and charger inclusion open,EXCLUDED,1299.98,649.99,1949.97,2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc
+P2,RELiON InSight 48V LT,0,1,0,pack,1249.95,installed comparison,bolted service only,EXCLUDED,NA,1249.95,NA,2026-12-26,https://www.relionbattery.com/products/lithium/insight-48v-30ah-lt
+P3,Lester Summit II 650W ring lead,0,1,0,offboard charger,643.50,installed comparison,profile and LT verification required,EXCLUDED,NA,643.50,NA,2026-12-26,https://evdrives.com/product/lester-golf-cart-charger-36v-48v-18a-with-ring-terminal-connections-summit-ii-650w-bluetooth/
+R1,MEAN WELL RSD-300C-24,1,1,1,unit,203.97,installed comparison,extra D control rail independent of U,EXCLUDED,203.97,203.97,203.97,2026-12-26,https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/
+R2,MEAN WELL RSD-500C-48,1,1,1,unit,294.71,EE46 retained,relocated to side,EXCLUDED,294.71,294.71,294.71,2026-12-26,https://us.rs-online.com/product/mean-well/rsd-500c-48/72028529/
+R3,MEAN WELL RSD-150C-24,1,1,1,unit,120.57,EE46 retained,keep upper original,EXCLUDED,120.57,120.57,120.57,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-150c-24
+R4,MEAN WELL RSD-60L-5,1,1,1,unit,55.99,EE46 retained,keep upper original,EXCLUDED,55.99,55.99,55.99,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-60l-5
+D1,MTA WDG135E-BWW,4,4,4,unit,TBD,held,existing drive geometry reference,EXCLUDED,TBD,TBD,TBD,2026-12-26,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf
+D2,Technosoft P025.027.E201,4,4,4,unit,TBD,held,drive data and cooling open,EXCLUDED,TBD,TBD,TBD,2026-12-26,https://technosoftmotion.com/wp-content/uploads/P025.027.E201.DSH_.10G.pdf
+D3,Sensata GX11TAC,4,4,6,unit,TBD,held,incremental center and remote enclosure unresolved,EXCLUDED,TBD,TBD,TBD,2026-12-26,https://www.sensata.com/sites/default/files/a/sensata-gigavac-gx11-series-open-contactors-datasheet.pdf
+D4,Isolated monitor branch fuse precharge bleed and protection,2,2,3,source set,TBD,held,40V cut and regen load required,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D5,Independent wheel restraint with feedback,4,4,4,station,TBD,held,mass and power allowances only,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D6,Independent regen clamp and sink,1,1,2,traction set,TBD,held,include full and absent pack,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D7,Controller cold plates plus covers and harness,1,1,1,system,TBD,held,loom qualification open,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D8,Safety controls STO monitoring independent manual restart,1,1,1,system,TBD,held,common fault shutdown and drive arbitration,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D9,Dedicated B30 sealed removable metal saddle and lead set,2,1,3,assembly,TBD,held,clearance gauges only,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open
+D10,LT service saddle and shrouded terminals,0,1,0,assembly,TBD,held,extraction hold,EXCLUDED,NA,TBD,NA,2026-12-26,study allowance open
+L1,Kendrion size 09 SL brake with hub,1,1,1,assembly,TBD,L24 retained study,retention fails omit duplicate hub expense,EXCLUDED,TBD,TBD,TBD,2026-12-26,https://www.kendrion.com/fileadmin/user_upload/Downloads/Brochures_and_Flyers/Industrial_Brakes/brochure-spring-applied-brake-servo-slim-line.pdf
+S1,Extra B30 complete kit for one reserve set,2,1,3,kit,649.99,spare,sensitivity only including charger no separate charger sum,EXCLUDED,1299.98,649.99,1949.97,2026-12-26,https://booant.com/products/48v-30ah-ebike-battery-pvc
+S2,Extra LT pack,0,1,0,pack,1249.95,spare,service only share matched charger,EXCLUDED,NA,1249.95,NA,2026-12-26,https://www.relionbattery.com/products/lithium/insight-48v-30ah-lt
+T1,Externally anchored dual capture gauge,1,1,1,workshop fixture,TBD,excluded test only,one side at a time,EXCLUDED,TBD,TBD,TBD,2026-12-26,study allowance open

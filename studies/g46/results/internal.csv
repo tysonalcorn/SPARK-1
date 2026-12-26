@@ -1,0 +1,145 @@
+label,key,other,mm3,hit,release
+internal,K29_nut_L0,K29_bolt_L0,0,0,0
+internal,K29_low_L0,K29_bolt_L0,0,0,0
+internal,K29_top_L0,K29_bolt_L0,0,0,0
+internal,K29_nut_L1,K29_bolt_L1,0,0,0
+internal,K29_low_L1,K29_bolt_L1,0,0,0
+internal,K29_top_L1,K29_bolt_L1,0,0,0
+internal,K29_nut_R0,K29_bolt_R0,0,0,0
+internal,K29_low_R0,K29_bolt_R0,0,0,0
+internal,K29_top_R0,K29_bolt_R0,0,0,0
+internal,K29_nut_R1,K29_bolt_R1,0,0,0
+internal,K29_low_R1,K29_bolt_R1,0,0,0
+internal,K29_top_R1,K29_bolt_R1,0,0,0
+internal,L_rail,K29_bolt_L0,0,0,0
+internal,L_rail,K29_low_L0,0,0,0
+internal,L_rail,K29_bolt_L1,0,0,0
+internal,L_rail,K29_low_L1,0,0,0
+internal,Laft_0_bolt,L_rail,0,0,0
+internal,Laft_0_plug,Laft_body,0,0,0
+internal,Laft_1_bolt,L_rail,0,0,0
+internal,Laft_1_plug,Laft_body,0,0,0
+internal,Lfore_0_bolt,L_rail,0,0,0
+internal,Lfore_0_plug,Lfore_body,0,0,0
+internal,Lfore_1_bolt,L_rail,0,0,0
+internal,Lfore_1_plug,Lfore_body,0,0,0
+internal,R_rail,K29_bolt_R0,0,0,0
+internal,R_rail,K29_low_R0,0,0,0
+internal,R_rail,K29_bolt_R1,0,0,0
+internal,R_rail,K29_low_R1,0,0,0
+internal,Raft_0_bolt,R_rail,0,0,0
+internal,Raft_0_plug,Raft_body,0,0,0
+internal,Raft_1_bolt,R_rail,0,0,0
+internal,Raft_1_plug,Raft_body,0,0,0
+internal,Rfore_0_bolt,R_rail,0,0,0
+internal,Rfore_0_plug,Rfore_body,0,0,0
+internal,Rfore_1_bolt,R_rail,0,0,0
+internal,Rfore_1_plug,Rfore_body,0,0,0
+internal,Lwall,K29_bolt_L0,0,0,0
+internal,Lwall,K29_bolt_L1,0,0,0
+internal,Lwall,L_rail,0,0,0
+internal,Lwall,Laft_0_bolt,0,0,0
+internal,Lwall,Laft_0_plug,0,0,0
+internal,Lwall,Laft_1_bolt,0,0,0
+internal,Lwall,Laft_1_plug,0,0,0
+internal,Lwall,Lfore_0_bolt,0,0,0
+internal,Lwall,Lfore_0_plug,0,0,0
+internal,Lwall,Lfore_1_bolt,0,0,0
+internal,Lwall,Lfore_1_plug,0,0,0
+internal,Lwall,transverse_0,0,0,0
+internal,Lwall,transverse_1,0,0,0
+internal,Lbackup_stub,Lwall,0,0,0
+internal,Lbackup_inboard,Lwall,0,0,0
+internal,Lbackup_inboard,Lbackup_stub,0,0,0
+internal,Lbackup_HTH,Lbackup_stub,0,0,0
+internal,Lbackup_end,Lbackup_stub,0,0,0
+internal,Lbackup_end,Lbackup_HTH,0,0,0
+internal,Lbackup_end,Lbackup_keeper,0,0,0
+internal,Ltie_0_26,transverse_0,0,0,0
+internal,Ltie_0_26,Lwall,0,0,0
+internal,Ltie_0_54,transverse_0,0,0,0
+internal,Ltie_0_54,Lwall,0,0,0
+internal,Ltie_1_26,transverse_1,0,0,0
+internal,Ltie_1_26,Lwall,0,0,0
+internal,Ltie_1_54,transverse_1,0,0,0
+internal,Ltie_1_54,Lwall,0,0,0
+internal,Rwall,K29_bolt_R0,0,0,0
+internal,Rwall,K29_bolt_R1,0,0,0
+internal,Rwall,R_rail,0,0,0
+internal,Rwall,Raft_0_bolt,0,0,0
+internal,Rwall,Raft_0_plug,0,0,0
+internal,Rwall,Raft_1_bolt,0,0,0
+internal,Rwall,Raft_1_plug,0,0,0
+internal,Rwall,Rfore_0_bolt,0,0,0
+internal,Rwall,Rfore_0_plug,0,0,0
+internal,Rwall,Rfore_1_bolt,0,0,0
+internal,Rwall,Rfore_1_plug,0,0,0
+internal,Rwall,transverse_0,0,0,0
+internal,Rwall,transverse_1,0,0,0
+internal,Rbackup_stub,Rwall,0,0,0
+internal,Rbackup_inboard,Rwall,0,0,0
+internal,Rbackup_inboard,Rbackup_stub,0,0,0
+internal,Rbackup_HTH,Rbackup_stub,0,0,0
+internal,Rbackup_end,Rbackup_stub,0,0,0
+internal,Rbackup_end,Rbackup_HTH,0,0,0
+internal,Rbackup_end,Rbackup_keeper,0,0,0
+internal,Rtie_0_26,transverse_0,0,0,0
+internal,Rtie_0_26,Rwall,0,0,0
+internal,Rtie_0_54,transverse_0,0,0,0
+internal,Rtie_0_54,Rwall,0,0,0
+internal,Rtie_1_26,transverse_1,0,0,0
+internal,Rtie_1_26,Rwall,0,0,0
+internal,Rtie_1_54,transverse_1,0,0,0
+internal,Rtie_1_54,Rwall,0,0,0
+installed tools,Ltie_0_26,Laft_tread,0,0,0
+installed tools,Ltie_0_54,Laft_tread,0,0,0
+installed tools,Ltie_1_26,Lfore_body,0,0,0
+installed tools,Ltie_1_26,Lfore_tread,0,0,0
+installed tools,Ltie_1_54,Lfore_body,0,0,0
+installed tools,Ltie_1_54,Lfore_tread,327.81925967,1,0
+installed tools,Rtie_0_26,Raft_tread,0,0,0
+installed tools,Rtie_0_54,Raft_tread,0,0,0
+installed tools,Rtie_1_26,Rfore_body,0,0,0
+installed tools,Rtie_1_26,Rfore_tread,0,0,0
+installed tools,Rtie_1_54,Rfore_body,0,0,0
+installed tools,Rtie_1_54,Rfore_tread,327.81925967,1,0
+station tools,Laft_0_driver,L_rail,0,0,0
+station tools,Laft_1_driver,L_rail,0,0,0
+station tools,Lfore_0_driver,L_rail,0,0,0
+station tools,Lfore_1_driver,L_rail,0,0,0
+station tools,Raft_0_driver,R_rail,0,0,0
+station tools,Raft_1_driver,R_rail,0,0,0
+station tools,Rfore_0_driver,R_rail,0,0,0
+station tools,Rfore_1_driver,R_rail,0,0,0
+station tools,Laft_0_mate,Laft_body,0,0,0
+station tools,Laft_0_mate,Lwall,0,0,0
+station tools,Laft_1_mate,Laft_body,0,0,0
+station tools,Laft_1_mate,Lwall,0,0,0
+station tools,Lfore_0_mate,Lfore_body,0,0,0
+station tools,Lfore_0_mate,Lwall,0,0,0
+station tools,Lfore_1_mate,Lfore_body,0,0,0
+station tools,Lfore_1_mate,Lwall,0,0,0
+station tools,Raft_0_mate,Raft_body,0,0,0
+station tools,Raft_0_mate,Rwall,0,0,0
+station tools,Raft_1_mate,Raft_body,0,0,0
+station tools,Raft_1_mate,Rwall,0,0,0
+station tools,Rfore_0_mate,Rfore_body,0,0,0
+station tools,Rfore_0_mate,Rwall,0,0,0
+station tools,Rfore_1_mate,Rfore_body,0,0,0
+station tools,Rfore_1_mate,Rwall,0,0,0
+station tools,Laft_0_face-1,Lwall,0,0,0
+station tools,Laft_0_face1,Lwall,0,0,0
+station tools,Laft_1_face-1,Lwall,0,0,0
+station tools,Laft_1_face1,Lwall,0,0,0
+station tools,Lfore_0_face-1,Lwall,0,0,0
+station tools,Lfore_0_face1,Lwall,0,0,0
+station tools,Lfore_1_face-1,Lwall,0,0,0
+station tools,Lfore_1_face1,Lwall,0,0,0
+station tools,Raft_0_face-1,Rwall,0,0,0
+station tools,Raft_0_face1,Rwall,0,0,0
+station tools,Raft_1_face-1,Rwall,0,0,0
+station tools,Raft_1_face1,Rwall,0,0,0
+station tools,Rfore_0_face-1,Rwall,0,0,0
+station tools,Rfore_0_face1,Rwall,0,0,0
+station tools,Rfore_1_face-1,Rwall,0,0,0
+station tools,Rfore_1_face1,Rwall,0,0,0

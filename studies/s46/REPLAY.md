@@ -1,0 +1,38 @@
+# S46 review reproduction
+
+All data are digital comparisons. Save the downloaded package intact. Use a separate working copy for script replay. Work from studies/s46, with Python 3.12, CadQuery 2.7, OpenCascade, NumPy and Pillow unless specified. No connected hardware is needed. Dimensions are mm, masses kg unless noted. Native archives contain order.txt and assembly.brep, with exactly one solid per line, in order.
+
+## Read the two models
+
+* The [study model](results/S46-full.zip) has 2,035 records, SHA-256 70772036e3aba338971540f8f2e038910d70fc0bcb636e705dd1d5c0b4af9fc8. Import all six files in exchange with the original global origin, millimetres and no recentering. Core-only gives the chassis view. [exchange.csv](results/exchange.csv) maps each STEP module’s local, zero-based ordinal to the body name. The native D24 exclusion and S25 prop are excluded from STEP and presentation only. The 56 extra display regions subdivide faces for color and do not add mass.
+* The [alternative](split/S46-split.zip) has 2,063 records. Use it alone. The 48-solid [supplemental STEP](split/split.step) is a substitution set. Before adding it to the six STEP modules, retire exactly the 20 IDs with replaces_id = 1 in [split-step.csv](results/split-step.csv). The 28 additional IDs include two terminal reservations, L_space and R_space. No loose drive-pack gauge, retrieval aid, fixture, extra shoulder or variant receiver is installed in either assembly.
+* The assembly maps refer to bodies, not purchasable components. Compare the [assignment ledger](ledger/joined-ids.csv), [signed changes](split/check/split-delta.csv), [cost crosswalk](delta.csv) and [pack study](split/README.md). Supplier-dimensional solids are original envelopes and omit details. The 500 g load is a numerical challenge, independent of the CAD prop.
+
+## Reproduce the checks
+
+1. Run `python3 -B audit.py` offline to check the release exclusions, maps, preserved failures and STL edge multiplicity. Add `--native` to validate all parked solids and replay the assembly against the saved BREP. Run `python3 -B exchange.py` to import all six STEP modules and generate readback metrics. All published STEP bodies reimported valid. Insertion order, volumes and bounds are compared, not regenerated timestamps.
+2. The authoritative component inputs are parts/carried.zip, insert.zip, jaw.zip, pods.zip and return.zip. Run `python3 -B assembly.py` on a scratch copy to rebuild. ZIP timestamps and kernel numbering may differ. Hash checks in pinned independent replays use the unchanged distributed archives. stage.py and pre.py are provenance extractors for the exact producer files named by their digests, unnecessary for normal review. Original G46 vehicle, panel and driver hashes are recorded in stage.py. parts/platform.zip is the intermediate door/rotor overlay for the pre-shell register only.
+3. Run `python3 -B pods.py`, then pod_access.py, staging.py, service.py and adverse.py in the same way. The first two use actual panel geometry and lateral separation. staging.py checks full equipment before and after access exclusions, including the split cheeks against the 2,035-record body. service.py uses conservative moving boxes for the entire straight stroke against stationary solids. A box collision flags further review, not proof that a real part binds. Use -B for all scripts. The original [loop proof](loop/README.md) is an upstream S45 study and its source archive is required only for that older replay. The newer checks use this package directly.
+4. Run `python3 -B splitfit.py` to reproduce the six revised crowns from the reference solids. Then `python3 -B splitcheck.py` exports the substituted variant, validates all changed solids against it and challenges service access. Run routes.py for separate hypothetical bend gauges. split/check is a second, independently scripted overlay check. Its original G46 archive input is optional for reviewing the saved results. The [separate traction study](traction/README.md) uses the same S46 reference. Run its scripts in traction, leaving its alternative assemblies separate.
+5. The collar, positive and ledger folders include their own replay notes. The mechanical screen extracts in mechanics and original G46 rail/mount files in split were compared with the frozen mechanical package. They are upstream assumptions, not newly tested capacity.
+6. print/plates.py and split/plates.py expect a spare first argument and a second argument pointing at the local OrcaSlicer 2.5.4 Linux extraction and profile-N.json files specified by [hash](print/profiles.csv). The scripts verify hashes. They export oriented meshes, use fresh temporary directories and produce dry-run summaries, never transfer jobs. No machine profiles, firmware, toolpaths or supplier files are redistributed.
+7. For the studio views, make ../../work/frames in the working copy. Run mesh.py and then `blender -b -t 5 -P studio.py -- 14 1650 skin,frame,side,rear`. Run `python3 sheets.py ../../work/frames`. Create the second local cache via `python3 supplement.py --mesh`, then `S46_ALT=1 blender -b -t 5 -P studio.py -- 8 1260 skin,frame` followed by splitpanel.py. Use only the local cache freshly generated by these scripts. Blender Cycles views share an orthographic 1,450 mm field height. Matching direction is (1, −0.78, 0.245), aimed at (22, −18, 591). Side and rear share the scale.
+8. For the assembly figures run `g++ -std=c++17 -O3 -fPIC -shared depth.cpp -o ../../work/frames/depth.so`, then views.py and drawing.py with ReportLab, fontconfig and DejaVu Sans. The technical views use true hidden-surface projection of selected CAD groups. Offsets separate the components for identification, not lift or assembly instructions. All illustrations are original SPARK-1 model views.
+
+## Combined S46-D fit
+
+Read [the second electrical comparison](split/electrical-alternate.zip) directly as 2,077 solids. It replaces the two terminal reserves in the 2,063-solid split case by the 16 solid [EE47-D exchange](split/electrical.step) in [order](results/electrical-map.csv). Do not import the obsolete aft covers, side by side H20s, or a separate controller plate. For an optional replay set SOURCE to a scratch directory holding SPARK-1-EE47-review.zip, then run `python3 -B eejoint.py` and `python3 -B account.py`. The source ZIP needs exactly the digest below. This assembly omits the old lead study. In the render workspace run splitplate.py for the earlier corridor comparison and wireplate.py for the current terminal overlay. The actual views are separately labeled. Table rows in [electrical-check](results/electrical-check.csv) use the first two axes of offset as outward and vertical. Omitted connector contacts do not exempt the gland from intersection testing.
+
+## Evidence pins
+
+| Input | SHA-256 |
+|---|---|
+| EE47 supplemental electrical | cb3734baf25949587e046c03c0b27e0b5b336dd5626fc36b0fca8c5243dd5e6a |
+| G46 frozen mechanical set | 58b40cb753494d4b8cce69b0f10ccc24ce212d967f26e827e07586203b6ed4b3 |
+| L24 review | a73fca1ec8e82d836b8e1b8a1d322f4b5fe50d1e98f7102de4f124d52d7a08ce |
+| L24 common joint | 04184dc9c54ccff3357e81e1288eb95106be9449d3edb7e30a4e44885482bbed |
+| EE46A review | e751afed8d9888c8adbcd3b400eb54d46b76571c01e33422e30b16bc3a7ed420 |
+| G45 dimensions and grip | da3f706ebae9e1cf98c349aaa32c97afa5fd4eb3ab9d8dd4dc1f4633a0428136 |
+
+Original engineering work follows the SPARK-1 MIT license. The project’s original design, dimensionally modeled envelopes and material assumptions convey no rights to vendor assets, performance certification or manufacturing approval. Names and sources identify comparisons. Canonical S30 and its procurement register remain unchanged.
+

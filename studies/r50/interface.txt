@@ -1,0 +1,35 @@
+Native 2035 2063 2077 new from split 16
+16 EE47-D reservations match bounds and volume of S46 STEP and BREP
+Seated 16 no common volume above 0.0001 mm3
+Counterfactual A locations in mass only 24 kg 4.842
+Inherited gauge conflicts pairs/added/retained 137 17 29 [('iGVD0', 'H20', 304266.0), ('iGVD1', 'H20', 304266.0), ('iGVD2', 'H20', 304266.0), ('iGVD3', 'H20', 304266.0), ('J0-1', 'H20', 113699.4), ('J01', 'H20', 113699.4), ('J1-1', 'H20', 113699.4), ('J11', 'H20', 113699.4), ('J2-1', 'H20', 113699.4)]
+L gland x/z + overlap mm3 [(0, 0, 0), (0, 1, 0), (0, 1.01, 0.06983), (1, 1, 0), (0, 2, 68.32797), (2, 0, 68.32797), (2, 2, 136.65594), (-2, -2, 136.65594)]
+Lgland min distances [('Lloom', 1.0), ('W9_L_tail_crown', 33.2)]
+Lguard min distances [('Lflag-1193', 2.0), ('Lflag-1242', 2.0), ('Lflag1193', 2.0), ('Lflag1242', 2.0), ('Lloom', 2.0), ('W9_L_mid_crown', 4.2), ('W9_L_nose_crown', 4.2), ('W9_L_tail_crown', 4.2)]
+L offset all except mate [(-2, {'Lgland': 68.328}), (2, {'Lgland': 68.328})]
+L demate Y travel 43 {}
+L demate Y travel 54 {}
+L_post-41_M4_191 access {'La_1290': 2144.9538}
+L_post-41_M4_245 access {'La_1290': 2144.9538}
+L_post57_M4_191 access {'Lf_1290': 2144.9538}
+L_post57_M4_245 access {'Lf_1290': 2144.9538}
+La_1290 up 106 {}
+La_1290 then out 350 {}
+Lf_1290 up 106 {}
+Lf_1290 then out 350 {}
+L empty tray clear box {}
+R gland x/z + overlap mm3 [(0, 0, 0), (0, 1, 0), (0, 1.01, 0.06983), (1, 1, 0), (0, 2, 68.32797), (2, 0, 68.32797), (2, 2, 136.65594), (-2, -2, 136.65594)]
+Rgland min distances [('Rloom', 1.0), ('W9_R_tail_crown', 33.2)]
+Rguard min distances [('Rflag-1193', 2.0), ('Rflag-1242', 2.0), ('Rflag1193', 2.0), ('Rflag1242', 2.0), ('Rloom', 2.0), ('W9_R_mid_crown', 4.2), ('W9_R_nose_crown', 4.2), ('W9_R_tail_crown', 4.2)]
+R offset all except mate [(-2, {'Rgland': 68.328}), (2, {'Rgland': 68.328})]
+R demate Y travel 43 {}
+R demate Y travel 54 {}
+R_post-41_M4_191 access {'Ra_1290': 2144.9538}
+R_post-41_M4_245 access {'Ra_1290': 2144.9538}
+R_post57_M4_191 access {'Rf_1290': 2144.9538}
+R_post57_M4_245 access {'Rf_1290': 2144.9538}
+Ra_1290 up 106 {'S25_-72_417_M5x55': 74.8102, 'S25_line': 2750.5272, 'S45_M4x30_0': 97.192, 'S45_M4x30_2': 97.192, 'S45_insert_0': 23.3233, 'S45_insert_2': 23.3233, 'S45_perch': 342.233, 'S46_rear': 22803.3801, 'S46_return': 9099.5201}
+Ra_1290 then out 350 {'S25_-72_417_M5x55': 74.8102, 'S25_line': 2750.5272, 'S25_saddle': 362.0, 'S45_M4x30_0': 97.192, 'S45_M4x30_2': 97.192, 'S45_insert_0': 23.3233, 'S45_insert_2': 23.3233, 'S45_perch': 342.233, 'S46_rear': 22803.3801, 'S46_return': 14961.4348}
+Rf_1290 up 106 {'S25_72_417_M5x55': 74.8102, 'S25_cap': 1863.6036, 'S25_clip_M3_414': 60.7119, 'S25_lid_M2x12_0': 58.1132, 'S25_lid_M2x12_1': 58.1132, 'S25_line': 2682.1442, 'S25_saddle': 9725.4261, 'S45_perch': 346.3168, 'S46_return': 2862.2613}
+Rf_1290 then out 350 {'S25_72_417_M5x55': 74.8102, 'S25_cap': 1863.6036, 'S25_clip_M3_414': 60.7119, 'S25_lid_M2x12_0': 58.1132, 'S25_lid_M2x12_1': 58.1132, 'S25_line': 4687.6213, 'S25_open_end': 1799.2918, 'S25_saddle': 19816.4261, 'S45_perch': 346.3168, 'S46_return': 27467.6668}
+R empty tray clear box {}

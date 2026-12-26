@@ -1,0 +1,37 @@
+Original mounted, loaded fixture scene, STEP views 2138 95 33 36 64
+Base sum, removed, substituted, final [106.65730620000001, 9.492028656277766, -15.088932207780154, 351.2629078728519] [7.38203739, -4.730372391042016, 250.23454632793636, 256.2844691287048] [8.092153249999999, 20.270894005160667, 253.8694838881392, 257.77984627154615] [107.4671584, 11.423223821979782, -12.823928829754328, 350.81540965407805]
+D0deck removed material mm3 1728.0
+Dfore_cover removed material mm3 10667.342
+EE48 substituted scene incl stub, no L25 skin replacement 2140
+x (-282.0, 'W9_L_tail_door') (348.0, 'TR_pan') 630.0
+y (-357.2, 'Ulid_M4_0') (357.2, 'Dlid_M4_5') 714.4
+z (0.0, 'Laft_tread') (1219.2, 'H9_Integral_antenna_cap') 1219.2
+0 occurrence-box projection (-357.2, 'Ulid_M4_0') (357.2, 'Dlid_M4_5') centered margin beyond 25 24.2 fixed-origin 24.2
+5 occurrence-box projection (-374.3550644640922, 'Uaft_cover') (379.8458762571947, 'Dfore_cover') centered margin beyond 25 4.3 fixed-origin 1.554
+-5 occurrence-box projection (-379.8458762571947, 'Ufore_cover') (374.3550644640922, 'Daft_cover') centered margin beyond 25 4.3 fixed-origin 1.554
+6 occurrence-box projection (-377.52808880693357, 'Uaft_cover') (384.1133819927957, 'Dfore_cover') centered margin beyond 25 0.579 fixed-origin -2.713
+-6 occurrence-box projection (-384.1133819927957, 'Ufore_cover') (377.52808880693357, 'Daft_cover') centered margin beyond 25 0.579 fixed-origin -2.713
+10 occurrence-box projection (-389.0610608458445, 'Uaft_cover') (400.00089603886113, 'Dfore_cover') centered margin beyond 25 -13.131 fixed-origin -18.601
+-10 occurrence-box projection (-400.00089603886113, 'Ufore_cover') (389.0610608458445, 'Daft_cover') centered margin beyond 25 -13.131 fixed-origin -18.601
+park [] stub []
+moving end verified 64 fixture moving 6 stationary 25
+17 nominal clear states
+offset -0.35 0 [('lug_flat-129', 'D0bed', 11.7596), ('lug_flat-113', 'D0bed', 11.7596), ('lug_flat81', 'D0bed', 11.7596), ('lug_flat97', 'D0bed', 11.7596), ('M4_-159_315_211', 'D0bed', 6.2589), ('M4_185_315_211', 'D0bed', 6.2589), ('floor', 'D0bed', 2271.2725), ('floor', 'D0back0', 0.5358), ('floor', 'D0back1', 0.5358), ('floor', 'Dwing-47_bed312', 4.811), ('floor', 'Dwing47_bed312', 4.811)]
+offset -0.35 160 [('floor', 'main-49_rail', 2.7629), ('floor', 'main49_rail', 2.7629)]
+offset -0.35 240 [('floor', 'main-49_rail', 2.7629), ('floor', 'main49_rail', 2.7629)]
+offset 0.35 0 [('M4_-159_184_211', 'D0bed', 8.2502), ('M4_185_184_211', 'D0bed', 8.2502), ('floor', 'D0bed', 1723.6472), ('floor', 'Dwing-47_bed192', 5.325), ('floor', 'Dwing47_bed192', 5.325)]
+offset 0.35 160 [('floor', 'D0bed', 341.1356)]
+offset 0.35 240 []
+first floor hit bracket deg D0bed 0.18367309570312496 0.18368377685546872
+first floor hit bracket deg D0back1 -5.340576171874999e-05 -6.408691406249999e-05
+first floor hit bracket deg Dwing47_bed312 -0.2280426025390625 -0.22805328369140626
+lead x sensitivity -4 [('lead', 'deck', 16.6849)]
+lead x sensitivity -3.1 [('lead', 'deck', 0.5358)]
+lead x sensitivity -3 []
+lead x sensitivity -2 []
+lead x sensitivity 0 []
+lead x sensitivity 2 []
+lead x sensitivity 3 []
+lead x sensitivity 3.1 [('lead', 'deck', 0.5358)]
+lead x sensitivity 4 [('lead', 'deck', 16.6849)]
+unsupported overhang onset y motion mm 85.1305161118608

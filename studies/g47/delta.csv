@@ -1,0 +1,41 @@
+"id","scope","part","route","qty","unit","currency","pack_qty","order_packs","pack_price","extended","source","note","evidence_date","rollup","release"
+"G47-01","Drive","WDG135E-BWW external control","reference",4,"wheel","TBD","TBD","TBD","TBD","TBD","https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDG135x-katalogV45-EN.pdf","Retain G46 allowances. No brake or dynamic credit.","2026-12-26","EXCLUDED",0
+"G47-02","Drive","P025.027.E201 iGVD71 BX-CAN-STO","reference",4,"controller","TBD","TBD","TBD","TBD","TBD","https://technosoftmotion.com/wp-content/uploads/P025.027.E201.DSH_.10G.pdf","EE47-A line. Mounts and cooling open.","2026-12-26","EXCLUDED",0
+"G47-03","Arm","HJ2-90F101D24-BK-EC","reference",1,"joint","USD",1,1,859,"859.00","https://store.leadshine.com/products/hj2-90f101d24-bk-ec-harmonic-integrated-actuator","G46 comparison. Replaces shoulder only. No arrest credit.","2026-12-26","EXCLUDED",0
+"G47-04","Power","BOOANT 13S6P Samsung 50G 48V 30Ah","reference",2,"pack","USD",1,2,649.99,"1299.98","https://booant.com/products/48v-30ah-ebike-battery-pvc","EE47-A upper and traction independent. No concurrent output or charger approval.","2026-12-26","EXCLUDED",0
+"G47-05","Power","RSD-300C-24 additional D-only","reference",1,"converter","USD",1,1,203.97,"203.97","https://us.rs-online.com/product/mean-well/rsd-300c-24/70273000/","EE47-A increment. Derating TBD.","2026-12-26","EXCLUDED",0
+"G47-06","Power","GX11 plus branch protection","hold",4,"contactor","TBD","TBD","TBD","TBD","TBD","https://www.sensata.com/sites/default/files/a/sensata-gigavac-gx11-series-open-contactors-datasheet.pdf","Two pairs in mass model only. No pocket or DC fault proof.","2026-12-26","EXCLUDED",0
+"G47-07","Power","Boot and strain relief","hold",4,"port","TBD","TBD","TBD","TBD","TBD","results/ports.step","Two discharge and two charge gauges. No live exchange.","2026-12-26","EXCLUDED",0
+"G47-08","Power","Dielectric cradle and straps","hold",2,"set","TBD","TBD","TBD","TBD","TBD","results/box.step","One lower 300 by 140 pad and twin upper 30 by 140 pads per pack. Verify compression.","2026-12-26","EXCLUDED",0
+"G47-09","Mount","Re-bore L and R rails","machine",2,"rail","TBD","TBD","TBD","TBD","TBD","results/box.step","Retain rail. Two bosses and four M6 taps per rail.","2026-12-26","EXCLUDED",0
+"G47-10","Mount","Relieved inner T8 panel","revise",2,"panel","TBD","TBD","TBD","TBD","TBD","results/box.step","Retain support geometry.","2026-12-26","EXCLUDED",0
+"G47-11","Mount","Integral ear 42 x 211 x 57 blank","machine",4,"ear","TBD","TBD","TBD","TBD","TBD","results/box.step","Boss at inner root. 6061-T6 assumption.","2026-12-26","EXCLUDED",0
+"G47-12","Mount","M6 x25 socket head","compare",8,"screw","TBD","TBD","TBD","TBD","TBD","https://www.fastenal.com/product/details/86042","Alternate reference only. Need proof marking.","2026-12-26","EXCLUDED",0
+"G47-13","Mount","Matched guide 167 x 106 custom profile","machine",4,"guide","TBD","TBD","TBD","TBD","TBD","results/guide.step","Two handed guides each tray. Rear bores at 309.","2026-12-26","EXCLUDED",0
+"G47-14","Mount","Al plate 451 x 169 x 3","machine",2,"bed","TBD","TBD","TBD","TBD","TBD","results/guide.step","Corrected datum 309.","2026-12-26","EXCLUDED",0
+"G47-15","Mount","Al plate 451 x 167 x 3","machine",2,"roof","TBD","TBD","TBD","TBD","TBD","results/guide.step","Corrected datum 309.","2026-12-26","EXCLUDED",0
+"G47-16","Mount","M4 x10 flush head","compare",36,"screw","TBD","TBD","TBD","TBD","TBD","results/guide.step","12 per box guides plus 6 per box ears. Countersink gauges.","2026-12-26","EXCLUDED",0
+"G47-17","Mount","Steel gate with lower cover toe","machine",4,"gate","TBD","TBD","TBD","TBD","TBD","results/pod.step","Opposite hands. No loose release.","2026-12-26","EXCLUDED",0
+"G47-18","Mount","M5 x16 socket head","compare",4,"screw","TBD","TBD","TBD","TBD","TBD","results/box.step","Two per bay.","2026-12-26","EXCLUDED",0
+"G47-19","Mount","Bed rear key stops","hold",4,"stop","TBD","TBD","TBD","TBD","TBD","results/box.step","From EE47 A. No attachment selected.","2026-12-26","EXCLUDED",0
+"G47-20","Cart","425 x 150 x 3 Al slide","machine",2,"tray","TBD","TBD","TBD","TBD","TBD","results/box.step","Edges and countersinks unresolved.","2026-12-26","EXCLUDED",0
+"G47-21","Cart","30 x 5 x 93 rear tie","machine",4,"tie","TBD","TBD","TBD","TBD","TBD","results/box.step","M3 ligament insufficiently supported.","2026-12-26","EXCLUDED",0
+"G47-22","Cart","30 x 16 x 93 integral front lug","machine",4,"lug","TBD","TBD","TBD","TBD","TBD","results/draw_lugs.step","Replaces four outward ties. M6 draw point.","2026-12-26","EXCLUDED",0
+"G47-23","Cart","150 x 30 x 4 crown strap","machine",4,"bridge","TBD","TBD","TBD","TBD","TBD","results/box.step","Fastened to ties.","2026-12-26","EXCLUDED",0
+"G47-24","Cart","Side barriers 140 x 32 x 6","hold",4,"bar","TBD","TBD","TBD","TBD","TBD","results/box.step","EE47 A fixed envelopes. Attachment open.","2026-12-26","EXCLUDED",0
+"G47-25","Cart","M3 x10 flat head","hold",16,"screw","TBD","TBD","TBD","TBD","TBD","results/box.step","Inadequate edge and real tool detail.","2026-12-26","EXCLUDED",0
+"G47-26","Cart","M3 x10 socket cap","hold",16,"screw","TBD","TBD","TBD","TBD","TBD","results/box.step","Inadequate edge and real tool detail.","2026-12-26","EXCLUDED",0
+"G47-27","Skin","M4 x14 low head","compare",16,"screw","TBD","TBD","TBD","TBD","TBD","results/pod.step","12 base and 4 vent shells.","2026-12-26","EXCLUDED",0
+"G47-28","Skin","M4 x16 socket cap","compare",4,"screw","TBD","TBD","TBD","TBD","TBD","results/pod.step","Face bar seats.","2026-12-26","EXCLUDED",0
+"G47-29","Skin","Upper service-support riser","machine",2,"riser","TBD","TBD","TBD","TBD","TBD","results/pod.step","Replaces EE47 risers. Attachment open.","2026-12-26","EXCLUDED",0
+"G47-30","Skin","451 x 14 x 11 fascia beam","machine",2,"beam","TBD","TBD","TBD","TBD","TBD","results/pod.step","Recessed fastener seats.","2026-12-26","EXCLUDED",0
+"G47-31","Skin","Low split outer shells","print study",4,"part","TBD","TBD","TBD","TBD","TBD","results/pod.step","Two per side. No slice release.","2026-12-26","EXCLUDED",0
+"G47-32","Skin","Upper vent shells","print study",2,"part","TBD","TBD","TBD","TBD","TBD","results/pod.step","D only.","2026-12-26","EXCLUDED",0
+"G47-33","Guard","352 x184 x4 stepped plinth","machine",1,"plate","TBD","TBD","TBD","TBD","TBD","results/guard.step","Replace earlier plinth.","2026-12-26","EXCLUDED",0
+"G47-34","Guard","19 x12 x141 upright","machine",2,"post","TBD","TBD","TBD","TBD","TBD","results/guard.step","Bench attach before shield.","2026-12-26","EXCLUDED",0
+"G47-35","Guard","M4 x14 socket head","compare",4,"screw","TBD","TBD","TBD","TBD","TBD","results/guard.step","Base of uprights.","2026-12-26","EXCLUDED",0
+"G47-36","Guard","M4 x14 button head","compare",4,"screw","TBD","TBD","TBD","TBD","TBD","results/guard.step","Front mounting.","2026-12-26","EXCLUDED",0
+"G47-37","Guard","88 x216 x187 vented shield","print study",1,"part","TBD","TBD","TBD","TBD","TBD","results/guard.step","PC-blend gauge. Separate dielectric required.","2026-12-26","EXCLUDED",0
+"G47-38","Shop","Captured transfer receiver","fixture only",1,"fixture","TBD","TBD","TBD","TBD","TBD","results/receiver.step","Separate station reversible. Holding and support system still required.","2026-12-26","EXCLUDED",0
+"G47-39","Shop","M6 x36 geometric draw coupler","fixture only",2,"screw","TBD","TBD","TBD","TBD","TBD","results/receiver.step","Part of receiver. Non-preferred length and threads TBD.","2026-12-26","EXCLUDED",0
+"G47-40","Shop","GBA-C impact reference","test only",1,"coupon","TBD","TBD","TBD","TBD","TBD","https://www.minerelastomer.com/product/gba-c/","Single material reference only. No installation allowance.","2026-12-26","EXCLUDED",0

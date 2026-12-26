@@ -1,0 +1,487 @@
+stage,part,against,overlap_mm3
+seated,S46_rear,1678-S25_-72_417_M5x55,0
+seated,S46_rear,1681-S25_-72_445_M5x55,0
+seated,S46_rear,1705-S25_line,0
+seated,S46_rear,S45_insert_0,0
+seated,S46_rear,S45_M4x30_0,0
+seated,S46_rear,S45_insert_1,0
+seated,S46_rear,S45_M4x30_1,0
+seated,S46_rear,1711-S45_perch,0
+seated,S46_return,1685-S25_72_417_M5x55,0
+seated,S46_return,1688-S25_72_445_M5x55,0
+seated,S46_return,1692-S25_103_-278_M3,0
+seated,S46_return,1693-S25_103_-278_nut,0
+seated,S46_return,1694-S25_103_-248_M3,0
+seated,S46_return,1695-S25_103_-248_nut,0
+seated,S46_return,1696-S25_135_-278_M3,0
+seated,S46_return,1697-S25_135_-278_nut,0
+seated,S46_return,1698-S25_135_-248_M3,0
+seated,S46_return,1699-S25_135_-248_nut,0
+seated,S46_return,1700-S25_park_pin,0
+seated,S46_return,1701-S25_pin_nut,0
+seated,S46_return,1702-S25_sleeve,0
+seated,S46_return,1703-S25_tail,0
+seated,S46_return,1705-S25_line,0
+seated,S46_return,1706-S25_open_end,0
+seated,S46_return,1707-S25_clip_M3_414,0
+seated,S46_return,1709-S25_clip_M3_437,0
+seated,S46_return,1782-S25_saddle,0
+seated,S46_return,1783-S25_cap,0
+seated,S46_return,1784-S25_lid_M2x12_0,0
+seated,S46_return,1785-S25_lid_M2x12_1,0
+seated,S46_return,1858-H27_nest,0
+seated,S46_return,1859-H27_key,0
+seated,S46_return,G44_USB_grip,0
+seated,S46_return,S45_insert_2,0
+seated,S46_return,S45_M4x30_2,0
+seated,S46_return,S45_insert_3,0
+seated,S46_return,S45_M4x30_3,0
+seated,S46_return,1711-S45_perch,0
+seated,S46_apron,1828-T26_tie_M5x30_0_0,0
+seated,S46_apron,1829-T26_tie_M5x30_1_0,0
+seated,S46_apron,1830-T26_beam0,0
+seated,S46_apron,1833-T26_tie_M5x30_0_1,0
+seated,S46_apron,1834-T26_tie_M5x30_1_1,0
+seated,S46_apron,1835-T26_beam1,0
+seated,S46_apron,1836-T26_nut_0_0,0
+seated,S46_apron,1837-T26_keeper_M3x20_0_0,0
+seated,S46_apron,1838-T26_flush_M4x10_0_0,0
+seated,S46_apron,1839-T26_nut_0_1,0
+seated,S46_apron,1840-T26_keeper_M3x20_0_1,0
+seated,S46_apron,1841-T26_flush_M4x10_0_1,0
+seated,S46_apron,1842-T26_nut_0_2,0
+seated,S46_apron,1843-T26_keeper_M3x20_0_2,0
+seated,S46_apron,1844-T26_flush_M4x10_0_2,0
+seated,S46_apron,1845-T26_stringer0,0
+seated,S46_apron,1846-T26_nut_1_0,0
+seated,S46_apron,1848-T26_flush_M4x10_1_0,0
+seated,S46_apron,1849-T26_nut_1_1,0
+seated,S46_apron,1851-T26_flush_M4x10_1_1,0
+seated,S46_apron,1852-T26_nut_1_2,0
+seated,S46_apron,1854-T26_flush_M4x10_1_2,0
+seated,S46_apron,1855-T26_stringer1,0
+seated,S46_apron,bezel_M3_1847,0
+seated,S46_apron,bezel_M3_1850,0
+seated,S46_apron,bezel_M3_1853,0
+driver,S45_M4x30_0,1705-S25_line,0
+driver,S45_M4x30_0,1711-S45_perch,0
+driver,S45_M4x30_0,S46_rear,0
+head,S45_M4x30_0,1705-S25_line,0
+head,S45_M4x30_0,1711-S45_perch,0
+head,S45_M4x30_0,S46_rear,0
+shank,S45_M4x30_0,1705-S25_line,0
+shank,S45_M4x30_0,S45_insert_0,0
+shank,S45_M4x30_0,1711-S45_perch,0
+shank,S45_M4x30_0,S46_rear,0
+driver,S45_M4x30_1,1705-S25_line,0
+driver,S45_M4x30_1,1711-S45_perch,0
+driver,S45_M4x30_1,S46_rear,0
+head,S45_M4x30_1,1705-S25_line,0
+head,S45_M4x30_1,1711-S45_perch,0
+head,S45_M4x30_1,S46_rear,0
+shank,S45_M4x30_1,1705-S25_line,0
+shank,S45_M4x30_1,S45_insert_1,0
+shank,S45_M4x30_1,1711-S45_perch,0
+shank,S45_M4x30_1,S46_rear,0
+driver,S45_M4x30_2,1705-S25_line,0
+driver,S45_M4x30_2,1711-S45_perch,0
+driver,S45_M4x30_2,S46_return,0
+head,S45_M4x30_2,1705-S25_line,0
+head,S45_M4x30_2,1711-S45_perch,0
+head,S45_M4x30_2,S46_return,0
+shank,S45_M4x30_2,1705-S25_line,0
+shank,S45_M4x30_2,S45_insert_2,0
+shank,S45_M4x30_2,1711-S45_perch,0
+shank,S45_M4x30_2,S46_return,0
+driver,S45_M4x30_3,1705-S25_line,0
+driver,S45_M4x30_3,1711-S45_perch,0
+driver,S45_M4x30_3,S46_return,0
+head,S45_M4x30_3,1705-S25_line,0
+head,S45_M4x30_3,1711-S45_perch,0
+head,S45_M4x30_3,S46_return,0
+shank,S45_M4x30_3,1705-S25_line,0
+shank,S45_M4x30_3,S45_insert_3,0
+shank,S45_M4x30_3,1711-S45_perch,0
+shank,S45_M4x30_3,S46_return,0
+tray driver,bezel_M3_1847,S46_apron,0
+tray driver,bezel_M3_1850,S46_apron,0
+tray driver,bezel_M3_1853,S46_apron,0
+displace 0.1,S46_rear,1678-S25_-72_417_M5x55,0
+displace 0.1,S46_rear,1681-S25_-72_445_M5x55,0
+displace 0.1,S46_rear,1705-S25_line,0
+displace 0.1,S46_rear,S45_insert_0,0
+displace 0.1,S46_rear,S45_insert_1,0
+displace 0.1,S46_rear,1711-S45_perch,0
+displace 1,S46_rear,1678-S25_-72_417_M5x55,0
+displace 1,S46_rear,1681-S25_-72_445_M5x55,0
+displace 1,S46_rear,1705-S25_line,0
+displace 1,S46_rear,1711-S45_perch,0
+displace 4,S46_rear,1705-S25_line,0
+displace 4,S46_rear,1711-S45_perch,0
+displace 7,S46_rear,1705-S25_line,0
+displace 7,S46_rear,1711-S45_perch,0
+displace 20,S46_rear,1705-S25_line,0
+displace 20,S46_rear,1711-S45_perch,0
+displace 45,S46_rear,1705-S25_line,0
+displace 45,S46_rear,1711-S45_perch,0
+displace 68,S46_rear,1705-S25_line,0
+displace 68,S46_rear,1711-S45_perch,0
+displace 95,S46_rear,1705-S25_line,0
+displace 95,S46_rear,1711-S45_perch,0
+displace 0.1,S46_return,1685-S25_72_417_M5x55,0
+displace 0.1,S46_return,1688-S25_72_445_M5x55,0
+displace 0.1,S46_return,1692-S25_103_-278_M3,0
+displace 0.1,S46_return,1693-S25_103_-278_nut,0
+displace 0.1,S46_return,1694-S25_103_-248_M3,0
+displace 0.1,S46_return,1695-S25_103_-248_nut,0
+displace 0.1,S46_return,1696-S25_135_-278_M3,0
+displace 0.1,S46_return,1697-S25_135_-278_nut,0
+displace 0.1,S46_return,1698-S25_135_-248_M3,0
+displace 0.1,S46_return,1699-S25_135_-248_nut,0
+displace 0.1,S46_return,1700-S25_park_pin,0
+displace 0.1,S46_return,1701-S25_pin_nut,0
+displace 0.1,S46_return,1702-S25_sleeve,0
+displace 0.1,S46_return,1703-S25_tail,0
+displace 0.1,S46_return,1705-S25_line,0
+displace 0.1,S46_return,1706-S25_open_end,0
+displace 0.1,S46_return,1707-S25_clip_M3_414,0
+displace 0.1,S46_return,1709-S25_clip_M3_437,0
+displace 0.1,S46_return,1782-S25_saddle,0
+displace 0.1,S46_return,1783-S25_cap,0
+displace 0.1,S46_return,1784-S25_lid_M2x12_0,0
+displace 0.1,S46_return,1785-S25_lid_M2x12_1,0
+displace 0.1,S46_return,1858-H27_nest,0
+displace 0.1,S46_return,1859-H27_key,0
+displace 0.1,S46_return,G44_USB_grip,0
+displace 0.1,S46_return,S45_insert_2,0
+displace 0.1,S46_return,S45_insert_3,0
+displace 0.1,S46_return,1711-S45_perch,0
+displace 1,S46_return,1685-S25_72_417_M5x55,0
+displace 1,S46_return,1688-S25_72_445_M5x55,0
+displace 1,S46_return,1692-S25_103_-278_M3,0
+displace 1,S46_return,1693-S25_103_-278_nut,0
+displace 1,S46_return,1694-S25_103_-248_M3,0
+displace 1,S46_return,1695-S25_103_-248_nut,0
+displace 1,S46_return,1696-S25_135_-278_M3,0
+displace 1,S46_return,1697-S25_135_-278_nut,0
+displace 1,S46_return,1698-S25_135_-248_M3,0
+displace 1,S46_return,1699-S25_135_-248_nut,0
+displace 1,S46_return,1700-S25_park_pin,0
+displace 1,S46_return,1701-S25_pin_nut,0
+displace 1,S46_return,1702-S25_sleeve,0
+displace 1,S46_return,1703-S25_tail,0
+displace 1,S46_return,1705-S25_line,0
+displace 1,S46_return,1706-S25_open_end,0
+displace 1,S46_return,1707-S25_clip_M3_414,0
+displace 1,S46_return,1709-S25_clip_M3_437,0
+displace 1,S46_return,1782-S25_saddle,0
+displace 1,S46_return,1783-S25_cap,0
+displace 1,S46_return,1784-S25_lid_M2x12_0,0
+displace 1,S46_return,1785-S25_lid_M2x12_1,0
+displace 1,S46_return,1858-H27_nest,0
+displace 1,S46_return,1859-H27_key,0
+displace 1,S46_return,G44_USB_grip,0
+displace 1,S46_return,1711-S45_perch,0
+displace 4,S46_return,1692-S25_103_-278_M3,0
+displace 4,S46_return,1693-S25_103_-278_nut,0
+displace 4,S46_return,1694-S25_103_-248_M3,0
+displace 4,S46_return,1695-S25_103_-248_nut,0
+displace 4,S46_return,1696-S25_135_-278_M3,0
+displace 4,S46_return,1697-S25_135_-278_nut,0
+displace 4,S46_return,1698-S25_135_-248_M3,0
+displace 4,S46_return,1699-S25_135_-248_nut,0
+displace 4,S46_return,1700-S25_park_pin,0
+displace 4,S46_return,1701-S25_pin_nut,0
+displace 4,S46_return,1702-S25_sleeve,0
+displace 4,S46_return,1703-S25_tail,0
+displace 4,S46_return,1705-S25_line,0
+displace 4,S46_return,1706-S25_open_end,0
+displace 4,S46_return,1707-S25_clip_M3_414,0
+displace 4,S46_return,1709-S25_clip_M3_437,0
+displace 4,S46_return,1782-S25_saddle,0
+displace 4,S46_return,1783-S25_cap,0
+displace 4,S46_return,1784-S25_lid_M2x12_0,0
+displace 4,S46_return,1785-S25_lid_M2x12_1,0
+displace 4,S46_return,1858-H27_nest,0
+displace 4,S46_return,1859-H27_key,0
+displace 4,S46_return,G44_USB_grip,0
+displace 4,S46_return,1711-S45_perch,0
+displace 7,S46_return,1692-S25_103_-278_M3,0
+displace 7,S46_return,1693-S25_103_-278_nut,0
+displace 7,S46_return,1694-S25_103_-248_M3,0
+displace 7,S46_return,1695-S25_103_-248_nut,0
+displace 7,S46_return,1696-S25_135_-278_M3,0
+displace 7,S46_return,1697-S25_135_-278_nut,0
+displace 7,S46_return,1698-S25_135_-248_M3,0
+displace 7,S46_return,1699-S25_135_-248_nut,0
+displace 7,S46_return,1700-S25_park_pin,0
+displace 7,S46_return,1701-S25_pin_nut,0
+displace 7,S46_return,1702-S25_sleeve,0
+displace 7,S46_return,1703-S25_tail,0
+displace 7,S46_return,1705-S25_line,0
+displace 7,S46_return,1706-S25_open_end,0
+displace 7,S46_return,1782-S25_saddle,0
+displace 7,S46_return,1783-S25_cap,0
+displace 7,S46_return,1784-S25_lid_M2x12_0,0
+displace 7,S46_return,1785-S25_lid_M2x12_1,0
+displace 7,S46_return,1858-H27_nest,0
+displace 7,S46_return,1859-H27_key,0
+displace 7,S46_return,G44_USB_grip,0
+displace 7,S46_return,1711-S45_perch,0
+displace 20,S46_return,1692-S25_103_-278_M3,0
+displace 20,S46_return,1693-S25_103_-278_nut,0
+displace 20,S46_return,1694-S25_103_-248_M3,0
+displace 20,S46_return,1695-S25_103_-248_nut,0
+displace 20,S46_return,1696-S25_135_-278_M3,0
+displace 20,S46_return,1697-S25_135_-278_nut,0
+displace 20,S46_return,1698-S25_135_-248_M3,0
+displace 20,S46_return,1699-S25_135_-248_nut,0
+displace 20,S46_return,1700-S25_park_pin,0
+displace 20,S46_return,1701-S25_pin_nut,0
+displace 20,S46_return,1702-S25_sleeve,0
+displace 20,S46_return,1703-S25_tail,0
+displace 20,S46_return,1705-S25_line,0
+displace 20,S46_return,1706-S25_open_end,0
+displace 20,S46_return,1782-S25_saddle,0
+displace 20,S46_return,1783-S25_cap,0
+displace 20,S46_return,1858-H27_nest,0
+displace 20,S46_return,1859-H27_key,0
+displace 20,S46_return,G44_USB_grip,0
+displace 20,S46_return,1711-S45_perch,0
+displace 45,S46_return,1692-S25_103_-278_M3,0
+displace 45,S46_return,1693-S25_103_-278_nut,0
+displace 45,S46_return,1694-S25_103_-248_M3,0
+displace 45,S46_return,1695-S25_103_-248_nut,0
+displace 45,S46_return,1696-S25_135_-278_M3,0
+displace 45,S46_return,1697-S25_135_-278_nut,0
+displace 45,S46_return,1698-S25_135_-248_M3,0
+displace 45,S46_return,1699-S25_135_-248_nut,0
+displace 45,S46_return,1700-S25_park_pin,0
+displace 45,S46_return,1701-S25_pin_nut,0
+displace 45,S46_return,1702-S25_sleeve,0
+displace 45,S46_return,1703-S25_tail,0
+displace 45,S46_return,1705-S25_line,0
+displace 45,S46_return,1706-S25_open_end,0
+displace 45,S46_return,1782-S25_saddle,0
+displace 45,S46_return,1858-H27_nest,0
+displace 45,S46_return,1859-H27_key,0
+displace 45,S46_return,G44_USB_grip,0
+displace 45,S46_return,1711-S45_perch,0
+displace 68,S46_return,1692-S25_103_-278_M3,0
+displace 68,S46_return,1693-S25_103_-278_nut,0
+displace 68,S46_return,1696-S25_135_-278_M3,0
+displace 68,S46_return,1697-S25_135_-278_nut,0
+displace 68,S46_return,1700-S25_park_pin,0
+displace 68,S46_return,1702-S25_sleeve,0
+displace 68,S46_return,1703-S25_tail,0
+displace 68,S46_return,1705-S25_line,0
+displace 68,S46_return,1706-S25_open_end,0
+displace 68,S46_return,1782-S25_saddle,0
+displace 68,S46_return,1858-H27_nest,0
+displace 68,S46_return,1859-H27_key,0
+displace 68,S46_return,G44_USB_grip,0
+displace 68,S46_return,1711-S45_perch,0
+displace 95,S46_return,1692-S25_103_-278_M3,0
+displace 95,S46_return,1693-S25_103_-278_nut,0
+displace 95,S46_return,1696-S25_135_-278_M3,0
+displace 95,S46_return,1697-S25_135_-278_nut,0
+displace 95,S46_return,1700-S25_park_pin,0
+displace 95,S46_return,1705-S25_line,0
+displace 95,S46_return,1706-S25_open_end,0
+displace 95,S46_return,1782-S25_saddle,0
+displace 95,S46_return,1858-H27_nest,0
+displace 95,S46_return,1859-H27_key,0
+displace 95,S46_return,1711-S45_perch,0
+displace 112,S46_return,1782-S25_saddle,0
+displace 0.1,S46_apron,1828-T26_tie_M5x30_0_0,0
+displace 0.1,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 0.1,S46_apron,1830-T26_beam0,0
+displace 0.1,S46_apron,1833-T26_tie_M5x30_0_1,0
+displace 0.1,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 0.1,S46_apron,1835-T26_beam1,0
+displace 0.1,S46_apron,1836-T26_nut_0_0,0
+displace 0.1,S46_apron,1837-T26_keeper_M3x20_0_0,0
+displace 0.1,S46_apron,1838-T26_flush_M4x10_0_0,0
+displace 0.1,S46_apron,1839-T26_nut_0_1,0
+displace 0.1,S46_apron,1840-T26_keeper_M3x20_0_1,0
+displace 0.1,S46_apron,1841-T26_flush_M4x10_0_1,0
+displace 0.1,S46_apron,1842-T26_nut_0_2,0
+displace 0.1,S46_apron,1843-T26_keeper_M3x20_0_2,0
+displace 0.1,S46_apron,1844-T26_flush_M4x10_0_2,0
+displace 0.1,S46_apron,1845-T26_stringer0,0
+displace 0.1,S46_apron,1846-T26_nut_1_0,0
+displace 0.1,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 0.1,S46_apron,1849-T26_nut_1_1,0
+displace 0.1,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 0.1,S46_apron,1852-T26_nut_1_2,0
+displace 0.1,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 0.1,S46_apron,1855-T26_stringer1,0
+displace 1,S46_apron,1828-T26_tie_M5x30_0_0,0
+displace 1,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 1,S46_apron,1830-T26_beam0,0
+displace 1,S46_apron,1833-T26_tie_M5x30_0_1,0
+displace 1,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 1,S46_apron,1835-T26_beam1,0
+displace 1,S46_apron,1836-T26_nut_0_0,0
+displace 1,S46_apron,1837-T26_keeper_M3x20_0_0,0
+displace 1,S46_apron,1838-T26_flush_M4x10_0_0,0
+displace 1,S46_apron,1839-T26_nut_0_1,0
+displace 1,S46_apron,1840-T26_keeper_M3x20_0_1,0
+displace 1,S46_apron,1841-T26_flush_M4x10_0_1,0
+displace 1,S46_apron,1842-T26_nut_0_2,0
+displace 1,S46_apron,1843-T26_keeper_M3x20_0_2,0
+displace 1,S46_apron,1844-T26_flush_M4x10_0_2,0
+displace 1,S46_apron,1845-T26_stringer0,0
+displace 1,S46_apron,1846-T26_nut_1_0,0
+displace 1,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 1,S46_apron,1849-T26_nut_1_1,0
+displace 1,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 1,S46_apron,1852-T26_nut_1_2,0
+displace 1,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 1,S46_apron,1855-T26_stringer1,0
+displace 4,S46_apron,1828-T26_tie_M5x30_0_0,0
+displace 4,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 4,S46_apron,1830-T26_beam0,0
+displace 4,S46_apron,1833-T26_tie_M5x30_0_1,0
+displace 4,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 4,S46_apron,1835-T26_beam1,0
+displace 4,S46_apron,1836-T26_nut_0_0,0
+displace 4,S46_apron,1837-T26_keeper_M3x20_0_0,0
+displace 4,S46_apron,1838-T26_flush_M4x10_0_0,0
+displace 4,S46_apron,1839-T26_nut_0_1,0
+displace 4,S46_apron,1840-T26_keeper_M3x20_0_1,0
+displace 4,S46_apron,1841-T26_flush_M4x10_0_1,0
+displace 4,S46_apron,1842-T26_nut_0_2,0
+displace 4,S46_apron,1843-T26_keeper_M3x20_0_2,0
+displace 4,S46_apron,1844-T26_flush_M4x10_0_2,0
+displace 4,S46_apron,1845-T26_stringer0,0
+displace 4,S46_apron,1846-T26_nut_1_0,0
+displace 4,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 4,S46_apron,1849-T26_nut_1_1,0
+displace 4,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 4,S46_apron,1852-T26_nut_1_2,0
+displace 4,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 4,S46_apron,1855-T26_stringer1,0
+displace 7,S46_apron,1828-T26_tie_M5x30_0_0,0
+displace 7,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 7,S46_apron,1830-T26_beam0,0
+displace 7,S46_apron,1833-T26_tie_M5x30_0_1,0
+displace 7,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 7,S46_apron,1835-T26_beam1,0
+displace 7,S46_apron,1836-T26_nut_0_0,0
+displace 7,S46_apron,1837-T26_keeper_M3x20_0_0,0
+displace 7,S46_apron,1838-T26_flush_M4x10_0_0,0
+displace 7,S46_apron,1839-T26_nut_0_1,0
+displace 7,S46_apron,1840-T26_keeper_M3x20_0_1,0
+displace 7,S46_apron,1841-T26_flush_M4x10_0_1,0
+displace 7,S46_apron,1842-T26_nut_0_2,0
+displace 7,S46_apron,1843-T26_keeper_M3x20_0_2,0
+displace 7,S46_apron,1844-T26_flush_M4x10_0_2,0
+displace 7,S46_apron,1845-T26_stringer0,0
+displace 7,S46_apron,1846-T26_nut_1_0,0
+displace 7,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 7,S46_apron,1849-T26_nut_1_1,0
+displace 7,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 7,S46_apron,1852-T26_nut_1_2,0
+displace 7,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 7,S46_apron,1855-T26_stringer1,0
+displace 20,S46_apron,1828-T26_tie_M5x30_0_0,0
+displace 20,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 20,S46_apron,1830-T26_beam0,0
+displace 20,S46_apron,1833-T26_tie_M5x30_0_1,0
+displace 20,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 20,S46_apron,1835-T26_beam1,0
+displace 20,S46_apron,1836-T26_nut_0_0,0
+displace 20,S46_apron,1837-T26_keeper_M3x20_0_0,0
+displace 20,S46_apron,1838-T26_flush_M4x10_0_0,0
+displace 20,S46_apron,1839-T26_nut_0_1,0
+displace 20,S46_apron,1840-T26_keeper_M3x20_0_1,0
+displace 20,S46_apron,1841-T26_flush_M4x10_0_1,0
+displace 20,S46_apron,1842-T26_nut_0_2,0
+displace 20,S46_apron,1843-T26_keeper_M3x20_0_2,0
+displace 20,S46_apron,1844-T26_flush_M4x10_0_2,0
+displace 20,S46_apron,1845-T26_stringer0,0
+displace 20,S46_apron,1846-T26_nut_1_0,0
+displace 20,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 20,S46_apron,1849-T26_nut_1_1,0
+displace 20,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 20,S46_apron,1852-T26_nut_1_2,0
+displace 20,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 20,S46_apron,1855-T26_stringer1,0
+displace 45,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 45,S46_apron,1830-T26_beam0,0
+displace 45,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 45,S46_apron,1835-T26_beam1,0
+displace 45,S46_apron,1846-T26_nut_1_0,0
+displace 45,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 45,S46_apron,1849-T26_nut_1_1,0
+displace 45,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 45,S46_apron,1852-T26_nut_1_2,0
+displace 45,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 45,S46_apron,1855-T26_stringer1,0
+displace 68,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 68,S46_apron,1830-T26_beam0,0
+displace 68,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 68,S46_apron,1835-T26_beam1,0
+displace 68,S46_apron,1846-T26_nut_1_0,0
+displace 68,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 68,S46_apron,1849-T26_nut_1_1,0
+displace 68,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 68,S46_apron,1852-T26_nut_1_2,0
+displace 68,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 68,S46_apron,1855-T26_stringer1,0
+displace 95,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 95,S46_apron,1830-T26_beam0,0
+displace 95,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 95,S46_apron,1835-T26_beam1,0
+displace 95,S46_apron,1846-T26_nut_1_0,0
+displace 95,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 95,S46_apron,1849-T26_nut_1_1,0
+displace 95,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 95,S46_apron,1852-T26_nut_1_2,0
+displace 95,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 95,S46_apron,1855-T26_stringer1,0
+displace 112,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 112,S46_apron,1830-T26_beam0,0
+displace 112,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 112,S46_apron,1835-T26_beam1,0
+displace 112,S46_apron,1846-T26_nut_1_0,0
+displace 112,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 112,S46_apron,1849-T26_nut_1_1,0
+displace 112,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 112,S46_apron,1852-T26_nut_1_2,0
+displace 112,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 112,S46_apron,1855-T26_stringer1,0
+displace 135,S46_apron,1829-T26_tie_M5x30_1_0,0
+displace 135,S46_apron,1830-T26_beam0,0
+displace 135,S46_apron,1834-T26_tie_M5x30_1_1,0
+displace 135,S46_apron,1835-T26_beam1,0
+displace 135,S46_apron,1846-T26_nut_1_0,0
+displace 135,S46_apron,1848-T26_flush_M4x10_1_0,0
+displace 135,S46_apron,1849-T26_nut_1_1,0
+displace 135,S46_apron,1851-T26_flush_M4x10_1_1,0
+displace 135,S46_apron,1852-T26_nut_1_2,0
+displace 135,S46_apron,1854-T26_flush_M4x10_1_2,0
+displace 135,S46_apron,1855-T26_stringer1,0
+dock_0,S25_sleeve,S46_return,0
+dock_0,T,S46_return,0
+dock_0,lo,S46_return,0
+dock_0,H27_nest,S46_return,0
+dock_0,H27_key,S46_return,0
+dock_0,S25_park_pin,S46_return,0
+revised_usb0,lo,S46_return,0
+revised_usb0,T,S46_return,0
+revised_usb0,S25_sleeve,S46_return,0
+revised_usb0,H27_nest,S46_return,0
+revised_usb0,H27_key,S46_return,0
+view_usb0,lo,S46_return,0
+view_usb0,S25_park_pin,S46_return,0
+view_usb0,S25_sleeve,S46_return,0
+view_usb0,S25_tail,S46_return,0
+holder_pair,S25_sleeve,S46_return,0
+holder_pair,T,S46_return,0
+holder_pair,H27_nest,S46_return,0
+holder_pair,H27_key,S46_return,0
+holder_pair,S25_park_pin,S46_return,0
+holder_pair,lo,S46_return,0
+holder_pair open 0,lo,S46_return,0

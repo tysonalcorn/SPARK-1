@@ -1,0 +1,20 @@
+S46 host SHA256 70772036e3aba338971540f8f2e038910d70fc0bcb636e705dd1d5c0b4af9fc8
+Host/remove/add/alternate, kg delta, moving delta kg 2035 40 44 2039 0.711091 0.040459
+All retained host candidates / positive intersections / additional pairs 131 0 0
+Retained cap to face mm 1.7 1.7
+Housing to motor radial distance mm 0.5
+Tool approach open supported root blocked/40 0 []
+Tool approach installed blocked/40 38 ['G46_channel', 'R9_aft_cap', 'R9_aft_rim0', 'R9_aft_rim1', 'R9_aft_rim2', 'R9_fore_cap', 'R9_fore_rim0', 'R9_fore_rim1', 'R9_fore_rim2', 'V25_prox_inlay', 'V25_prox_shell']
+Axial clearance asset check, output ends vs nominal 6 mm blind floor [5.5] mm engaged
+Motor radial shift, motor/cup overlap mm3 0.49 0
+Motor radial shift, motor/cup overlap mm3 0.51 9.8545
+kg, unfactored gravity, matrix demand, sixfold matrix, pure gravity catch mean (1.5x) 0.25 19.3505 29.9109 179.4655 174.1547
+If same cylinder and jaw allowance at level, Nm 30.1887
+kg, unfactored gravity, matrix demand, sixfold matrix, pure gravity catch mean (1.5x) 0.5 21.2962 32.9187 197.5119 191.6654
+If same cylinder and jaw allowance at level, Nm 33.2855
+Matrix A at assumed 52%, 40%; minimum eta for 6.1 A 5.3117 6.9052 0.4528
+3 M3 active, T Nm, N each, mu at 1200 N preload, alternating shear MPa if +/-T, equivalent N 32.9187 353.964 0.295 70.3706 1347.5428
+3 M3 active, T Nm, N each, mu at 1200 N preload, alternating shear MPa if +/-T, equivalent N 50 537.6344 0.448 106.8856 1518.9313
+3 M3 active, T Nm, N each, mu at 1200 N preload, alternating shear MPa if +/-T, equivalent N 197.5119 2123.784 1.7698 422.2235 3869.2862
+S46 electrical alternative 90 mm sensitivity, kg & xyz mm 104.304577 13.607 -21.51531 356.39335
+Absolute residual mm vs S46 0.0 0.0 0.0

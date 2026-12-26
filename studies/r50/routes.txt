@@ -1,0 +1,32 @@
+bend_0_3.0 0 []
+Native gauge 0 vs stored 0 STEP changed []
+bend_0_5.25 0 []
+Native gauge 0 vs stored 0 STEP changed []
+bend_0_6.5 0 []
+Native gauge 0 vs stored 0 STEP changed []
+nearest [('80H_V5_braked_envelope', 2.5), ('H9_CP_mast_M2x12_1', 2.8129), ('H9_CP_mast_Pololu5671', 3.1881), ('H9_CP_logic_Pololu5671', 3.1881)]
+bend_90_3.0 2 ['H9_CP_mast_cap_6', 'H9_CP_mast_choke_0']
+Native gauge 3 vs stored 3 STEP changed ['H9_CP_mast_choke_1']
+   H9_CP_mast_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 9.65142 0 0 0
+bend_90_5.25 3 ['H9_CP_mast_Pololu5671', 'H9_CP_mast_cap_6', 'H9_CP_mast_choke_0']
+Native gauge 4 vs stored 4 STEP changed ['H9_CP_mast_choke_1']
+   H9_CP_mast_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 77.9839 0 0 0
+bend_90_6.5 3 ['H9_CP_mast_Pololu5671', 'H9_CP_mast_cap_6', 'H9_CP_mast_choke_0']
+Native gauge 4 vs stored 4 STEP changed ['H9_CP_mast_choke_1']
+   H9_CP_mast_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 155.41566 0 0 0
+bend_180_3.0 0 []
+Native gauge 0 vs stored 0 STEP changed []
+bend_180_5.25 0 []
+Native gauge 0 vs stored 0 STEP changed []
+bend_180_6.5 0 []
+Native gauge 0 vs stored 0 STEP changed []
+nearest [('80H_V5_braked_envelope', 2.5), ('H9_CP_mast_M2x12_0', 2.8129), ('H9_CP_mast_Pololu5671', 3.1881), ('H9_CP_logic_Pololu5671', 3.1881)]
+bend_270_3.0 2 ['H9_CP_logic_cap_6', 'H9_CP_logic_choke_0']
+Native gauge 3 vs stored 3 STEP changed ['H9_CP_logic_choke_1']
+   H9_CP_logic_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 9.65142 0 0 0
+bend_270_5.25 3 ['H9_CP_logic_Pololu5671', 'H9_CP_logic_cap_6', 'H9_CP_logic_choke_0']
+Native gauge 4 vs stored 4 STEP changed ['H9_CP_logic_choke_1']
+   H9_CP_logic_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 77.9839 0 0 0
+bend_270_6.5 3 ['H9_CP_logic_Pololu5671', 'H9_CP_logic_cap_6', 'H9_CP_logic_choke_0']
+Native gauge 4 vs stored 4 STEP changed ['H9_CP_logic_choke_1']
+   H9_CP_logic_choke_1 native mm3, STEP mm3, STEP shifted ±0.001 mm in Y 155.41564 0 0 0

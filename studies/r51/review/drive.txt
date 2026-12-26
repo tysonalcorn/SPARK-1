@@ -1,0 +1,19 @@
+L head diameter / radial clearance to wall / tested solids / sweep hits 18.0 4.15 1 []
+R head diameter / radial clearance to wall / tested solids / sweep hits 18.0 4.15 1 []
+signed delta kg 0.8098522
+G47 park kg and mm 106.657306 9.492029 -15.088932 351.262908
+front-right loss miss mm nominal, adverse +24x -24y 26.9881 60.7236
+lip mm / max share / elastic and concentrated torque Nm 3.0 0.51846 16.70579 24.02188
+lip mm / max share / elastic and concentrated torque Nm 6.35 0.39639 19.17159 29.67966
+right rail zero ms, yaw deg/s, forward tip g 13.1116 9.3525 0.47403
+exact static equilibrium successes by lateral cap (32 each), changed labels vs G47 (case,lost,new) {0.0: 0, 0.33: 21, 1.0: 31} {}
+hypothetical catch work J at factors 1.25, 2 5.4687 8.75
+D pod, kg / lever mm / one screw equiv N 14.8844 124.1718 11175.1898
+EE48 park kg and mm 107.467158 11.423224 -12.823929 350.81541
+front-right loss miss mm nominal, adverse +24x -24y 27.0797 60.8151
+lip mm / max share / elastic and concentrated torque Nm 3.0 0.51276 16.8329 24.05332
+lip mm / max share / elastic and concentrated torque Nm 6.35 0.39243 19.31754 29.6882
+right rail zero ms, yaw deg/s, forward tip g 13.0691 9.3328 0.46913
+exact static equilibrium successes by lateral cap (32 each), changed labels vs G47 (case,lost,new) {0.0: 0, 0.33: 21, 1.0: 31} {}
+hypothetical catch work J at factors 1.25, 2 5.51 8.816
+D pod, kg / lever mm / one screw equiv N 15.6698 126.2858 11611.5037

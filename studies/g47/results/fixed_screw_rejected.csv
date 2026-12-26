@@ -1,0 +1,119 @@
+label,key,other,mm3,hit,release
+Dstationary,screw,block,0,0,0
+Dstationary,index,screw,0,0,0
+Dstationary,lockcheck,block,0,0,0
+Dstationary,lockcheck,index,0,0,0
+Dcouple before release,crosshead,screw,0,0,0
+Dcouple before release,coupling-121,D0tie01,0,0,0
+Dcouple before release,coupling-121,crosshead,0,0,0
+Dcouple before release,coupling89,D0tie11,0,0,0
+Dcouple before release,coupling89,crosshead,0,0,0
+Dpull seats,D0tie01,D0tie01bolt-8,0,0,0
+Dpull seats,D0tie01,D0tie01flat-8,0,0,0
+Dpull seats,D0tie01,D0tie01bolt8,0,0,0
+Dpull seats,D0tie01,D0tie01flat8,0,0,0
+Dpull seats,D0tie11,D0tie11bolt-8,0,0,0
+Dpull seats,D0tie11,D0tie11flat-8,0,0,0
+Dpull seats,D0tie11,D0tie11bolt8,0,0,0
+Dpull seats,D0tie11,D0tie11flat8,0,0,0
+Dstroke0,D0tray,D0post0,0,0,0
+Dstroke0,D0tray,D0post1,0,0,0
+Dstroke0,crosshead,screw,0,0,0
+Dstroke10,D0tray,D0post0,0,0,0
+Dstroke10,D0tray,D0post1,0,0,0
+Dstroke10,crosshead,screw,0,0,0
+Dstroke50,D0tray,D0post0,0,0,0
+Dstroke50,D0tray,D0post1,0,0,0
+Dstroke50,D0tray,capture0,0,0,0
+Dstroke50,D0tray,capture1,0,0,0
+Dstroke50,D0pack,screw,3901.85807576,1,0
+Dstroke50,crosshead,screw,0,0,0
+Dstroke85,D0tray,D0post0,0,0,0
+Dstroke85,D0tray,D0post1,0,0,0
+Dstroke85,D0tray,capture0,0,0,0
+Dstroke85,D0tray,capture1,0,0,0
+Dstroke85,D0pack,screw,7860.26481928,1,0
+Dstroke85,crosshead,screw,0,0,0
+Dstroke100,D0tray,D0post0,0,0,0
+Dstroke100,D0tray,D0post1,0,0,0
+Dstroke100,D0tray,capture0,0,0,0
+Dstroke100,D0tray,capture1,0,0,0
+Dstroke100,D0pack,screw,9556.72485222,1,0
+Dstroke100,crosshead,screw,0,0,0
+Dstroke150,D0tray,D0post0,0,0,0
+Dstroke150,D0tray,D0post1,0,0,0
+Dstroke150,D0tray,capture0,0,0,0
+Dstroke150,D0tray,capture1,0,0,0
+Dstroke150,D0pack,screw,15211.59162868,1,0
+Dstroke150,crosshead,screw,0,0,0
+Dstroke177,D0tray,capture0,0,0,0
+Dstroke177,D0tray,capture1,0,0,0
+Dstroke177,D0pack,screw,15833.62697409,1,0
+Dstroke177,crosshead,screw,0,0,0
+Dstroke205,D0tray,capture0,0,0,0
+Dstroke205,D0tray,capture1,0,0,0
+Dstroke205,D0pack,screw,15833.62697409,1,0
+Dstroke205,crosshead,screw,0,0,0
+Dstroke240,D0tray,capture0,0,0,0
+Dstroke240,D0tray,capture1,0,0,0
+Dstroke240,D0pack,screw,15833.62697409,1,0
+Dstroke240,crosshead,screw,0,0,0
+Ustationary,screw,block,0,0,0
+Ustationary,index,screw,0,0,0
+Ustationary,lockcheck,block,0,0,0
+Ustationary,lockcheck,index,0,0,0
+Ucouple before release,crosshead,screw,0,0,0
+Ucouple before release,coupling-121,U0tie01,0,0,0
+Ucouple before release,coupling-121,crosshead,0,0,0
+Ucouple before release,coupling89,U0tie11,0,0,0
+Ucouple before release,coupling89,crosshead,0,0,0
+Upull seats,U0tie01,U0tie01bolt-8,0,0,0
+Upull seats,U0tie01,U0tie01flat-8,0,0,0
+Upull seats,U0tie01,U0tie01bolt8,0,0,0
+Upull seats,U0tie01,U0tie01flat8,0,0,0
+Upull seats,U0tie11,U0tie11bolt-8,0,0,0
+Upull seats,U0tie11,U0tie11flat-8,0,0,0
+Upull seats,U0tie11,U0tie11bolt8,0,0,0
+Upull seats,U0tie11,U0tie11flat8,0,0,0
+Ustroke0,U0tray,U0post0,0,0,0
+Ustroke0,U0tray,U0post1,0,0,0
+Ustroke0,crosshead,screw,0,0,0
+Ustroke10,U0tray,U0post0,0,0,0
+Ustroke10,U0tray,U0post1,0,0,0
+Ustroke10,crosshead,screw,0,0,0
+Ustroke50,U0tray,U0post0,0,0,0
+Ustroke50,U0tray,U0post1,0,0,0
+Ustroke50,U0tray,capture0,0,0,0
+Ustroke50,U0tray,capture1,0,0,0
+Ustroke50,U0pack,screw,3901.85807576,1,0
+Ustroke50,crosshead,screw,0,0,0
+Ustroke85,U0tray,U0post0,0,0,0
+Ustroke85,U0tray,U0post1,0,0,0
+Ustroke85,U0tray,capture0,0,0,0
+Ustroke85,U0tray,capture1,0,0,0
+Ustroke85,U0pack,screw,7860.26481928,1,0
+Ustroke85,crosshead,screw,0,0,0
+Ustroke100,U0tray,U0post0,0,0,0
+Ustroke100,U0tray,U0post1,0,0,0
+Ustroke100,U0tray,capture0,0,0,0
+Ustroke100,U0tray,capture1,0,0,0
+Ustroke100,U0pack,screw,9556.72485222,1,0
+Ustroke100,crosshead,screw,0,0,0
+Ustroke150,U0tray,U0post0,0,0,0
+Ustroke150,U0tray,U0post1,0,0,0
+Ustroke150,U0tray,capture0,0,0,0
+Ustroke150,U0tray,capture1,0,0,0
+Ustroke150,U0pack,screw,15211.59162868,1,0
+Ustroke150,crosshead,screw,0,0,0
+Ustroke177,U0tray,capture0,0,0,0
+Ustroke177,U0tray,capture1,0,0,0
+Ustroke177,U0pack,screw,15833.62697409,1,0
+Ustroke177,crosshead,screw,0,0,0
+Ustroke205,U0tray,capture0,0,0,0
+Ustroke205,U0tray,capture1,0,0,0
+Ustroke205,U0pack,screw,15833.62697409,1,0
+Ustroke205,crosshead,screw,0,0,0
+Ustroke240,U0tray,capture0,0,0,0
+Ustroke240,U0tray,capture1,0,0,0
+Ustroke240,U0pack,screw,15833.62697409,1,0
+Ustroke240,crosshead,screw,0,0,0

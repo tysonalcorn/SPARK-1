@@ -1,0 +1,454 @@
+label,key,other,mm3,hit,release
+box,Dwing-47,P9_L_hex1,0,0,0
+box,Dwing-47,P9_L_inner1,0,0,0
+box,Dwing-47,P9_L_outer1,0,0,0
+box,Dwing-47,P9_L_rail,0,0,0
+box,Dwing-47,T8_L1_rear_L,0,0,0
+box,Dwing-47,W9_L_mid_door,0,0,0
+box,Dwing-47,C30_crossmember,0,0,0
+box,Dwing-47,C30_post_L0,0,0,0
+box,Dwing-47,C30_washer_L00,0,0,0
+box,Dwing-47,C30_M8_L00,0,0,0
+box,Dwing-47,Lwall,0,0,0
+box,Dwing-47,Dwing-47_root-15,0,0,0
+box,Dwing-47,Dwing-47_root15,0,0,0
+box,Dwing-47,Dwing-47_bed192,0,0,0
+box,Dwing-47,Dwing-47_bed238,0,0,0
+box,Dwing-47,Dwing-47_bed312,0,0,0
+box,Dwing47,P9_L_rail,0,0,0
+box,Dwing47,T8_L1_front_L,0,0,0
+box,Dwing47,W9_L_mid_door,0,0,0
+box,Dwing47,C30_crossmember,0,0,0
+box,Dwing47,C30_post_L1,0,0,0
+box,Dwing47,C30_washer_L10,0,0,0
+box,Dwing47,C30_M8_L10,0,0,0
+box,Dwing47,Lwall,0,0,0
+box,Dwing47,Dwing47_root-15,0,0,0
+box,Dwing47,Dwing47_root15,0,0,0
+box,Dwing47,Dwing47_bed192,0,0,0
+box,Dwing47,Dwing47_bed238,0,0,0
+box,Dwing47,Dwing47_bed312,0,0,0
+box,T8_L0_rear_L,T9_L0_rear_L_1_M3,0,0,0
+box,T8_L0_rear_L,T9_L0_rear_L_1_clip,0,0,0
+box,T8_L0_rear_L,T9_rear_L,0,0,0
+box,T8_L0_rear_L,D24_exclusion,0,0,0
+box,T8_L0_rear_L,C30_crossmember,0,0,0
+box,T8_L0_rear_L,C30_washer_L00,0,0,0
+box,T8_L0_rear_L,C30_M8_L00,0,0,0
+box,T8_L0_rear_L,K29_bolt_L0,0,0,0
+box,T8_L0_rear_L,K29_low_L0,0,0,0
+box,T8_L0_rear_L,Laft_body,0,0,0
+box,T8_L0_rear_L,Lwall,0,0,0
+box,T8_L0_rear_L,Dwing-47_root-15,0,0,0
+box,T8_L0_rear_L,Dwing-47_root15,0,0,0
+box,T8_L0_rear_L,Dwing-47,0,0,0
+box,L_rail,S9_cap1,0,0,0
+box,L_rail,C30_crossmember,0,0,0
+box,L_rail,C30_washer_L00,0,0,0
+box,L_rail,C30_M8_L00,0,0,0
+box,L_rail,C30_washer_L10,0,0,0
+box,L_rail,C30_M8_L10,0,0,0
+box,L_rail,K29_bolt_L0,0,0,0
+box,L_rail,K29_low_L0,0,0,0
+box,L_rail,K29_bolt_L1,0,0,0
+box,L_rail,K29_low_L1,0,0,0
+box,L_rail,Laft_0_bolt,0,0,0
+box,L_rail,Laft_1_bolt,0,0,0
+box,L_rail,Lfore_0_bolt,0,0,0
+box,L_rail,Lfore_1_bolt,0,0,0
+box,L_rail,Lwall,0,0,0
+box,L_rail,Dwing-47_root-15,0,0,0
+box,L_rail,Dwing-47_root15,0,0,0
+box,L_rail,Dwing-47,0,0,0
+box,L_rail,Dwing47_root-15,0,0,0
+box,L_rail,Dwing47_root15,0,0,0
+box,L_rail,Dwing47,0,0,0
+box,L_rail,T8_L0_rear_L,0,0,0
+box,D0post0,D0post0_181up,0,0,0
+box,D0post0,D0post0_181down,0,0,0
+box,D0post0,D0post0_251up,0,0,0
+box,D0post0,D0post0_251down,0,0,0
+box,D0post0,D0post0_325up,0,0,0
+box,D0post0,D0post0_325down,0,0,0
+box,D0lock0,D0post0_325up,0,0,0
+box,D0lock0,D0post0,0,0,0
+box,DgateM5_0,D0post0_325up,0,0,0
+box,DgateM5_0,D0post0,0,0,0
+box,DgateM5_0,D0lock0,0,0,0
+box,D0post1,D0post1_181up,0,0,0
+box,D0post1,D0post1_181down,0,0,0
+box,D0post1,D0post1_251up,0,0,0
+box,D0post1,D0post1_251down,0,0,0
+box,D0post1,D0post1_325up,0,0,0
+box,D0post1,D0post1_325down,0,0,0
+box,D0lock1,D0post1_325up,0,0,0
+box,D0lock1,D0post1,0,0,0
+box,DgateM5_1,D0post1_325up,0,0,0
+box,DgateM5_1,D0post1,0,0,0
+box,DgateM5_1,D0lock1,0,0,0
+box,D0tie00bolt-8,D0top_pad0,0,0,0
+box,D0tie00flat-8,D0pad,0,0,0
+box,D0tie00flat-8,D0pack,0,0,0
+box,D0tie00bolt8,D0top_pad0,0,0,0
+box,D0tie00flat8,D0pad,0,0,0
+box,D0tie00flat8,D0pack,0,0,0
+box,D0tie00,D0tie00bolt-8,0,0,0
+box,D0tie00,D0tie00flat-8,0,0,0
+box,D0tie00,D0tie00bolt8,0,0,0
+box,D0tie00,D0tie00flat8,0,0,0
+box,D0tie01bolt-8,D0top_pad0,0,0,0
+box,D0tie01flat-8,D0pad,0,0,0
+box,D0tie01flat-8,D0pack,0,0,0
+box,D0tie01bolt8,D0top_pad0,0,0,0
+box,D0tie01flat8,D0pad,0,0,0
+box,D0tie01flat8,D0pack,0,0,0
+box,D0tie01,D0tie01bolt-8,0,0,0
+box,D0tie01,D0tie01flat-8,0,0,0
+box,D0tie01,D0tie01bolt8,0,0,0
+box,D0tie01,D0tie01flat8,0,0,0
+box,D0crown0,D0tie00bolt-8,0,0,0
+box,D0crown0,D0tie00bolt8,0,0,0
+box,D0crown0,D0tie01bolt-8,0,0,0
+box,D0crown0,D0tie01bolt8,0,0,0
+box,D0tie10bolt-8,D0top_pad1,0,0,0
+box,D0tie10flat-8,D0pad,0,0,0
+box,D0tie10flat-8,D0pack,0,0,0
+box,D0tie10bolt8,D0top_pad1,0,0,0
+box,D0tie10flat8,D0pad,0,0,0
+box,D0tie10flat8,D0pack,0,0,0
+box,D0tie10,D0tie10bolt-8,0,0,0
+box,D0tie10,D0tie10flat-8,0,0,0
+box,D0tie10,D0tie10bolt8,0,0,0
+box,D0tie10,D0tie10flat8,0,0,0
+box,D0tie11bolt-8,D0top_pad1,0,0,0
+box,D0tie11flat-8,D0pad,0,0,0
+box,D0tie11flat-8,D0pack,0,0,0
+box,D0tie11bolt8,D0top_pad1,0,0,0
+box,D0tie11flat8,D0pad,0,0,0
+box,D0tie11flat8,D0pack,0,0,0
+box,D0tie11,D0tie11bolt-8,0,0,0
+box,D0tie11,D0tie11flat-8,0,0,0
+box,D0tie11,D0tie11bolt8,0,0,0
+box,D0tie11,D0tie11flat8,0,0,0
+box,D0crown1,D0tie10bolt-8,0,0,0
+box,D0crown1,D0tie10bolt8,0,0,0
+box,D0crown1,D0tie11bolt-8,0,0,0
+box,D0crown1,D0tie11bolt8,0,0,0
+box,D0tray,D0post0,0,0,0
+box,D0tray,D0post1,0,0,0
+box,D0tray,D0tie00flat-8,0,0,0
+box,D0tray,D0tie00flat8,0,0,0
+box,D0tray,D0tie01flat-8,0,0,0
+box,D0tray,D0tie01flat8,0,0,0
+box,D0tray,D0tie10flat-8,0,0,0
+box,D0tray,D0tie10flat8,0,0,0
+box,D0tray,D0tie11flat-8,0,0,0
+box,D0tray,D0tie11flat8,0,0,0
+box,D0bed,Dwing-47_bed192,0,0,0
+box,D0bed,Dwing-47_bed238,0,0,0
+box,D0bed,Dwing-47_bed312,0,0,0
+box,D0bed,Dwing47_bed192,0,0,0
+box,D0bed,Dwing47_bed238,0,0,0
+box,D0bed,Dwing47_bed312,0,0,0
+box,D0bed,D0post0_181up,0,0,0
+box,D0bed,D0post0_251up,0,0,0
+box,D0bed,D0post0_325up,0,0,0
+box,D0bed,D0post1_181up,0,0,0
+box,D0bed,D0post1_251up,0,0,0
+box,D0bed,D0post1_325up,0,0,0
+box,D0deck,D0post0_181down,0,0,0
+box,D0deck,D0post0_251down,0,0,0
+box,D0deck,D0post0_325down,0,0,0
+box,D0deck,D0post1_181down,0,0,0
+box,D0deck,D0post1_251down,0,0,0
+box,D0deck,D0post1_325down,0,0,0
+box,Uwing-47,P9_R_hex1,0,0,0
+box,Uwing-47,P9_R_inner1,0,0,0
+box,Uwing-47,P9_R_outer1,0,0,0
+box,Uwing-47,P9_R_rail,0,0,0
+box,Uwing-47,T8_L1_rear_R,0,0,0
+box,Uwing-47,W9_R_mid_door,0,0,0
+box,Uwing-47,C30_crossmember,0,0,0
+box,Uwing-47,C30_post_R0,0,0,0
+box,Uwing-47,C30_washer_R00,0,0,0
+box,Uwing-47,C30_M8_R00,0,0,0
+box,Uwing-47,C30_washer_R01,0,0,0
+box,Uwing-47,C30_M8_R01,0,0,0
+box,Uwing-47,Rwall,0,0,0
+box,Uwing-47,Uwing-47_root-15,0,0,0
+box,Uwing-47,Uwing-47_root15,0,0,0
+box,Uwing-47,Uwing-47_bed192,0,0,0
+box,Uwing-47,Uwing-47_bed238,0,0,0
+box,Uwing-47,Uwing-47_bed312,0,0,0
+box,Uwing47,P9_R_rail,0,0,0
+box,Uwing47,T8_L1_front_R,0,0,0
+box,Uwing47,W9_R_mid_door,0,0,0
+box,Uwing47,C30_crossmember,0,0,0
+box,Uwing47,C30_post_R1,0,0,0
+box,Uwing47,C30_washer_R10,0,0,0
+box,Uwing47,C30_M8_R10,0,0,0
+box,Uwing47,C30_washer_R11,0,0,0
+box,Uwing47,C30_M8_R11,0,0,0
+box,Uwing47,Rwall,0,0,0
+box,Uwing47,Uwing47_root-15,0,0,0
+box,Uwing47,Uwing47_root15,0,0,0
+box,Uwing47,Uwing47_bed192,0,0,0
+box,Uwing47,Uwing47_bed238,0,0,0
+box,Uwing47,Uwing47_bed312,0,0,0
+box,T8_L0_rear_R,T9_L0_rear_R_1_M3,0,0,0
+box,T8_L0_rear_R,T9_L0_rear_R_1_clip,0,0,0
+box,T8_L0_rear_R,T9_rear_R,0,0,0
+box,T8_L0_rear_R,D24_exclusion,0,0,0
+box,T8_L0_rear_R,C30_crossmember,0,0,0
+box,T8_L0_rear_R,C30_washer_R00,0,0,0
+box,T8_L0_rear_R,C30_M8_R00,0,0,0
+box,T8_L0_rear_R,C30_washer_R01,0,0,0
+box,T8_L0_rear_R,C30_M8_R01,0,0,0
+box,T8_L0_rear_R,K29_bolt_R0,0,0,0
+box,T8_L0_rear_R,K29_low_R0,0,0,0
+box,T8_L0_rear_R,Raft_body,0,0,0
+box,T8_L0_rear_R,Rwall,0,0,0
+box,T8_L0_rear_R,Uwing-47_root-15,0,0,0
+box,T8_L0_rear_R,Uwing-47_root15,0,0,0
+box,T8_L0_rear_R,Uwing-47,0,0,0
+box,R_rail,S9_cap0,0,0,0
+box,R_rail,C30_crossmember,0,0,0
+box,R_rail,C30_washer_R00,0,0,0
+box,R_rail,C30_M8_R00,0,0,0
+box,R_rail,C30_washer_R01,0,0,0
+box,R_rail,C30_M8_R01,0,0,0
+box,R_rail,C30_washer_R10,0,0,0
+box,R_rail,C30_M8_R10,0,0,0
+box,R_rail,C30_washer_R11,0,0,0
+box,R_rail,C30_M8_R11,0,0,0
+box,R_rail,K29_bolt_R0,0,0,0
+box,R_rail,K29_low_R0,0,0,0
+box,R_rail,K29_bolt_R1,0,0,0
+box,R_rail,K29_low_R1,0,0,0
+box,R_rail,Raft_0_bolt,0,0,0
+box,R_rail,Raft_1_bolt,0,0,0
+box,R_rail,Rfore_0_bolt,0,0,0
+box,R_rail,Rfore_1_bolt,0,0,0
+box,R_rail,Rwall,0,0,0
+box,R_rail,Uwing-47_root-15,0,0,0
+box,R_rail,Uwing-47_root15,0,0,0
+box,R_rail,Uwing-47,0,0,0
+box,R_rail,Uwing47_root-15,0,0,0
+box,R_rail,Uwing47_root15,0,0,0
+box,R_rail,Uwing47,0,0,0
+box,R_rail,T8_L0_rear_R,0,0,0
+box,U0post0,U0post0_181up,0,0,0
+box,U0post0,U0post0_181down,0,0,0
+box,U0post0,U0post0_251up,0,0,0
+box,U0post0,U0post0_251down,0,0,0
+box,U0post0,U0post0_325up,0,0,0
+box,U0post0,U0post0_325down,0,0,0
+box,U0lock0,U0post0_325up,0,0,0
+box,U0lock0,U0post0,0,0,0
+box,UgateM5_0,U0post0_325up,0,0,0
+box,UgateM5_0,U0post0,0,0,0
+box,UgateM5_0,U0lock0,0,0,0
+box,U0post1,U0post1_181up,0,0,0
+box,U0post1,U0post1_181down,0,0,0
+box,U0post1,U0post1_251up,0,0,0
+box,U0post1,U0post1_251down,0,0,0
+box,U0post1,U0post1_325up,0,0,0
+box,U0post1,U0post1_325down,0,0,0
+box,U0lock1,U0post1_325up,0,0,0
+box,U0lock1,U0post1,0,0,0
+box,UgateM5_1,U0post1_325up,0,0,0
+box,UgateM5_1,U0post1,0,0,0
+box,UgateM5_1,U0lock1,0,0,0
+box,U0tie00bolt-8,U0top_pad0,0,0,0
+box,U0tie00flat-8,U0pad,0,0,0
+box,U0tie00flat-8,U0pack,0,0,0
+box,U0tie00bolt8,U0top_pad0,0,0,0
+box,U0tie00flat8,U0pad,0,0,0
+box,U0tie00flat8,U0pack,0,0,0
+box,U0tie00,U0tie00bolt-8,0,0,0
+box,U0tie00,U0tie00flat-8,0,0,0
+box,U0tie00,U0tie00bolt8,0,0,0
+box,U0tie00,U0tie00flat8,0,0,0
+box,U0tie01bolt-8,U0top_pad0,0,0,0
+box,U0tie01flat-8,U0pad,0,0,0
+box,U0tie01flat-8,U0pack,0,0,0
+box,U0tie01bolt8,U0top_pad0,0,0,0
+box,U0tie01flat8,U0pad,0,0,0
+box,U0tie01flat8,U0pack,0,0,0
+box,U0tie01,U0tie01bolt-8,0,0,0
+box,U0tie01,U0tie01flat-8,0,0,0
+box,U0tie01,U0tie01bolt8,0,0,0
+box,U0tie01,U0tie01flat8,0,0,0
+box,U0crown0,U0tie00bolt-8,0,0,0
+box,U0crown0,U0tie00bolt8,0,0,0
+box,U0crown0,U0tie01bolt-8,0,0,0
+box,U0crown0,U0tie01bolt8,0,0,0
+box,U0tie10bolt-8,U0top_pad1,0,0,0
+box,U0tie10flat-8,U0pad,0,0,0
+box,U0tie10flat-8,U0pack,0,0,0
+box,U0tie10bolt8,U0top_pad1,0,0,0
+box,U0tie10flat8,U0pad,0,0,0
+box,U0tie10flat8,U0pack,0,0,0
+box,U0tie10,U0tie10bolt-8,0,0,0
+box,U0tie10,U0tie10flat-8,0,0,0
+box,U0tie10,U0tie10bolt8,0,0,0
+box,U0tie10,U0tie10flat8,0,0,0
+box,U0tie11bolt-8,U0top_pad1,0,0,0
+box,U0tie11flat-8,U0pad,0,0,0
+box,U0tie11flat-8,U0pack,0,0,0
+box,U0tie11bolt8,U0top_pad1,0,0,0
+box,U0tie11flat8,U0pad,0,0,0
+box,U0tie11flat8,U0pack,0,0,0
+box,U0tie11,U0tie11bolt-8,0,0,0
+box,U0tie11,U0tie11flat-8,0,0,0
+box,U0tie11,U0tie11bolt8,0,0,0
+box,U0tie11,U0tie11flat8,0,0,0
+box,U0crown1,U0tie10bolt-8,0,0,0
+box,U0crown1,U0tie10bolt8,0,0,0
+box,U0crown1,U0tie11bolt-8,0,0,0
+box,U0crown1,U0tie11bolt8,0,0,0
+box,U0tray,U0post0,0,0,0
+box,U0tray,U0post1,0,0,0
+box,U0tray,U0tie00flat-8,0,0,0
+box,U0tray,U0tie00flat8,0,0,0
+box,U0tray,U0tie01flat-8,0,0,0
+box,U0tray,U0tie01flat8,0,0,0
+box,U0tray,U0tie10flat-8,0,0,0
+box,U0tray,U0tie10flat8,0,0,0
+box,U0tray,U0tie11flat-8,0,0,0
+box,U0tray,U0tie11flat8,0,0,0
+box,U0bed,Uwing-47_bed192,0,0,0
+box,U0bed,Uwing-47_bed238,0,0,0
+box,U0bed,Uwing-47_bed312,0,0,0
+box,U0bed,Uwing47_bed192,0,0,0
+box,U0bed,Uwing47_bed238,0,0,0
+box,U0bed,Uwing47_bed312,0,0,0
+box,U0bed,U0post0_181up,0,0,0
+box,U0bed,U0post0_251up,0,0,0
+box,U0bed,U0post0_325up,0,0,0
+box,U0bed,U0post1_181up,0,0,0
+box,U0bed,U0post1_251up,0,0,0
+box,U0bed,U0post1_325up,0,0,0
+box,U0deck,U0post0_181down,0,0,0
+box,U0deck,U0post0_251down,0,0,0
+box,U0deck,U0post0_325down,0,0,0
+box,U0deck,U0post1_181down,0,0,0
+box,U0deck,U0post1_251down,0,0,0
+box,U0deck,U0post1_325down,0,0,0
+exterior tool,Dwing-47_driver-15,P9_L_rail,193.01945264,1,0
+exterior tool,Dwing-47_driver-15,W9_L_mid_door,95.61316286,1,0
+exterior tool,Dwing-47_driver-15,Dwing-47,0,0,0
+exterior tool,Dwing-47_driver-15,T8_L0_rear_L,0,0,0
+exterior tool,Dwing-47_driver15,P9_L_hex1,0,0,0
+exterior tool,Dwing-47_driver15,P9_L_inner1,0,0,0
+exterior tool,Dwing-47_driver15,P9_L_outer1,0,0,0
+exterior tool,Dwing-47_driver15,P9_L_rail,193.01945264,1,0
+exterior tool,Dwing-47_driver15,W9_L_mid_door,95.61316286,1,0
+exterior tool,Dwing-47_driver15,Dwing-47,0,0,0
+exterior tool,Dwing-47_driver15,T8_L0_rear_L,11.3997707,1,0
+exterior tool,Dwing47_driver-15,P9_L_rail,193.01945264,1,0
+exterior tool,Dwing47_driver-15,W9_L_mid_door,95.61316286,1,0
+exterior tool,Dwing47_driver-15,Dwing47,0,0,0
+exterior tool,Dwing47_driver15,P9_L_rail,193.01945264,1,0
+exterior tool,Dwing47_driver15,W9_L_mid_door,95.61316286,1,0
+exterior tool,Dwing47_driver15,Dwing47,0,0,0
+exterior tool,Uwing-47_driver-15,P9_R_rail,193.01945264,1,0
+exterior tool,Uwing-47_driver-15,W9_R_mid_door,95.61316286,1,0
+exterior tool,Uwing-47_driver-15,Uwing-47,0,0,0
+exterior tool,Uwing-47_driver-15,T8_L0_rear_R,0,0,0
+exterior tool,Uwing-47_driver15,P9_R_hex1,0,0,0
+exterior tool,Uwing-47_driver15,P9_R_inner1,0,0,0
+exterior tool,Uwing-47_driver15,P9_R_outer1,0,0,0
+exterior tool,Uwing-47_driver15,P9_R_rail,193.01945264,1,0
+exterior tool,Uwing-47_driver15,W9_R_mid_door,95.61316286,1,0
+exterior tool,Uwing-47_driver15,Uwing-47,0,0,0
+exterior tool,Uwing-47_driver15,T8_L0_rear_R,11.3997707,1,0
+exterior tool,Uwing47_driver-15,P9_R_rail,193.01945264,1,0
+exterior tool,Uwing47_driver-15,W9_R_mid_door,95.61316286,1,0
+exterior tool,Uwing47_driver-15,Uwing47,0,0,0
+exterior tool,Uwing47_driver15,P9_R_rail,193.01945264,1,0
+exterior tool,Uwing47_driver15,W9_R_mid_door,95.61316286,1,0
+exterior tool,Uwing47_driver15,Uwing47,0,0,0
+exterior tool,Dwing-47_bedKey192,D0pad,117.80972451,1,0
+exterior tool,Dwing-47_bedKey192,D0pack,1570.79632679,1,0
+exterior tool,Dwing-47_bedKey192,AMplate,78.53981634,1,0
+exterior tool,Dwing-47_bedKey192,D0tray,58.90486225,1,0
+exterior tool,Dwing-47_bedKey192,D0deck,58.90486225,1,0
+exterior tool,Dwing-47_bedKey238,D0pad,117.80972451,1,0
+exterior tool,Dwing-47_bedKey238,D0pack,1570.79632679,1,0
+exterior tool,Dwing-47_bedKey238,AMplate,78.53981634,1,0
+exterior tool,Dwing-47_bedKey238,AM,451.60394395,1,0
+exterior tool,Dwing-47_bedKey238,D0tray,58.90486225,1,0
+exterior tool,Dwing-47_bedKey238,D0deck,58.90486225,1,0
+exterior tool,Dwing-47_bedKey312,D0pad,117.80972451,1,0
+exterior tool,Dwing-47_bedKey312,D0pack,1570.79632679,1,0
+exterior tool,Dwing-47_bedKey312,D0tray,58.90486225,1,0
+exterior tool,Dwing-47_bedKey312,D0deck,58.90486225,1,0
+exterior tool,Dwing47_bedKey192,D0pad,117.80972451,1,0
+exterior tool,Dwing47_bedKey192,D0pack,1570.79632679,1,0
+exterior tool,Dwing47_bedKey192,AMplate,78.53981634,1,0
+exterior tool,Dwing47_bedKey192,D0tray,58.90486225,1,0
+exterior tool,Dwing47_bedKey192,D0deck,58.90486225,1,0
+exterior tool,Dwing47_bedKey238,D0pad,117.80972451,1,0
+exterior tool,Dwing47_bedKey238,D0pack,1570.79632679,1,0
+exterior tool,Dwing47_bedKey238,AMplate,78.53981634,1,0
+exterior tool,Dwing47_bedKey238,AM,451.60394395,1,0
+exterior tool,Dwing47_bedKey238,D0tray,58.90486225,1,0
+exterior tool,Dwing47_bedKey238,D0deck,58.90486225,1,0
+exterior tool,Dwing47_bedKey312,D0pad,117.80972451,1,0
+exterior tool,Dwing47_bedKey312,D0pack,1570.79632679,1,0
+exterior tool,Dwing47_bedKey312,D0tray,58.90486225,1,0
+exterior tool,Dwing47_bedKey312,D0deck,58.90486225,1,0
+exterior tool,D0post0_181_up,W9_L_tail_door,0,0,0
+exterior tool,D0post0_181_up,Laft_body,530.14376029,1,0
+exterior tool,D0post0_251_up,W9_L_tail_door,0,0,0
+exterior tool,D0post0_251_up,Laft_tread,267.50466594,1,0
+exterior tool,D0post1_181_up,W9_L_nose_door,0,0,0
+exterior tool,D0post1_251_up,W9_L_nose_door,0,0,0
+exterior tool,Uwing-47_bedKey192,U0pad,117.80972451,1,0
+exterior tool,Uwing-47_bedKey192,U0pack,1570.79632679,1,0
+exterior tool,Uwing-47_bedKey192,U0tray,58.90486225,1,0
+exterior tool,Uwing-47_bedKey192,U0deck,58.90486225,1,0
+exterior tool,Uwing-47_bedKey238,U0pad,117.80972451,1,0
+exterior tool,Uwing-47_bedKey238,U0pack,1570.79632679,1,0
+exterior tool,Uwing-47_bedKey238,U0tray,58.90486225,1,0
+exterior tool,Uwing-47_bedKey238,U0deck,58.90486225,1,0
+exterior tool,Uwing-47_bedKey312,U0pad,117.80972451,1,0
+exterior tool,Uwing-47_bedKey312,U0pack,1570.79632679,1,0
+exterior tool,Uwing-47_bedKey312,U0tray,58.90486225,1,0
+exterior tool,Uwing-47_bedKey312,U0deck,58.90486225,1,0
+exterior tool,Uwing47_bedKey192,S25_saddle,0,0,0
+exterior tool,Uwing47_bedKey192,S46_return,0,0,0
+exterior tool,Uwing47_bedKey192,U0pad,117.80972451,1,0
+exterior tool,Uwing47_bedKey192,U0pack,1570.79632679,1,0
+exterior tool,Uwing47_bedKey192,U0tray,58.90486225,1,0
+exterior tool,Uwing47_bedKey192,U0deck,58.90486225,1,0
+exterior tool,Uwing47_bedKey238,S25_saddle,0,0,0
+exterior tool,Uwing47_bedKey238,S46_return,0,0,0
+exterior tool,Uwing47_bedKey238,U0pad,117.80972451,1,0
+exterior tool,Uwing47_bedKey238,U0pack,1570.79632679,1,0
+exterior tool,Uwing47_bedKey238,U0tray,58.90486225,1,0
+exterior tool,Uwing47_bedKey238,U0deck,58.90486225,1,0
+exterior tool,Uwing47_bedKey312,U0pad,117.80972451,1,0
+exterior tool,Uwing47_bedKey312,U0pack,1570.79632679,1,0
+exterior tool,Uwing47_bedKey312,U0tray,58.90486225,1,0
+exterior tool,Uwing47_bedKey312,U0deck,58.90486225,1,0
+exterior tool,U0post0_181_up,W9_R_tail_door,0,0,0
+exterior tool,U0post0_181_up,Raft_body,530.14376029,1,0
+exterior tool,U0post0_251_up,W9_R_tail_door,0,0,0
+exterior tool,U0post0_251_up,Raft_tread,267.50466593,1,0
+exterior tool,U0post0_251_down,S25_line,0,0,0
+exterior tool,U0post1_181_up,W9_R_nose_door,0,0,0
+exterior tool,U0post1_181_down,T26_beam0,5.10940965,1,0
+exterior tool,U0post1_181_down,S46_apron,0,0,0
+exterior tool,U0post1_251_up,W9_R_nose_door,0,0,0
+exterior tool,U0post1_251_down,S46_apron,0,0,0
+exterior tool,U0post1_325_down,S46_apron,8.061513,1,0
+root before shell,Dwing-47_driver-15,Dwing-47,0,0,0
+root before shell,Dwing-47_driver15,Dwing-47,0,0,0
+root before shell,Dwing47_driver-15,Dwing47,0,0,0
+root before shell,Dwing47_driver15,Dwing47,0,0,0
+root before shell,Uwing-47_driver-15,Uwing-47,0,0,0
+root before shell,Uwing-47_driver15,Uwing-47,0,0,0
+root before shell,Uwing47_driver-15,Uwing47,0,0,0
+root before shell,Uwing47_driver15,Uwing47,0,0,0

@@ -1,0 +1,18 @@
+label,id,against,broad_hits,clashes,details,release
+alternative,FHA17,2003,12,0,[],0
+alternative,BXR14,2003,8,0,[],0
+feed,tails15,2024,13,0,[],0
+feed,tails19,2024,13,0,[],0
+feed,through13,2024,22,3,"[('H9_CP_mast_Pololu5671', 1.8917), ('H9_CP_logic_Pololu5671', 1.8917), ('H9_CP_shelf', 39.8197)]",0
+feed,through18,2024,26,3,"[('H9_CP_mast_Pololu5671', 41.6752), ('H9_CP_logic_Pololu5671', 41.6752), ('H9_CP_shelf', 76.3407)]",0
+feed,IDC,2024,13,1,"[('80H_V5_braked_envelope', 284.7622)]",0
+feed,QS1,2024,4,0,[],0
+feed,QS1_entry,2024,10,2,"[('E25_SR1', 56228.0254), ('E25_SR2', 56228.0254)]",0
+below,nut0,2022,3,1,"[('E25_WB1', 6980.2262)]",0
+late,tie0,2023,7,2,"[('H9_CP_shelf', 15.4205), ('slinger_crown', 254.469)]",0
+below,nut1,2022,2,0,[],0
+late,tie1,2023,8,2,"[('H9_CP_shelf', 15.4205), ('slinger_crown', 111.3302)]",0
+below,nut2,2022,2,0,[],0
+late,tie2,2023,11,6,"[('H9_Pico_USB_audio_board', 63.6173), ('H9_Pico_RP2040', 7.3879), ('H9_Pico_QSPI', 10.552), ('H9_CP_shelf', 15.4205), ('H9_CP_Pi_USB_C_plug', 106.7692), ('slinger_crown', 111.3302)]",0
+below,nut3,2022,3,1,"[('E25_WA1', 6980.2262)]",0
+late,tie3,2023,7,2,"[('H9_CP_shelf', 15.4205), ('slinger_crown', 254.469)]",0

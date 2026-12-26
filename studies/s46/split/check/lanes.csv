@@ -1,0 +1,41 @@
+side,stage,lift_mm,body,value
+L,blocked_draw,0,W9_L_mid_crown,75264.0
+L,blocked_draw,0,W9_L_mid_sweep,35124.81438
+L,blocked_draw,0,W9_L_nose_crown,24960.0
+L,blocked_draw,0,W9_L_nose_sweep,12432.470103
+L,blocked_draw,0,W9_L_tail_crown,24960.0
+L,blocked_draw,0,W9_L_tail_sweep,10352.685124
+L,blocked_draw,0,W9_L_flash,5953.142857
+L,blocked_draw,0.01,W9_L_mid_crown,75258.12
+L,blocked_draw,0.01,W9_L_mid_sweep,35124.81438
+L,blocked_draw,0.01,W9_L_nose_crown,24958.05
+L,blocked_draw,0.01,W9_L_nose_sweep,12432.470103
+L,blocked_draw,0.01,W9_L_tail_crown,24958.05
+L,blocked_draw,0.01,W9_L_tail_sweep,10352.685124
+L,blocked_draw,0.01,W9_L_flash,5949.862136
+L,gap_mm,0,W9_L_mid_crown vs L_space,3.1999999999999886
+L,gap_mm,0,W9_L_mid_crown vs L_tray,11.5
+L,gap_mm,0,W9_L_nose_crown vs L_space,3.1999999999999886
+L,gap_mm,0,W9_L_nose_crown vs L_tray,11.5
+L,gap_mm,0,W9_L_tail_crown vs L_space,3.1999999999999886
+L,gap_mm,0,W9_L_tail_crown vs L_tray,11.5
+R,blocked_draw,0,W9_R_mid_crown,75264.0
+R,blocked_draw,0,W9_R_mid_sweep,35124.81438
+R,blocked_draw,0,W9_R_nose_crown,24960.0
+R,blocked_draw,0,W9_R_nose_sweep,12432.470103
+R,blocked_draw,0,W9_R_tail_crown,24960.0
+R,blocked_draw,0,W9_R_tail_sweep,10352.685124
+R,blocked_draw,0,W9_R_flash,5953.142857
+R,blocked_draw,0.01,W9_R_mid_crown,75258.12
+R,blocked_draw,0.01,W9_R_mid_sweep,35124.81438
+R,blocked_draw,0.01,W9_R_nose_crown,24958.05
+R,blocked_draw,0.01,W9_R_nose_sweep,12432.470103
+R,blocked_draw,0.01,W9_R_tail_crown,24958.05
+R,blocked_draw,0.01,W9_R_tail_sweep,10352.685124
+R,blocked_draw,0.01,W9_R_flash,5949.862136
+R,gap_mm,0,W9_R_mid_crown vs R_space,3.1999999999999886
+R,gap_mm,0,W9_R_mid_crown vs R_tray,11.5
+R,gap_mm,0,W9_R_nose_crown vs R_space,3.1999999999999886
+R,gap_mm,0,W9_R_nose_crown vs R_tray,11.5
+R,gap_mm,0,W9_R_tail_crown vs R_space,3.1999999999999886
+R,gap_mm,0,W9_R_tail_crown vs R_tray,11.5

@@ -1,0 +1,11 @@
+test,count,near,value,units,release
+D_key3,2128,1,0,mm3,0
+U_key3,2128,1,0,mm3,0
+body labels,2138,0,2138,solids,0
+valid A,84,0,0,invalid,0
+valid box,106,0,0,invalid,0
+valid pod,38,0,0,invalid,0
+valid guard,12,0,0,invalid,0
+valid guide,16,0,0,invalid,0
+valid draw_lugs,4,0,0,invalid,0
+valid ports,4,0,0,invalid,0

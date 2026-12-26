@@ -1,0 +1,57 @@
+label,key,other,mm3,hit,release
+add,mast-85,toe-85_267,0,0,0
+add,mast-85,toe-85_278,0,0,0
+add,mast-85,front-85_266,0,0,0
+add,mast-85,front-85_368,0,0,0
+add,mast85,toe85_267,0,0,0
+add,mast85,toe85_278,0,0,0
+add,mast85,front85_266,0,0,0
+add,mast85,front85_368,0,0,0
+add,service_plinth,T8_L1_rear_L,0,0,0
+add,service_plinth,T8_L1_rear_R,0,0,0
+add,service_plinth,rib-00_R_gusset,0,0,0
+add,service_plinth,rib-01_R_gusset,0,0,0
+add,service_plinth,toe-85_267,0,0,0
+add,service_plinth,toe-85_278,0,0,0
+add,service_plinth,toe85_267,0,0,0
+add,service_plinth,toe85_278,0,0,0
+add,shield,protected_volume,0,0,0
+add,shield,toe-85_267,0,0,0
+add,shield,toe-85_278,0,0,0
+add,shield,front-85_266,0,0,0
+add,shield,front-85_368,0,0,0
+add,shield,mast-85,0,0,0
+add,shield,toe85_267,0,0,0
+add,shield,toe85_278,0,0,0
+add,shield,front85_266,0,0,0
+add,shield,front85_368,0,0,0
+add,shield,mast85,0,0,0
+add,shield,service_plinth,0,0,0
+tool rear with shell rejected,toe-85_267,shield,74.56349381,1,0
+tool rear with shell rejected,toe-85_278,shield,74.81691415,1,0
+tool rear with shell rejected,toe85_267,shield,74.5671476,1,0
+tool rear with shell rejected,toe85_278,shield,74.8185511,1,0
+slide1,shield,protected_volume,0,0,0
+slide1,shield,toe-85_267,0,0,0
+slide1,shield,toe-85_278,0,0,0
+slide1,shield,mast-85,0,0,0
+slide1,shield,toe85_267,0,0,0
+slide1,shield,toe85_278,0,0,0
+slide1,shield,mast85,0,0,0
+slide1,shield,service_plinth,0,0,0
+slide8,shield,protected_volume,0,0,0
+slide8,shield,toe-85_267,0,0,0
+slide8,shield,toe-85_278,0,0,0
+slide8,shield,mast-85,0,0,0
+slide8,shield,toe85_267,0,0,0
+slide8,shield,toe85_278,0,0,0
+slide8,shield,mast85,0,0,0
+slide8,shield,service_plinth,0,0,0
+slide50,shield,protected_volume,0,0,0
+slide50,shield,toe-85_267,0,0,0
+slide50,shield,toe-85_278,0,0,0
+slide50,shield,mast-85,0,0,0
+slide50,shield,toe85_267,0,0,0
+slide50,shield,toe85_278,0,0,0
+slide50,shield,mast85,0,0,0
+slide50,shield,service_plinth,0,0,0
