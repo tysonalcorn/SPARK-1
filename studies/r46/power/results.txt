@@ -1,0 +1,22 @@
+Frozen G42 comparison, traction and stop-demand digests match EE42. L20 above receiver kg 8.505291
+N40 remaining to 110 kg with gauge and actual neck 17.021 kg. Width residual vs 230 mm 59 mm
+N50 remaining to 110 kg with gauge and actual neck 14.321 kg. Width residual vs 230 mm 24 mm
+N60 remaining to 110 kg with gauge and actual neck 11.521 kg. Width residual vs 230 mm -17 mm
+combined 469.379 min, payload 961.832 Wh, voltage floor 38.932 V. MP400 active 4.3747 h, remaining duty ceiling 0.4713, 720 Wh ceiling 92.037 W
+N30 uninterrupted -97.832 Wh, fresh pair 14/14 energy only, least margin +205.721 Wh
+N40 uninterrupted +190.168 Wh, fresh pair 14/14 energy only, least margin +493.721 Wh
+N50 uninterrupted +478.168 Wh, fresh pair 14/14 energy only, least margin +781.721 Wh
+N60 uninterrupted +766.168 Wh, fresh pair 14/14 energy only, least margin +1069.721 Wh
+high 469.379 min, payload 1391.282 Wh, voltage floor 38.345 V. MP400 active 5.1547 h, remaining duty ceiling 0.3168, 720 Wh ceiling 92.037 W
+N30 uninterrupted -527.282 Wh, fresh pair 9/14 energy only, least margin -87.794 Wh
+N40 uninterrupted -239.282 Wh, fresh pair 14/14 energy only, least margin +200.206 Wh
+N50 uninterrupted +48.718 Wh, fresh pair 14/14 energy only, least margin +488.206 Wh
+N60 uninterrupted +336.718 Wh, fresh pair 14/14 energy only, least margin +776.206 Wh
+High concurrent 0.15 ohm: 1659.121 Wh, 39.8678 V, N60 margin +68.879 Wh, N40 worst pair (Wh, first revisits, first hold) (32.06593131988029, 0, 0)
+High concurrent 0.35 ohm: 1710.181 Wh, 38.2463 V, N60 margin +17.819 Wh, N40 worst pair (Wh, first revisits, first hold) (-1.0818742434898923, 0, 0)
+Overlap energy+voltage+pair checks 64 40V passes 16
+At 300.913 W, 42 V unloaded and 1 V series loss, 40 V needs R <= 132.929 milliohms, or OCV >= 43.633 V at 0.35 ohm.
+continuous unbudgeted power limit 2.023 W. At +12 W, N60 remaining -88.171 Wh.
+moving unbudgeted power limit 4.351 W. At +12 W, N60 remaining -31.424 Wh.
+Additional peak contact consumes N60 margin after 194.1 seconds (3.24 seconds per crossing). No base energy credit.
+All results planning sensitivities only. No physical, electrical, motion or charge approval.

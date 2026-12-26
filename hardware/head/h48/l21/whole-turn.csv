@@ -1,0 +1,65 @@
+body,other,mm3,release
+outside R204,crown,0.0,0
+outside R204,H9_panel_3,0.0,0
+outside R204,H9_panel_7,0.0,0
+outside R204,S5_lower,0.0,0
+outside R204,S5_upper,0.0,0
+outside R204,C7_blind_panel,0.0,0
+R204,968-R9_aft_band,0.0,0
+R209,968-R9_aft_band,0.0,0
+R204,969-R9_aft_line,0.0,0
+R209,969-R9_aft_line,0.0,0
+R204,971-R9_aft_rim1,0.0,0
+R209,971-R9_aft_rim1,0.0,0
+R204,974-R9_fore_band,0.0,0
+R209,974-R9_fore_band,0.0,0
+R204,975-R9_fore_line,0.0,0
+R209,975-R9_fore_line,0.0,0
+R204,977-R9_fore_rim1,0.0,0
+R209,977-R9_fore_rim1,0.0,0
+R204,1449-R9_fore_cap,0.0,0
+R209,1449-R9_fore_cap,0.0,0
+R204,1450-R9_aft_cap,0.0,0
+R209,1450-R9_aft_cap,0.0,0
+stub,stator_seat,0.0,0
+stub,base,0.0,0
+stub,N9_fixed_1_1,0.0,0
+stub,N9_fixed_-1_-1,0.0,0
+stub,N9_fixed_-1_1,0.0,0
+stub,N9_fixed_1_-1,0.0,0
+stub,994-T8_U2_front_L,0.0,0
+stub,995-T8_U2_rear_L,0.0,0
+stub,1446-T8_U2_rear_R,0.0,0
+stub,1447-T8_U2_front_R,0.0,0
+seat,stator_seat,0.0,0
+seat,N9_fixed_1_1,0.0,0
+seat,N9_fixed_-1_-1,0.0,0
+seat,N9_fixed_-1_1,0.0,0
+seat,N9_fixed_1_-1,0.0,0
+spool,stator_seat,0.0,0
+spool,N9_fixed_1_1,0.0,0
+spool,N9_fixed_-1_-1,0.0,0
+spool,N9_fixed_-1_1,0.0,0
+spool,N9_fixed_1_-1,0.0,0
+cap,N9_fixed_1_1,0.0,0
+cap,N9_fixed_-1_-1,0.0,0
+cap,N9_fixed_-1_1,0.0,0
+cap,N9_fixed_1_-1,0.0,0
+slip body,994-T8_U2_front_L,0.0,0
+slip body,995-T8_U2_rear_L,0.0,0
+slip body,1446-T8_U2_rear_R,0.0,0
+slip body,1447-T8_U2_front_R,0.0,0
+leads,stator_seat,0.0,0
+leads,base,0.0,0
+leads,N9_fixed_1_1,0.0,0
+leads,N9_fixed_-1_-1,0.0,0
+leads,N9_fixed_-1_1,0.0,0
+leads,N9_fixed_1_-1,0.0,0
+leads,994-T8_U2_front_L,0.0,0
+leads,995-T8_U2_rear_L,0.0,0
+leads,1446-T8_U2_rear_R,0.0,0
+leads,1447-T8_U2_front_R,0.0,0
+tabs,994-T8_U2_front_L,0.0,0
+tabs,995-T8_U2_rear_L,0.0,0
+tabs,1446-T8_U2_rear_R,0.0,0
+tabs,1447-T8_U2_front_R,0.0,0

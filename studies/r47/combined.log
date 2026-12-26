@@ -1,0 +1,22 @@
+L21 exact interface matches 8 of 8
+L20, S43 paired, L21 with leads, L20-to-L21 delta, short of 3.50 kg objective 8.505291381 9.928274913 7.232539277 1.2727521039999994 2.2272478960000006
+Desk priced subset only USD 250.97
+Bearing static, adverse yaw Nm and motor peak shortfall 3.989880716465666 24.27145875 16.871458750000002
+Recalculated L21, G43 and EE43 rows 48 84 84
+N60 gross, old and refined CG bounds, max base Z, reduction at 940, pack target 105.792 305.5775 316.7156 309.2568 312.9584 73.527 80.1518 2.142 377.4162
+N50 gross, old and refined CG bounds, max base Z, reduction at 940, pack target 102.992 301.3793 312.8202 305.1586 308.9608 80.9937 87.6185 1.442 393.1238
+N40 gross, old and refined CG bounds, max base Z, reduction at 940, pack target 100.292 297.109 308.8579 300.9901 304.8946 88.1937 94.8185 0.767 415.7755
+B60 gross, old and refined CG bounds, max base Z, reduction at 940, pack target 101.692 299.3515 310.9387 303.1792 307.03 84.4603 91.0851 1.117 402.8087
+Mount force cases 192 fixture arrest cases 24
+Extra B60L_3 blocked objects on integrated lower CAD ['1144-rib-10', '1202-rib-10_R_gusset', '1203-rib-10_R_rail_M5', '1227-rib-11_R_gusset', '1228-rib-11_R_rail_M5', '1962-R28_rib']
+Thermal comparisons 16
+Yaw 0 2880 scan, active, V min, fraction, allowance, savings 67.953 -9.602 40.614 0.907 17.331 1.771
+Yaw 0 2815 scan, active, V min, fraction, allowance, savings 28.953 -48.602 40.614 0.53 10.133 8.969
+Yaw 1 2880 scan, active, V min, fraction, allowance, savings 58.609 -46.973 40.588 0.666 17.331 8.657
+Yaw 1 2815 scan, active, V min, fraction, allowance, savings 19.609 -85.973 40.588 0.389 10.133 15.855
+All zero release. No physical inference.
+Keeper count, bind, min radial at .20, .38, min height and worst axis error ceiling 576 48 0.09679837627437415 -0.08320162372562584 0.17208264612405869 0.29679837627437416
+Allow 0.10 radial reserve, axis error budget 0.19679837627437416
+S43 addendum manual budget rows 48
+Fixture clock deg, sweep mm, margin at dx .15 + .1 hole budget: 0.1 0.09256004946354683 0.04743995053645318
+Fixture clock deg, sweep mm, margin at dx .15 + .1 hole budget: 0.25 0.23139996946527747 -0.09139996946527745

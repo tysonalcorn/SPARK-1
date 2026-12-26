@@ -1,0 +1,26 @@
+cell 30.0000 min, active 0.06759 h, output 87.106, direct 92.830, regulated 103.632 Wh
+combined 469.3786 min, active 4.37468 h, output 909.744, direct 961.832, regulated 1072.743 Wh
+high 469.3786 min, active 5.15468 h, output 1303.905, direct 1391.282, regulated 1553.479 Wh
+stress 469.3786 min, active 5.15468 h, output 1586.238, direct 1710.181, regulated 1912.192 Wh
+target 1634.191 Wh, margin +93.809, min bus 40.687 V, terminal if all R internal 40.887 V, peak loss 10.74 W
+inherited 1710.181 Wh, margin +17.819, min bus 38.246 V, terminal if all R internal 39.246 V, peak loss 29.53 W
+regulated 1912.192 Wh, margin -184.192, min bus 37.913 V, terminal if all R internal 38.913 V, peak loss 69.47 W
+2880 Wh, 75% usable, direct target margin +93.809 Wh, max share through 90% converter 50.80%
+2880 Wh, 70% usable, direct target misses by 21.391 Wh even without extra conversion
+2815 Wh, 75% usable, direct target margin +54.809 Wh, max share through 90% converter 29.69%
+2815 Wh, 70% usable, direct target misses by 57.791 Wh even without extra conversion
+Target path +12 W throughout leaves -4.131 Wh
+Restricted 240 W via 90% regulator draws 11.111 A at 24 V, 5.556 A at 48 V
+469.379 min Apollo baseline +124.692, adverse -69.518 Wh. Adverse at 65% usable -125.966 Wh
+469.379 min Hermes baseline +385.296, adverse +147.271 Wh. Adverse at 65% usable +41.902 Wh
+target two fresh N40, energy only 14/14, worst +48.577 Wh
+inherited two fresh N40, energy only 13/14, worst -1.082 Wh
+regulated two fresh N40, energy only 7/14, worst -136.970 Wh
+534.212 min Apollo baseline +85.289, adverse -133.664 Wh. Adverse at 65% usable -190.112 Wh
+534.212 min Hermes baseline +332.135, adverse +64.102 Wh. Adverse at 65% usable -41.268 Wh
+Regulated three fresh N40, energy only 84/84, worst +55.953 Wh
+568.212 min Apollo baseline +64.456, adverse -167.664 Wh. Adverse at 65% usable -224.112 Wh
+568.212 min Hermes baseline +304.002, adverse +19.969 Wh. Adverse at 65% usable -85.401 Wh
+Hermes three outings at 75% usable, total extra dwell at 42 W 28.53 min, after 2 x 20 min dwell -8.031 Wh
+L21 staged gross delta vs hypothetical -3.5 kg reduction +2.227 kg. Z300 needs base CG <= 84.460 mm vs 107.525 mm.
+Model comparisons only. No physical release.

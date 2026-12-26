@@ -1,0 +1,17 @@
+CAD only. Valid BREP solids and ordered bounds 27 29
+Fixed pins. Each of 60 rail displacements meets at least one bolt or washer.
+railA loss 0, yaw 0.8 deg. Free end Y shift -2.23395 mm, remaining pin offset 0.62831 mm. Hits []
+railA loss 0, yaw 0.9 deg. Free end Y shift -2.51317 mm, remaining pin offset 0.70685 mm. Hits ['bolt1', 'bolt2']
+sample230 loss 0, yaw 0.8 deg. Free end Y shift -2.23395 mm, remaining pin offset 0.62831 mm. Hits []
+sample230 loss 0, yaw 0.9 deg. Free end Y shift -2.51317 mm, remaining pin offset 0.70685 mm. Hits ['bolt1', 'bolt2']
+nutA with mating screw absent, full axial sweep 206.0 mm, clear beyond rail by 1 mm. Hits []
+nutB with mating screw absent, full axial sweep 218.0 mm, clear beyond rail by 1 mm. Hits []
+Driver A 4.65 mm. In order [] both screws present ['boltB']
+Driver A 10 mm. In order [] both screws present ['boltB']
+Driver A 19 mm. In order ['angle'] both screws present ['angle', 'boltB']
+Driver B 4.65 mm. In order [] both screws present []
+Driver B 10 mm. In order [] both screws present []
+Driver B 19 mm. In order ['angle', 'boltA'] both screws present ['angle', 'boltA']
+Middle panel socket late conflicts ['section_96', 'clear_guard']
+All nine early socket gauges clear.
+Stack 972 records. Minimum projection and gross overlap -0.3 3.9 mm. Thread lead, seating, actual root geometry and preload unverified.

@@ -1,0 +1,100 @@
+stage,id,candidates,narrow,hits,objects,release
+roll railA,-15,6,6,6,bolt0=168.22676 washer0=93.05727 bolt1=168.22676 washer1=93.05727 bolt2=168.22676 washer2=93.05727,0
+roll railA,-9,6,6,6,bolt0=74.58783 washer0=101.18636 bolt1=74.58783 washer1=101.18636 bolt2=74.58783 washer2=101.18636,0
+roll railA,-6,6,6,6,bolt0=31.55150 washer0=57.27800 bolt1=31.55150 washer1=57.27800 bolt2=31.55150 washer2=57.27800,0
+roll railA,-4,6,6,6,bolt0=11.11886 washer0=19.62601 bolt1=11.11886 washer1=19.62601 bolt2=11.11886 washer2=19.62601,0
+roll railA,-2,6,3,3,bolt0=0.00045 bolt1=0.00045 bolt2=0.00045,0
+roll railA,-1,6,3,0,,0
+roll railA,1,6,3,0,,0
+roll railA,2,6,3,3,bolt0=0.00045 bolt1=0.00045 bolt2=0.00045,0
+roll railA,4,6,6,6,bolt0=11.11886 washer0=19.62601 bolt1=11.11886 washer1=19.62601 bolt2=11.11886 washer2=19.62601,0
+roll railA,6,6,6,6,bolt0=31.55150 washer0=57.27800 bolt1=31.55150 washer1=57.27800 bolt2=31.55150 washer2=57.27800,0
+roll railA,9,6,6,6,bolt0=74.58786 washer0=101.18636 bolt1=74.58786 washer1=101.18636 bolt2=74.58786 washer2=101.18636,0
+roll railA,15,6,6,6,bolt0=168.22654 washer0=93.05727 bolt1=168.22654 washer1=93.05727 bolt2=168.22654 washer2=93.05727,0
+roll sample230,-15,6,6,6,bolt0=158.55029 washer0=93.76356 bolt1=158.55029 washer1=93.76356 bolt2=158.55029 washer2=93.76356,0
+roll sample230,-9,6,6,6,bolt0=65.95654 washer0=103.16219 bolt1=65.95654 washer1=103.16219 bolt2=65.95654 washer2=103.16219,0
+roll sample230,-6,6,6,6,bolt0=27.14359 washer0=56.08941 bolt1=27.14359 washer1=56.08941 bolt2=27.14359 washer2=56.08941,0
+roll sample230,-4,6,6,6,bolt0=8.22270 washer0=19.56925 bolt1=8.22270 washer1=19.56925 bolt2=8.22270 washer2=19.56925,0
+roll sample230,-2,6,3,3,bolt0=0.00045 bolt1=0.00045 bolt2=0.00045,0
+roll sample230,-1,6,3,0,,0
+roll sample230,1,6,3,0,,0
+roll sample230,2,6,3,3,bolt0=0.00045 bolt1=0.00045 bolt2=0.00045,0
+roll sample230,4,6,6,6,bolt0=8.22270 washer0=19.56919 bolt1=8.22270 washer1=19.56919 bolt2=8.22270 washer2=19.56919,0
+roll sample230,6,6,6,6,bolt0=27.14359 washer0=56.08949 bolt1=27.14359 washer1=56.08949 bolt2=27.14359 washer2=56.08949,0
+roll sample230,9,6,6,6,bolt0=65.95658 washer0=103.16230 bolt1=65.95658 washer1=103.16230 bolt2=65.95658 washer2=103.16230,0
+roll sample230,15,6,6,6,bolt0=158.55034 washer0=93.76356 bolt1=158.55034 washer1=93.76356 bolt2=158.55034 washer2=93.76356,0
+nut feed nutA,0,6,1,0,,0
+nut feed nutA,-1,6,1,0,,0
+nut feed nutA,-5,6,1,0,,0
+nut feed nutA,-8,6,1,0,,0
+nut feed nutA,-15,6,1,0,,0
+nut feed nutA,-25,6,0,0,,0
+nut feed nutA,-45,6,0,0,,0
+nut feed nutA,-80,6,0,0,,0
+nut feed nutA,-104,6,0,0,,0
+nut feed nutA,-155,6,0,0,,0
+nut feed nutA,-193,6,0,0,,0
+nut feed nutA,-205,6,0,0,,0
+nut feed nutA,0,6,1,0,,0
+nut feed nutA,1,6,1,0,,0
+nut feed nutA,5,6,1,0,,0
+nut feed nutA,8,6,0,0,,0
+nut feed nutA,15,6,0,0,,0
+nut feed nutA,25,6,0,0,,0
+nut feed nutA,45,6,0,0,,0
+nut feed nutA,80,6,1,0,,0
+nut feed nutA,104,6,0,0,,0
+nut feed nutA,155,6,0,0,,0
+nut feed nutA,193,6,0,0,,0
+nut feed nutA,205,6,0,0,,0
+nut feed nutB,0,6,0,0,,0
+nut feed nutB,-1,6,0,0,,0
+nut feed nutB,-5,6,0,0,,0
+nut feed nutB,-8,6,0,0,,0
+nut feed nutB,-15,6,1,0,,0
+nut feed nutB,-25,6,1,0,,0
+nut feed nutB,-45,6,0,0,,0
+nut feed nutB,-80,6,0,0,,0
+nut feed nutB,-104,6,0,0,,0
+nut feed nutB,-155,6,0,0,,0
+nut feed nutB,-193,6,0,0,,0
+nut feed nutB,-205,6,0,0,,0
+nut feed nutB,0,6,0,0,,0
+nut feed nutB,1,6,0,0,,0
+nut feed nutB,5,6,0,0,,0
+nut feed nutB,8,6,0,0,,0
+nut feed nutB,15,6,0,0,,0
+nut feed nutB,25,6,0,0,,0
+nut feed nutB,45,6,1,0,,0
+nut feed nutB,80,6,0,0,,0
+nut feed nutB,104,6,1,0,,0
+nut feed nutB,155,6,0,0,,0
+nut feed nutB,193,6,1,0,,0
+nut feed nutB,205,6,0,0,,0
+entry tilt 0,0,3,3,0,,0
+entry tilt 0,0.05,3,3,1,nutA=1.01248,0
+entry tilt 0,0.1,3,3,1,nutA=2.02380,0
+entry tilt 0.25,0,3,3,1,nutA=0.70316,0
+entry tilt 0.25,0.05,3,3,1,nutA=0.30849,0
+entry tilt 0.25,0.1,3,3,1,nutA=1.32293,0
+entry tilt 0.5,0,3,3,1,nutA=1.40319,0
+entry tilt 0.5,0.05,3,3,1,nutA=0.39511,0
+entry tilt 0.5,0.1,3,3,1,nutA=0.61824,0
+entry tilt 1,0,3,3,1,nutA=2.79108,0
+entry tilt 1,0.05,3,3,1,nutA=1.79021,0
+entry tilt 1,0.1,3,3,1,nutA=0.78683,0
+entry tilt 2.5,0,3,3,2,angle=0.42635 nutA=6.83404,0
+entry tilt 2.5,0.05,3,3,2,angle=0.10294 nutA=5.86630,0
+entry tilt 2.5,0.1,3,3,2,angle=0.00126 nutA=4.89227,0
+slot access through 0,spacer_nut_U1_rear_L_0_-9,1,1,1,bolt0=91.89159,0
+slot access through 1,spacer_nut_U1_rear_L_0_-9,1,1,1,bolt1=91.89159,0
+slot access through 2,spacer_nut_U1_rear_L_0_-9,1,1,1,bolt2=91.89159,0
+slot access through 0,spacer_nut_U1_rear_L_0_9,1,1,1,bolt0=91.89159,0
+slot access through 1,spacer_nut_U1_rear_L_0_9,1,1,1,bolt1=91.89159,0
+slot access through 2,spacer_nut_U1_rear_L_0_9,1,1,1,bolt2=91.89159,0
+slot access through 0,spacer_nut_U1_rear_L_1_-9,1,1,1,bolt0=91.89159,0
+slot access through 1,spacer_nut_U1_rear_L_1_-9,1,1,1,bolt1=91.89159,0
+slot access through 2,spacer_nut_U1_rear_L_1_-9,1,1,1,bolt2=91.89159,0
+slot access through 0,spacer_nut_U1_rear_L_1_9,1,1,1,bolt0=91.89159,0
+slot access through 1,spacer_nut_U1_rear_L_1_9,1,1,1,bolt1=91.89159,0
+slot access through 2,spacer_nut_U1_rear_L_1_9,1,1,1,bolt2=91.89159,0

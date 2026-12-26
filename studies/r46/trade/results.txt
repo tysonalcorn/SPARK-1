@@ -1,0 +1,16 @@
+Continuous minutes, active h, Wh and V at target 469.3785586666666 5.154681111111111 1634.1907800787549 40.68693978739512
+As inherited  (469.3785586666666, 5.154681111111111, 1710.1808561496207, 38.24627569425954)
+Lower loss? True worst split, minimum volts, minutes, 62W base margin (no restoration) 48.5773 40.6869 534.2119 238.253
+Lower loss? False worst split, minimum volts, minutes, 62W base margin (no restoration) -1.0819 38.2463 534.2119 238.253
+N40 required saving on mission phases, W 77.33442
+N50 required saving on mission phases, W 31.013
+N60 required saving on mission phases, W 0.0
+Maximum weighted payload demand W, target avg 220.88780598440007 208.89630553908069
+Hours affected by savings 6.013014444444444
+N60 [554, 10, 0, 106.565, 3.435, 14.475, 15.69, 38.501, 334.626, 5.766]
+N60 [554, 10, 3.5, 103.065, 6.935, 12.235, 13.45, 75.835, 314.068, 2.266]
+N60 [636.5, 10, 0, 106.565, 3.435, 15.845, 17.059, 15.676, 347.477, 7.905]
+N60 [636.5, 10, 3.5, 103.065, 6.935, 13.605, 14.819, 53.01, 327.356, 4.405]
+N60 [460, 10, 0, 106.565, 3.435, 12.915, 14.13, 64.508, 319.983, 3.327]
+N60 [460, 10, 3.5, 103.065, 6.935, 10.675, 11.89, 101.841, 298.928, 0]
+No qualifying test, use or purchase. All release flags remain zero.

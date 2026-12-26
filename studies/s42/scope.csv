@@ -1,0 +1,39 @@
+scope,lot,item,qty,unit,reference_USD,partial_USD,treatment,basis,release
+Sample,R1,20-2020,460,mm,0.0131,6.03,2 x 230 including one through-drilled sample,https://8020.net/20-2020.html,0
+Sample,CUT,20-7005,2,cut,3.00,6.00,Per supplier-cut length. Confirm current tolerances,https://8020.net/20-2020.html,0
+Sample,BORE,20-7069,2,hole,3.00,6.00,Confirm custom 4.6 transverse hole datum and through depth,https://8020.net/20-2020.html,0
+Sample,R2,14060 corner reference,1,each,1.31,1.31,One 14060 per corner,https://8020.net/14060.html,0
+Sample,R3,75-3581 M5 with 14122,2,set,0.90,1.80,One bolt and one nut per set,https://8020.net/75-3581.html,0
+Sample,S1,16 repeated aluminum blocks 15.6 x 31.36 x 30,2,each,TBD,TBD,Machining only. Raw material in stock lot for Box. Sample blank yield TBD,studies/s39/results/stations.csv,0
+Sample,S2,SHF-M4-25-A2 transverse locating stud comparison,2,each,TBD,TBD,Gauge only. Source and dimensions open,https://accu-components.com/us/torx-head-flat-point-set-grub-screws/658485-SHF-M4-25-A2,0
+Sample,S3,M5 x 30 button fastener,4,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Sample,S4,14122 slot nut reference outside R3,4,each,0.37,1.48,Outside R3. Includes 4 carrier nuts on Box only,https://8020.net/14122.html,0
+Sample,S5,section_96,1,each,TBD,TBD,PETG in print comparison only. No double charge for coupon,studies/s39/results/skin.csv,0
+Sample,S6,"captive M3 special 11 overall, major 3.5",2,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Sample,S7,retainer OD 5.6 x 0.45,2,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Sample,QA,"Dimensional report, capture, handling and inspection",1,lot,TBD,TBD,Quote required. Supplier trial assembly for Box only if approved,https://8020.net/8020-builds,0
+Box,C4,20 x 31.75 x 20 front lug,2,each,TBD,TBD,Machining only. Raw material in stock lot for Box. Sample blank yield TBD,studies/s39/results/parts.csv,0
+Box,C4-STOCK,12 x 1 x 1.25 in,1,blank,23.02,23.02,"One stock length only, verify facing and saw yield",https://www.onlinemetals.com/en/buy/aluminum/1-x-1-25-alum-rectangle-bar-6061-t6511-extruded/pid/17673,0
+Box,C8,M5 x 25 socket envelope,2,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Box,R1,20-2020,4632,mm,0.0131,60.68,"4 x 657, 6 x 230 and 6 x 104. Exclude heels",https://8020.net/20-2020.html,0
+Box,CUT,20-7005,16,cut,3.00,48.00,Per supplier-cut length. Confirm current tolerances,https://8020.net/20-2020.html,0
+Box,BORE,20-7069,16,hole,3.00,48.00,Confirm custom 4.6 transverse hole datum and through depth,https://8020.net/20-2020.html,0
+Box,TAP,20-7063,4,end,3.00,12.00,Future lower end allowance only. 22.23 vs 18 proxy. No fastener installed here,https://8020.net/20-2020.html,0
+Box,R2,14060 corner reference,24,each,1.31,31.44,One 14060 per corner,https://8020.net/14060.html,0
+Box,R3,75-3581 M5 with 14122,48,set,0.90,43.20,One bolt and one nut per set,https://8020.net/75-3581.html,0
+Box,S1,16 repeated aluminum blocks 15.6 x 31.36 x 30,16,each,TBD,TBD,Machining only. Raw material in stock lot for Box. Sample blank yield TBD,studies/s39/results/stations.csv,0
+Box,S1-STOCK,24 x 1.25 x 0.625 in,1,blank,29.06,29.06,"One stock length only, verify facing and saw yield",https://www.onlinemetals.com/en/buy/aluminum/0-625-x-1-25-aluminum-rectangle-bar-6061-t6511-extruded/pid/1174,0
+Box,S2,SHF-M4-25-A2 transverse locating stud comparison,16,each,TBD,TBD,Gauge only. Source and dimensions open,https://accu-components.com/us/torx-head-flat-point-set-grub-screws/658485-SHF-M4-25-A2,0
+Box,S3,M5 x 30 button fastener,32,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Box,S4,14122 slot nut reference outside R3,36,each,0.37,13.32,Outside R3. Includes 4 carrier nuts on Box only,https://8020.net/14122.html,0
+Box,S5,4 front and 4 rear skin parts,8,each,TBD,TBD,PETG in print comparison only. No double charge for coupon,studies/s39/results/skin.csv,0
+Box,S6,"captive M3 special 11 overall, major 3.5",16,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Box,S7,retainer OD 5.6 x 0.45,16,each,TBD,TBD,Gauge only. Source and dimensions open,studies/s39/results/parts.csv,0
+Box,QA,"Dimensional report, capture, handling and inspection",1,lot,TBD,TBD,Quote required. Supplier trial assembly for Box only if approved,https://8020.net/8020-builds,0
+Small tooling,H1,EHKMICRO-2PK,2,pair,10.97,21.94,Reuse clamps on sample A,https://www.homedepot.com/p/315618629,0
+Small tooling,H2,"Separate cauls, fixed bench, hardware containment and secondary retention",1,lot,TBD,TBD,No supplied restraint rating,README.md,0
+Shared shop,M1,Festool MFT/3 Basic 500608,1,table,745.00,745.00,Comparison if purchased. Prefer verified available bench,https://www.rockler.com/festool-mft-3-basic-multifunction-table-500608,0
+Shared shop,M2,KLI20-MFT-SET,2,pair,46.95,93.90,"Confirm reach, range, thickness and lower locks",https://www.penntoolco.com/bessey-table-clamp-with-ratcheting-lever-set-2-pieces-kli20-mft-set/,0
+Shared shop,M3,Veritas 05G4906,3,pair,21.90,65.70,No restraint rating,https://www.leevalley.com/en-us/shop/tools/workshop/workbenches/work-surfaces/70682-veritas-surface-dogs-20mm-post,0
+Shared shop,M4,"Underside locks, cauls, independent safety restraint and transfer",1,lot,TBD,TBD,Unqualified,README.md,0
+Print scenario,F1,"PETG reference, one color",1,scenario,43.98,43.98,Only if 13 plates chosen. Includes sample. Multicolor and failed builds excluded,../s41/README.md,0

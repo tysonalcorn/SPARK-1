@@ -1,0 +1,56 @@
+id,case,n,hits,objects,release
+motor gauge 0,motor clock,1962,3,"[('1148-rib-21', 111.139), ('1575-J24_audio', 6.7), ('spine1', 421.425)]",0
+motor gauge 15,motor clock,1962,2,"[('1148-rib-21', 52.131), ('spine1', 421.425)]",0
+motor gauge 30,motor clock,1962,0,[],0
+motor gauge 45,motor clock,1962,0,[],0
+motor gauge 60,motor clock,1962,0,[],0
+motor gauge 75,motor clock,1962,1,"[('spine-1', 42.321)]",0
+motor gauge 90,motor clock,1962,2,"[('1147-rib-20', 4.834), ('spine-1', 421.425)]",0
+motor gauge 105,motor clock,1962,1,"[('spine-1', 421.425)]",0
+motor gauge 120,motor clock,1962,1,"[('spine-1', 190.624)]",0
+motor gauge 135,motor clock,1962,0,[],0
+motor gauge 150,motor clock,1962,1,"[('spine-1', 0.941)]",0
+motor gauge 165,motor clock,1962,1,"[('spine-1', 421.425)]",0
+motor gauge 180,motor clock,1962,2,"[('1147-rib-20', 111.139), ('spine-1', 421.425)]",0
+motor gauge 195,motor clock,1962,2,"[('1147-rib-20', 52.131), ('spine-1', 421.425)]",0
+motor gauge 210,motor clock,1962,0,[],0
+motor gauge 225,motor clock,1962,0,[],0
+motor gauge 240,motor clock,1962,0,[],0
+motor gauge 255,motor clock,1962,1,"[('spine1', 42.321)]",0
+motor gauge 270,motor clock,1962,2,"[('1148-rib-21', 4.834), ('spine1', 421.425)]",0
+motor gauge 285,motor clock,1962,2,"[('1575-J24_audio', 99.549), ('spine1', 421.425)]",0
+motor gauge 300,motor clock,1962,2,"[('798-AD_Front_saddle', 36.353), ('spine1', 190.624)]",0
+motor gauge 315,motor clock,1962,0,[],0
+motor gauge 330,motor clock,1962,1,"[('spine1', 0.941)]",0
+motor gauge 345,motor clock,1962,3,"[('798-AD_Front_saddle', 80.703), ('1575-J24_audio', 18.846), ('spine1', 421.425)]",0
+return gauge 150,opposed turn for 30,1975,0,[],0
+return gauge 165,opposed turn for 45,1975,2,"[('1148-rib-21', 52.131), ('spine1', 421.425)]",0
+return gauge 180,opposed turn for 60,1975,3,"[('1148-rib-21', 111.139), ('1575-J24_audio', 6.7), ('spine1', 421.425)]",0
+return gauge 255,opposed turn for 135,1975,2,"[('1575-J24_audio', 99.549), ('spine1', 421.425)]",0
+return gauge 330,opposed turn for 210,1975,0,[],0
+return gauge 345,opposed turn for 225,1975,2,"[('1147-rib-20', 52.131), ('spine-1', 421.425)]",0
+return gauge 360,opposed turn for 240,1975,2,"[('1147-rib-20', 111.139), ('spine-1', 421.425)]",0
+return gauge 435,opposed turn for 315,1975,1,"[('spine-1', 421.425)]",0
+ME2131,placed,1974,0,[],0
+rotor_skirt,placed,1974,0,[],0
+tab-1,placed,1974,0,[],0
+tab1,placed,1974,0,[],0
+upper0,placed,1974,0,[],0
+upper1,placed,1974,0,[],0
+upper2,placed,1974,0,[],0
+upper3,placed,1974,0,[],0
+lower-1,placed,1974,0,[],0
+termination-1,placed,1974,0,[],0
+lower1,placed,1974,0,[],0
+termination1,placed,1974,0,[],0
+long axial exit,control,1962,3,"[('1750-E25_SR1', 1417.878), ('1751-E25_SR2', 1417.878), ('rotary_driver', 44.767)]",0
+tab travel 0,through bore,1336,0,[],0
+tab travel 0.25,through bore,1336,0,[],0
+tab travel 0.5,through bore,1336,0,[],0
+tab travel 0.75,through bore,1336,1,"[('rotor_hub', 19.969)]",0
+tab travel 1,through bore,1336,1,"[('rotor_hub', 95.562)]",0
+axial plug,plug past rotary_driver,1,1,"[('rotary_driver', 9928.834)]",0
+axial plug,plug past crown,1,0,[],0
+axial plug,plug past rotor_hub,1,0,[],0
+stator axial turn 35,prior high-seat control,1962,1,"[('crown', 132.732)]",0
+stator axial turn 45,prior high-seat control,1962,1,"[('crown', 132.732)]",0

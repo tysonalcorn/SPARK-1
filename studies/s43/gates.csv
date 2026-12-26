@@ -1,0 +1,18 @@
+gate,scope,state,minimum_decision_evidence,release
+01,Coupon joint,HOLD,Supplier stack tolerances and coating. Minimum useful threads and seating under combined error. Hole bearing and lip margin at worst registration,0
+02,Incoming rail,HOLD,Shop inspection of actual cut and drilled members. Measure slot and nut nose and deformed section before claiming any rating,0
+03,Workholding,HOLD,Qualified bench anchorage plus secondary independent containment before loading. No loose stage or unsupported transition. Define locked keeper gap and safe release,0
+04,Single retention loss,HOLD,Independent proof including common bed loss and shank bending. Compound roll twist springback and loose hardware containment,0
+05,Panel,HOLD,Actual fastener and clip stack. Real seam coupon and conservative thermal and transport qualification. Retain captive hardware through removal,0
+06,Neck structure,HOLD,Resolve pin lead and thermal registration. Verify receiver threads and shoulders under unequal load. Independent anti-drop retention and separately supported service,0
+07,Neck access,HOLD,Confirm interrupted guard and plate sequence and reach. No trapped wires or exposed pinch points. Guard pin recovery and support while unloaded,0
+08,Head function,HOLD,Continuous wired rotary data and power rating. Independent pitch arrest and guard compliance. Mast gaze and camera cable. Physical camera shutter and microphone disable,0
+09,Base handoff,HOLD,OEM approved interface and eccentric load envelope. Verified mounting pattern and support polygon in every task. No automatic transfer of base certification,0
+10,Energy,HOLD,Verified protected pack dimensional and lead drawings. Isolated power and independent stop. Matched charger and dispatch reserve under sag and adverse temperature for both systems,0
+11,Mobility,HOLD,Independent stopping and single failure response. Dynamic yaw loss contact ramp thresholds and cliff detection. Occupied space and egress veto,0
+12,Arm,HOLD,Power-off capture and independent restraint including tool. Tray grasp with ordinary prop and clearance. Combined authorized lever and opening load through full swing plus closure and latch,0
+13,Elevator,HOLD,Mock ordinary call and floor buttons. Qualified sill approach and occupied car exit. Safe retreat with floor identity. No obstruction emergency controls or bypass,0
+14,USB-C,HOLD,Stationary owner-enabled connection with physical approval for video input and export separately. Consent off at insertion. No tethered driving backfeed recording or unapproved data,0
+15,Survey,HOLD,Three floors and 24 authorized rooms. Verify independent navigation and capture coverage floor-room identity and gap reporting. No duplicate visits counted or partial export presented as final,0
+16,CAD and procurement,HOLD,Independent interface verification and canonical change review. Retire replaced lots before carrying any price to main,0
+

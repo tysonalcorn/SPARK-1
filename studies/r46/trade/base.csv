@@ -1,0 +1,4 @@
+base,base_kg,nominal_load_kg,nominal_Wh,available_Wh,limit_average_W,catalog_W_if_known,catalog_W_residual_Wh,runtime_proxy_h,release
+MP400,70,100,1200,720.0,92.0365858,,,6.0,0
+Apollo2,40,80,705.6,423.36,54.1175125,45,71.326081,8.4,0
+Hermes48,60,50,1317.12,790.272,101.0193566,62,305.2474894,9.6,0

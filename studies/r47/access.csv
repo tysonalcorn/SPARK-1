@@ -1,0 +1,65 @@
+phase,id,gauge,targets,hits,L21_hits,volume_mm3,obstacles,release
+stay,stay_M5_-1_-1,axial insertion,9,0,0,0,,0
+stay,stay_M5_-1_-1,125 mm bit,9,0,0,0,,0
+stay,stay_M5_-1_-1,30 mm handle,9,0,0,0,,0
+stay,stay_M5_-1_-1,late bit,1961,2,2,1145.0876308707961,1257-rib-20_R_receiver|1258-rib-20_R_bridge_M5_0,0
+stay,stay_M5_-1_1,axial insertion,9,0,0,0,,0
+stay,stay_M5_-1_1,125 mm bit,9,0,0,0,,0
+stay,stay_M5_-1_1,30 mm handle,9,0,0,0,,0
+stay,stay_M5_-1_1,late bit,1961,0,0,0,,0
+stay,stay_M5_1_-1,axial insertion,9,0,0,0,,0
+stay,stay_M5_1_-1,125 mm bit,9,0,0,0,,0
+stay,stay_M5_1_-1,30 mm handle,9,0,0,0,,0
+stay,stay_M5_1_-1,late bit,1961,2,2,1145.0865846638003,1282-rib-21_R_receiver|1285-rib-21_R_bridge_M5_1,0
+stay,stay_M5_1_1,axial insertion,9,0,0,0,,0
+stay,stay_M5_1_1,125 mm bit,9,0,0,0,,0
+stay,stay_M5_1_1,30 mm handle,9,0,0,0,,0
+stay,stay_M5_1_1,late bit,1961,0,0,0,,0
+post,1661-U24_neck-1_M5x16_0,axial insertion,1256,0,0,0,,0
+post,1661-U24_neck-1_M5x16_0,125 mm bit,1256,0,0,0,,0
+post,1661-U24_neck-1_M5x16_0,30 mm handle,1256,0,0,0,,0
+post,1661-U24_neck-1_M5x16_0,late bit,1961,4,4,323.6146235176149,H12_M3_3_0|H9_panel_3|H9_skin_nut_3_0|crown,0
+post,1662-U24_neck-1_M5x16_1,axial insertion,1256,0,0,0,,0
+post,1662-U24_neck-1_M5x16_1,125 mm bit,1256,0,0,0,,0
+post,1662-U24_neck-1_M5x16_1,30 mm handle,1256,0,0,0,,0
+post,1662-U24_neck-1_M5x16_1,late bit,1961,5,5,353.06054258012716,H12_M3_5_0|H9_panel_5|H9_skin_nut_5_0|N9_door_-1_-1|crown,0
+post,1663-U24_neck-1_M5x16_2,axial insertion,1256,0,0,0,,0
+post,1663-U24_neck-1_M5x16_2,125 mm bit,1256,0,0,0,,0
+post,1663-U24_neck-1_M5x16_2,30 mm handle,1256,0,0,0,,0
+post,1663-U24_neck-1_M5x16_2,late bit,1961,3,2,220.04026226563326,H9_panel_5|H9_skin_nut_5_1|crown,0
+post,1669-U24_neck1_M5x16_0,axial insertion,1256,0,0,0,,0
+post,1669-U24_neck1_M5x16_0,125 mm bit,1256,0,0,0,,0
+post,1669-U24_neck1_M5x16_0,30 mm handle,1256,0,0,0,,0
+post,1669-U24_neck1_M5x16_0,late bit,1961,4,4,323.61462351762117,C7_blind_panel|H12_M3_1_1|H9_skin_nut_1_1|crown,0
+post,1670-U24_neck1_M5x16_1,axial insertion,1256,0,0,0,,0
+post,1670-U24_neck1_M5x16_1,125 mm bit,1256,0,0,0,,0
+post,1670-U24_neck1_M5x16_1,30 mm handle,1256,0,0,0,,0
+post,1670-U24_neck1_M5x16_1,late bit,1961,2,2,215.15652650450608,H9_panel_7|crown,0
+post,1671-U24_neck1_M5x16_2,axial insertion,1256,0,0,0,,0
+post,1671-U24_neck1_M5x16_2,125 mm bit,1256,0,0,0,,0
+post,1671-U24_neck1_M5x16_2,30 mm handle,1256,0,0,0,,0
+post,1671-U24_neck1_M5x16_2,late bit,1961,3,3,283.0855127446081,H9_panel_7|N9_door_1_-1|crown,0
+tie,"tie_M5_(-66, -46)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(-66, -46)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(-66, -46)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(-66, -46)",late bit,1961,3,3,737.7751700865954,H9_Antenna_riser|crown|stator_seat,0
+tie,"tie_M5_(-66, 0)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(-66, 0)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(-66, 0)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(-66, 0)",late bit,1961,4,4,1541.0744452910997,H9_1374_touch_PCB|QTR_A_133_25N|crown|stator_seat,0
+tie,"tie_M5_(-66, 46)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(-66, 46)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(-66, 46)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(-66, 46)",late bit,1961,2,2,420.38746665943415,crown|stator_seat,0
+tie,"tie_M5_(66, -46)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(66, -46)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(66, -46)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(66, -46)",late bit,1961,1,1,353.039574148103,stator_seat,0
+tie,"tie_M5_(66, 0)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(66, 0)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(66, 0)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(66, 0)",late bit,1961,2,2,1387.1016720728176,QTR_A_133_25N|stator_seat,0
+tie,"tie_M5_(66, 46)",axial insertion,1263,0,0,0,,0
+tie,"tie_M5_(66, 46)",125 mm bit,1263,0,0,0,,0
+tie,"tie_M5_(66, 46)",30 mm handle,1263,0,0,0,,0
+tie,"tie_M5_(66, 46)",late bit,1961,1,1,353.03957414810276,stator_seat,0

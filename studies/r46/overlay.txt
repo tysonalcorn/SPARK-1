@@ -1,0 +1,26 @@
+Unique S42 article IDs 280 shared 240 retained 232 both cover sets as an accounting scenario only
+S39 assigned densities kg {'frame': 0.61278556212, 'bracket': 0.21830355081599984, 'mount': 0.24134117369600003, 'stop': 0.03945840431199999, 'tab': 0.510445969776, 'carrier': 0.081413287239, 'skin_hardware': 0.010048170815999995, 'panel': 1.2042965995554}
+G42 plate + screws 3.373358 posts 0.805119 remaining S42 structure 2.918093
+L20 730 records 8.505291 kg excluding bench. Sum with OEM base before pack 85.601861
+Before integration, corrected G42 reserve after substituting L20 only, N60 11.52135
+frame vs adapter 0 positive-volume pairs
+L20 vs frame 0 positive-volume pairs
+Nonbench head Z min/max 832.3 1219.2
+Skin union limits -156.42 -169.06 450.0 151.68 169.06 796.275
+N30 mass + remaining to 110 kg [93.701861, 16.298139]
+  z 424 40 contacts Counter({'bracket': 24, 'frame': 8, 'carrier': 8})
+  z 471 12 contacts Counter({'bracket': 4, 'stop': 4, 'frame': 4})
+  z 520 8 contacts Counter({'stop': 4, 'frame': 4})
+N40 mass + remaining to 110 kg [96.701861, 13.298139]
+  z 424 10 contacts Counter({'carrier': 8, 'frame': 2})
+  z 471 0 contacts Counter()
+  z 520 2 contacts Counter({'panel': 2})
+N50 mass + remaining to 110 kg [99.401861, 10.598139]
+  z 424 22 contacts Counter({'bracket': 12, 'carrier': 8, 'frame': 2})
+  z 471 0 contacts Counter()
+  z 520 2 contacts Counter({'panel': 2})
+N60 mass + remaining to 110 kg [102.201861, 7.798139]
+  z 424 68 contacts Counter({'bracket': 40, 'frame': 8, 'carrier': 8, 'stop': 4, 'panel': 4, 'post-1_-1_end': 1, 'post-1_1_end': 1, 'post1_-1_end': 1, 'post1_1_end': 1})
+  z 471 28 contacts Counter({'bracket': 16, 'stop': 4, 'panel': 4, 'frame': 4})
+  z 520 20 contacts Counter({'stop': 8, 'panel': 8, 'frame': 4})
+No mount or integration credit. Selected center positions only. No extrapolation to arbitrary bays.

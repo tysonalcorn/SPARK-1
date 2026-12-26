@@ -1,0 +1,83 @@
+stage,id,candidates,narrow,hits,objects,release
+installed,S43-spine-1,1963,7,0,,0
+installed,S43-spine1,1964,7,0,,0
+installed,S43-M5x20_-77_-54,1965,2,0,,0
+installed,S43-M5x20_-56_-54,1966,2,0,,0
+installed,S43-M5x20_56_-54,1967,2,0,,0
+installed,S43-M5x20_77_-54,1968,2,0,,0
+installed,S43-pin-1,1969,3,0,,0
+installed,S43-bridge-1,1970,13,0,,0
+installed,S43-M5x20_-77_54,1971,2,0,,0
+installed,S43-M5x20_-56_54,1972,2,0,,0
+installed,S43-M5x20_56_54,1973,2,0,,0
+installed,S43-M5x20_77_54,1974,2,0,,0
+installed,S43-pin1,1975,3,0,,0
+installed,S43-bridge1,1976,13,0,,0
+wing tool late 4.65,S43-M5x20_-77_-54,1976,4,1,1744-E25_KX=1307.63493,0
+wing offboard 4.65,S43-M5x20_-77_-54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_-77_-54,1976,4,1,1744-E25_KX=3401.75580,0
+wing offboard 7.5,S43-M5x20_-77_-54,729,1,0,,0
+wing feed offboard,S43-M5x20_-77_-54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_-56_-54,1976,4,1,1147-rib-20=147.07346,0
+wing offboard 4.65,S43-M5x20_-56_-54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_-56_-54,1976,4,1,1147-rib-20=412.14474,0
+wing offboard 7.5,S43-M5x20_-56_-54,729,1,0,,0
+wing feed offboard,S43-M5x20_-56_-54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_56_-54,1976,5,2,1148-rib-21=147.07346 1753-E25_WA2=1519.91333,0
+wing offboard 4.65,S43-M5x20_56_-54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_56_-54,1976,5,2,1148-rib-21=412.14473 1753-E25_WA2=3840.78400,0
+wing offboard 7.5,S43-M5x20_56_-54,729,1,0,,0
+wing feed offboard,S43-M5x20_56_-54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_77_-54,1976,6,2,1575-J24_audio=322.66316 1748-E25_hat_P=46.99945,0
+wing offboard 4.65,S43-M5x20_77_-54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_77_-54,1976,7,3,1575-J24_audio=839.39429 1748-E25_hat_P=225.75193 1749-E25_back_P=133.35559,0
+wing offboard 7.5,S43-M5x20_77_-54,729,1,0,,0
+wing feed offboard,S43-M5x20_77_-54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_-77_54,1976,4,1,1746-E25_KY=1307.63493,0
+wing offboard 4.65,S43-M5x20_-77_54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_-77_54,1976,4,1,1746-E25_KY=3401.75580,0
+wing offboard 7.5,S43-M5x20_-77_54,729,1,0,,0
+wing feed offboard,S43-M5x20_-77_54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_-56_54,1976,4,1,1147-rib-20=147.07346,0
+wing offboard 4.65,S43-M5x20_-56_54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_-56_54,1976,4,1,1147-rib-20=412.14474,0
+wing offboard 7.5,S43-M5x20_-56_54,729,1,0,,0
+wing feed offboard,S43-M5x20_-56_54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_56_54,1976,5,2,1148-rib-21=147.07346 1755-E25_WB2=1519.91333,0
+wing offboard 4.65,S43-M5x20_56_54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_56_54,1976,5,2,1148-rib-21=412.14473 1755-E25_WB2=3840.78400,0
+wing offboard 7.5,S43-M5x20_56_54,729,1,0,,0
+wing feed offboard,S43-M5x20_56_54,729,2,0,,0
+wing tool late 4.65,S43-M5x20_77_54,1976,6,2,1575-J24_audio=322.66316 1748-E25_hat_P=46.99945,0
+wing offboard 4.65,S43-M5x20_77_54,729,1,0,,0
+wing tool late 7.5,S43-M5x20_77_54,1976,7,3,1575-J24_audio=839.39429 1748-E25_hat_P=225.75193 1749-E25_back_P=133.35559,0
+wing offboard 7.5,S43-M5x20_77_54,729,1,0,,0
+wing feed offboard,S43-M5x20_77_54,729,2,0,,0
+post before head,1661-U24_neck-1_M5x16_0,12,0,0,,0
+post handpiece before head,1661-U24_neck-1_M5x16_0,12,0,0,,0
+post before head,1662-U24_neck-1_M5x16_1,12,0,0,,0
+post handpiece before head,1662-U24_neck-1_M5x16_1,12,0,0,,0
+post before head,1663-U24_neck-1_M5x16_2,12,0,0,,0
+post handpiece before head,1663-U24_neck-1_M5x16_2,12,0,0,,0
+post before head,1669-U24_neck1_M5x16_0,12,0,0,,0
+post handpiece before head,1669-U24_neck1_M5x16_0,12,0,0,,0
+post before head,1670-U24_neck1_M5x16_1,12,0,0,,0
+post handpiece before head,1670-U24_neck1_M5x16_1,12,0,0,,0
+post before head,1671-U24_neck1_M5x16_2,12,0,0,,0
+post handpiece before head,1671-U24_neck1_M5x16_2,12,0,0,,0
+lower tool late,"L20-lower_M5_(-30, -84)",1976,3,0,,0
+lower offboard,"L20-lower_M5_(-30, -84)",729,1,0,,0
+lower tool late,"L20-lower_M5_(-30, -24)",1976,4,1,1750-E25_SR1=547.30024,0
+lower offboard,"L20-lower_M5_(-30, -24)",729,1,0,,0
+lower tool late,"L20-lower_M5_(30, -84)",1976,3,0,,0
+lower offboard,"L20-lower_M5_(30, -84)",729,1,0,,0
+lower tool late,"L20-lower_M5_(30, -24)",1976,5,2,1750-E25_SR1=547.30024 1752-E25_WA1=107.94041,0
+lower offboard,"L20-lower_M5_(30, -24)",729,1,0,,0
+lower tool late,"L20-lower_M5_(-30, 24)",1976,4,1,1751-E25_SR2=547.30024,0
+lower offboard,"L20-lower_M5_(-30, 24)",729,1,0,,0
+lower tool late,"L20-lower_M5_(-30, 84)",1976,3,0,,0
+lower offboard,"L20-lower_M5_(-30, 84)",729,1,0,,0
+lower tool late,"L20-lower_M5_(30, 24)",1976,5,2,1751-E25_SR2=547.30024 1754-E25_WB1=107.94041,0
+lower offboard,"L20-lower_M5_(30, 24)",729,1,0,,0
+lower tool late,"L20-lower_M5_(30, 84)",1976,3,0,,0
+lower offboard,"L20-lower_M5_(30, 84)",729,1,0,,0

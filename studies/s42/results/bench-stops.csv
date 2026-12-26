@@ -1,0 +1,53 @@
+stage,id,candidates,narrow,hits,objects,release
+seat back,dog-1_-1,281,1,0,,0
+seat back,under-1_-1,282,0,0,,0
+seat back,dog1_-1,283,1,0,,0
+seat back,under1_-1,284,0,0,,0
+seat back,dog-1_2,285,1,0,,0
+seat back,under-1_2,286,0,0,,0
+seat back,dog1_2,287,1,0,,0
+seat back,under1_2,288,0,0,,0
+seat back,dog0_-4,289,1,0,,0
+seat back,under0_-4,290,0,0,,0
+seat back,dog0_-1,291,1,0,,0
+seat back,under0_-1,292,0,0,,0
+drop before box back,dog-1_-1,20,0,0,,0
+drop before box back,dog1_-1,20,0,0,,0
+drop before box back,dog-1_2,20,0,0,,0
+drop before box back,dog1_2,20,0,0,,0
+drop before box back,dog0_-4,20,0,0,,0
+drop before box back,dog0_-1,20,0,0,,0
+panel 0,Fit_IO14_S_skin_L,12,0,0,,0
+panel 20,Fit_IO14_S_skin_L,12,0,0,,0
+panel 0,Fit_IO14_S_skin_R,12,0,0,,0
+panel 20,Fit_IO14_S_skin_R,12,0,0,,0
+panel 0,J11_SL_panel,12,0,0,,0
+panel 20,J11_SL_panel,12,0,0,,0
+panel 0,J11_SR_panel,12,0,0,,0
+panel 20,J11_SR_panel,12,0,0,,0
+seat front,dog-1_-1,281,1,0,,0
+seat front,under-1_-1,282,0,0,,0
+seat front,dog1_-1,283,1,0,,0
+seat front,under1_-1,284,0,0,,0
+seat front,dog-1_2,285,1,0,,0
+seat front,under-1_2,286,0,0,,0
+seat front,dog1_2,287,1,0,,0
+seat front,under1_2,288,0,0,,0
+seat front,dog0_-4,289,1,0,,0
+seat front,under0_-4,290,0,0,,0
+seat front,dog0_-1,291,1,0,,0
+seat front,under0_-1,292,0,0,,0
+drop before box front,dog-1_-1,20,0,0,,0
+drop before box front,dog1_-1,20,0,0,,0
+drop before box front,dog-1_2,20,0,0,,0
+drop before box front,dog1_2,20,0,0,,0
+drop before box front,dog0_-4,20,0,0,,0
+drop before box front,dog0_-1,20,0,0,,0
+panel 0,Fit_T8_U1_front_L,12,0,0,,0
+panel 20,Fit_T8_U1_front_L,12,0,0,,0
+panel 0,Fit_T8_U1_front_R,12,0,0,,0
+panel 20,Fit_T8_U1_front_R,12,0,0,,0
+panel 0,J11_TL_panel,12,0,0,,0
+panel 20,J11_TL_panel,12,0,0,,0
+panel 0,J11_TR_panel,12,0,0,,0
+panel 20,J11_TR_panel,12,0,0,,0

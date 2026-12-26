@@ -1,0 +1,589 @@
+receiver,phase,id,targets,hits,other,mm3,release
+table,foundation tool early,"bench_M8_drive(-108, -54)",22,0,,0,0
+table,foundation tool late,"bench_M8_drive(-108, -54)",752,6,crown N9_fixed_-1_-1 H9_Antenna_M3x6_0 H9_Kit_M1_6_nut_0 H9_Kit_M1_6x25_0 H9_Antenna_riser,1571.76735,0
+table,foundation tool early,"bench_M8_drive(108, -54)",22,0,,0,0
+table,foundation tool late,"bench_M8_drive(108, -54)",752,2,crown N9_fixed_1_-1,326.533823,0
+table,foundation tool early,"bench_M8_guard(-108, -125)",22,0,,0,0
+table,foundation tool late,"bench_M8_guard(-108, -125)",752,0,,0,0
+table,foundation tool early,"bench_M8_guard(108, -125)",22,0,,0,0
+table,foundation tool late,"bench_M8_guard(108, -125)",752,0,,0,0
+table,foundation tool early,"bench_M8_drive(-108, 54)",22,0,,0,0
+table,foundation tool late,"bench_M8_drive(-108, 54)",752,2,crown N9_fixed_-1_1,340.154312,0
+table,foundation tool early,"bench_M8_drive(108, 54)",22,0,,0,0
+table,foundation tool late,"bench_M8_drive(108, 54)",752,2,crown N9_fixed_1_1,326.533823,0
+table,foundation tool early,"bench_M8_guard(-108, 125)",22,0,,0,0
+table,foundation tool late,"bench_M8_guard(-108, 125)",752,0,,0,0
+table,foundation tool early,"bench_M8_guard(108, 125)",22,0,,0,0
+table,foundation tool late,"bench_M8_guard(108, 125)",752,0,,0,0
+table,offboard inverted,stay_M5_-1_-1,21,0,,0,0
+table,offboard inverted,stay_M5_1_-1,21,0,,0,0
+table,offboard inverted,stay_M5_-1_1,21,0,,0,0
+table,offboard inverted,stay_M5_1_1,21,0,,0,0
+table,lower early 125mm bit,yoke_M5_-1_-1-1,44,0,,0,0
+table,lower early head insertion,yoke_M5_-1_-1-1,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_-1_-1-1,44,0,,0,0
+table,lower late bit,yoke_M5_-1_-1-1,752,1,crown,67.347893,0
+table,lower early 125mm bit,yoke_M5_-1_-11,44,0,,0,0
+table,lower early head insertion,yoke_M5_-1_-11,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_-1_-11,44,0,,0,0
+table,lower late bit,yoke_M5_-1_-11,752,10,crown N9_fixed_-1_-1 N9_door_-1_-1 N9_insert_-1_-1_908 N9_cap_-1_-1_908 N9_insert_-1_-1_950 N9_cap_-1_-1_950 H9_skin_nut_6_0 R5_panel_6 H12_M3_6_0,1185.048579,0
+table,lower strap rise,strap_-1_-1,23,0,,0,0
+table,lower early 125mm bit,yoke_M5_1_-1-1,44,0,,0,0
+table,lower early head insertion,yoke_M5_1_-1-1,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_1_-1-1,44,0,,0,0
+table,lower late bit,yoke_M5_1_-1-1,752,1,crown,153.93804,0
+table,lower early 125mm bit,yoke_M5_1_-11,44,0,,0,0
+table,lower early head insertion,yoke_M5_1_-11,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_1_-11,44,0,,0,0
+table,lower late bit,yoke_M5_1_-11,752,10,crown N9_fixed_1_-1 N9_door_1_-1 N9_insert_1_-1_908 N9_cap_1_-1_908 N9_insert_1_-1_950 N9_cap_1_-1_950 H9_skin_nut_6_1 R5_panel_6 H12_M3_6_1,1185.050831,0
+table,lower strap rise,strap_1_-1,23,0,,0,0
+table,"seat descent (-1, -1)",seat_-1,23,0,,0,0
+table,"seat descent (-1, 1)",seat_-1,23,0,,0,0
+table,"seat descent (0, -1)",seat_-1,23,0,,0,0
+table,"seat descent (0, 1)",seat_-1,23,0,,0,0
+table,"seat descent (1, -1)",seat_-1,23,0,,0,0
+table,"seat descent (1, 1)",seat_-1,23,0,,0,0
+table,lower early 125mm bit,yoke_M5_-1_1-1,44,0,,0,0
+table,lower early head insertion,yoke_M5_-1_1-1,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_-1_1-1,44,0,,0,0
+table,lower late bit,yoke_M5_-1_1-1,752,1,crown,67.347893,0
+table,lower early 125mm bit,yoke_M5_-1_11,44,0,,0,0
+table,lower early head insertion,yoke_M5_-1_11,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_-1_11,44,0,,0,0
+table,lower late bit,yoke_M5_-1_11,752,10,crown N9_fixed_-1_1 N9_door_-1_1 N9_insert_-1_1_908 N9_cap_-1_1_908 N9_insert_-1_1_950 N9_cap_-1_1_950 H9_skin_nut_2_1 R5_panel_2 H12_M3_2_1,1185.048982,0
+table,lower strap rise,strap_-1_1,23,0,,0,0
+table,lower early 125mm bit,yoke_M5_1_1-1,44,0,,0,0
+table,lower early head insertion,yoke_M5_1_1-1,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_1_1-1,44,0,,0,0
+table,lower late bit,yoke_M5_1_1-1,752,1,crown,153.93804,0
+table,lower early 125mm bit,yoke_M5_1_11,44,0,,0,0
+table,lower early head insertion,yoke_M5_1_11,44,0,,0,0
+table,lower early 30mm handle,yoke_M5_1_11,44,0,,0,0
+table,lower late bit,yoke_M5_1_11,752,10,crown N9_fixed_1_1 N9_door_1_1 N9_insert_1_1_908 N9_cap_1_1_908 N9_insert_1_1_950 N9_cap_1_1_950 H9_skin_nut_2_0 R5_panel_2 H12_M3_2_0,1185.045789,0
+table,lower strap rise,strap_1_1,23,0,,0,0
+table,"seat descent (-1, -1)",seat_1,23,0,,0,0
+table,"seat descent (-1, 1)",seat_1,23,0,,0,0
+table,"seat descent (0, -1)",seat_1,23,0,,0,0
+table,"seat descent (0, 1)",seat_1,23,0,,0,0
+table,"seat descent (1, -1)",seat_1,23,0,,0,0
+table,"seat descent (1, 1)",seat_1,23,0,,0,0
+table,lower early 125mm bit,"lower_M5_(-30, -84)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(-30, -84)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(-30, -84)",55,0,,0,0
+table,lower late bit,"lower_M5_(-30, -84)",752,2,stator_seat crown,452.192993,0
+table,lower early 125mm bit,"lower_M5_(-30, -24)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(-30, -24)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(-30, -24)",55,0,,0,0
+table,lower late bit,"lower_M5_(-30, -24)",752,7,CRBF5515ATUU inner_M5_5 rotor_hub output_cap crown H9_Pico_USB_audio_board H9_CP_mast_Pololu5671,1576.560515,0
+table,lower early 125mm bit,"lower_M5_(30, -84)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(30, -84)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(30, -84)",55,0,,0,0
+table,lower late bit,"lower_M5_(30, -84)",752,2,stator_seat crown,538.78314,0
+table,lower early 125mm bit,"lower_M5_(30, -24)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(30, -24)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(30, -24)",55,0,,0,0
+table,lower late bit,"lower_M5_(30, -24)",752,6,CRBF5515ATUU inner_M5_7 rotor_hub output_cap crown H9_CP_logic_Pololu5671,1595.71562,0
+table,under rail central approach 0,lower_bar_-1,23,0,,0,0
+table,under rail central approach 1,lower_bar_-1,23,0,,0,0
+table,under rail rise,lower_bar_-1,23,0,,0,0
+table,lower early 125mm bit,"lower_M5_(-30, 24)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(-30, 24)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(-30, 24)",55,0,,0,0
+table,lower late bit,"lower_M5_(-30, 24)",752,6,CRBF5515ATUU inner_M5_3 rotor_hub output_cap crown H9_CP_mast_Pololu5671,1522.566025,0
+table,lower early 125mm bit,"lower_M5_(-30, 84)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(-30, 84)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(-30, 84)",55,0,,0,0
+table,lower late bit,"lower_M5_(-30, 84)",752,2,stator_seat crown,452.192993,0
+table,lower early 125mm bit,"lower_M5_(30, 24)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(30, 24)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(30, 24)",55,0,,0,0
+table,lower late bit,"lower_M5_(30, 24)",752,6,CRBF5515ATUU inner_M5_1 rotor_hub output_cap crown H9_CP_logic_Pololu5671,1595.71562,0
+table,lower early 125mm bit,"lower_M5_(30, 84)",55,0,,0,0
+table,lower early head insertion,"lower_M5_(30, 84)",55,0,,0,0
+table,lower early 30mm handle,"lower_M5_(30, 84)",55,0,,0,0
+table,lower late bit,"lower_M5_(30, 84)",752,2,stator_seat crown,538.78314,0
+table,under rail central approach 0,lower_bar_1,23,0,,0,0
+table,under rail central approach 1,lower_bar_1,23,0,,0,0
+table,under rail rise,lower_bar_1,23,0,,0,0
+table,drive early 125mm bit,outer_M5_0,64,0,,0,0
+table,drive early head insertion,outer_M5_0,64,0,,0,0
+table,drive early 30mm handle,outer_M5_0,64,0,,0,0
+table,drive late bit,outer_M5_0,752,4,QTR_A_160_25N cap_M4_0 rotor_hub output_cap,2100.584782,0
+table,drive early 125mm bit,outer_M5_1,64,0,,0,0
+table,drive early head insertion,outer_M5_1,64,0,,0,0
+table,drive early 30mm handle,outer_M5_1,64,0,,0,0
+table,drive late bit,outer_M5_1,752,6,QTR_A_160_25N cap_M4_1 rotor_hub output_cap crown H9_CP_shelf,2277.455814,0
+table,drive early 125mm bit,outer_M5_2,64,0,,0,0
+table,drive early head insertion,outer_M5_2,64,0,,0,0
+table,drive early 30mm handle,outer_M5_2,64,0,,0,0
+table,drive late bit,outer_M5_2,752,5,QTR_A_160_25N cap_M4_2 rotor_hub output_cap crown,2254.308297,0
+table,drive early 125mm bit,outer_M5_3,64,0,,0,0
+table,drive early head insertion,outer_M5_3,64,0,,0,0
+table,drive early 30mm handle,outer_M5_3,64,0,,0,0
+table,drive late bit,outer_M5_3,752,6,QTR_A_160_25N cap_M4_3 rotor_hub output_cap crown H9_CP_shelf,2190.865666,0
+table,drive early 125mm bit,outer_M5_4,64,0,,0,0
+table,drive early head insertion,outer_M5_4,64,0,,0,0
+table,drive early 30mm handle,outer_M5_4,64,0,,0,0
+table,drive late bit,outer_M5_4,752,5,QTR_A_160_25N cap_M4_4 rotor_hub output_cap crown,2254.522822,0
+table,drive early 125mm bit,outer_M5_5,64,0,,0,0
+table,drive early head insertion,outer_M5_5,64,0,,0,0
+table,drive early 30mm handle,outer_M5_5,64,0,,0,0
+table,drive late bit,outer_M5_5,752,9,QTR_A_160_25N cap_M4_5 rotor_hub output_cap crown H9_Pico_USB_audio_board H9_Pico_QSPI H9_CP_shelf H9_CP_Pi_USB_C_plug,2245.885731,0
+table,drive early 125mm bit,outer_M5_6,64,0,,0,0
+table,drive early head insertion,outer_M5_6,64,0,,0,0
+table,drive early 30mm handle,outer_M5_6,64,0,,0,0
+table,drive late bit,outer_M5_6,752,5,QTR_A_160_25N cap_M4_6 rotor_hub output_cap crown,2254.308297,0
+table,drive early 125mm bit,outer_M5_7,64,0,,0,0
+table,drive early head insertion,outer_M5_7,64,0,,0,0
+table,drive early 30mm handle,outer_M5_7,64,0,,0,0
+table,drive late bit,outer_M5_7,752,6,QTR_A_160_25N cap_M4_7 rotor_hub output_cap crown H9_CP_shelf,2277.455814,0
+table,drive early 125mm bit,case_M5_0,73,0,,0,0
+table,drive early head insertion,case_M5_0,73,0,,0,0
+table,drive early 30mm handle,case_M5_0,73,0,,0,0
+table,drive late bit,case_M5_0,752,1,crown,67.65029,0
+table,drive early 125mm bit,case_M5_1,73,0,,0,0
+table,drive early head insertion,case_M5_1,73,0,,0,0
+table,drive early 30mm handle,case_M5_1,73,0,,0,0
+table,drive late bit,case_M5_1,752,0,,0,0
+table,drive early 125mm bit,case_M5_2,73,0,,0,0
+table,drive early head insertion,case_M5_2,73,0,,0,0
+table,drive early 30mm handle,case_M5_2,73,0,,0,0
+table,drive late bit,case_M5_2,752,1,crown,58.349299,0
+table,drive early 125mm bit,case_M5_3,73,0,,0,0
+table,drive early head insertion,case_M5_3,73,0,,0,0
+table,drive early 30mm handle,case_M5_3,73,0,,0,0
+table,drive late bit,case_M5_3,752,1,crown,67.347893,0
+table,drive early 125mm bit,case_M5_4,73,0,,0,0
+table,drive early head insertion,case_M5_4,73,0,,0,0
+table,drive early 30mm handle,case_M5_4,73,0,,0,0
+table,drive late bit,case_M5_4,752,2,crown H9_Antenna_riser,171.278824,0
+table,drive early 125mm bit,case_M5_5,73,0,,0,0
+table,drive early head insertion,case_M5_5,73,0,,0,0
+table,drive early 30mm handle,case_M5_5,73,0,,0,0
+table,drive late bit,case_M5_5,752,2,crown H9_Pico_USB_audio_board,88.568311,0
+table,drive early 125mm bit,case_M5_6,73,0,,0,0
+table,drive early head insertion,case_M5_6,73,0,,0,0
+table,drive early 30mm handle,case_M5_6,73,0,,0,0
+table,drive late bit,case_M5_6,752,1,crown,58.349299,0
+table,drive early 125mm bit,case_M5_7,73,0,,0,0
+table,drive early head insertion,case_M5_7,73,0,,0,0
+table,drive early 30mm handle,case_M5_7,73,0,,0,0
+table,drive late bit,case_M5_7,752,0,,0,0
+table,drive early 125mm bit,inner_M5_0,83,0,,0,0
+table,drive early head insertion,inner_M5_0,83,0,,0,0
+table,drive early 30mm handle,inner_M5_0,83,0,,0,0
+table,drive late bit,inner_M5_0,752,7,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_6 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_USB3,1462.342964,0
+table,drive early 125mm bit,inner_M5_1,83,0,,0,0
+table,drive early head insertion,inner_M5_1,83,0,,0,0
+table,drive early 30mm handle,inner_M5_1,83,0,,0,0
+table,drive late bit,inner_M5_1,752,10,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_3 H9_CP_Pi_support_3 H9_CP_Pi_base_M25x5_3 H9_CP_bridge_post_3 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_RJ45,1024.046982,0
+table,drive early 125mm bit,inner_M5_2,83,0,,0,0
+table,drive early head insertion,inner_M5_2,83,0,,0,0
+table,drive early 30mm handle,inner_M5_2,83,0,,0,0
+table,drive late bit,inner_M5_2,752,4,mount_M4_1 output_cap crown H9_CP_shelf,576.558055,0
+table,drive early 125mm bit,inner_M5_3,83,0,,0,0
+table,drive early head insertion,inner_M5_3,83,0,,0,0
+table,drive early 30mm handle,inner_M5_3,83,0,,0,0
+table,drive late bit,inner_M5_3,752,9,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_2 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_GPIO H9_CP_GPIO_row_0 H9_CP_GPIO_row_1,798.30285,0
+table,drive early 125mm bit,inner_M5_4,83,0,,0,0
+table,drive early head insertion,inner_M5_4,83,0,,0,0
+table,drive early 30mm handle,inner_M5_4,83,0,,0,0
+table,drive late bit,inner_M5_4,752,7,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_6 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_SD,962.044334,0
+table,drive early 125mm bit,inner_M5_5,83,0,,0,0
+table,drive early head insertion,inner_M5_5,83,0,,0,0
+table,drive early 30mm handle,inner_M5_5,83,0,,0,0
+table,drive late bit,inner_M5_5,752,7,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_3 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_HDMI0,728.678197,0
+table,drive early 125mm bit,inner_M5_6,83,0,,0,0
+table,drive early head insertion,inner_M5_6,83,0,,0,0
+table,drive early 30mm handle,inner_M5_6,83,0,,0,0
+table,drive late bit,inner_M5_6,752,4,mount_M4_4 output_cap crown H9_CP_shelf,602.135008,0
+table,drive early 125mm bit,inner_M5_7,83,0,,0,0
+table,drive early head insertion,inner_M5_7,83,0,,0,0
+table,drive early 30mm handle,inner_M5_7,83,0,,0,0
+table,drive late bit,inner_M5_7,752,9,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_2 H9_CP_Pi_support_2 H9_CP_Pi_base_M25x5_2 H9_CP_bridge_post_2 H9_CP_shelf H9_CP_Pi4B_2GB,833.805454,0
+table,drive early 125mm bit,cap_M4_0,92,0,,0,0
+table,drive early head insertion,cap_M4_0,92,0,,0,0
+table,drive early 30mm handle,cap_M4_0,92,0,,0,0
+table,drive late bit,cap_M4_0,752,2,H9_CP_shelf H9_CP_Pi_USB3,20.97848,0
+table,drive early 125mm bit,cap_M4_1,92,0,,0,0
+table,drive early head insertion,cap_M4_1,92,0,,0,0
+table,drive early 30mm handle,cap_M4_1,92,0,,0,0
+table,drive late bit,cap_M4_1,752,2,crown H9_CP_shelf,158.843411,0
+table,drive early 125mm bit,cap_M4_2,92,0,,0,0
+table,drive early head insertion,cap_M4_2,92,0,,0,0
+table,drive early 30mm handle,cap_M4_2,92,0,,0,0
+table,drive late bit,cap_M4_2,752,1,crown,109.35884,0
+table,drive early 125mm bit,cap_M4_3,92,0,,0,0
+table,drive early head insertion,cap_M4_3,92,0,,0,0
+table,drive early 30mm handle,cap_M4_3,92,0,,0,0
+table,drive late bit,cap_M4_3,752,2,crown H9_CP_shelf,97.329063,0
+table,drive early 125mm bit,cap_M4_4,92,0,,0,0
+table,drive early head insertion,cap_M4_4,92,0,,0,0
+table,drive early 30mm handle,cap_M4_4,92,0,,0,0
+table,drive late bit,cap_M4_4,752,2,crown H9_CP_shelf,115.057861,0
+table,drive early 125mm bit,cap_M4_5,92,0,,0,0
+table,drive early head insertion,cap_M4_5,92,0,,0,0
+table,drive early 30mm handle,cap_M4_5,92,0,,0,0
+table,drive late bit,cap_M4_5,752,4,crown H9_Pico_USB_audio_board H9_CP_shelf H9_CP_Pi_USB_C_plug,287.430444,0
+table,drive early 125mm bit,cap_M4_6,92,0,,0,0
+table,drive early head insertion,cap_M4_6,92,0,,0,0
+table,drive early 30mm handle,cap_M4_6,92,0,,0,0
+table,drive late bit,cap_M4_6,752,1,crown,109.35884,0
+table,drive early 125mm bit,cap_M4_7,92,0,,0,0
+table,drive early head insertion,cap_M4_7,92,0,,0,0
+table,drive early 30mm handle,cap_M4_7,92,0,,0,0
+table,drive late bit,cap_M4_7,752,2,crown H9_CP_shelf,158.843411,0
+table,drive early 125mm bit,mount_M4_0,99,0,,0,0
+table,drive early head insertion,mount_M4_0,99,0,,0,0
+table,drive early 30mm handle,mount_M4_0,99,0,,0,0
+table,drive late bit,mount_M4_0,752,5,H9_CP_logic_Pololu5671 H9_CP_logic_cap_5 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_RJ45,436.592863,0
+table,drive early 125mm bit,mount_M4_1,99,0,,0,0
+table,drive early head insertion,mount_M4_1,99,0,,0,0
+table,drive early 30mm handle,mount_M4_1,99,0,,0,0
+table,drive late bit,mount_M4_1,752,3,H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_bridge,36.960289,0
+table,drive early 125mm bit,mount_M4_2,99,0,,0,0
+table,drive early head insertion,mount_M4_2,99,0,,0,0
+table,drive early 30mm handle,mount_M4_2,99,0,,0,0
+table,drive late bit,mount_M4_2,752,12,H9_CP_mast_Pololu5671 H9_CP_mast_cap_4 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_radio H9_CP_fan_M3x16_1 H9_CP_fan_nut_1 H9_CP_bridge H9_CP_NF_A4x10_5V H9_CP_fan_rotor H9_opticV_duct H9_opticV_fan_seal,535.365832,0
+table,drive early 125mm bit,mount_M4_3,99,0,,0,0
+table,drive early head insertion,mount_M4_3,99,0,,0,0
+table,drive early 30mm handle,mount_M4_3,99,0,,0,0
+table,drive late bit,mount_M4_3,752,10,H9_CP_mast_Pololu5671 H9_CP_mast_cap_5 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_fan_M3x16_0 H9_CP_fan_nut_0 H9_CP_bridge H9_CP_NF_A4x10_5V H9_opticV_duct H9_opticV_fan_seal,506.030231,0
+table,drive early 125mm bit,mount_M4_4,99,0,,0,0
+table,drive early head insertion,mount_M4_4,99,0,,0,0
+table,drive early 30mm handle,mount_M4_4,99,0,,0,0
+table,drive late bit,mount_M4_4,752,4,H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_HDMI1 H9_CP_bridge,53.669444,0
+table,drive early 125mm bit,mount_M4_5,99,0,,0,0
+table,drive early head insertion,mount_M4_5,99,0,,0,0
+table,drive early 30mm handle,mount_M4_5,99,0,,0,0
+table,drive late bit,mount_M4_5,752,4,H9_CP_logic_Pololu5671 H9_CP_logic_cap_4 H9_CP_shelf H9_CP_Pi4B_2GB,172.251215,0
+table,collar slim bit,G2_M3_1_1_900,752,0,,0,0
+table,collar slim bit,G2_M3_1_1_954,752,0,,0,0
+table,collar slim bit,G2_M3_-1_1_900,752,0,,0,0
+table,collar slim bit,G2_M3_-1_1_954,752,0,,0,0
+table,collar slim bit,G2_M3_1_-1_900,752,0,,0,0
+table,collar slim bit,G2_M3_1_-1_954,752,0,,0,0
+table,collar slim bit,G2_M3_-1_-1_900,752,0,,0,0
+table,collar slim bit,G2_M3_-1_-1_954,752,0,,0,0
+table,lip shift 0.5 sign0,lower_bar_-1,4,0,,0,0
+table,lip shift 0.9 sign0,lower_bar_-1,4,1,rail_drive-1,12.9,0
+table,lip shift 0.5 sign0,lower_bar_1,4,0,,0,0
+table,lip shift 0.9 sign0,lower_bar_1,4,1,rail_drive1,12.9,0
+table,pin shift 0.2 sign0,base,4,0,,0,0
+table,pin shift 0.3 sign0,base,4,2,locator_-1 locator_1,1.454279,0
+table,lip shift 0.5 sign1,lower_bar_-1,4,0,,0,0
+table,lip shift 0.9 sign1,lower_bar_-1,4,1,rail_drive-1,12.9,0
+table,lip shift 0.5 sign1,lower_bar_1,4,0,,0,0
+table,lip shift 0.9 sign1,lower_bar_1,4,1,rail_drive1,12.9,0
+table,pin shift 0.2 sign1,base,4,0,,0,0
+table,pin shift 0.3 sign1,base,4,2,locator_-1 locator_1,1.454279,0
+footed control,foundation tool early,cap-1_-1_-10_-10,494,0,,0,0
+footed control,foundation tool late,cap-1_-1_-10_-10,1224,0,,0,0
+footed control,foundation tool early,cap-1_-1_-10_10,494,0,,0,0
+footed control,foundation tool late,cap-1_-1_-10_10,1224,0,,0,0
+footed control,foundation tool early,cap-1_-1_10_-10,494,0,,0,0
+footed control,foundation tool late,cap-1_-1_10_-10,1224,0,,0,0
+footed control,foundation tool early,cap-1_-1_10_10,494,0,,0,0
+footed control,foundation tool late,cap-1_-1_10_10,1224,0,,0,0
+footed control,foundation tool early,top-1_-1_-9.5,494,0,,0,0
+footed control,foundation tool late,top-1_-1_-9.5,1224,2,crown H9_Antenna_riser,270.602128,0
+footed control,foundation tool early,top-1_-1_9.5,494,0,,0,0
+footed control,foundation tool late,top-1_-1_9.5,1224,2,stator_seat crown,257.019297,0
+footed control,foundation tool early,cap1_-1_-10_-10,494,0,,0,0
+footed control,foundation tool late,cap1_-1_-10_-10,1224,0,,0,0
+footed control,foundation tool early,cap1_-1_-10_10,494,0,,0,0
+footed control,foundation tool late,cap1_-1_-10_10,1224,0,,0,0
+footed control,foundation tool early,cap1_-1_10_-10,494,0,,0,0
+footed control,foundation tool late,cap1_-1_10_-10,1224,0,,0,0
+footed control,foundation tool early,cap1_-1_10_10,494,0,,0,0
+footed control,foundation tool late,cap1_-1_10_10,1224,0,,0,0
+footed control,foundation tool early,top1_-1_-9.5,494,0,,0,0
+footed control,foundation tool late,top1_-1_-9.5,1224,0,,0,0
+footed control,foundation tool early,top1_-1_9.5,494,0,,0,0
+footed control,foundation tool late,top1_-1_9.5,1224,1,stator_seat,145.689107,0
+footed control,foundation tool early,cap-1_1_-10_-10,494,0,,0,0
+footed control,foundation tool late,cap-1_1_-10_-10,1224,0,,0,0
+footed control,foundation tool early,cap-1_1_-10_10,494,0,,0,0
+footed control,foundation tool late,cap-1_1_-10_10,1224,0,,0,0
+footed control,foundation tool early,cap-1_1_10_-10,494,0,,0,0
+footed control,foundation tool late,cap-1_1_10_-10,1224,0,,0,0
+footed control,foundation tool early,cap-1_1_10_10,494,0,,0,0
+footed control,foundation tool late,cap-1_1_10_10,1224,0,,0,0
+footed control,foundation tool early,top-1_1_-9.5,494,0,,0,0
+footed control,foundation tool late,top-1_1_-9.5,1224,2,stator_seat crown,257.019297,0
+footed control,foundation tool early,top-1_1_9.5,494,0,,0,0
+footed control,foundation tool late,top-1_1_9.5,1224,1,crown,111.33019,0
+footed control,foundation tool early,cap1_1_-10_-10,494,0,,0,0
+footed control,foundation tool late,cap1_1_-10_-10,1224,0,,0,0
+footed control,foundation tool early,cap1_1_-10_10,494,0,,0,0
+footed control,foundation tool late,cap1_1_-10_10,1224,0,,0,0
+footed control,foundation tool early,cap1_1_10_-10,494,0,,0,0
+footed control,foundation tool late,cap1_1_10_-10,1224,0,,0,0
+footed control,foundation tool early,cap1_1_10_10,494,0,,0,0
+footed control,foundation tool late,cap1_1_10_10,1224,0,,0,0
+footed control,foundation tool early,top1_1_-9.5,494,0,,0,0
+footed control,foundation tool late,top1_1_-9.5,1224,1,stator_seat,145.689107,0
+footed control,foundation tool early,top1_1_9.5,494,0,,0,0
+footed control,foundation tool late,top1_1_9.5,1224,0,,0,0
+footed control,offboard inverted,stay_M5_-1_-1,21,0,,0,0
+footed control,offboard inverted,stay_M5_1_-1,21,0,,0,0
+footed control,offboard inverted,stay_M5_-1_1,21,0,,0,0
+footed control,offboard inverted,stay_M5_1_1,21,0,,0,0
+footed control,lower early 125mm bit,yoke_M5_-1_-1-1,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_-1_-1-1,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_-1_-1-1,516,0,,0,0
+footed control,lower late bit,yoke_M5_-1_-1-1,1224,1,crown,67.347893,0
+footed control,lower early 125mm bit,yoke_M5_-1_-11,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_-1_-11,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_-1_-11,516,0,,0,0
+footed control,lower late bit,yoke_M5_-1_-11,1224,10,crown N9_fixed_-1_-1 N9_door_-1_-1 N9_insert_-1_-1_908 N9_cap_-1_-1_908 N9_insert_-1_-1_950 N9_cap_-1_-1_950 H9_skin_nut_6_0 R5_panel_6 H12_M3_6_0,1185.048579,0
+footed control,lower strap rise,strap_-1_-1,495,0,,0,0
+footed control,lower early 125mm bit,yoke_M5_1_-1-1,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_1_-1-1,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_1_-1-1,516,0,,0,0
+footed control,lower late bit,yoke_M5_1_-1-1,1224,1,crown,153.93804,0
+footed control,lower early 125mm bit,yoke_M5_1_-11,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_1_-11,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_1_-11,516,0,,0,0
+footed control,lower late bit,yoke_M5_1_-11,1224,10,crown N9_fixed_1_-1 N9_door_1_-1 N9_insert_1_-1_908 N9_cap_1_-1_908 N9_insert_1_-1_950 N9_cap_1_-1_950 H9_skin_nut_6_1 R5_panel_6 H12_M3_6_1,1185.050831,0
+footed control,lower strap rise,strap_1_-1,495,0,,0,0
+footed control,"seat descent (-1, -1)",seat_-1,495,0,,0,0
+footed control,"seat descent (-1, 1)",seat_-1,495,0,,0,0
+footed control,"seat descent (0, -1)",seat_-1,495,0,,0,0
+footed control,"seat descent (0, 1)",seat_-1,495,0,,0,0
+footed control,"seat descent (1, -1)",seat_-1,495,0,,0,0
+footed control,"seat descent (1, 1)",seat_-1,495,0,,0,0
+footed control,lower early 125mm bit,yoke_M5_-1_1-1,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_-1_1-1,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_-1_1-1,516,0,,0,0
+footed control,lower late bit,yoke_M5_-1_1-1,1224,1,crown,67.347893,0
+footed control,lower early 125mm bit,yoke_M5_-1_11,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_-1_11,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_-1_11,516,0,,0,0
+footed control,lower late bit,yoke_M5_-1_11,1224,10,crown N9_fixed_-1_1 N9_door_-1_1 N9_insert_-1_1_908 N9_cap_-1_1_908 N9_insert_-1_1_950 N9_cap_-1_1_950 H9_skin_nut_2_1 R5_panel_2 H12_M3_2_1,1185.048982,0
+footed control,lower strap rise,strap_-1_1,495,0,,0,0
+footed control,lower early 125mm bit,yoke_M5_1_1-1,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_1_1-1,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_1_1-1,516,0,,0,0
+footed control,lower late bit,yoke_M5_1_1-1,1224,1,crown,153.93804,0
+footed control,lower early 125mm bit,yoke_M5_1_11,516,0,,0,0
+footed control,lower early head insertion,yoke_M5_1_11,516,0,,0,0
+footed control,lower early 30mm handle,yoke_M5_1_11,516,0,,0,0
+footed control,lower late bit,yoke_M5_1_11,1224,10,crown N9_fixed_1_1 N9_door_1_1 N9_insert_1_1_908 N9_cap_1_1_908 N9_insert_1_1_950 N9_cap_1_1_950 H9_skin_nut_2_0 R5_panel_2 H12_M3_2_0,1185.045789,0
+footed control,lower strap rise,strap_1_1,495,0,,0,0
+footed control,"seat descent (-1, -1)",seat_1,495,0,,0,0
+footed control,"seat descent (-1, 1)",seat_1,495,0,,0,0
+footed control,"seat descent (0, -1)",seat_1,495,0,,0,0
+footed control,"seat descent (0, 1)",seat_1,495,0,,0,0
+footed control,"seat descent (1, -1)",seat_1,495,0,,0,0
+footed control,"seat descent (1, 1)",seat_1,495,0,,0,0
+footed control,lower early 125mm bit,"lower_M5_(-30, -84)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(-30, -84)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(-30, -84)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(-30, -84)",1224,2,stator_seat crown,452.192993,0
+footed control,lower early 125mm bit,"lower_M5_(-30, -24)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(-30, -24)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(-30, -24)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(-30, -24)",1224,7,CRBF5515ATUU inner_M5_5 rotor_hub output_cap crown H9_Pico_USB_audio_board H9_CP_mast_Pololu5671,1576.560515,0
+footed control,lower early 125mm bit,"lower_M5_(30, -84)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(30, -84)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(30, -84)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(30, -84)",1224,2,stator_seat crown,538.78314,0
+footed control,lower early 125mm bit,"lower_M5_(30, -24)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(30, -24)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(30, -24)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(30, -24)",1224,6,CRBF5515ATUU inner_M5_7 rotor_hub output_cap crown H9_CP_logic_Pololu5671,1595.71562,0
+footed control,under rail central approach 0,lower_bar_-1,495,0,,0,0
+footed control,under rail central approach 1,lower_bar_-1,495,0,,0,0
+footed control,under rail rise,lower_bar_-1,495,0,,0,0
+footed control,lower early 125mm bit,"lower_M5_(-30, 24)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(-30, 24)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(-30, 24)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(-30, 24)",1224,6,CRBF5515ATUU inner_M5_3 rotor_hub output_cap crown H9_CP_mast_Pololu5671,1522.566025,0
+footed control,lower early 125mm bit,"lower_M5_(-30, 84)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(-30, 84)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(-30, 84)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(-30, 84)",1224,2,stator_seat crown,452.192993,0
+footed control,lower early 125mm bit,"lower_M5_(30, 24)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(30, 24)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(30, 24)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(30, 24)",1224,6,CRBF5515ATUU inner_M5_1 rotor_hub output_cap crown H9_CP_logic_Pololu5671,1595.71562,0
+footed control,lower early 125mm bit,"lower_M5_(30, 84)",527,0,,0,0
+footed control,lower early head insertion,"lower_M5_(30, 84)",527,0,,0,0
+footed control,lower early 30mm handle,"lower_M5_(30, 84)",527,0,,0,0
+footed control,lower late bit,"lower_M5_(30, 84)",1224,2,stator_seat crown,538.78314,0
+footed control,under rail central approach 0,lower_bar_1,495,0,,0,0
+footed control,under rail central approach 1,lower_bar_1,495,0,,0,0
+footed control,under rail rise,lower_bar_1,495,0,,0,0
+footed control,drive early 125mm bit,outer_M5_0,536,0,,0,0
+footed control,drive early head insertion,outer_M5_0,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_0,536,0,,0,0
+footed control,drive late bit,outer_M5_0,1224,4,QTR_A_160_25N cap_M4_0 rotor_hub output_cap,2100.584782,0
+footed control,drive early 125mm bit,outer_M5_1,536,0,,0,0
+footed control,drive early head insertion,outer_M5_1,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_1,536,0,,0,0
+footed control,drive late bit,outer_M5_1,1224,6,QTR_A_160_25N cap_M4_1 rotor_hub output_cap crown H9_CP_shelf,2277.455814,0
+footed control,drive early 125mm bit,outer_M5_2,536,0,,0,0
+footed control,drive early head insertion,outer_M5_2,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_2,536,0,,0,0
+footed control,drive late bit,outer_M5_2,1224,5,QTR_A_160_25N cap_M4_2 rotor_hub output_cap crown,2254.308297,0
+footed control,drive early 125mm bit,outer_M5_3,536,0,,0,0
+footed control,drive early head insertion,outer_M5_3,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_3,536,0,,0,0
+footed control,drive late bit,outer_M5_3,1224,6,QTR_A_160_25N cap_M4_3 rotor_hub output_cap crown H9_CP_shelf,2190.865666,0
+footed control,drive early 125mm bit,outer_M5_4,536,0,,0,0
+footed control,drive early head insertion,outer_M5_4,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_4,536,0,,0,0
+footed control,drive late bit,outer_M5_4,1224,5,QTR_A_160_25N cap_M4_4 rotor_hub output_cap crown,2254.522822,0
+footed control,drive early 125mm bit,outer_M5_5,536,0,,0,0
+footed control,drive early head insertion,outer_M5_5,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_5,536,0,,0,0
+footed control,drive late bit,outer_M5_5,1224,9,QTR_A_160_25N cap_M4_5 rotor_hub output_cap crown H9_Pico_USB_audio_board H9_Pico_QSPI H9_CP_shelf H9_CP_Pi_USB_C_plug,2245.885731,0
+footed control,drive early 125mm bit,outer_M5_6,536,0,,0,0
+footed control,drive early head insertion,outer_M5_6,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_6,536,0,,0,0
+footed control,drive late bit,outer_M5_6,1224,5,QTR_A_160_25N cap_M4_6 rotor_hub output_cap crown,2254.308297,0
+footed control,drive early 125mm bit,outer_M5_7,536,0,,0,0
+footed control,drive early head insertion,outer_M5_7,536,0,,0,0
+footed control,drive early 30mm handle,outer_M5_7,536,0,,0,0
+footed control,drive late bit,outer_M5_7,1224,6,QTR_A_160_25N cap_M4_7 rotor_hub output_cap crown H9_CP_shelf,2277.455814,0
+footed control,drive early 125mm bit,case_M5_0,545,0,,0,0
+footed control,drive early head insertion,case_M5_0,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_0,545,0,,0,0
+footed control,drive late bit,case_M5_0,1224,1,crown,67.65029,0
+footed control,drive early 125mm bit,case_M5_1,545,0,,0,0
+footed control,drive early head insertion,case_M5_1,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_1,545,0,,0,0
+footed control,drive late bit,case_M5_1,1224,0,,0,0
+footed control,drive early 125mm bit,case_M5_2,545,0,,0,0
+footed control,drive early head insertion,case_M5_2,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_2,545,0,,0,0
+footed control,drive late bit,case_M5_2,1224,1,crown,58.349299,0
+footed control,drive early 125mm bit,case_M5_3,545,0,,0,0
+footed control,drive early head insertion,case_M5_3,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_3,545,0,,0,0
+footed control,drive late bit,case_M5_3,1224,1,crown,67.347893,0
+footed control,drive early 125mm bit,case_M5_4,545,0,,0,0
+footed control,drive early head insertion,case_M5_4,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_4,545,0,,0,0
+footed control,drive late bit,case_M5_4,1224,2,crown H9_Antenna_riser,171.278824,0
+footed control,drive early 125mm bit,case_M5_5,545,0,,0,0
+footed control,drive early head insertion,case_M5_5,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_5,545,0,,0,0
+footed control,drive late bit,case_M5_5,1224,2,crown H9_Pico_USB_audio_board,88.568311,0
+footed control,drive early 125mm bit,case_M5_6,545,0,,0,0
+footed control,drive early head insertion,case_M5_6,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_6,545,0,,0,0
+footed control,drive late bit,case_M5_6,1224,1,crown,58.349299,0
+footed control,drive early 125mm bit,case_M5_7,545,0,,0,0
+footed control,drive early head insertion,case_M5_7,545,0,,0,0
+footed control,drive early 30mm handle,case_M5_7,545,0,,0,0
+footed control,drive late bit,case_M5_7,1224,0,,0,0
+footed control,drive early 125mm bit,inner_M5_0,555,0,,0,0
+footed control,drive early head insertion,inner_M5_0,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_0,555,0,,0,0
+footed control,drive late bit,inner_M5_0,1224,7,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_6 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_USB3,1462.342964,0
+footed control,drive early 125mm bit,inner_M5_1,555,0,,0,0
+footed control,drive early head insertion,inner_M5_1,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_1,555,0,,0,0
+footed control,drive late bit,inner_M5_1,1224,10,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_3 H9_CP_Pi_support_3 H9_CP_Pi_base_M25x5_3 H9_CP_bridge_post_3 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_RJ45,1024.046982,0
+footed control,drive early 125mm bit,inner_M5_2,555,0,,0,0
+footed control,drive early head insertion,inner_M5_2,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_2,555,0,,0,0
+footed control,drive late bit,inner_M5_2,1224,4,mount_M4_1 output_cap crown H9_CP_shelf,576.558055,0
+footed control,drive early 125mm bit,inner_M5_3,555,0,,0,0
+footed control,drive early head insertion,inner_M5_3,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_3,555,0,,0,0
+footed control,drive late bit,inner_M5_3,1224,9,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_2 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_GPIO H9_CP_GPIO_row_0 H9_CP_GPIO_row_1,798.30285,0
+footed control,drive early 125mm bit,inner_M5_4,555,0,,0,0
+footed control,drive early head insertion,inner_M5_4,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_4,555,0,,0,0
+footed control,drive late bit,inner_M5_4,1224,7,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_6 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_SD,962.044334,0
+footed control,drive early 125mm bit,inner_M5_5,555,0,,0,0
+footed control,drive early head insertion,inner_M5_5,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_5,555,0,,0,0
+footed control,drive late bit,inner_M5_5,1224,7,output_cap crown H9_CP_mast_Pololu5671 H9_CP_mast_cap_3 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_HDMI0,728.678197,0
+footed control,drive early 125mm bit,inner_M5_6,555,0,,0,0
+footed control,drive early head insertion,inner_M5_6,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_6,555,0,,0,0
+footed control,drive late bit,inner_M5_6,1224,4,mount_M4_4 output_cap crown H9_CP_shelf,602.135008,0
+footed control,drive early 125mm bit,inner_M5_7,555,0,,0,0
+footed control,drive early head insertion,inner_M5_7,555,0,,0,0
+footed control,drive early 30mm handle,inner_M5_7,555,0,,0,0
+footed control,drive late bit,inner_M5_7,1224,9,output_cap crown H9_CP_logic_Pololu5671 H9_CP_logic_cap_2 H9_CP_Pi_support_2 H9_CP_Pi_base_M25x5_2 H9_CP_bridge_post_2 H9_CP_shelf H9_CP_Pi4B_2GB,833.805454,0
+footed control,drive early 125mm bit,cap_M4_0,564,0,,0,0
+footed control,drive early head insertion,cap_M4_0,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_0,564,0,,0,0
+footed control,drive late bit,cap_M4_0,1224,2,H9_CP_shelf H9_CP_Pi_USB3,20.97848,0
+footed control,drive early 125mm bit,cap_M4_1,564,0,,0,0
+footed control,drive early head insertion,cap_M4_1,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_1,564,0,,0,0
+footed control,drive late bit,cap_M4_1,1224,2,crown H9_CP_shelf,158.843411,0
+footed control,drive early 125mm bit,cap_M4_2,564,0,,0,0
+footed control,drive early head insertion,cap_M4_2,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_2,564,0,,0,0
+footed control,drive late bit,cap_M4_2,1224,1,crown,109.35884,0
+footed control,drive early 125mm bit,cap_M4_3,564,0,,0,0
+footed control,drive early head insertion,cap_M4_3,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_3,564,0,,0,0
+footed control,drive late bit,cap_M4_3,1224,2,crown H9_CP_shelf,97.329063,0
+footed control,drive early 125mm bit,cap_M4_4,564,0,,0,0
+footed control,drive early head insertion,cap_M4_4,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_4,564,0,,0,0
+footed control,drive late bit,cap_M4_4,1224,2,crown H9_CP_shelf,115.057861,0
+footed control,drive early 125mm bit,cap_M4_5,564,0,,0,0
+footed control,drive early head insertion,cap_M4_5,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_5,564,0,,0,0
+footed control,drive late bit,cap_M4_5,1224,4,crown H9_Pico_USB_audio_board H9_CP_shelf H9_CP_Pi_USB_C_plug,287.430444,0
+footed control,drive early 125mm bit,cap_M4_6,564,0,,0,0
+footed control,drive early head insertion,cap_M4_6,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_6,564,0,,0,0
+footed control,drive late bit,cap_M4_6,1224,1,crown,109.35884,0
+footed control,drive early 125mm bit,cap_M4_7,564,0,,0,0
+footed control,drive early head insertion,cap_M4_7,564,0,,0,0
+footed control,drive early 30mm handle,cap_M4_7,564,0,,0,0
+footed control,drive late bit,cap_M4_7,1224,2,crown H9_CP_shelf,158.843411,0
+footed control,drive early 125mm bit,mount_M4_0,571,0,,0,0
+footed control,drive early head insertion,mount_M4_0,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_0,571,0,,0,0
+footed control,drive late bit,mount_M4_0,1224,5,H9_CP_logic_Pololu5671 H9_CP_logic_cap_5 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_RJ45,436.592863,0
+footed control,drive early 125mm bit,mount_M4_1,571,0,,0,0
+footed control,drive early head insertion,mount_M4_1,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_1,571,0,,0,0
+footed control,drive late bit,mount_M4_1,1224,3,H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_bridge,36.960289,0
+footed control,drive early 125mm bit,mount_M4_2,571,0,,0,0
+footed control,drive early head insertion,mount_M4_2,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_2,571,0,,0,0
+footed control,drive late bit,mount_M4_2,1224,12,H9_CP_mast_Pololu5671 H9_CP_mast_cap_4 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_radio H9_CP_fan_M3x16_1 H9_CP_fan_nut_1 H9_CP_bridge H9_CP_NF_A4x10_5V H9_CP_fan_rotor H9_opticV_duct H9_opticV_fan_seal,535.365832,0
+footed control,drive early 125mm bit,mount_M4_3,571,0,,0,0
+footed control,drive early head insertion,mount_M4_3,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_3,571,0,,0,0
+footed control,drive late bit,mount_M4_3,1224,10,H9_CP_mast_Pololu5671 H9_CP_mast_cap_5 H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_fan_M3x16_0 H9_CP_fan_nut_0 H9_CP_bridge H9_CP_NF_A4x10_5V H9_opticV_duct H9_opticV_fan_seal,506.030231,0
+footed control,drive early 125mm bit,mount_M4_4,571,0,,0,0
+footed control,drive early head insertion,mount_M4_4,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_4,571,0,,0,0
+footed control,drive late bit,mount_M4_4,1224,4,H9_CP_shelf H9_CP_Pi4B_2GB H9_CP_Pi_HDMI1 H9_CP_bridge,53.669444,0
+footed control,drive early 125mm bit,mount_M4_5,571,0,,0,0
+footed control,drive early head insertion,mount_M4_5,571,0,,0,0
+footed control,drive early 30mm handle,mount_M4_5,571,0,,0,0
+footed control,drive late bit,mount_M4_5,1224,4,H9_CP_logic_Pololu5671 H9_CP_logic_cap_4 H9_CP_shelf H9_CP_Pi4B_2GB,172.251215,0
+footed control,collar slim bit,G2_M3_1_1_900,1224,0,,0,0
+footed control,collar slim bit,G2_M3_1_1_954,1224,0,,0,0
+footed control,collar slim bit,G2_M3_-1_1_900,1224,0,,0,0
+footed control,collar slim bit,G2_M3_-1_1_954,1224,0,,0,0
+footed control,collar slim bit,G2_M3_1_-1_900,1224,0,,0,0
+footed control,collar slim bit,G2_M3_1_-1_954,1224,0,,0,0
+footed control,collar slim bit,G2_M3_-1_-1_900,1224,0,,0,0
+footed control,collar slim bit,G2_M3_-1_-1_954,1224,0,,0,0
+footed control,lip shift 0.5 sign0,lower_bar_-1,2,0,,0,0
+footed control,lip shift 0.9 sign0,lower_bar_-1,2,1,upper-1,12.9,0
+footed control,lip shift 0.5 sign0,lower_bar_1,2,0,,0,0
+footed control,lip shift 0.9 sign0,lower_bar_1,2,1,upper1,12.9,0
+footed control,pin shift 0.2 sign0,base,2,0,,0,0
+footed control,pin shift 0.3 sign0,base,2,0,,0,0
+footed control,lip shift 0.5 sign1,lower_bar_-1,2,0,,0,0
+footed control,lip shift 0.9 sign1,lower_bar_-1,2,1,upper-1,12.9,0
+footed control,lip shift 0.5 sign1,lower_bar_1,2,0,,0,0
+footed control,lip shift 0.9 sign1,lower_bar_1,2,1,upper1,12.9,0
+footed control,pin shift 0.2 sign1,base,2,0,,0,0
+footed control,pin shift 0.3 sign1,base,2,0,,0,0

@@ -1,0 +1,11 @@
+stage,id,targets,count,other,mm3,release
+table,EH1256_body,753,0,,0,0
+tall rejected,EH1256_body,1225,0,,0,0
+table,trunk,753,0,,0,0
+tall rejected,trunk,1225,0,,0,0
+table,low_exit,753,1,site_boundary,10602.875206,0
+tall rejected,low_exit,1225,1,Ytie,8279.452214,0
+table,grommet_d16,753,0,,0,0
+tall rejected,grommet_d16,1225,0,,0,0
+table,grommet_d22,753,0,,0,0
+tall rejected,grommet_d22,1225,0,,0,0

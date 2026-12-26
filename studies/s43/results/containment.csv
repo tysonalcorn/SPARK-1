@@ -1,0 +1,134 @@
+stage,id,candidates,narrow,hits,objects,release
+corner43 seated,railA,0,0,0,,0
+corner43 seated,railB,1,0,0,,0
+corner43 seated,angle,2,2,0,,0
+corner43 seated,boltA,3,2,0,,0
+corner43 seated,boltB,4,2,0,,0
+corner43 seated,nutA,5,2,0,,0
+corner43 seated,nutB,6,2,0,,0
+corner43 seated,bed,7,0,0,,0
+corner43 seated,clear_guard,8,7,0,,0
+corner43 seated,bolt0,9,5,0,,0
+corner43 seated,washer0,10,2,0,,0
+corner43 seated,keeper0,11,2,0,,0
+corner43 seated,bolt1,12,3,0,,0
+corner43 seated,washer1,13,2,0,,0
+corner43 seated,keeper1,14,2,0,,0
+corner43 seated,bolt2,15,3,0,,0
+corner43 seated,washer2,16,2,0,,0
+corner43 seated,keeper2,17,2,0,,0
+corner43 seated,bolt3,18,3,0,,0
+corner43 seated,washer3,19,2,0,,0
+corner43 seated,keeper3,20,2,0,,0
+corner43 seated,bolt4,21,3,0,,0
+corner43 seated,washer4,22,2,0,,0
+corner43 seated,keeper4,23,2,0,,0
+corner43 seated,bolt5,24,3,0,,0
+corner43 seated,washer5,25,2,0,,0
+corner43 seated,keeper5,26,2,0,,0
+corner43 top tool before guard,0,24,0,0,,0
+corner43 top tool before guard,1,24,0,0,,0
+corner43 top tool before guard,2,24,0,0,,0
+corner43 top tool before guard,3,24,0,0,,0
+corner43 top tool before guard,4,24,0,0,,0
+corner43 top tool before guard,5,24,0,0,,0
+corner43 tool 4.65,A,26,2,1,boltB=29.27420,0
+corner43 tool 4.65,B,26,1,0,,0
+corner43 tool 10,A,26,2,1,boltB=192.01013,0
+corner43 tool 10,B,26,1,0,,0
+corner43 tool 19,A,26,2,2,angle=1045.47427 boltB=325.98769,0
+corner43 tool 19,B,26,2,2,angle=47.90468 boltA=15.90945,0
+nut nose width 4.6,nominal,1,1,0,,0
+nut nose width 5,nominal,1,1,0,,0
+nut nose width 5.4,nominal,1,1,0,,0
+nut nose width 5.8,nominal,1,1,0,,0
+nut nose width 6,nominal,1,1,0,,0
+CBM tilt 0 bias 0,A,2,2,0,,0
+CBM tilt 0 bias 0.05,A,2,2,0,,0
+CBM tilt 0 bias 0.1,A,2,2,0,,0
+CBM tilt 0.25 bias 0,A,2,2,1,angle=0.17218,0
+CBM tilt 0.25 bias 0.05,A,2,2,1,angle=0.17446,0
+CBM tilt 0.25 bias 0.1,A,2,2,1,angle=0.17670,0
+CBM tilt 0.5 bias 0,A,2,2,1,angle=0.34436,0
+CBM tilt 0.5 bias 0.05,A,2,2,1,angle=0.34894,0
+CBM tilt 0.5 bias 0.1,A,2,2,1,angle=0.35340,0
+CBM tilt 1 bias 0,A,2,2,1,angle=0.68877,0
+CBM tilt 1 bias 0.05,A,2,2,1,angle=0.69793,0
+CBM tilt 1 bias 0.1,A,2,2,1,angle=0.70685,0
+CBM tilt 2.5 bias 0,A,2,2,1,angle=2.05755,0
+CBM tilt 2.5 bias 0.05,A,2,2,1,angle=1.80947,0
+CBM tilt 2.5 bias 0.1,A,2,2,1,angle=1.76808,0
+keeper translation 0 missing 0,railA,8,2,2,bolt1=1.25373 bolt2=1.25373,0
+keeper translation 1 missing 0,railA,8,2,2,bolt1=2.32588 bolt2=2.32588,0
+keeper translation 2 missing 0,railA,8,4,2,washer1=9.02574 washer2=9.02574,0
+keeper translation 0 missing 1,railA,8,2,2,bolt0=1.25373 bolt2=1.25373,0
+keeper translation 1 missing 1,railA,8,2,2,bolt0=2.32588 bolt2=2.32588,0
+keeper translation 2 missing 1,railA,8,4,2,washer0=9.02574 washer2=9.02574,0
+keeper translation 0 missing 2,railA,8,2,2,bolt0=1.25373 bolt1=1.25373,0
+keeper translation 1 missing 2,railA,8,2,2,bolt0=2.32588 bolt1=2.32588,0
+keeper translation 2 missing 2,railA,8,4,2,washer0=9.02574 washer1=9.02574,0
+keeper translation 0 missing 3,railA,12,3,3,bolt0=1.25373 bolt1=1.25373 bolt2=1.25373,0
+keeper translation 1 missing 3,railA,12,3,3,bolt0=2.32588 bolt1=2.32588 bolt2=2.32588,0
+keeper translation 2 missing 3,railA,12,6,3,washer0=9.02574 washer1=9.02574 washer2=9.02574,0
+keeper translation 0 missing 0,railB,8,2,2,bolt4=2.32588 bolt5=2.32588,0
+keeper translation 1 missing 0,railB,8,2,2,bolt4=1.25373 bolt5=1.25373,0
+keeper translation 2 missing 0,railB,8,4,2,washer4=9.02574 washer5=9.02574,0
+keeper translation 0 missing 1,railB,8,2,2,bolt3=2.32588 bolt5=2.32588,0
+keeper translation 1 missing 1,railB,8,2,2,bolt3=1.25373 bolt5=1.25373,0
+keeper translation 2 missing 1,railB,8,4,2,washer3=9.02574 washer5=9.02574,0
+keeper translation 0 missing 2,railB,8,2,2,bolt3=2.32588 bolt4=2.32588,0
+keeper translation 1 missing 2,railB,8,2,2,bolt3=1.25373 bolt4=1.25373,0
+keeper translation 2 missing 2,railB,8,4,2,washer3=9.02574 washer4=9.02574,0
+keeper translation 0 missing 3,railB,12,3,3,bolt3=2.32588 bolt4=2.32588 bolt5=2.32588,0
+keeper translation 1 missing 3,railB,12,3,3,bolt3=1.25373 bolt4=1.25373 bolt5=1.25373,0
+keeper translation 2 missing 3,railB,12,6,3,washer3=9.02574 washer4=9.02574 washer5=9.02574,0
+panel43 seated,sample230,0,0,0,,0
+panel43 seated,T9_U1_rear_L_0_M3,1,0,0,,0
+panel43 seated,spacer_M5_U1_rear_L_0_-9,2,1,0,,0
+panel43 seated,spacer_nut_U1_rear_L_0_-9,3,2,0,,0
+panel43 seated,spacer_M5_U1_rear_L_0_9,4,1,0,,0
+panel43 seated,spacer_nut_U1_rear_L_0_9,5,2,0,,0
+panel43 seated,stop_U1_rear_L_0,6,1,0,,0
+panel43 seated,tab_U1_rear_L_0,7,4,0,,0
+panel43 seated,T9_U1_rear_L_0_clip,8,2,0,,0
+panel43 seated,T9_U1_rear_L_1_M3,9,0,0,,0
+panel43 seated,spacer_M5_U1_rear_L_1_-9,10,1,0,,0
+panel43 seated,spacer_nut_U1_rear_L_1_-9,11,2,0,,0
+panel43 seated,spacer_M5_U1_rear_L_1_9,12,1,0,,0
+panel43 seated,spacer_nut_U1_rear_L_1_9,13,2,0,,0
+panel43 seated,stop_U1_rear_L_1,14,1,0,,0
+panel43 seated,tab_U1_rear_L_1,15,4,0,,0
+panel43 seated,T9_U1_rear_L_1_clip,16,2,0,,0
+panel43 seated,section_96,17,4,0,,0
+panel43 seated,bed,18,0,0,,0
+panel43 seated,clear_guard,19,18,0,,0
+panel43 seated,bolt0,20,3,0,,0
+panel43 seated,washer0,21,2,0,,0
+panel43 seated,keeper0,22,2,0,,0
+panel43 seated,bolt1,23,3,0,,0
+panel43 seated,washer1,24,2,0,,0
+panel43 seated,keeper1,25,2,0,,0
+panel43 seated,bolt2,26,3,0,,0
+panel43 seated,washer2,27,2,0,,0
+panel43 seated,keeper2,28,2,0,,0
+panel43 top tool before guard,0,26,0,0,,0
+panel43 top tool before guard,1,26,1,1,section_96=806.34866,0
+panel43 top tool before guard,2,26,0,0,,0
+panel tool before cover,T9_U1_rear_L_0_M3,28,1,0,,0
+backing before skin,spacer_M5_U1_rear_L_0_-9,23,1,0,,0
+backing before skin,spacer_M5_U1_rear_L_0_9,23,1,0,,0
+panel tool before cover,T9_U1_rear_L_1_M3,28,1,0,,0
+backing before skin,spacer_M5_U1_rear_L_1_-9,23,1,0,,0
+backing before skin,spacer_M5_U1_rear_L_1_9,23,1,0,,0
+keeper translation 0 missing 0,sample230,4,2,2,bolt1=1.05955 bolt2=1.05955,0
+keeper translation 1 missing 0,sample230,4,2,2,bolt1=1.22109 bolt2=1.22109,0
+keeper translation 2 missing 0,sample230,4,4,2,washer1=9.57721 washer2=9.57721,0
+keeper translation 0 missing 1,sample230,4,2,2,bolt0=1.05955 bolt2=1.05955,0
+keeper translation 1 missing 1,sample230,4,2,2,bolt0=1.22109 bolt2=1.22109,0
+keeper translation 2 missing 1,sample230,4,4,2,washer0=9.57721 washer2=9.57721,0
+keeper translation 0 missing 2,sample230,4,2,2,bolt0=1.05955 bolt1=1.05955,0
+keeper translation 1 missing 2,sample230,4,2,2,bolt0=1.22109 bolt1=1.22109,0
+keeper translation 2 missing 2,sample230,4,4,2,washer0=9.57721 washer1=9.57721,0
+keeper translation 0 missing 3,sample230,6,3,3,bolt0=1.05955 bolt1=1.05955 bolt2=1.05955,0
+keeper translation 1 missing 3,sample230,6,3,3,bolt0=1.22109 bolt1=1.22109 bolt2=1.22109,0
+keeper translation 2 missing 3,sample230,6,6,3,washer0=9.57721 washer1=9.57721 washer2=9.57721,0

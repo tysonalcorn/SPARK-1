@@ -1,0 +1,522 @@
+keepout,position,part,module,overlap_mm3,flag,release
+Apollo core,844,G9_L_cap0,08-shell,536.54500628,1,0
+Apollo core,845,G9_L_cap1,08-shell,536.54500628,1,0
+Apollo core,846,G9_L_spacer0,08-shell,517.23181449,1,0
+Apollo core,847,G9_L_spacer1,08-shell,517.23181449,1,0
+Apollo core,848,G9_R_cap0,08-shell,536.54518908,1,0
+Apollo core,849,G9_R_cap1,08-shell,536.54518908,1,0
+Apollo core,850,G9_R_spacer0,08-shell,517.23181449,1,0
+Apollo core,851,G9_R_spacer1,08-shell,517.23181449,1,0
+Apollo core,880,P9_L_hex0,08-shell,7223.90887632,1,0
+Apollo core,881,P9_L_hex1,08-shell,12166.36957996,1,0
+Apollo core,882,P9_L_hex2,08-shell,9695.99464542,1,0
+Apollo core,883,P9_L_inner0,08-shell,324.45383547,1,0
+Apollo core,884,P9_L_inner1,08-shell,324.45383547,1,0
+Apollo core,885,P9_L_inner2,08-shell,324.45383547,1,0
+Apollo core,890,P9_L_mid00_captive,08-shell,0.0,0,0
+Apollo core,892,P9_L_mid01_captive,08-shell,0.0,0,0
+Apollo core,894,P9_L_mid10_captive,08-shell,0.0,0,0
+Apollo core,896,P9_L_mid11_captive,08-shell,0.0,0,0
+Apollo core,898,P9_L_nose00_captive,08-shell,0.0,0,0
+Apollo core,902,P9_L_nose10_captive,08-shell,0.0,0,0
+Apollo core,906,P9_L_outer0,08-shell,0.0,0,0
+Apollo core,907,P9_L_outer1,08-shell,94.23237411,1,0
+Apollo core,908,P9_L_outer2,08-shell,0.0,0,0
+Apollo core,909,P9_L_rail,08-shell,0,0,0
+Apollo core,914,P9_L_tail00_captive,08-shell,0.0,0,0
+Apollo core,916,P9_L_tail01_captive,08-shell,0.0,0,0
+Apollo core,918,P9_L_tail10_captive,08-shell,0.0,0,0
+Apollo core,920,P9_L_tail11_captive,08-shell,0.0,0,0
+Apollo core,926,P9_R_hex0,08-shell,7223.90887632,1,0
+Apollo core,927,P9_R_hex1,08-shell,12166.34426301,1,0
+Apollo core,928,P9_R_hex2,08-shell,9695.99464541,1,0
+Apollo core,929,P9_R_inner0,08-shell,324.45383547,1,0
+Apollo core,930,P9_R_inner1,08-shell,324.45383547,1,0
+Apollo core,931,P9_R_inner2,08-shell,324.45383547,1,0
+Apollo core,936,P9_R_mid00_captive,08-shell,0.0,0,0
+Apollo core,938,P9_R_mid01_captive,08-shell,0.0,0,0
+Apollo core,940,P9_R_mid10_captive,08-shell,0.0,0,0
+Apollo core,942,P9_R_mid11_captive,08-shell,0.0,0,0
+Apollo core,944,P9_R_nose00_captive,08-shell,0.0,0,0
+Apollo core,948,P9_R_nose10_captive,08-shell,0.0,0,0
+Apollo core,952,P9_R_outer0,08-shell,0.0,0,0
+Apollo core,953,P9_R_outer1,08-shell,94.23063372,1,0
+Apollo core,954,P9_R_outer2,08-shell,0.0,0,0
+Apollo core,955,P9_R_rail,08-shell,0,0,0
+Apollo core,960,P9_R_tail00_captive,08-shell,0.0,0,0
+Apollo core,962,P9_R_tail01_captive,08-shell,0.0,0,0
+Apollo core,964,P9_R_tail10_captive,08-shell,0.0,0,0
+Apollo core,966,P9_R_tail11_captive,08-shell,0.0,0,0
+Apollo core,981,S9_cap0,08-shell,54504.66556227,1,0
+Apollo core,982,S9_cap1,08-shell,54504.66556224,1,0
+Apollo core,985,T8_L1_front_L,08-shell,16745.38882218,1,0
+Apollo core,986,T8_L1_front_R,08-shell,16745.3869259,1,0
+Apollo core,987,T8_L1_leaf,08-shell,44778.71406337,1,0
+Apollo core,988,T8_L1_rear_L,08-shell,39954.63056753,1,0
+Apollo core,989,T8_L1_rear_R,08-shell,39954.63264168,1,0
+Apollo core,996,T9_L0_rear_L_0_M3,08-shell,71.95382484,1,0
+Apollo core,997,T9_L0_rear_L_0_clip,08-shell,8.04753588,1,0
+Apollo core,998,T9_L0_rear_L_1_M3,08-shell,71.95382484,1,0
+Apollo core,999,T9_L0_rear_L_1_clip,08-shell,8.04753588,1,0
+Apollo core,1000,T9_L0_rear_R_0_M3,08-shell,71.95382484,1,0
+Apollo core,1001,T9_L0_rear_R_0_clip,08-shell,8.04753588,1,0
+Apollo core,1002,T9_L0_rear_R_1_M3,08-shell,71.95382484,1,0
+Apollo core,1003,T9_L0_rear_R_1_clip,08-shell,8.04753588,1,0
+Apollo core,1016,T9_L1_leaf_0_M3,08-shell,71.95382484,1,0
+Apollo core,1017,T9_L1_leaf_0_clip,08-shell,8.04753588,1,0
+Apollo core,1020,T9_L1_leaf_2_M3,08-shell,71.95382484,1,0
+Apollo core,1021,T9_L1_leaf_2_clip,08-shell,8.04753588,1,0
+Apollo core,1024,T9_L1_rear_L_0_M3,08-shell,60.99332039,1,0
+Apollo core,1025,T9_L1_rear_L_0_clip,08-shell,6.28467181,1,0
+Apollo core,1028,T9_L1_rear_R_0_M3,08-shell,60.99332039,1,0
+Apollo core,1029,T9_L1_rear_R_0_clip,08-shell,6.28467181,1,0
+Apollo core,1108,W9_L_mid_crown,08-shell,0,0,0
+Apollo core,1111,W9_L_nose_crown,08-shell,0,0,0
+Apollo core,1116,W9_L_tail_crown,08-shell,0,0,0
+Apollo core,1126,W9_R_mid_crown,08-shell,0,0,0
+Apollo core,1129,W9_R_nose_crown,08-shell,0,0,0
+Apollo core,1134,W9_R_tail_crown,08-shell,0,0,0
+Apollo core,1138,beam-R0,01-frame,14269.79020103,1,0
+Apollo core,1139,beam-L0,01-frame,17667.35929651,1,0
+Apollo core,1140,rib-00,01-frame,39072.04459806,1,0
+Apollo core,1141,rib-01,01-frame,39072.04459806,1,0
+Apollo core,1149,beam-R0_0_gusset,01-frame,1647.33766236,1,0
+Apollo core,1150,beam-R0_0_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1151,beam-R0_0_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1152,beam-R0_0_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1153,beam-R0_0_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1154,rib-00_R_gusset,01-frame,1647.33766236,1,0
+Apollo core,1155,rib-00_R_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1156,rib-00_R_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1157,rib-00_R_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1158,rib-00_R_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1159,rib-00_R_bridge_M5_0,01-frame,440.61448075,1,0
+Apollo core,1160,rib-00_R_bridge_nut_0,01-frame,184.09513775,1,0
+Apollo core,1161,rib-00_R_bridge_M5_1,01-frame,440.61448075,1,0
+Apollo core,1162,rib-00_R_bridge_nut_1,01-frame,184.09513775,1,0
+Apollo core,1163,beam-L0_0_gusset,01-frame,1647.33766236,1,0
+Apollo core,1164,beam-L0_0_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1165,beam-L0_0_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1166,beam-L0_0_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1167,beam-L0_0_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1168,rib-00_L_gusset,01-frame,1647.33766236,1,0
+Apollo core,1169,rib-00_L_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1170,rib-00_L_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1171,rib-00_L_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1172,rib-00_L_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1173,beam-R0_1_gusset,01-frame,1647.33766236,1,0
+Apollo core,1174,beam-R0_1_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1175,beam-R0_1_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1176,beam-R0_1_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1177,beam-R0_1_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1178,rib-01_R_gusset,01-frame,1647.33766236,1,0
+Apollo core,1179,rib-01_R_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1180,rib-01_R_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1181,rib-01_R_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1182,rib-01_R_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1183,rib-01_R_bridge_M5_0,01-frame,440.61448075,1,0
+Apollo core,1184,rib-01_R_bridge_nut_0,01-frame,184.09513775,1,0
+Apollo core,1185,rib-01_R_bridge_M5_1,01-frame,440.61448075,1,0
+Apollo core,1186,rib-01_R_bridge_nut_1,01-frame,184.09513775,1,0
+Apollo core,1187,beam-L0_1_gusset,01-frame,1647.33766236,1,0
+Apollo core,1188,beam-L0_1_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1189,beam-L0_1_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1190,beam-L0_1_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1191,beam-L0_1_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1192,rib-01_L_gusset,01-frame,1647.33766236,1,0
+Apollo core,1193,rib-01_L_rail_M5,01-frame,283.53484807,1,0
+Apollo core,1194,rib-01_L_rail_nut,01-frame,184.09513775,1,0
+Apollo core,1195,rib-01_L_wall_M5,01-frame,283.53484807,1,0
+Apollo core,1196,rib-01_L_wall_nut,01-frame,184.09513775,1,0
+Apollo core,1297,U24_RA_M5x8_275,01-frame,275.76294027,1,0
+Apollo core,1298,U24_RA_14122_275,01-frame,119.66078354,1,0
+Apollo core,1317,U24_RF_M5x8_275,01-frame,275.76294027,1,0
+Apollo core,1318,U24_RF_14122_275,01-frame,119.66078354,1,0
+Apollo core,1347,U24_LA_M5x8_275,01-frame,275.76294027,1,0
+Apollo core,1348,U24_LA_14122_275,01-frame,119.66078354,1,0
+Apollo core,1379,U24_LF_M5x8_275,01-frame,275.76294027,1,0
+Apollo core,1380,U24_LF_14122_275,01-frame,119.66078354,1,0
+Apollo core,1409,U24_web_L,01-frame,18762.73011184,1,0
+Apollo core,1612,T9_rear_R,01-frame,18341.01887437,1,0
+Apollo core,1613,J24_rearR0_M5x10,01-frame,365.65531614,1,0
+Apollo core,1614,J24_rearR0_nut,01-frame,184.09513775,1,0
+Apollo core,1615,T9_rear_R0_bolt,01-frame,388.11814932,1,0
+Apollo core,1616,J24_rearR0,01-frame,7424.95798286,1,0
+Apollo core,1621,J24_returnR0_M5x10,01-frame,365.65531614,1,0
+Apollo core,1622,J24_returnR0_nut,01-frame,184.09513775,1,0
+Apollo core,1623,J24_returnR0,01-frame,6921.16836001,1,0
+Apollo core,1639,T9_rear_L,01-frame,18341.01887437,1,0
+Apollo core,1640,J24_rearL0_M5x10,01-frame,365.65531614,1,0
+Apollo core,1641,J24_rearL0_nut,01-frame,184.09513775,1,0
+Apollo core,1642,T9_rear_L0_bolt,01-frame,388.11814932,1,0
+Apollo core,1643,J24_rearL0,01-frame,8064.95798286,1,0
+Apollo core,1648,J24_returnL0_M5x10,01-frame,365.65531614,1,0
+Apollo core,1649,J24_returnL0_nut,01-frame,184.09513775,1,0
+Apollo core,1650,J24_returnL0,01-frame,7481.16836001,1,0
+Apollo core,1654,D24_exclusion,01-frame,5703418.14041122,1,0
+Apollo core,1655,D14_L_accent,08-shell,2411.71525264,1,0
+Apollo core,1656,D14_L_fascia,08-shell,43540.74806466,1,0
+Apollo core,1657,D14_R_accent,08-shell,2411.71525264,1,0
+Apollo core,1658,D14_R_fascia,08-shell,43540.74806466,1,0
+Apollo core,1659,S9_bumper0,08-shell,1161.95571292,1,0
+Apollo core,1660,S9_bumper1,08-shell,1161.95571292,1,0
+Apollo core,1691,U24_web_R,01-frame,21570.73011184,1,0
+Apollo core,1824,T8_L0_rear_L,08-shell,52219.56417226,1,0
+Apollo core,1825,T8_L0_rear_R,08-shell,52219.50281656,1,0
+Apollo core,2009,C30_crossmember,01-frame,495253.34604166,1,0
+Apollo core,2010,C30_receiver_0,01-frame,9447.44711114,1,0
+Apollo core,2011,C30_receiver_1,01-frame,9447.44711114,1,0
+Apollo core,2012,C30_post_L0,01-frame,13993.20314323,1,0
+Apollo core,2013,C30_post_L1,01-frame,13993.20314323,1,0
+Apollo core,2014,C30_post_R0,01-frame,33158.0065089,1,0
+Apollo core,2015,C30_post_R1,01-frame,33158.00650891,1,0
+Apollo core,2016,C30_barrel_L00,01-frame,2729.59100931,1,0
+Apollo core,2017,C30_washer_L00,01-frame,225.25009887,1,0
+Apollo core,2018,C30_M8_L00,01-frame,2741.00854984,1,0
+Apollo core,2019,C30_barrel_L10,01-frame,2729.59100988,1,0
+Apollo core,2020,C30_washer_L10,01-frame,225.25009887,1,0
+Apollo core,2021,C30_M8_L10,01-frame,2741.00854984,1,0
+Apollo core,2022,C30_barrel_R00,01-frame,2729.59106435,1,0
+Apollo core,2023,C30_washer_R00,01-frame,225.25009887,1,0
+Apollo core,2024,C30_M8_R00,01-frame,2741.00854984,1,0
+Apollo core,2025,C30_barrel_R01,01-frame,2729.5910637,1,0
+Apollo core,2026,C30_washer_R01,01-frame,225.25009887,1,0
+Apollo core,2027,C30_M8_R01,01-frame,2741.00854984,1,0
+Apollo core,2028,C30_barrel_R10,01-frame,2729.5910637,1,0
+Apollo core,2029,C30_washer_R10,01-frame,225.25009887,1,0
+Apollo core,2030,C30_M8_R10,01-frame,2741.00854984,1,0
+Apollo core,2031,C30_barrel_R11,01-frame,2729.59106435,1,0
+Apollo core,2032,C30_washer_R11,01-frame,225.25009887,1,0
+Apollo core,2033,C30_M8_R11,01-frame,2741.00854984,1,0
+Apollo LiDAR,985,T8_L1_front_L,08-shell,0.0,0,0
+Apollo LiDAR,986,T8_L1_front_R,08-shell,0.0,0,0
+Apollo LiDAR,987,T8_L1_leaf,08-shell,0.0,0,0
+Apollo LiDAR,988,T8_L1_rear_L,08-shell,0.0,0,0
+Apollo LiDAR,989,T8_L1_rear_R,08-shell,0.0,0,0
+Apollo LiDAR,1103,W9_L_flash,08-shell,6936.78125,1,0
+Apollo LiDAR,1105,W9_L_heel_flash,08-shell,2671.13207547,1,0
+Apollo LiDAR,1108,W9_L_mid_crown,08-shell,20580.0,1,0
+Apollo LiDAR,1111,W9_L_nose_crown,08-shell,25787.80265282,1,0
+Apollo LiDAR,1114,W9_L_nose_sweep,08-shell,9541.7991133,1,0
+Apollo LiDAR,1116,W9_L_tail_crown,08-shell,19868.70683235,1,0
+Apollo LiDAR,1121,W9_R_flash,08-shell,6936.78125,1,0
+Apollo LiDAR,1123,W9_R_heel_flash,08-shell,2671.13207547,1,0
+Apollo LiDAR,1126,W9_R_mid_crown,08-shell,20580.0,1,0
+Apollo LiDAR,1129,W9_R_nose_crown,08-shell,25787.80265282,1,0
+Apollo LiDAR,1132,W9_R_nose_sweep,08-shell,9541.7991133,1,0
+Apollo LiDAR,1134,W9_R_tail_crown,08-shell,19868.70683235,1,0
+Apollo LiDAR,1138,beam-R0,01-frame,0.0,0,0
+Apollo LiDAR,1139,beam-L0,01-frame,0.0,0,0
+Apollo LiDAR,1140,rib-00,01-frame,0.0,0,0
+Apollo LiDAR,1141,rib-01,01-frame,0.0,0,0
+Apollo LiDAR,1149,beam-R0_0_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1150,beam-R0_0_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1151,beam-R0_0_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1152,beam-R0_0_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1153,beam-R0_0_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1154,rib-00_R_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1155,rib-00_R_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1156,rib-00_R_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1157,rib-00_R_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1158,rib-00_R_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1163,beam-L0_0_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1164,beam-L0_0_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1165,beam-L0_0_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1166,beam-L0_0_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1167,beam-L0_0_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1168,rib-00_L_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1169,rib-00_L_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1170,rib-00_L_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1171,rib-00_L_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1172,rib-00_L_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1173,beam-R0_1_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1174,beam-R0_1_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1175,beam-R0_1_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1176,beam-R0_1_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1177,beam-R0_1_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1178,rib-01_R_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1179,rib-01_R_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1180,rib-01_R_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1181,rib-01_R_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1182,rib-01_R_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1187,beam-L0_1_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1188,beam-L0_1_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1189,beam-L0_1_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1190,beam-L0_1_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1191,beam-L0_1_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1192,rib-01_L_gusset,01-frame,0.0,0,0
+Apollo LiDAR,1193,rib-01_L_rail_M5,01-frame,0.0,0,0
+Apollo LiDAR,1194,rib-01_L_rail_nut,01-frame,0.0,0,0
+Apollo LiDAR,1195,rib-01_L_wall_M5,01-frame,0.0,0,0
+Apollo LiDAR,1196,rib-01_L_wall_nut,01-frame,0.0,0,0
+Apollo LiDAR,1409,U24_web_L,01-frame,0.0,0,0
+Apollo LiDAR,1612,T9_rear_R,01-frame,0.0,0,0
+Apollo LiDAR,1639,T9_rear_L,01-frame,0.0,0,0
+Apollo LiDAR,1691,U24_web_R,01-frame,0.0,0,0
+Apollo LiDAR,2009,C30_crossmember,01-frame,0.0,0,0
+Apollo LiDAR,2010,C30_receiver_0,01-frame,0.0,0,0
+Apollo LiDAR,2011,C30_receiver_1,01-frame,0.0,0,0
+Apollo LiDAR,2012,C30_post_L0,01-frame,0.0,0,0
+Apollo LiDAR,2013,C30_post_L1,01-frame,0.0,0,0
+Apollo LiDAR,2014,C30_post_R0,01-frame,0.0,0,0
+Apollo LiDAR,2015,C30_post_R1,01-frame,0.0,0,0
+Apollo LiDAR,2016,C30_barrel_L00,01-frame,0.0,0,0
+Apollo LiDAR,2018,C30_M8_L00,01-frame,0.0,0,0
+Apollo LiDAR,2019,C30_barrel_L10,01-frame,0.0,0,0
+Apollo LiDAR,2021,C30_M8_L10,01-frame,0.0,0,0
+Apollo LiDAR,2022,C30_barrel_R00,01-frame,0.0,0,0
+Apollo LiDAR,2024,C30_M8_R00,01-frame,0.0,0,0
+Apollo LiDAR,2025,C30_barrel_R01,01-frame,0.0,0,0
+Apollo LiDAR,2027,C30_M8_R01,01-frame,0.0,0,0
+Apollo LiDAR,2028,C30_barrel_R10,01-frame,0.0,0,0
+Apollo LiDAR,2030,C30_M8_R10,01-frame,0.0,0,0
+Apollo LiDAR,2031,C30_barrel_R11,01-frame,0.0,0,0
+Apollo LiDAR,2033,C30_M8_R11,01-frame,0.0,0,0
+Hermes48,844,G9_L_cap0,08-shell,9.81747704,1,0
+Hermes48,845,G9_L_cap1,08-shell,9.81747704,1,0
+Hermes48,848,G9_R_cap0,08-shell,9.81747704,1,0
+Hermes48,849,G9_R_cap1,08-shell,9.81747704,1,0
+Hermes48,877,P9_L_back1,08-shell,31.91167772,1,0
+Hermes48,878,P9_L_back2,08-shell,31.91167772,1,0
+Hermes48,879,P9_L_back3,08-shell,31.91167772,1,0
+Hermes48,880,P9_L_hex0,08-shell,12574.38328699,1,0
+Hermes48,881,P9_L_hex1,08-shell,12574.38328699,1,0
+Hermes48,882,P9_L_hex2,08-shell,12574.38328699,1,0
+Hermes48,883,P9_L_inner0,08-shell,324.45383547,1,0
+Hermes48,884,P9_L_inner1,08-shell,324.45383547,1,0
+Hermes48,885,P9_L_inner2,08-shell,324.45383547,1,0
+Hermes48,886,P9_L_lid0,08-shell,30.71952969,1,0
+Hermes48,887,P9_L_lid1,08-shell,30.71952969,1,0
+Hermes48,888,P9_L_lid2,08-shell,30.71952969,1,0
+Hermes48,889,P9_L_lid3,08-shell,30.71952969,1,0
+Hermes48,890,P9_L_mid00_captive,08-shell,88.52760403,1,0
+Hermes48,891,P9_L_mid00_keeper,08-shell,6.27434151,1,0
+Hermes48,892,P9_L_mid01_captive,08-shell,88.52760403,1,0
+Hermes48,893,P9_L_mid01_keeper,08-shell,6.27434151,1,0
+Hermes48,894,P9_L_mid10_captive,08-shell,88.52760403,1,0
+Hermes48,895,P9_L_mid10_keeper,08-shell,6.27434151,1,0
+Hermes48,896,P9_L_mid11_captive,08-shell,88.52760403,1,0
+Hermes48,897,P9_L_mid11_keeper,08-shell,6.27434151,1,0
+Hermes48,898,P9_L_nose00_captive,08-shell,88.52760403,1,0
+Hermes48,899,P9_L_nose00_keeper,08-shell,6.27434151,1,0
+Hermes48,902,P9_L_nose10_captive,08-shell,88.52760403,1,0
+Hermes48,903,P9_L_nose10_keeper,08-shell,6.27434151,1,0
+Hermes48,906,P9_L_outer0,08-shell,324.45383547,1,0
+Hermes48,907,P9_L_outer1,08-shell,324.45383547,1,0
+Hermes48,908,P9_L_outer2,08-shell,324.45383547,1,0
+Hermes48,909,P9_L_rail,08-shell,118466.1612975,1,0
+Hermes48,914,P9_L_tail00_captive,08-shell,88.52760403,1,0
+Hermes48,915,P9_L_tail00_keeper,08-shell,6.27434151,1,0
+Hermes48,916,P9_L_tail01_captive,08-shell,88.52760403,1,0
+Hermes48,917,P9_L_tail01_keeper,08-shell,6.27434151,1,0
+Hermes48,918,P9_L_tail10_captive,08-shell,88.52760403,1,0
+Hermes48,919,P9_L_tail10_keeper,08-shell,6.27434151,1,0
+Hermes48,920,P9_L_tail11_captive,08-shell,88.52760403,1,0
+Hermes48,921,P9_L_tail11_keeper,08-shell,6.27434151,1,0
+Hermes48,923,P9_R_back1,08-shell,31.91167772,1,0
+Hermes48,924,P9_R_back2,08-shell,31.91167772,1,0
+Hermes48,925,P9_R_back3,08-shell,31.91167772,1,0
+Hermes48,926,P9_R_hex0,08-shell,12574.38328699,1,0
+Hermes48,927,P9_R_hex1,08-shell,12574.38328699,1,0
+Hermes48,928,P9_R_hex2,08-shell,12574.38328699,1,0
+Hermes48,929,P9_R_inner0,08-shell,324.45383547,1,0
+Hermes48,930,P9_R_inner1,08-shell,324.45383547,1,0
+Hermes48,931,P9_R_inner2,08-shell,324.45383547,1,0
+Hermes48,932,P9_R_lid0,08-shell,30.71952969,1,0
+Hermes48,933,P9_R_lid1,08-shell,30.71952969,1,0
+Hermes48,934,P9_R_lid2,08-shell,30.71952969,1,0
+Hermes48,935,P9_R_lid3,08-shell,30.71952969,1,0
+Hermes48,936,P9_R_mid00_captive,08-shell,88.52760403,1,0
+Hermes48,937,P9_R_mid00_keeper,08-shell,6.27434151,1,0
+Hermes48,938,P9_R_mid01_captive,08-shell,88.52760403,1,0
+Hermes48,939,P9_R_mid01_keeper,08-shell,6.27434151,1,0
+Hermes48,940,P9_R_mid10_captive,08-shell,88.52760403,1,0
+Hermes48,941,P9_R_mid10_keeper,08-shell,6.27434151,1,0
+Hermes48,942,P9_R_mid11_captive,08-shell,88.52760403,1,0
+Hermes48,943,P9_R_mid11_keeper,08-shell,6.27434151,1,0
+Hermes48,944,P9_R_nose00_captive,08-shell,88.52760403,1,0
+Hermes48,945,P9_R_nose00_keeper,08-shell,6.27434151,1,0
+Hermes48,948,P9_R_nose10_captive,08-shell,88.52760403,1,0
+Hermes48,949,P9_R_nose10_keeper,08-shell,6.27434151,1,0
+Hermes48,952,P9_R_outer0,08-shell,324.45383547,1,0
+Hermes48,953,P9_R_outer1,08-shell,324.45383547,1,0
+Hermes48,954,P9_R_outer2,08-shell,324.45383547,1,0
+Hermes48,955,P9_R_rail,08-shell,118466.1612975,1,0
+Hermes48,960,P9_R_tail00_captive,08-shell,88.52760403,1,0
+Hermes48,961,P9_R_tail00_keeper,08-shell,6.27434151,1,0
+Hermes48,962,P9_R_tail01_captive,08-shell,88.52760403,1,0
+Hermes48,963,P9_R_tail01_keeper,08-shell,6.27434151,1,0
+Hermes48,964,P9_R_tail10_captive,08-shell,88.52760403,1,0
+Hermes48,965,P9_R_tail10_keeper,08-shell,6.27434151,1,0
+Hermes48,966,P9_R_tail11_captive,08-shell,88.52760403,1,0
+Hermes48,967,P9_R_tail11_keeper,08-shell,6.27434151,1,0
+Hermes48,981,S9_cap0,08-shell,51662.39999968,1,0
+Hermes48,982,S9_cap1,08-shell,51662.39999968,1,0
+Hermes48,985,T8_L1_front_L,08-shell,53222.28518776,1,0
+Hermes48,986,T8_L1_front_R,08-shell,53222.27873957,1,0
+Hermes48,987,T8_L1_leaf,08-shell,92715.63008609,1,0
+Hermes48,988,T8_L1_rear_L,08-shell,101361.61956868,1,0
+Hermes48,989,T8_L1_rear_R,08-shell,101361.78140785,1,0
+Hermes48,996,T9_L0_rear_L_0_M3,08-shell,71.95382484,1,0
+Hermes48,997,T9_L0_rear_L_0_clip,08-shell,8.04753588,1,0
+Hermes48,998,T9_L0_rear_L_1_M3,08-shell,71.95382484,1,0
+Hermes48,999,T9_L0_rear_L_1_clip,08-shell,8.04753588,1,0
+Hermes48,1000,T9_L0_rear_R_0_M3,08-shell,71.95382484,1,0
+Hermes48,1001,T9_L0_rear_R_0_clip,08-shell,8.04753588,1,0
+Hermes48,1002,T9_L0_rear_R_1_M3,08-shell,71.95382484,1,0
+Hermes48,1003,T9_L0_rear_R_1_clip,08-shell,8.04753588,1,0
+Hermes48,1004,T9_L1_front_L_0_M3,08-shell,71.95382484,1,0
+Hermes48,1005,T9_L1_front_L_0_clip,08-shell,8.04753588,1,0
+Hermes48,1006,T9_L1_front_L_0_tab,08-shell,2173.11607065,1,0
+Hermes48,1010,T9_L1_front_R_0_M3,08-shell,71.95382484,1,0
+Hermes48,1011,T9_L1_front_R_0_clip,08-shell,8.04753588,1,0
+Hermes48,1012,T9_L1_front_R_0_tab,08-shell,2173.11607065,1,0
+Hermes48,1016,T9_L1_leaf_0_M3,08-shell,71.95382484,1,0
+Hermes48,1017,T9_L1_leaf_0_clip,08-shell,8.04753588,1,0
+Hermes48,1020,T9_L1_leaf_2_M3,08-shell,71.95382484,1,0
+Hermes48,1021,T9_L1_leaf_2_clip,08-shell,8.04753588,1,0
+Hermes48,1024,T9_L1_rear_L_0_M3,08-shell,71.95382484,1,0
+Hermes48,1025,T9_L1_rear_L_0_clip,08-shell,8.04753588,1,0
+Hermes48,1026,T9_L1_rear_L_1_M3,08-shell,60.99332039,1,0
+Hermes48,1027,T9_L1_rear_L_1_clip,08-shell,6.28467181,1,0
+Hermes48,1028,T9_L1_rear_R_0_M3,08-shell,71.95382484,1,0
+Hermes48,1029,T9_L1_rear_R_0_clip,08-shell,8.04753588,1,0
+Hermes48,1030,T9_L1_rear_R_1_M3,08-shell,60.99332039,1,0
+Hermes48,1031,T9_L1_rear_R_1_clip,08-shell,6.28467181,1,0
+Hermes48,1108,W9_L_mid_crown,08-shell,152949.77790565,1,0
+Hermes48,1109,W9_L_mid_door,08-shell,56525.18630925,1,0
+Hermes48,1111,W9_L_nose_crown,08-shell,102482.95746132,1,0
+Hermes48,1112,W9_L_nose_door,08-shell,29268.25963435,1,0
+Hermes48,1115,W9_L_socket,08-shell,496.5598835,1,0
+Hermes48,1116,W9_L_tail_crown,08-shell,103226.69369522,1,0
+Hermes48,1117,W9_L_tail_door,08-shell,41637.57345359,1,0
+Hermes48,1126,W9_R_mid_crown,08-shell,152949.77790565,1,0
+Hermes48,1127,W9_R_mid_door,08-shell,56525.18630925,1,0
+Hermes48,1129,W9_R_nose_crown,08-shell,102482.95746132,1,0
+Hermes48,1130,W9_R_nose_door,08-shell,29268.25963436,1,0
+Hermes48,1133,W9_R_socket,08-shell,496.5598835,1,0
+Hermes48,1134,W9_R_tail_crown,08-shell,103226.69369522,1,0
+Hermes48,1135,W9_R_tail_door,08-shell,41637.57345359,1,0
+Hermes48,1138,beam-R0,01-frame,14269.79020103,1,0
+Hermes48,1139,beam-L0,01-frame,17667.35929651,1,0
+Hermes48,1140,rib-00,01-frame,39072.04459806,1,0
+Hermes48,1141,rib-01,01-frame,39072.04459806,1,0
+Hermes48,1149,beam-R0_0_gusset,01-frame,1647.33766236,1,0
+Hermes48,1150,beam-R0_0_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1151,beam-R0_0_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1152,beam-R0_0_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1153,beam-R0_0_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1154,rib-00_R_gusset,01-frame,1647.33766236,1,0
+Hermes48,1155,rib-00_R_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1156,rib-00_R_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1157,rib-00_R_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1158,rib-00_R_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1159,rib-00_R_bridge_M5_0,01-frame,440.61448075,1,0
+Hermes48,1160,rib-00_R_bridge_nut_0,01-frame,184.09513775,1,0
+Hermes48,1161,rib-00_R_bridge_M5_1,01-frame,440.61448075,1,0
+Hermes48,1162,rib-00_R_bridge_nut_1,01-frame,184.09513775,1,0
+Hermes48,1163,beam-L0_0_gusset,01-frame,1647.33766236,1,0
+Hermes48,1164,beam-L0_0_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1165,beam-L0_0_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1166,beam-L0_0_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1167,beam-L0_0_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1168,rib-00_L_gusset,01-frame,1647.33766236,1,0
+Hermes48,1169,rib-00_L_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1170,rib-00_L_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1171,rib-00_L_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1172,rib-00_L_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1173,beam-R0_1_gusset,01-frame,1647.33766236,1,0
+Hermes48,1174,beam-R0_1_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1175,beam-R0_1_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1176,beam-R0_1_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1177,beam-R0_1_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1178,rib-01_R_gusset,01-frame,1647.33766236,1,0
+Hermes48,1179,rib-01_R_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1180,rib-01_R_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1181,rib-01_R_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1182,rib-01_R_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1183,rib-01_R_bridge_M5_0,01-frame,440.61448075,1,0
+Hermes48,1184,rib-01_R_bridge_nut_0,01-frame,184.09513775,1,0
+Hermes48,1185,rib-01_R_bridge_M5_1,01-frame,440.61448075,1,0
+Hermes48,1186,rib-01_R_bridge_nut_1,01-frame,184.09513775,1,0
+Hermes48,1187,beam-L0_1_gusset,01-frame,1647.33766236,1,0
+Hermes48,1188,beam-L0_1_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1189,beam-L0_1_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1190,beam-L0_1_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1191,beam-L0_1_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1192,rib-01_L_gusset,01-frame,1647.33766236,1,0
+Hermes48,1193,rib-01_L_rail_M5,01-frame,283.53484807,1,0
+Hermes48,1194,rib-01_L_rail_nut,01-frame,184.09513775,1,0
+Hermes48,1195,rib-01_L_wall_M5,01-frame,283.53484807,1,0
+Hermes48,1196,rib-01_L_wall_nut,01-frame,184.09513775,1,0
+Hermes48,1297,U24_RA_M5x8_275,01-frame,326.38540797,1,0
+Hermes48,1298,U24_RA_14122_275,01-frame,184.09513775,1,0
+Hermes48,1317,U24_RF_M5x8_275,01-frame,326.38540797,1,0
+Hermes48,1318,U24_RF_14122_275,01-frame,184.09513775,1,0
+Hermes48,1329,U24_tab_L1_front_R_0_post,01-frame,2036.25010308,1,0
+Hermes48,1330,U24_tab_L1_front_R_0_M3,01-frame,144.83527531,1,0
+Hermes48,1341,U24_LA_key315_shoulder,01-frame,1081.40822894,1,0
+Hermes48,1342,U24_LA_key315_washer,01-frame,56.47798193,1,0
+Hermes48,1343,U24_LA_key315_nut,01-frame,143.16268897,1,0
+Hermes48,1347,U24_LA_M5x8_275,01-frame,326.38540797,1,0
+Hermes48,1348,U24_LA_14122_275,01-frame,184.09513775,1,0
+Hermes48,1373,U24_LF_key315_shoulder,01-frame,1081.40822894,1,0
+Hermes48,1374,U24_LF_key315_washer,01-frame,56.47798193,1,0
+Hermes48,1375,U24_LF_key315_nut,01-frame,143.16268897,1,0
+Hermes48,1379,U24_LF_M5x8_275,01-frame,326.38540797,1,0
+Hermes48,1380,U24_LF_14122_275,01-frame,184.09513775,1,0
+Hermes48,1393,U24_tab_L1_front_L_0_post,01-frame,2036.25010308,1,0
+Hermes48,1394,U24_tab_L1_front_L_0_M3,01-frame,144.83527531,1,0
+Hermes48,1409,U24_web_L,01-frame,44295.48141534,1,0
+Hermes48,1410,J25_-1_315_shoulder,01-frame,1081.40822894,1,0
+Hermes48,1411,J25_-1_315_washer,01-frame,56.47798193,1,0
+Hermes48,1412,J25_-1_315_nut,01-frame,143.16268897,1,0
+Hermes48,1428,J25_1_315_shoulder,01-frame,1081.40822894,1,0
+Hermes48,1429,J25_1_315_washer,01-frame,56.47798193,1,0
+Hermes48,1430,J25_1_315_nut,01-frame,143.16268897,1,0
+Hermes48,1612,T9_rear_R,01-frame,27188.94189537,1,0
+Hermes48,1613,J24_rearR0_M5x10,01-frame,365.65531614,1,0
+Hermes48,1614,J24_rearR0_nut,01-frame,184.09513775,1,0
+Hermes48,1615,T9_rear_R0_bolt,01-frame,388.11814932,1,0
+Hermes48,1616,J24_rearR0,01-frame,7424.95798286,1,0
+Hermes48,1621,J24_returnR0_M5x10,01-frame,365.65531614,1,0
+Hermes48,1622,J24_returnR0_nut,01-frame,184.09513775,1,0
+Hermes48,1623,J24_returnR0,01-frame,6921.16836001,1,0
+Hermes48,1639,T9_rear_L,01-frame,27188.94189537,1,0
+Hermes48,1640,J24_rearL0_M5x10,01-frame,365.65531614,1,0
+Hermes48,1641,J24_rearL0_nut,01-frame,184.09513775,1,0
+Hermes48,1642,T9_rear_L0_bolt,01-frame,388.11814932,1,0
+Hermes48,1643,J24_rearL0,01-frame,8064.95798286,1,0
+Hermes48,1648,J24_returnL0_M5x10,01-frame,365.65531614,1,0
+Hermes48,1649,J24_returnL0_nut,01-frame,184.09513775,1,0
+Hermes48,1650,J24_returnL0,01-frame,7481.16836001,1,0
+Hermes48,1654,D24_exclusion,01-frame,5703418.14041122,1,0
+Hermes48,1691,U24_web_R,01-frame,51423.48141534,1,0
+Hermes48,1782,S25_saddle,05-tray,3801.0,1,0
+Hermes48,1824,T8_L0_rear_L,08-shell,52219.56417226,1,0
+Hermes48,1825,T8_L0_rear_R,08-shell,52219.50281656,1,0
+Hermes48,2009,C30_crossmember,01-frame,495253.34604166,1,0
+Hermes48,2010,C30_receiver_0,01-frame,9447.44711114,1,0
+Hermes48,2011,C30_receiver_1,01-frame,9447.44711114,1,0
+Hermes48,2012,C30_post_L0,01-frame,28467.37431292,1,0
+Hermes48,2013,C30_post_L1,01-frame,28467.37431292,1,0
+Hermes48,2014,C30_post_R0,01-frame,64682.58287728,1,0
+Hermes48,2015,C30_post_R1,01-frame,64682.58287729,1,0
+Hermes48,2016,C30_barrel_L00,01-frame,2729.59100931,1,0
+Hermes48,2017,C30_washer_L00,01-frame,225.25009887,1,0
+Hermes48,2018,C30_M8_L00,01-frame,2741.00854984,1,0
+Hermes48,2019,C30_barrel_L10,01-frame,2729.59100988,1,0
+Hermes48,2020,C30_washer_L10,01-frame,225.25009887,1,0
+Hermes48,2021,C30_M8_L10,01-frame,2741.00854984,1,0
+Hermes48,2022,C30_barrel_R00,01-frame,2729.59106435,1,0
+Hermes48,2023,C30_washer_R00,01-frame,225.25009887,1,0
+Hermes48,2024,C30_M8_R00,01-frame,2741.00854984,1,0
+Hermes48,2025,C30_barrel_R01,01-frame,2729.5910637,1,0
+Hermes48,2026,C30_washer_R01,01-frame,225.25009887,1,0
+Hermes48,2027,C30_M8_R01,01-frame,2741.00854984,1,0
+Hermes48,2028,C30_barrel_R10,01-frame,2729.5910637,1,0
+Hermes48,2029,C30_washer_R10,01-frame,225.25009887,1,0
+Hermes48,2030,C30_M8_R10,01-frame,2741.00854984,1,0
+Hermes48,2031,C30_barrel_R11,01-frame,2729.59106435,1,0
+Hermes48,2032,C30_washer_R11,01-frame,225.25009887,1,0
+Hermes48,2033,C30_M8_R11,01-frame,2741.00854984,1,0

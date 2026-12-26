@@ -1,0 +1,22 @@
+Three bare historical actuator candidates kg 2.35
+N30 gross incl joints 96.052 kg left at 110 kg 13.948
+N40 gross incl joints 99.052 kg left at 110 kg 10.948
+N50 gross incl joints 101.752 kg left at 110 kg 8.248
+N60 gross incl joints 104.552 kg left at 110 kg 5.448
+high N50 6 of 32 nonnegative energy, of those 0 clear 40 V
+high N60 32 of 32 nonnegative energy, of those 0 clear 40 V
+combined N50 32 of 32 nonnegative energy, of those 16 clear 40 V
+combined N60 32 of 32 nonnegative energy, of those 16 clear 40 V
+High + 0.0 W, low loss. scan 0 door share 0 Wh 1339.53 V 40.725 N50 margin 100.47 N60 388.47
+High + 0.0 W, low loss. scan 0 door share 1 Wh 1522.83 V 40.725 N50 margin -82.83 N60 205.17
+N50 door headroom as fraction of passing interval, unclipped 0.5481
+High + 0.0 W, low loss. scan 1 door share 0 Wh 1369.44 V 40.725 N50 margin 70.56 N60 358.56
+High + 0.0 W, low loss. scan 1 door share 1 Wh 1552.74 V 40.725 N50 margin -112.74 N60 175.26
+N50 door headroom as fraction of passing interval, unclipped 0.3849
+High + 10.0 W, low loss. scan 0 door share 0 Wh 1420.59 V 40.687 N50 margin 19.41 N60 307.41
+High + 10.0 W, low loss. scan 0 door share 1 Wh 1604.22 V 40.687 N50 margin -164.22 N60 123.78
+N50 door headroom as fraction of passing interval, unclipped 0.1057
+High + 10.0 W, low loss. scan 1 door share 0 Wh 1450.55 V 40.687 N50 margin -10.55 N60 277.45
+High + 10.0 W, low loss. scan 1 door share 1 Wh 1634.19 V 40.687 N50 margin -194.19 N60 93.81
+N50 door headroom as fraction of passing interval, unclipped -0.0575
+No credit for OEM motion energy. No measured profile or charge or contact claim.

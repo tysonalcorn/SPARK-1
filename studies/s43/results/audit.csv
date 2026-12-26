@@ -1,0 +1,118 @@
+case,stage,rows,hits,rows_hit,release
+L20,L20 vs F3,730,22,6,0
+L20,L20 vs body,730,12,8,0
+adapter,G42 post test +0,730,0,0,0
+adapter,G42 post test +1,730,4,2,0
+adapter,G42 vs body excluding frame,9,33,4,0
+bridge,installed,14,0,0,0
+bridge,lower offboard,8,0,0,0
+bridge,lower tool late,8,6,4,0
+bridge,post before head,6,0,0,0
+bridge,post handpiece before head,6,0,0,0
+bridge,wing feed offboard,8,0,0,0
+bridge,wing offboard 4.65,8,0,0,0
+bridge,wing offboard 7.5,8,0,0,0
+bridge,wing tool late 4.65,8,12,8,0
+bridge,wing tool late 7.5,8,14,8,0
+neck-order,crown upper 0,16,0,0,0
+neck-order,crown upper 0.15,16,8,8,0
+neck-order,crown upper 1,16,8,8,0
+neck-order,crown upper 10,14,8,8,0
+neck-order,crown upper 15,14,8,8,0
+neck-order,crown upper 35,10,4,4,0
+neck-order,crown upper 5,16,8,8,0
+neck-order,crown upper 6,16,8,8,0
+neck-order,crown upper 60,9,4,4,0
+neck-order,drive base alone 0,1,0,0,0
+neck-order,drive base alone 0.1,1,0,0,0
+neck-order,drive base alone 1,1,0,0,0
+neck-order,drive base alone 3,1,0,0,0
+neck-order,early driver above 16,8,0,0,0
+neck-order,early driver above 4.65,8,0,0,0
+neck-order,early driver above 7.5,8,0,0,0
+neck-order,late from above,8,49,8,0
+neck-order,load foot 0,2,0,0,0
+neck-order,locator 0.10 shift,2,2,2,0
+neck-order,lower bars 0,2,0,0,0
+neck-order,top screw arrival,8,0,0,0
+neck-order,upper without guard hardware 0,25,0,0,0
+neck-order,upper without guard hardware 0.15,24,0,0,0
+neck-order,upper without guard hardware 1,24,0,0,0
+neck-order,upper without guard hardware 10,22,0,0,0
+neck-order,upper without guard hardware 25,6,0,0,0
+neck-order,upper without guard hardware 6,23,0,0,0
+neck-order,upper without guard hardware 60,5,0,0,0
+neck-order,wrong face below,8,8,8,0
+sequence,A in before B,10,0,0,0
+sequence,B in after A,10,0,0,0
+sequence,corner43 bottom recess,6,0,0,0
+sequence,corner43 early retainer,6,0,0,0
+sequence,drive A before B,2,0,0,0
+sequence,drive B last,2,0,0,0
+sequence,panel43 bottom recess,3,0,0,0
+sequence,panel43 early retainer,3,0,0,0
+sequence,pin railA loss0 axis0,2,4,2,0
+sequence,pin railA loss0 axis1,2,4,2,0
+sequence,pin railA loss0 axis2,1,2,1,0
+sequence,pin railA loss1 axis0,2,4,2,0
+sequence,pin railA loss1 axis1,2,4,2,0
+sequence,pin railA loss1 axis2,1,2,1,0
+sequence,pin railA loss2 axis0,2,4,2,0
+sequence,pin railA loss2 axis1,2,4,2,0
+sequence,pin railA loss2 axis2,1,2,1,0
+sequence,pin railA loss3 axis0,2,6,2,0
+sequence,pin railA loss3 axis1,2,6,2,0
+sequence,pin railA loss3 axis2,1,3,1,0
+sequence,pin railB loss0 axis0,2,4,2,0
+sequence,pin railB loss0 axis1,2,4,2,0
+sequence,pin railB loss0 axis2,1,2,1,0
+sequence,pin railB loss1 axis0,2,4,2,0
+sequence,pin railB loss1 axis1,2,4,2,0
+sequence,pin railB loss1 axis2,1,2,1,0
+sequence,pin railB loss2 axis0,2,4,2,0
+sequence,pin railB loss2 axis1,2,4,2,0
+sequence,pin railB loss2 axis2,1,2,1,0
+sequence,pin railB loss3 axis0,2,6,2,0
+sequence,pin railB loss3 axis1,2,6,2,0
+sequence,pin railB loss3 axis2,1,3,1,0
+sequence,pin sample230 loss0 axis0,2,4,2,0
+sequence,pin sample230 loss0 axis1,2,4,2,0
+sequence,pin sample230 loss0 axis2,1,2,1,0
+sequence,pin sample230 loss1 axis0,2,4,2,0
+sequence,pin sample230 loss1 axis1,2,4,2,0
+sequence,pin sample230 loss1 axis2,1,2,1,0
+sequence,pin sample230 loss2 axis0,2,4,2,0
+sequence,pin sample230 loss2 axis1,2,4,2,0
+sequence,pin sample230 loss2 axis2,1,2,1,0
+sequence,pin sample230 loss3 axis0,2,6,2,0
+sequence,pin sample230 loss3 axis1,2,6,2,0
+sequence,pin sample230 loss3 axis2,1,3,1,0
+spine-check,X float -0.25,2,0,0,0
+spine-check,X float 0.25,2,0,0,0
+spine-check,early stay tool 4.65,4,0,0,0
+spine-check,early stay tool 7.5,4,0,0,0
+spine-check,first post driver 15,6,0,0,0
+spine-check,first post driver 35,6,8,4,0
+spine-check,first post driver 5,6,0,0,0
+spine-check,head insertion from below,4,0,0,0
+spine-check,late post driver,6,20,6,0
+spine-check,late stay tool 4.65,4,6,3,0
+spine-check,late stay tool 7.5,4,6,3,0
+spine-check,plate down before skin 0.05,2,0,0,0
+spine-check,plate down before skin 12,2,0,0,0
+spine-check,plate down before skin 2,2,0,0,0
+spine-check,plate down before skin 200,2,0,0,0
+spine-check,plate down before skin 25,2,0,0,0
+spine-check,plate down before skin 420,2,0,0,0
+spine-check,plate down before skin 7,2,0,0,0
+spine-check,plate down before skin 75,2,0,0,0
+spine-check,post screw in,6,0,0,0
+spine-check,seat,2,0,0,0
+spine-check,stay down 0.05,8,0,0,0
+spine-check,stay down 1,8,0,0,0
+spine-check,stay down 150,8,0,0,0
+spine-check,stay down 25,8,0,0,0
+spine-check,upper vs frame,82,0,0,0
+spine-check,wrong face above,4,4,4,0
+floor,MP400,354,349,349,0
+floor,RB1,249,133,133,0

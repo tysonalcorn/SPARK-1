@@ -1,0 +1,33 @@
+stage,id,candidates,narrow,hits,objects,release
+corner driver 33,a,28,1,0,,0
+corner driver 95,a,28,1,0,,0
+corner driver 34,a,28,0,0,,0
+corner driver 33,b,28,1,0,,0
+corner driver 95,b,28,1,0,,0
+corner driver 34,b,28,0,0,,0
+bench seat tool,T9_U1_rear_L_0_M3,29,1,0,,0
+bench seat tool,spacer_M5_U1_rear_L_0_-9,24,1,0,,0
+bench seat tool,spacer_M5_U1_rear_L_0_9,24,1,0,,0
+bench seat tool,T9_U1_rear_L_1_M3,29,1,0,,0
+bench seat tool,spacer_M5_U1_rear_L_1_-9,24,1,0,,0
+bench seat tool,spacer_M5_U1_rear_L_1_9,24,1,0,,0
+coupon against workholding,T9_U1_rear_L_0_M3 0,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_M3 4.25,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_M3 12,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_M3 20,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_clip 0,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_clip 4.25,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_clip 12,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_0_clip 20,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_M3 0,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_M3 4.25,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_M3 12,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_M3 20,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_clip 0,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_clip 4.25,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_clip 12,11,0,0,,0
+coupon against workholding,T9_U1_rear_L_1_clip 20,11,0,0,,0
+coupon against workholding,section_96 0,11,0,0,,0
+coupon against workholding,section_96 4.25,11,0,0,,0
+coupon against workholding,section_96 12,11,0,0,,0
+coupon against workholding,section_96 20,11,0,0,,0

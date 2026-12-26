@@ -1,0 +1,167 @@
+scope,case,id,total,booleans,hits,contacts,release
+shifted seats,front,post-1_-1,221,33,0,,0
+shifted seats,front,post-1_1,221,33,0,,0
+shifted seats,front,post1_-1,221,35,0,,0
+shifted seats,front,post1_1,221,35,0,,0
+shifted seats,front,adapter,221,4,0,,0
+shifted seats,front,post-1_-1_end,221,2,0,,0
+shifted seats,front,post-1_1_end,221,2,0,,0
+shifted seats,front,post1_-1_end,221,2,0,,0
+shifted seats,front,post1_1_end,221,2,0,,0
+underside before,front,post-1_-1_access,221,1,0,,0
+underside before,front,post-1_1_access,221,1,0,,0
+underside before,front,post1_-1_access,221,1,0,,0
+underside before,front,post1_1_access,221,1,0,,0
+underside after,front,post-1_-1_access,222,2,1,deck=4020.2568,0
+underside after,front,post-1_1_access,222,2,1,deck=4020.2568,0
+underside after,front,post1_-1_access,222,2,1,deck=4020.2568,0
+underside after,front,post1_1_access,222,2,1,deck=4020.2568,0
+early,front 65,"bit (-140, -65)",98,0,0,,0
+early,front 65,"bit (-140, 0)",98,0,0,,0
+early,front 65,"bit (-140, 65)",98,0,0,,0
+early,front 65,"bit (140, -65)",98,0,0,,0
+early,front 65,"bit (140, 0)",98,0,0,,0
+early,front 65,"bit (140, 65)",98,0,0,,0
+late,front 65,"bit (-140, -65)",222,0,0,,0
+late,front 65,"bit (-140, 0)",222,0,0,,0
+late,front 65,"bit (-140, 65)",222,0,0,,0
+late,front 65,"bit (140, -65)",222,0,0,,0
+late,front 65,"bit (140, 0)",222,0,0,,0
+late,front 65,"bit (140, 65)",222,0,0,,0
+early,front 78,"bit (-140, -78)",98,0,0,,0
+early,front 78,"bit (-140, 0)",98,0,0,,0
+early,front 78,"bit (-140, 78)",98,0,0,,0
+early,front 78,"bit (140, -78)",98,0,0,,0
+early,front 78,"bit (140, 0)",98,0,0,,0
+early,front 78,"bit (140, 78)",98,0,0,,0
+late,front 78,"bit (-140, -78)",222,0,0,,0
+late,front 78,"bit (-140, 0)",222,0,0,,0
+late,front 78,"bit (-140, 78)",222,0,0,,0
+late,front 78,"bit (140, -78)",222,0,0,,0
+late,front 78,"bit (140, 0)",222,0,0,,0
+late,front 78,"bit (140, 78)",222,0,0,,0
+early,front 92,"bit (-140, -92)",98,0,0,,0
+early,front 92,"bit (-140, 0)",98,0,0,,0
+early,front 92,"bit (-140, 92)",98,0,0,,0
+early,front 92,"bit (140, -92)",98,0,0,,0
+early,front 92,"bit (140, 0)",98,0,0,,0
+early,front 92,"bit (140, 92)",98,0,0,,0
+late,front 92,"bit (-140, -92)",222,0,0,,0
+late,front 92,"bit (-140, 0)",222,0,0,,0
+late,front 92,"bit (-140, 92)",222,0,0,,0
+late,front 92,"bit (140, -92)",222,0,0,,0
+late,front 92,"bit (140, 0)",222,0,0,,0
+late,front 92,"bit (140, 92)",222,0,0,,0
+early,front 104,"bit (-140, -104)",98,0,0,,0
+early,front 104,"bit (-140, 0)",98,0,0,,0
+early,front 104,"bit (-140, 104)",98,0,0,,0
+early,front 104,"bit (140, -104)",98,0,0,,0
+early,front 104,"bit (140, 0)",98,0,0,,0
+early,front 104,"bit (140, 104)",98,0,0,,0
+late,front 104,"bit (-140, -104)",222,0,0,,0
+late,front 104,"bit (-140, 0)",222,0,0,,0
+late,front 104,"bit (-140, 104)",222,0,0,,0
+late,front 104,"bit (140, -104)",222,1,1,J11_TR_panel=70.8157,0
+late,front 104,"bit (140, 0)",222,0,0,,0
+late,front 104,"bit (140, 104)",222,1,1,J11_TL_panel=70.8157,0
+early,front 120,"bit (-140, -120)",98,0,0,,0
+early,front 120,"bit (-140, 0)",98,0,0,,0
+early,front 120,"bit (-140, 120)",98,0,0,,0
+early,front 120,"bit (140, -120)",98,0,0,,0
+early,front 120,"bit (140, 0)",98,0,0,,0
+early,front 120,"bit (140, 120)",98,0,0,,0
+late,front 120,"bit (-140, -120)",222,0,0,,0
+late,front 120,"bit (-140, 0)",222,0,0,,0
+late,front 120,"bit (-140, 120)",222,0,0,,0
+late,front 120,"bit (140, -120)",222,1,1,J11_TR_panel=7861.9022,0
+late,front 120,"bit (140, 0)",222,0,0,,0
+late,front 120,"bit (140, 120)",222,1,1,J11_TL_panel=7861.9022,0
+tilt controls,front,"bit (-140, -78)",9,1,1,adapter=40.2287,0
+tilt controls,front,"bit (-140, 0)",9,1,1,adapter=40.2287,0
+tilt controls,front,"bit (-140, 78)",9,1,1,adapter=40.2287,0
+tilt controls,front,"bit (140, -78)",9,1,1,adapter=40.2287,0
+tilt controls,front,"bit (140, 0)",9,1,1,adapter=40.2287,0
+tilt controls,front,"bit (140, 78)",9,1,1,adapter=40.2287,0
+shifted seats,back,post-1_-1,221,35,0,,0
+shifted seats,back,post-1_1,221,35,0,,0
+shifted seats,back,post1_-1,221,33,0,,0
+shifted seats,back,post1_1,221,33,0,,0
+shifted seats,back,adapter,221,4,0,,0
+shifted seats,back,post-1_-1_end,221,2,0,,0
+shifted seats,back,post-1_1_end,221,2,0,,0
+shifted seats,back,post1_-1_end,221,2,0,,0
+shifted seats,back,post1_1_end,221,2,0,,0
+underside before,back,post-1_-1_access,221,1,0,,0
+underside before,back,post-1_1_access,221,1,0,,0
+underside before,back,post1_-1_access,221,1,0,,0
+underside before,back,post1_1_access,221,1,0,,0
+underside after,back,post-1_-1_access,222,2,1,deck=4020.2568,0
+underside after,back,post-1_1_access,222,2,1,deck=4020.2568,0
+underside after,back,post1_-1_access,222,2,1,deck=4020.2568,0
+underside after,back,post1_1_access,222,2,1,deck=4020.2568,0
+early,back 65,"bit (-140, -65)",98,0,0,,0
+early,back 65,"bit (-140, 0)",98,0,0,,0
+early,back 65,"bit (-140, 65)",98,0,0,,0
+early,back 65,"bit (140, -65)",98,0,0,,0
+early,back 65,"bit (140, 0)",98,0,0,,0
+early,back 65,"bit (140, 65)",98,0,0,,0
+late,back 65,"bit (-140, -65)",222,1,0,,0
+late,back 65,"bit (-140, 0)",222,2,0,,0
+late,back 65,"bit (-140, 65)",222,1,0,,0
+late,back 65,"bit (140, -65)",222,0,0,,0
+late,back 65,"bit (140, 0)",222,0,0,,0
+late,back 65,"bit (140, 65)",222,0,0,,0
+early,back 78,"bit (-140, -78)",98,0,0,,0
+early,back 78,"bit (-140, 0)",98,0,0,,0
+early,back 78,"bit (-140, 78)",98,0,0,,0
+early,back 78,"bit (140, -78)",98,0,0,,0
+early,back 78,"bit (140, 0)",98,0,0,,0
+early,back 78,"bit (140, 78)",98,0,0,,0
+late,back 78,"bit (-140, -78)",222,1,0,,0
+late,back 78,"bit (-140, 0)",222,2,0,,0
+late,back 78,"bit (-140, 78)",222,1,0,,0
+late,back 78,"bit (140, -78)",222,0,0,,0
+late,back 78,"bit (140, 0)",222,0,0,,0
+late,back 78,"bit (140, 78)",222,0,0,,0
+early,back 92,"bit (-140, -92)",98,0,0,,0
+early,back 92,"bit (-140, 0)",98,0,0,,0
+early,back 92,"bit (-140, 92)",98,0,0,,0
+early,back 92,"bit (140, -92)",98,0,0,,0
+early,back 92,"bit (140, 0)",98,0,0,,0
+early,back 92,"bit (140, 92)",98,0,0,,0
+late,back 92,"bit (-140, -92)",222,1,0,,0
+late,back 92,"bit (-140, 0)",222,2,0,,0
+late,back 92,"bit (-140, 92)",222,1,0,,0
+late,back 92,"bit (140, -92)",222,0,0,,0
+late,back 92,"bit (140, 0)",222,0,0,,0
+late,back 92,"bit (140, 92)",222,0,0,,0
+early,back 104,"bit (-140, -104)",98,0,0,,0
+early,back 104,"bit (-140, 0)",98,0,0,,0
+early,back 104,"bit (-140, 104)",98,0,0,,0
+early,back 104,"bit (140, -104)",98,0,0,,0
+early,back 104,"bit (140, 0)",98,0,0,,0
+early,back 104,"bit (140, 104)",98,0,0,,0
+late,back 104,"bit (-140, -104)",222,1,0,,0
+late,back 104,"bit (-140, 0)",222,2,0,,0
+late,back 104,"bit (-140, 104)",222,1,0,,0
+late,back 104,"bit (140, -104)",222,0,0,,0
+late,back 104,"bit (140, 0)",222,0,0,,0
+late,back 104,"bit (140, 104)",222,0,0,,0
+early,back 120,"bit (-140, -120)",98,0,0,,0
+early,back 120,"bit (-140, 0)",98,0,0,,0
+early,back 120,"bit (-140, 120)",98,0,0,,0
+early,back 120,"bit (140, -120)",98,0,0,,0
+early,back 120,"bit (140, 0)",98,0,0,,0
+early,back 120,"bit (140, 120)",98,0,0,,0
+late,back 120,"bit (-140, -120)",222,1,1,J11_SR_panel=1373.9712,0
+late,back 120,"bit (-140, 0)",222,2,0,,0
+late,back 120,"bit (-140, 120)",222,1,1,J11_SL_panel=1373.9712,0
+late,back 120,"bit (140, -120)",222,0,0,,0
+late,back 120,"bit (140, 0)",222,0,0,,0
+late,back 120,"bit (140, 120)",222,0,0,,0
+tilt controls,back,"bit (-140, -78)",9,1,1,adapter=40.2287,0
+tilt controls,back,"bit (-140, 0)",9,1,1,adapter=40.2287,0
+tilt controls,back,"bit (-140, 78)",9,1,1,adapter=40.2287,0
+tilt controls,back,"bit (140, -78)",9,1,1,adapter=40.2287,0
+tilt controls,back,"bit (140, 0)",9,1,1,adapter=40.2287,0
+tilt controls,back,"bit (140, 78)",9,1,1,adapter=40.2287,0

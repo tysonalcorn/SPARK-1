@@ -1,0 +1,305 @@
+scope,cad_id,lot,views,from_S41_id,release
+Sample,T9_U1_rear_L_0_M3,S6,local,1,0
+Sample,T9_U1_rear_L_0_clip,S7,local,1,0
+Sample,T9_U1_rear_L_1_M3,S6,local,1,0
+Sample,T9_U1_rear_L_1_clip,S7,local,1,0
+Sample,a_M5,R3,corner,0,0
+Sample,a_nut,R3,corner,0,0
+Sample,b_M5,R3,corner,0,0
+Sample,b_nut,R3,corner,0,0
+Sample,gusset,R2,corner,0,0
+Sample,sample230,R1,corner + local,0,0
+Sample,second230,R1,corner,0,0
+Sample,section_96,S5,local,0,0
+Sample,spacer_M5_U1_rear_L_0_-9,S3,local,1,0
+Sample,spacer_M5_U1_rear_L_0_9,S3,local,1,0
+Sample,spacer_M5_U1_rear_L_1_-9,S3,local,1,0
+Sample,spacer_M5_U1_rear_L_1_9,S3,local,1,0
+Sample,spacer_nut_U1_rear_L_0_-9,S4,local,1,0
+Sample,spacer_nut_U1_rear_L_0_9,S4,local,1,0
+Sample,spacer_nut_U1_rear_L_1_-9,S4,local,1,0
+Sample,spacer_nut_U1_rear_L_1_9,S4,local,1,0
+Sample,stop_U1_rear_L_0,S2,local,1,0
+Sample,stop_U1_rear_L_1,S2,local,1,0
+Sample,tab_U1_rear_L_0,S1,local,1,0
+Sample,tab_U1_rear_L_1,S1,local,1,0
+Box,F39_lug-1,C4,front + back,1,0
+Box,F39_lug1,C4,front + back,1,0
+Box,F39_railbolt-1,C8,front + back,1,0
+Box,F39_railbolt1,C8,front + back,1,0
+Box,F39_slot-1,S4,front + back,1,0
+Box,F39_slot1,S4,front + back,1,0
+Box,F39_tnut-1,S4,front + back,1,0
+Box,F39_tnut1,S4,front + back,1,0
+Box,Fit_IO14_S_skin_L,S5,back,1,0
+Box,Fit_IO14_S_skin_R,S5,back,1,0
+Box,Fit_T8_U1_front_L,S5,front,1,0
+Box,Fit_T8_U1_front_R,S5,front,1,0
+Box,J11_SL_panel,S5,back,1,0
+Box,J11_SR_panel,S5,back,1,0
+Box,J11_TL_panel,S5,front,1,0
+Box,J11_TR_panel,S5,front,1,0
+Box,T9_U0_front_L_0_M3,S6,front,1,0
+Box,T9_U0_front_L_0_clip,S7,front,1,0
+Box,T9_U0_front_L_1_M3,S6,front,1,0
+Box,T9_U0_front_L_1_clip,S7,front,1,0
+Box,T9_U0_front_R_0_M3,S6,front,1,0
+Box,T9_U0_front_R_0_clip,S7,front,1,0
+Box,T9_U0_front_R_1_M3,S6,front,1,0
+Box,T9_U0_front_R_1_clip,S7,front,1,0
+Box,T9_U0_rear_L_0_M3,S6,back,1,0
+Box,T9_U0_rear_L_0_clip,S7,back,1,0
+Box,T9_U0_rear_L_1_M3,S6,back,1,0
+Box,T9_U0_rear_L_1_clip,S7,back,1,0
+Box,T9_U0_rear_R_0_M3,S6,back,1,0
+Box,T9_U0_rear_R_0_clip,S7,back,1,0
+Box,T9_U0_rear_R_1_M3,S6,back,1,0
+Box,T9_U0_rear_R_1_clip,S7,back,1,0
+Box,T9_U1_front_L_0_M3,S6,front,1,0
+Box,T9_U1_front_L_0_clip,S7,front,1,0
+Box,T9_U1_front_L_1_M3,S6,front,1,0
+Box,T9_U1_front_L_1_clip,S7,front,1,0
+Box,T9_U1_front_R_0_M3,S6,front,1,0
+Box,T9_U1_front_R_0_clip,S7,front,1,0
+Box,T9_U1_front_R_1_M3,S6,front,1,0
+Box,T9_U1_front_R_1_clip,S7,front,1,0
+Box,T9_U1_rear_L_0_M3,S6,back,1,0
+Box,T9_U1_rear_L_0_clip,S7,back,1,0
+Box,T9_U1_rear_L_1_M3,S6,back,1,0
+Box,T9_U1_rear_L_1_clip,S7,back,1,0
+Box,T9_U1_rear_R_0_M3,S6,back,1,0
+Box,T9_U1_rear_R_0_clip,S7,back,1,0
+Box,T9_U1_rear_R_1_M3,S6,back,1,0
+Box,T9_U1_rear_R_1_clip,S7,back,1,0
+Box,beam_-1_218,R1,front + back,1,0
+Box,beam_-1_415,R1,front + back,1,0
+Box,beam_-1_855,R1,front + back,1,0
+Box,beam_1_218,R1,front + back,1,0
+Box,beam_1_415,R1,front + back,1,0
+Box,beam_1_855,R1,front + back,1,0
+Box,beam_218_-1_-1_gusset,R2,front + back,1,0
+Box,beam_218_-1_-1_rail_M5,R3,front + back,1,0
+Box,beam_218_-1_-1_rail_nut,R3,front + back,1,0
+Box,beam_218_-1_-1_wall_M5,R3,front + back,1,0
+Box,beam_218_-1_-1_wall_nut,R3,front + back,1,0
+Box,beam_218_-1_1_gusset,R2,front + back,1,0
+Box,beam_218_-1_1_rail_M5,R3,front + back,1,0
+Box,beam_218_-1_1_rail_nut,R3,front + back,1,0
+Box,beam_218_-1_1_wall_M5,R3,front + back,1,0
+Box,beam_218_-1_1_wall_nut,R3,front + back,1,0
+Box,beam_218_1_-1_gusset,R2,front + back,1,0
+Box,beam_218_1_-1_rail_M5,R3,front + back,1,0
+Box,beam_218_1_-1_rail_nut,R3,front + back,1,0
+Box,beam_218_1_-1_wall_M5,R3,front + back,1,0
+Box,beam_218_1_-1_wall_nut,R3,front + back,1,0
+Box,beam_218_1_1_gusset,R2,front + back,1,0
+Box,beam_218_1_1_rail_M5,R3,front + back,1,0
+Box,beam_218_1_1_rail_nut,R3,front + back,1,0
+Box,beam_218_1_1_wall_M5,R3,front + back,1,0
+Box,beam_218_1_1_wall_nut,R3,front + back,1,0
+Box,beam_415_-1_-1_gusset,R2,front + back,1,0
+Box,beam_415_-1_-1_rail_M5,R3,front + back,1,0
+Box,beam_415_-1_-1_rail_nut,R3,front + back,1,0
+Box,beam_415_-1_-1_wall_M5,R3,front + back,1,0
+Box,beam_415_-1_-1_wall_nut,R3,front + back,1,0
+Box,beam_415_-1_1_gusset,R2,front + back,1,0
+Box,beam_415_-1_1_rail_M5,R3,front + back,1,0
+Box,beam_415_-1_1_rail_nut,R3,front + back,1,0
+Box,beam_415_-1_1_wall_M5,R3,front + back,1,0
+Box,beam_415_-1_1_wall_nut,R3,front + back,1,0
+Box,beam_415_1_-1_gusset,R2,front + back,1,0
+Box,beam_415_1_-1_rail_M5,R3,front + back,1,0
+Box,beam_415_1_-1_rail_nut,R3,front + back,1,0
+Box,beam_415_1_-1_wall_M5,R3,front + back,1,0
+Box,beam_415_1_-1_wall_nut,R3,front + back,1,0
+Box,beam_415_1_1_gusset,R2,front + back,1,0
+Box,beam_415_1_1_rail_M5,R3,front + back,1,0
+Box,beam_415_1_1_rail_nut,R3,front + back,1,0
+Box,beam_415_1_1_wall_M5,R3,front + back,1,0
+Box,beam_415_1_1_wall_nut,R3,front + back,1,0
+Box,beam_855_-1_-1_gusset,R2,front + back,1,0
+Box,beam_855_-1_-1_rail_M5,R3,front + back,1,0
+Box,beam_855_-1_-1_rail_nut,R3,front + back,1,0
+Box,beam_855_-1_-1_wall_M5,R3,front + back,1,0
+Box,beam_855_-1_-1_wall_nut,R3,front + back,1,0
+Box,beam_855_-1_1_gusset,R2,front + back,1,0
+Box,beam_855_-1_1_rail_M5,R3,front + back,1,0
+Box,beam_855_-1_1_rail_nut,R3,front + back,1,0
+Box,beam_855_-1_1_wall_M5,R3,front + back,1,0
+Box,beam_855_-1_1_wall_nut,R3,front + back,1,0
+Box,beam_855_1_-1_gusset,R2,front + back,1,0
+Box,beam_855_1_-1_rail_M5,R3,front + back,1,0
+Box,beam_855_1_-1_rail_nut,R3,front + back,1,0
+Box,beam_855_1_-1_wall_M5,R3,front + back,1,0
+Box,beam_855_1_-1_wall_nut,R3,front + back,1,0
+Box,beam_855_1_1_gusset,R2,front + back,1,0
+Box,beam_855_1_1_rail_M5,R3,front + back,1,0
+Box,beam_855_1_1_rail_nut,R3,front + back,1,0
+Box,beam_855_1_1_wall_M5,R3,front + back,1,0
+Box,beam_855_1_1_wall_nut,R3,front + back,1,0
+Box,post-1_-1,R1,front + back,1,0
+Box,post-1_1,R1,front + back,1,0
+Box,post1_-1,R1,front + back,1,0
+Box,post1_1,R1,front + back,1,0
+Box,rib_-1_218,R1,front + back,1,0
+Box,rib_-1_415,R1,front + back,1,0
+Box,rib_-1_855,R1,front + back,1,0
+Box,rib_1_218,R1,front + back,1,0
+Box,rib_1_415,R1,front + back,1,0
+Box,rib_1_855,R1,front + back,1,0
+Box,rib_218_-1_-1_gusset,R2,front + back,1,0
+Box,rib_218_-1_-1_rail_M5,R3,front + back,1,0
+Box,rib_218_-1_-1_rail_nut,R3,front + back,1,0
+Box,rib_218_-1_-1_wall_M5,R3,front + back,1,0
+Box,rib_218_-1_-1_wall_nut,R3,front + back,1,0
+Box,rib_218_-1_1_gusset,R2,front + back,1,0
+Box,rib_218_-1_1_rail_M5,R3,front + back,1,0
+Box,rib_218_-1_1_rail_nut,R3,front + back,1,0
+Box,rib_218_-1_1_wall_M5,R3,front + back,1,0
+Box,rib_218_-1_1_wall_nut,R3,front + back,1,0
+Box,rib_218_1_-1_gusset,R2,front + back,1,0
+Box,rib_218_1_-1_rail_M5,R3,front + back,1,0
+Box,rib_218_1_-1_rail_nut,R3,front + back,1,0
+Box,rib_218_1_-1_wall_M5,R3,front + back,1,0
+Box,rib_218_1_-1_wall_nut,R3,front + back,1,0
+Box,rib_218_1_1_gusset,R2,front + back,1,0
+Box,rib_218_1_1_rail_M5,R3,front + back,1,0
+Box,rib_218_1_1_rail_nut,R3,front + back,1,0
+Box,rib_218_1_1_wall_M5,R3,front + back,1,0
+Box,rib_218_1_1_wall_nut,R3,front + back,1,0
+Box,rib_415_-1_-1_gusset,R2,front + back,1,0
+Box,rib_415_-1_-1_rail_M5,R3,front + back,1,0
+Box,rib_415_-1_-1_rail_nut,R3,front + back,1,0
+Box,rib_415_-1_-1_wall_M5,R3,front + back,1,0
+Box,rib_415_-1_-1_wall_nut,R3,front + back,1,0
+Box,rib_415_-1_1_gusset,R2,front + back,1,0
+Box,rib_415_-1_1_rail_M5,R3,front + back,1,0
+Box,rib_415_-1_1_rail_nut,R3,front + back,1,0
+Box,rib_415_-1_1_wall_M5,R3,front + back,1,0
+Box,rib_415_-1_1_wall_nut,R3,front + back,1,0
+Box,rib_415_1_-1_gusset,R2,front + back,1,0
+Box,rib_415_1_-1_rail_M5,R3,front + back,1,0
+Box,rib_415_1_-1_rail_nut,R3,front + back,1,0
+Box,rib_415_1_-1_wall_M5,R3,front + back,1,0
+Box,rib_415_1_-1_wall_nut,R3,front + back,1,0
+Box,rib_415_1_1_gusset,R2,front + back,1,0
+Box,rib_415_1_1_rail_M5,R3,front + back,1,0
+Box,rib_415_1_1_rail_nut,R3,front + back,1,0
+Box,rib_415_1_1_wall_M5,R3,front + back,1,0
+Box,rib_415_1_1_wall_nut,R3,front + back,1,0
+Box,rib_855_-1_-1_gusset,R2,front + back,1,0
+Box,rib_855_-1_-1_rail_M5,R3,front + back,1,0
+Box,rib_855_-1_-1_rail_nut,R3,front + back,1,0
+Box,rib_855_-1_-1_wall_M5,R3,front + back,1,0
+Box,rib_855_-1_-1_wall_nut,R3,front + back,1,0
+Box,rib_855_-1_1_gusset,R2,front + back,1,0
+Box,rib_855_-1_1_rail_M5,R3,front + back,1,0
+Box,rib_855_-1_1_rail_nut,R3,front + back,1,0
+Box,rib_855_-1_1_wall_M5,R3,front + back,1,0
+Box,rib_855_-1_1_wall_nut,R3,front + back,1,0
+Box,rib_855_1_-1_gusset,R2,front + back,1,0
+Box,rib_855_1_-1_rail_M5,R3,front + back,1,0
+Box,rib_855_1_-1_rail_nut,R3,front + back,1,0
+Box,rib_855_1_-1_wall_M5,R3,front + back,1,0
+Box,rib_855_1_-1_wall_nut,R3,front + back,1,0
+Box,rib_855_1_1_gusset,R2,front + back,1,0
+Box,rib_855_1_1_rail_M5,R3,front + back,1,0
+Box,rib_855_1_1_rail_nut,R3,front + back,1,0
+Box,rib_855_1_1_wall_M5,R3,front + back,1,0
+Box,rib_855_1_1_wall_nut,R3,front + back,1,0
+Box,spacer_M5_U0_front_L_0_-9,S3,front + back,1,0
+Box,spacer_M5_U0_front_L_0_9,S3,front + back,1,0
+Box,spacer_M5_U0_front_L_1_-9,S3,front + back,1,0
+Box,spacer_M5_U0_front_L_1_9,S3,front + back,1,0
+Box,spacer_M5_U0_front_R_0_-9,S3,front + back,1,0
+Box,spacer_M5_U0_front_R_0_9,S3,front + back,1,0
+Box,spacer_M5_U0_front_R_1_-9,S3,front + back,1,0
+Box,spacer_M5_U0_front_R_1_9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_L_0_-9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_L_0_9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_L_1_-9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_L_1_9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_R_0_-9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_R_0_9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_R_1_-9,S3,front + back,1,0
+Box,spacer_M5_U0_rear_R_1_9,S3,front + back,1,0
+Box,spacer_M5_U1_front_L_0_-9,S3,front + back,1,0
+Box,spacer_M5_U1_front_L_0_9,S3,front + back,1,0
+Box,spacer_M5_U1_front_L_1_-9,S3,front + back,1,0
+Box,spacer_M5_U1_front_L_1_9,S3,front + back,1,0
+Box,spacer_M5_U1_front_R_0_-9,S3,front + back,1,0
+Box,spacer_M5_U1_front_R_0_9,S3,front + back,1,0
+Box,spacer_M5_U1_front_R_1_-9,S3,front + back,1,0
+Box,spacer_M5_U1_front_R_1_9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_L_0_-9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_L_0_9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_L_1_-9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_L_1_9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_R_0_-9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_R_0_9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_R_1_-9,S3,front + back,1,0
+Box,spacer_M5_U1_rear_R_1_9,S3,front + back,1,0
+Box,spacer_nut_U0_front_L_0_-9,S4,front + back,1,0
+Box,spacer_nut_U0_front_L_0_9,S4,front + back,1,0
+Box,spacer_nut_U0_front_L_1_-9,S4,front + back,1,0
+Box,spacer_nut_U0_front_L_1_9,S4,front + back,1,0
+Box,spacer_nut_U0_front_R_0_-9,S4,front + back,1,0
+Box,spacer_nut_U0_front_R_0_9,S4,front + back,1,0
+Box,spacer_nut_U0_front_R_1_-9,S4,front + back,1,0
+Box,spacer_nut_U0_front_R_1_9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_L_0_-9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_L_0_9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_L_1_-9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_L_1_9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_R_0_-9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_R_0_9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_R_1_-9,S4,front + back,1,0
+Box,spacer_nut_U0_rear_R_1_9,S4,front + back,1,0
+Box,spacer_nut_U1_front_L_0_-9,S4,front + back,1,0
+Box,spacer_nut_U1_front_L_0_9,S4,front + back,1,0
+Box,spacer_nut_U1_front_L_1_-9,S4,front + back,1,0
+Box,spacer_nut_U1_front_L_1_9,S4,front + back,1,0
+Box,spacer_nut_U1_front_R_0_-9,S4,front + back,1,0
+Box,spacer_nut_U1_front_R_0_9,S4,front + back,1,0
+Box,spacer_nut_U1_front_R_1_-9,S4,front + back,1,0
+Box,spacer_nut_U1_front_R_1_9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_L_0_-9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_L_0_9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_L_1_-9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_L_1_9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_R_0_-9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_R_0_9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_R_1_-9,S4,front + back,1,0
+Box,spacer_nut_U1_rear_R_1_9,S4,front + back,1,0
+Box,stop_U0_front_L_0,S2,front + back,1,0
+Box,stop_U0_front_L_1,S2,front + back,1,0
+Box,stop_U0_front_R_0,S2,front + back,1,0
+Box,stop_U0_front_R_1,S2,front + back,1,0
+Box,stop_U0_rear_L_0,S2,front + back,1,0
+Box,stop_U0_rear_L_1,S2,front + back,1,0
+Box,stop_U0_rear_R_0,S2,front + back,1,0
+Box,stop_U0_rear_R_1,S2,front + back,1,0
+Box,stop_U1_front_L_0,S2,front + back,1,0
+Box,stop_U1_front_L_1,S2,front + back,1,0
+Box,stop_U1_front_R_0,S2,front + back,1,0
+Box,stop_U1_front_R_1,S2,front + back,1,0
+Box,stop_U1_rear_L_0,S2,front + back,1,0
+Box,stop_U1_rear_L_1,S2,front + back,1,0
+Box,stop_U1_rear_R_0,S2,front + back,1,0
+Box,stop_U1_rear_R_1,S2,front + back,1,0
+Box,tab_U0_front_L_0,S1,front + back,1,0
+Box,tab_U0_front_L_1,S1,front + back,1,0
+Box,tab_U0_front_R_0,S1,front + back,1,0
+Box,tab_U0_front_R_1,S1,front + back,1,0
+Box,tab_U0_rear_L_0,S1,front + back,1,0
+Box,tab_U0_rear_L_1,S1,front + back,1,0
+Box,tab_U0_rear_R_0,S1,front + back,1,0
+Box,tab_U0_rear_R_1,S1,front + back,1,0
+Box,tab_U1_front_L_0,S1,front + back,1,0
+Box,tab_U1_front_L_1,S1,front + back,1,0
+Box,tab_U1_front_R_0,S1,front + back,1,0
+Box,tab_U1_front_R_1,S1,front + back,1,0
+Box,tab_U1_rear_L_0,S1,front + back,1,0
+Box,tab_U1_rear_L_1,S1,front + back,1,0
+Box,tab_U1_rear_R_0,S1,front + back,1,0
+Box,tab_U1_rear_R_1,S1,front + back,1,0

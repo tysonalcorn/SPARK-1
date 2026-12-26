@@ -1,0 +1,191 @@
+stage,id,candidates,narrow,hits,objects,release
+seat,S43-spine-1,1963,7,0,,0
+plate down before skin 0.05,S43-spine-1,176,0,0,,0
+plate down before skin 2,S43-spine-1,176,0,0,,0
+plate down before skin 7,S43-spine-1,176,0,0,,0
+plate down before skin 12,S43-spine-1,176,0,0,,0
+plate down before skin 25,S43-spine-1,176,0,0,,0
+plate down before skin 75,S43-spine-1,176,0,0,,0
+plate down before skin 200,S43-spine-1,176,0,0,,0
+plate down before skin 420,S43-spine-1,176,0,0,,0
+X float -0.25,S43-spine-1,1963,7,0,,0
+X float 0.25,S43-spine-1,1963,7,0,,0
+seat,S43-spine1,1963,7,0,,0
+plate down before skin 0.05,S43-spine1,176,0,0,,0
+plate down before skin 2,S43-spine1,176,0,0,,0
+plate down before skin 7,S43-spine1,176,0,0,,0
+plate down before skin 12,S43-spine1,176,0,0,,0
+plate down before skin 25,S43-spine1,176,0,0,,0
+plate down before skin 75,S43-spine1,176,0,0,,0
+plate down before skin 200,S43-spine1,176,0,0,,0
+plate down before skin 420,S43-spine1,176,0,0,,0
+X float -0.25,S43-spine1,1963,7,0,,0
+X float 0.25,S43-spine1,1963,7,0,,0
+first post driver 5,1661-U24_neck-1_M5x16_0,186,1,0,,0
+late post driver,1661-U24_neck-1_M5x16_0,1965,8,4,L20-crown=69.81904 L20-H9_skin_nut_3_0=13.48577 L20-H9_panel_3=126.18630 L20-H12_M3_3_0=31.84375,0
+first post driver 15,1661-U24_neck-1_M5x16_0,186,0,0,,0
+first post driver 35,1661-U24_neck-1_M5x16_0,186,2,2,L20-stay_-1_1=3657.44092 L20-stay_M5_-1_1=1.61838,0
+post screw in,1661-U24_neck-1_M5x16_0,186,2,0,,0
+first post driver 5,1662-U24_neck-1_M5x16_1,186,1,0,,0
+late post driver,1662-U24_neck-1_M5x16_1,1965,9,5,L20-crown=61.70414 L20-N9_door_-1_-1=3.36899 L20-H9_skin_nut_5_0=16.32464 L20-H9_panel_5=126.03866 L20-H12_M3_5_0=56.20747,0
+first post driver 15,1662-U24_neck-1_M5x16_1,186,0,0,,0
+first post driver 35,1662-U24_neck-1_M5x16_1,186,2,2,L20-stay_-1_-1=9431.15725 L20-stay_M5_-1_-1=127.62720,0
+post screw in,1662-U24_neck-1_M5x16_1,186,2,0,,0
+first post driver 5,1663-U24_neck-1_M5x16_2,186,1,0,,0
+late post driver,1663-U24_neck-1_M5x16_2,1965,8,2,L20-crown=78.53982 L20-H9_panel_5=101.81168,0
+first post driver 15,1663-U24_neck-1_M5x16_2,186,0,0,,0
+first post driver 35,1663-U24_neck-1_M5x16_2,186,2,0,,0
+post screw in,1663-U24_neck-1_M5x16_2,186,2,0,,0
+first post driver 5,1669-U24_neck1_M5x16_0,186,1,0,,0
+late post driver,1669-U24_neck1_M5x16_0,1965,8,4,L20-crown=69.81904 L20-H9_skin_nut_1_1=13.48577 L20-C7_blind_panel=126.17301 L20-H12_M3_1_1=31.84375,0
+first post driver 15,1669-U24_neck1_M5x16_0,186,0,0,,0
+first post driver 35,1669-U24_neck1_M5x16_0,186,2,2,L20-stay_1_1=3657.44086 L20-stay_M5_1_1=1.61838,0
+post screw in,1669-U24_neck1_M5x16_0,186,2,0,,0
+first post driver 5,1670-U24_neck1_M5x16_1,186,1,0,,0
+late post driver,1670-U24_neck1_M5x16_1,1965,7,2,L20-crown=78.53982 L20-H9_panel_7=101.82376,0
+first post driver 15,1670-U24_neck1_M5x16_1,186,0,0,,0
+first post driver 35,1670-U24_neck1_M5x16_1,186,1,0,,0
+post screw in,1670-U24_neck1_M5x16_1,186,2,0,,0
+first post driver 5,1671-U24_neck1_M5x16_2,186,1,0,,0
+late post driver,1671-U24_neck1_M5x16_2,1965,6,3,L20-crown=78.53982 L20-N9_door_1_-1=3.36899 L20-H9_panel_7=139.28474,0
+first post driver 15,1671-U24_neck1_M5x16_2,186,0,0,,0
+first post driver 35,1671-U24_neck1_M5x16_2,186,2,2,L20-stay_1_-1=9431.15713 L20-stay_M5_1_-1=127.62720,0
+post screw in,1671-U24_neck1_M5x16_2,186,2,0,,0
+early stay tool 4.65,L20-stay_M5_-1_-1,10,1,0,,0
+late stay tool 4.65,L20-stay_M5_-1_-1,1965,6,3,1257-rib-20_R_receiver=501.28172 1258-rib-20_R_bridge_M5_0=4.70864 1503-C24F_ear_R696=233.88298,0
+early stay tool 7.5,L20-stay_M5_-1_-1,10,1,0,,0
+late stay tool 7.5,L20-stay_M5_-1_-1,1965,6,3,1257-rib-20_R_receiver=1275.14749 1258-rib-20_R_bridge_M5_0=39.25240 1503-C24F_ear_R696=530.99030,0
+head insertion from below,L20-stay_M5_-1_-1,9,2,0,,0
+wrong face above,L20-stay_M5_-1_-1,8,1,1,L20-stay_-1_-1=1164.04540,0
+early stay tool 4.65,L20-stay_M5_1_-1,10,1,0,,0
+late stay tool 4.65,L20-stay_M5_1_-1,1965,5,2,1282-rib-21_R_receiver=501.28078 1285-rib-21_R_bridge_M5_1=4.70865,0
+early stay tool 7.5,L20-stay_M5_1_-1,10,1,0,,0
+late stay tool 7.5,L20-stay_M5_1_-1,1965,5,2,1282-rib-21_R_receiver=1275.15214 1285-rib-21_R_bridge_M5_1=39.25341,0
+head insertion from below,L20-stay_M5_1_-1,9,2,0,,0
+wrong face above,L20-stay_M5_1_-1,8,1,1,L20-stay_1_-1=1164.04540,0
+early stay tool 4.65,L20-stay_M5_-1_1,10,1,0,,0
+late stay tool 4.65,L20-stay_M5_-1_1,1965,4,1,1512-C24F_ear_L696=296.29576,0
+early stay tool 7.5,L20-stay_M5_-1_1,10,1,0,,0
+late stay tool 7.5,L20-stay_M5_-1_1,1965,4,1,1512-C24F_ear_L696=654.19700,0
+head insertion from below,L20-stay_M5_-1_1,9,2,0,,0
+wrong face above,L20-stay_M5_-1_1,8,1,1,L20-stay_-1_1=1164.04540,0
+early stay tool 4.65,L20-stay_M5_1_1,10,1,0,,0
+late stay tool 4.65,L20-stay_M5_1_1,1965,3,0,,0
+early stay tool 7.5,L20-stay_M5_1_1,10,1,0,,0
+late stay tool 7.5,L20-stay_M5_1_1,1965,3,0,,0
+head insertion from below,L20-stay_M5_1_1,9,2,0,,0
+wrong face above,L20-stay_M5_1_1,8,1,1,L20-stay_1_1=1164.04540,0
+stay down 0.05,L20-stay_-1_-1,176,0,0,,0
+stay down 1,L20-stay_-1_-1,176,0,0,,0
+stay down 25,L20-stay_-1_-1,176,0,0,,0
+stay down 150,L20-stay_-1_-1,176,0,0,,0
+stay down 0.05,L20-stay_M5_-1_-1,176,0,0,,0
+stay down 1,L20-stay_M5_-1_-1,176,0,0,,0
+stay down 25,L20-stay_M5_-1_-1,176,0,0,,0
+stay down 150,L20-stay_M5_-1_-1,176,0,0,,0
+stay down 0.05,L20-stay_1_-1,176,0,0,,0
+stay down 1,L20-stay_1_-1,176,0,0,,0
+stay down 25,L20-stay_1_-1,176,0,0,,0
+stay down 150,L20-stay_1_-1,176,0,0,,0
+stay down 0.05,L20-stay_M5_1_-1,176,0,0,,0
+stay down 1,L20-stay_M5_1_-1,176,0,0,,0
+stay down 25,L20-stay_M5_1_-1,176,0,0,,0
+stay down 150,L20-stay_M5_1_-1,176,0,0,,0
+stay down 0.05,L20-stay_-1_1,176,0,0,,0
+stay down 1,L20-stay_-1_1,176,0,0,,0
+stay down 25,L20-stay_-1_1,176,0,0,,0
+stay down 150,L20-stay_-1_1,176,0,0,,0
+stay down 0.05,L20-stay_M5_-1_1,176,0,0,,0
+stay down 1,L20-stay_M5_-1_1,176,0,0,,0
+stay down 25,L20-stay_M5_-1_1,176,0,0,,0
+stay down 150,L20-stay_M5_-1_1,176,0,0,,0
+stay down 0.05,L20-stay_1_1,176,0,0,,0
+stay down 1,L20-stay_1_1,176,0,0,,0
+stay down 25,L20-stay_1_1,176,0,0,,0
+stay down 150,L20-stay_1_1,176,0,0,,0
+stay down 0.05,L20-stay_M5_1_1,176,0,0,,0
+stay down 1,L20-stay_M5_1_1,176,0,0,,0
+stay down 25,L20-stay_M5_1_1,176,0,0,,0
+stay down 150,L20-stay_M5_1_1,176,0,0,,0
+upper vs frame,L20-stay_-1_-1,1247,1,0,,0
+upper vs frame,L20-stay_M5_-1_-1,1247,1,0,,0
+upper vs frame,L20-stay_1_-1,1247,1,0,,0
+upper vs frame,L20-stay_M5_1_-1,1247,1,0,,0
+upper vs frame,L20-stay_-1_1,1247,1,0,,0
+upper vs frame,L20-stay_M5_-1_1,1247,1,0,,0
+upper vs frame,L20-stay_1_1,1247,1,0,,0
+upper vs frame,L20-stay_M5_1_1,1247,1,0,,0
+upper vs frame,"L20-lower_M5_(-30, -84)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(-30, -24)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(30, -84)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(30, -24)",1247,1,0,,0
+upper vs frame,L20-lower_bar_-1,1247,2,0,,0
+upper vs frame,"L20-lower_M5_(-30, 24)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(-30, 84)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(30, 24)",1247,1,0,,0
+upper vs frame,"L20-lower_M5_(30, 84)",1247,1,0,,0
+upper vs frame,L20-lower_bar_1,1247,2,0,,0
+upper vs frame,L20-CRBF5515ATUU,1247,0,0,,0
+upper vs frame,L20-outer_M5_0,1247,0,0,,0
+upper vs frame,L20-outer_M5_1,1247,0,0,,0
+upper vs frame,L20-outer_M5_2,1247,0,0,,0
+upper vs frame,L20-outer_M5_3,1247,0,0,,0
+upper vs frame,L20-outer_M5_4,1247,0,0,,0
+upper vs frame,L20-outer_M5_5,1247,0,0,,0
+upper vs frame,L20-outer_M5_6,1247,0,0,,0
+upper vs frame,L20-outer_M5_7,1247,0,0,,0
+upper vs frame,L20-case_M5_0,1247,0,0,,0
+upper vs frame,L20-case_M5_1,1247,0,0,,0
+upper vs frame,L20-case_M5_2,1247,0,0,,0
+upper vs frame,L20-case_M5_3,1247,0,0,,0
+upper vs frame,L20-case_M5_4,1247,0,0,,0
+upper vs frame,L20-case_M5_5,1247,0,0,,0
+upper vs frame,L20-case_M5_6,1247,0,0,,0
+upper vs frame,L20-case_M5_7,1247,0,0,,0
+upper vs frame,L20-stator_seat,1247,0,0,,0
+upper vs frame,L20-base,1247,0,0,,0
+upper vs frame,L20-inner_M5_0,1247,0,0,,0
+upper vs frame,L20-inner_M5_1,1247,0,0,,0
+upper vs frame,L20-inner_M5_2,1247,0,0,,0
+upper vs frame,L20-inner_M5_3,1247,0,0,,0
+upper vs frame,L20-inner_M5_4,1247,0,0,,0
+upper vs frame,L20-inner_M5_5,1247,0,0,,0
+upper vs frame,L20-inner_M5_6,1247,0,0,,0
+upper vs frame,L20-inner_M5_7,1247,0,0,,0
+upper vs frame,L20-rotor_hub,1247,0,0,,0
+upper vs frame,L20-G2_pin_1_1_900_1,1247,0,0,,0
+upper vs frame,L20-G2_pin_1_1_900_-1,1247,0,0,,0
+upper vs frame,L20-G2_M3_1_1_900,1247,0,0,,0
+upper vs frame,L20-G2_pin_-1_1_900_1,1247,0,0,,0
+upper vs frame,L20-G2_pin_-1_1_900_-1,1247,0,0,,0
+upper vs frame,L20-G2_M3_-1_1_900,1247,0,0,,0
+upper vs frame,L20-G2_pin_1_-1_900_1,1247,0,0,,0
+upper vs frame,L20-G2_pin_1_-1_900_-1,1247,0,0,,0
+upper vs frame,L20-G2_M3_1_-1_900,1247,0,0,,0
+upper vs frame,L20-G2_pin_-1_-1_900_1,1247,0,0,,0
+upper vs frame,L20-G2_pin_-1_-1_900_-1,1247,0,0,,0
+upper vs frame,L20-G2_M3_-1_-1_900,1247,0,0,,0
+upper vs frame,L20-N9_fixed_1_1,1247,0,0,,0
+upper vs frame,L20-N9_door_1_1,1247,0,0,,0
+upper vs frame,L20-N9_insert_1_1_908,1247,0,0,,0
+upper vs frame,L20-N9_cap_1_1_908,1247,0,0,,0
+upper vs frame,L20-N9_rivet_1_1_908_-1,1247,0,0,,0
+upper vs frame,L20-N9_rivet_1_1_908_1,1247,0,0,,0
+upper vs frame,L20-N9_fixed_-1_-1,1247,1,0,,0
+upper vs frame,L20-N9_door_-1_-1,1247,1,0,,0
+upper vs frame,L20-N9_insert_-1_-1_908,1247,0,0,,0
+upper vs frame,L20-N9_cap_-1_-1_908,1247,1,0,,0
+upper vs frame,L20-N9_rivet_-1_-1_908_-1,1247,0,0,,0
+upper vs frame,L20-N9_rivet_-1_-1_908_1,1247,0,0,,0
+upper vs frame,L20-N9_fixed_-1_1,1247,0,0,,0
+upper vs frame,L20-N9_door_-1_1,1247,0,0,,0
+upper vs frame,L20-N9_insert_-1_1_908,1247,0,0,,0
+upper vs frame,L20-N9_cap_-1_1_908,1247,0,0,,0
+upper vs frame,L20-N9_rivet_-1_1_908_-1,1247,0,0,,0
+upper vs frame,L20-N9_rivet_-1_1_908_1,1247,0,0,,0
+upper vs frame,L20-N9_fixed_1_-1,1247,1,0,,0
+upper vs frame,L20-N9_door_1_-1,1247,0,0,,0
+upper vs frame,L20-N9_insert_1_-1_908,1247,0,0,,0
+upper vs frame,L20-N9_cap_1_-1_908,1247,0,0,,0
+upper vs frame,L20-N9_rivet_1_-1_908_-1,1247,0,0,,0
+upper vs frame,L20-N9_rivet_1_-1_908_1,1247,0,0,,0

@@ -1,0 +1,716 @@
+case,part,zone,mm3,release
+tall,1499-C24F_ear_R546,04-systems,329.097336,0
+tall,1503-C24F_ear_R696,04-systems,329.097336,0
+tall,1508-C24F_ear_L546,04-systems,329.097336,0
+tall,1512-C24F_ear_L696,04-systems,329.097336,0
+tall,1524-C24_Pi5,04-systems,7572.492922,0
+tall,1525-C24_cooler,04-systems,26180.0,0
+tall,1526-C24_FPC,04-systems,4245.75,0
+tall,1528-C24_SC1166,04-systems,4699.980888,0
+tall,1530-C24_base8_0,04-systems,117.809725,0
+tall,1531-C24_base_M25x6_0,04-systems,64.536676,0
+tall,1532-C24_post16_0,04-systems,276.609379,0
+tall,1533-C24_hat_M25x6_0,04-systems,27.97981,0
+tall,1534-C24_base8_1,04-systems,117.809725,0
+tall,1535-C24_base_M25x6_1,04-systems,64.536676,0
+tall,1536-C24_post16_1,04-systems,276.609379,0
+tall,1537-C24_hat_M25x6_1,04-systems,27.97981,0
+tall,1538-C24_base8_2,04-systems,117.809725,0
+tall,1539-C24_base_M25x6_2,04-systems,64.536676,0
+tall,1540-C24_post16_2,04-systems,276.609379,0
+tall,1541-C24_hat_M25x6_2,04-systems,27.97981,0
+tall,1542-C24_base8_3,04-systems,117.809725,0
+tall,1543-C24_base_M25x6_3,04-systems,64.536676,0
+tall,1544-C24_post16_3,04-systems,276.609379,0
+tall,1545-C24_hat_M25x6_3,04-systems,27.97981,0
+tall,1546-C24_tray,04-systems,24997.341664,0
+tall,1547-C24_jacks,04-systems,17350.2,0
+tall,1588-H8_R0_back_M4,05-tray,285.884931,0
+tall,1592-H8_R0_standoff,05-tray,777.028561,0
+tall,1594-H8_R1_back_M4,05-tray,285.884931,0
+tall,1598-H8_R1_standoff,05-tray,800.573413,0
+tall,1600-H8_L0_back_M4,05-tray,285.884931,0
+tall,1604-H8_L0_standoff,05-tray,777.028561,0
+tall,1606-H8_L1_back_M4,05-tray,285.884931,0
+tall,1610-H8_L1_standoff,05-tray,800.573413,0
+tall,1736-E25_UA,04-systems,236379.468,0
+tall,1737-E25_UB,04-systems,120975.2,0
+tall,1738-E25_UL,04-systems,120975.2,0
+tall,1739-E25_back_A,04-systems,22923.823904,0
+tall,1740-E25_US,04-systems,120975.2,0
+tall,1741-E25_UM,04-systems,171717.0,0
+tall,1742-E25_back_B,04-systems,22887.507093,0
+tall,1743-E25_hat_KX,04-systems,1593.477988,0
+tall,1744-E25_KX,04-systems,129450.75,0
+tall,1745-E25_hat_KY,04-systems,1593.477988,0
+tall,1746-E25_KY,04-systems,129450.75,0
+tall,1747-E25_spine,04-systems,3675.955976,0
+tall,1748-E25_hat_P,04-systems,7679.682136,0
+tall,1749-E25_back_P,04-systems,29438.092813,0
+tall,1750-E25_SR1,04-systems,264600.0,0
+tall,1751-E25_SR2,04-systems,264600.0,0
+tall,1752-E25_WA1,04-systems,202500.0,0
+tall,1753-E25_WA2,04-systems,202500.0,0
+tall,1754-E25_WB1,04-systems,202500.0,0
+tall,1755-E25_WB2,04-systems,202500.0,0
+tall,2007-T29_frame,05-tray,37467.493834,0
+tall plug,rotary_driver,upper,3491.314748,0
+flat Z460 X0,987-T8_L1_leaf,08-shell,11482.459955,0
+flat Z460 X0,988-T8_L1_rear_L,08-shell,3292.032588,0
+flat Z460 X0,989-T8_L1_rear_R,08-shell,3292.032588,0
+flat Z460 X0,991-T8_U0_rear_L,08-shell,15914.88,0
+flat Z460 X0,1100-TR_hatch,08-shell,64185.645143,0
+flat Z460 X0,1144-rib-10,01-frame,31427.514133,0
+flat Z460 X0,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z460 X0,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z460 X0,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z460 X0,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z460 X0,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z460 X0,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z460 X0,1499-C24F_ear_R546,04-systems,429.849556,0
+flat Z460 X0,1508-C24F_ear_L546,04-systems,429.849556,0
+flat Z460 X0,1546-C24_tray,04-systems,1109.543721,0
+flat Z460 X0,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z460 X0,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z460 X0,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z460 X0,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z460 X0,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z460 X0,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z460 X0,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z460 X0,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z460 X0,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z460 X0,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z460 X0,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z460 X0,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z460 X0,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z460 X0,1589-H8_R0_hand_M4,05-tray,741.164539,0
+flat Z460 X0,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z460 X0,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z460 X0,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z460 X0,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z460 X0,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z460 X0,1601-H8_L0_hand_M4,05-tray,741.164539,0
+flat Z460 X0,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z460 X0,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z460 X0,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z460 X0,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z460 X0,1612-T9_rear_R,01-frame,1736.21426,0
+flat Z460 X0,1619-T9_rear_R1_bolt,01-frame,291.851381,0
+flat Z460 X0,1620-J24_rearR1,01-frame,1245.12295,0
+flat Z460 X0,1626-J24_returnR1,01-frame,28.0,0
+flat Z460 X0,1639-T9_rear_L,01-frame,1736.21426,0
+flat Z460 X0,1646-T9_rear_L1_bolt,01-frame,291.851381,0
+flat Z460 X0,1647-J24_rearL1,01-frame,1245.12295,0
+flat Z460 X0,1653-J24_returnL1,01-frame,28.0,0
+flat Z460 X0,1683-T8_U0_rear_R,08-shell,15914.88,0
+flat Z460 X0,1736-E25_UA,04-systems,599441.016,0
+flat Z460 X0,1737-E25_UB,04-systems,38827.8,0
+flat Z460 X0,1738-E25_UL,04-systems,38827.8,0
+flat Z460 X0,1739-E25_back_A,04-systems,8081.276223,0
+flat Z460 X0,1740-E25_US,04-systems,38827.8,0
+flat Z460 X0,1741-E25_UM,04-systems,57128.925,0
+flat Z460 X0,1742-E25_back_B,04-systems,8045.277276,0
+flat Z460 X0,1860-T28_beam0,05-tray,9303.512484,0
+flat Z460 X0,1861-T28_M6x100_0,05-tray,2205.398043,0
+flat Z460 X0,1862-T28_beam1,05-tray,9303.512484,0
+flat Z460 X0,1863-T28_M6x100_1,05-tray,2205.398043,0
+flat Z460 X0,1864-T28_beam2,05-tray,9303.512484,0
+flat Z460 X0,1865-T28_M6x100_2,05-tray,2205.398043,0
+flat Z460 X0,1866-T28_beam3,05-tray,9303.512484,0
+flat Z460 X0,1867-T28_M6x100_3,05-tray,2205.398043,0
+flat Z460 X0,1962-R28_rib,01-frame,31427.514133,0
+flat Z460 X0,2007-T29_frame,05-tray,172909.869987,0
+flat Z460 X0,2008-T29_yoke,05-tray,1315.273003,0
+flat Z460 X500,987-T8_L1_leaf,08-shell,11482.459955,0
+flat Z460 X500,988-T8_L1_rear_L,08-shell,3292.032588,0
+flat Z460 X500,989-T8_L1_rear_R,08-shell,3292.032588,0
+flat Z460 X500,991-T8_U0_rear_L,08-shell,15914.88,0
+flat Z460 X500,1100-TR_hatch,08-shell,64185.645143,0
+flat Z460 X500,1144-rib-10,01-frame,31427.514133,0
+flat Z460 X500,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z460 X500,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z460 X500,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z460 X500,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z460 X500,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z460 X500,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z460 X500,1499-C24F_ear_R546,04-systems,429.849556,0
+flat Z460 X500,1508-C24F_ear_L546,04-systems,429.849556,0
+flat Z460 X500,1546-C24_tray,04-systems,1109.543721,0
+flat Z460 X500,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z460 X500,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z460 X500,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z460 X500,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z460 X500,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z460 X500,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z460 X500,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z460 X500,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z460 X500,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z460 X500,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z460 X500,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z460 X500,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z460 X500,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z460 X500,1589-H8_R0_hand_M4,05-tray,2695.486497,0
+flat Z460 X500,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z460 X500,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z460 X500,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z460 X500,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z460 X500,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z460 X500,1601-H8_L0_hand_M4,05-tray,2695.486497,0
+flat Z460 X500,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z460 X500,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z460 X500,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z460 X500,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z460 X500,1612-T9_rear_R,01-frame,1736.21426,0
+flat Z460 X500,1619-T9_rear_R1_bolt,01-frame,291.851381,0
+flat Z460 X500,1620-J24_rearR1,01-frame,1245.12295,0
+flat Z460 X500,1626-J24_returnR1,01-frame,28.0,0
+flat Z460 X500,1639-T9_rear_L,01-frame,1736.21426,0
+flat Z460 X500,1646-T9_rear_L1_bolt,01-frame,291.851381,0
+flat Z460 X500,1647-J24_rearL1,01-frame,1245.12295,0
+flat Z460 X500,1653-J24_returnL1,01-frame,28.0,0
+flat Z460 X500,1683-T8_U0_rear_R,08-shell,15914.88,0
+flat Z460 X500,1736-E25_UA,04-systems,599441.016,0
+flat Z460 X500,1737-E25_UB,04-systems,38827.8,0
+flat Z460 X500,1738-E25_UL,04-systems,38827.8,0
+flat Z460 X500,1739-E25_back_A,04-systems,8081.276223,0
+flat Z460 X500,1740-E25_US,04-systems,38827.8,0
+flat Z460 X500,1741-E25_UM,04-systems,57128.925,0
+flat Z460 X500,1742-E25_back_B,04-systems,8045.277276,0
+flat Z460 X500,1860-T28_beam0,05-tray,11736.738826,0
+flat Z460 X500,1861-T28_M6x100_0,05-tray,3233.720381,0
+flat Z460 X500,1862-T28_beam1,05-tray,11736.738826,0
+flat Z460 X500,1863-T28_M6x100_1,05-tray,3233.720381,0
+flat Z460 X500,1864-T28_beam2,05-tray,11736.738826,0
+flat Z460 X500,1865-T28_M6x100_2,05-tray,3233.720381,0
+flat Z460 X500,1866-T28_beam3,05-tray,11736.738826,0
+flat Z460 X500,1867-T28_M6x100_3,05-tray,3233.720381,0
+flat Z460 X500,1868-T28_M4x16_R448,05-tray,339.411513,0
+flat Z460 X500,1869-T28_M4x16_R458,05-tray,339.411513,0
+flat Z460 X500,1870-T28_keeper_R,05-tray,5675.03951,0
+flat Z460 X500,1871-T28_M4x16_L448,05-tray,339.411513,0
+flat Z460 X500,1872-T28_M4x16_L458,05-tray,339.411513,0
+flat Z460 X500,1873-T28_keeper_L,05-tray,5675.03951,0
+flat Z460 X500,1962-R28_rib,01-frame,31427.514133,0
+flat Z460 X500,2007-T29_frame,05-tray,172909.869987,0
+flat Z460 X500,2008-T29_yoke,05-tray,87579.264668,0
+flat Z460 X-500,987-T8_L1_leaf,08-shell,11482.459955,0
+flat Z460 X-500,988-T8_L1_rear_L,08-shell,5719.41,0
+flat Z460 X-500,989-T8_L1_rear_R,08-shell,5719.41,0
+flat Z460 X-500,991-T8_U0_rear_L,08-shell,33570.45,0
+flat Z460 X-500,1100-TR_hatch,08-shell,64185.645143,0
+flat Z460 X-500,1144-rib-10,01-frame,31427.514133,0
+flat Z460 X-500,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z460 X-500,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z460 X-500,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z460 X-500,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z460 X-500,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z460 X-500,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z460 X-500,1499-C24F_ear_R546,04-systems,429.849556,0
+flat Z460 X-500,1508-C24F_ear_L546,04-systems,429.849556,0
+flat Z460 X-500,1546-C24_tray,04-systems,1109.543721,0
+flat Z460 X-500,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z460 X-500,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z460 X-500,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z460 X-500,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z460 X-500,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z460 X-500,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z460 X-500,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z460 X-500,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z460 X-500,1589-H8_R0_hand_M4,05-tray,741.164539,0
+flat Z460 X-500,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z460 X-500,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z460 X-500,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z460 X-500,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z460 X-500,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z460 X-500,1601-H8_L0_hand_M4,05-tray,741.164539,0
+flat Z460 X-500,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z460 X-500,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z460 X-500,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z460 X-500,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z460 X-500,1612-T9_rear_R,01-frame,1736.21426,0
+flat Z460 X-500,1619-T9_rear_R1_bolt,01-frame,291.851381,0
+flat Z460 X-500,1620-J24_rearR1,01-frame,1245.12295,0
+flat Z460 X-500,1626-J24_returnR1,01-frame,28.0,0
+flat Z460 X-500,1639-T9_rear_L,01-frame,1736.21426,0
+flat Z460 X-500,1646-T9_rear_L1_bolt,01-frame,291.851381,0
+flat Z460 X-500,1647-J24_rearL1,01-frame,1245.12295,0
+flat Z460 X-500,1653-J24_returnL1,01-frame,28.0,0
+flat Z460 X-500,1683-T8_U0_rear_R,08-shell,33570.45,0
+flat Z460 X-500,1736-E25_UA,04-systems,599441.016,0
+flat Z460 X-500,1737-E25_UB,04-systems,38827.8,0
+flat Z460 X-500,1738-E25_UL,04-systems,38827.8,0
+flat Z460 X-500,1739-E25_back_A,04-systems,8081.276223,0
+flat Z460 X-500,1740-E25_US,04-systems,38827.8,0
+flat Z460 X-500,1741-E25_UM,04-systems,57128.925,0
+flat Z460 X-500,1742-E25_back_B,04-systems,8045.277276,0
+flat Z460 X-500,1860-T28_beam0,05-tray,9303.512484,0
+flat Z460 X-500,1861-T28_M6x100_0,05-tray,2205.398043,0
+flat Z460 X-500,1862-T28_beam1,05-tray,9303.512484,0
+flat Z460 X-500,1863-T28_M6x100_1,05-tray,2205.398043,0
+flat Z460 X-500,1864-T28_beam2,05-tray,9303.512484,0
+flat Z460 X-500,1865-T28_M6x100_2,05-tray,2205.398043,0
+flat Z460 X-500,1866-T28_beam3,05-tray,9303.512484,0
+flat Z460 X-500,1867-T28_M6x100_3,05-tray,2205.398043,0
+flat Z460 X-500,1962-R28_rib,01-frame,31427.514133,0
+flat Z460 X-500,2007-T29_frame,05-tray,172909.869987,0
+flat Z460 X-500,2008-T29_yoke,05-tray,1315.273003,0
+flat Z445 X0,987-T8_L1_leaf,08-shell,18945.513723,0
+flat Z445 X0,988-T8_L1_rear_L,08-shell,6058.063725,0
+flat Z445 X0,989-T8_L1_rear_R,08-shell,6058.063728,0
+flat Z445 X0,991-T8_U0_rear_L,08-shell,14146.56,0
+flat Z445 X0,1018-T9_L1_leaf_1_M3,08-shell,5.527664,0
+flat Z445 X0,1019-T9_L1_leaf_1_clip,08-shell,1.951288,0
+flat Z445 X0,1022-T9_L1_leaf_3_M3,08-shell,5.527664,0
+flat Z445 X0,1023-T9_L1_leaf_3_clip,08-shell,1.951288,0
+flat Z445 X0,1100-TR_hatch,08-shell,56693.145143,0
+flat Z445 X0,1144-rib-10,01-frame,31427.514133,0
+flat Z445 X0,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z445 X0,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z445 X0,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z445 X0,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z445 X0,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z445 X0,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z445 X0,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z445 X0,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z445 X0,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z445 X0,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z445 X0,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z445 X0,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z445 X0,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z445 X0,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z445 X0,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z445 X0,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z445 X0,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z445 X0,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z445 X0,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z445 X0,1589-H8_R0_hand_M4,05-tray,741.164539,0
+flat Z445 X0,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z445 X0,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z445 X0,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z445 X0,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z445 X0,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z445 X0,1601-H8_L0_hand_M4,05-tray,741.164539,0
+flat Z445 X0,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z445 X0,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z445 X0,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z445 X0,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z445 X0,1612-T9_rear_R,01-frame,3747.597665,0
+flat Z445 X0,1619-T9_rear_R1_bolt,01-frame,388.118149,0
+flat Z445 X0,1620-J24_rearR1,01-frame,2235.469035,0
+flat Z445 X0,1626-J24_returnR1,01-frame,392.0,0
+flat Z445 X0,1639-T9_rear_L,01-frame,3747.597665,0
+flat Z445 X0,1646-T9_rear_L1_bolt,01-frame,388.118149,0
+flat Z445 X0,1647-J24_rearL1,01-frame,2235.469035,0
+flat Z445 X0,1653-J24_returnL1,01-frame,392.0,0
+flat Z445 X0,1683-T8_U0_rear_R,08-shell,14146.56,0
+flat Z445 X0,1736-E25_UA,04-systems,599441.016,0
+flat Z445 X0,1737-E25_UB,04-systems,3529.8,0
+flat Z445 X0,1738-E25_UL,04-systems,3529.8,0
+flat Z445 X0,1739-E25_back_A,04-systems,2589.364271,0
+flat Z445 X0,1740-E25_US,04-systems,3529.8,0
+flat Z445 X0,1741-E25_UM,04-systems,10808.175,0
+flat Z445 X0,1742-E25_back_B,04-systems,2564.505218,0
+flat Z445 X0,1860-T28_beam0,05-tray,9303.512484,0
+flat Z445 X0,1861-T28_M6x100_0,05-tray,2205.398043,0
+flat Z445 X0,1862-T28_beam1,05-tray,9303.512484,0
+flat Z445 X0,1863-T28_M6x100_1,05-tray,2205.398043,0
+flat Z445 X0,1864-T28_beam2,05-tray,9303.512484,0
+flat Z445 X0,1865-T28_M6x100_2,05-tray,2205.398043,0
+flat Z445 X0,1866-T28_beam3,05-tray,9303.512484,0
+flat Z445 X0,1867-T28_M6x100_3,05-tray,2205.398043,0
+flat Z445 X0,1962-R28_rib,01-frame,31427.514133,0
+flat Z445 X0,2007-T29_frame,05-tray,163929.869987,0
+flat Z445 X0,2008-T29_yoke,05-tray,1315.273003,0
+flat Z445 X500,987-T8_L1_leaf,08-shell,18945.513723,0
+flat Z445 X500,988-T8_L1_rear_L,08-shell,6058.063725,0
+flat Z445 X500,989-T8_L1_rear_R,08-shell,6058.063728,0
+flat Z445 X500,991-T8_U0_rear_L,08-shell,14146.56,0
+flat Z445 X500,1018-T9_L1_leaf_1_M3,08-shell,5.527664,0
+flat Z445 X500,1019-T9_L1_leaf_1_clip,08-shell,1.951288,0
+flat Z445 X500,1022-T9_L1_leaf_3_M3,08-shell,5.527664,0
+flat Z445 X500,1023-T9_L1_leaf_3_clip,08-shell,1.951288,0
+flat Z445 X500,1100-TR_hatch,08-shell,56693.145143,0
+flat Z445 X500,1144-rib-10,01-frame,31427.514133,0
+flat Z445 X500,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z445 X500,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z445 X500,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z445 X500,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z445 X500,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z445 X500,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z445 X500,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z445 X500,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z445 X500,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z445 X500,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z445 X500,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z445 X500,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z445 X500,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z445 X500,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z445 X500,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z445 X500,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z445 X500,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z445 X500,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z445 X500,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z445 X500,1589-H8_R0_hand_M4,05-tray,2695.486497,0
+flat Z445 X500,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z445 X500,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z445 X500,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z445 X500,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z445 X500,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z445 X500,1601-H8_L0_hand_M4,05-tray,2695.486497,0
+flat Z445 X500,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z445 X500,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z445 X500,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z445 X500,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z445 X500,1612-T9_rear_R,01-frame,3747.597665,0
+flat Z445 X500,1619-T9_rear_R1_bolt,01-frame,388.118149,0
+flat Z445 X500,1620-J24_rearR1,01-frame,2235.469035,0
+flat Z445 X500,1626-J24_returnR1,01-frame,392.0,0
+flat Z445 X500,1639-T9_rear_L,01-frame,3747.597665,0
+flat Z445 X500,1646-T9_rear_L1_bolt,01-frame,388.118149,0
+flat Z445 X500,1647-J24_rearL1,01-frame,2235.469035,0
+flat Z445 X500,1653-J24_returnL1,01-frame,392.0,0
+flat Z445 X500,1683-T8_U0_rear_R,08-shell,14146.56,0
+flat Z445 X500,1736-E25_UA,04-systems,599441.016,0
+flat Z445 X500,1737-E25_UB,04-systems,3529.8,0
+flat Z445 X500,1738-E25_UL,04-systems,3529.8,0
+flat Z445 X500,1739-E25_back_A,04-systems,2589.364271,0
+flat Z445 X500,1740-E25_US,04-systems,3529.8,0
+flat Z445 X500,1741-E25_UM,04-systems,10808.175,0
+flat Z445 X500,1742-E25_back_B,04-systems,2564.505218,0
+flat Z445 X500,1860-T28_beam0,05-tray,11736.738826,0
+flat Z445 X500,1861-T28_M6x100_0,05-tray,3233.720381,0
+flat Z445 X500,1862-T28_beam1,05-tray,11736.738826,0
+flat Z445 X500,1863-T28_M6x100_1,05-tray,3233.720381,0
+flat Z445 X500,1864-T28_beam2,05-tray,11736.738826,0
+flat Z445 X500,1865-T28_M6x100_2,05-tray,3233.720381,0
+flat Z445 X500,1866-T28_beam3,05-tray,11736.738826,0
+flat Z445 X500,1867-T28_M6x100_3,05-tray,3233.720381,0
+flat Z445 X500,1868-T28_M4x16_R448,05-tray,339.411513,0
+flat Z445 X500,1869-T28_M4x16_R458,05-tray,339.411513,0
+flat Z445 X500,1870-T28_keeper_R,05-tray,5675.03951,0
+flat Z445 X500,1871-T28_M4x16_L448,05-tray,339.411513,0
+flat Z445 X500,1872-T28_M4x16_L458,05-tray,339.411513,0
+flat Z445 X500,1873-T28_keeper_L,05-tray,5675.03951,0
+flat Z445 X500,1962-R28_rib,01-frame,31427.514133,0
+flat Z445 X500,2007-T29_frame,05-tray,163929.869987,0
+flat Z445 X500,2008-T29_yoke,05-tray,87579.264668,0
+flat Z445 X-500,987-T8_L1_leaf,08-shell,18945.513723,0
+flat Z445 X-500,988-T8_L1_rear_L,08-shell,9442.904862,0
+flat Z445 X-500,989-T8_L1_rear_R,08-shell,9442.904867,0
+flat Z445 X-500,991-T8_U0_rear_L,08-shell,29840.4,0
+flat Z445 X-500,1018-T9_L1_leaf_1_M3,08-shell,5.527664,0
+flat Z445 X-500,1019-T9_L1_leaf_1_clip,08-shell,1.951288,0
+flat Z445 X-500,1022-T9_L1_leaf_3_M3,08-shell,5.527664,0
+flat Z445 X-500,1023-T9_L1_leaf_3_clip,08-shell,1.951288,0
+flat Z445 X-500,1100-TR_hatch,08-shell,56693.145143,0
+flat Z445 X-500,1144-rib-10,01-frame,31427.514133,0
+flat Z445 X-500,1202-rib-10_R_gusset,01-frame,266.046446,0
+flat Z445 X-500,1203-rib-10_R_rail_M5,01-frame,36.812226,0
+flat Z445 X-500,1204-rib-10_R_rail_nut,01-frame,64.434354,0
+flat Z445 X-500,1227-rib-11_R_gusset,01-frame,266.046446,0
+flat Z445 X-500,1228-rib-11_R_rail_M5,01-frame,36.812226,0
+flat Z445 X-500,1229-rib-11_R_rail_nut,01-frame,64.434354,0
+flat Z445 X-500,1576-J24_deck-71_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1577-J24_deck-71_nut,05-tray,184.095138,0
+flat Z445 X-500,1578-J24_deck-37_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1579-J24_deck-37_nut,05-tray,184.095138,0
+flat Z445 X-500,1580-J24_deck37_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1581-J24_deck37_nut,05-tray,184.095138,0
+flat Z445 X-500,1582-J24_deck71_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1583-J24_deck71_nut,05-tray,184.095138,0
+flat Z445 X-500,1584-J24_stop-54_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1585-J24_stop-54_nut,05-tray,184.095138,0
+flat Z445 X-500,1586-J24_stop54_M5x10,05-tray,365.655316,0
+flat Z445 X-500,1587-J24_stop54_nut,05-tray,184.095138,0
+flat Z445 X-500,1588-H8_R0_back_M4,05-tray,329.867229,0
+flat Z445 X-500,1589-H8_R0_hand_M4,05-tray,741.164539,0
+flat Z445 X-500,1590-H8_R0_sleeve,05-tray,48.094014,0
+flat Z445 X-500,1591-H8_R0_washer,05-tray,138.732732,0
+flat Z445 X-500,1592-H8_R0_standoff,05-tray,7155.912551,0
+flat Z445 X-500,1593-H8_R0_pad,05-tray,117.331574,0
+flat Z445 X-500,1600-H8_L0_back_M4,05-tray,329.867229,0
+flat Z445 X-500,1601-H8_L0_hand_M4,05-tray,741.164539,0
+flat Z445 X-500,1602-H8_L0_sleeve,05-tray,48.094014,0
+flat Z445 X-500,1603-H8_L0_washer,05-tray,138.732732,0
+flat Z445 X-500,1604-H8_L0_standoff,05-tray,7155.912551,0
+flat Z445 X-500,1605-H8_L0_pad,05-tray,117.331574,0
+flat Z445 X-500,1612-T9_rear_R,01-frame,3747.597665,0
+flat Z445 X-500,1619-T9_rear_R1_bolt,01-frame,388.118149,0
+flat Z445 X-500,1620-J24_rearR1,01-frame,2235.469035,0
+flat Z445 X-500,1626-J24_returnR1,01-frame,392.0,0
+flat Z445 X-500,1639-T9_rear_L,01-frame,3747.597665,0
+flat Z445 X-500,1646-T9_rear_L1_bolt,01-frame,388.118149,0
+flat Z445 X-500,1647-J24_rearL1,01-frame,2235.469035,0
+flat Z445 X-500,1653-J24_returnL1,01-frame,392.0,0
+flat Z445 X-500,1683-T8_U0_rear_R,08-shell,29840.4,0
+flat Z445 X-500,1736-E25_UA,04-systems,599441.016,0
+flat Z445 X-500,1737-E25_UB,04-systems,3529.8,0
+flat Z445 X-500,1738-E25_UL,04-systems,3529.8,0
+flat Z445 X-500,1739-E25_back_A,04-systems,2589.364271,0
+flat Z445 X-500,1740-E25_US,04-systems,3529.8,0
+flat Z445 X-500,1741-E25_UM,04-systems,10808.175,0
+flat Z445 X-500,1742-E25_back_B,04-systems,2564.505218,0
+flat Z445 X-500,1860-T28_beam0,05-tray,9303.512484,0
+flat Z445 X-500,1861-T28_M6x100_0,05-tray,2205.398043,0
+flat Z445 X-500,1862-T28_beam1,05-tray,9303.512484,0
+flat Z445 X-500,1863-T28_M6x100_1,05-tray,2205.398043,0
+flat Z445 X-500,1864-T28_beam2,05-tray,9303.512484,0
+flat Z445 X-500,1865-T28_M6x100_2,05-tray,2205.398043,0
+flat Z445 X-500,1866-T28_beam3,05-tray,9303.512484,0
+flat Z445 X-500,1867-T28_M6x100_3,05-tray,2205.398043,0
+flat Z445 X-500,1962-R28_rib,01-frame,31427.514133,0
+flat Z445 X-500,2007-T29_frame,05-tray,163929.869987,0
+flat Z445 X-500,2008-T29_yoke,05-tray,1315.273003,0
+manual height,844-G9_L_cap0,08-shell,9.817477,0
+manual height,845-G9_L_cap1,08-shell,9.817477,0
+manual height,848-G9_R_cap0,08-shell,9.817477,0
+manual height,849-G9_R_cap1,08-shell,9.817477,0
+manual height,877-P9_L_back1,08-shell,31.911678,0
+manual height,878-P9_L_back2,08-shell,31.911678,0
+manual height,879-P9_L_back3,08-shell,31.911678,0
+manual height,880-P9_L_hex0,08-shell,12574.383287,0
+manual height,881-P9_L_hex1,08-shell,12574.383287,0
+manual height,882-P9_L_hex2,08-shell,12574.383287,0
+manual height,883-P9_L_inner0,08-shell,324.453835,0
+manual height,884-P9_L_inner1,08-shell,324.453835,0
+manual height,885-P9_L_inner2,08-shell,324.453835,0
+manual height,886-P9_L_lid0,08-shell,30.71953,0
+manual height,887-P9_L_lid1,08-shell,30.71953,0
+manual height,888-P9_L_lid2,08-shell,30.71953,0
+manual height,889-P9_L_lid3,08-shell,30.71953,0
+manual height,890-P9_L_mid00_captive,08-shell,88.527604,0
+manual height,891-P9_L_mid00_keeper,08-shell,6.274342,0
+manual height,892-P9_L_mid01_captive,08-shell,88.527604,0
+manual height,893-P9_L_mid01_keeper,08-shell,6.274342,0
+manual height,894-P9_L_mid10_captive,08-shell,88.527604,0
+manual height,895-P9_L_mid10_keeper,08-shell,6.274342,0
+manual height,896-P9_L_mid11_captive,08-shell,88.527604,0
+manual height,897-P9_L_mid11_keeper,08-shell,6.274342,0
+manual height,898-P9_L_nose00_captive,08-shell,88.527604,0
+manual height,899-P9_L_nose00_keeper,08-shell,6.274342,0
+manual height,902-P9_L_nose10_captive,08-shell,88.527604,0
+manual height,903-P9_L_nose10_keeper,08-shell,6.274342,0
+manual height,906-P9_L_outer0,08-shell,324.453835,0
+manual height,907-P9_L_outer1,08-shell,324.453835,0
+manual height,908-P9_L_outer2,08-shell,324.453835,0
+manual height,909-P9_L_rail,08-shell,118466.161297,0
+manual height,914-P9_L_tail00_captive,08-shell,88.527604,0
+manual height,915-P9_L_tail00_keeper,08-shell,6.274342,0
+manual height,916-P9_L_tail01_captive,08-shell,88.527604,0
+manual height,917-P9_L_tail01_keeper,08-shell,6.274342,0
+manual height,918-P9_L_tail10_captive,08-shell,88.527604,0
+manual height,919-P9_L_tail10_keeper,08-shell,6.274342,0
+manual height,920-P9_L_tail11_captive,08-shell,88.527604,0
+manual height,921-P9_L_tail11_keeper,08-shell,6.274342,0
+manual height,923-P9_R_back1,08-shell,31.911678,0
+manual height,924-P9_R_back2,08-shell,31.911678,0
+manual height,925-P9_R_back3,08-shell,31.911678,0
+manual height,926-P9_R_hex0,08-shell,12574.383287,0
+manual height,927-P9_R_hex1,08-shell,12574.383287,0
+manual height,928-P9_R_hex2,08-shell,12574.383287,0
+manual height,929-P9_R_inner0,08-shell,324.453835,0
+manual height,930-P9_R_inner1,08-shell,324.453835,0
+manual height,931-P9_R_inner2,08-shell,324.453835,0
+manual height,932-P9_R_lid0,08-shell,30.71953,0
+manual height,933-P9_R_lid1,08-shell,30.71953,0
+manual height,934-P9_R_lid2,08-shell,30.71953,0
+manual height,935-P9_R_lid3,08-shell,30.71953,0
+manual height,936-P9_R_mid00_captive,08-shell,88.527604,0
+manual height,937-P9_R_mid00_keeper,08-shell,6.274342,0
+manual height,938-P9_R_mid01_captive,08-shell,88.527604,0
+manual height,939-P9_R_mid01_keeper,08-shell,6.274342,0
+manual height,940-P9_R_mid10_captive,08-shell,88.527604,0
+manual height,941-P9_R_mid10_keeper,08-shell,6.274342,0
+manual height,942-P9_R_mid11_captive,08-shell,88.527604,0
+manual height,943-P9_R_mid11_keeper,08-shell,6.274342,0
+manual height,944-P9_R_nose00_captive,08-shell,88.527604,0
+manual height,945-P9_R_nose00_keeper,08-shell,6.274342,0
+manual height,948-P9_R_nose10_captive,08-shell,88.527604,0
+manual height,949-P9_R_nose10_keeper,08-shell,6.274342,0
+manual height,952-P9_R_outer0,08-shell,324.453835,0
+manual height,953-P9_R_outer1,08-shell,324.453835,0
+manual height,954-P9_R_outer2,08-shell,324.453835,0
+manual height,955-P9_R_rail,08-shell,118466.161297,0
+manual height,960-P9_R_tail00_captive,08-shell,88.527604,0
+manual height,961-P9_R_tail00_keeper,08-shell,6.274342,0
+manual height,962-P9_R_tail01_captive,08-shell,88.527604,0
+manual height,963-P9_R_tail01_keeper,08-shell,6.274342,0
+manual height,964-P9_R_tail10_captive,08-shell,88.527604,0
+manual height,965-P9_R_tail10_keeper,08-shell,6.274342,0
+manual height,966-P9_R_tail11_captive,08-shell,88.527604,0
+manual height,967-P9_R_tail11_keeper,08-shell,6.274342,0
+manual height,981-S9_cap0,08-shell,51662.4,0
+manual height,982-S9_cap1,08-shell,51662.4,0
+manual height,985-T8_L1_front_L,08-shell,56998.594969,0
+manual height,986-T8_L1_front_R,08-shell,56998.588811,0
+manual height,987-T8_L1_leaf,08-shell,97508.663127,0
+manual height,988-T8_L1_rear_L,08-shell,107602.219815,0
+manual height,989-T8_L1_rear_R,08-shell,107602.347438,0
+manual height,996-T9_L0_rear_L_0_M3,08-shell,71.953825,0
+manual height,997-T9_L0_rear_L_0_clip,08-shell,8.047536,0
+manual height,998-T9_L0_rear_L_1_M3,08-shell,71.953825,0
+manual height,999-T9_L0_rear_L_1_clip,08-shell,8.047536,0
+manual height,1000-T9_L0_rear_R_0_M3,08-shell,71.953825,0
+manual height,1001-T9_L0_rear_R_0_clip,08-shell,8.047536,0
+manual height,1002-T9_L0_rear_R_1_M3,08-shell,71.953825,0
+manual height,1003-T9_L0_rear_R_1_clip,08-shell,8.047536,0
+manual height,1004-T9_L1_front_L_0_M3,08-shell,71.953825,0
+manual height,1005-T9_L1_front_L_0_clip,08-shell,8.047536,0
+manual height,1006-T9_L1_front_L_0_tab,08-shell,2460.744085,0
+manual height,1010-T9_L1_front_R_0_M3,08-shell,71.953825,0
+manual height,1011-T9_L1_front_R_0_clip,08-shell,8.047536,0
+manual height,1012-T9_L1_front_R_0_tab,08-shell,2460.744085,0
+manual height,1016-T9_L1_leaf_0_M3,08-shell,71.953825,0
+manual height,1017-T9_L1_leaf_0_clip,08-shell,8.047536,0
+manual height,1020-T9_L1_leaf_2_M3,08-shell,71.953825,0
+manual height,1021-T9_L1_leaf_2_clip,08-shell,8.047536,0
+manual height,1024-T9_L1_rear_L_0_M3,08-shell,71.953825,0
+manual height,1025-T9_L1_rear_L_0_clip,08-shell,8.047536,0
+manual height,1026-T9_L1_rear_L_1_M3,08-shell,71.953825,0
+manual height,1027-T9_L1_rear_L_1_clip,08-shell,8.047536,0
+manual height,1028-T9_L1_rear_R_0_M3,08-shell,71.953825,0
+manual height,1029-T9_L1_rear_R_0_clip,08-shell,8.047536,0
+manual height,1030-T9_L1_rear_R_1_M3,08-shell,71.953825,0
+manual height,1031-T9_L1_rear_R_1_clip,08-shell,8.047536,0
+manual height,1108-W9_L_mid_crown,08-shell,152949.777906,0
+manual height,1109-W9_L_mid_door,08-shell,56525.186309,0
+manual height,1111-W9_L_nose_crown,08-shell,102482.957461,0
+manual height,1112-W9_L_nose_door,08-shell,29268.259634,0
+manual height,1115-W9_L_socket,08-shell,496.559883,0
+manual height,1116-W9_L_tail_crown,08-shell,103226.693695,0
+manual height,1117-W9_L_tail_door,08-shell,41637.573454,0
+manual height,1126-W9_R_mid_crown,08-shell,152949.777906,0
+manual height,1127-W9_R_mid_door,08-shell,56525.186309,0
+manual height,1129-W9_R_nose_crown,08-shell,102482.957461,0
+manual height,1130-W9_R_nose_door,08-shell,29268.259634,0
+manual height,1133-W9_R_socket,08-shell,496.559883,0
+manual height,1134-W9_R_tail_crown,08-shell,103226.693695,0
+manual height,1135-W9_R_tail_door,08-shell,41637.573454,0
+manual height,1138-beam-R0,01-frame,14269.790201,0
+manual height,1139-beam-L0,01-frame,17667.359297,0
+manual height,1140-rib-00,01-frame,39072.044598,0
+manual height,1141-rib-01,01-frame,39072.044598,0
+manual height,1149-beam-R0_0_gusset,01-frame,1647.337662,0
+manual height,1150-beam-R0_0_rail_M5,01-frame,283.534848,0
+manual height,1151-beam-R0_0_rail_nut,01-frame,184.095138,0
+manual height,1152-beam-R0_0_wall_M5,01-frame,283.534848,0
+manual height,1153-beam-R0_0_wall_nut,01-frame,184.095138,0
+manual height,1154-rib-00_R_gusset,01-frame,1647.337662,0
+manual height,1155-rib-00_R_rail_M5,01-frame,283.534848,0
+manual height,1156-rib-00_R_rail_nut,01-frame,184.095138,0
+manual height,1157-rib-00_R_wall_M5,01-frame,283.534848,0
+manual height,1158-rib-00_R_wall_nut,01-frame,184.095138,0
+manual height,1159-rib-00_R_bridge_M5_0,01-frame,440.614481,0
+manual height,1160-rib-00_R_bridge_nut_0,01-frame,184.095138,0
+manual height,1161-rib-00_R_bridge_M5_1,01-frame,440.614481,0
+manual height,1162-rib-00_R_bridge_nut_1,01-frame,184.095138,0
+manual height,1163-beam-L0_0_gusset,01-frame,1647.337662,0
+manual height,1164-beam-L0_0_rail_M5,01-frame,283.534848,0
+manual height,1165-beam-L0_0_rail_nut,01-frame,184.095138,0
+manual height,1166-beam-L0_0_wall_M5,01-frame,283.534848,0
+manual height,1167-beam-L0_0_wall_nut,01-frame,184.095138,0
+manual height,1168-rib-00_L_gusset,01-frame,1647.337662,0
+manual height,1169-rib-00_L_rail_M5,01-frame,283.534848,0
+manual height,1170-rib-00_L_rail_nut,01-frame,184.095138,0
+manual height,1171-rib-00_L_wall_M5,01-frame,283.534848,0
+manual height,1172-rib-00_L_wall_nut,01-frame,184.095138,0
+manual height,1173-beam-R0_1_gusset,01-frame,1647.337662,0
+manual height,1174-beam-R0_1_rail_M5,01-frame,283.534848,0
+manual height,1175-beam-R0_1_rail_nut,01-frame,184.095138,0
+manual height,1176-beam-R0_1_wall_M5,01-frame,283.534848,0
+manual height,1177-beam-R0_1_wall_nut,01-frame,184.095138,0
+manual height,1178-rib-01_R_gusset,01-frame,1647.337662,0
+manual height,1179-rib-01_R_rail_M5,01-frame,283.534848,0
+manual height,1180-rib-01_R_rail_nut,01-frame,184.095138,0
+manual height,1181-rib-01_R_wall_M5,01-frame,283.534848,0
+manual height,1182-rib-01_R_wall_nut,01-frame,184.095138,0
+manual height,1183-rib-01_R_bridge_M5_0,01-frame,440.614481,0
+manual height,1184-rib-01_R_bridge_nut_0,01-frame,184.095138,0
+manual height,1185-rib-01_R_bridge_M5_1,01-frame,440.614481,0
+manual height,1186-rib-01_R_bridge_nut_1,01-frame,184.095138,0
+manual height,1187-beam-L0_1_gusset,01-frame,1647.337662,0
+manual height,1188-beam-L0_1_rail_M5,01-frame,283.534848,0
+manual height,1189-beam-L0_1_rail_nut,01-frame,184.095138,0
+manual height,1190-beam-L0_1_wall_M5,01-frame,283.534848,0
+manual height,1191-beam-L0_1_wall_nut,01-frame,184.095138,0
+manual height,1192-rib-01_L_gusset,01-frame,1647.337662,0
+manual height,1193-rib-01_L_rail_M5,01-frame,283.534848,0
+manual height,1194-rib-01_L_rail_nut,01-frame,184.095138,0
+manual height,1195-rib-01_L_wall_M5,01-frame,283.534848,0
+manual height,1196-rib-01_L_wall_nut,01-frame,184.095138,0
+manual height,1297-U24_RA_M5x8_275,01-frame,326.385408,0
+manual height,1298-U24_RA_14122_275,01-frame,184.095138,0
+manual height,1317-U24_RF_M5x8_275,01-frame,326.385408,0
+manual height,1318-U24_RF_14122_275,01-frame,184.095138,0
+manual height,1329-U24_tab_L1_front_R_0_post,01-frame,2036.250103,0
+manual height,1330-U24_tab_L1_front_R_0_M3,01-frame,144.835275,0
+manual height,1341-U24_LA_key315_shoulder,01-frame,1081.408229,0
+manual height,1342-U24_LA_key315_washer,01-frame,56.477982,0
+manual height,1343-U24_LA_key315_nut,01-frame,143.162689,0
+manual height,1347-U24_LA_M5x8_275,01-frame,326.385408,0
+manual height,1348-U24_LA_14122_275,01-frame,184.095138,0
+manual height,1373-U24_LF_key315_shoulder,01-frame,1081.408229,0
+manual height,1374-U24_LF_key315_washer,01-frame,56.477982,0
+manual height,1375-U24_LF_key315_nut,01-frame,143.162689,0
+manual height,1379-U24_LF_M5x8_275,01-frame,326.385408,0
+manual height,1380-U24_LF_14122_275,01-frame,184.095138,0
+manual height,1393-U24_tab_L1_front_L_0_post,01-frame,2036.250103,0
+manual height,1394-U24_tab_L1_front_L_0_M3,01-frame,144.835275,0
+manual height,1409-U24_web_L,01-frame,46873.76713,0
+manual height,1410-J25_-1_315_shoulder,01-frame,1081.408229,0
+manual height,1411-J25_-1_315_washer,01-frame,56.477982,0
+manual height,1412-J25_-1_315_nut,01-frame,143.162689,0
+manual height,1428-J25_1_315_shoulder,01-frame,1081.408229,0
+manual height,1429-J25_1_315_washer,01-frame,56.477982,0
+manual height,1430-J25_1_315_nut,01-frame,143.162689,0
+manual height,1612-T9_rear_R,01-frame,28578.381398,0
+manual height,1613-J24_rearR0_M5x10,01-frame,365.655316,0
+manual height,1614-J24_rearR0_nut,01-frame,184.095138,0
+manual height,1615-T9_rear_R0_bolt,01-frame,388.118149,0
+manual height,1616-J24_rearR0,01-frame,7424.957983,0
+manual height,1621-J24_returnR0_M5x10,01-frame,365.655316,0
+manual height,1622-J24_returnR0_nut,01-frame,184.095138,0
+manual height,1623-J24_returnR0,01-frame,6921.16836,0
+manual height,1639-T9_rear_L,01-frame,28578.381398,0
+manual height,1640-J24_rearL0_M5x10,01-frame,365.655316,0
+manual height,1641-J24_rearL0_nut,01-frame,184.095138,0
+manual height,1642-T9_rear_L0_bolt,01-frame,388.118149,0
+manual height,1643-J24_rearL0,01-frame,8064.957983,0
+manual height,1648-J24_returnL0_M5x10,01-frame,365.655316,0
+manual height,1649-J24_returnL0_nut,01-frame,184.095138,0
+manual height,1650-J24_returnL0,01-frame,7481.16836,0
+manual height,1654-D24_exclusion,01-frame,5703418.140411,0
+manual height,1691-U24_web_R,01-frame,54433.76713,0
+manual height,1782-S25_saddle,05-tray,6489.0,0
+manual height,1824-T8_L0_rear_L,08-shell,52219.564172,0
+manual height,1825-T8_L0_rear_R,08-shell,52219.502817,0
+manual height,2009-C30_crossmember,01-frame,495253.346042,0
+manual height,2010-C30_receiver_0,01-frame,9447.447111,0
+manual height,2011-C30_receiver_1,01-frame,9447.447111,0
+manual height,2012-C30_post_L0,01-frame,29936.710367,0
+manual height,2013-C30_post_L1,01-frame,29936.710367,0
+manual height,2014-C30_post_R0,01-frame,67534.312743,0
+manual height,2015-C30_post_R1,01-frame,67534.312743,0
+manual height,2016-C30_barrel_L00,01-frame,2729.591009,0
+manual height,2017-C30_washer_L00,01-frame,225.250099,0
+manual height,2018-C30_M8_L00,01-frame,2741.00855,0
+manual height,2019-C30_barrel_L10,01-frame,2729.59101,0
+manual height,2020-C30_washer_L10,01-frame,225.250099,0
+manual height,2021-C30_M8_L10,01-frame,2741.00855,0
+manual height,2022-C30_barrel_R00,01-frame,2729.591064,0
+manual height,2023-C30_washer_R00,01-frame,225.250099,0
+manual height,2024-C30_M8_R00,01-frame,2741.00855,0
+manual height,2025-C30_barrel_R01,01-frame,2729.591064,0
+manual height,2026-C30_washer_R01,01-frame,225.250099,0
+manual height,2027-C30_M8_R01,01-frame,2741.00855,0
+manual height,2028-C30_barrel_R10,01-frame,2729.591064,0
+manual height,2029-C30_washer_R10,01-frame,225.250099,0
+manual height,2030-C30_M8_R10,01-frame,2741.00855,0
+manual height,2031-C30_barrel_R11,01-frame,2729.591064,0
+manual height,2032-C30_washer_R11,01-frame,225.250099,0
+manual height,2033-C30_M8_R11,01-frame,2741.00855,0

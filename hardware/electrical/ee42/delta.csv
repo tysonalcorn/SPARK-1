@@ -1,0 +1,35 @@
+scope,id,prior_or_overlap,part,qty,unit,catalog_USD,extended_USD,source,condition,checked_utc,canonical,release
+either payload,N30,PWR-01,ABL-048030P,1,ea,629.99,629.99,https://www.aegisbattery.com/products/aegis-48v-30ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replacement only,2026-12-26,EXCLUDED,0
+cold spare,SP30,no vehicle addition,ABL-048030P,1,ea,629.99,629.99,https://www.aegisbattery.com/products/aegis-48v-30ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,only if matching cold service architecture,2026-12-26,EXCLUDED,0
+either payload,N40,PWR-01,ABL-048040P,1,ea,839.99,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replacement only,2026-12-26,EXCLUDED,0
+cold spare,SP40,no vehicle addition,ABL-048040P,1,ea,839.99,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,only if matching cold service architecture,2026-12-26,EXCLUDED,0
+either payload,N50,PWR-01,ABL-048050P,1,ea,889.99,889.99,https://www.aegisbattery.com/products/aegis-48v-50ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replacement only,2026-12-26,EXCLUDED,0
+either payload,N60,PWR-01,ABL-048060P,1,ea,1239.99,1239.99,https://www.aegisbattery.com/products/aegis-48v-60ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,replacement only,2026-12-26,EXCLUDED,0
+one external,CH10,PWR-03,CRG-04810M,1,ea,89.99,89.99,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,N40 or larger compare identity,2026-12-26,EXCLUDED,0
+one external,CH30,PWR-03,N30 charger TBD,1,ea,TBD,TBD,power.md,3 versus 5 amp mismatch,2026-12-26,EXCLUDED,0
+either payload,LT,PWR-01,LP13S20P20A100AL001,1,ea,TBD,TBD,https://litechpower.com/product/li-ion-48v-50ah-13s20p-battery-pack-lp13s20p20a100al001/,no matched charger,2026-12-26,EXCLUDED,0
+either payload,IC,PWR-01,IC-48V27-HP,2,ea,799,1598.00,https://lithiumhub.com/product/48v-27ah-golf-cart-lithium-deep-cycle-battery/,incompatible voltage family,2026-12-26,EXCLUDED,0
+one external,ICCH,PWR-03,IC-48V10-CHP,1,ea,249,249.00,https://lithiumhub.com/product/ionic-lithium-lifepo-48v-10a-golf-cart-battery-charger/,Ionic only,2026-12-26,EXCLUDED,0
+loss reference,YR,E-DIST PWR-18,PULS YR40.482,1,ea,261,261.00,https://www.digikey.com/en/products/detail/puls-lp/YR40-482/6580695,non-safety electronics loss comparator only,2026-12-26,EXCLUDED,0
+one OEM comparison,MP400,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,MP400 complete base battery and charge package,1,system,TBD,TBD,https://neobotix-robots.com/en/products/mobile-robots/mobile-robot-mp-400/index.html,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,RB1,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,RB1 complete base battery and charge package,1,system,TBD,TBD,https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-1BASE_2024_EN.pdf,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,LD60,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,LD60 complete base battery and charge package,1,system,TBD,TBD,https://robotics.omron.com/de/wp-content/uploads/2025/08/I828-E-15_Autonomous_Mobile_Robot_LD_Series_RevP.pdf,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,LD90,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,LD90 complete base battery and charge package,1,system,TBD,TBD,https://robotics.omron.com/de/wp-content/uploads/2025/08/I828-E-15_Autonomous_Mobile_Robot_LD_Series_RevP.pdf,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,LD90x,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,LD90x complete base battery and charge package,1,system,TBD,TBD,https://robotics.omron.com/de/wp-content/uploads/2025/08/I828-E-15_Autonomous_Mobile_Robot_LD_Series_RevP.pdf,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,LD250,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,LD250 complete base battery and charge package,1,system,TBD,TBD,https://robotics.omron.com/de/wp-content/uploads/2025/08/I828-E-15_Autonomous_Mobile_Robot_LD_Series_RevP.pdf,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,OSH60,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,OSH60 complete base battery and charge package,1,system,TBD,TBD,https://www.wooshrobot.com/en/products/osh60-diff-s-open,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,OSH100,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,OSH100 complete base battery and charge package,1,system,TBD,TBD,https://www.wooshrobot.com/en/products/osh100-diff-s-open,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,Poseidon,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,Poseidon complete base battery and charge package,1,system,TBD,TBD,https://www.slamtec.com/en/poseidon/spec,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one OEM comparison,Poseidon2,E-MOTOR E-X1 E-X2 E-BASE-DC PWR-04 LOT-BASE,Poseidon2 complete base battery and charge package,1,system,TBD,TBD,https://www.slamtec.com/en/poseidon/spec,bundle scope and protection unresolved,2026-12-26,EXCLUDED,0
+one dummy kit,F1,standalone only,APP 992-BK,1,ea,2.7,2.70,https://powerwerx.com/anderson-992-sb50-housing-gray,empty specimen,2026-12-26,EXCLUDED,0
+one dummy kit,F2,standalone only,APP 1327,1,ea,0.55,0.55,https://powerwerx.com/1327g6bk-anderson-powerpole-housing-black,empty specimen,2026-12-26,EXCLUDED,0
+one dummy kit,F3,standalone only,APP 1327G6,1,ea,0.55,0.55,https://powerwerx.com/1327g6bk-anderson-powerpole-housing-black,empty specimen,2026-12-26,EXCLUDED,0
+one dummy kit,F4,standalone only,well block,1,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+one dummy kit,F5,standalone only,lid,2,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+one dummy kit,F6,standalone only,two pairs inert shouldered rods,1,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+one dummy kit,F7,standalone only,M4x35 proxy,8,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+one dummy kit,F8,standalone only,M4 washer proxy,16,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+one dummy kit,F9,standalone only,M4 nut proxy,8,ea,TBD,TBD,checks/housing-index.csv,geometry only,2026-12-26,EXCLUDED,0
+tool reference,F10,shop only,Wiha 01123 2.5 mm,1,ea,TBD,TBD,https://digicat.wiha.com/tools/l-keys/wiha-individual-key/hexagon-socket/l-keys/01130,both stations share one tool,2026-12-26,EXCLUDED,0
+unresolved,SAFE,E-BASE-STOP E-ARREST E-DIST E-Q PWR-09 to 19 LOOM-01 LOOM-05,independent safety and harness scope,1,set,TBD,TBD,power.md,reconcile OEM and separate safety requirements before any costing,2026-12-26,EXCLUDED,0
+unresolved,BAY,LOT-BATTERY S-B24 family,load path restraints assisted service and guards,1,set,TBD,TBD,power.md,bay deferred,2026-12-26,EXCLUDED,0

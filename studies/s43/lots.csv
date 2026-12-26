@@ -1,0 +1,31 @@
+scope,id,candidate,per_study,stock_or_service,USD_reference,source,boundary,release
+Shared,B1,6061-T651 plate,1,12 x 12 x .25 in #24271,112.15,https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-6061-t651-domestic/pid/24271,Reuse only between detached cases. No foundation or fixture rating,0
+Shared,B2,M8x45 countersunk 10.9 comparison,6,6 corner or 3 seat,TBD,https://www.westfieldfasteners.co.uk/Bolts-Screws-Metric/Socket-Head-Countersunk-Screw-M8x45-Bright-Zinc-Plate-10.9.html,Drawing and US source required. 16.43 head gauge not universal,0
+Shared,B3,8.4 x 16 x 1.6 washer,6,6 or 3,TBD,coupons.py,Check slot bearing and thickness,0
+Shared,B4,AF13 height 8 M8 keeper,6,6 or 3,TBD,coupons.py,Loose gap requires a separate positive stop or locking scheme. No locking claim,0
+Shared,B5,4 mm enclosure clearance geometry,1,281 x 295 x 72,TBD,coupons.py,Needs rated impact containment latch and external anchorage as well as an independent fixture during placement,0
+Shared,B6,Shop plate work,1,1.5 to 3 h x 75 to 150 per h,112.50 to 450,README.md,Allowance only. Hole preparation edge work and inspection. No guards or tests,0
+Corner,C1,HFS5-2020,2,230 mm cut each,TBD,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2686.pdf,Shop drilled sacrificial examples only. Coupon does not establish unmodified rail rating,0
+Corner,C2,HBLFSNF5-SET,1,matched kit,TBD,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2692.pdf,Includes C3 and C4. Require certified tolerances and values for this load orientation,0
+Corner,C3,CBM5-10,2,included with C2,in C2,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2692.pdf,No extra screws charged,0
+Corner,C4,HNTT5-5,2,included with C2,in C2,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2710.pdf,End insertion and full thread evidence open,0
+Corner,C5,Inspection and machining,1,1 to 2 h x 75 to 150 per h,75 to 300,README.md,Allowance only. Six bores datum and thread checks. Excludes fixture qualification,0
+Panel,P1,80/20 20-2020 sample,230,mm,3.01,https://8020.net/20-2020.html,One at 0.0131 per mm. Separate from C1,0
+Panel,P2,20-7005,1,cut,3.00,../s42/scope.csv,Reference,0
+Panel,P3,20-7069,2,holes,6.00,../s42/scope.csv,Confirm custom stop bore datum and through depth,0
+Panel,P4,14122,4,each x 0.37,1.48,https://8020.net/14122.html,Only panel backing nuts. Separate from C4,0
+Panel,P5,Backing bars,2,15.6 x 31.36 x 30,TBD,../s42/scope.csv,One-off stock and machining open,0
+Panel,P6,M5x30 seat screws,4,each,TBD,../s42/scope.csv,Actual length and engagement open,0
+Panel,P7,Locating stop,2,SHF-M4-25-A2 gauge,TBD,../s42/scope.csv,No assigned load,0
+Panel,P8,section_96,1,PETG 30 x 126 x 2.7,TBD,../s39-kit/results/sections.csv,Shared earlier S42 print comparison only. No new slice,0
+Panel,P9,Captive screw and clip,2,pairs,TBD,../s42/scope.csv,Overall 11 major 3.5. Special retainer 5.6 x .45. No standard substitute,0
+Vehicle,V1,6061-T6511 0.5 x 1.75 bar,2,12 in #6866 x 15.81,31.62,https://www.onlinemetals.com/en/buy/aluminum/0-5-x-1-75-aluminum-rectangle-bar-6061-t6511-extruded/pid/6866,One 280 per blank. Verify thickness after finishing,0
+Vehicle,V2,6061-T6511 1 x 3 bar,2,1 x 24 in #1187,95.25,https://www.onlinemetals.com/en/buy/aluminum/1-x-3-aluminum-rectangle-bar-6061-t6511-extruded/pid/1187,Two 172 cuts. No width finishing allowance at 76.2. Oversize may be required,0
+Vehicle,V3,M5x20 socket head gauges,8,each,TBD,bridge.py,New bridge underside positions. Four existing stay screws in L20 separately retained,0
+Vehicle,V4,6 x 20 locators,2,25 minimum at 0.5794,14.49,https://www.asmc.net/m6-x-20-mm-din-6325-dowel-pin-hardened-and-ground-alloy-steel-bright-finish/,L20 alternate fixture pins reused as geometry only. No selection or credit for pin load,0
+Vehicle,V5,F3 post screws,6,reuse candidate,see S30,results/change-map.csv,Not a duplicate purchase. Length and bearing unqualified,0
+Vehicle,V6,Shop receiver routing inspection,1,4 to 8 h x 75 to 150 per h,300 to 1200,README.md,Allowance only. Four bars milled in two setups plus inspection. Excludes support and testing,0
+Alternative,A1,80/20 standard end fastener,1,one system with two services,7.89,https://8020.net/20-3895.html,No bracket kit in same comparison. Probe bore alignment and center thread open,0
+Alternative,A2,80/20 frame services,1,S42 stock and standard services,308.72,https://8020.net/8020-builds,Only the previous box comparison. Does not cover S43 or installed labor,0
+Alternative,A3,Frame labor and dimensional report,1,3 to 6 h x 75 to 150 per h,225 to 900,README.md,One-off assumption. Quote required for exact assembly inspection and shipping,0
+

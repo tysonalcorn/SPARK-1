@@ -1,0 +1,19 @@
+Geometry-checked movable records by G43 link group [51, 19, 17]
+Independently solved gravity and contact cases 801
+pull max Nm for 250g hand [15.7942, 11.6216, 0.8816] E above 9.6 37 of 37
+Additional moment vs parked plus hand allowance at 450: 0.4186852026195877 0.5538817295242571
+B60 example high Z (mm) with elbow/wrist centered 309.051 needed reduction at 940 kg 1.431
+N60 example high Z (mm) with elbow/wrist centered 314.929 needed reduction at 940 kg 2.456
+pull_plus_vertical max Nm for 250g hand [20.6212, 13.6764, 1.7441] E above 9.6 37 of 37
+Additional moment vs parked plus hand allowance at 450: 0.4186852026195877 0.5538817295242571
+B60 example high Z (mm) with elbow/wrist centered 309.051 needed reduction at 940 kg 1.431
+N60 example high Z (mm) with elbow/wrist centered 314.929 needed reduction at 940 kg 2.456
+button max Nm for 250g hand [13.6522, 3.8281, 0.5555] E above 9.6 0 of 12
+Additional moment vs parked plus hand allowance at 450: 0.4995641000943883 1.1584621808226367
+B60 example high Z (mm) with elbow/wrist centered 315.026 needed reduction at 940 kg 2.376
+N60 example high Z (mm) with elbow/wrist centered 320.671 needed reduction at 940 kg 3.401
+extended max Nm for 250g hand [20.0347, 7.5447, 1.1613] E above 9.6 0 of 1
+Additional moment vs parked plus hand allowance at 450: 0.6450703054005704 0.6450703054005704
+B60 example high Z (mm) with elbow/wrist centered 313.001 needed reduction at 940 kg 2.066
+N60 example high Z (mm) with elbow/wrist centered 318.698 needed reduction at 940 kg 3.091
+A duty pose comparison. Arm contact, actuator dwell, thermal, cable and arrest remain unverified.

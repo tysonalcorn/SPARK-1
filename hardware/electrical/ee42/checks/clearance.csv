@@ -1,0 +1,95 @@
+stage,feature,hits,names,overlap_mm3,gap_capped10,closest,release
+installed,block,0,,0,10.0,,0
+installed,gray,0,,0,0.0,block,0
+installed,sb_cord-1,0,,0,0.0,gray,0
+installed,sb_cord1,0,,0,0.0,gray,0
+installed,red,0,,0,0.0,block,0
+installed,black,0,,0,0.0,block,0
+installed,pp_cord-1,0,,0,0.0,red,0
+installed,pp_cord1,0,,0,0.0,black,0
+installed,sb_lid,0,,0,0.0,block,0
+installed,pp_lid,0,,0,0.0,block,0
+installed,topsb_-36_-52,0,,0,0.0,sb_lid,0
+installed,topsb_-36_-12,0,,0,0.0,sb_lid,0
+installed,topsb_36_-52,0,,0,0.0,sb_lid,0
+installed,topsb_36_-12,0,,0,0.0,sb_lid,0
+installed,toppp_-36_12,0,,0,0.0,pp_lid,0
+installed,toppp_-36_52,0,,0,0.0,pp_lid,0
+installed,toppp_36_12,0,,0,0.0,pp_lid,0
+installed,toppp_36_52,0,,0,0.0,pp_lid,0
+installed,boltsb_-36_-52,0,,0,0.0,topsb_-36_-52,0
+installed,boltsb_-36_-12,0,,0,0.0,topsb_-36_-12,0
+installed,boltsb_36_-52,0,,0,0.0,topsb_36_-52,0
+installed,boltsb_36_-12,0,,0,0.0,topsb_36_-12,0
+installed,boltpp_-36_12,0,,0,0.0,toppp_-36_12,0
+installed,boltpp_-36_52,0,,0,0.0,toppp_-36_52,0
+installed,boltpp_36_12,0,,0,0.0,toppp_36_12,0
+installed,boltpp_36_52,0,,0,0.0,toppp_36_52,0
+installed,undersb_-36_-52,0,,0,0.0,block,0
+installed,nutsb_-36_-52,0,,0,0.0,boltsb_-36_-52,0
+installed,undersb_-36_-12,0,,0,0.0,block,0
+installed,nutsb_-36_-12,0,,0,0.0,boltsb_-36_-12,0
+installed,undersb_36_-52,0,,0,0.0,block,0
+installed,nutsb_36_-52,0,,0,0.0,boltsb_36_-52,0
+installed,undersb_36_-12,0,,0,0.0,block,0
+installed,nutsb_36_-12,0,,0,0.0,boltsb_36_-12,0
+installed,underpp_-36_12,0,,0,0.0,block,0
+installed,nutpp_-36_12,0,,0,0.0,boltpp_-36_12,0
+installed,underpp_-36_52,0,,0,0.0,block,0
+installed,nutpp_-36_52,0,,0,0.0,boltpp_-36_52,0
+installed,underpp_36_12,0,,0,0.0,block,0
+installed,nutpp_36_12,0,,0,0.0,boltpp_36_12,0
+installed,underpp_36_52,0,,0,0.0,block,0
+installed,nutpp_36_52,0,,0,0.0,boltpp_36_52,0
+top access,boltsb_-36_-52,0,,0,0.0,boltsb_-36_-52,0
+nut access,boltsb_-36_-52,0,,0,0.0,undersb_-36_-52,0
+top access,boltsb_-36_-12,0,,0,0.0,boltsb_-36_-12,0
+nut access,boltsb_-36_-12,0,,0,0.0,undersb_-36_-12,0
+top access,boltsb_36_-52,0,,0,0.0,boltsb_36_-52,0
+nut access,boltsb_36_-52,0,,0,0.0,undersb_36_-52,0
+top access,boltsb_36_-12,0,,0,0.0,boltsb_36_-12,0
+nut access,boltsb_36_-12,0,,0,0.0,undersb_36_-12,0
+top access,boltpp_-36_12,0,,0,0.0,boltpp_-36_12,0
+nut access,boltpp_-36_12,0,,0,0.0,underpp_-36_12,0
+top access,boltpp_-36_52,0,,0,0.0,boltpp_-36_52,0
+nut access,boltpp_-36_52,0,,0,0.0,underpp_-36_52,0
+top access,boltpp_36_12,0,,0,0.0,boltpp_36_12,0
+nut access,boltpp_36_12,0,,0,0.0,underpp_36_12,0
+top access,boltpp_36_52,0,,0,0.0,boltpp_36_52,0
+nut access,boltpp_36_52,0,,0,0.0,underpp_36_52,0
+lid retained veto,sb-1,1,sb_lid,96.0,0.0,sb_lid,0
+lid absent,sb-1,0,,0,0.5,block,0
+lid retained veto,sb1,1,sb_lid,96.0,0.0,sb_lid,0
+lid absent,sb1,0,,0,0.5,block,0
+lid retained veto,pp-1,1,pp_lid,96.0,0.0,pp_lid,0
+lid absent,pp-1,0,,0,0.5,block,0
+lid retained veto,pp1,1,pp_lid,96.0,0.0,pp_lid,0
+lid absent,pp1,0,,0,0.5,block,0
+drop 0,sb,0,,0,0.0,block,0
+drop 0.4,sb,0,,0,0.0,block,0
+drop 0.81,sb,1,block,23.2486,0.0,block,0
+lift veto,sb,1,sb_lid,6739.2,0.0,sb_lid,0
+front veto,sb,1,block,12947.688,0.0,block,0
+rear veto,sb,1,block,8061.768,0.0,block,0
+drop 0,pp,0,,0,0.0,block,0
+drop 0.4,pp,0,,0,0.0,block,0
+drop 0.81,pp,1,block,5.2906,0.0,block,0
+lift veto,pp,1,pp_lid,1653.12,0.0,pp_lid,0
+front veto,pp,1,block,4925.088,0.0,block,0
+rear veto,pp,1,block,1927.004,0.0,block,0
+collar insertion,sb_cord-1,0,,0,0.15,block,0
+shoulder stop,sb_cord-1,1,block,12.691518,0.0,block,0
+cord insertion,sb_cord-1,0,,0,0.4,block,0
+loose pullout envelope,sb_cord-1,0,,0,0.0,gray,0
+collar insertion,sb_cord1,0,,0,0.15,block,0
+shoulder stop,sb_cord1,1,block,12.691518,0.0,block,0
+cord insertion,sb_cord1,0,,0,0.4,block,0
+loose pullout envelope,sb_cord1,0,,0,0.0,gray,0
+collar insertion,pp_cord-1,0,,0,0.15,block,0
+shoulder stop,pp_cord-1,1,block,4.24561,0.0,block,0
+cord insertion,pp_cord-1,0,,0,0.4,block,0
+loose pullout envelope,pp_cord-1,0,,0,0.0,red,0
+collar insertion,pp_cord1,0,,0,0.15,block,0
+shoulder stop,pp_cord1,1,block,4.24561,0.0,block,0
+cord insertion,pp_cord1,0,,0,0.4,block,0
+loose pullout envelope,pp_cord1,0,,0,0.0,black,0

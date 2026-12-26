@@ -1,0 +1,40 @@
+# Axial drive and electrical interface
+
+## Bearing evidence
+
+The [IKO crossed-roller catalog](https://www.ikont.co.jp/global_data/download/pdf_catalog/cat57151.pdf#page=10) gives the geometry and capacities on printed pages 17–18. The load factors and combined radial equations are in [the calculation section](https://www.ikont.co.jp/global_data/download/pdf_catalog/cat57151.pdf#page=5). In [selection.csv](selection.csv), pitch diameter Dpw is approximated by (bore + outside diameter)/2. Use N and mm. Set E = Fr + 2M/Dpw. Fa/E is always below 1.5. Pr = E + 0.45Fa and P0r = E + 0.44Fa, with fs = C0/(fw × P0r). The extra fw = 3 is deliberately severe for a 4.5g case which could already include impact. There is no measured shock history.
+
+The R45 case is reproduced at Z892.5 with a radial 50 mm offset, the 35 mm bearing and Fr = √2 × 242.715 N. P0r is 2,872.39 N and fs is 2.425. For the 55 mm bearing at that datum fs is 4.105. At the actual new race center Z913.6, the same offset gives 4.431. With independent ±50 mm X and Y, the radius increases to 70.71 mm. The envelope is 343.25 N radial, 242.71 N axial, 76.51 N·m overturning at the race and 24.27 N·m yaw as separate adverse bounds. P0r is 2,198.86 N and fs is 4.199. At that datum the linear model reaches 3 at 7.70 kg. Treat that as sensitivity only. Raceway fatigue, precision after preloading, oscillation lubrication, seat distortion and screw transfer are unresolved. The larger 80 mm bearing is excessive in diameter, height and mass.
+
+## Axial construction
+
+The earlier 61 mm height budget is replaced here by the measured vertical space from the receiving rails at Z892.4 to the existing crown at 980.7, a total of 88.3 mm. This occupies the old fixed-pitch region. It cannot share the old pitch fork. A simultaneous pitched neck and full yaw are unverified. The independent eye gimbal is retained in neutral. The [neck exchange solids](parts.step) and [ordered stage](stage.zip) contain the actual section, pockets, screws and receiver stations. The outer race bolts directly to a raised annular land on the plate. The bearing carries the structural load into the rail seats independently of the motor. The bearing and motor share an axis at different heights. A Ø120 bearing would overlap the Ø111 motor bore by 4.5 mm radially in a single plane.
+
+| Member | Placement or datum | Interface and hold |
+|---|---|---|
+| Main plate | Ø196, Z892.4–905.1 with 1 mm land | Ø42 center. Recesses for the eight lower screws and open jaw pockets. Check ligament and plate warp. |
+| Bearing | Z906.1–921.1 | Eight M5 through-thread positions on Ø65 inner. Outer Ø105 has eight Ø5.5 bores, Ø9.5 × 5.4 counterbores. Seats Ø76 and Ø94. Do not obstruct the two grease ports. |
+| Spindle | Z921.1–970 | Central Ø42, Ø76 underside, Ø111 rotor land. Eight M5×20 screws through 10 mm to the bearing. Clamp and true runout need measurement. |
+| Stator seat | Ø191 foot and Ø166 upper | Ø160 bore with lower shoulder at Z937. The foot uses eight M5×20. The stepped wall reduces the CAD housing estimate from 1.132 to 0.440 kg. No stiffness or heat-transfer credit. |
+| Motor | Z937–962.5, Ø111–160 annular reserve | Space for a 3.5 mm connector projection only. No individual magnets, electromagnetic gap, retention or lead bend clearance is asserted. |
+| Output cap | Z970–980.7 | Eight M4×20 into the sleeve and six countersunk M4×12 from the crown. The relieved crown retains electronics, shutter and skin datums. |
+
+[Sweep record](turns.csv) follows 0 to +1,440°, through −1,440° and back to zero at 2° increments. It is an analytical sequence over rotation-invariant radial and vertical bounds.  The [annular checks](whole-turn.csv) use conservative swept solids after bounding-box rejection. The bearing inner thread set rotates with the spindle. That internal split, air gap and bearing contacts are not modeled in the single catalog blocks. All 589 upper parts beyond the new crown were retained. The lowest moving H12 panel screw starts at 977.7, the highest fixed guard ends at 974, giving 3.7 mm nominal axial separation independent of yaw. Crown screw tails lie within R35. The actual guard and upright above 969 are clear inside R56. The closest modeled outer bolt top to the upper hub ledge is 3.4 mm vertically. The 11.24 mm minimum fastener-circle separation excludes shaft and housing loads. Two detached interior slivers of about 3,188 mm³ each were removed after collar relief. Revalidate the affected rib and mount strength, circumferential pinch, fine filament, entrapment, tolerances and drop behavior. No child-access credit.
+
+## Drive comparison
+
+The [Tecnotion QTR160 sheet](https://www.tecnotion.com/wp-content/uploads/2025/11/QTR160_Specsheet_EN_2.4.pdf) and [installation guide](https://www.tecnotion.com/wp-content/uploads/2022/05/tecnotion-torque-manual-2.2.pdf#page=14) supply motor and fit limits. Confirm [current alignment instructions](https://www.tecnotion.com/downloads/torque-manual/). Resolve the exact axial reference, 0.3 ±0.4 indication, Ø160 H9 housing, Ø111 h7 carrier, registration, retention and no magnet contact. No adhesive, cap, thermal interface or energized rotor retention is approved. The use of a preassembled frameless unit would require controlled magnet installation by the appropriate supplier or workshop.
+
+| Motor | Motor mass | Reference continuous / peak N·m | Cold loss at 1.65 N·m | Disposition |
+|---|---:|---:|---:|---|
+| QTR-A-160-17 N | 0.665 kg | 4.1 / 6.2 | 21.98 W | Only 1.025 N·m in the quarter-rating sensitivity |
+| QTR-A-160-25 N | 1.144 kg | 9.4 / 12.4 | 7.67 W | Preferred dimensional and thermal reference, 2.35 N·m at quarter rating |
+| [ThinGap LSI 152-29](https://www.thingap.com/wp-content/uploads/2026/02/LSI-152-29-Datasheet-Rev-G.pdf) | 0.722 kg | 3.87 / 41.3 for 1 s | 11.53 W | 2,000 rpm continuous rating and 29 mm height need a different stack and thermal test |
+
+The 1.65 N·m sizing point is provisional. See [motors.csv](motors.csv). QTR reference cooling uses the specified 20°C installation. Current equals torque divided by Kt, cold copper loss equals 3 I² Rphase. ThinGap uses (torque/Km)² with Km 0.486. The quarter-rating check is a sensitivity. No motor peak rating establishes external shock survival. The candidate motor's 12.4 N·m peak is below even the 17.16 N·m lateral case. Before any motion, require a verified bearing seat, independent positive restraint, hard isolated stop, brake and energy control sized for inertia and external loading, safe power loss, speed, independent absolute sensing, guarded cable and thermal test. At a design point of 5 rpm the mechanical output at 1.65 N·m is about 0.864 W, excluding all losses. No speed is released.
+
+## Wire and light
+
+[Senring EH1256-01-0410](https://www.senring.com/ethernet-slip-rings/single-channel-rj45/eh1256-01.html) lists one Gigabit interface, four nominal 10 A power circuits, Ø12.7 bore, Ø56 outside and 55 mm body length. The [wire reserve](wire-reserve.step) fits only below the bearing at Z829–884 after two R31 lower-plate cuts. The two Ø32 upper trunk checks and Ø16/22 grommet gauges clear. The Ø30 straight lower exit collides with the table boundary and the G41 Ytie. No bracket, rotating/stationary attachment, antenna harness, RJ45 termination or side bend is inferred. Hold until an actual supplier termination and measured bend path are verified. Keep high-speed traffic on a rated channel, keep gaze and mast flex bounded, and do not credit bare power contacts for data.
+
+The earlier 5.710 A lost-limit result at 18 V remains open. Verify independent current limiting and cutoff, brake isolation, DC contact derating, stall and thermal steady state, EMI, time-aligned measured angles, continuous multi-turn Ethernet and safe loss of link. Keep the shutter closed and sensors unpowered in this study. Future authorized, consent-controlled testing must include privacy power independence, physical mute, visible indication, LED banding, bright/dim flat fields, neutral and extreme gaze clipping, microphone echo and directional calibration. No capture or application software is included.

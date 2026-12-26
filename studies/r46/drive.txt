@@ -1,0 +1,16 @@
+All 1152 modeled traction tuples agree. Rated torque proxy at 3000 rpm only. Actual comparison rpm 61.1155
+Gross, drag (110, 0.015) pass 96 96 worst required Nm 2.1359 min effective drive fraction 0.1035 min efficiency for 1.5x 0.4216
+Gross, drag (110, 0.03) pass 96 96 worst required Nm 2.8386 min effective drive fraction 0.1376 min efficiency for 1.5x 0.5602
+Gross, drag (110, 0.055) pass 48 96 worst required Nm 4.0098 min effective drive fraction 0.1944 min efficiency for 1.5x 0.7914
+Gross, drag (125, 0.015) pass 96 96 worst required Nm 2.4634 min effective drive fraction 0.1051 min efficiency for 1.5x 0.4862
+Gross, drag (125, 0.03) pass 96 96 worst required Nm 3.2739 min effective drive fraction 0.1396 min efficiency for 1.5x 0.6462
+Gross, drag (125, 0.055) pass 0 96 worst required Nm 4.6247 min effective drive fraction 0.1973 min efficiency for 1.5x 0.9128
+Upper 40 kg fore screen limit 1.5279 m/s2, latest hypothetical brake time 230.1 ms
+Upper 40 kg side screen limit 0.9655 m/s2, latest hypothetical brake time 194.07 ms
+Upper 55 kg fore screen limit 1.344 m/s2, latest hypothetical brake time 220.06 ms
+Upper 55 kg side screen limit 0.8376 m/s2, latest hypothetical brake time 183.04 ms
+0.3 s fault at +2.4 m/s2. Travel to brake 0.126 peak 0.78 min decel for total .20m 4.1108 distance if decel 0.15 2.154
+Latest hypothetical reaction for +2.4 then 0.30 decel within .20 m 111.338 ms
+Stationary single-wheel residual moment at 22.2 N, Y310 1.0101 to 12.7539 Nm absent another constraint
+Optional LS2 at X-354 plus US10 at X298 spans 652 mm regardless of origin. Conditional conflict vs 630 mm. One-scanner base dimensions alone do not prove dual fit.
+No friction guarantee, dynamic braking capacity, stop duty, single-fault approval or released speed.

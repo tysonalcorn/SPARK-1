@@ -1,0 +1,16 @@
+G43 substituted, 13 valid STEP bodies. S43 rails and hardware from ordered BREP.
+Nominal interface comparisons clear 104
+Nominal interface comparisons clear 133
+railA station 0 missing, yaw deg 0.8 Z mm 0.95 tip shift mm 2.2339 hits []
+railA station 0 missing, yaw deg 0.9 Z mm 0 tip shift mm 2.5132 hits ['shoulder1', 'shoulder2']
+railA station 0 missing, yaw deg 0 Z mm 1.05 tip shift mm 0.0 hits ['collar1', 'collar2']
+sample230 station 0 missing, yaw deg 0.8 Z mm 0.95 tip shift mm 2.2339 hits []
+sample230 station 0 missing, yaw deg 0.9 Z mm 0 tip shift mm 2.5132 hits ['shoulder1', 'shoulder2']
+sample230 station 0 missing, yaw deg 0 Z mm 1.05 tip shift mm 0.0 hits ['collar1', 'collar2']
+nutA with mating screw absent, full axial sweep 206.0 mm, clear beyond rail by 1 mm. Hits []
+nutB with mating screw absent, full axial sweep 218.0 mm, clear beyond rail by 1 mm. Hits []
+No restraint or strength rating. Tool access and end capture remain open.
+G43 blocked 1 after panel driver 8 ['section_96']
+G43 blocked 1 after panel withdrawal 16.4 ['section_96']
+G43 blocked 1 after panel driver 16 ['section_96']
+Rechecked STEP-registered approaches with clear guard removed 54 blocked by guard if present 54

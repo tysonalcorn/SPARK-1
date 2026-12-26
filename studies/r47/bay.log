@@ -1,0 +1,14 @@
+Raw lower parts 1247 excluding carrier and battery 1135
+body357 248 {'08-shell': 127, '01-frame': 120, '05-tray': 1}
+outside357 1 {'05-tray': 1}
+body365 248 {'08-shell': 127, '01-frame': 120, '05-tray': 1}
+outside365 1 {'05-tray': 1}
+N60+0_X0 121 {'08-shell': 10, '01-frame': 64, '05-tray': 40, '04-systems': 7}
+N40+0_X0 46 {'08-shell': 2, '01-frame': 6, '05-tray': 31, '04-systems': 7}
+B60+0_X0 48 {'08-shell': 2, '01-frame': 8, '05-tray': 31, '04-systems': 7}
+B60+0_X500 57 {'08-shell': 2, '01-frame': 8, '05-tray': 40, '04-systems': 7}
+B60+5_X0 66 {'08-shell': 6, '01-frame': 16, '04-systems': 10, '05-tray': 34}
+B60+5_X500 72 {'08-shell': 6, '01-frame': 16, '04-systems': 10, '05-tray': 40}
+B60reference+3_X0 58 {'08-shell': 1, '01-frame': 6, '04-systems': 16, '05-tray': 35}
+B60reference+3_X500 65 {'08-shell': 1, '01-frame': 6, '04-systems': 16, '05-tray': 42}
+Bounding gauges through retained stationary parts only, no supports, controls, leads or cover motion.

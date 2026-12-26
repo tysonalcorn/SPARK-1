@@ -1,0 +1,8 @@
+Reimported 1962 715 606
+Shared 715 596
+Access rows, mismatches and obstructed 64 1 Counter({('post', 'late bit'): 6, ('tie', 'late bit'): 6, ('stay', 'late bit'): 2})
+Tabletop nominal hit counts Counter({(0.55, 0): 4, (0.35, 0.25): 2})
+Tabletop limit hits Counter({(0.55, 0): 4, (0.35, 0.1): 2, (0.35, 0.25): 2})
+Worst outer tie ligament 0.35125855552493856 Minimum tie-to-seated stator at nominal 0.39999999999997726
+First shank hits 0.46
+3D checks of translated rigid gauges only. No tolerance, fit, insertion, release or safety approval.

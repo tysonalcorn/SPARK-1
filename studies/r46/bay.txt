@@ -1,0 +1,25 @@
+collar foot direct touching pairs 18 min mm 0.0 ('seat_-1', 'beam_-1_855')
+drive foot direct touching pairs 0 min mm 9.0 ('lower_bar_-1', 'rib_-1_855')
+guard direct touching pairs 0 min mm 29.0 ('N9_door_-1_-1', 'post-1_-1')
+frame direct touching pairs 0 min mm 30.1 ('case_M5_1', 'rib_1_855')
+N40 Z480 0 0 J11_SL_panel 3.72 0
+N40 Z480 0 500 J11_SL_panel 3.72 0
+N40 Z480 3 0 J11_SL_panel 0.72 0
+N40 Z480 3 500 J11_SL_panel 0.72 0
+N40 Z480 5 0 J11_SL_panel 0.0 2
+N40 Z480 5 500 J11_SL_panel 0.0 2
+N40 Z480 7 0 J11_SL_panel 0.0 2
+N40 Z480 7 500 J11_SL_panel 0.0 2
+N40 Z480 10 0 F39_lug-1 0.0 6
+N40 Z480 10 500 F39_lug-1 0.0 6
+N50 Z480 0 0 J11_SL_panel 4.719237 0
+N50 Z480 0 500 J11_SL_panel 4.719237 0
+N50 Z480 3 0 J11_SR_panel 1.632155 0
+N50 Z480 3 500 J11_SR_panel 1.632155 0
+N50 Z480 5 0 J11_SL_panel 0.0 2
+N50 Z480 5 500 J11_SL_panel 0.0 2
+N50 Z480 7 0 J11_SL_panel 0.0 2
+N50 Z480 7 500 J11_SL_panel 0.0 2
+N50 Z480 10 0 F39_lug-1 0.0 8
+N50 Z480 10 500 F39_lug-1 0.0 8
+Boxes only. Excludes every module beyond those 241 bodies. No insertion, support, casing or service claim.

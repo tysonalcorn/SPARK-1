@@ -1,0 +1,26 @@
+L20 digital only. CRBF5515ATUU at race center Z913.6 mm
+P0r 2198.856 N, fs 4.19915, f3 sensitivity 7.6984 kg, independent maximum bending 76.510 Nm and yaw 24.271 Nm
+Motor 12.4 Nm peak deficit 11.871 Nm if required to restrain adverse yaw, cold winding arithmetic 7.666 W
+Upper incl crown 2.124994 kg, rotating subset incl 269g rotor 3.323248 kg before race and harness. Full head 8.505291 kg.
+Exclude bench hardware 2.769743 kg, boundary 6.343713 kg.
+G42 upper mass comparison after replacing 5.5 kg head allowance, remainder 11.521350 kg.
+neck historical priced subtotal USD 1120.53, unknown lines 2
+guard historical priced subtotal USD 47.55, unknown lines 1
+shared historical priced subtotal USD 1.02, unknown lines 1
+gauge historical priced subtotal USD 168.77, unknown lines 1
+dock historical priced subtotal USD 1762.00, unknown lines 3
+future unknown lines 2
+Table race block dimensions (120.0, 15.0)
+inner_M5_ 8 pitch circle 65.0 mm
+outer_M5_ 8 pitch circle 105.0 mm
+Dock disc 0.424487 kg. Detached load 2.879481 kg. Replaces drive stack.
+Dock comparison 2.8795 kg under 4.5g XYZ yields 39.230 Nm in the adverse orientation before external tool force.
+Dock comparison 5.5000 kg under 4.5g XYZ yields 74.932 Nm in the adverse orientation before external tool force.
+Disc +X 0.000 mm, tool interface overlap 0.000000 mm3, fixed clock pin overlap 0.000000 mm3
+Disc +X 0.010 mm, tool interface overlap 0.000000 mm3, fixed clock pin overlap 0.600000 mm3
+Disc +X 0.020 mm, tool interface overlap 0.000000 mm3, fixed clock pin overlap 1.199998 mm3
+Disc +X 0.030 mm, tool interface overlap 0.573094 mm3, fixed clock pin overlap 1.799992 mm3
+tool_axis_ four driver shanks clear near-side block before coupling, four obstructed by opposite block afterwards
+master_axis_ four driver shanks clear near-side block before coupling, four obstructed by opposite block afterwards
+Rotary lower exit vs site_boundary: 10602.875 mm3 overlap
+Rotary lower exit vs Ytie: 8279.452 mm3 overlap

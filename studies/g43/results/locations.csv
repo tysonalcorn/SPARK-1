@@ -1,0 +1,22 @@
+keepout,module,retained,box_candidates,flagged,release
+Apollo core,all,1921,189,157,0
+Apollo core,01-frame,397,104,104,0
+Apollo core,04-systems,187,0,0,0
+Apollo core,05-tray,135,0,0,0
+Apollo core,06-arm,130,0,0,0
+Apollo core,07-head,664,0,0,0
+Apollo core,08-shell,408,85,53,0
+Apollo LiDAR,all,1921,84,12,0
+Apollo LiDAR,01-frame,397,67,0,0
+Apollo LiDAR,04-systems,187,0,0,0
+Apollo LiDAR,05-tray,135,0,0,0
+Apollo LiDAR,06-arm,130,0,0,0
+Apollo LiDAR,07-head,664,0,0,0
+Apollo LiDAR,08-shell,408,17,12,0
+Hermes48,all,1921,248,248,0
+Hermes48,01-frame,397,120,120,0
+Hermes48,04-systems,187,0,0,0
+Hermes48,05-tray,135,1,1,0
+Hermes48,06-arm,130,0,0,0
+Hermes48,07-head,664,0,0,0
+Hermes48,08-shell,408,127,127,0

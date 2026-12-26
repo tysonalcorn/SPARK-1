@@ -1,0 +1,327 @@
+phase,case,id,targets,hits,details,release
+2 rail load,rail sample 0.05,spine-1,237,0,,0
+2 rail load,rail sample 1,spine-1,237,0,,0
+2 rail load,rail sample 10,spine-1,237,0,,0
+2 rail load,rail sample 35,spine-1,237,0,,0
+2 rail load,rail sample 120,spine-1,237,0,,0
+2 rail load,rail sample 200,spine-1,237,0,,0
+2 rail load,rail sample 0.05,spine1,237,0,,0
+2 rail load,rail sample 1,spine1,237,0,,0
+2 rail load,rail sample 10,spine1,237,0,,0
+2 rail load,rail sample 35,spine1,237,0,,0
+2 rail load,rail sample 120,spine1,237,0,,0
+2 rail load,rail sample 200,spine1,237,0,,0
+2 rail load,rail sample 0.05,stay_-1_-1,237,0,,0
+2 rail load,rail sample 1,stay_-1_-1,237,0,,0
+2 rail load,rail sample 10,stay_-1_-1,237,0,,0
+2 rail load,rail sample 35,stay_-1_-1,237,0,,0
+2 rail load,rail sample 120,stay_-1_-1,237,0,,0
+2 rail load,rail sample 200,stay_-1_-1,237,0,,0
+1 stay,axial insertion,stay_M5_-1_-1,9,0,,0
+1 stay,125 mm bit,stay_M5_-1_-1,9,0,,0
+1 stay,30 mm handle,stay_M5_-1_-1,9,0,,0
+1 stay,late bit,stay_M5_-1_-1,1961,2,1257-rib-20_R_receiver=1114.47413 1258-rib-20_R_bridge_M5_0=30.61350,0
+2 rail load,rail sample 0.05,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 1,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 10,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 35,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 120,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 200,stay_M5_-1_-1,237,0,,0
+2 rail load,rail sample 0.05,stay_1_-1,237,0,,0
+2 rail load,rail sample 1,stay_1_-1,237,0,,0
+2 rail load,rail sample 10,stay_1_-1,237,0,,0
+2 rail load,rail sample 35,stay_1_-1,237,0,,0
+2 rail load,rail sample 120,stay_1_-1,237,0,,0
+2 rail load,rail sample 200,stay_1_-1,237,0,,0
+1 stay,axial insertion,stay_M5_1_-1,9,0,,0
+1 stay,125 mm bit,stay_M5_1_-1,9,0,,0
+1 stay,30 mm handle,stay_M5_1_-1,9,0,,0
+1 stay,late bit,stay_M5_1_-1,1961,2,1282-rib-21_R_receiver=1114.47461 1285-rib-21_R_bridge_M5_1=30.61198,0
+2 rail load,rail sample 0.05,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 1,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 10,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 35,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 120,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 200,stay_M5_1_-1,237,0,,0
+2 rail load,rail sample 0.05,stay_-1_1,237,0,,0
+2 rail load,rail sample 1,stay_-1_1,237,0,,0
+2 rail load,rail sample 10,stay_-1_1,237,0,,0
+2 rail load,rail sample 35,stay_-1_1,237,0,,0
+2 rail load,rail sample 120,stay_-1_1,237,0,,0
+2 rail load,rail sample 200,stay_-1_1,237,0,,0
+1 stay,axial insertion,stay_M5_-1_1,9,0,,0
+1 stay,125 mm bit,stay_M5_-1_1,9,0,,0
+1 stay,30 mm handle,stay_M5_-1_1,9,0,,0
+1 stay,late bit,stay_M5_-1_1,1961,0,,0
+2 rail load,rail sample 0.05,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 1,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 10,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 35,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 120,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 200,stay_M5_-1_1,237,0,,0
+2 rail load,rail sample 0.05,stay_1_1,237,0,,0
+2 rail load,rail sample 1,stay_1_1,237,0,,0
+2 rail load,rail sample 10,stay_1_1,237,0,,0
+2 rail load,rail sample 35,stay_1_1,237,0,,0
+2 rail load,rail sample 120,stay_1_1,237,0,,0
+2 rail load,rail sample 200,stay_1_1,237,0,,0
+1 stay,axial insertion,stay_M5_1_1,9,0,,0
+1 stay,125 mm bit,stay_M5_1_1,9,0,,0
+1 stay,30 mm handle,stay_M5_1_1,9,0,,0
+1 stay,late bit,stay_M5_1_1,1961,0,,0
+2 rail load,rail sample 0.05,stay_M5_1_1,237,0,,0
+2 rail load,rail sample 1,stay_M5_1_1,237,0,,0
+2 rail load,rail sample 10,stay_M5_1_1,237,0,,0
+2 rail load,rail sample 35,stay_M5_1_1,237,0,,0
+2 rail load,rail sample 120,stay_M5_1_1,237,0,,0
+2 rail load,rail sample 200,stay_M5_1_1,237,0,,0
+3 post,axial insertion,1661-U24_neck-1_M5x16_0,1256,0,,0
+3 post,125 mm bit,1661-U24_neck-1_M5x16_0,1256,0,,0
+3 post,30 mm handle,1661-U24_neck-1_M5x16_0,1256,0,,0
+3 post,late bit,1661-U24_neck-1_M5x16_0,1961,4,crown=69.81904 H9_skin_nut_3_0=13.48577 H9_panel_3=51.87060 H12_M3_3_0=31.84375,0
+3 post,axial insertion,1662-U24_neck-1_M5x16_1,1256,0,,0
+3 post,125 mm bit,1662-U24_neck-1_M5x16_1,1256,0,,0
+3 post,30 mm handle,1662-U24_neck-1_M5x16_1,1256,0,,0
+3 post,late bit,1662-U24_neck-1_M5x16_1,1961,5,crown=61.70414 N9_door_-1_-1=3.36899 H9_skin_nut_5_0=16.32464 H9_panel_5=45.62600 H12_M3_5_0=56.20747,0
+3 post,axial insertion,1663-U24_neck-1_M5x16_2,1256,0,,0
+3 post,125 mm bit,1663-U24_neck-1_M5x16_2,1256,0,,0
+3 post,30 mm handle,1663-U24_neck-1_M5x16_2,1256,0,,0
+3 post,late bit,1663-U24_neck-1_M5x16_2,1961,2,crown=78.53982 H9_panel_5=35.31056,0
+3 post,axial insertion,1669-U24_neck1_M5x16_0,1256,0,,0
+3 post,125 mm bit,1669-U24_neck1_M5x16_0,1256,0,,0
+3 post,30 mm handle,1669-U24_neck1_M5x16_0,1256,0,,0
+3 post,late bit,1669-U24_neck1_M5x16_0,1961,4,crown=69.81904 H9_skin_nut_1_1=13.48577 C7_blind_panel=51.87060 H12_M3_1_1=31.84375,0
+3 post,axial insertion,1670-U24_neck1_M5x16_1,1256,0,,0
+3 post,125 mm bit,1670-U24_neck1_M5x16_1,1256,0,,0
+3 post,30 mm handle,1670-U24_neck1_M5x16_1,1256,0,,0
+3 post,late bit,1670-U24_neck1_M5x16_1,1961,2,crown=78.53982 H9_panel_7=35.31056,0
+3 post,axial insertion,1671-U24_neck1_M5x16_2,1256,0,,0
+3 post,125 mm bit,1671-U24_neck1_M5x16_2,1256,0,,0
+3 post,30 mm handle,1671-U24_neck1_M5x16_2,1256,0,,0
+3 post,late bit,1671-U24_neck1_M5x16_2,1961,3,crown=78.53982 N9_door_1_-1=3.36899 H9_panel_7=58.90486,0
+4 bridge,axial insertion,"tie_M5_(-66, -46)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(-66, -46)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(-66, -46)",1263,0,,0
+4 bridge,late bit,"tie_M5_(-66, -46)",1961,3,stator_seat=353.03957 crown=67.34789 H9_Antenna_riser=317.38770,0
+4 bridge,axial insertion,"tie_M5_(-66, 0)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(-66, 0)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(-66, 0)",1263,0,,0
+4 bridge,late bit,"tie_M5_(-66, 0)",1961,4,stator_seat=812.82255 QTR_A_133_25N=574.27912 crown=153.93804 H9_1374_touch_PCB=0.03473,0
+4 bridge,axial insertion,"tie_M5_(-66, 46)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(-66, 46)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(-66, 46)",1263,0,,0
+4 bridge,late bit,"tie_M5_(-66, 46)",1961,2,stator_seat=353.03957 crown=67.34789,0
+4 bridge,axial insertion,"tie_M5_(66, -46)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(66, -46)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(66, -46)",1263,0,,0
+4 bridge,late bit,"tie_M5_(66, -46)",1961,1,stator_seat=353.03957,0
+4 bridge,axial insertion,"tie_M5_(66, 0)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(66, 0)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(66, 0)",1263,0,,0
+4 bridge,late bit,"tie_M5_(66, 0)",1961,2,stator_seat=812.82255 QTR_A_133_25N=574.27912,0
+4 bridge,axial insertion,"tie_M5_(66, 46)",1263,0,,0
+4 bridge,125 mm bit,"tie_M5_(66, 46)",1263,0,,0
+4 bridge,30 mm handle,"tie_M5_(66, 46)",1263,0,,0
+4 bridge,late bit,"tie_M5_(66, 46)",1961,1,stator_seat=353.03957,0
+feed,base 0.1,base,1257,0,,0
+feed,base 1,base,1257,0,,0
+feed,base 5,base,1257,0,,0
+feed,base 15,base,1257,0,,0
+feed,base 45,base,1257,0,,0
+feed,base 120,base,1257,0,,0
+feed,CRBF5515ATUU 0.1,CRBF5515ATUU,1264,0,,0
+feed,CRBF5515ATUU 1,CRBF5515ATUU,1264,0,,0
+feed,CRBF5515ATUU 5,CRBF5515ATUU,1264,0,,0
+feed,CRBF5515ATUU 15,CRBF5515ATUU,1264,0,,0
+feed,CRBF5515ATUU 45,CRBF5515ATUU,1264,0,,0
+feed,CRBF5515ATUU 120,CRBF5515ATUU,1264,0,,0
+5 race,axial insertion,outer_M5_0,1272,0,,0
+5 race,125 mm bit,outer_M5_0,1272,0,,0
+5 race,30 mm handle,outer_M5_0,1272,0,,0
+5 race,late bit,outer_M5_0,1961,1,QTR_A_133_25N=981.35501,0
+5 race,axial insertion,outer_M5_1,1272,0,,0
+5 race,125 mm bit,outer_M5_1,1272,0,,0
+5 race,30 mm handle,outer_M5_1,1272,0,,0
+5 race,late bit,outer_M5_1,1961,2,QTR_A_133_25N=981.35501 crown=153.93804,0
+5 race,axial insertion,outer_M5_2,1272,0,,0
+5 race,125 mm bit,outer_M5_2,1272,0,,0
+5 race,30 mm handle,outer_M5_2,1272,0,,0
+5 race,late bit,outer_M5_2,1961,2,QTR_A_133_25N=981.35501 crown=153.93804,0
+5 race,axial insertion,outer_M5_3,1272,0,,0
+5 race,125 mm bit,outer_M5_3,1272,0,,0
+5 race,30 mm handle,outer_M5_3,1272,0,,0
+5 race,late bit,outer_M5_3,1961,2,QTR_A_133_25N=981.35501 crown=67.34789,0
+5 race,axial insertion,outer_M5_4,1272,0,,0
+5 race,125 mm bit,outer_M5_4,1272,0,,0
+5 race,30 mm handle,outer_M5_4,1272,0,,0
+5 race,late bit,outer_M5_4,1961,2,QTR_A_133_25N=981.35501 crown=153.93804,0
+5 race,axial insertion,outer_M5_5,1272,0,,0
+5 race,125 mm bit,outer_M5_5,1272,0,,0
+5 race,30 mm handle,outer_M5_5,1272,0,,0
+5 race,late bit,outer_M5_5,1961,4,QTR_A_133_25N=981.35501 crown=67.34789 H9_Pico_USB_audio_board=38.48451 H9_Pico_QSPI=0.15157,0
+5 race,axial insertion,outer_M5_6,1272,0,,0
+5 race,125 mm bit,outer_M5_6,1272,0,,0
+5 race,30 mm handle,outer_M5_6,1272,0,,0
+5 race,late bit,outer_M5_6,1961,2,QTR_A_133_25N=981.35501 crown=153.93804,0
+5 race,axial insertion,outer_M5_7,1272,0,,0
+5 race,125 mm bit,outer_M5_7,1272,0,,0
+5 race,30 mm handle,outer_M5_7,1272,0,,0
+5 race,late bit,outer_M5_7,1961,2,QTR_A_133_25N=981.35501 crown=153.93804,0
+6 spinning hub,axial insertion,inner_M5_0,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_0,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_0,1282,0,,0
+6 spinning hub,late bit,inner_M5_0,1961,7,output_cap=411.78426 crown=153.93804 H9_CP_logic_Pololu5671=58.07946 H9_CP_logic_cap_6=130.42622 H9_CP_shelf=76.96902 H9_CP_Pi4B_2GB=61.57522 H9_CP_Pi_USB3=3.84845,0
+6 spinning hub,axial insertion,inner_M5_1,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_1,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_1,1282,0,,0
+6 spinning hub,late bit,inner_M5_1,1961,10,output_cap=411.78426 crown=153.93804 H9_CP_logic_Pololu5671=15.43701 H9_CP_logic_cap_3=2.12702 H9_CP_Pi_support_3=34.85170 H9_CP_Pi_base_M25x5_3=12.50813 H9_CP_bridge_post_3=25.50113 H9_CP_shelf=75.11948 H9_CP_Pi4B_2GB=60.28100 H9_CP_Pi_RJ45=71.86902,0
+6 spinning hub,axial insertion,inner_M5_2,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_2,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_2,1282,0,,0
+6 spinning hub,late bit,inner_M5_2,1961,4,output_cap=310.46447 mount_M4_1=129.08335 crown=85.61819 H9_CP_shelf=51.39205,0
+6 spinning hub,axial insertion,inner_M5_3,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_3,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_3,1282,0,,0
+6 spinning hub,late bit,inner_M5_3,1961,7,output_cap=411.78426 crown=153.93804 H9_CP_mast_Pololu5671=15.43701 H9_CP_mast_cap_2=2.12702 H9_CP_shelf=76.96902 H9_CP_Pi4B_2GB=61.57522 H9_CP_Pi_GPIO=2.62864,0
+6 spinning hub,axial insertion,inner_M5_4,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_4,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_4,1282,0,,0
+6 spinning hub,late bit,inner_M5_4,1961,7,output_cap=411.78426 crown=153.93804 H9_CP_mast_Pololu5671=58.07946 H9_CP_mast_cap_6=130.42622 H9_CP_shelf=76.96902 H9_CP_Pi4B_2GB=61.57522 H9_CP_Pi_SD=69.27212,0
+6 spinning hub,axial insertion,inner_M5_5,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_5,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_5,1282,0,,0
+6 spinning hub,late bit,inner_M5_5,1961,7,output_cap=411.78426 crown=153.93804 H9_CP_mast_Pololu5671=15.43701 H9_CP_mast_cap_3=2.12702 H9_CP_shelf=76.96902 H9_CP_Pi4B_2GB=61.57522 H9_CP_Pi_HDMI0=6.84763,0
+6 spinning hub,axial insertion,inner_M5_6,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_6,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_6,1282,0,,0
+6 spinning hub,late bit,inner_M5_6,1961,4,output_cap=310.46447 mount_M4_4=129.08334 crown=85.61818 H9_CP_shelf=76.96902,0
+6 spinning hub,axial insertion,inner_M5_7,1282,0,,0
+6 spinning hub,125 mm bit,inner_M5_7,1282,0,,0
+6 spinning hub,30 mm handle,inner_M5_7,1282,0,,0
+6 spinning hub,late bit,inner_M5_7,1961,9,output_cap=411.78426 crown=153.93804 H9_CP_logic_Pololu5671=15.43701 H9_CP_logic_cap_2=2.12702 H9_CP_Pi_support_2=34.85170 H9_CP_Pi_base_M25x5_2=12.50813 H9_CP_bridge_post_2=3.48004 H9_CP_shelf=75.11948 H9_CP_Pi4B_2GB=60.28100,0
+feed,rotor_hub 0.1,rotor_hub,1273,0,,0
+feed,rotor_hub 1,rotor_hub,1273,0,,0
+feed,rotor_hub 5,rotor_hub,1273,0,,0
+feed,rotor_hub 15,rotor_hub,1273,0,,0
+feed,rotor_hub 45,rotor_hub,1273,0,,0
+feed,rotor_hub 120,rotor_hub,1273,0,,0
+7 case,axial insertion,case_M5_0,1291,0,,0
+7 case,125 mm bit,case_M5_0,1291,0,,0
+7 case,30 mm handle,case_M5_0,1291,0,,0
+7 case,late bit,case_M5_0,1961,0,,0
+7 case,axial insertion,case_M5_1,1291,0,,0
+7 case,125 mm bit,case_M5_1,1291,0,,0
+7 case,30 mm handle,case_M5_1,1291,0,,0
+7 case,late bit,case_M5_1,1961,1,crown=153.93804,0
+7 case,axial insertion,case_M5_2,1291,0,,0
+7 case,125 mm bit,case_M5_2,1291,0,,0
+7 case,30 mm handle,case_M5_2,1291,0,,0
+7 case,late bit,case_M5_2,1961,1,crown=67.34789,0
+7 case,axial insertion,case_M5_3,1291,0,,0
+7 case,125 mm bit,case_M5_3,1291,0,,0
+7 case,30 mm handle,case_M5_3,1291,0,,0
+7 case,late bit,case_M5_3,1961,1,crown=67.34789,0
+7 case,axial insertion,case_M5_4,1291,0,,0
+7 case,125 mm bit,case_M5_4,1291,0,,0
+7 case,30 mm handle,case_M5_4,1291,0,,0
+7 case,late bit,case_M5_4,1961,5,crown=78.06636 H9_Kit_M1_6_nut_3=2.40245 H9_Kit_M1_6x25_3=4.10249 H9_1967_fixed_shoe=40.88891 H9_Antenna_riser=876.79883,0
+7 case,axial insertion,case_M5_5,1291,0,,0
+7 case,125 mm bit,case_M5_5,1291,0,,0
+7 case,30 mm handle,case_M5_5,1291,0,,0
+7 case,late bit,case_M5_5,1961,4,crown=144.72062 H9_Pico_insulator_2=24.35501 H9_Pico_M1_6x8_2=23.77397 H9_Pico_USB_audio_board=35.09243,0
+7 case,axial insertion,case_M5_6,1291,0,,0
+7 case,125 mm bit,case_M5_6,1291,0,,0
+7 case,30 mm handle,case_M5_6,1291,0,,0
+7 case,late bit,case_M5_6,1961,1,crown=153.93804,0
+7 case,axial insertion,case_M5_7,1291,0,,0
+7 case,125 mm bit,case_M5_7,1291,0,,0
+7 case,30 mm handle,case_M5_7,1291,0,,0
+7 case,late bit,case_M5_7,1961,1,crown=47.55539,0
+feed,stator_seat 0.1,stator_seat,1283,0,,0
+feed,stator_seat 1,stator_seat,1283,0,,0
+feed,stator_seat 5,stator_seat,1283,0,,0
+feed,stator_seat 15,stator_seat,1283,0,,0
+feed,stator_seat 45,stator_seat,1283,0,,0
+feed,stator_seat 120,stator_seat,1283,0,,0
+9 spinning lid,axial insertion,lid_M3_0,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_0,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_0,1301,0,,0
+9 spinning lid,late bit,lid_M3_0,1961,4,H9_CP_logic_Pololu5671=5.23806 H9_CP_shelf=22.68230 H9_CP_Pi4B_2GB=18.14584 H9_CP_Pi_RJ45=153.10552,0
+9 spinning lid,axial insertion,lid_M3_1,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_1,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_1,1301,0,,0
+9 spinning lid,late bit,lid_M3_1,1961,1,crown=45.36460,0
+9 spinning lid,axial insertion,lid_M3_2,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_2,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_2,1301,0,,0
+9 spinning lid,late bit,lid_M3_2,1961,1,crown=45.36460,0
+9 spinning lid,axial insertion,lid_M3_3,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_3,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_3,1301,0,,0
+9 spinning lid,late bit,lid_M3_3,1961,5,crown=19.84701 H9_CP_mast_Pololu5671=5.23806 H9_CP_shelf=22.68230 H9_CP_Pi4B_2GB=18.14584 H9_CP_bridge=22.68230,0
+9 spinning lid,axial insertion,lid_M3_4,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_4,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_4,1301,0,,0
+9 spinning lid,late bit,lid_M3_4,1961,5,crown=28.34634 H9_CP_mast_Pololu5671=5.23806 H9_CP_shelf=22.68230 H9_CP_Pi4B_2GB=18.14584 H9_CP_bridge=22.68230,0
+9 spinning lid,axial insertion,lid_M3_5,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_5,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_5,1301,0,,0
+9 spinning lid,late bit,lid_M3_5,1961,2,crown=45.36460 H9_CP_Pi_microHDMI_plug=68.04690,0
+9 spinning lid,axial insertion,lid_M3_6,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_6,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_6,1301,0,,0
+9 spinning lid,late bit,lid_M3_6,1961,1,crown=45.36460,0
+9 spinning lid,axial insertion,lid_M3_7,1301,0,,0
+9 spinning lid,125 mm bit,lid_M3_7,1301,0,,0
+9 spinning lid,30 mm handle,lid_M3_7,1301,0,,0
+9 spinning lid,late bit,lid_M3_7,1961,4,H9_CP_logic_Pololu5671=5.23806 H9_CP_shelf=22.68230 H9_CP_Pi4B_2GB=18.14584 H9_CP_Pi_USB2=181.45839,0
+feed,output_cap 0.1,output_cap,1293,0,,0
+feed,output_cap 1,output_cap,1293,0,,0
+feed,output_cap 5,output_cap,1293,0,,0
+feed,output_cap 15,output_cap,1293,0,,0
+feed,output_cap 45,output_cap,1293,0,,0
+feed,output_cap 120,output_cap,1293,0,,0
+10 spinning crown,axial insertion,mount_M4_0,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_0,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_0,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_0,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_0,1961,5,H9_CP_logic_Pololu5671=24.96977 H9_CP_logic_cap_5=60.19906 H9_CP_shelf=31.80863 H9_CP_Pi4B_2GB=25.44690 H9_CP_Pi_RJ45=214.70822,0
+10 spinning crown,axial insertion,mount_M4_1,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_1,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_1,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_1,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_1,1961,3,H9_CP_shelf=28.73390 H9_CP_Pi4B_2GB=0.55616 H9_CP_bridge=0.69520,0
+10 spinning crown,axial insertion,mount_M4_2,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_2,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_2,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_2,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_2,1961,12,H9_CP_mast_Pololu5671=24.96977 H9_CP_mast_cap_4=60.19906 H9_CP_shelf=31.80863 H9_CP_Pi4B_2GB=25.44690 H9_CP_Pi_radio=24.44309 H9_CP_fan_M3x16_1=16.65191 H9_CP_fan_nut_1=10.02871 H9_CP_bridge=23.47300 H9_CP_NF_A4x10_5V=98.77374 H9_CP_fan_rotor=0.00566 H9_opticV_duct=128.78386 H9_opticV_fan_seal=5.47185,0
+10 spinning crown,axial insertion,mount_M4_3,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_3,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_3,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_3,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_3,1961,10,H9_CP_mast_Pololu5671=24.96977 H9_CP_mast_cap_5=60.19906 H9_CP_shelf=31.80863 H9_CP_Pi4B_2GB=25.44690 H9_CP_fan_M3x16_0=16.65191 H9_CP_fan_nut_0=10.02871 H9_CP_bridge=23.47300 H9_CP_NF_A4x10_5V=98.77374 H9_opticV_duct=128.78386 H9_opticV_fan_seal=5.47185,0
+10 spinning crown,axial insertion,mount_M4_4,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_4,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_4,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_4,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_4,1961,4,H9_CP_shelf=31.80863 H9_CP_Pi4B_2GB=0.55616 H9_CP_Pi_HDMI1=8.12468 H9_CP_bridge=0.69520,0
+10 spinning crown,axial insertion,mount_M4_5,1308,0,,0
+10 spinning crown,125 mm bit,mount_M4_5,1308,0,,0
+10 spinning crown,30 mm handle,mount_M4_5,1308,0,,0
+10 spinning crown,late diameter control,mount_M4_5,1308,1,crown=0.00565,0
+10 spinning crown,late bit,mount_M4_5,1961,4,H9_CP_logic_Pololu5671=24.96977 H9_CP_logic_cap_4=60.19906 H9_CP_shelf=31.80863 H9_CP_Pi4B_2GB=25.44690,0
+feed,crown 0.1,crown,1302,0,,0
+feed,crown 1,crown,1302,0,,0
+feed,crown 5,crown,1302,0,,0
+feed,crown 15,crown,1302,0,,0
+feed,crown 45,crown,1302,0,,0
+feed,crown 120,crown,1302,0,,0
+11 guard,slim bit,G2_M3_1_1_900,1961,0,,0
+11 guard,slim bit,G2_M3_1_1_954,1961,0,,0
+11 guard,slim bit,G2_M3_-1_1_900,1961,0,,0
+11 guard,slim bit,G2_M3_-1_1_954,1961,0,,0
+11 guard,slim bit,G2_M3_1_-1_900,1961,0,,0
+11 guard,slim bit,G2_M3_1_-1_954,1961,0,,0
+11 guard,slim bit,G2_M3_-1_-1_900,1961,0,,0
+11 guard,slim bit,G2_M3_-1_-1_954,1961,0,,0

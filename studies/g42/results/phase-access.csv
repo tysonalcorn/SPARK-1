@@ -1,0 +1,257 @@
+scope,case,id,total,booleans,hits,contacts,release
+side bit 5.6,front 539,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 15,front 539,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 26,front 539,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 15,front 539,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 26,front 539,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 15,front 539,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 26,front 539,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 15,front 539,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 26,front 539,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 15,front 539,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 26,front 539,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 15,front 539,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 26,front 539,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 15,front 539,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 26,front 539,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 5.6,front 539,T9_U1_front_R_1_M3,33,0,0,,0
+side bit 15,front 539,T9_U1_front_R_1_M3,33,0,0,,0
+side bit 26,front 539,T9_U1_front_R_1_M3,33,0,0,,0
+panel box 0,front 539,Fit_T8_U1_front_L,33,0,0,,0
+panel box 20,front 539,Fit_T8_U1_front_L,33,1,1,reach1_1_1=97.0164,0
+offset panel box,"front 539 (-0.2, -1.3, -1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=258.7797,0
+offset panel box,"front 539 (-0.2, -1.3, 1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=39.2186,0
+offset panel box,"front 539 (-0.2, 1.3, -1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=258.7797,0
+offset panel box,"front 539 (-0.2, 1.3, 1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=39.2186,0
+offset panel box,"front 539 (0.2, -1.3, -1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=180.4937,0
+offset panel box,"front 539 (0.2, -1.3, 1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=13.2553,0
+offset panel box,"front 539 (0.2, 1.3, -1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=180.4937,0
+offset panel box,"front 539 (0.2, 1.3, 1.6)",Fit_T8_U1_front_L,32,1,1,reach1_1_1=13.2553,0
+panel box 0,front 539,Fit_T8_U1_front_R,33,0,0,,0
+panel box 20,front 539,Fit_T8_U1_front_R,33,1,1,reach1_-1_1=97.0164,0
+offset panel box,"front 539 (-0.2, -1.3, -1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=180.4937,0
+offset panel box,"front 539 (-0.2, -1.3, 1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=13.2553,0
+offset panel box,"front 539 (-0.2, 1.3, -1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=180.4937,0
+offset panel box,"front 539 (-0.2, 1.3, 1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=13.2553,0
+offset panel box,"front 539 (0.2, -1.3, -1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=258.7797,0
+offset panel box,"front 539 (0.2, -1.3, 1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=39.2186,0
+offset panel box,"front 539 (0.2, 1.3, -1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=258.7797,0
+offset panel box,"front 539 (0.2, 1.3, 1.6)",Fit_T8_U1_front_R,32,1,1,reach1_-1_1=39.2186,0
+panel box 0,front 539,J11_TL_panel,33,0,0,,0
+panel box 20,front 539,J11_TL_panel,33,0,0,,0
+offset panel box,"front 539 (-0.2, -1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, -1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, 1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, 1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, -1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, -1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, 1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, 1.3, 1.6)",J11_TL_panel,32,0,0,,0
+panel box 0,front 539,J11_TR_panel,33,0,0,,0
+panel box 20,front 539,J11_TR_panel,33,0,0,,0
+offset panel box,"front 539 (-0.2, -1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, -1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, 1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (-0.2, 1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, -1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, -1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, 1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 539 (0.2, 1.3, 1.6)",J11_TR_panel,32,0,0,,0
+side bit 5.6,front 544.5,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U0_front_L_0_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U0_front_L_1_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U0_front_R_0_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U0_front_R_1_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U1_front_L_0_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U1_front_L_1_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U1_front_R_0_M3,33,0,0,,0
+side bit 5.6,front 544.5,T9_U1_front_R_1_M3,33,0,0,,0
+side bit 15,front 544.5,T9_U1_front_R_1_M3,33,0,0,,0
+side bit 26,front 544.5,T9_U1_front_R_1_M3,33,0,0,,0
+panel box 0,front 544.5,Fit_T8_U1_front_L,33,0,0,,0
+panel box 20,front 544.5,Fit_T8_U1_front_L,33,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, -1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, 1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, -1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, 1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, -1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, 1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, -1.6)",Fit_T8_U1_front_L,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, 1.6)",Fit_T8_U1_front_L,32,0,0,,0
+panel box 0,front 544.5,Fit_T8_U1_front_R,33,0,0,,0
+panel box 20,front 544.5,Fit_T8_U1_front_R,33,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, -1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, 1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, -1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, 1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, -1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, 1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, -1.6)",Fit_T8_U1_front_R,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, 1.6)",Fit_T8_U1_front_R,32,0,0,,0
+panel box 0,front 544.5,J11_TL_panel,33,0,0,,0
+panel box 20,front 544.5,J11_TL_panel,33,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, 1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, -1.6)",J11_TL_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, 1.6)",J11_TL_panel,32,0,0,,0
+panel box 0,front 544.5,J11_TR_panel,33,0,0,,0
+panel box 20,front 544.5,J11_TR_panel,33,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, -1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (-0.2, 1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, -1.3, 1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, -1.6)",J11_TR_panel,32,0,0,,0
+offset panel box,"front 544.5 (0.2, 1.3, 1.6)",J11_TR_panel,32,0,0,,0
+side bit 5.6,back 539,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 15,back 539,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 26,back 539,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 15,back 539,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 26,back 539,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 15,back 539,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 26,back 539,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 15,back 539,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 26,back 539,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 15,back 539,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 26,back 539,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 15,back 539,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 26,back 539,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 15,back 539,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 26,back 539,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 5.6,back 539,T9_U1_rear_R_1_M3,33,0,0,,0
+side bit 15,back 539,T9_U1_rear_R_1_M3,33,0,0,,0
+side bit 26,back 539,T9_U1_rear_R_1_M3,33,0,0,,0
+panel box 0,back 539,Fit_IO14_S_skin_L,33,0,0,,0
+panel box 20,back 539,Fit_IO14_S_skin_L,33,1,1,reach-1_1_1=97.0164,0
+offset panel box,"back 539 (-0.2, -1.3, -1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=258.7797,0
+offset panel box,"back 539 (-0.2, -1.3, 1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=39.2186,0
+offset panel box,"back 539 (-0.2, 1.3, -1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=258.7797,0
+offset panel box,"back 539 (-0.2, 1.3, 1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=39.2186,0
+offset panel box,"back 539 (0.2, -1.3, -1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=180.4937,0
+offset panel box,"back 539 (0.2, -1.3, 1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=13.2553,0
+offset panel box,"back 539 (0.2, 1.3, -1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=180.4937,0
+offset panel box,"back 539 (0.2, 1.3, 1.6)",Fit_IO14_S_skin_L,32,1,1,reach-1_1_1=13.2553,0
+panel box 0,back 539,Fit_IO14_S_skin_R,33,0,0,,0
+panel box 20,back 539,Fit_IO14_S_skin_R,33,1,1,reach-1_-1_1=97.0164,0
+offset panel box,"back 539 (-0.2, -1.3, -1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=180.4937,0
+offset panel box,"back 539 (-0.2, -1.3, 1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=13.2553,0
+offset panel box,"back 539 (-0.2, 1.3, -1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=180.4937,0
+offset panel box,"back 539 (-0.2, 1.3, 1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=13.2553,0
+offset panel box,"back 539 (0.2, -1.3, -1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=258.7797,0
+offset panel box,"back 539 (0.2, -1.3, 1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=39.2186,0
+offset panel box,"back 539 (0.2, 1.3, -1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=258.7797,0
+offset panel box,"back 539 (0.2, 1.3, 1.6)",Fit_IO14_S_skin_R,32,1,1,reach-1_-1_1=39.2186,0
+panel box 0,back 539,J11_SL_panel,33,0,0,,0
+panel box 20,back 539,J11_SL_panel,33,0,0,,0
+offset panel box,"back 539 (-0.2, -1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, -1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, 1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, 1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, -1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, -1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, 1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, 1.3, 1.6)",J11_SL_panel,32,0,0,,0
+panel box 0,back 539,J11_SR_panel,33,0,0,,0
+panel box 20,back 539,J11_SR_panel,33,0,0,,0
+offset panel box,"back 539 (-0.2, -1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, -1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, 1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (-0.2, 1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, -1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, -1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, 1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 539 (0.2, 1.3, 1.6)",J11_SR_panel,32,0,0,,0
+side bit 5.6,back 544.5,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U0_rear_L_0_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U0_rear_L_1_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U0_rear_R_0_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U0_rear_R_1_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U1_rear_L_0_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U1_rear_L_1_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U1_rear_R_0_M3,33,0,0,,0
+side bit 5.6,back 544.5,T9_U1_rear_R_1_M3,33,0,0,,0
+side bit 15,back 544.5,T9_U1_rear_R_1_M3,33,0,0,,0
+side bit 26,back 544.5,T9_U1_rear_R_1_M3,33,0,0,,0
+panel box 0,back 544.5,Fit_IO14_S_skin_L,33,0,0,,0
+panel box 20,back 544.5,Fit_IO14_S_skin_L,33,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, -1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, 1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, -1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, 1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, -1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, 1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, -1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, 1.6)",Fit_IO14_S_skin_L,32,0,0,,0
+panel box 0,back 544.5,Fit_IO14_S_skin_R,33,0,0,,0
+panel box 20,back 544.5,Fit_IO14_S_skin_R,33,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, -1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, 1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, -1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, 1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, -1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, 1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, -1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, 1.6)",Fit_IO14_S_skin_R,32,0,0,,0
+panel box 0,back 544.5,J11_SL_panel,33,0,0,,0
+panel box 20,back 544.5,J11_SL_panel,33,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, 1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, -1.6)",J11_SL_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, 1.6)",J11_SL_panel,32,0,0,,0
+panel box 0,back 544.5,J11_SR_panel,33,0,0,,0
+panel box 20,back 544.5,J11_SR_panel,33,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, -1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (-0.2, 1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, -1.3, 1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, -1.6)",J11_SR_panel,32,0,0,,0
+offset panel box,"back 544.5 (0.2, 1.3, 1.6)",J11_SR_panel,32,0,0,,0

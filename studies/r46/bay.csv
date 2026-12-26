@@ -1,0 +1,21 @@
+pack,floor_of_bare_case,guard_each_side,outward_X,nearest,gap_mm,touch_or_hit_count,touch_or_hit,release
+N40,480,0,0,J11_SL_panel,3.72,0,,0
+N40,480,0,500,J11_SL_panel,3.72,0,,0
+N40,480,3,0,J11_SL_panel,0.72,0,,0
+N40,480,3,500,J11_SL_panel,0.72,0,,0
+N40,480,5,0,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N40,480,5,500,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N40,480,7,0,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N40,480,7,500,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N40,480,10,0,F39_lug-1,0.0,6,F39_lug-1 F39_lug1 J11_SL_panel J11_SR_panel rib_-1_415 rib_1_415,0
+N40,480,10,500,F39_lug-1,0.0,6,F39_lug-1 F39_lug1 J11_SL_panel J11_SR_panel rib_-1_415 rib_1_415,0
+N50,480,0,0,J11_SL_panel,4.719237,0,,0
+N50,480,0,500,J11_SL_panel,4.719237,0,,0
+N50,480,3,0,J11_SR_panel,1.632155,0,,0
+N50,480,3,500,J11_SR_panel,1.632155,0,,0
+N50,480,5,0,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N50,480,5,500,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N50,480,7,0,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N50,480,7,500,J11_SL_panel,0.0,2,J11_SL_panel J11_SR_panel,0
+N50,480,10,0,F39_lug-1,0.0,8,F39_lug-1 F39_lug1 J11_SL_panel J11_SR_panel J11_TL_panel J11_TR_panel rib_-1_415 rib_1_415,0
+N50,480,10,500,F39_lug-1,0.0,8,F39_lug-1 F39_lug1 J11_SL_panel J11_SR_panel J11_TL_panel J11_TR_panel rib_-1_415 rib_1_415,0

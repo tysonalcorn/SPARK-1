@@ -1,0 +1,18 @@
+STEP readback (-92.5, -80.0, 475.0, 92.5, 80.0, 785.0) (-57.0, -26.0, 800.0, 57.0, 26.0, 828.0)
+tall 55 lower
+tall plug 1 {'rotary_driver': 3491.314747787409}
+Plug dz 0 driver mm3 3491.31475 other hits 0
+Plug dz -10 driver mm3 3491.31475 other hits 0
+Plug dz -20 driver mm3 2493.79625 other hits 0
+Plug dz -25 driver mm3 1870.34719 other hits 0
+Plug dz -35 driver mm3 623.44906 other hits 0
+Plug dz -40 driver mm3 0 other hits 0
+Plug dz -41 driver mm3 0 other hits 0
+Plug dz -45 driver mm3 0 other hits 0
+Plug dy -42 driver min gap 9.7 other overlaps 0 examples []
+Plug dy -37 driver min gap 4.7 other overlaps 0 examples []
+Plug dy -33 driver min gap 0.7 other overlaps 0 examples []
+Plug dy 33 driver min gap 0.7 other overlaps 0 examples []
+Plug dy 37 driver min gap 4.7 other overlaps 0 examples []
+Plug dy 42 driver min gap 9.7 other overlaps 0 examples []
+Holding all other items fixed. No pack relocation permission or supported lift.

@@ -1,0 +1,39 @@
+step,id,obstacles,hits,other,mm3,release
+coupled,tool_axis_0,609,0,,0,0
+coupled,master_axis_0,609,0,,0,0
+coupled,tool_axis_1,609,0,,0,0
+coupled,master_axis_1,609,0,,0,0
+coupled,tool_axis_2,609,0,,0,0
+coupled,master_axis_2,609,0,,0,0
+coupled,tool_axis_3,609,0,,0,0
+coupled,master_axis_3,609,0,,0,0
+coupled,clock_dowel,609,0,,0,0
+coupled,adapter_disc,609,0,,0,0
+coupled,tool_063_A,609,0,,0,0
+coupled,master_063_K,609,0,,0,0
+coupled,support_boundary,609,0,,0,0
+open tool side inverted before insertion,tool_axis_0,6,0,,0,0
+late,tool_axis_0,13,3,master_axis_0 master_063_K support_boundary,2588.201108,0
+open master before coupling,master_axis_0,6,0,,0,0
+late,master_axis_0,13,3,tool_axis_0 adapter_disc tool_063_A,1994.188769,0
+open tool side inverted before insertion,tool_axis_1,6,0,,0,0
+late,tool_axis_1,13,3,master_axis_1 master_063_K support_boundary,2588.201108,0
+open master before coupling,master_axis_1,6,0,,0,0
+late,master_axis_1,13,3,tool_axis_1 adapter_disc tool_063_A,1994.188769,0
+open tool side inverted before insertion,tool_axis_2,6,0,,0,0
+late,tool_axis_2,13,3,master_axis_2 master_063_K support_boundary,2588.201108,0
+open master before coupling,master_axis_2,6,0,,0,0
+late,master_axis_2,13,3,tool_axis_2 adapter_disc tool_063_A,1994.188769,0
+open tool side inverted before insertion,tool_axis_3,6,0,,0,0
+late,tool_axis_3,13,3,master_axis_3 master_063_K support_boundary,2588.201108,0
+open master before coupling,master_axis_3,6,0,,0,0
+late,master_axis_3,13,3,tool_axis_3 adapter_disc tool_063_A,1994.188769,0
+bare crown M4 driver,mount_M4_0,14,0,,0,0
+bare crown M4 driver,mount_M4_1,14,0,,0,0
+bare crown M4 driver,mount_M4_2,14,0,,0,0
+bare crown M4 driver,mount_M4_3,14,0,,0,0
+bare crown M4 driver,mount_M4_4,14,0,,0,0
+bare crown M4 driver,mount_M4_5,14,0,,0,0
+lever reserve only against attached structure,lever,598,0,,0,0
+pilot translation 0.01,disc,1,0,,0,0
+pilot translation 0.03,disc,1,1,tool,0.573094,0

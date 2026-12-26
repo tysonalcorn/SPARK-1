@@ -1,0 +1,79 @@
+id,stage,targets,hits,details,release
+grid_54638,seated,605,0,[],0
+square,seated,605,0,[],0
+"site_M6_(-112.5, -112.5)",seated,605,0,[],0
+"site_M6_(-112.5, 112.5)",seated,605,0,[],0
+"plate_M6_(-37.5, -37.5)",seated,605,0,[],0
+"plate_M6_(-37.5, 37.5)",seated,605,0,[],0
+"plate_M6_(37.5, -37.5)",seated,605,0,[],0
+"plate_M6_(37.5, 37.5)",seated,605,0,[],0
+"site_M6_(112.5, -112.5)",seated,605,0,[],0
+"site_M6_(112.5, 112.5)",seated,605,0,[],0
+"site_M6_(-112.5, -112.5)",insertion,1,0,[],0
+"site_M6_(-112.5, -112.5)",bit,1,0,[],0
+"site_M6_(-112.5, -112.5)",late bit,605,0,[],0
+"site_M6_(-112.5, -112.5)",handle,1,0,[],0
+"site_M6_(-112.5, 112.5)",insertion,1,0,[],0
+"site_M6_(-112.5, 112.5)",bit,1,0,[],0
+"site_M6_(-112.5, 112.5)",late bit,605,0,[],0
+"site_M6_(-112.5, 112.5)",handle,1,0,[],0
+"plate_M6_(-37.5, -37.5)",insertion,9,0,[],0
+"plate_M6_(-37.5, -37.5)",bit,9,0,[],0
+"plate_M6_(-37.5, -37.5)",late bit,605,5,"[('crown', 87.9646), ('H9_Pico_USB_audio_board', 50.2655), ('H9_Pico_QSPI', 3.1604), ('H9_CP_shelf', 26.8405), ('H9_CP_Pi_USB_C_plug', 141.2004)]",0
+"plate_M6_(-37.5, -37.5)",handle,9,0,[],0
+"plate_M6_(-37.5, 37.5)",insertion,9,0,[],0
+"plate_M6_(-37.5, 37.5)",bit,9,0,[],0
+"plate_M6_(-37.5, 37.5)",late bit,605,2,"[('crown', 87.9646), ('H9_CP_shelf', 26.8405)]",0
+"plate_M6_(-37.5, 37.5)",handle,9,0,[],0
+"plate_M6_(37.5, -37.5)",insertion,9,0,[],0
+"plate_M6_(37.5, -37.5)",bit,9,0,[],0
+"plate_M6_(37.5, -37.5)",late bit,605,2,"[('crown', 201.0619), ('H9_CP_shelf', 26.8405)]",0
+"plate_M6_(37.5, -37.5)",handle,9,0,[],0
+"plate_M6_(37.5, 37.5)",insertion,9,0,[],0
+"plate_M6_(37.5, 37.5)",bit,9,0,[],0
+"plate_M6_(37.5, 37.5)",late bit,605,2,"[('crown', 201.0619), ('H9_CP_shelf', 26.8405)]",0
+"plate_M6_(37.5, 37.5)",handle,9,0,[],0
+"site_M6_(112.5, -112.5)",insertion,1,0,[],0
+"site_M6_(112.5, -112.5)",bit,1,0,[],0
+"site_M6_(112.5, -112.5)",late bit,605,0,[],0
+"site_M6_(112.5, -112.5)",handle,1,0,[],0
+"site_M6_(112.5, 112.5)",insertion,1,0,[],0
+"site_M6_(112.5, 112.5)",bit,1,0,[],0
+"site_M6_(112.5, 112.5)",late bit,605,0,[],0
+"site_M6_(112.5, 112.5)",handle,1,0,[],0
+mount_M4_0,insertion,11,0,[],0
+mount_M4_0,bit,11,0,[],0
+mount_M4_0,late bit,605,5,"[('H9_CP_logic_Pololu5671', 30.8269), ('H9_CP_logic_cap_5', 70.7385), ('H9_CP_shelf', 39.2699), ('H9_CP_Pi4B_2GB', 31.4159), ('H9_CP_Pi_RJ45', 264.3416)]",0
+mount_M4_0,handle,11,0,[],0
+mount_M4_1,insertion,11,0,[],0
+mount_M4_1,bit,11,0,[],0
+mount_M4_1,late bit,605,3,"[('H9_CP_shelf', 33.2815), ('H9_CP_Pi4B_2GB', 1.635), ('H9_CP_bridge', 2.0438)]",0
+mount_M4_1,handle,11,0,[],0
+mount_M4_2,insertion,11,0,[],0
+mount_M4_2,bit,11,0,[],0
+mount_M4_2,late bit,605,12,"[('H9_CP_mast_Pololu5671', 30.8269), ('H9_CP_mast_cap_4', 70.7385), ('H9_CP_shelf', 39.2699), ('H9_CP_Pi4B_2GB', 31.4159), ('H9_CP_Pi_radio', 29.1849), ('H9_CP_fan_M3x16_1', 27.0736), ('H9_CP_fan_nut_1', 11.8246), ('H9_CP_bridge', 27.2681), ('H9_CP_NF_A4x10_5V', 114.3395), ('H9_CP_fan_rotor', 0.1508), ('H9_opticV_duct', 145.9148), ('H9_opticV_fan_seal', 6.1107)]",0
+mount_M4_2,handle,11,0,[],0
+mount_M4_3,insertion,11,0,[],0
+mount_M4_3,bit,11,0,[],0
+mount_M4_3,late bit,605,10,"[('H9_CP_mast_Pololu5671', 30.8269), ('H9_CP_mast_cap_5', 70.7385), ('H9_CP_shelf', 39.2699), ('H9_CP_Pi4B_2GB', 31.4159), ('H9_CP_fan_M3x16_0', 27.0736), ('H9_CP_fan_nut_0', 11.8246), ('H9_CP_bridge', 27.2681), ('H9_CP_NF_A4x10_5V', 114.3395), ('H9_opticV_duct', 145.9148), ('H9_opticV_fan_seal', 6.1107)]",0
+mount_M4_3,handle,11,0,[],0
+mount_M4_4,insertion,11,0,[],0
+mount_M4_4,bit,11,0,[],0
+mount_M4_4,late bit,605,4,"[('H9_CP_shelf', 39.2699), ('H9_CP_Pi4B_2GB', 1.635), ('H9_CP_Pi_HDMI1', 10.7208), ('H9_CP_bridge', 2.0438)]",0
+mount_M4_4,handle,11,0,[],0
+mount_M4_5,insertion,11,0,[],0
+mount_M4_5,bit,11,0,[],0
+mount_M4_5,late bit,605,4,"[('H9_CP_logic_Pololu5671', 30.8269), ('H9_CP_logic_cap_4', 70.7385), ('H9_CP_shelf', 39.2699), ('H9_CP_Pi4B_2GB', 31.4159)]",0
+mount_M4_5,handle,11,0,[],0
+plate,"plate late shift (0, 0)",8,0,[],0
+plate,"plate late shift (0, 0.1)",8,0,[],0
+plate,"plate late shift (0, 0.25)",8,0,[],0
+plate,"plate late shift (0.15, 0)",8,0,[],0
+plate,"plate late shift (0.15, 0.1)",8,0,[],0
+plate,"plate late shift (0.15, 0.25)",8,0,[],0
+plate,"plate late shift (0.35, 0)",8,0,[],0
+plate,"plate late shift (0.35, 0.1)",8,0,[],0
+plate,"plate late shift (0.35, 0.25)",8,2,"[('plate_M6_(-37.5, -37.5)', 1.0215), ('plate_M6_(37.5, -37.5)', 1.0039)]",0
+plate,"plate late shift (0.55, 0)",8,4,"[('plate_M6_(-37.5, -37.5)', 1.4535), ('plate_M6_(-37.5, 37.5)', 1.4535), ('plate_M6_(37.5, -37.5)', 1.4535), ('plate_M6_(37.5, 37.5)', 1.4535)]",0
+plate,"plate late shift (0.55, 0.1)",8,2,"[('plate_M6_(-37.5, -37.5)', 5.0536), ('plate_M6_(37.5, -37.5)', 5.0475)]",0
+plate,"plate late shift (0.55, 0.25)",8,2,"[('plate_M6_(-37.5, -37.5)', 12.7626), ('plate_M6_(37.5, -37.5)', 12.7228)]",0

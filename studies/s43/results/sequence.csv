@@ -1,0 +1,103 @@
+stage,id,candidates,narrow,hits,objects,release
+corner43 early retainer,0,19,0,0,,0
+corner43 bottom recess,0,21,0,0,,0
+corner43 early retainer,1,19,0,0,,0
+corner43 bottom recess,1,21,0,0,,0
+corner43 early retainer,2,19,0,0,,0
+corner43 bottom recess,2,21,0,0,,0
+corner43 early retainer,3,19,0,0,,0
+corner43 bottom recess,3,21,0,0,,0
+corner43 early retainer,4,19,0,0,,0
+corner43 bottom recess,4,21,0,0,,0
+corner43 early retainer,5,19,0,0,,0
+corner43 bottom recess,5,21,0,0,,0
+drive A before B,4.65,25,1,0,,0
+drive B last,4.65,26,1,0,,0
+drive A before B,10,25,1,0,,0
+drive B last,10,26,1,0,,0
+B in after A,0,25,3,0,,0
+B in after A,0.25,25,3,0,,0
+B in after A,1,25,3,0,,0
+B in after A,3,25,3,0,,0
+B in after A,5,25,2,0,,0
+B in after A,10,25,1,0,,0
+B in after A,16,25,1,0,,0
+B in after A,25,25,1,0,,0
+B in after A,50,25,0,0,,0
+B in after A,90,25,0,0,,0
+A in before B,0,24,4,0,,0
+A in before B,0.25,24,4,0,,0
+A in before B,1,24,4,0,,0
+A in before B,3,24,4,0,,0
+A in before B,5,24,2,0,,0
+A in before B,10,24,1,0,,0
+A in before B,16,24,1,0,,0
+A in before B,25,24,1,0,,0
+A in before B,50,24,0,0,,0
+A in before B,90,24,0,0,,0
+pin railA loss0 axis0,-0.8,8,2,2,bolt1=1.25372 bolt2=1.25372,0
+pin railA loss0 axis0,0.8,8,2,2,bolt1=1.25373 bolt2=1.25373,0
+pin railA loss0 axis1,-0.8,8,2,2,bolt1=2.32588 bolt2=2.32588,0
+pin railA loss0 axis1,0.8,8,2,2,bolt1=2.32588 bolt2=2.32588,0
+pin railA loss0 axis2,up,8,4,2,washer1=9.02574 washer2=9.02574,0
+pin railA loss1 axis0,-0.8,8,2,2,bolt0=1.25372 bolt2=1.25372,0
+pin railA loss1 axis0,0.8,8,2,2,bolt0=1.25373 bolt2=1.25373,0
+pin railA loss1 axis1,-0.8,8,2,2,bolt0=2.32588 bolt2=2.32588,0
+pin railA loss1 axis1,0.8,8,2,2,bolt0=2.32588 bolt2=2.32588,0
+pin railA loss1 axis2,up,8,4,2,washer0=9.02574 washer2=9.02574,0
+pin railA loss2 axis0,-0.8,8,2,2,bolt0=1.25372 bolt1=1.25372,0
+pin railA loss2 axis0,0.8,8,2,2,bolt0=1.25373 bolt1=1.25373,0
+pin railA loss2 axis1,-0.8,8,2,2,bolt0=2.32588 bolt1=2.32588,0
+pin railA loss2 axis1,0.8,8,2,2,bolt0=2.32588 bolt1=2.32588,0
+pin railA loss2 axis2,up,8,4,2,washer0=9.02574 washer1=9.02574,0
+pin railA loss3 axis0,-0.8,12,3,3,bolt0=1.25372 bolt1=1.25372 bolt2=1.25372,0
+pin railA loss3 axis0,0.8,12,3,3,bolt0=1.25373 bolt1=1.25373 bolt2=1.25373,0
+pin railA loss3 axis1,-0.8,12,3,3,bolt0=2.32588 bolt1=2.32588 bolt2=2.32588,0
+pin railA loss3 axis1,0.8,12,3,3,bolt0=2.32588 bolt1=2.32588 bolt2=2.32588,0
+pin railA loss3 axis2,up,12,6,3,washer0=9.02574 washer1=9.02574 washer2=9.02574,0
+pin railB loss0 axis0,-0.8,8,2,2,bolt4=2.32588 bolt5=2.32588,0
+pin railB loss0 axis0,0.8,8,2,2,bolt4=2.32588 bolt5=2.32588,0
+pin railB loss0 axis1,-0.8,8,2,2,bolt4=1.25372 bolt5=1.25372,0
+pin railB loss0 axis1,0.8,8,2,2,bolt4=1.25373 bolt5=1.25373,0
+pin railB loss0 axis2,up,8,4,2,washer4=9.02574 washer5=9.02574,0
+pin railB loss1 axis0,-0.8,8,2,2,bolt3=2.32588 bolt5=2.32588,0
+pin railB loss1 axis0,0.8,8,2,2,bolt3=2.32588 bolt5=2.32588,0
+pin railB loss1 axis1,-0.8,8,2,2,bolt3=1.25372 bolt5=1.25372,0
+pin railB loss1 axis1,0.8,8,2,2,bolt3=1.25373 bolt5=1.25373,0
+pin railB loss1 axis2,up,8,4,2,washer3=9.02574 washer5=9.02574,0
+pin railB loss2 axis0,-0.8,8,2,2,bolt3=2.32588 bolt4=2.32588,0
+pin railB loss2 axis0,0.8,8,2,2,bolt3=2.32588 bolt4=2.32588,0
+pin railB loss2 axis1,-0.8,8,2,2,bolt3=1.25372 bolt4=1.25372,0
+pin railB loss2 axis1,0.8,8,2,2,bolt3=1.25373 bolt4=1.25373,0
+pin railB loss2 axis2,up,8,4,2,washer3=9.02574 washer4=9.02574,0
+pin railB loss3 axis0,-0.8,12,3,3,bolt3=2.32588 bolt4=2.32588 bolt5=2.32588,0
+pin railB loss3 axis0,0.8,12,3,3,bolt3=2.32588 bolt4=2.32588 bolt5=2.32588,0
+pin railB loss3 axis1,-0.8,12,3,3,bolt3=1.25372 bolt4=1.25372 bolt5=1.25372,0
+pin railB loss3 axis1,0.8,12,3,3,bolt3=1.25373 bolt4=1.25373 bolt5=1.25373,0
+pin railB loss3 axis2,up,12,6,3,washer3=9.02574 washer4=9.02574 washer5=9.02574,0
+panel43 early retainer,0,9,0,0,,0
+panel43 bottom recess,0,11,0,0,,0
+panel43 early retainer,1,9,0,0,,0
+panel43 bottom recess,1,11,0,0,,0
+panel43 early retainer,2,9,0,0,,0
+panel43 bottom recess,2,11,0,0,,0
+pin sample230 loss0 axis0,-0.8,4,2,2,bolt1=1.05943 bolt2=1.05943,0
+pin sample230 loss0 axis0,0.8,4,2,2,bolt1=1.05955 bolt2=1.05955,0
+pin sample230 loss0 axis1,-0.8,4,2,2,bolt1=1.22109 bolt2=1.22109,0
+pin sample230 loss0 axis1,0.8,4,2,2,bolt1=1.22109 bolt2=1.22109,0
+pin sample230 loss0 axis2,up,4,4,2,washer1=9.57721 washer2=9.57721,0
+pin sample230 loss1 axis0,-0.8,4,2,2,bolt0=1.05943 bolt2=1.05943,0
+pin sample230 loss1 axis0,0.8,4,2,2,bolt0=1.05955 bolt2=1.05955,0
+pin sample230 loss1 axis1,-0.8,4,2,2,bolt0=1.22109 bolt2=1.22109,0
+pin sample230 loss1 axis1,0.8,4,2,2,bolt0=1.22109 bolt2=1.22109,0
+pin sample230 loss1 axis2,up,4,4,2,washer0=9.57721 washer2=9.57721,0
+pin sample230 loss2 axis0,-0.8,4,2,2,bolt0=1.05943 bolt1=1.05943,0
+pin sample230 loss2 axis0,0.8,4,2,2,bolt0=1.05955 bolt1=1.05955,0
+pin sample230 loss2 axis1,-0.8,4,2,2,bolt0=1.22109 bolt1=1.22109,0
+pin sample230 loss2 axis1,0.8,4,2,2,bolt0=1.22109 bolt1=1.22109,0
+pin sample230 loss2 axis2,up,4,4,2,washer0=9.57721 washer1=9.57721,0
+pin sample230 loss3 axis0,-0.8,6,3,3,bolt0=1.05943 bolt1=1.05943 bolt2=1.05943,0
+pin sample230 loss3 axis0,0.8,6,3,3,bolt0=1.05955 bolt1=1.05955 bolt2=1.05955,0
+pin sample230 loss3 axis1,-0.8,6,3,3,bolt0=1.22109 bolt1=1.22109 bolt2=1.22109,0
+pin sample230 loss3 axis1,0.8,6,3,3,bolt0=1.22109 bolt1=1.22109 bolt2=1.22109,0
+pin sample230 loss3 axis2,up,6,6,3,washer0=9.57721 washer1=9.57721 washer2=9.57721,0

@@ -1,0 +1,14 @@
+Plate at axis -140 -78 all 13 mm of D5 witness still occupied 255.2544
+Plate at axis -140 0 all 13 mm of D5 witness still occupied 255.2544
+Plate at axis -140 78 all 13 mm of D5 witness still occupied 255.2544
+Plate at axis 140 -78 all 13 mm of D5 witness still occupied 255.2544
+Plate at axis 140 0 all 13 mm of D5 witness still occupied 255.2544
+Plate at axis 140 78 all 13 mm of D5 witness still occupied 255.2544
+N40 X 0 5mm reserve outward sweep, min 0.0 mm to J11_SL_panel contacts ['J11_SL_panel', 'J11_SR_panel'] X+ excess over modeled side skins 3.32
+N40 X 2 5mm reserve outward sweep, min 0.72 mm to J11_SL_panel contacts [] X+ excess over modeled side skins 5.32
+N40 X 4 5mm reserve outward sweep, min 2.72 mm to J11_SL_panel contacts [] X+ excess over modeled side skins 7.32
+N40 X 6 5mm reserve outward sweep, min 4.72 mm to J11_SL_panel contacts [] X+ excess over modeled side skins 9.32
+N50 X 0 5mm reserve outward sweep, min 0.0 mm to J11_SL_panel contacts ['J11_SL_panel', 'J11_SR_panel'] X+ excess over modeled side skins 2.32
+N50 X 2 5mm reserve outward sweep, min 1.493662 mm to J11_SR_panel contacts [] X+ excess over modeled side skins 4.32
+N50 X 4 5mm reserve outward sweep, min 3.486139 mm to J11_SL_panel contacts [] X+ excess over modeled side skins 6.32
+N50 X 6 5mm reserve outward sweep, min 3.716 mm to J11_TL_panel contacts [] X+ excess over modeled side skins 8.32

@@ -1,0 +1,21 @@
+(247, 148, 313) growth 0 outward 0 nearest F39_lug-1 mm 10.0 contacts 0 examples []
+(247, 148, 313) growth 0 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(247, 148, 313) growth 5 outward 0 nearest F39_lug-1 mm 5.0 contacts 0 examples []
+(247, 148, 313) growth 5 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(250, 155, 315) growth 0 outward 0 nearest F39_lug-1 mm 10.0 contacts 0 examples []
+(250, 155, 315) growth 0 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(250, 155, 315) growth 5 outward 0 nearest F39_lug-1 mm 5.0 contacts 0 examples []
+(250, 155, 315) growth 5 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(270, 170, 300) growth 0 outward 0 nearest F39_lug-1 mm 10.0 contacts 0 examples []
+(270, 170, 300) growth 0 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(270, 170, 300) growth 5 outward 0 nearest F39_lug-1 mm 5.0 contacts 0 examples []
+(270, 170, 300) growth 5 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(265, 185, 290) growth 0 outward 0 nearest F39_lug-1 mm 10.0 contacts 0 examples []
+(265, 185, 290) growth 0 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(265, 185, 290) growth 5 outward 0 nearest F39_lug-1 mm 5.0 contacts 0 examples []
+(265, 185, 290) growth 5 outward 500 nearest Fit_T8_U1_front_L mm 0.0 contacts 2 examples ['Fit_T8_U1_front_L', 'Fit_T8_U1_front_R']
+(247, 148, 313) two skins omitted, all hardware retained, 5 growth, 500 outward F39_lug-1 5.0 0
+(250, 155, 315) two skins omitted, all hardware retained, 5 growth, 500 outward F39_lug-1 5.0 0
+(270, 170, 300) two skins omitted, all hardware retained, 5 growth, 500 outward F39_lug-1 5.0 0
+(265, 185, 290) two skins omitted, all hardware retained, 5 growth, 500 outward F39_lug-1 5.0 0
+No physical part, pack rotation, structural suitability, existing equipment fit, lift, wiring or battery handling is proposed or approved.

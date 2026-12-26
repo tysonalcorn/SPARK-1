@@ -1,0 +1,18 @@
+scenario,id,qty,unit,unit_usd,extended_usd,source,condition,recorded_utc,canonical,release
+Mobile MP,MP-400 standard turnkey,1,platform,TBD,TBD,https://neobotix-robots.com/en/products/mobile-robots/mobile-robot-mp-400/index.html,OEM supply only. US landed price and configuration TBD,2026-12-26,EXCLUDED,0
+Mobile RB,RB-1 BASE,1,platform,TBD,TBD,https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-1BASE_2024_EN.pdf,Alternate commercial base. Confirm current availability,2026-12-26,EXCLUDED,0
+Mobile LD60,37032-00000,1,platform,40459.00,40459.00,https://www.kingbarcode.com/37032-00000,Listing only. Base without docking kit. Separate battery required. Backorder reference,2026-12-26,EXCLUDED,0
+Mobile LD90,37042-00000,1,platform,40459.00,40459.00,https://www.kingbarcode.com/37042-00000,Listing only. Base without docking kit. Separate battery required. Backorder reference,2026-12-26,EXCLUDED,0
+Mobile LD250,37222-00000,1,platform,57191.00,57191.00,https://www.kingbarcode.com/37222-00000,Listing only. Base without docking kit. Separate battery required. Backorder reference,2026-12-26,EXCLUDED,0
+LD option,20452-700,1,battery,TBD,TBD,https://robotics.omron.com/wp-content/uploads/2026/02/I828-E-19_Autonomous_Mobile_Robot_LD_Series_RevT.pdf,One matched pack per selected LD. LD alternatives mutually exclusive,2026-12-26,EXCLUDED,0
+MP gauge,24277,1,12 x 24 in blank,282.36,282.36,https://www.onlinemetals.com/en/buy/aluminum/0-625-aluminum-plate-6061-t651-domestic/pid/24277,One 330 x 290 x 13 machined gauge from 15.875 stock. 6061-T651,2026-12-26,EXCLUDED,0
+MP gauge,31312520,4,each,0.17,0.68,https://www.fastener-warehouse.com/Socket-Head-Cap-Screw-Grade-129-p/31312520.htm,M5x20 class 12.9 SHCS comparison. No rated tapped engagement,2026-12-26,EXCLUDED,0
+MP gauge,20-2020,1764,mm,TBD,TBD,https://8020.net/20-2020.html,Four 441 mm posts replacing four 657 mm posts. Section and machining on hold,2026-12-26,EXCLUDED,0
+MP gauge,Qualified interface,TBD,lot,TBD,TBD,adapter.py,Turnkey rail drawing and mating hardware plus independent support and engineered joint remain open,2026-12-26,EXCLUDED,0
+Shop A,80/20 Builds,1,quote lot,TBD,TBD,https://8020.net/8020-builds,Preferred factory assembly review of one detached layer. No outreach. No certification assumption,2026-12-26,EXCLUDED,0
+Shop B,500608,1,table,745.00,745.00,https://www.toolnut.com/products/festool-500608-mft-3-multifunction-table-basic,S42 M1 corroboration only. Exclude from device totals,2026-12-26,EXCLUDED,0
+Shop B,KLI20-MFT-SET,2,two-pack,62.99,125.98,https://www.woodcraft.com/products/bessey-6-ratcheting-lever-clamp-for-20-mm-mft-style-table-2-piece,S42 M2 alternate retailer. Four clamps. Do not sum with M2,2026-12-26,EXCLUDED,0
+Shop C,ArcFlat,1,block,775.00,775.00,https://www.langmuirsystems.com/pages/arcflat,Shop comparison. Structural support and mounting separate,2026-12-26,EXCLUDED,0
+Shop C,UDN5150,4,each,22.40,89.60,https://www.stronghandtools.com/products/inserta-clamps,T-handle compare 82.6 throat. No clamp approval,2026-12-26,EXCLUDED,0
+Shop all,Captive bed and hardware,TBD,lot,TBD,TBD,shop.py,Guards support restraint metrology and handling to qualify,2026-12-26,EXCLUDED,0
+Energy alternate,ABL-048060P,1,pack,1239.99,1239.99,https://www.aegisbattery.com/products/aegis-48v-60ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,EE41 N60 comparison only. No OEM substitution or installation assumed,2026-12-26,EXCLUDED,0

@@ -1,0 +1,13 @@
+# S42 tabletop review
+
+**Hold both samples.** The 38.1 mm flat top supports each unjoined rail vertically at the nominal position. It does not provide independent lateral retention. This is a geometric loss-of-grip test. It does not predict the force needed to slide a clamped part.
+
+The exact BREP files have 28 corner and 29 seat bodies with valid solids and matching ordered bounds. Before any parts are joined, keep the two clamps per rail, cauls, flat top and other loose rail where present. Give no credit to friction, human restraint, or a future screw. A full rectangular translation envelope clears to 28.9 mm outward along −Z for corner A, −Y for B and −X for the seat. Face contact is allowed. The two cauls lose projected bearing after 20 mm. At 25 mm the loose rail center of mass reaches the edge. At 26 mm it lies beyond the edge without a positive-volume clash. The bars engage at 29 mm, confirmed by both hits at 29.1 mm. A rail can tip before the bars arrest its travel. These are pure-translation and uniform-density witnesses. No drop or rotation dynamics are inferred.
+
+The full 20 mm rail footprint must move less than 15 mm outward to stay inside the top, even at nominal tolerances. Require a separately restrained nest with side and end stops, independent vertical retention and a loose-hardware catch. Verify the actual margin under tilt, contact loss, jaw deflection, substrate movement and disturbances. No rating or safe allowable travel follows from the 15 mm geometric bound. A second clamp on the same smooth faces does not close this failure path.
+
+The 32 nominal tool and coupon comparisons reproduce. A straight cylindrical gauge 34 mm long starting at 27.64 mm on either corner axis clears at Ø19.8 and hits the worktop at Ø20.2. At Ø20 the theoretical plane margin is zero. This is a sensitivity check for the tool body, with no hand allowance or claim of a specific driver. Recheck the real grip, path and swept hand volume against any nest.
+
+The four combinations of rail and yaw sign tested at 6.75° hit the tab before hitting the slot wall. At 6.50° the positive volume is only 0.000007374 mm³, below a 0.00001 mm³ screen. The independent screw projection reproduces 36 conflicts among 144 cases. Both actual screw solids interfere at 0.10 mm lateral bias and 0.5° tilt. Require supplier dimensional limits, nut restraint, proof of the fastener stack and controlled tool access before even a limited first article is considered.
+
+Run `python3 -B tabletop/check.py` at the review root with CadQuery 2.7.0. The input archive, evidence and output are local digital records only.
