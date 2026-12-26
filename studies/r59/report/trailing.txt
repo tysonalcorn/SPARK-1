@@ -1,0 +1,17 @@
+grade 0 circle drop 0.04534 mm, grip 0.533381 free 0.522651, shortage -20.027 N governing dx dy t side 24 -24 -2 L
+  critical-side F/R ground verticals 160.88 274.80 N
+grade 0 stack drop 1.82387 mm, grip 0.599083 free 0.586515, shortage -0.302 N governing dx dy t side -24 24 2 R
+  critical-side F/R ground verticals 189.00 348.71 N
+all-phase LP bracket 1.84473..1.84521 mm
+critical drop 1.84963, extra over circle 1.80429 mm
+one change only, rigid vertical lip at fixed gap 8.0447 mm, gap at fixed lip 48.8595 mm
+grade 0.02 circle drop 0.04534 mm, grip 0.592049 free 0.568683, shortage -2.591 N governing dx dy t side -24 24 2 R
+  critical-side F/R ground verticals 173.27 364.33 N
+grade 0.02 stack drop 1.82387 mm, grip 0.662975 free 0.635458, shortage 22.624 N governing dx dy t side -24 -24 2 R
+  critical-side F/R ground verticals 207.94 439.83 N
+all-phase LP bracket 0.23779..0.23828 mm
+critical drop 0.23808, extra over circle 0.19274 mm
+one change only, rigid vertical lip at fixed gap 6.5420 mm, gap at fixed lip 35.4151 mm
+critical effective radius 67.8566 mm if other dimensions unchanged
+grade at fixed lip and gap 0.022666
+Four-contact necessary traction check only. No deformable tire, diagonal edge, torque transient or service approval.

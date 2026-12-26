@@ -1,0 +1,43 @@
+Signed kg changes from S53 110.79892847
+ S54 EE56 -0.367
+ S54 bearings 0.0082
+ S54 fork 0.34788961
+ S54 retired -1.50507539
+ S54 slider 1.21264212
+ G56 same EE56 controller allocation plus mechanical change 0.36649353
+S54 park_test L32 kg 110.495585
+  F kg 107.812109, no 367g credit 108.179109, last with +2 kg inside 110 allows 4.955223 kg/station
+  F34 kg 107.824208, no 367g credit 108.191208, last with +2 kg inside 110 allows 4.952198 kg/station
+  R34B kg 110.416978, no 367g credit 110.783978, last with +2 kg inside 110 allows 4.304005 kg/station
+G56 park_test L32 kg 110.798422
+  F kg 108.114946, no 367g credit 108.481946, last with +2 kg inside 110 allows 4.879513 kg/station
+  F34 kg 108.127045, no 367g credit 108.494045, last with +2 kg inside 110 allows 4.876489 kg/station
+  R34B kg 110.719816, no 367g credit 111.086816, last with +2 kg inside 110 allows 4.228296 kg/station
+129 study groups, 59 EE56 matches, quantity changes [('TBOLT', '8', '4 ea')]
+Nested EE56 USD, S54 USD, S54 GBP, all partial, no procurement: 2613.73 2691.53 2.28
+E-WH-S 4 ea 8 linked occurrences
+E-FMNT 2 ea 0 linked occurrences
+E-CHOLDER 2 ea 0 linked occurrences
+skin-reinstate 2 2 linked occurrences
+E-AX 4 set 0 linked occurrences
+controller 16 gauges with conflicts early/late/skin off: 16 16 16
+fork 8 gauges with conflicts early/late/skin off: 0 0 0
+loaded 8 gauges with conflicts early/late/skin off: 8 8 8
+rail 8 gauges with conflicts early/late/skin off: 0 0 0
+restore56.3 2 gauges with conflicts early/late/skin off: 0 2 0
+restore57.0 2 gauges with conflicts early/late/skin off: 0 2 1
+TEQtool 4 gauges with conflicts early/late/skin off: 0 0 0
+poses 96 clear slides, 11/16 tilted bind
+s54_poses 96 clear slides, 11/16 tilted bind
+6004 conditional radial bound with thrust moment 1097.72 N, ratio 3.0245
+47 mm thrust arm, simple 20 mm shaft chord, estimated inboard slope 1.6216 arcmin
+2 arcmin illustrative budget would leave 4.95 um across 45mm before bore and bearing tolerances
+G56raised both arm treads lost, stroke 0 mm. Face hits 0 of 64 witness RB_face 0.33746241 mm
+G56raised both arm treads lost, stroke 2 mm. Face hits 64 of 64 witness RF_face -0.96374205 mm
+G56raised split grip at 2%, 0.05g service 27 of 27 margin N 26.1496822
+G56raised split grip at 2%, 0.05g A 27 of 27 margin N 8.68930932
+G56raised split grip at 2%, 0.05g B 0 of 27 margin N -33.58597842
+G56raised split grip at 2%, 0.05g RF_open 0 of 27 margin N -33.58597842
+G56raised split grip at 2%, 0.05g jam_RF 0 of 27 margin N -65.47689298
+G56raised split grip at 2%, 0.05g arm_side 0 of 27 margin N -45.47367099
+No rating, purchase, build, operation or release.

@@ -1,0 +1,21 @@
+S54.zip 2466 solids; B53_arm 348653.39304 mm3
+  end 1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end 1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+  end -1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end -1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+S54-K.zip 2471 solids; B53_arm 348653.39304 mm3
+  end 1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end 1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+  end -1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end -1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+system.zip 2480 solids; B53_arm 348653.39304 mm3
+  end 1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end 1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+  end -1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end -1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+raised.zip 2480 solids; B53_arm 348653.39304 mm3
+  end 1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end 1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+  end -1 axle 40.5 mm from lip, height 6.35 mm, tire 5.4425 mm clear, beam overlap 0.00000 mm3
+  end -1 axle 40.5 mm from lip, height 12.70 mm, tire 0.1679 mm clear, beam overlap 113.40000 mm3
+One sufficient counterexample for each end. No inferred safe approach at lesser heights.

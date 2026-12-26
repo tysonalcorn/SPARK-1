@@ -1,0 +1,39 @@
+Delay 1 active min 528.379 U/D total Ah 44.957 / 42.279 U/D Wh 2097.8 / 1974.9
+same legs, cold monotone fresh-pack bound min charge 352.29 incl work 880.66
+absolute optimistic charge min at 54.6 V 273.86, cold OCV budget Wh 717.66, cold charge min 326.02, total min 854.40
+Delay 2 active min 528.379 U/D total Ah 44.991 / 42.304 U/D Wh 2097.8 / 1974.9
+same legs, cold monotone fresh-pack bound min charge 352.69 incl work 881.07
+absolute optimistic charge min at 54.6 V 273.86, cold OCV budget Wh 717.66, cold charge min 326.02, total min 854.40
+Delay 3 active min 528.379 U/D total Ah 44.958 / 42.277 U/D Wh 2097.8 / 1974.9
+same legs, cold monotone fresh-pack bound min charge 352.30 incl work 880.68
+absolute optimistic charge min at 54.6 V 273.86, cold OCV budget Wh 717.66, cold charge min 326.02, total min 854.40
+Delay 4 active min 528.379 U/D total Ah 44.986 / 42.241 U/D Wh 2097.8 / 1974.9
+same legs, cold monotone fresh-pack bound min charge 352.64 incl work 881.02
+absolute optimistic charge min at 54.6 V 273.86, cold OCV budget Wh 717.66, cold charge min 326.02, total min 854.40
+U continuous extra DC allowance at its limiting delayed leg, same input on pulses 33.722 W, field 4
+D continuous extra DC allowance at its limiting delayed leg, same input on pulses 31.497 W, field 2
+eligible delay assignments within four, worst rails
+mobile 2 4 U 13.3170 D 13.2575 Vmin 41.5816
+mobile 8 4 U 14.1404 D 14.7052 Vmin 40.8530
+base 2 4 U 14.3037 D 14.0306 Vmin 41.1796
+base 8 3 U 15.1363 D 15.4914 Vmin 40.4246
+calendar replays 128
+pairs 1 planning 1474.2..1497.5 min, slow 1995.6..2024.8 min
+pairs 2 planning 787.0..837.9 min, slow 1036.9..1092.9 min
+pairs 3 planning 618.4..618.4 min, slow 738.2..794.3 min
+pairs 4 planning 618.4..618.4 min, slow 663.4..663.4 min
+No release. Calendar equality is conditional on equipment, staff, support sites, transfer time and independent charging capacity.
+Rebuild the stationary service room variant using the recorded six phases of a lift ride
+base side 2 delay 1 active 583.05 min charge optimistic 398.28 total 981.32
+base side 2 delay 2 active 583.05 min charge optimistic 398.95 total 982.00
+base side 2 delay 3 active 583.05 min charge optimistic 398.82 total 981.86
+base side 2 delay 4 active 583.05 min charge optimistic 398.90 total 981.95
+base side 2 U extra battery watts 18.556 field 4
+base side 2 D extra battery watts 18.356 field 2
+base side 8 delay 1 active 619.05 min charge optimistic 427.47 total 1046.51
+base side 8 delay 2 active 619.05 min charge optimistic 428.25 total 1047.30
+base side 8 delay 3 active 619.05 min charge optimistic 428.13 total 1047.17
+base side 8 delay 4 active 619.05 min charge optimistic 428.10 total 1047.14
+base side 8 U extra battery watts 6.256 field 2
+base side 8 D extra battery watts -1.663 field 2
+Each case has one 30 minute wait, no delay on every stop. No energized or autonomous qualification.

@@ -1,0 +1,24 @@
+installed57 76 identified solids
+withdrawn57 76 identified solids
+fixture57 14 identified solids
+D 37 final tray y 377.0 473.0
+left engaged at drop 0.00 mm, projected first .01 mm area 3647.30 mm2
+right engaged at drop 0.00 mm, projected first .01 mm area 3840.00 mm2
+backup1 engaged at drop 1.00 mm, projected first .01 mm area 2688.00 mm2
+backup2 engaged at drop 1.00 mm, projected first .01 mm area 2586.66 mm2
+rail tilt overlap 3536.8790 mm3 at -0.35 degrees
+tilt using 1 mm backup gap at tray edge 0.27949 degrees, maximum angular envelope only
+  backup tilt 0.2795 degrees: 0.000000 mm3 overlap
+  backup tilt 0.2895 degrees: 3.547090 mm3 overlap
+pack center reaches external bank mm 62.0
+U 39 final tray y -593.0 -437.0
+left engaged at drop 0.00 mm, projected first .01 mm area 6047.30 mm2
+right engaged at drop 0.00 mm, projected first .01 mm area 6240.00 mm2
+backup1 engaged at drop 1.00 mm, projected first .01 mm area 4368.00 mm2
+backup2 engaged at drop 1.00 mm, projected first .01 mm area 4266.66 mm2
+rail tilt overlap 6965.0895 mm3 at 0.35 degrees
+tilt using 1 mm backup gap at tray edge 0.21621 degrees, maximum angular envelope only
+  backup tilt 0.2162 degrees: 0.000000 mm3 overlap
+  backup tilt 0.2262 degrees: 7.585452 mm3 overlap
+pack center reaches external bank mm 92.0
+No reaction or independent support qualification. Each contact check isolates the corresponding witness.

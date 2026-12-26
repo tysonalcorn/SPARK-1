@@ -1,0 +1,17 @@
+S54 bodies, mapped, inherited, unmapped groups 2466 358 2108 39
+terrain rigid lost drive at 33 of 187 uphill force rows 182
+terrain free lost drive at 0 of 187 uphill force rows 187
+terrain short lost drive at 4 of 187 uphill force rows 187
+terrain stuck lost drive at 33 of 187 uphill force rows 184
+terrain drag lost drive at 0 of 187 uphill force rows 187
+terrain edge lost drive at 0 of 187 uphill force rows 187
+S54 RF loss, slider travel 0 J 0.72363, single 2mm ramp 1688.5 N
+S54 RF loss, slider travel 4.6 J 2.86177, single 2mm ramp 3298.0 N
+K-screen stroke mm 0 tire losses 1 metal contact 6 of 36
+K-screen stroke mm 0 tire losses 2 metal contact 33 of 36
+K-screen stroke mm 0.5 tire losses 1 metal contact 17 of 36
+K-screen stroke mm 0.5 tire losses 2 metal contact 33 of 36
+K-screen stroke mm 2 tire losses 1 metal contact 17 of 36
+K-screen stroke mm 2 tire losses 2 metal contact 36 of 36
+K RF at nominal CG, no crush 0.609863 mm, 0.5 mm crush -0.177955 mm. If all 2.8752 J went into one linear 0.5 mm absorber, peak before further fall work 11500.8 N
+Displacement and energy path are model variables. This is neither a stroke allowance nor an arrest rating.

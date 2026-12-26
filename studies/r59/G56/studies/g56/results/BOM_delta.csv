@@ -1,0 +1,27 @@
+use,part,qty,method,IDs,note,source,USD,pack,extended_USD,status,release
+G56,"6061 T6 square tube 1.5 x .1875 in wall, cut 470 mm, drill both faces",1,buy/machine,K56_bar,"replaces prior geometry, use delta rows once",https://www.onlinemetals.com/en/buy/aluminum/1-5-x-0-1875-aluminum-square-tube-6061-t6-extruded/pid/18016,35.0,24 in length,35.0,comparison only,0
+G56,"220 x 270 x 16 mm 6061 blank, retain S53 peripheral features",1,replace,K56_plate,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,ISO 4762 M8 x 120 class 12.9 geometry comparison,4,buy,K56_L0_bolt K56_L1_bolt K56_R0_bolt K56_R1_bolt,"replaces prior geometry, use delta rows once",https://www.fmwfasteners.com/products/m8-1-25-x-120-socket-cap-screw-12-9-alloy-plain-din-912,TBD,each,TBD,comparison only,0
+G56,"Hardened 8.4 x 16 x 1.6 mm seat, hardness TBD",8,buy,K56_L0_top K56_L0_low K56_L1_top K56_L1_low K56_R0_top K56_R0_low K56_R1_top K56_R1_low,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,M8 x 1.25 AF13 8.4 max matching class and locking TBD,4,buy,K56_L0_nut K56_L1_nut K56_R0_nut K56_R1_nut,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,"L/R bored 28.075 x 35, suit measured tube internal height",2,machine,K56_L_crush K56_R_crush,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,L/R drilled 34 x 35 x 55.9 post,2,machine,K56_L_post K56_R_post,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,Front fork 82 x 58 x 53 envelope,1,machine,F56_fork,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,TR 622102 front roller,1,reuse,F56_TR622102,"replaces prior geometry, use delta rows once",https://www.tellurerota.com/static/PDF/PDF_EN/scheda_tecnica_622102_en.pdf,TBD,each,TBD,comparison only,0
+G56,Front roller spacers,2,reuse,F56_spacer0 F56_spacer1,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,front axle pin,1,reuse,F56_pin,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,front axle disc,1,reuse,F56_disc,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,front axle M6,1,reuse,F56_M6,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,6061 bearing carrier w/ internal groove,1,replace,B56_barrel,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,"ground 41.75 OD 37.5 ID shim, 1 mm nominal",1,select,B56_thrust,"replaces prior geometry, use delta rows once",TBD,TBD,each,TBD,comparison only,0
+G56,DIN472-042 internal ring,1,buy,B56_DIN472_042,"replaces prior geometry, use delta rows once",https://www.americanring.com/products/snap-ring.aspx?item=DIN472-042&units=metric,TBD,each,TBD,comparison only,0
+G56R,"Backup axle fork, 32 x 70.35 x 67 mm",2,replace,M53_L_fork M53_R_fork,"new billet matched at Z45.75, do not elongate bores",TBD,TBD,each,TBD,comparison only,0
+retained,SKF 6004-2Z,2,reuse,B53_6004_0 B53_6004_1,20 x 42 x 12,https://us.rs-online.com/product/skf/6004-2z/73219755/,38.9,each,77.8,comparison only,0
+retained,eWheel S 400 W GA05,4,reservation,LF RF LB RB,5 kg each assumption only,https://b-drives.com/en/ewheel-agv/,TBD,each,TBD,comparison only,0
+retained,HTH 80x30/12-27K,2,reuse,M53_L_HTH M53_R_HTH,verify loaded radius and keeper,https://www.blickle.com/product/hth-80x30-12-27k-467142,TBD,each,TBD,comparison only,0
+alternate,SKF 6303-2Z,2,exclude,windows,span and shaft incompatible,https://www.bearingsrus.com/6303-zz-skf,17.73,each,35.46,comparison only,0
+alternate,C-Flex ID-30,2,exclude,windows,external clamping and catch absent,https://c-flex.com/wp-content/uploads/2025/03/ID-30-Specification-Sheet.pdf,TBD,each,TBD,comparison only,0
+alternate,C-Flex JD-30,2,exclude,windows,external clamping and catch absent,https://c-flex.com/wp-content/uploads/2025/03/JD-30-Specification-Sheet.pdf,TBD,each,TBD,comparison only,0
+alternate,ACE MC225EUMH2,2,exclude,none,12 mm stroke impossible,https://www.ace-ace.com/com/products/automation-control/miniature-shock-absorbers/mc150-to-mc600/mc225eum.html,TBD,each,TBD,comparison only,0
+alternate,ROBA-stop M 891.01,4,exclude,none,brake outside power and packaging evidence,https://www.mayr.com/en/products/safety-brakes/industrial-brakes/roba-stop-m~55,TBD,each,TBD,comparison only,0
+alternate,BFK551-05,4,exclude,none,brake outside power and packaging evidence,https://www.kendrion.com/en/productfinder/group/product/brakes/33008175,TBD,each,TBD,comparison only,0

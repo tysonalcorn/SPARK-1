@@ -1,0 +1,7 @@
+Motor rpm 243.896, nominal torque efficiency 0.89902, torque at 65 pct 24.5824 Nm
+Conditional error 2.630437 Arms assuming 40 A peak full scale and sinusoidal conversion
+eta 0.65 demand 5.310127 Arms, allowed error 1.144936 Arms, empty intervals 662/884
+eta 0.50 demand 6.903165 Arms, allowed error 0.348417 Arms, empty intervals 833/884
+Cold coil 1.15356 A vs OUT0 PNP 1.5 A, supply margin 11.961 W
+Wheel brake equivalent 1285.71 N vs assumed equal support grip 161.87 N
+No release. No dynamic, transient or independent restraint credit.

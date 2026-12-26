@@ -1,0 +1,2467 @@
+id,module,mapped_delta,scope,release
+G9_L_cap0,panels-base,,"legacy shape, no unit procurement inference",0
+G9_L_cap1,panels-base,,"legacy shape, no unit procurement inference",0
+G9_L_spacer0,panels-base,,"legacy shape, no unit procurement inference",0
+G9_L_spacer1,panels-base,,"legacy shape, no unit procurement inference",0
+G9_R_cap0,panels-base,,"legacy shape, no unit procurement inference",0
+G9_R_cap1,panels-base,,"legacy shape, no unit procurement inference",0
+G9_R_spacer0,panels-base,,"legacy shape, no unit procurement inference",0
+G9_R_spacer1,panels-base,,"legacy shape, no unit procurement inference",0
+IO14_C1,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_back0,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_back1,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_back2,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_back3,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_head0,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_head1,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_head2,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_head3,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_post0,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_post1,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_post2,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_post3,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_seat0,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_seat1,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_seat2,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_seat3,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_skin_L,panels-body,,"legacy shape, no unit procurement inference",0
+IO14_S_skin_R,panels-body,,"legacy shape, no unit procurement inference",0
+IO14_S_yoke,frame-body,,"legacy shape, no unit procurement inference",0
+P9_L_back0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_back1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_back2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_back3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_hex0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_hex1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_hex2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_inner0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_inner1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_inner2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_lid0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_lid1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_lid2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_lid3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_mid11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_nose11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_outer0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_outer1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_outer2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_rail,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_stop0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_stop1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_stop2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_stop3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_L_tail11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_back0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_back1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_back2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_back3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_hex0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_hex1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_hex2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_inner0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_inner1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_inner2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_lid0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_lid1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_lid2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_lid3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_mid11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_nose11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_outer0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_outer1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_outer2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_rail,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_stop0,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_stop1,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_stop2,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_stop3,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail00_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail00_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail01_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail01_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail10_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail10_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail11_captive,panels-base,,"legacy shape, no unit procurement inference",0
+P9_R_tail11_keeper,panels-base,,"legacy shape, no unit procurement inference",0
+S9_cap0,panels-base,,"legacy shape, no unit procurement inference",0
+S9_cap1,panels-base,,"legacy shape, no unit procurement inference",0
+S9_dark0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_dark1,panels-body,,"legacy shape, no unit procurement inference",0
+T8_L1_front_L,panels-base,,"legacy shape, no unit procurement inference",0
+T8_L1_front_R,panels-base,,"legacy shape, no unit procurement inference",0
+T8_L1_rear_L,panels-base,,"legacy shape, no unit procurement inference",0
+T8_L1_rear_R,panels-base,,"legacy shape, no unit procurement inference",0
+T8_U0_front_L,panels-body,,"legacy shape, no unit procurement inference",0
+T8_U0_rear_L,panels-body,,"legacy shape, no unit procurement inference",0
+T8_U1_front_L,panels-body,,"legacy shape, no unit procurement inference",0
+T8_U1_front_R,panels-body,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_L_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_L_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_L_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_L_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_R_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_R_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_R_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L0_rear_R_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_0_tab,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_L_1_tab,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_0_tab,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_front_R_1_tab,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_L_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_L_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_L_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_L_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_R_0_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_R_0_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_R_1_M3,panels-base,,"legacy shape, no unit procurement inference",0
+T9_L1_rear_R_1_clip,panels-base,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_front_R_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U0_rear_R_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+TR_hatch,panels-body,,"legacy shape, no unit procurement inference",0
+TR_pan,frame-base,,"legacy shape, no unit procurement inference",0
+W9_L_cap,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_halo,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_heel_tab,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_hub,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_mid_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_nose_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_nose_flash,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_socket,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_tail_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_L_vent_border,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_cap,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_halo,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_heel_tab,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_hub,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_mid_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_nose_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_nose_flash,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_socket,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_tail_door,panels-base,,"legacy shape, no unit procurement inference",0
+W9_R_vent_border,panels-base,,"legacy shape, no unit procurement inference",0
+beam-R0,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_0_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_0_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_0_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_0_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_0_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_bridge_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_bridge_nut_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_bridge_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_R_bridge_nut_1,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_0_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_0_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_0_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_0_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_0_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_L_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_L_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_L_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_L_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-00_L_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_1_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_1_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_1_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_1_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R0_1_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_bridge_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_bridge_nut_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_bridge_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_R_bridge_nut_1,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_1_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_1_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_1_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_1_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L0_1_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_L_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_L_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_L_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_L_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-01_L_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_0_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_0_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_0_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_0_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_0_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_receiver,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_bridge_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_bridge_nut_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_bridge_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_R_bridge_nut_1,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_0_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_0_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_0_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_0_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_0_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_L_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_L_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_L_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_L_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-10_L_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_1_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_1_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_1_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_1_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-R1_1_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_receiver,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_bridge_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_bridge_nut_0,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_bridge_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_R_bridge_nut_1,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_1_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_1_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_1_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_1_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+beam-L1_1_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_L_gusset,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_L_rail_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_L_rail_nut,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_L_wall_M5,frame-base,,"legacy shape, no unit procurement inference",0
+rib-11_L_wall_nut,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_R_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_R_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_R_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_R_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_R_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_R_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_R_0_post,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_R_0_M3,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_R_1_post,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_R_1_M3,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_R_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_R_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_R_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_R_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_R_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_R_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_key315_shoulder,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_key315_washer,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_key315_nut,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_key610_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_key610_washer,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_key610_nut,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_rear_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_key315_shoulder,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_key315_washer,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_key315_nut,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_key610_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_key610_washer,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_key610_nut,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_275,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_395,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_465,frame-base,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_551,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_663,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_L_0_post,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_L_0_M3,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_L_1_post,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_L1_front_L_1_M3,frame-base,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U0_front_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_web_L,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_315_shoulder,frame-base,,"legacy shape, no unit procurement inference",0
+J25_-1_315_washer,frame-base,,"legacy shape, no unit procurement inference",0
+J25_-1_315_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J25_-1_610_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_610_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_610_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_315_shoulder,frame-base,,"legacy shape, no unit procurement inference",0
+J25_1_315_washer,frame-base,,"legacy shape, no unit procurement inference",0
+J25_1_315_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J25_1_610_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_610_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_610_nut,frame-body,,"legacy shape, no unit procurement inference",0
+G23_bridge,frame-body,,"legacy shape, no unit procurement inference",0
+B24_nut_L0,frame-base,,"legacy shape, no unit procurement inference",0
+B24_nut_L1,frame-base,,"legacy shape, no unit procurement inference",0
+B24_nut_R0,frame-base,,"legacy shape, no unit procurement inference",0
+B24_nut_R1,frame-base,,"legacy shape, no unit procurement inference",0
+C24F_index_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_ear_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_washer_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_M5x12_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_14122_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_ear_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_index_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_ear_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_washer_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_M5x12_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_14122_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_ear_L696,frame-body,,"legacy shape, no unit procurement inference",0
+C24_washer_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24_M4x10_R546,frame-body,,"legacy shape, no unit procurement inference",0
+C24_washer_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24_M4x10_L546,frame-body,,"legacy shape, no unit procurement inference",0
+C24_Pi5,frame-body,,"legacy shape, no unit procurement inference",0
+C24_cooler,frame-body,,"legacy shape, no unit procurement inference",0
+C24_FPC,frame-body,,"legacy shape, no unit procurement inference",0
+C24_header,frame-body,,"legacy shape, no unit procurement inference",0
+C24_SC1166,frame-body,,"legacy shape, no unit procurement inference",0
+C24_SC1984,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base8_0,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base_M25x6_0,frame-body,,"legacy shape, no unit procurement inference",0
+C24_post16_0,frame-body,,"legacy shape, no unit procurement inference",0
+C24_hat_M25x6_0,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base8_1,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base_M25x6_1,frame-body,,"legacy shape, no unit procurement inference",0
+C24_post16_1,frame-body,,"legacy shape, no unit procurement inference",0
+C24_hat_M25x6_1,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base8_2,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base_M25x6_2,frame-body,,"legacy shape, no unit procurement inference",0
+C24_post16_2,frame-body,,"legacy shape, no unit procurement inference",0
+C24_hat_M25x6_2,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base8_3,frame-body,,"legacy shape, no unit procurement inference",0
+C24_base_M25x6_3,frame-body,,"legacy shape, no unit procurement inference",0
+C24_post16_3,frame-body,,"legacy shape, no unit procurement inference",0
+C24_hat_M25x6_3,frame-body,,"legacy shape, no unit procurement inference",0
+C24_tray,frame-body,,"legacy shape, no unit procurement inference",0
+C24_jacks,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_back_M4x16_stem0,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_back_M4x16_stem1,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_back_M4x16_stem2,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_back_M4x16_stem3,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_sleeve_R657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_washer_R657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_M5x25_R657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_14122_R657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_sleeve_R678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_washer_R678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_M5x25_R678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_14122_R678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_sleeve_L657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_washer_L657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_M5x35_L657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_14122_L657,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_sleeve_L678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_washer_L678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_M5x35_L678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_14122_L678,frame-body,,"legacy shape, no unit procurement inference",0
+C24S_bridge,frame-body,,"legacy shape, no unit procurement inference",0
+J24_deck-71_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck-71_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck-37_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck-37_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck37_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck37_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck71_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_deck71_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_stop-54_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_stop-54_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_stop54_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_stop54_nut,frame-base,,"legacy shape, no unit procurement inference",0
+H8_R0_back_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R0_hand_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R0_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R0_washer,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R0_standoff,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R0_pad,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_back_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_hand_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_washer,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_standoff,frame-body,,"legacy shape, no unit procurement inference",0
+H8_R1_pad,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_back_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_hand_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_washer,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_standoff,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L0_pad,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_back_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_hand_M4,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_washer,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_standoff,frame-body,,"legacy shape, no unit procurement inference",0
+H8_L1_pad,frame-body,,"legacy shape, no unit procurement inference",0
+T9_rear_R,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR0_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR0_nut,frame-base,,"legacy shape, no unit procurement inference",0
+T9_rear_R0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR0,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR1_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR1_nut,frame-base,,"legacy shape, no unit procurement inference",0
+T9_rear_R1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearR1,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnR0_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnR0_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnR1_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnR1_nut,frame-base,,"legacy shape, no unit procurement inference",0
+T9_rear_L,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL0_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL0_nut,frame-base,,"legacy shape, no unit procurement inference",0
+T9_rear_L0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL0,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL1_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL1_nut,frame-base,,"legacy shape, no unit procurement inference",0
+T9_rear_L1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+J24_rearL1,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnL0_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnL0_nut,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnL1_M5x10,frame-base,,"legacy shape, no unit procurement inference",0
+J24_returnL1_nut,frame-base,,"legacy shape, no unit procurement inference",0
+D14_L_accent,panels-base,,"legacy shape, no unit procurement inference",0
+D14_L_fascia,panels-base,,"legacy shape, no unit procurement inference",0
+D14_R_accent,panels-base,,"legacy shape, no unit procurement inference",0
+D14_R_fascia,panels-base,,"legacy shape, no unit procurement inference",0
+S9_bumper0,panels-base,,"legacy shape, no unit procurement inference",0
+S9_bumper1,panels-base,,"legacy shape, no unit procurement inference",0
+S25_-72_417_spacer,frame-base,,"legacy shape, no unit procurement inference",0
+S25_-72_417_M5x55,frame-base,,"legacy shape, no unit procurement inference",0
+S25_-72_417_14122,frame-base,,"legacy shape, no unit procurement inference",0
+S25_-72_445_spacer,frame-base,,"legacy shape, no unit procurement inference",0
+S25_-72_445_M5x55,frame-base,,"legacy shape, no unit procurement inference",0
+S25_-72_445_14122,frame-base,,"legacy shape, no unit procurement inference",0
+T8_U0_rear_R,panels-body,,"legacy shape, no unit procurement inference",0
+S25_72_417_spacer,frame-base,,"legacy shape, no unit procurement inference",0
+S25_72_417_M5x55,frame-base,,"legacy shape, no unit procurement inference",0
+S25_72_417_14122,frame-base,,"legacy shape, no unit procurement inference",0
+S25_72_445_spacer,frame-base,,"legacy shape, no unit procurement inference",0
+S25_72_445_M5x55,frame-base,,"legacy shape, no unit procurement inference",0
+S25_72_445_14122,frame-base,,"legacy shape, no unit procurement inference",0
+T8_U0_front_R,panels-body,,"legacy shape, no unit procurement inference",0
+U24_web_R,frame-body,,"legacy shape, no unit procurement inference",0
+S25_103_-278_M3,frame-base,,"legacy shape, no unit procurement inference",0
+S25_103_-278_nut,frame-base,,"legacy shape, no unit procurement inference",0
+S25_103_-248_M3,frame-base,,"legacy shape, no unit procurement inference",0
+S25_103_-248_nut,frame-base,,"legacy shape, no unit procurement inference",0
+S25_135_-278_M3,frame-base,,"legacy shape, no unit procurement inference",0
+S25_135_-278_nut,frame-base,,"legacy shape, no unit procurement inference",0
+S25_135_-248_M3,frame-base,,"legacy shape, no unit procurement inference",0
+S25_135_-248_nut,frame-base,,"legacy shape, no unit procurement inference",0
+S25_park_pin,frame-base,,"legacy shape, no unit procurement inference",0
+S25_pin_nut,frame-base,,"legacy shape, no unit procurement inference",0
+S25_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+S25_tail,frame-body,,"legacy shape, no unit procurement inference",0
+S25_line,frame-body,,"legacy shape, no unit procurement inference",0
+S25_open_end,frame-base,,"legacy shape, no unit procurement inference",0
+S25_clip_M3_414,frame-base,,"legacy shape, no unit procurement inference",0
+S25_clip_nut_414,frame-base,,"legacy shape, no unit procurement inference",0
+S25_clip_M3_437,frame-base,,"legacy shape, no unit procurement inference",0
+S25_clip_nut_437,frame-base,,"legacy shape, no unit procurement inference",0
+S9_lip0_0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip0_1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip1_0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip1_1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot0_0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot0_1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot0_2,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot1_0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot1_1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot1_2,panels-body,,"legacy shape, no unit procurement inference",0
+E25_hat_P,frame-body,,"legacy shape, no unit procurement inference",0
+E25_back_P,frame-body,,"legacy shape, no unit procurement inference",0
+E25_SR1,frame-body,,"legacy shape, no unit procurement inference",0
+E25_SR2,frame-body,,"legacy shape, no unit procurement inference",0
+E25_WA1,frame-body,,"legacy shape, no unit procurement inference",0
+E25_WA2,frame-body,,"legacy shape, no unit procurement inference",0
+E25_WB1,frame-body,,"legacy shape, no unit procurement inference",0
+E25_WB2,frame-body,,"legacy shape, no unit procurement inference",0
+V25_dist_target,panels-body,,"legacy shape, no unit procurement inference",0
+V25_dist_inset,panels-body,,"legacy shape, no unit procurement inference",0
+V25_dist_center,panels-body,,"legacy shape, no unit procurement inference",0
+V25_dist_inlay,panels-body,,"legacy shape, no unit procurement inference",0
+V25_saddle_250,panels-body,,"legacy shape, no unit procurement inference",0
+S25_saddle,frame-base,,"legacy shape, no unit procurement inference",0
+S25_cap,frame-base,,"legacy shape, no unit procurement inference",0
+S25_lid_M2x12_0,frame-base,,"legacy shape, no unit procurement inference",0
+S25_lid_M2x12_1,frame-base,,"legacy shape, no unit procurement inference",0
+T8_L0_rear_L,panels-base,,"legacy shape, no unit procurement inference",0
+T8_L0_rear_R,panels-base,,"legacy shape, no unit procurement inference",0
+T26_root_M5x20_0_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_root_M5x20_0_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_tie_M5x30_0_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_tie_M5x30_1_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_beam0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_root_M5x20_1_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_root_M5x20_1_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_tie_M5x30_0_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_tie_M5x30_1_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_beam1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_0_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_keeper_M3x20_0_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_0_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_0_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_keeper_M3x20_0_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_0_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_0_2,frame-base,,"legacy shape, no unit procurement inference",0
+T26_keeper_M3x20_0_2,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_0_2,frame-base,,"legacy shape, no unit procurement inference",0
+T26_stringer0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_1_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_1_0,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_1_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_1_1,frame-base,,"legacy shape, no unit procurement inference",0
+T26_nut_1_2,frame-base,,"legacy shape, no unit procurement inference",0
+T26_flush_M4x10_1_2,frame-base,,"legacy shape, no unit procurement inference",0
+T26_stringer1,frame-base,,"legacy shape, no unit procurement inference",0
+H27_nest,frame-base,,"legacy shape, no unit procurement inference",0
+H27_key,frame-body,,"legacy shape, no unit procurement inference",0
+T28_beam0,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M6x100_0,frame-base,,"legacy shape, no unit procurement inference",0
+T28_beam1,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M6x100_1,frame-base,,"legacy shape, no unit procurement inference",0
+T28_beam2,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M6x100_2,frame-base,,"legacy shape, no unit procurement inference",0
+T28_beam3,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M6x100_3,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M4x16_R448,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M4x16_R458,frame-base,,"legacy shape, no unit procurement inference",0
+T28_keeper_R,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M4x16_L448,frame-base,,"legacy shape, no unit procurement inference",0
+T28_M4x16_L458,frame-base,,"legacy shape, no unit procurement inference",0
+T28_keeper_L,frame-base,,"legacy shape, no unit procurement inference",0
+G28_W_case04,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case05,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case06,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case07,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out07,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out08,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out09,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out10,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_gauge,frame-body,,"legacy shape, no unit procurement inference",0
+G28_P_output,frame-body,,"legacy shape, no unit procurement inference",0
+R28_pin_R,frame-base,,"legacy shape, no unit procurement inference",0
+R28_pin_L,frame-base,,"legacy shape, no unit procurement inference",0
+R28_rib,frame-base,,"legacy shape, no unit procurement inference",0
+T29_M5x40_L538,frame-body,,"legacy shape, no unit procurement inference",0
+T29_ring_L538,frame-body,,"legacy shape, no unit procurement inference",0
+T29_M5x40_L560,frame-body,,"legacy shape, no unit procurement inference",0
+T29_ring_L560,frame-body,,"legacy shape, no unit procurement inference",0
+T29_M4x16_L,frame-body,,"legacy shape, no unit procurement inference",0
+T29_bar_L,frame-body,,"legacy shape, no unit procurement inference",0
+T29_cover_L,frame-body,,"legacy shape, no unit procurement inference",0
+T29_M5x60_R538,frame-body,,"legacy shape, no unit procurement inference",0
+T29_ring_R538,frame-body,,"legacy shape, no unit procurement inference",0
+T29_M5x60_R560,frame-body,,"legacy shape, no unit procurement inference",0
+T29_ring_R560,frame-body,,"legacy shape, no unit procurement inference",0
+T29_M4x16_R,frame-body,,"legacy shape, no unit procurement inference",0
+T29_bar_R,frame-body,,"legacy shape, no unit procurement inference",0
+T29_cover_R,frame-body,,"legacy shape, no unit procurement inference",0
+T29_frame,frame-body,,"legacy shape, no unit procurement inference",0
+T29_yoke,frame-base,,"legacy shape, no unit procurement inference",0
+C30_receiver_0,frame-base,,"legacy shape, no unit procurement inference",0
+C30_receiver_1,frame-base,,"legacy shape, no unit procurement inference",0
+C30_post_L0,frame-body,,"legacy shape, no unit procurement inference",0
+C30_post_L1,frame-body,,"legacy shape, no unit procurement inference",0
+C30_post_R0,frame-body,,"legacy shape, no unit procurement inference",0
+C30_post_R1,frame-body,,"legacy shape, no unit procurement inference",0
+C30_barrel_L00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_L00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_L00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_barrel_L10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_L10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_L10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_barrel_R00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_R00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_R00,frame-base,,"legacy shape, no unit procurement inference",0
+C30_barrel_R01,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_R01,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_R01,frame-base,,"legacy shape, no unit procurement inference",0
+C30_barrel_R10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_R10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_R10,frame-base,,"legacy shape, no unit procurement inference",0
+C30_barrel_R11,frame-base,,"legacy shape, no unit procurement inference",0
+C30_washer_R11,frame-base,,"legacy shape, no unit procurement inference",0
+C30_M8_R11,frame-base,,"legacy shape, no unit procurement inference",0
+bezel_M3_1847,panels-base,,"legacy shape, no unit procurement inference",0
+bezel_M3_1850,panels-base,,"legacy shape, no unit procurement inference",0
+bezel_M3_1853,panels-base,,"legacy shape, no unit procurement inference",0
+bezel_arm_M3_115_-1,panels-body,,"legacy shape, no unit procurement inference",0
+bezel_arm_M3_115_1,panels-body,,"legacy shape, no unit procurement inference",0
+bezel_bar_115,panels-body,,"legacy shape, no unit procurement inference",0
+bezel_arm_M3_223_-1,panels-body,,"legacy shape, no unit procurement inference",0
+bezel_bar_223,panels-body,,"legacy shape, no unit procurement inference",0
+trim_forearm,panels-body,,"legacy shape, no unit procurement inference",0
+G28_E_case00,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case01,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case02,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case03,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case04,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case05,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case06,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case07,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case08,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case09,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case10,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_case11,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out00,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out01,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out02,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out03,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out04,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out05,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out06,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out07,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out08,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out09,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out10,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out11,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out12,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out13,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out14,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_out15,frame-body,,"legacy shape, no unit procurement inference",0
+G28_E_gauge,frame-body,,"legacy shape, no unit procurement inference",0
+G28_F_yoke,frame-body,,"legacy shape, no unit procurement inference",0
+V25_dist_shell,panels-body,,"legacy shape, no unit procurement inference",0
+G44_cuff,panels-body,,"legacy shape, no unit procurement inference",0
+G44_cuff_line,panels-body,,"legacy shape, no unit procurement inference",0
+G44_cuff_trim,panels-body,,"legacy shape, no unit procurement inference",0
+G44_body,frame-body,,"legacy shape, no unit procurement inference",0
+G44_cheek_M25_-1,frame-body,,"legacy shape, no unit procurement inference",0
+G44_cheek_M25_1,frame-body,,"legacy shape, no unit procurement inference",0
+G44_adapter,frame-body,,"legacy shape, no unit procurement inference",0
+G44_cheek,panels-body,,"legacy shape, no unit procurement inference",0
+G44_USB_grip,frame-body,,"legacy shape, no unit procurement inference",0
+S45_insert_0,frame-base,,"legacy shape, no unit procurement inference",0
+S45_M4x30_0,panels-base,,"legacy shape, no unit procurement inference",0
+S45_insert_1,frame-base,,"legacy shape, no unit procurement inference",0
+S45_M4x30_1,panels-base,,"legacy shape, no unit procurement inference",0
+S45_insert_2,frame-base,,"legacy shape, no unit procurement inference",0
+S45_M4x30_2,panels-base,,"legacy shape, no unit procurement inference",0
+S45_insert_3,frame-base,,"legacy shape, no unit procurement inference",0
+S45_M4x30_3,panels-base,,"legacy shape, no unit procurement inference",0
+S45_perch,frame-base,,"legacy shape, no unit procurement inference",0
+HCs0,frame-base,,"legacy shape, no unit procurement inference",0
+HCs1,frame-base,,"legacy shape, no unit procurement inference",0
+HCs2,frame-base,,"legacy shape, no unit procurement inference",0
+HCs3,frame-base,,"legacy shape, no unit procurement inference",0
+HCplate,frame-base,,"legacy shape, no unit procurement inference",0
+HC,frame-body,,"legacy shape, no unit procurement inference",0
+HC_input,frame-body,,"legacy shape, no unit procurement inference",0
+HC_output,frame-body,,"legacy shape, no unit procurement inference",0
+B5s0,frame-body,,"legacy shape, no unit procurement inference",0
+B5s1,frame-body,,"legacy shape, no unit procurement inference",0
+B5s2,frame-body,,"legacy shape, no unit procurement inference",0
+B5s3,frame-body,,"legacy shape, no unit procurement inference",0
+B5plate,frame-body,,"legacy shape, no unit procurement inference",0
+B5,frame-body,,"legacy shape, no unit procurement inference",0
+spine-1_-1,frame-body,,"legacy shape, no unit procurement inference",0
+spine-1_1,frame-body,,"legacy shape, no unit procurement inference",0
+spine1_-1,frame-body,,"legacy shape, no unit procurement inference",0
+spine1_1,frame-body,,"legacy shape, no unit procurement inference",0
+foot-1,frame-base,,"legacy shape, no unit procurement inference",0
+post-1,frame-base,,"legacy shape, no unit procurement inference",0
+foot1,frame-base,,"legacy shape, no unit procurement inference",0
+post1,frame-base,,"legacy shape, no unit procurement inference",0
+stay_M5_-1_-1,frame-head,,"legacy shape, no unit procurement inference",0
+stay_M5_1_-1,frame-head,,"legacy shape, no unit procurement inference",0
+stay_M5_-1_1,frame-head,,"legacy shape, no unit procurement inference",0
+stay_M5_1_1,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_0,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_1,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_2,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_3,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_4,frame-head,,"legacy shape, no unit procurement inference",0
+mount_M4_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_0_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_0_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_1_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_1_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_2_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_2_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_3_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_3_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_panel_3,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_4_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_4_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_5_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_5_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_panel_5,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_6_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_6_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_7_0,panels-head,,"legacy shape, no unit procurement inference",0
+H9_skin_nut_7_1,panels-head,,"legacy shape, no unit procurement inference",0
+H9_register_7,frame-head,,"legacy shape, no unit procurement inference",0
+H9_panel_7,panels-head,,"legacy shape, no unit procurement inference",0
+H9_lid_rim,panels-head,,"legacy shape, no unit procurement inference",0
+H9_cheek_rim,panels-head,,"legacy shape, no unit procurement inference",0
+H9_Touch_insulating_pad,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1374_touch_PCB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1374_touch_electrode,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1374_AT42QT1010,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_insulator_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_M1_6x8_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_insulator_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_M1_6x8_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_insulator_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_M1_6x8_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_insulator_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_M1_6x8_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_USB_audio_board,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_RP2040,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_micro_B,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_BOOTSEL,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_crystal,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Pico_QSPI,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Mast_isolator_pad,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Mast_isolation_PCB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_ISO7720FDR,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Antenna_M3x6_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Antenna_M3x6_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Antenna_M3x6_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Antenna_M3x6_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6_nut_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6x25_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6_nut_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6x25_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6_nut_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6x25_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6_nut_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Kit_M1_6x25_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_fixed_shoe,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_pan_servo,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_pan_shaft,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_yaw_yoke,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_tilt_servo,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_tilt_pivot_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_tilt_pivot_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Stem_M2x10_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Stem_nut_M2_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Stem_M2x10_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Stem_nut_M2_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1967_tilt_platform,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Stalk_flange_clamp,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Flexible_antenna_stem,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Integral_antenna_cap,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Mast_touch_lead,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Mast_touch_braid,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_carrier,frame-head,,"legacy shape, no unit procurement inference",0
+H9_RGB_tape,frame-head,,"legacy shape, no unit procurement inference",0
+H9_1586_RGB_PCB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_00,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_01,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_02,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_03,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_04,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_05,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_06,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_07,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_08,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_09,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_12,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_13,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_14,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_15,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_16,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_17,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_18,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_19,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_20,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_21,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_22,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_LED_23,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_diffuser_diaphragm,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Halo_rim_bead,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_leg_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_floor_M3x10_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_shelf_M3x8_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_leg_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_floor_M3x10_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_shelf_M3x8_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_leg_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_floor_M3x10_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_shelf_M3x8_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_leg_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_floor_M3x10_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_shelf_M3x8_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_isolator_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_M2x12_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_nut_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_isolator_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_M2x12_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_nut_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_isolator_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_M2x12_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_nut_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_isolator_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_M2x12_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_nut_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_pad_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_pad_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_pad_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_pad_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_Pololu5671,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_choke_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_choke_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_cap_6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_mast_driver,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_isolator_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_M2x12_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_nut_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_isolator_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_M2x12_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_nut_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_isolator_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_M2x12_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_nut_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_isolator_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_M2x12_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_nut_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_pad_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_pad_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_pad_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_pad_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_Pololu5671,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_choke_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_choke_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_cap_6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_logic_driver,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_support_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_base_M25x5_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_post_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_M25x6_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_support_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_base_M25x5_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_post_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_M25x6_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_support_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_base_M25x5_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_post_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_M25x6_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_support_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_base_M25x5_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_post_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge_M25x6_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_shelf,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi4B_2GB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_BCM2711,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_LPDDR4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_radio,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_RJ45,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USB3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USB2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_SD,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USBC,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_HDMI0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_HDMI1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_AV,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_CSI,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_DSI,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_GPIO,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_GPIO_row_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_GPIO_row_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Adafruit3082,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_M3x16_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_nut_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_M3x16_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_nut_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_M3x16_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_nut_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_M3x16_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_nut_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_bridge,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_NF_A4x10_5V,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_fan_rotor,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USB_A_plug0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USB_A_plug1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_USB_C_plug,frame-head,,"legacy shape, no unit procurement inference",0
+H9_CP_Pi_microHDMI_plug,frame-head,,"legacy shape, no unit procurement inference",0
+H9_return_M3x10_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_return_M3x10_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_gasket,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_retainer_M25x12_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_clamp_insert_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_retainer_M25x12_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_clamp_insert_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_retainer_M25x12_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_clamp_insert_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_retainer_M25x12_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_clamp_insert_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_shoulder_seal,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_M16,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_nut,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_rim,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_LED,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_push,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_tab_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_tab_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_tab_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_tab_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_482_tab_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_bars_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_bars_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_bars_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_post_insert_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_standoff_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_PCB_M2x6_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_post_insert_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_standoff_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_PCB_M2x6_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_post_insert_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_standoff_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_PCB_M2x6_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_post_insert_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_standoff_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_PCB_M2x6_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_front,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_back,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_grille,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_duct,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_duct_tape,frame-head,,"legacy shape, no unit procurement inference",0
+H9_opticV_fan_seal,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GL_guard_PC,panels-head,,"legacy shape, no unit procurement inference",0
+H9_GL_guard_flange,panels-head,,"legacy shape, no unit procurement inference",0
+H9_GL_shade,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_FS0403_FB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_M14_00,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_M14_01,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_M14_10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_M14_11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_bushing_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_bushing_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_horn,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_journal_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_journal_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_keeper,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_lever,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_pin_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_pin_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_rod,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_thrust_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_thrust_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_FS0403_FB,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_M14_00,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_M14_01,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_M14_10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_M14_11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_bond_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_bond_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_bushing_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_bushing_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_horn,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_journal_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_journal_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_keeper,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_lever,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_pin_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_pin_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_rod,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_shoe_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_shoe_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_thrust_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_thrust_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_FR4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_M2x35_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_M2x35_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_M2x35_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_M2x35_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_bond_pad,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_carrier,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_opal,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_post_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_post_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_post_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_post_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_septum,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_sight_ring,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_wall,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_M12_block,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_M12_thread,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_M2x5_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_M2x5_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_M2x5_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_M2x5_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_insert_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_insert_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_insert_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_PCB_insert_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_UB0234_OV2710,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_UVC_ISP,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_UVC_header,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_accent,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_backing,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_M2p5x12_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_M2p5x12_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_M2p5x12_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_M2p5x12_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_M2p5x12_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_insert_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_insert_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_insert_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_insert_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_clamp_insert_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_conformal_gasket,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_friction_washer,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_front_bezel,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_inner_liner,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_lens_front,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_lens_rim,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_limit_pin_2x4_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_limit_pin_2x4_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_lip,panels-head,,"legacy shape, no unit procurement inference",0
+H9_IR_pivot_M2x6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_pivot_insert,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_pivot_shim,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_power_LED_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_power_LED_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_power_LED_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_privacy_disc,frame-head,,"legacy shape, no unit procurement inference",0
+P6_M3x8_0,frame-head,,"legacy shape, no unit procurement inference",0
+P6_M3x8_1,frame-head,,"legacy shape, no unit procurement inference",0
+P6_M3x8_2,frame-head,,"legacy shape, no unit procurement inference",0
+P6_M3x8_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_S04_visor,panels-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_shoe_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_bond_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_elevation_frame,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_limit_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_AZ_limit_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_limit_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_EL_limit_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C7,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C8,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C9,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C12,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C13,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C14,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C15,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C16,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C17,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C18,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C19,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C20,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C21,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C22,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C23,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C24,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C25,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C26,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C27,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C28,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C29,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C30,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C31,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C32,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C33,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C34,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C35,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C36,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C37,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C38,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C39,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C40,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C41,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C42,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C43,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C44,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C45,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C46,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C47,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C48,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C49,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C50,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C51,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C52,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C53,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C54,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C55,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_C56,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_17,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_16,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_15,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_14,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_13,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_12,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_9,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_8,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_7,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_23,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_22,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_21,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_20,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_19,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_24_18,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_24,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_25,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_26,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_27,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_28,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_29,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_30,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_31,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_7,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_8,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_9,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_10,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_11,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_12,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_13,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_14,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_15,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_16,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_17,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_18,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_19,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_20,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_21,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_22,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_led_32_23,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_R1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_GV_irisD_R2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_LCD_M3x12_102_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_O12_lip_insert_0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_LCD_M3x12_102_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_O12_lip_insert_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_LCD_M3x12_126_-1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_O12_lip_insert_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_LCD_M3x12_126_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_O12_lip_insert_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_O12_hood_tape,panels-head,,"legacy shape, no unit procurement inference",0
+H9_P13_FR4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_C1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_C2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_C3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_C4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_C5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R5,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R6,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_R7,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_U1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_U2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_U3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J1_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J1_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J1_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J2_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J2_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J2_3,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J2_4,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J3_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J3_2,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J4_1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_P13_J4_2,frame-head,,"legacy shape, no unit procurement inference",0
+R5_panel_2,panels-head,,"legacy shape, no unit procurement inference",0
+R5_insert_2,panels-head,,"legacy shape, no unit procurement inference",0
+R5_button_2,panels-head,,"legacy shape, no unit procurement inference",0
+R5_pickup_2,panels-head,,"legacy shape, no unit procurement inference",0
+R5_panel_6,panels-head,,"legacy shape, no unit procurement inference",0
+R5_insert_6,panels-head,,"legacy shape, no unit procurement inference",0
+R5_button_6,panels-head,,"legacy shape, no unit procurement inference",0
+R5_pickup_6,panels-head,,"legacy shape, no unit procurement inference",0
+R5_lid,panels-head,,"legacy shape, no unit procurement inference",0
+S5_insert_175,panels-head,,"legacy shape, no unit procurement inference",0
+S5_spacer_175,panels-head,,"legacy shape, no unit procurement inference",0
+S5_washer_175,panels-head,,"legacy shape, no unit procurement inference",0
+S5_cap_175,panels-head,,"legacy shape, no unit procurement inference",0
+S5_insert_202,panels-head,,"legacy shape, no unit procurement inference",0
+S5_spacer_202,panels-head,,"legacy shape, no unit procurement inference",0
+S5_washer_202,panels-head,,"legacy shape, no unit procurement inference",0
+S5_cap_202,panels-head,,"legacy shape, no unit procurement inference",0
+S5_insert_229,panels-head,,"legacy shape, no unit procurement inference",0
+S5_spacer_229,panels-head,,"legacy shape, no unit procurement inference",0
+S5_washer_229,panels-head,,"legacy shape, no unit procurement inference",0
+S5_cap_229,panels-head,,"legacy shape, no unit procurement inference",0
+S5_gripInsert_188,panels-head,,"legacy shape, no unit procurement inference",0
+S5_gripInsert_216,panels-head,,"legacy shape, no unit procurement inference",0
+S5_lower,panels-head,,"legacy shape, no unit procurement inference",0
+S5_upper,panels-head,,"legacy shape, no unit procurement inference",0
+E5_M3x35_-1,panels-head,,"legacy shape, no unit procurement inference",0
+E5_M3x35_1,panels-head,,"legacy shape, no unit procurement inference",0
+E5_fascia,panels-head,,"legacy shape, no unit procurement inference",0
+P6_saddle,frame-head,,"legacy shape, no unit procurement inference",0
+H9_Antenna_riser,frame-head,,"legacy shape, no unit procurement inference",0
+C7_insert_0,panels-head,,"legacy shape, no unit procurement inference",0
+C7_M2x8_0,panels-head,,"legacy shape, no unit procurement inference",0
+C7_insert_1,panels-head,,"legacy shape, no unit procurement inference",0
+C7_M2x8_1,panels-head,,"legacy shape, no unit procurement inference",0
+C7_insert_2,panels-head,,"legacy shape, no unit procurement inference",0
+C7_M2x8_2,panels-head,,"legacy shape, no unit procurement inference",0
+C7_insert_3,panels-head,,"legacy shape, no unit procurement inference",0
+C7_M2x8_3,panels-head,,"legacy shape, no unit procurement inference",0
+C7_ear_0,panels-head,,"legacy shape, no unit procurement inference",0
+C7_ear_1,panels-head,,"legacy shape, no unit procurement inference",0
+C7_cover,panels-head,,"legacy shape, no unit procurement inference",0
+H9_IR_cheek_bar0,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_cheek_bar1,frame-head,,"legacy shape, no unit procurement inference",0
+H9_IR_cheek_bar2,frame-head,,"legacy shape, no unit procurement inference",0
+C7_blind_panel,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_0_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_0_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_1_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_1_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_2_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_2_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_3_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_3_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_4_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_4_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_5_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_5_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_6_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_6_1,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_7_0,panels-head,,"legacy shape, no unit procurement inference",0
+H12_M3_7_1,panels-head,,"legacy shape, no unit procurement inference",0
+split-1,frame-head,,"legacy shape, no unit procurement inference",0
+split1,frame-head,,"legacy shape, no unit procurement inference",0
+AD_1825264-2_case,frame-body,,"legacy shape, no unit procurement inference",0
+AD_1825264-2_key,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3006_I2S_PCB,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3006_MAX98357A,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3006_speaker_terminal,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_MEMS_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_MEMS_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_MEMS_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_MEMS_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_mic_PCB_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_mic_PCB_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_mic_PCB_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3421_mic_PCB_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3968_diaphragm,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3968_magnet,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3968_solder_tab_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3968_solder_tab_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_3968_speaker_basket,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Amp_clamp_-1,frame-head,,"legacy shape, no unit procurement inference",0
+AD_Amp_clamp_1,frame-head,,"legacy shape, no unit procurement inference",0
+AD_Amp_insulating_pad,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Front_saddle,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Guard_bond,frame-body,,"legacy shape, no unit procurement inference",0
+AD_L934LID_live,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Lamp_sleeve,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_4PDT_solder_carrier,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_SN74LVC2G17,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_bond_pad,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_4,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_-1_5,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_4,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Mute_pin_1_5,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_BOOTSEL,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_M1.6x8_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_M1.6x8_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_M1.6x8_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_M1.6x8_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_QSPI,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_RP2040,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_USB_audio_board,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_crystal,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_insulator_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_insulator_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_insulator_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_insulator_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Pico_micro_B,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Seal_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Seal_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Seal_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Seal_3,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_M2.5x8_0,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_M2.5x8_1,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_M2.5x8_2,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_back_cup,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_guard,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_rear_seal,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_retainer,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_seal,frame-body,,"legacy shape, no unit procurement inference",0
+AD_Speaker_wire_gland,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_D455,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_camheadL,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_camheadR,frame-body,,"legacy shape, no unit procurement inference",0
+IO14_S_shutter,frame-body,,"legacy shape, no unit procurement inference",0
+R9_aft_band,panels-body,,"legacy shape, no unit procurement inference",0
+R9_aft_line,panels-body,,"legacy shape, no unit procurement inference",0
+R9_aft_rim0,panels-body,,"legacy shape, no unit procurement inference",0
+R9_aft_rim1,panels-body,,"legacy shape, no unit procurement inference",0
+R9_aft_rim2,panels-body,,"legacy shape, no unit procurement inference",0
+R9_chevron,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_band,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_line,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_rim0,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_rim1,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_rim2,panels-body,,"legacy shape, no unit procurement inference",0
+S9_brow0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_brow1,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_front_R_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_1_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_1_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U1_rear_R_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_1_M3,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_1_clip,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_front_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_front_R_1_M3,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_front_R_1_clip,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_0_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_1_M3,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_1_clip,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_L_1_tab,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_R_0_M3,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_R_0_clip,panels-body,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_R_1_M3,panels-head,,"legacy shape, no unit procurement inference",0
+T9_U2_rear_R_1_clip,panels-head,,"legacy shape, no unit procurement inference",0
+beam-R2,frame-head,,"legacy shape, no unit procurement inference",0
+beam-L2,frame-head,,"legacy shape, no unit procurement inference",0
+rib-20,frame-head,,"legacy shape, no unit procurement inference",0
+rib-21,frame-head,,"legacy shape, no unit procurement inference",0
+beam-R2_0_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+beam-R2_0_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+beam-R2_0_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+beam-R2_0_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+beam-R2_0_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+rib-20_R_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+rib-20_R_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_receiver,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_bridge_M5_0,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_bridge_nut_0,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_bridge_M5_1,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_R_bridge_nut_1,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_0_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_0_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+beam-L2_0_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+beam-L2_0_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_0_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_L_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_L_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+rib-20_L_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+rib-20_L_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+rib-20_L_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+beam-R2_1_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+beam-R2_1_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+beam-R2_1_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+beam-R2_1_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+beam-R2_1_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+rib-21_R_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+rib-21_R_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_receiver,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_bridge_M5_0,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_bridge_nut_0,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_bridge_M5_1,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_R_bridge_nut_1,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_1_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_1_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+beam-L2_1_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+beam-L2_1_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+beam-L2_1_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_L_gusset,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_L_rail_M5,frame-head,,"legacy shape, no unit procurement inference",0
+rib-21_L_rail_nut,frame-head,,"legacy shape, no unit procurement inference",0
+rib-21_L_wall_M5,frame-body,,"legacy shape, no unit procurement inference",0
+rib-21_L_wall_nut,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RA_M5x8_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RA_14122_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_R_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_R_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_M5x8_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_RF_14122_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_R_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_R_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_M5x8_819,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LA_14122_819,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_rear_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_rear_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_rear_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_rear_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_rear_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_750,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_M5x8_819,frame-body,,"legacy shape, no unit procurement inference",0
+U24_LF_14122_819,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U1_front_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_front_L_0_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_front_L_0_M3,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_front_L_1_post,frame-body,,"legacy shape, no unit procurement inference",0
+U24_tab_U2_front_L_1_M3,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_787_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_787_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_787_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_805_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_805_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_-1_805_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip-1_779_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip-1_779_M5x12,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip-1_779_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip-1_850_nut,frame-head,,"legacy shape, no unit procurement inference",0
+J25_tip-1_850_M5x12,frame-head,,"legacy shape, no unit procurement inference",0
+J25_tip-1_850_washer,frame-head,,"legacy shape, no unit procurement inference",0
+J25_1_787_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_787_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_787_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_805_shoulder,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_805_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_1_805_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip1_779_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip1_779_M5x12,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip1_779_washer,frame-body,,"legacy shape, no unit procurement inference",0
+J25_tip1_850_nut,frame-head,,"legacy shape, no unit procurement inference",0
+J25_tip1_850_M5x12,frame-head,,"legacy shape, no unit procurement inference",0
+J25_tip1_850_washer,frame-head,,"legacy shape, no unit procurement inference",0
+R9_shield,panels-body,,"legacy shape, no unit procurement inference",0
+R9_fore_cap,panels-body,,"legacy shape, no unit procurement inference",0
+R9_aft_cap,panels-body,,"legacy shape, no unit procurement inference",0
+G23_tie,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_washer_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_M5x12_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_14122_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_washer_L696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_M5x12_L696,frame-body,,"legacy shape, no unit procurement inference",0
+C24F_14122_L696,frame-body,,"legacy shape, no unit procurement inference",0
+C24_washer_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24_M4x10_R696,frame-body,,"legacy shape, no unit procurement inference",0
+C24_washer_L696,frame-body,,"legacy shape, no unit procurement inference",0
+C24_M4x10_L696,frame-body,,"legacy shape, no unit procurement inference",0
+J24_sound-1_M5x10,frame-head,,"legacy shape, no unit procurement inference",0
+J24_sound-1_nut,frame-head,,"legacy shape, no unit procurement inference",0
+AD_bolt-46,frame-head,,"legacy shape, no unit procurement inference",0
+J24_sound1_M5x10,frame-head,,"legacy shape, no unit procurement inference",0
+J24_sound1_nut,frame-head,,"legacy shape, no unit procurement inference",0
+AD_bolt46,frame-head,,"legacy shape, no unit procurement inference",0
+J24_audio,frame-head,,"legacy shape, no unit procurement inference",0
+J24_returnR2_M5x10,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR2_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR2,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR3_M5x10,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR3_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR3,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR4_M5x10,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR4_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR4,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR5_M5x10,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR5_nut,frame-body,,"legacy shape, no unit procurement inference",0
+J24_returnR5,frame-body,,"legacy shape, no unit procurement inference",0
+U24_neck-1_M5x16_0,frame-head,,"legacy shape, no unit procurement inference",0
+U24_neck-1_M5x16_1,frame-head,,"legacy shape, no unit procurement inference",0
+U24_neck-1_M5x16_2,frame-head,,"legacy shape, no unit procurement inference",0
+U24_neck1_M5x16_0,frame-head,,"legacy shape, no unit procurement inference",0
+U24_neck1_M5x16_1,frame-head,,"legacy shape, no unit procurement inference",0
+U24_neck1_M5x16_2,frame-head,,"legacy shape, no unit procurement inference",0
+S9_indicator0,panels-head,,"legacy shape, no unit procurement inference",0
+S9_indicator1,panels-head,,"legacy shape, no unit procurement inference",0
+S9_lip0_2,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip0_3,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip1_2,panels-body,,"legacy shape, no unit procurement inference",0
+S9_lip1_3,panels-body,,"legacy shape, no unit procurement inference",0
+S9_shadow0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_shadow1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slash0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slash1,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot0_3,panels-body,,"legacy shape, no unit procurement inference",0
+S9_slot1_3,panels-body,,"legacy shape, no unit procurement inference",0
+S9_stripe0,panels-body,,"legacy shape, no unit procurement inference",0
+S9_stripe1,panels-body,,"legacy shape, no unit procurement inference",0
+E25_hat_KX,frame-body,,"legacy shape, no unit procurement inference",0
+E25_KX,frame-body,,"legacy shape, no unit procurement inference",0
+E25_hat_KY,frame-body,,"legacy shape, no unit procurement inference",0
+E25_KY,frame-body,,"legacy shape, no unit procurement inference",0
+E25_spine,frame-body,,"legacy shape, no unit procurement inference",0
+V25_prox_shell,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_target,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_inset,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_center,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_inlay,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_keel,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_slash0,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_slash1,panels-body,,"legacy shape, no unit procurement inference",0
+V25_prox_slash2,panels-body,,"legacy shape, no unit procurement inference",0
+V25_dist_keel,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_65_m,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_65_p,panels-body,,"legacy shape, no unit procurement inference",0
+V25_saddle_65,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_151_m,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_164_m,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_151_p,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_164_p,panels-body,,"legacy shape, no unit procurement inference",0
+V25_saddle_157,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_250_m,panels-body,,"legacy shape, no unit procurement inference",0
+V25_M25_250_p,panels-body,,"legacy shape, no unit procurement inference",0
+G28_W_case00,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case01,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case02,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_case03,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out00,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out01,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out02,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out03,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out04,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out05,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out06,frame-body,,"legacy shape, no unit procurement inference",0
+G28_W_out11,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web-1_-28,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web-1_20,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web-1,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web1_-28,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web1_20,frame-body,,"legacy shape, no unit procurement inference",0
+G28_R_web1,frame-body,,"legacy shape, no unit procurement inference",0
+bezel_arm_M3_223_1,panels-body,,"legacy shape, no unit procurement inference",0
+J24_M4_0_0,panels-head,,"legacy shape, no unit procurement inference",0
+J24_M4_0_1,panels-head,,"legacy shape, no unit procurement inference",0
+J24_plinth0,panels-head,,"legacy shape, no unit procurement inference",0
+J24_boss0,frame-head,,"legacy shape, no unit procurement inference",0
+J24_M4_1_0,panels-head,,"legacy shape, no unit procurement inference",0
+J24_M4_1_1,panels-head,,"legacy shape, no unit procurement inference",0
+J24_plinth1,panels-head,,"legacy shape, no unit procurement inference",0
+J24_boss1,frame-head,,"legacy shape, no unit procurement inference",0
+J24_M4_2_0,panels-head,,"legacy shape, no unit procurement inference",0
+J24_M4_2_1,panels-head,,"legacy shape, no unit procurement inference",0
+J24_plinth2,panels-head,,"legacy shape, no unit procurement inference",0
+J24_boss2,frame-head,,"legacy shape, no unit procurement inference",0
+J24_M4_3_0,panels-head,,"legacy shape, no unit procurement inference",0
+J24_M4_3_1,panels-head,,"legacy shape, no unit procurement inference",0
+J24_plinth3,panels-head,,"legacy shape, no unit procurement inference",0
+J24_boss3,frame-head,,"legacy shape, no unit procurement inference",0
+K29_bolt_L0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_nut_L0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_low_L0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_top_L0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_bolt_L1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_nut_L1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_low_L1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_top_L1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_bolt_R0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_nut_R0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_low_R0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_top_R0,frame-base,,"legacy shape, no unit procurement inference",0
+K29_bolt_R1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_nut_R1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_low_R1,frame-base,,"legacy shape, no unit procurement inference",0
+K29_top_R1,frame-base,,"legacy shape, no unit procurement inference",0
+Laft_0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Laft_1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Lfore_0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Lfore_1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Raft_0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Raft_1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Rfore_0_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Rfore_1_bolt,frame-base,,"legacy shape, no unit procurement inference",0
+Ltie_0_26,frame-base,,"legacy shape, no unit procurement inference",0
+Ltie_0_54,frame-base,,"legacy shape, no unit procurement inference",0
+Ltie_1_26,frame-base,,"legacy shape, no unit procurement inference",0
+Ltie_1_54,frame-base,,"legacy shape, no unit procurement inference",0
+Rtie_0_26,frame-base,,"legacy shape, no unit procurement inference",0
+Rtie_0_54,frame-base,,"legacy shape, no unit procurement inference",0
+Rtie_1_26,frame-base,,"legacy shape, no unit procurement inference",0
+Rtie_1_54,frame-base,,"legacy shape, no unit procurement inference",0
+S46_rear,panels-body,,"legacy shape, no unit procurement inference",0
+S46_return,panels-body,,"legacy shape, no unit procurement inference",0
+S46_apron,panels-base,,"legacy shape, no unit procurement inference",0
+G46_hi,frame-body,,"legacy shape, no unit procurement inference",0
+G46_lo,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output0,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output1,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output2,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output3,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output4,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output5,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output6,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output7,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output8,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output9,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output10,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output11,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output12,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output13,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output14,frame-body,,"legacy shape, no unit procurement inference",0
+G46_output15,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case0,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case1,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case2,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case3,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case4,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case5,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case6,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case7,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case8,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case9,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case10,frame-body,,"legacy shape, no unit procurement inference",0
+G46_case11,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer0,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer1,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer2,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer3,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer4,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer5,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer6,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer7,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer8,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer9,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer10,frame-body,,"legacy shape, no unit procurement inference",0
+G46_retainer11,frame-body,,"legacy shape, no unit procurement inference",0
+G46_face,frame-body,,"legacy shape, no unit procurement inference",0
+G46_cup,frame-body,,"legacy shape, no unit procurement inference",0
+G46_channel,frame-body,,"legacy shape, no unit procurement inference",0
+protected_volume,frame-base,,"legacy shape, no unit procurement inference",0
+Dwing-47_root-15,frame-base,,"legacy shape, no unit procurement inference",0
+Dwing-47_root15,frame-base,,"legacy shape, no unit procurement inference",0
+Dwing47_root-15,frame-base,,"legacy shape, no unit procurement inference",0
+Dwing47_root15,frame-base,,"legacy shape, no unit procurement inference",0
+Uwing-47_root-15,frame-base,,"legacy shape, no unit procurement inference",0
+Uwing-47_root15,frame-base,,"legacy shape, no unit procurement inference",0
+Uwing47_root-15,frame-base,,"legacy shape, no unit procurement inference",0
+Uwing47_root15,frame-base,,"legacy shape, no unit procurement inference",0
+toe-85_267,frame-base,,"legacy shape, no unit procurement inference",0
+toe-85_278,frame-base,,"legacy shape, no unit procurement inference",0
+front-85_266,frame-base,,"legacy shape, no unit procurement inference",0
+front-85_368,frame-base,,"legacy shape, no unit procurement inference",0
+mast-85,frame-base,,"legacy shape, no unit procurement inference",0
+toe85_267,frame-base,,"legacy shape, no unit procurement inference",0
+toe85_278,frame-base,,"legacy shape, no unit procurement inference",0
+front85_266,frame-base,,"legacy shape, no unit procurement inference",0
+front85_368,frame-base,,"legacy shape, no unit procurement inference",0
+mast85,frame-base,,"legacy shape, no unit procurement inference",0
+shield,panels-base,,"legacy shape, no unit procurement inference",0
+D_bed-47_192,frame-base,,"legacy shape, no unit procurement inference",0
+D_bed-47_227,frame-base,,"legacy shape, no unit procurement inference",0
+D_bed-47_247,frame-base,,"legacy shape, no unit procurement inference",0
+D_toe-47,frame-base,,"legacy shape, no unit procurement inference",0
+D_toe_M4_-47,frame-base,,"legacy shape, no unit procurement inference",0
+D_wing-47,frame-base,,"legacy shape, no unit procurement inference",0
+D_bed47_192,frame-base,,"legacy shape, no unit procurement inference",0
+D_bed47_227,frame-base,,"legacy shape, no unit procurement inference",0
+D_bed47_247,frame-base,,"legacy shape, no unit procurement inference",0
+D_toe47,frame-base,,"legacy shape, no unit procurement inference",0
+D_toe_M4_47,frame-base,,"legacy shape, no unit procurement inference",0
+D_wing47,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_0_180,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_0_180,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_0_214.5,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_0_214.5,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_0_249,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_0_249,frame-base,,"legacy shape, no unit procurement inference",0
+D_latch0,frame-base,,"legacy shape, no unit procurement inference",0
+D_latch_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+D_guide0,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_1_180,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_1_180,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_1_214.5,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_1_214.5,frame-base,,"legacy shape, no unit procurement inference",0
+D_base_M4_1_249,frame-base,,"legacy shape, no unit procurement inference",0
+D_deck_M4_1_249,frame-base,,"legacy shape, no unit procurement inference",0
+D_latch1,frame-base,,"legacy shape, no unit procurement inference",0
+D_latch_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+D_guide1,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top00_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base00_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top00_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base00_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top01_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base01_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top01_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base01_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_bridge0,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top10_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base10_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top10_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base10_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top11_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base11_-8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3top11_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_M3base11_8,frame-base,,"legacy shape, no unit procurement inference",0
+D_bridge1,frame-base,,"legacy shape, no unit procurement inference",0
+D_pad,frame-base,,"legacy shape, no unit procurement inference",0
+D_rackbase0_185,frame-base,,"legacy shape, no unit procurement inference",0
+D_racktop0_185,frame-base,,"legacy shape, no unit procurement inference",0
+D_rackbase0_248,frame-base,,"legacy shape, no unit procurement inference",0
+D_racktop0_248,frame-base,,"legacy shape, no unit procurement inference",0
+D_rack0,frame-base,,"legacy shape, no unit procurement inference",0
+D_rackbase1_185,frame-base,,"legacy shape, no unit procurement inference",0
+D_racktop1_185,frame-base,,"legacy shape, no unit procurement inference",0
+D_rackbase1_248,frame-base,,"legacy shape, no unit procurement inference",0
+D_racktop1_248,frame-base,,"legacy shape, no unit procurement inference",0
+D_rack1,frame-base,,"legacy shape, no unit procurement inference",0
+D_isolator,frame-base,,"legacy shape, no unit procurement inference",0
+D_roof,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed-47_192,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed-47_227,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed-47_307,frame-base,,"legacy shape, no unit procurement inference",0
+U_toe-47,frame-base,,"legacy shape, no unit procurement inference",0
+U_toe_M4_-47,frame-base,,"legacy shape, no unit procurement inference",0
+U_wing-47,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed47_192,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed47_227,frame-base,,"legacy shape, no unit procurement inference",0
+U_bed47_307,frame-base,,"legacy shape, no unit procurement inference",0
+U_toe47,frame-base,,"legacy shape, no unit procurement inference",0
+U_toe_M4_47,frame-base,,"legacy shape, no unit procurement inference",0
+U_wing47,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_0_180,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_0_244.5,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_0_309,frame-base,,"legacy shape, no unit procurement inference",0
+U_latch0,frame-base,,"legacy shape, no unit procurement inference",0
+U_latch_M5_0,frame-base,,"legacy shape, no unit procurement inference",0
+U_guide0,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_1_180,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_1_244.5,frame-base,,"legacy shape, no unit procurement inference",0
+U_base_M4_1_309,frame-base,,"legacy shape, no unit procurement inference",0
+U_latch1,frame-base,,"legacy shape, no unit procurement inference",0
+U_latch_M5_1,frame-base,,"legacy shape, no unit procurement inference",0
+U_guide1,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top00_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base00_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top00_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base00_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top01_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base01_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top01_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base01_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_bridge0,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top10_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base10_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top10_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base10_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top11_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base11_-8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3top11_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_M3base11_8,frame-base,,"legacy shape, no unit procurement inference",0
+U_bridge1,frame-base,,"legacy shape, no unit procurement inference",0
+U_pad,frame-base,,"legacy shape, no unit procurement inference",0
+U_XT60,frame-base,,"legacy shape, no unit procurement inference",0
+D_M4shell0_240,panels-base,,"legacy shape, no unit procurement inference",0
+D_M4shell0_369,panels-base,,"legacy shape, no unit procurement inference",0
+D_M4shell1_240,panels-base,,"legacy shape, no unit procurement inference",0
+D_M4shell1_369,panels-base,,"legacy shape, no unit procurement inference",0
+D_aft_lid,panels-base,,"legacy shape, no unit procurement inference",0
+D_fore_lid,panels-base,,"legacy shape, no unit procurement inference",0
+U_M4shell1_240,panels-base,,"legacy shape, no unit procurement inference",0
+U_M4shell1_309,panels-base,,"legacy shape, no unit procurement inference",0
+U_fore_lid,panels-base,,"legacy shape, no unit procurement inference",0
+tower_M4-135_396,panels-base,,"legacy shape, no unit procurement inference",0
+tower_M4-135_416,panels-base,,"legacy shape, no unit procurement inference",0
+tower_M4198_396,panels-base,,"legacy shape, no unit procurement inference",0
+tower_M4198_416,panels-base,,"legacy shape, no unit procurement inference",0
+tower_aft_lid,panels-base,,"legacy shape, no unit procurement inference",0
+tower_fore_lid,panels-base,,"legacy shape, no unit procurement inference",0
+S48_housing,frame-body,,"legacy shape, no unit procurement inference",0
+S48_output_face,frame-body,,"legacy shape, no unit procurement inference",0
+L0_bushing0,panels-head,,"legacy shape, no unit procurement inference",0
+L0_M4x16_0,panels-head,,"legacy shape, no unit procurement inference",0
+L0_bushing1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_M4x16_1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_pad,panels-head,,"legacy shape, no unit procurement inference",0
+L0_0_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_0_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_0_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L0_1_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_1_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L0_1_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L0_panel,panels-head,,"legacy shape, no unit procurement inference",0
+L1_bushing0,panels-head,,"legacy shape, no unit procurement inference",0
+L1_M4x16_0,panels-head,,"legacy shape, no unit procurement inference",0
+L1_bushing1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_M4x16_1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_pad,panels-head,,"legacy shape, no unit procurement inference",0
+L1_0_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_0_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_0_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L1_1_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_1_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L1_1_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L1_panel,panels-head,,"legacy shape, no unit procurement inference",0
+L2_bushing0,panels-head,,"legacy shape, no unit procurement inference",0
+L2_M4x16_0,panels-head,,"legacy shape, no unit procurement inference",0
+L2_bushing1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_M4x16_1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_pad,panels-head,,"legacy shape, no unit procurement inference",0
+L2_0_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_0_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_0_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L2_1_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_1_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L2_1_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L2_panel,panels-head,,"legacy shape, no unit procurement inference",0
+L3_bushing0,panels-head,,"legacy shape, no unit procurement inference",0
+L3_M4x16_0,panels-head,,"legacy shape, no unit procurement inference",0
+L3_bushing1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_M4x16_1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_pad,panels-head,,"legacy shape, no unit procurement inference",0
+L3_0_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_0_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_0_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L3_1_seat-1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_1_seat1,panels-head,,"legacy shape, no unit procurement inference",0
+L3_1_rail,panels-head,,"legacy shape, no unit procurement inference",0
+L3_panel,panels-head,,"legacy shape, no unit procurement inference",0
+S48_lug_0_-42,frame-base,TEQ-support,replacement register,0
+S48_lug_0_42,frame-base,TEQ-support,replacement register,0
+LF_motorbolt0,moving,W-motorbolt,replacement register,0
+LF_motorbolt1,moving,W-motorbolt,replacement register,0
+LF_motorbolt2,moving,W-motorbolt,replacement register,0
+LF_motorbolt3,moving,W-motorbolt,replacement register,0
+LF_motorbolt4,moving,W-motorbolt,replacement register,0
+LF_tread,moving,E-WH-S,replacement register,0
+LF_motor,moving,E-WH-S,replacement register,0
+LF_st0bolt,moving,W-bolt,replacement register,0
+LF_st1bolt,moving,W-bolt,replacement register,0
+LF_st2bolt,moving,W-bolt,replacement register,0
+LF_st3bolt,moving,W-bolt,replacement register,0
+LF_face,moving,W-face,replacement register,0
+RF_motorbolt0,drive-RF,W-motorbolt,replacement register,0
+RF_motorbolt1,drive-RF,W-motorbolt,replacement register,0
+RF_motorbolt2,drive-RF,W-motorbolt,replacement register,0
+RF_motorbolt3,drive-RF,W-motorbolt,replacement register,0
+RF_motorbolt4,drive-RF,W-motorbolt,replacement register,0
+RF_tread,drive-RF,E-WH-S,replacement register,0
+RF_motor,drive-RF,E-WH-S,replacement register,0
+RF_st0bolt,drive-RF,W-bolt,replacement register,0
+RF_st0washer,drive-RF,W-washer,replacement register,0
+RF_st0root,drive-RF,W-root,replacement register,0
+RF_st0beam,drive-RF,W-beam,replacement register,0
+RF_st1bolt,drive-RF,W-bolt,replacement register,0
+RF_st1washer,drive-RF,W-washer,replacement register,0
+RF_st1root,drive-RF,W-root,replacement register,0
+RF_st1beam,drive-RF,W-beam,replacement register,0
+RF_st2bolt,drive-RF,W-bolt,replacement register,0
+RF_st2washer,drive-RF,W-washer,replacement register,0
+RF_st2root,drive-RF,W-root,replacement register,0
+RF_st2beam,drive-RF,W-beam,replacement register,0
+RF_st3bolt,drive-RF,W-bolt,replacement register,0
+RF_st3washer,drive-RF,W-washer,replacement register,0
+RF_st3root,drive-RF,W-root,replacement register,0
+RF_st3beam,drive-RF,W-beam,replacement register,0
+RF_face,drive-RF,W-face,replacement register,0
+D_floor,frame-base,,"legacy shape, no unit procurement inference",0
+U_floor,frame-base,,"legacy shape, no unit procurement inference",0
+pack_in_foam,frame-base,E-B30,replacement register,0
+D_strap00,frame-base,,"legacy shape, no unit procurement inference",0
+D_strap01,frame-base,,"legacy shape, no unit procurement inference",0
+D_upperpad0,frame-base,,"legacy shape, no unit procurement inference",0
+D_strap10,frame-base,,"legacy shape, no unit procurement inference",0
+D_strap11,frame-base,,"legacy shape, no unit procurement inference",0
+D_upperpad1,frame-base,,"legacy shape, no unit procurement inference",0
+charge_capped,frame-base,,"legacy shape, no unit procurement inference",0
+charge_tail,frame-base,,"legacy shape, no unit procurement inference",0
+foot151,frame-base,,"legacy shape, no unit procurement inference",0
+foot188,frame-base,,"legacy shape, no unit procurement inference",0
+D_sled,frame-base,,"legacy shape, no unit procurement inference",0
+U_strap00,frame-base,,"legacy shape, no unit procurement inference",0
+U_strap01,frame-base,,"legacy shape, no unit procurement inference",0
+U_upperpad0,frame-base,,"legacy shape, no unit procurement inference",0
+U_strap10,frame-base,,"legacy shape, no unit procurement inference",0
+U_strap11,frame-base,,"legacy shape, no unit procurement inference",0
+U_upperpad1,frame-base,,"legacy shape, no unit procurement inference",0
+U_foam,frame-base,E-B30,replacement register,0
+U_foot149_-232,frame-base,,"legacy shape, no unit procurement inference",0
+U_pan,frame-base,,"legacy shape, no unit procurement inference",0
+U_foot149_-268,frame-base,,"legacy shape, no unit procurement inference",0
+U_foot189_-232,frame-base,,"legacy shape, no unit procurement inference",0
+U_foot189_-268,frame-base,,"legacy shape, no unit procurement inference",0
+U_chg_exit,frame-base,,"legacy shape, no unit procurement inference",0
+D_out212,frame-base,,"legacy shape, no unit procurement inference",0
+D_feed212,frame-base,,"legacy shape, no unit procurement inference",0
+D_out228,frame-base,,"legacy shape, no unit procurement inference",0
+D_feed228,frame-base,,"legacy shape, no unit procurement inference",0
+D_mount339.9,frame-base,,"legacy shape, no unit procurement inference",0
+D_mount320.8,frame-base,,"legacy shape, no unit procurement inference",0
+D_fixed,frame-base,,"legacy shape, no unit procurement inference",0
+D_load,frame-base,,"legacy shape, no unit procurement inference",0
+D_lock255,frame-base,,"legacy shape, no unit procurement inference",0
+D_lock269,frame-base,,"legacy shape, no unit procurement inference",0
+D_fork,frame-base,,"legacy shape, no unit procurement inference",0
+D_back,frame-base,,"legacy shape, no unit procurement inference",0
+U_mount-234.4,frame-base,,"legacy shape, no unit procurement inference",0
+U_mount-253.5,frame-base,,"legacy shape, no unit procurement inference",0
+U_lock149,frame-base,,"legacy shape, no unit procurement inference",0
+U_lock189,frame-base,,"legacy shape, no unit procurement inference",0
+U_gate,frame-base,,"legacy shape, no unit procurement inference",0
+U_fixed,frame-base,,"legacy shape, no unit procurement inference",0
+U_back,frame-base,,"legacy shape, no unit procurement inference",0
+U_load,frame-base,,"legacy shape, no unit procurement inference",0
+U_feed161,frame-base,,"legacy shape, no unit procurement inference",0
+U_out161,frame-base,,"legacy shape, no unit procurement inference",0
+U_feed177,frame-base,,"legacy shape, no unit procurement inference",0
+U_out177,frame-base,,"legacy shape, no unit procurement inference",0
+GR_st0washer,drive-GR,W-washer,replacement register,0
+GR_st0root,drive-GR,W-root,replacement register,0
+GR_st1washer,drive-GR,W-washer,replacement register,0
+GR_st1root,drive-GR,W-root,replacement register,0
+GR_st2washer,drive-GR,W-washer,replacement register,0
+GR_st2root,drive-GR,W-root,replacement register,0
+GR_st3washer,drive-GR,W-washer,replacement register,0
+GR_st3root,drive-GR,W-root,replacement register,0
+protect0,frame-base,,"legacy shape, no unit procurement inference",0
+protect1,frame-base,,"legacy shape, no unit procurement inference",0
+rail49_L0,frame-base,,"legacy shape, no unit procurement inference",0
+tie49_L0,frame-base,,"legacy shape, no unit procurement inference",0
+rail49_L1,frame-base,,"legacy shape, no unit procurement inference",0
+tie49_L1,frame-base,,"legacy shape, no unit procurement inference",0
+link49_L0,frame-base,,"legacy shape, no unit procurement inference",0
+link49_L1,frame-base,,"legacy shape, no unit procurement inference",0
+dog49_L,frame-base,,"legacy shape, no unit procurement inference",0
+lock49_L,frame-base,,"legacy shape, no unit procurement inference",0
+rail49_R0,frame-base,,"legacy shape, no unit procurement inference",0
+tie49_R0,frame-base,,"legacy shape, no unit procurement inference",0
+rail49_R1,frame-base,,"legacy shape, no unit procurement inference",0
+tie49_R1,frame-base,,"legacy shape, no unit procurement inference",0
+link49_R0,frame-base,,"legacy shape, no unit procurement inference",0
+link49_R1,frame-base,,"legacy shape, no unit procurement inference",0
+dog49_R,frame-base,,"legacy shape, no unit procurement inference",0
+lock49_R,frame-base,,"legacy shape, no unit procurement inference",0
+tray49,frame-base,,"legacy shape, no unit procurement inference",0
+B49_M4_0_180,frame-base,,"legacy shape, no unit procurement inference",0
+B49_M4_1_180,frame-base,,"legacy shape, no unit procurement inference",0
+B49_M4_1_244.5,frame-base,,"legacy shape, no unit procurement inference",0
+B49_M4_1_309,frame-base,,"legacy shape, no unit procurement inference",0
+B49_lid,frame-base,,"legacy shape, no unit procurement inference",0
+tiefoot_0_0,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_0_1,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_1_0,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_1_1,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_2_0,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_2_1,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_3_0,frame-head,,"legacy shape, no unit procurement inference",0
+tiefoot_3_1,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_0,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_1,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_2,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_3,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_4,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_5,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_6,frame-head,,"legacy shape, no unit procurement inference",0
+topflat_7,frame-head,,"legacy shape, no unit procurement inference",0
+roof,frame-head,,"legacy shape, no unit procurement inference",0
+T8_U2_rear_R,panels-body,,"legacy shape, no unit procurement inference",0
+anchor0,frame-base,,"legacy shape, no unit procurement inference",0
+anchor1,frame-base,,"legacy shape, no unit procurement inference",0
+body_ME1221,frame-base,,"legacy shape, no unit procurement inference",0
+bolt0,frame-base,,"legacy shape, no unit procurement inference",0
+bolt1,frame-base,,"legacy shape, no unit procurement inference",0
+bolt2,frame-base,,"legacy shape, no unit procurement inference",0
+fixed_drilled,frame-base,,"legacy shape, no unit procurement inference",0
+hanger,frame-base,,"legacy shape, no unit procurement inference",0
+locknut0,frame-base,,"legacy shape, no unit procurement inference",0
+locknut1,frame-base,,"legacy shape, no unit procurement inference",0
+locknut2,frame-base,,"legacy shape, no unit procurement inference",0
+rotor,frame-base,,"legacy shape, no unit procurement inference",0
+spacer0,frame-base,,"legacy shape, no unit procurement inference",0
+spacer1,frame-base,,"legacy shape, no unit procurement inference",0
+washer0,frame-base,,"legacy shape, no unit procurement inference",0
+washer1,frame-base,,"legacy shape, no unit procurement inference",0
+washer2,frame-base,,"legacy shape, no unit procurement inference",0
+keeper_0,frame-base,H-carry31,replacement register,0
+cushion_0_0,frame-base,H-carry31,replacement register,0
+cushion_0_1,frame-base,H-carry31,replacement register,0
+keeper_1,frame-base,H-carry31,replacement register,0
+cushion_1_0,frame-base,H-carry31,replacement register,0
+cushion_1_1,frame-base,H-carry31,replacement register,0
+keeper_2,frame-base,H-carry31,replacement register,0
+cushion_2_0,frame-base,H-carry31,replacement register,0
+cushion_2_1,frame-base,H-carry31,replacement register,0
+keeper_3,frame-base,H-carry31,replacement register,0
+cushion_3_0,frame-base,H-carry31,replacement register,0
+cushion_3_1,frame-base,H-carry31,replacement register,0
+rail,frame-base,H-carry31,replacement register,0
+T8_U2_front_L,panels-body,,"legacy shape, no unit procurement inference",0
+T8_U2_rear_L,panels-body,,"legacy shape, no unit procurement inference",0
+T8_U2_front_R,panels-body,,"legacy shape, no unit procurement inference",0
+C30_crossmember,frame-base,M-C30,replacement register,0
+Rwall,frame-base,,"legacy shape, no unit procurement inference",0
+F52_M8_0,secondary,T-F52_M8_0,replacement register,0
+F52_M8_1,secondary,T-F52_M8_0,replacement register,0
+F52_M8_2,secondary,T-F52_M8_0,replacement register,0
+F52_M8_3,secondary,T-F52_M8_0,replacement register,0
+R52_M8_0,secondary,T-R52_M8_0,replacement register,0
+R52_M8_1,secondary,T-R52_M8_0,replacement register,0
+R52_M8_2,secondary,T-R52_M8_0,replacement register,0
+R52_M8_3,secondary,T-R52_M8_0,replacement register,0
+M53_L_bush0,secondary,M-bush,replacement register,0
+M53_L_riser0,secondary,M-riser,replacement register,0
+M53_L_M8x110_0,secondary,M-M8x110,replacement register,0
+M53_L_washer0,secondary,M-washer,replacement register,0
+M53_L_bush1,secondary,M-bush,replacement register,0
+M53_L_riser1,secondary,M-riser,replacement register,0
+M53_L_M8x110_1,secondary,M-M8x110,replacement register,0
+M53_L_washer1,secondary,M-washer,replacement register,0
+M53_L_bush2,secondary,M-bush,replacement register,0
+M53_L_washer2,secondary,M-washer,replacement register,0
+M53_L_M8x55_2,secondary,M-M8x55,replacement register,0
+M53_L_bush3,secondary,M-bush,replacement register,0
+M53_L_washer3,secondary,M-washer,replacement register,0
+M53_L_M8x55_3,secondary,M-M8x55,replacement register,0
+M53_L_fork,secondary,M-fork,replacement register,0
+M53_L_shaft,secondary,M-shaft,replacement register,0
+M53_L_HTH,secondary,M-HTH,replacement register,0
+M53_L_step0,secondary,M-step,replacement register,0
+M53_L_step1,secondary,M-step,replacement register,0
+M53_R_bush0,secondary,M-bush,replacement register,0
+M53_R_riser0,secondary,M-riser,replacement register,0
+M53_R_M8x110_0,secondary,M-M8x110,replacement register,0
+M53_R_washer0,secondary,M-washer,replacement register,0
+M53_R_bush1,secondary,M-bush,replacement register,0
+M53_R_riser1,secondary,M-riser,replacement register,0
+M53_R_M8x110_1,secondary,M-M8x110,replacement register,0
+M53_R_washer1,secondary,M-washer,replacement register,0
+M53_R_bush2,secondary,M-bush,replacement register,0
+M53_R_washer2,secondary,M-washer,replacement register,0
+M53_R_M8x55_2,secondary,M-M8x55,replacement register,0
+M53_R_bush3,secondary,M-bush,replacement register,0
+M53_R_washer3,secondary,M-washer,replacement register,0
+M53_R_M8x55_3,secondary,M-M8x55,replacement register,0
+M53_R_fork,secondary,M-fork,replacement register,0
+M53_R_shaft,secondary,M-shaft,replacement register,0
+M53_R_HTH,secondary,M-HTH,replacement register,0
+M53_R_step0,secondary,M-step,replacement register,0
+M53_R_step1,secondary,M-step,replacement register,0
+M53_tube,secondary,M-tube,replacement register,0
+transverse_0,frame-base,T-transverse_0,replacement register,0
+transverse_1,frame-base,T-transverse_0,replacement register,0
+LB_motorbolt0,moving,W-motorbolt,replacement register,0
+LB_motorbolt1,moving,W-motorbolt,replacement register,0
+LB_motorbolt2,moving,W-motorbolt,replacement register,0
+LB_motorbolt3,moving,W-motorbolt,replacement register,0
+LB_motorbolt4,moving,W-motorbolt,replacement register,0
+LB_tread,moving,E-WH-S,replacement register,0
+LB_motor,moving,E-WH-S,replacement register,0
+LB_st0bolt,moving,W-bolt,replacement register,0
+LB_st1bolt,moving,W-bolt,replacement register,0
+LB_st2bolt,moving,W-bolt,replacement register,0
+LB_st3bolt,moving,W-bolt,replacement register,0
+LB_face,moving,W-face,replacement register,0
+RB_motorbolt0,drive-RB,W-motorbolt,replacement register,0
+RB_motorbolt1,drive-RB,W-motorbolt,replacement register,0
+RB_motorbolt2,drive-RB,W-motorbolt,replacement register,0
+RB_motorbolt3,drive-RB,W-motorbolt,replacement register,0
+RB_motorbolt4,drive-RB,W-motorbolt,replacement register,0
+RB_tread,drive-RB,E-WH-S,replacement register,0
+RB_motor,drive-RB,E-WH-S,replacement register,0
+RB_st0bolt,drive-RB,W-bolt,replacement register,0
+RB_st0beam,drive-RB,W-beam,replacement register,0
+RB_st1bolt,drive-RB,W-bolt,replacement register,0
+RB_st1beam,drive-RB,W-beam,replacement register,0
+RB_st2bolt,drive-RB,W-bolt,replacement register,0
+RB_st2beam,drive-RB,W-beam,replacement register,0
+RB_st3bolt,drive-RB,W-bolt,replacement register,0
+RB_st3beam,drive-RB,W-beam,replacement register,0
+RB_face,drive-RB,W-face,replacement register,0
+E54_foot63_-42,regulators,E-TIE,replacement register,0
+E54_tie63_-42,regulators,E-TIE,replacement register,0
+E54_foot63_42,regulators,E-TIE,replacement register,0
+E54_tie63_42,regulators,E-TIE,replacement register,0
+E54_foot127_-42,regulators,E-TIE,replacement register,0
+E54_tie127_-42,regulators,E-TIE,replacement register,0
+E54_foot127_42,regulators,E-TIE,replacement register,0
+E54_tie127_42,regulators,E-TIE,replacement register,0
+E54_EE54bridge,regulators,E-UDECK,replacement register,0
+E54_U_post70_-64,regulators,E-TPOST,replacement register,0
+E54_U_through70_-64,regulators,E-TPOST,replacement register,0
+E54_U_post70_64,regulators,E-TPOST,replacement register,0
+E54_U_through70_64,regulators,E-TPOST,replacement register,0
+E54_U_post174_-64,regulators,E-TPOST,replacement register,0
+E54_U_through174_-64,regulators,E-TPOST,replacement register,0
+E54_U_post174_64,regulators,E-TPOST,replacement register,0
+E54_U_through174_64,regulators,E-TPOST,replacement register,0
+E54_Ucase0,regulators,E-HOLE,replacement register,0
+E54_Ucase1,regulators,E-HOLE,replacement register,0
+E54_Ucase2,regulators,E-HOLE,replacement register,0
+E54_Ucase3,regulators,E-HOLE,replacement register,0
+E54_Upillar0,regulators,E-POST,replacement register,0
+E54_Uboard0,regulators,E-POST,replacement register,0
+E54_Upillar1,regulators,E-POST,replacement register,0
+E54_Uboard1,regulators,E-POST,replacement register,0
+E54_Upillar2,regulators,E-POST,replacement register,0
+E54_Uboard2,regulators,E-POST,replacement register,0
+E54_Upillar3,regulators,E-POST,replacement register,0
+E54_Uboard3,regulators,E-POST,replacement register,0
+E54_Umodule,regulators,E-MPQ,replacement register,0
+E54_UTIM,regulators,E-MPAD,replacement register,0
+E54_UPCB,regulators,E-CARD54,replacement register,0
+E54_Uland0,regulators,E-TERMINAL,replacement register,0
+E54_Uland1,regulators,E-TERMINAL,replacement register,0
+E54_UCin,regulators,E-CIN,replacement register,0
+E54_UCout,regulators,E-COUT,replacement register,0
+E54_Uaux,regulators,E-FILT,replacement register,0
+E54_U_plate,regulators,E-UDECK,replacement register,0
+N52_L154_shim,fore-bank,Q-_shim,replacement register,0
+N52_L154_M5,fore-bank,Q-_M5,replacement register,0
+N52_L196_shim,fore-bank,Q-_shim,replacement register,0
+N52_L196_M5,fore-bank,Q-_M5,replacement register,0
+N52_R154_shim,fore-bank,Q-_shim,replacement register,0
+N52_R154_M5,fore-bank,Q-_M5,replacement register,0
+N52_R196_shim,fore-bank,Q-_shim,replacement register,0
+N52_R196_M5,fore-bank,Q-_M5,replacement register,0
+A52_L-226_shim,aft-bank,Q-_shim,replacement register,0
+A52_L-226_M5,aft-bank,Q-_M5,replacement register,0
+A52_L-187_shim,aft-bank,Q-_shim,replacement register,0
+A52_L-187_M5,aft-bank,Q-_M5,replacement register,0
+A52_R-226_shim,aft-bank,Q-_shim,replacement register,0
+A52_R-226_M5,aft-bank,Q-_M5,replacement register,0
+A52_R-187_shim,aft-bank,Q-_shim,replacement register,0
+A52_R-187_M5,aft-bank,Q-_M5,replacement register,0
+L_rail,frame-base,Q-rail,replacement register,0
+R_rail,frame-base,Q-rail,replacement register,0
+EE55_Y38_195,EE55,E-TBOLT,replacement register,0
+EE55_Y38_249,EE55,E-TBOLT,replacement register,0
+EE55_Y116_195,EE55,E-TBOLT,replacement register,0
+EE55_Y116_249,EE55,E-TBOLT,replacement register,0
+EE55_TEP100,EE55,E-Y,replacement register,0
+EE55_angle18,EE55,E-M3,replacement register,0
+EE55_angle136,EE55,E-M3,replacement register,0
+EE55_clip389,EE55,E-M3,replacement register,0
+EE55_clip417,EE55,E-M3,replacement register,0
+EE55_TS35,EE55,E-DIN,replacement register,0
+EE55_ESX10,EE55,E-YE,replacement register,0
+EE55_ear,EE55,E-BR55,replacement register,0
+EE55_deck55,EE55,E-DPL55,replacement register,0
+U_aft_S53,lid,P-U_aft_S53,replacement register,0
+U53_button240,lid,P-U53_button240,replacement register,0
+U53_button309,lid,P-U53_button309,replacement register,0
+U53_keeper240,lid,P-U53_keeper240,replacement register,0
+U53_keeper309,lid,P-U53_keeper309,replacement register,0
+B53_LF_post0,moving,B-post,replacement register,0
+B53_LF_bolt0,moving,B-M6,replacement register,0
+B53_LF_post1,moving,B-post,replacement register,0
+B53_LF_bolt1,moving,B-M6,replacement register,0
+B53_LF_post2,moving,B-post,replacement register,0
+B53_LF_bolt2,moving,B-M6,replacement register,0
+B53_LF_post3,moving,B-post,replacement register,0
+B53_LF_bolt3,moving,B-M6,replacement register,0
+B53_LB_post0,moving,B-post,replacement register,0
+B53_LB_bolt0,moving,B-M6,replacement register,0
+B53_LB_post1,moving,B-post,replacement register,0
+B53_LB_bolt1,moving,B-M6,replacement register,0
+B53_LB_post2,moving,B-post,replacement register,0
+B53_LB_bolt2,moving,B-M6,replacement register,0
+B53_LB_post3,moving,B-post,replacement register,0
+B53_LB_bolt3,moving,B-M6,replacement register,0
+J53_stud0,anchor,B-M8,replacement register,0
+J53_flat0,anchor,B-M8flat,replacement register,0
+J53_stud1,anchor,B-M8,replacement register,0
+J53_flat1,anchor,B-M8flat,replacement register,0
+J53_stud2,anchor,B-M8,replacement register,0
+J53_flat2,anchor,B-M8flat,replacement register,0
+J53_stud3,anchor,B-M8,replacement register,0
+J53_flat3,anchor,B-M8flat,replacement register,0
+J53_spindle,anchor,B-stub,replacement register,0
+B53_flange0,moving,B-M5,replacement register,0
+B53_flange1,moving,B-M5,replacement register,0
+B53_flange2,moving,B-M5,replacement register,0
+B53_flange3,moving,B-M5,replacement register,0
+B53_flange4,moving,B-M5,replacement register,0
+J53_inner,anchor,B-inner,replacement register,0
+B53_outer,moving,B-outer,replacement register,0
+B53_6004_0,moving,B-6004,replacement register,0
+B53_6004_1,moving,B-6004,replacement register,0
+B53_cap0,moving,B-M3,replacement register,0
+B53_cap1,moving,B-M3,replacement register,0
+B53_cap2,moving,B-M3,replacement register,0
+B53_cap3,moving,B-M3,replacement register,0
+B53_barrel,moving,B-barrel,replacement register,0
+B53_seal,moving,B-cap,replacement register,0
+J53_end,anchor,B-end,replacement register,0
+J53_draw,anchor,B-M8,replacement register,0
+J53_stop0,anchor,B-stop,replacement register,0
+J53_seat0,anchor,B-stop washer,replacement register,0
+J53_stopbolt0,anchor,B-M10,replacement register,0
+J53_stop1,anchor,B-stop,replacement register,0
+J53_seat1,anchor,B-stop washer,replacement register,0
+J53_stopbolt1,anchor,B-M10,replacement register,0
+B53_arm,moving,B-beam,replacement register,0
+Lwall,anchor,B-redrill,replacement register,0
+fixed_M3_0,L32,H-fixed_M3,replacement register,0
+fixed_M3_1,L32,H-fixed_M3,replacement register,0
+fixed_M3_2,L32,H-fixed_M3,replacement register,0
+fixed_M3_3,L32,H-fixed_M3,replacement register,0
+fixed_M3_4,L32,H-fixed_M3,replacement register,0
+fixed_M3_5,L32,H-fixed_M3,replacement register,0
+fixed_M3_6,L32,H-fixed_M3,replacement register,0
+fixed_M3_7,L32,H-fixed_M3,replacement register,0
+fixed_M3_8,L32,H-fixed_M3,replacement register,0
+fixed_M3_9,L32,H-fixed_M3,replacement register,0
+fixed_M3_10,L32,H-fixed_M3,replacement register,0
+fixed_M3_11,L32,H-fixed_M3,replacement register,0
+fixed_M3_12,L32,H-fixed_M3,replacement register,0
+fixed_M3_13,L32,H-fixed_M3,replacement register,0
+fixed_M3_14,L32,H-fixed_M3,replacement register,0
+fixed_M3_15,L32,H-fixed_M3,replacement register,0
+column_0,L32,H-col,replacement register,0
+column_M6_0,L32,H-column_M6,replacement register,0
+column_1,L32,H-col,replacement register,0
+column_M6_1,L32,H-column_M6,replacement register,0
+column_2,L32,H-col,replacement register,0
+column_M6_2,L32,H-column_M6,replacement register,0
+column_3,L32,H-col,replacement register,0
+column_M6_3,L32,H-column_M6,replacement register,0
+column_4,L32,H-col,replacement register,0
+column_M6_4,L32,H-column_M6,replacement register,0
+column_5,L32,H-col,replacement register,0
+column_M6_5,L32,H-column_M6,replacement register,0
+drive_M3_0,L32,H-drive_M3,replacement register,0
+drive_M3_2,L32,H-drive_M3,replacement register,0
+drive_M3_3,L32,H-drive_M3,replacement register,0
+drive_M3_4,L32,H-drive_M3,replacement register,0
+drive_M3_5,L32,H-drive_M3,replacement register,0
+drive_M3_7,L32,H-drive_M3,replacement register,0
+drive_M3_8,L32,H-drive_M3,replacement register,0
+drive_M3_9,L32,H-drive_M3,replacement register,0
+drive_M3_10,L32,H-drive_M3,replacement register,0
+drive_M3_12,L32,H-drive_M3,replacement register,0
+drive_M3_13,L32,H-drive_M3,replacement register,0
+drive_M3_14,L32,H-drive_M3,replacement register,0
+drive_M3_15,L32,H-drive_M3,replacement register,0
+drive_M3_17,L32,H-drive_M3,replacement register,0
+drive_M3_18,L32,H-drive_M3,replacement register,0
+drive_M3_19,L32,H-drive_M3,replacement register,0
+TUAKA,L32,H-T103,replacement register,0
+face,L32,H-T103,replacement register,0
+stator,L32,H-station,replacement register,0
+adapter,L32,H-disk,replacement register,0
+P6_cup,L32,H-cup,replacement register,0
+X56_M3_FR_-1_-1,electrical56,E-MT,replacement register,0
+X56_M3_FR_-1_1,electrical56,E-MT,replacement register,0
+X56_M3_FR_1_-1,electrical56,E-MT,replacement register,0
+X56_M3_FR_1_1,electrical56,E-MT,replacement register,0
+X56_XZ_FR,electrical56,E-WDRV,replacement register,0
+X56_M3_FL_-1_-1,electrical56,E-MT,replacement register,0
+X56_M3_FL_-1_1,electrical56,E-MT,replacement register,0
+X56_M3_FL_1_-1,electrical56,E-MT,replacement register,0
+X56_M3_FL_1_1,electrical56,E-MT,replacement register,0
+X56_XZ_FL,electrical56,E-WDRV,replacement register,0
+X56_N52_bank,electrical56,E-PL,replacement register,0
+X56_M3_BR_-1_-1,electrical56,E-MT,replacement register,0
+X56_M3_BR_-1_1,electrical56,E-MT,replacement register,0
+X56_M3_BR_1_-1,electrical56,E-MT,replacement register,0
+X56_M3_BR_1_1,electrical56,E-MT,replacement register,0
+X56_XZ_BR,electrical56,E-WDRV,replacement register,0
+X56_M3_BL_-1_-1,electrical56,E-MT,replacement register,0
+X56_M3_BL_-1_1,electrical56,E-MT,replacement register,0
+X56_M3_BL_1_-1,electrical56,E-MT,replacement register,0
+X56_M3_BL_1_1,electrical56,E-MT,replacement register,0
+X56_XZ_BL,electrical56,E-WDRV,replacement register,0
+X56_A52_bank,electrical56,E-PL,replacement register,0
+X56_slot-37.1_270.45,electrical56,TEQ-M3,replacement register,0
+X56_slot-37.1_349.55,electrical56,TEQ-M3,replacement register,0
+X56_slot37.1_270.45,electrical56,TEQ-M3,replacement register,0
+X56_slot37.1_349.55,electrical56,TEQ-M3,replacement register,0
+X56_TEQ,electrical56,E-A-AUX,replacement register,0
+X56_cold0,electrical56,TEQ-support,replacement register,0
+B49_M4_0_244.5,frame-base,skin-reinstate,replacement register,0
+B49_M4_0_309,frame-base,skin-reinstate,replacement register,0
+F54_fork,secondary,F54_fork,replacement register,0
+F54_TR622102,secondary,T-TR622102,replacement register,0
+F54_spacer0,secondary,T-spacer,replacement register,0
+F54_spacer1,secondary,T-spacer,replacement register,0
+F54_washer,secondary,T-washer,replacement register,0
+F54_cross0,secondary,T-cross,replacement register,0
+F54_cross1,secondary,T-cross,replacement register,0
+F54_axle,secondary,T-axle,replacement register,0
+R54_fork,secondary,R54_fork,replacement register,0
+R54_TR622102,secondary,T-TR622102,replacement register,0
+R54_spacer0,secondary,T-spacer,replacement register,0
+R54_spacer1,secondary,T-spacer,replacement register,0
+R54_washer,secondary,T-washer,replacement register,0
+R54_cross0,secondary,T-cross,replacement register,0
+R54_cross1,secondary,T-cross,replacement register,0
+R54_axle,secondary,T-axle,replacement register,0

@@ -1,0 +1,40 @@
+EE56 members, tables, data rows 63 38 22466
+Priced, open/bundle, USD, delta from EE55 9 52 2613.73 173.18
+Option g, source kg 110.138600, R58 common 110.144268, drive allowance at 110 after 2.129 kg growth 4.4317 kg
+Option s, source kg 110.431928, R58 common 110.440128, drive allowance at 110 after 2.129 kg growth 4.3577 kg
+thermal mixed3
+U Ah 13.20870 guard V 41.81302 reserve/guard min None None
+  limiting incremental DC W 33.1908 (negative means reduction needed)
+D Ah 13.53398 guard V 41.70918 reserve/guard min None None
+  limiting incremental DC W 28.6114 (negative means reduction needed)
+sink_adverse mixed3
+U Ah 14.14505 guard V 41.33039 reserve/guard min None None
+  limiting incremental DC W 20.0721 (negative means reduction needed)
+D Ah 15.73170 guard V 40.28476 reserve/guard min 175.083 171.583
+  limiting incremental DC W -4.8056 (negative means reduction needed)
+thermal mixed4
+U Ah 18.07495 guard V 39.14515 reserve/guard min 201.167 203.417
+D Ah 18.64157 guard V 38.90094 reserve/guard min 179.583 187.0
+thermal survey
+U first reserve and guard minutes 135.121 136.121 . No full route Ah credit
+thermal survey 3 3
+U Ah 17.86444 guard V 39.26680 reserve/guard min 181.973 183.97
+D Ah 14.34710 guard V 41.31862 reserve/guard min None None
+thermal desk 4 3
+U Ah 15.58062 guard V 40.58512 reserve/guard min None None
+  limiting incremental DC W 0.2608 (negative means reduction needed)
+D Ah 14.07277 guard V 41.45041 reserve/guard min None None
+  limiting incremental DC W 20.7590 (negative means reduction needed)
+sink_adverse desk 4 3
+U Ah 16.58721 guard V 40.00440 reserve/guard min 169.427 171.26
+D Ah 16.31241 guard V 39.94683 reserve/guard min 174.177 172.26
+desk field 3 extra W 0.0, upper margin Ah 0.01938, guard 40.5851 V
+  approximate remaining seconds at total 150 W until charge reserve 19.33
+  after 15 seconds at total 150 W, margin Ah 0.004339
+  after 20 seconds at total 150 W, margin Ah -0.000675
+  after 30 seconds at total 150 W, margin Ah -0.010703
+desk field 3 extra W 0.5, upper margin Ah -0.01778, guard 40.5626 V
+No release. Separate packs and conditional assumed efficiency. DC changes applied to one rail per sensitivity.
+facing gap between FR FL 82.2 mm vs horizontal 4 mm
+facing gap between BR BL 8.2 mm vs horizontal 4 mm
+TEQ 45 C nominal and +25% impedance case C 89.17 100.21

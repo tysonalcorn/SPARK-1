@@ -1,0 +1,15 @@
+Fixed 3.683439 kg, rotary 6.276210 kg, difference 2.592770 kg before omitted hardware
+Rotating RU share, first moment kg mm, detached/slip Nm at 30 ms, no-brake angle at 40 ms, limiting slip delay, max first moment for 9 Nm, max body offset with extra
+0 61.862 14.470/23.204 9.830 deg 40.346 ms 61.526 kg mm 5.975 mm
+  9 Nm at 30 ms, no extra: offset limit 17.705 mm, adverse alignment of existing mass and extra: 16.453 Nm
+0.5 61.862 16.087/25.678 10.224 deg 39.557 ms 61.855 kg mm 5.539 mm
+  9 Nm at 30 ms, no extra: offset limit 16.251 mm, adverse alignment of existing mass and extra: 16.304 Nm
+  Tangential reaction for a hypothetical independent brake at 89.5 mm: 286.9 N
+1 61.862 17.835/28.392 10.609 deg 38.829 ms 62.180 kg mm 5.173 mm
+  9 Nm at 30 ms, no extra: offset limit 15.032 mm, adverse alignment of existing mass and extra: 16.160 Nm
+Normal preload window 73.743 N minimum > 30.726 N maximum
+Axial rows 48, nonpositive face clearance 18
+  Moving challenge 4.0544 kg, gap/stroke 0.70/0.50 mm: 1050.0 N one pad, 0.30 mm residual
+  Moving challenge 4.0544 kg, gap/stroke 1.30/0.10 mm: 6125.2 N one pad, 0.10 mm residual
+F34 clock 0.05 deg scalar margin -0.004980 mm, concentric 0.011071 mm, concentric limit 0.078023 deg
+Closed M6 bit approaches blocked 6/6. All results are digital screens only.

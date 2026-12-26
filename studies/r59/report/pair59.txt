@@ -1,0 +1,20 @@
+Upper bound by intersection. Matched uncertainty tuple. No trajectory or approval.
+heading,signed_step,grade,leading_of27,trailing_of27,intersection_of27,intersection_at34Nm
+1,6.35,0,27,27,27,27
+1,6.35,0.02,27,27,27,27
+1,-6.35,0,11,27,11,11
+1,-6.35,0.02,8,27,8,8
+1,12.7,0,18,0,0,0
+1,12.7,0.02,17,0,0,0
+1,-12.7,0,0,27,0,0
+1,-12.7,0.02,0,27,0,0
+-1,6.35,0,27,5,5,5
+-1,6.35,0.02,27,0,0,0
+-1,-6.35,0,27,27,27,27
+-1,-6.35,0.02,27,27,27,27
+-1,12.7,0,27,0,0,0
+-1,12.7,0.02,6,0,0,0
+-1,-12.7,0,0,18,0,0
+-1,-12.7,0.02,0,18,0,0
+45 S54-K signed changes 0.36499503 kg
+K with L32 110.860580 kg, incomplete R34B 110.781974, restore credit 111.148974

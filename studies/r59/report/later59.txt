@@ -1,0 +1,27 @@
+light with link 6.971244 kg, vehicle 111.112013, without 367g credit 111.479013
+  nominal offset 19.5645, worst eye 19.6195 mm, lower inertia 0.0383513 kg m2
+  build cap 2.2 need 12.1177, with point inertia 11.9385 N m, latest ideal 6 N m step impossible even at zero delay
+  build cap 4.95 need 25.9320, with point inertia 25.1248 N m, latest ideal 6 N m step impossible even at zero delay
+  at 30 ms maximum drive term -0.1807 N m
+  challenge cap 2.2 need 23.3794, with point inertia 18.7163 N m, latest ideal 6 N m step impossible even at zero delay
+  challenge cap 4.95 need 58.6589, with point inertia 36.0949 N m, latest ideal 6 N m step impossible even at zero delay
+  at 30 ms maximum drive term -2.5721 N m
+trimmed with link 8.016396 kg, vehicle 112.157165, without 367g credit 112.524165
+  nominal offset 0.1976, worst eye 0.2982 mm, lower inertia 0.0434993 kg m2
+  build cap 2.2 need 3.4752, with point inertia 3.4636 N m, latest ideal 6 N m step 51.997 ms
+  build cap 4.95 need 8.5097, with point inertia 8.4404 N m, latest ideal 6 N m step 12.941 ms
+  at 30 ms maximum drive term 3.7305 N m
+  challenge cap 2.2 need 7.7866, with point inertia 7.3064 N m, latest ideal 6 N m step 18.153 ms
+  challenge cap 4.95 need 15.5898, with point inertia 13.7767 N m, latest ideal 6 N m step impossible even at zero delay
+  at 30 ms maximum drive term 1.3064 N m
+80C_1.65 run branch 41.139 W rail 40.1137 V margin to 40.5 V -0.3863 V
+80C_1.65 pickup branch 97.712 W rail 39.9635 V margin to 40.5 V -0.5365 V
+80C_1.65 overlap branch 124.276 W rail 39.8926 V margin to 40.5 V -0.6074 V
+140 ms excess energy relative to 25 W overlap 13.899 J
+100C_0.5 run branch 24.853 W rail 40.1567 V margin to 40.5 V -0.3433 V
+100C_0.5 pickup branch 105.694 W rail 39.9422 V margin to 40.5 V -0.5578 V
+100C_0.5 overlap branch 113.186 W rail 39.9222 V margin to 40.5 V -0.5778 V
+140 ms excess energy relative to 25 W overlap 12.346 J
+bit 0 of 49 blocked
+closed 21 of 23 blocked
+No brake or battery selected. This calculation is conditional on L35 geometry and electrical assumptions.

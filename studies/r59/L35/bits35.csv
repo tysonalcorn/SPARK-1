@@ -1,0 +1,121 @@
+stage,part,possible,near,blocks,against,release
+bit,join_M3_0,24,1,0,[],0
+bit,join_M3_1,24,2,0,[],0
+bit,join_M3_2,24,1,0,[],0
+bit,join_M3_3,24,1,0,[],0
+bit,join_M3_4,24,2,0,[],0
+bit,join_M3_5,24,1,0,[],0
+bit,join_M3_6,24,1,0,[],0
+bit,join_M3_7,24,2,0,[],0
+bit,join_M3_8,24,1,0,[],0
+bit,join_M3_9,24,1,0,[],0
+bit,join_M3_10,24,2,0,[],0
+bit,join_M3_11,24,1,0,[],0
+bit,seat_M3_0,59,2,0,[],0
+closed,seat_M3_0,661,6,1,"[('rib-21', 18.537136)]",0
+bit,seat_M3_1,59,2,0,[],0
+closed,seat_M3_1,661,4,1,"[('fixed_drilled', 70.685835)]",0
+bit,seat_M3_2,59,2,0,[],0
+closed,seat_M3_2,661,4,0,[],0
+bit,seat_M3_3,59,2,0,[],0
+closed,seat_M3_3,661,6,2,"[('rib-20', 18.537125), ('fixed_drilled', 70.685835)]",0
+bit,seat_M3_4,59,2,0,[],0
+closed,seat_M3_4,661,4,0,[],0
+bit,seat_M3_5,59,2,0,[],0
+closed,seat_M3_5,661,4,1,"[('fixed_drilled', 70.685835)]",0
+bit,base_M6_0,59,4,0,[],0
+closed,base_M6_0,661,11,1,"[('roof', 48.169412)]",0
+head+0,base_M6_0,59,5,0,[],0
+head+0.3,base_M6_0,59,5,0,[],0
+head+0.65,base_M6_0,59,5,0,[],0
+head+0.9,base_M6_0,59,5,0,[],0
+clock1,base_M6_0,2,0,0,[],0
+clock2,base_M6_0,2,0,0,[],0
+clock5,base_M6_0,2,0,0,[],0
+clock10,base_M6_0,2,0,0,[],0
+bit,base_M6_1,59,3,0,[],0
+closed,base_M6_1,661,12,1,"[('roof', 110.101513)]",0
+head+0,base_M6_1,59,3,0,[],0
+head+0.3,base_M6_1,59,3,0,[],0
+head+0.65,base_M6_1,59,3,0,[],0
+head+0.9,base_M6_1,59,3,2,"[('case', 0.72148), ('land', 2.227178)]",0
+clock1,base_M6_1,2,1,0,[],0
+clock2,base_M6_1,2,1,0,[],0
+clock5,base_M6_1,2,1,0,[],0
+clock10,base_M6_1,2,1,0,[],0
+bit,base_M6_2,59,6,0,[],0
+closed,base_M6_2,661,13,1,"[('roof', 48.169412)]",0
+head+0,base_M6_2,59,7,0,[],0
+head+0.3,base_M6_2,59,7,0,[],0
+head+0.65,base_M6_2,59,7,0,[],0
+head+0.9,base_M6_2,59,7,2,"[('case', 4.562368), ('land', 5.735978)]",0
+clock1,base_M6_2,2,2,0,[],0
+clock2,base_M6_2,2,2,2,"[('trim', 101.015996), ('shaft', 30.867395)]",0
+clock5,base_M6_2,2,2,2,"[('trim', 753.870953), ('shaft', 215.63182)]",0
+clock10,base_M6_2,2,2,2,"[('trim', 1551.204648), ('shaft', 466.765756)]",0
+bit,base_M6_3,59,6,0,[],0
+closed,base_M6_3,661,13,2,"[('H9_Pico_USB_audio_board', 14.579065), ('roof', 48.169412)]",0
+head+0,base_M6_3,59,8,0,[],0
+head+0.3,base_M6_3,59,8,0,[],0
+head+0.65,base_M6_3,59,7,0,[],0
+head+0.9,base_M6_3,59,7,2,"[('case', 4.562368), ('land', 5.735978)]",0
+clock1,base_M6_3,2,2,0,[],0
+clock2,base_M6_3,2,2,2,"[('trim', 101.015996), ('shaft', 30.867395)]",0
+clock5,base_M6_3,2,2,2,"[('trim', 753.870953), ('shaft', 215.63182)]",0
+clock10,base_M6_3,2,2,2,"[('trim', 1548.17812), ('shaft', 462.030834)]",0
+bit,base_M6_4,59,3,0,[],0
+closed,base_M6_4,661,12,1,"[('roof', 110.101513)]",0
+head+0,base_M6_4,59,3,0,[],0
+head+0.3,base_M6_4,59,3,0,[],0
+head+0.65,base_M6_4,59,3,0,[],0
+head+0.9,base_M6_4,59,3,2,"[('case', 0.72148), ('land', 2.227178)]",0
+clock1,base_M6_4,2,1,0,[],0
+clock2,base_M6_4,2,1,0,[],0
+clock5,base_M6_4,2,1,0,[],0
+clock10,base_M6_4,2,1,0,[],0
+bit,base_M6_5,59,4,0,[],0
+closed,base_M6_5,661,11,1,"[('roof', 48.169412)]",0
+head+0,base_M6_5,59,5,0,[],0
+head+0.3,base_M6_5,59,5,0,[],0
+head+0.65,base_M6_5,59,5,0,[],0
+head+0.9,base_M6_5,59,5,0,[],0
+clock1,base_M6_5,2,0,0,[],0
+clock2,base_M6_5,2,0,0,[],0
+clock5,base_M6_5,2,0,0,[],0
+clock10,base_M6_5,2,0,0,[],0
+bit,fixed_M4_0,24,1,0,[],0
+bit,fixed_M4_1,24,1,0,[],0
+bit,fixed_M4_2,24,1,0,[],0
+bit,fixed_M4_3,24,1,0,[],0
+bit,fixed_M4_4,24,1,0,[],0
+bit,fixed_M4_5,24,1,0,[],0
+bit,fixed_M4_6,24,1,0,[],0
+bit,fixed_M4_7,24,1,0,[],0
+bit,shaft_M3_0,51,2,0,[],0
+bit,shaft_M3_1,51,2,0,[],0
+bit,shaft_M3_2,51,2,0,[],0
+bit,shaft_M3_3,51,2,0,[],0
+bit,shaft_M3_4,51,2,0,[],0
+bit,shaft_M3_5,51,2,0,[],0
+bit,spin_M4_0,59,1,0,[],0
+closed,spin_M4_0,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_1,59,1,0,[],0
+closed,spin_M4_1,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_2,59,1,0,[],0
+closed,spin_M4_2,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_3,59,1,0,[],0
+closed,spin_M4_3,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_4,59,1,0,[],0
+closed,spin_M4_4,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_5,59,1,0,[],0
+closed,spin_M4_5,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_6,59,1,0,[],0
+closed,spin_M4_6,661,3,1,"[('roof', 40.715041)]",0
+bit,spin_M4_7,59,1,0,[],0
+closed,spin_M4_7,661,3,1,"[('roof', 40.715041)]",0
+bit,trim_M4_0,59,1,0,[],0
+closed,trim_M4_0,661,5,1,"[('roof', 17.81283)]",0
+bit,trim_M4_1,59,1,0,[],0
+closed,trim_M4_1,661,8,4,"[('H9_Touch_insulating_pad', 7.976139), ('H9_1374_touch_PCB', 15.82936), ('H9_1374_touch_electrode', 0.259699), ('roof', 17.81283)]",0
+bit,trim_M4_2,59,1,0,[],0
+closed,trim_M4_2,661,4,1,"[('roof', 17.81283)]",0
