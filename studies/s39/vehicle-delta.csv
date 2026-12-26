@@ -1,0 +1,16 @@
+scope,reference,disposition,qty,unit,partial_USD,explanation,release
+stand,all S39 lots,separate,1,stand,TBD,No vehicle purchasing row is changed. See results/lots.csv and results/stock.csv,0
+vehicle,PWR-01,replace if qualified,1,ABL-048040P,839.99,EE39 E39-01 replaces ABL-024030P. Never two installed,0
+vehicle,LOT-BATTERY,replace if qualified,1,S38b retention plus G39 forward revision,TBD,Retire fixed small pack lot. No sliding cassette cost. G39 guide adds 52.413 g net,0
+external,PWR-03,alternative only,1,CRG-04805M,46.99,EE39 E39-02 replaces charger comparison. Verify charge current port and connector before selection,0
+vehicle,PWR-15,alternative only,1,2CDS272061R0204,255.08,E39-03 breaker rating and coordination open,0
+vehicle,PWR-17,alternative only,1,ATDR20,45.48,E39-04 fuse,0
+vehicle,PWR-17,alternative only,1,USCC1,57.86,E39-05 matching holder. Same function as earlier EE38 rows,0
+vehicle,E39-06 to E39-14,open,1,protection and distribution set,TBD,Isolation precharge feedback independent lockout dual contactor supply clamp guard leads and grounding. Unverified topology,0
+vehicle,E39-15,physical envelope only,1,E-2D-F3,TBD,Drive controller. Replaces C38_ctrl gauge only once. Do not conflate PWR-04 converter with this function,0
+vehicle,S38b carrier,replace if qualified,1,S39 carrier,TBD,Lots C1 through C9 and four S4 nuts incl revised pair of two-tap front lugs. Transferable only after verification. No duplicate EE39 retrofit,0
+vehicle,E-MOTOR and E-X1 and E-X2,hold,2,drive axis set,TBD,GA-05 envelope only. No separate OEM loom order. Both E39-17 and G39-28 refer to one rejected direct GA-08 substitution,0
+external,G39-21 and E39-26,comparison only,2,GM-1811-00,TBD,Roller study with separate regulator brake control and drive leads. Never onboard here,0
+external,L16,comparison only,1,stay assembly,33.83,Catalog stock and fourteen screws only. Does not mount to stand. No motion,0
+vehicle,LOT-ARM and LOT-POST and LOT-BASE,held unchanged,1,open architecture,TBD,Do not forward rejected fabrication assumptions to this stand or treat them as approved vehicle stock,0
+external,G39 supports and catch,hold,1,independent containment,TBD,No common foundation or capture assumed. Requires separate hardware and release,0

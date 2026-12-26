@@ -1,0 +1,405 @@
+stage,id,candidates,narrow,hits,objects,release
+underside bench clear,floor_M5_-1_-1,163,1,0,,0
+underside bench clear,floor_M5_-1_1,163,1,0,,0
+underside bench clear,floor_M5_1_-1,163,1,0,,0
+underside bench clear,floor_M5_1_1,163,1,0,,0
+open cage short bit,rib_218_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_218_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_218_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_218_-1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_218_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_218_-1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_218_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_218_-1_1_wall_M5,163,1,0,,0
+open cage short bit,rib_218_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_218_1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_218_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_218_1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_218_1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_218_1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_218_1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_218_1_1_wall_M5,163,1,0,,0
+open cage short bit,rib_415_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_415_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_415_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_415_-1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_415_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_415_-1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_415_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_415_-1_1_wall_M5,163,1,0,,0
+open cage short bit,rib_415_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_415_1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_415_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_415_1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_415_1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_415_1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_415_1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_415_1_1_wall_M5,163,1,0,,0
+open cage short bit,rib_855_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_855_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_855_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_855_-1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_855_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_855_-1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_855_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_855_-1_1_wall_M5,163,1,0,,0
+open cage short bit,rib_855_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,rib_855_1_-1_rail_M5,163,1,0,,0
+open cage short bit,rib_855_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,rib_855_1_-1_wall_M5,163,1,0,,0
+open cage short bit,rib_855_1_1_rail_M5,163,1,0,,0
+open cage straight bit,rib_855_1_1_rail_M5,163,1,0,,0
+open cage short bit,rib_855_1_1_wall_M5,163,1,0,,0
+open cage straight bit,rib_855_1_1_wall_M5,163,1,0,,0
+open cage short bit,beam_218_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_218_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_218_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_218_-1_-1_wall_M5,163,3,1,beam_218_1_-1_wall_M5=2.78136,0
+open cage short bit,beam_218_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_218_-1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_218_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_218_-1_1_wall_M5,163,3,1,beam_218_1_1_wall_M5=2.78136,0
+open cage short bit,beam_218_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_218_1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_218_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_218_1_-1_wall_M5,163,3,1,beam_218_-1_-1_wall_M5=2.78136,0
+open cage short bit,beam_218_1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_218_1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_218_1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_218_1_1_wall_M5,163,3,1,beam_218_-1_1_wall_M5=2.78136,0
+open cage short bit,beam_415_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_415_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_415_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_415_-1_-1_wall_M5,163,3,1,beam_415_1_-1_wall_M5=2.78136,0
+open cage short bit,beam_415_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_415_-1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_415_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_415_-1_1_wall_M5,163,3,1,beam_415_1_1_wall_M5=2.78136,0
+open cage short bit,beam_415_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_415_1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_415_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_415_1_-1_wall_M5,163,3,1,beam_415_-1_-1_wall_M5=2.78136,0
+open cage short bit,beam_415_1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_415_1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_415_1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_415_1_1_wall_M5,163,3,1,beam_415_-1_1_wall_M5=2.78136,0
+open cage short bit,beam_855_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_855_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_855_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_855_-1_-1_wall_M5,163,3,1,beam_855_1_-1_wall_M5=2.78136,0
+open cage short bit,beam_855_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_855_-1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_855_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_855_-1_1_wall_M5,163,3,1,beam_855_1_1_wall_M5=2.78136,0
+open cage short bit,beam_855_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,beam_855_1_-1_rail_M5,163,1,0,,0
+open cage short bit,beam_855_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,beam_855_1_-1_wall_M5,163,3,1,beam_855_-1_-1_wall_M5=2.78136,0
+open cage short bit,beam_855_1_1_rail_M5,163,1,0,,0
+open cage straight bit,beam_855_1_1_rail_M5,163,1,0,,0
+open cage short bit,beam_855_1_1_wall_M5,163,1,0,,0
+open cage straight bit,beam_855_1_1_wall_M5,163,3,1,beam_855_-1_1_wall_M5=2.78136,0
+open cage short bit,heel_198_-1_-1_rail_M5,163,1,0,,0
+open cage straight bit,heel_198_-1_-1_rail_M5,163,1,0,,0
+open cage short bit,heel_198_-1_-1_wall_M5,163,1,0,,0
+open cage straight bit,heel_198_-1_-1_wall_M5,163,1,0,,0
+open cage short bit,heel_198_-1_1_rail_M5,163,1,0,,0
+open cage straight bit,heel_198_-1_1_rail_M5,163,1,0,,0
+open cage short bit,heel_198_-1_1_wall_M5,163,1,0,,0
+open cage straight bit,heel_198_-1_1_wall_M5,163,1,0,,0
+open cage short bit,heel_198_1_-1_rail_M5,163,1,0,,0
+open cage straight bit,heel_198_1_-1_rail_M5,163,1,0,,0
+open cage short bit,heel_198_1_-1_wall_M5,163,1,0,,0
+open cage straight bit,heel_198_1_-1_wall_M5,163,1,0,,0
+open cage short bit,heel_198_1_1_rail_M5,163,1,0,,0
+open cage straight bit,heel_198_1_1_rail_M5,163,1,0,,0
+open cage short bit,heel_198_1_1_wall_M5,163,1,0,,0
+open cage straight bit,heel_198_1_1_wall_M5,163,1,0,,0
+M3 disengage 4.25,T9_U0_front_L_0_M3,1,1,0,,0
+stud approach,U0_front_L_0,287,1,0,,0
+tab approach,U0_front_L_0,287,0,0,,0
+M3 disengage 4.25,T9_U0_front_L_1_M3,1,1,0,,0
+stud approach,U0_front_L_1,287,1,0,,0
+tab approach,U0_front_L_1,287,0,0,,0
+M3 disengage 4.25,T9_U0_front_R_0_M3,1,1,0,,0
+stud approach,U0_front_R_0,287,1,0,,0
+tab approach,U0_front_R_0,287,0,0,,0
+M3 disengage 4.25,T9_U0_front_R_1_M3,1,1,0,,0
+stud approach,U0_front_R_1,287,1,0,,0
+tab approach,U0_front_R_1,287,0,0,,0
+M3 disengage 4.25,T9_U0_rear_L_0_M3,1,1,0,,0
+stud approach,U0_rear_L_0,287,1,0,,0
+tab approach,U0_rear_L_0,287,0,0,,0
+M3 disengage 4.25,T9_U0_rear_L_1_M3,1,1,0,,0
+stud approach,U0_rear_L_1,287,1,0,,0
+tab approach,U0_rear_L_1,287,0,0,,0
+M3 disengage 4.25,T9_U0_rear_R_0_M3,1,1,0,,0
+stud approach,U0_rear_R_0,287,1,0,,0
+tab approach,U0_rear_R_0,287,0,0,,0
+M3 disengage 4.25,T9_U0_rear_R_1_M3,1,1,0,,0
+stud approach,U0_rear_R_1,287,1,0,,0
+tab approach,U0_rear_R_1,287,0,0,,0
+M3 disengage 4.25,T9_U1_front_L_0_M3,1,1,0,,0
+stud approach,U1_front_L_0,287,1,0,,0
+tab approach,U1_front_L_0,287,0,0,,0
+M3 disengage 4.25,T9_U1_front_L_1_M3,1,1,0,,0
+stud approach,U1_front_L_1,287,1,0,,0
+tab approach,U1_front_L_1,287,0,0,,0
+M3 disengage 4.25,T9_U1_front_R_0_M3,1,1,0,,0
+stud approach,U1_front_R_0,287,1,0,,0
+tab approach,U1_front_R_0,287,0,0,,0
+M3 disengage 4.25,T9_U1_front_R_1_M3,1,1,0,,0
+stud approach,U1_front_R_1,287,1,0,,0
+tab approach,U1_front_R_1,287,0,0,,0
+M3 disengage 4.25,T9_U1_rear_L_0_M3,1,1,0,,0
+stud approach,U1_rear_L_0,287,1,0,,0
+tab approach,U1_rear_L_0,287,0,0,,0
+M3 disengage 4.25,T9_U1_rear_L_1_M3,1,1,0,,0
+stud approach,U1_rear_L_1,287,1,0,,0
+tab approach,U1_rear_L_1,287,0,0,,0
+M3 disengage 4.25,T9_U1_rear_R_0_M3,1,1,0,,0
+stud approach,U1_rear_R_0,287,1,0,,0
+tab approach,U1_rear_R_0,287,0,0,,0
+M3 disengage 4.25,T9_U1_rear_R_1_M3,1,1,0,,0
+stud approach,U1_rear_R_1,287,1,0,,0
+tab approach,U1_rear_R_1,287,0,0,,0
+panel release,"Fit_IO14_S_skin_L (1, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (2, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (5, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 2)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 7)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 30)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 70)",326,1,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 120)",326,0,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 165)",326,0,0,,0
+panel release,"Fit_IO14_S_skin_L (8, 200)",326,0,0,,0
+panel release,"Fit_IO14_S_skin_R (1, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (2, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (5, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 0)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 2)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 7)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 30)",326,13,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 70)",326,1,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 120)",326,0,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 165)",326,0,0,,0
+panel release,"Fit_IO14_S_skin_R (8, 200)",326,0,0,,0
+panel release,"Fit_T8_U1_front_L (1, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (2, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (5, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (8, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (8, 2)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (8, 7)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (8, 30)",326,13,0,,0
+panel release,"Fit_T8_U1_front_L (8, 70)",326,1,0,,0
+panel release,"Fit_T8_U1_front_L (8, 120)",326,0,0,,0
+panel release,"Fit_T8_U1_front_L (8, 165)",326,0,0,,0
+panel release,"Fit_T8_U1_front_L (8, 200)",326,0,0,,0
+panel release,"Fit_T8_U1_front_R (1, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (2, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (5, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (8, 0)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (8, 2)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (8, 7)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (8, 30)",326,13,0,,0
+panel release,"Fit_T8_U1_front_R (8, 70)",326,1,0,,0
+panel release,"Fit_T8_U1_front_R (8, 120)",326,0,0,,0
+panel release,"Fit_T8_U1_front_R (8, 165)",326,0,0,,0
+panel release,"Fit_T8_U1_front_R (8, 200)",326,0,0,,0
+panel release,"J11_SL_panel (1, 0)",326,27,0,,0
+panel release,"J11_SL_panel (2, 0)",326,27,0,,0
+panel release,"J11_SL_panel (5, 0)",326,27,0,,0
+panel release,"J11_SL_panel (8, 0)",326,27,0,,0
+panel release,"J11_SL_panel (8, 2)",326,27,0,,0
+panel release,"J11_SL_panel (8, 7)",326,27,0,,0
+panel release,"J11_SL_panel (8, 30)",326,27,0,,0
+panel release,"J11_SL_panel (8, 70)",326,4,0,,0
+panel release,"J11_SL_panel (8, 120)",326,0,0,,0
+panel release,"J11_SL_panel (8, 165)",326,0,0,,0
+panel release,"J11_SL_panel (8, 200)",326,0,0,,0
+panel release,"J11_TL_panel (1, 0)",326,21,0,,0
+panel release,"J11_TL_panel (2, 0)",326,21,0,,0
+panel release,"J11_TL_panel (5, 0)",326,19,0,,0
+panel release,"J11_TL_panel (8, 0)",326,19,0,,0
+panel release,"J11_TL_panel (8, 2)",326,19,0,,0
+panel release,"J11_TL_panel (8, 7)",326,19,0,,0
+panel release,"J11_TL_panel (8, 30)",326,19,0,,0
+panel release,"J11_TL_panel (8, 70)",326,1,0,,0
+panel release,"J11_TL_panel (8, 120)",326,0,0,,0
+panel release,"J11_TL_panel (8, 165)",326,0,0,,0
+panel release,"J11_TL_panel (8, 200)",326,0,0,,0
+panel release,"J11_SR_panel (1, 0)",326,27,0,,0
+panel release,"J11_SR_panel (2, 0)",326,27,0,,0
+panel release,"J11_SR_panel (5, 0)",326,27,0,,0
+panel release,"J11_SR_panel (8, 0)",326,27,0,,0
+panel release,"J11_SR_panel (8, 2)",326,27,0,,0
+panel release,"J11_SR_panel (8, 7)",326,27,0,,0
+panel release,"J11_SR_panel (8, 30)",326,27,0,,0
+panel release,"J11_SR_panel (8, 70)",326,4,0,,0
+panel release,"J11_SR_panel (8, 120)",326,0,0,,0
+panel release,"J11_SR_panel (8, 165)",326,0,0,,0
+panel release,"J11_SR_panel (8, 200)",326,0,0,,0
+panel release,"J11_TR_panel (1, 0)",326,21,0,,0
+panel release,"J11_TR_panel (2, 0)",326,21,0,,0
+panel release,"J11_TR_panel (5, 0)",326,19,0,,0
+panel release,"J11_TR_panel (8, 0)",326,19,0,,0
+panel release,"J11_TR_panel (8, 2)",326,19,0,,0
+panel release,"J11_TR_panel (8, 7)",326,19,0,,0
+panel release,"J11_TR_panel (8, 30)",326,19,0,,0
+panel release,"J11_TR_panel (8, 70)",326,1,0,,0
+panel release,"J11_TR_panel (8, 120)",326,0,0,,0
+panel release,"J11_TR_panel (8, 165)",326,0,0,,0
+panel release,"J11_TR_panel (8, 200)",326,0,0,,0
+late lug,F39_railbolt-1,163,1,1,rib_-1_415=450.06426,0
+early lug,F39_railbolt-1,152,0,0,,0
+late lug,F39_railbolt1,163,1,1,rib_-1_415=450.06426,0
+early lug,F39_railbolt1,152,0,0,,0
+foot to rail before controller,F39_screw-1,286,1,0,,0
+foot to rail before controller,F39_lugbolt_-1_-9,286,1,0,,0
+foot to rail before controller,F39_lugbolt_-1_9,286,1,0,,0
+wrong foot after lug,F39_b_-1_18.6,27,1,0,,0
+detached foot first,F39_b_-1_18.6,13,1,0,,0
+wrong foot after lug,F39_b_-1_28.4,27,2,1,F39_railbolt-1=181.09727,0
+detached foot first,F39_b_-1_28.4,13,1,0,,0
+foot to rail before controller,F39_screw1,286,1,0,,0
+foot to rail before controller,F39_lugbolt_1_-9,286,1,0,,0
+foot to rail before controller,F39_lugbolt_1_9,286,1,0,,0
+wrong foot after lug,F39_b_1_18.6,27,1,0,,0
+detached foot first,F39_b_1_18.6,13,1,0,,0
+wrong foot after lug,F39_b_1_28.4,27,2,1,F39_railbolt1=181.09727,0
+detached foot first,F39_b_1_28.4,13,1,0,,0
+detached plate mount,face_M5_-63_446,27,1,0,,0
+detached plate mount,face_M5_-63_510,27,1,0,,0
+detached plate mount,face_M5_63_446,27,1,0,,0
+detached plate mount,face_M5_63_510,27,1,0,,0
+S38 backfit,D39_-76_436,165,0,0,,0
+S38 backfit,D39_-76_528,165,0,0,,0
+S38 backfit,D39_86_436,165,0,0,,0
+S38 backfit,D39_86_528,165,0,0,,0
+S38 backfit,C39_ctrl,165,2,0,,0
+S38 backfit,F39_tnut-1,165,2,0,,0
+S38 backfit,F39_railbolt-1,165,2,0,,0
+S38 backfit,F39_slot-1,165,2,0,,0
+S38 backfit,F39_tnut1,165,2,0,,0
+S38 backfit,F39_railbolt1,165,2,0,,0
+S38 backfit,F39_slot1,165,2,0,,0
+S38 backfit,F39_screw-1,165,2,0,,0
+S38 backfit,F39_lugbolt_-1_-9,165,0,0,,0
+S38 backfit,F39_lugbolt_-1_9,165,0,0,,0
+S38 backfit,F39_b_-1_18.6,165,0,0,,0
+S38 backfit,F39_b_-1_28.4,165,0,0,,0
+S38 backfit,F39_foot-1,165,1,0,,0
+S38 backfit,F39_column-1,165,0,0,,0
+S38 backfit,F39_lug-1,165,0,0,,0
+S38 backfit,F39_screw1,165,2,0,,0
+S38 backfit,F39_lugbolt_1_-9,165,0,0,,0
+S38 backfit,F39_lugbolt_1_9,165,0,0,,0
+S38 backfit,F39_b_1_18.6,165,0,0,,0
+S38 backfit,F39_b_1_28.4,165,0,0,,0
+S38 backfit,F39_foot1,165,1,0,,0
+S38 backfit,F39_column1,165,0,0,,0
+S38 backfit,F39_lug1,165,0,0,,0
+S38 backfit,face_M5_-63_446,165,0,0,,0
+S38 backfit,face_M5_-63_510,165,0,0,,0
+S38 backfit,face_M5_63_446,165,0,0,,0
+S38 backfit,face_M5_63_510,165,0,0,,0
+S38 backfit,carrier_plate,165,1,0,,0
+M4 tool mock,"(-76, 436, 8)",321,1,0,,0
+M4 tool mock,"(-76, 436, 9.5)",321,1,0,,0
+M4 tool mock,"(-76, 436, 10.5)",321,1,1,C39_ctrl=25.73700,0
+M4 tool mock,"(-76, 528, 8)",321,1,0,,0
+M4 tool mock,"(-76, 528, 9.5)",321,1,0,,0
+M4 tool mock,"(-76, 528, 10.5)",321,1,1,C39_ctrl=25.73700,0
+M4 tool mock,"(86, 436, 8)",321,1,0,,0
+M4 tool mock,"(86, 436, 9.5)",321,1,0,,0
+M4 tool mock,"(86, 436, 10.5)",321,1,1,C39_ctrl=25.73700,0
+M4 tool mock,"(86, 528, 8)",321,1,0,,0
+M4 tool mock,"(86, 528, 9.5)",321,1,0,,0
+M4 tool mock,"(86, 528, 10.5)",321,1,1,C39_ctrl=25.73700,0
+straight mock,0,316,0,0,,0
+elevated mock,0,316,0,0,,0
+straight mock,1,316,1,0,,0
+elevated mock,1,316,1,0,,0
+straight mock,2,316,1,0,,0
+elevated mock,2,316,1,0,,0
+straight mock,2.5,316,5,4,F39_screw-1=28.14220 F39_foot-1=739.35583 F39_screw1=28.14220 F39_foot1=739.35583,0
+elevated mock,2.5,316,1,0,,0
+straight mock,3,316,5,4,F39_screw-1=58.24236 F39_foot-1=1486.40856 F39_screw1=58.24236 F39_foot1=1486.40856,0
+elevated mock,3,316,1,0,,0
+straight mock,3.1,316,5,4,F39_screw-1=63.40787 F39_foot-1=1636.67362 F39_screw1=63.40787 F39_foot1=1636.67362,0
+elevated mock,3.1,316,3,2,F39_foot-1=147.21771 F39_foot1=147.21771,0
+complete holder rear sweep,mock,297,1,0,,0
+complete holder drop,mock,297,1,0,,0
+tether gauge only,mock,316,0,0,,0
+staged +3 backlash,mock,316,1,0,,0
+late +3 raised 2,mock,316,1,0,,0
+end stage stroke,mock,316,0,0,,0
+last seating mock,0.5,316,0,0,,0
+last seating mock,1,316,0,0,,0
+last seating mock,1.5,316,0,0,,0
+seated M4 mock,D39_-76_436,316,1,0,,0
+seated M4 mock,D39_-76_528,316,1,0,,0
+seated M4 mock,D39_86_436,316,1,0,,0
+seated M4 mock,D39_86_528,316,1,0,,0
+early vertical bit mock,F39_screw-1,316,1,0,,0
+vertical holder bit mock,F39_screw-1,316,1,0,,0
+early vertical bit mock,F39_lugbolt_-1_-9,316,1,0,,0
+vertical holder bit mock,F39_lugbolt_-1_-9,316,1,0,,0
+early vertical bit mock,F39_lugbolt_-1_9,316,1,0,,0
+vertical holder bit mock,F39_lugbolt_-1_9,316,1,0,,0
+early vertical bit mock,F39_screw1,316,1,0,,0
+vertical holder bit mock,F39_screw1,316,1,0,,0
+early vertical bit mock,F39_lugbolt_1_-9,316,1,0,,0
+vertical holder bit mock,F39_lugbolt_1_-9,316,1,0,,0
+early vertical bit mock,F39_lugbolt_1_9,316,1,0,,0
+vertical holder bit mock,F39_lugbolt_1_9,316,1,0,,0
+M4 tool full,"(-76, 436, 8)",186,1,0,,0
+M4 tool full,"(-76, 436, 9.5)",186,1,0,,0
+M4 tool full,"(-76, 436, 10.5)",186,1,1,C39_ctrl=25.73700,0
+M4 tool full,"(-76, 528, 8)",186,1,0,,0
+M4 tool full,"(-76, 528, 9.5)",186,1,0,,0
+M4 tool full,"(-76, 528, 10.5)",186,1,1,C39_ctrl=25.73700,0
+M4 tool full,"(86, 436, 8)",186,1,0,,0
+M4 tool full,"(86, 436, 9.5)",186,1,0,,0
+M4 tool full,"(86, 436, 10.5)",186,1,1,C39_ctrl=25.73700,0
+M4 tool full,"(86, 528, 8)",186,1,0,,0
+M4 tool full,"(86, 528, 9.5)",186,1,0,,0
+M4 tool full,"(86, 528, 10.5)",186,1,1,C39_ctrl=25.73700,0
+straight full,0,181,0,0,,0
+elevated full,0,181,0,0,,0
+straight full,1,181,1,0,,0
+elevated full,1,181,1,0,,0
+straight full,2,181,1,0,,0
+elevated full,2,181,1,0,,0
+straight full,2.5,181,5,4,F39_screw-1=28.14220 F39_foot-1=739.35583 F39_screw1=28.14220 F39_foot1=739.35583,0
+elevated full,2.5,181,1,0,,0
+straight full,3,181,5,4,F39_screw-1=58.24236 F39_foot-1=1486.40856 F39_screw1=58.24236 F39_foot1=1486.40856,0
+elevated full,3,181,1,0,,0
+straight full,3.1,181,5,4,F39_screw-1=63.40787 F39_foot-1=1636.67362 F39_screw1=63.40787 F39_foot1=1636.67362,0
+elevated full,3.1,181,7,6,C24F_ear_R546=28.61859 C24F_ear_L546=48.04832 C24_tray=36.66587 E25_back_A=42.02000 F39_foot-1=147.21771 F39_foot1=147.21771,0
+complete holder rear sweep,full,141,3,2,rib-11_R_bridge_M5_1=2.94671 C38_dump=228514.00000,0
+complete holder drop,full,141,3,2,rib-11_R_bridge_M5_1=2.94671 C38_dump=228514.00000,0
+tether gauge only,full,181,0,0,,0
+staged +3 backlash,full,160,1,0,,0
+late +3 raised 2,full,181,5,4,C24F_ear_R546=282.76996 C24F_ear_L546=479.88319 C24_tray=372.17506 E25_back_A=420.00000,0
+end stage stroke,full,181,0,0,,0
+last seating full,0.5,181,0,0,,0
+last seating full,1,181,0,0,,0
+last seating full,1.5,181,0,0,,0
+seated M4 full,D39_-76_436,181,1,0,,0
+seated M4 full,D39_-76_528,181,1,0,,0
+seated M4 full,D39_86_436,181,1,0,,0
+seated M4 full,D39_86_528,181,1,0,,0
+early vertical bit full,F39_screw-1,160,1,0,,0
+vertical holder bit full,F39_screw-1,181,2,1,C24_tray=60.16795,0
+early vertical bit full,F39_lugbolt_-1_-9,160,1,0,,0
+vertical holder bit full,F39_lugbolt_-1_-9,181,2,1,E25_US=438.25218,0
+early vertical bit full,F39_lugbolt_-1_9,160,1,0,,0
+vertical holder bit full,F39_lugbolt_-1_9,181,2,1,E25_US=438.25218,0
+early vertical bit full,F39_screw1,160,1,0,,0
+vertical holder bit full,F39_screw1,181,2,1,C24_tray=60.16795,0
+early vertical bit full,F39_lugbolt_1_-9,160,1,0,,0
+vertical holder bit full,F39_lugbolt_1_-9,181,2,1,E25_UM=494.80084,0
+early vertical bit full,F39_lugbolt_1_9,160,1,0,,0
+vertical holder bit full,F39_lugbolt_1_9,181,2,1,E25_UM=494.80084,0

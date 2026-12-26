@@ -1,0 +1,28 @@
+case,metric,value,unit,assumption,release
+bench,base moment,68.97,Nm,"100 N across short direction at Z865, no restoring credit",0
+bench,tension line,265.26923,N,"full spacing and planar action only, not a lost-fastener bound",0
+bench,single fastener nominal stress if entire line local,7.24779,MPa,"M5 or M8 effective tensile area, no preload or prying",0
+bench,one screw shear,2.73224,MPa,"take full side load, ignore friction",0
+uprights,base moment,65.7,Nm,"100 N across short direction at Z865, no restoring credit",0
+uprights,tension line,529.83871,N,"full spacing and planar action only, not a lost-fastener bound",0
+uprights,single fastener nominal stress if entire line local,37.31259,MPa,"M5 or M8 effective tensile area, no preload or prying",0
+uprights,one screw shear,7.04225,MPa,"take full side load, ignore friction",0
+single tab,tripled weight,7.64657,N,largest solid panel and one set of tab hardware,0
+single tab,stud thread-root bending,40.38604,MPa,14 mm offset to one core wall and 3 mm assumed root,0
+single tab,post wall bearing,1.62348,MPa,"one 1.57 mm root web only, no slot lip credit",0
+single tab,pair opening force,12.87844,N,"local gravity eccentricity only, panel leverage separate",0
+single panel,unresolved roll,1.29992,Nm,"170 mm reach beyond screw line with one panel screw lost, no standby support established",0
+dummy 0.25,whole isolated load,28.51251,N,"inert added kg, 3x weight on one strap",0
+dummy 0.25,simple strap bend,14.4527,MPa,"103 nominal span, midload, ignores holes and joint bending",0
+dummy 0.25,single good M4 direct tension,3.24744,MPa,"8.78 effective area proxy only, ignores prying",0
+dummy 1.0,whole isolated load,50.57747,N,"inert added kg, 3x weight on one strap",0
+dummy 1.0,simple strap bend,25.6372,MPa,"103 nominal span, midload, ignores holes and joint bending",0
+dummy 1.0,single good M4 direct tension,5.76053,MPa,"8.78 effective area proxy only, ignores prying",0
+dummy 2.0,whole isolated load,79.99742,N,"inert added kg, 3x weight on one strap",0
+dummy 2.0,simple strap bend,40.54988,MPa,"103 nominal span, midload, ignores holes and joint bending",0
+dummy 2.0,single good M4 direct tension,9.11132,MPa,"8.78 effective area proxy only, ignores prying",0
+old lug,drill point overrun,0.79142,mm,"118 degree tip, conservative cylindrical shank",0
+new lug,min separation,4.2,mm,"M4 through tap against transverse bore, 0.2 positioning each leaves 3.8",0
+new column,axis separation to point,1.5,mm,M4 bottom drill against M5 major,0
+new column,countersink web,1.0,mm,"diameter at strap face, ±0.1 per station gives 0.8",0
+new rear foot,slot reserve,0.24,mm,"nominal engagement, verify actual pgb, slot and seat",0

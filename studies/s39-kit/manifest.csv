@@ -1,0 +1,469 @@
+kind,id,stage,path,parent,qty,unit,add_USD_ref,disposition,sha256,notes,release
+FILE,BOM.csv,,BOM.csv,,280024,byte,,unchanged input,5f50574148171629cc54b30f80777dc9c4de240417d5c4955c954813700c8107,,0
+FILE,LICENSE,,LICENSE,,1068,byte,,unchanged input,c68dec552dacdd19a22253f2854746494e390a82100ebc4a44377fb174337592,,0
+FILE,procurement/filament/prices.csv,,procurement/filament/prices.csv,,1153,byte,,unchanged input,c70cc0171f0e7deb058af582f185b513a66d303044984e79d03939074b66fcb6,,0
+FILE,studies/s39/README.md,,studies/s39/README.md,,5277,byte,,unchanged input,b9c20514d4b47e4b91d2591873627b853693a3179a6e9bddda201e76bab85d26,,0
+FILE,studies/s39/access.py,,studies/s39/access.py,,6496,byte,,unchanged input,f3fd250362fa05ea886a2fb3629266f69c0ae1d99ac8b3be00c86c46c08561a4,,0
+FILE,studies/s39/assembly.md,,studies/s39/assembly.md,,9088,byte,,unchanged input,ff03ef1196d529eb2c8d5c22e7a498c9beea9dee03487487f37c847205ccff9e,,0
+FILE,studies/s39/core.py,,studies/s39/core.py,,3645,byte,,unchanged input,600bb7a5bc7e57c0a7b8c5a0bf1ac3ce7ca5f6908c95b0868200c808be630bf1,,0
+FILE,studies/s39/details.py,,studies/s39/details.py,,5597,byte,,unchanged input,682039b2b12724fe00f2ad0c7bedfa70e441491f82a7661860df3389b667b308,,0
+FILE,studies/s39/frame.py,,studies/s39/frame.py,,6658,byte,,unchanged input,4eba4a7911fa9e56e8a15a51bfbcff0bd577f98d5e3d465c96a152979b5429c2,,0
+FILE,studies/s39/interfaces.md,,studies/s39/interfaces.md,,9069,byte,,unchanged input,3c053e929887c5cbf6087c9e8ea41c0b408fa6adbea1dcbd02b024c92612b564,,0
+FILE,studies/s39/interfaces.py,,studies/s39/interfaces.py,,6293,byte,,unchanged input,8b674abd61f371b8cbe651fa84ae520ad8e5e0976fdc07997ec47aaa04144204,,0
+FILE,studies/s39/ledger.py,,studies/s39/ledger.py,,11263,byte,,unchanged input,33f82c13fe85186fb778ace616f411db6111165abe9e4492c9dccbbd2f983a42,,0
+FILE,studies/s39/mesh.py,,studies/s39/mesh.py,,2075,byte,,unchanged input,da20b5d7702db35dd9db30316cf230e827b8f07f56f9111d2e5f751c75b0537c,,0
+FILE,studies/s39/order.py,,studies/s39/order.py,,3467,byte,,unchanged input,9c6a05865ec613c1b8f0394579bdedbf8dadcfe9b04ac1ec054ee89a4ec8b10c,,0
+FILE,studies/s39/replay.md,,studies/s39/replay.md,,6130,byte,,unchanged input,53dea2a37da84d406dfb10030f9f7b8778e88b682aa9b66d5b8c3f1f739d284a,,0
+FILE,studies/s39/results/Fixture39-step.csv,,studies/s39/results/Fixture39-step.csv,,18386,byte,,unchanged input,597cc2c2b58e6cc22d22cbe16b00a0de6309fc70aea7e7ad76acea98bda2f8ad,,0
+FILE,studies/s39/results/Fixture39.zip,,studies/s39/results/Fixture39.zip,,3665809,byte,,unchanged input,d209aa0540fd6ffa52e4fbb190ea6e7e078b9083a08b755c0f418f4128bf8deb,,0
+FILE,studies/s39/results/access.csv,,studies/s39/results/access.csv,,20155,byte,,unchanged input,03010e9bfee7a598d93c2a54d802fc020466b9b5d25b3ecdd99f0c3e3f09f784,,0
+FILE,studies/s39/results/basis.csv,,studies/s39/results/basis.csv,,210675,byte,,unchanged input,2a8f7a42f0482a1c17d149814a84dd8da90c076d6e5c3e3473d5cdfcaca33a09,,0
+FILE,studies/s39/results/change-mass.csv,,studies/s39/results/change-mass.csv,,152,byte,,unchanged input,07f1d10cc3918ed39f866d6d62a89a65efb0b33cf75bfea160d201137726af5a,,0
+FILE,studies/s39/results/change-set-step.csv,,studies/s39/results/change-set-step.csv,,2186,byte,,unchanged input,1f7864fa9f5a075ebbfe58bea6114bf419fbabc16ae0b1f63779337ccf66ef58,,0
+FILE,studies/s39/results/change-set.zip,,studies/s39/results/change-set.zip,,352146,byte,,unchanged input,e05f7f260b857efd2ba614b8b355681fd42fc6182734b897ec23eeccab076634,,0
+FILE,studies/s39/results/combined.csv,,studies/s39/results/combined.csv,,216469,byte,,unchanged input,e96cff524af32fb02304e52e77962a9fbc68f1e0e2694ac7c2238ba649d62e0a,,0
+FILE,studies/s39/results/contact.csv,,studies/s39/results/contact.csv,,3154,byte,,unchanged input,e2fa3fc8b9084fe2fddcd2587dded5047b8fe0b00a053d99f9a68515643b2d77,,0
+FILE,studies/s39/results/cuts.csv,,studies/s39/results/cuts.csv,,221,byte,,unchanged input,4ebc0f3e48ac918b406932a91a2bd89289394247c1c25ddac323bd075c156fba,,0
+FILE,studies/s39/results/details.png,,studies/s39/results/details.png,,176174,byte,,unchanged input,18d561d1e17209fc0a50a6770de00dafc5f0b27288aa8a895663cd0df0adaca2,,0
+FILE,studies/s39/results/filament.csv,,studies/s39/results/filament.csv,,354,byte,,unchanged input,b3c073367c84adf5cdaa228f7fd631defd44607a915d02be24d093f185546b86,,0
+FILE,studies/s39/results/flex.csv,,studies/s39/results/flex.csv,,348,byte,,unchanged input,eb645b13ba06e0d1d3d23769e7af26aaebeb5bf247490db1c670b4a29aa55533,,0
+FILE,studies/s39/results/front.csv,,studies/s39/results/front.csv,,7919,byte,,unchanged input,29812f1622332147d3a67f45623827bdbe68d14ea4f6720c9f4a669bc291ffa6,,0
+FILE,studies/s39/results/inputs.csv,,studies/s39/results/inputs.csv,,928,byte,,unchanged input,b1f7b3c55018e9ceb36be2fff3731bb3b94832b1f768d70c84b04471ac9728c2,,0
+FILE,studies/s39/results/interface.csv,,studies/s39/results/interface.csv,,6256,byte,,unchanged input,f90ea9fbc631df445453d56f4007f1ccc0b29e6a8ccfdf5d70a7e4ed3bd4c0d5,,0
+FILE,studies/s39/results/loads.csv,,studies/s39/results/loads.csv,,2679,byte,,unchanged input,e029f3093919b9355c6d5e8c27d3b74147ffb271cff4c14426474d00dda64fb0,,0
+FILE,studies/s39/results/lots.csv,,studies/s39/results/lots.csv,,10093,byte,,unchanged input,376def462e5ae30d2af269ed792e845e0ebeca33861824fc216741565c485363,,0
+FILE,studies/s39/results/order.csv,,studies/s39/results/order.csv,,5710,byte,,unchanged input,622134c896637fc1043b263377e8a9b628eadea4572d8bf8200a944aa8b89bd0,,0
+FILE,studies/s39/results/parked.zip,,studies/s39/results/parked.zip,,4757269,byte,,unchanged input,894927d48fbc5611517a5a6c7407492db77a5d15ded50149ec5e818d70860020,,0
+FILE,studies/s39/results/parts.csv,,studies/s39/results/parts.csv,,35542,byte,,unchanged input,34dcdeb3bf10a65bd1359d0b990de535a200d823066ef150dc71c9ea29e55a40,,0
+FILE,studies/s39/results/replacement.csv,,studies/s39/results/replacement.csv,,6683,byte,,unchanged input,01d83e0c8d260e6a062ebd2b59ca36caf744b6565fa51233298ba682997ceff9,,0
+FILE,studies/s39/results/seat-sensitivity.csv,,studies/s39/results/seat-sensitivity.csv,,475,byte,,unchanged input,f46515ef64ba9d8132dd5008dd03fc509fcd85070950a4f9ec8f9bf8f8cf753b,,0
+FILE,studies/s39/results/seat.csv,,studies/s39/results/seat.csv,,13451,byte,,unchanged input,dc2605910e4a1639aa946bec751640b55a042e8bc86a3bf75ffc6e8b8b8e34ed,,0
+FILE,studies/s39/results/seed.zip,,studies/s39/results/seed.zip,,119426,byte,,unchanged input,ffb5625085a67baac81ba5f474ffb5b3d1fe87bc9fbdf3578555392458a1014f,,0
+FILE,studies/s39/results/sequence.png,,studies/s39/results/sequence.png,,232941,byte,,unchanged input,f42436e0249a7eed06886e01c283051bc265fcae18f70e7c625515bdbdce939c,,0
+FILE,studies/s39/results/skin.csv,,studies/s39/results/skin.csv,,2154,byte,,unchanged input,d343f7c028daaa6d63d84a135898653ce2dcc83b23c33d09ba5e3e71702c37e2,,0
+FILE,studies/s39/results/skin.zip,,studies/s39/results/skin.zip,,629113,byte,,unchanged input,99b04ba7b746d4e6d04d312e72a35f30fef3eb106da162e2e71540572aed7e3d,,0
+FILE,studies/s39/results/stations.csv,,studies/s39/results/stations.csv,,857,byte,,unchanged input,628252b94de7d672bb758ea55abd5042c1a33cde68122f2ca45d0f66f85f08e8,,0
+FILE,studies/s39/results/stock.csv,,studies/s39/results/stock.csv,,1076,byte,,unchanged input,bae0deba26dbdb2c5a4f2d216f6a83026109d6d32508ffb993a7e9462dd8ac49,,0
+FILE,studies/s39/vehicle-delta.csv,,studies/s39/vehicle-delta.csv,,2252,byte,,unchanged input,afc002b6b5537efbd143347fc8a2b536f854e9fce3f7cf8f09bb76b9a4bc9ccf,,0
+FILE,studies/s39/verify.py,,studies/s39/verify.py,,3819,byte,,unchanged input,da802052a727101823a8c9d3ee2ae1f4771e87517b06919788798c4f481f5aa4,,0
+FILE,studies/s39/views.py,,studies/s39/views.py,,4676,byte,,unchanged input,2341359c6777d551f2df628edd1835fdef67c914c5a24ea524bba93764f16d26,,0
+FILE,studies/s39-kit/README.md,,studies/s39-kit/README.md,,14004,byte,,supplement,84dab73fdb304a8a215381b4ab53362ad4bbaefa5553c33559ad32f458fef9ee,,0
+FILE,studies/s39-kit/S40-review.pdf,,studies/s39-kit/S40-review.pdf,,325136,byte,,supplement,38b1d64e9c53c67d8d7093542c8bcb09b2c9fdf6ccb6aaab8def5c215db474ed,,0
+FILE,studies/s39-kit/book.py,,studies/s39-kit/book.py,,15799,byte,,supplement,c1d056143b0a9d33adf0ebdc2eb7693e88c02c43285d124a2b25f65a77ad4781,,0
+FILE,studies/s39-kit/inventory.py,,studies/s39-kit/inventory.py,,6755,byte,,supplement,a38b7044598b344d3100813a72512f6cf0fcc253e04c8574f5f90b41c51c1611,,0
+FILE,studies/s39-kit/joints.py,,studies/s39-kit/joints.py,,2626,byte,,supplement,5dcc77a5863231f8014ba9cc8c740f0216d746cb2050914b8314295e52752a74,,0
+FILE,studies/s39-kit/plates.py,,studies/s39-kit/plates.py,,4225,byte,,supplement,0a21d695c55e7807601fdf4d52dfd6dedc5be68ca973ca851a1535fa616aad87,,0
+FILE,studies/s39-kit/printing.md,,studies/s39-kit/printing.md,,6229,byte,,supplement,1c2da659fb0cbd2a96ad1f31d6c83efeb74c23f3ae206759549956421af1321c,,0
+FILE,studies/s39-kit/reassess.py,,studies/s39-kit/reassess.py,,4228,byte,,supplement,09381f9727ea313e6e69b80dfd7f31acb353adbfc075770381977b7b4e8857d0,,0
+FILE,studies/s39-kit/results/clip.csv,,studies/s39-kit/results/clip.csv,,2471,byte,,supplement,ccf7d781ee5c2a7c80a34bc1e80b1dc3501f4089ef020fa1fad7955061cca6c6,,0
+FILE,studies/s39-kit/results/head-challenge.csv,,studies/s39-kit/results/head-challenge.csv,,6390,byte,,supplement,9fc7ffc9270518c2ece464b4e8f24867facd1ae701af791be998696b77837c63,,0
+FILE,studies/s39-kit/results/plates.csv,,studies/s39-kit/results/plates.csv,,3841,byte,,supplement,8e0b94cbd9924ed0d86b4d935c457a2d745d08434d2d95fca60cdf3c5dde6db2,,0
+FILE,studies/s39-kit/results/post-angle.csv,,studies/s39-kit/results/post-angle.csv,,5336,byte,,supplement,7dfcd5f6676d3916517319ca45c6eb52be27cc631ee36ada5488027ffcf50e09,,0
+FILE,studies/s39-kit/results/presets.csv,,studies/s39-kit/results/presets.csv,,3517,byte,,supplement,296a4f67db4048934e02ac29330ba651bed5e532b3fbbf5902d37b06cf0631e5,,0
+FILE,studies/s39-kit/results/sections.csv,,studies/s39-kit/results/sections.csv,,584,byte,,supplement,77b1884ca92fba733f5979ba14de407dac79c87131b0dc701f8e1641e13e3caf,,0
+FILE,studies/s39-kit/results/sections.zip,,studies/s39-kit/results/sections.zip,,161987,byte,,supplement,be74731767c19406db33b34937a8a26e8d5dfaea69b01acf96868d2536f19e4a,,0
+FILE,studies/s39-kit/results/separate-saddle.csv,,studies/s39-kit/results/separate-saddle.csv,,356,byte,,supplement,df69654ac7718ea0dccaabd6cdbb20fe391688ac351b3bd0b9dc304b0062b60f,,0
+FILE,studies/s39-kit/results/support.csv,,studies/s39-kit/results/support.csv,,12192,byte,,supplement,b703ef6eba8dae71e74817f4114ffad4b4495f3310fb7dedd73b1c8d715d545b,,0
+FILE,studies/s39-kit/results/tolerance.csv,,studies/s39-kit/results/tolerance.csv,,10460,byte,,supplement,2c9b2071d14a16141701acf24fba645cc179e47793d6a8cdd1ee0709876af592,,0
+FILE,studies/s39-kit/results/unmodified.csv,,studies/s39-kit/results/unmodified.csv,,297,byte,,supplement,7b225178caa19751164150ff95cdd5fc22983788e27493b783122f2e366214bf,,0
+FILE,studies/s39-kit/results/upright.zip,,studies/s39-kit/results/upright.zip,,528524,byte,,supplement,4a3cda331889c31a3375ce8649d0f86f1c219387dbac9535ad0b8e8be60c964d,,0
+FILE,studies/s39-kit/sections.py,,studies/s39-kit/sections.py,,1753,byte,,supplement,c800187eb857f7c8c7f9919108d7258df62dc61560593219f26990e6dfdd31aa,,0
+FILE,studies/s39-kit/upright.py,,studies/s39-kit/upright.py,,1165,byte,,supplement,f8eb71afbf0415c42f37b602494e2373fc2bafa4116dd8f70118c541e7fa3cf3,,0
+GATE,00,00,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires none. Independent restraint for every partial state. No table qualification,0
+GATE,01,01,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 00. Loose sections and captive hardware gauge. No printing release,0
+GATE,02,02,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 01. Stock and drilling review. Resolve corner mating geometry,0
+GATE,03,03,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 02. Map slot nuts and open rails. Rear middle rib deferred,0
+GATE,04,04,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 03. Front lug before rear middle closure. Four carrier nuts preloaded,0
+GATE,05,05,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 04. Base approach and underside access before table obstruction,0
+GATE,06,06,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 02. Separate foot screws before face screws on unloaded detached holder,0
+GATE,07,07,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 05 + 06. Holder from rear then down. Secure feet before upper reservations,0
+GATE,08,08,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 07. Supported inert blank only. No plug or power,0
+GATE,09,09,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 08. Stud then two M5 per tab. Preloaded nuts from 03,0
+GATE,10,10,studies/s39-kit/S40-review.pdf,,,,,HOLD,,Requires 09. One cover at a time with independent support. No attached head,0
+LOT,P1,,studies/s39/results/lots.csv,,1,each,,"blank below, work TBD",,"6061 plate 300 x 300 x 12.7 / flatness and capture, through holes and underside spot faces",0
+LOT,P2,,studies/s39/results/lots.csv,,4,each,,unpriced,,"M5 x 40 socket reference / 14 gross engagement, 4 mm nominal hole remainder, end tap and ligament open",0
+LOT,R1,,studies/s39/results/lots.csv,,5200,mm,68.12,stock ref,,"20-2020 slotted section, stock mm / 18 local cuts. Compare profile and fit. Add three cut charges separately.",0
+LOT,R2,,studies/s39/results/lots.csv,,28,each,36.68,stock ref,,14060 corner reference / independent dimension and tool confirmation including tabs,0
+LOT,R3,,studies/s39/results/lots.csv,,56,set,50.40,stock ref,,"75-3581 M5 with 14122, pair / 112 installed pieces in 56 packs, verify screw, no extra nuts",0
+LOT,S1,,studies/s39/results/lots.csv,,16,each,,"blank below, work TBD",,"16 repeated aluminum blocks 15.6 x 31.36 x 30 / match drilling jig and clamping seat, treat all as single fabrication lot",0
+LOT,S2,,studies/s39/results/lots.csv,,16,each,,unpriced,,"SHF-M4-25-A2 transverse locating stud comparison / no shear rating credit, confirm root and projection, seat jam and torque",0
+LOT,S3,,studies/s39/results/lots.csv,,32,each,,unpriced,,"M5 x 30 button fastener / gauge only, 9.32 x 2.75 head, verify engagement at slot",0
+LOT,S4,,studies/s39/results/lots.csv,,36,each,13.32,stock ref,,"14122 slot nut reference outside R3 / 32 tab plus four carrier, check thickness and pullout",0
+LOT,S5,,studies/s39/results/lots.csv,,8,each,,material scenario only,,"eight original PETG exterior mesh studies / same geometry once, weighed yield, supports and slicer open",0
+LOT,S6,,studies/s39/results/lots.csv,,16,each,,unpriced,,"captive M3 special 11 overall, major 3.5 / reduced shank 2, head 6 x 1, no generic matching fastener verified",0
+LOT,S7,,studies/s39/results/lots.csv,,16,each,,unpriced,,retainer OD 5.6 x 0.45 / mate S6 only after retention and removal tests,0
+LOT,C1,,studies/s39/results/lots.csv,,1,each,,"blank below, work TBD",,"controller backing 215 x 106 x 6 / machine spot and tap loose, gauge heads before trial",0
+LOT,C2,,studies/s39/results/lots.csv,,2,each,,"blank below, work TBD",,19.05 x 19.05 x 96 upright / cross-axis blind depth and runout review,0
+LOT,C3,,studies/s39/results/lots.csv,,2,each,,"blank below, work TBD",,124 x 31.75 x 4 relieved strap / machine as pair and check head lands,0
+LOT,C4,,studies/s39/results/lots.csv,,2,each,,"blank below, work TBD",,"20 x 31.75 x 20 front lug / two offset through taps per lug, no central vertical tap",0
+LOT,C5,,studies/s39/results/lots.csv,,8,each,,unpriced,,"pgb 007991101004000123 M4 x 12 010.9 / HEX2.5 reduced head capacity, dimensions only, purchase qty here is loose demand",0
+LOT,C6,,studies/s39/results/lots.csv,,2,each,,unpriced,,pgb 007991100005000103 M5 x 10 010.9 / HEX3 same restrictions,0
+LOT,C7,,studies/s39/results/lots.csv,,4,each,,unpriced,,"pgb 007991100005000163 M5 x 16 010.9 / HEX3 same restrictions, carton 500 not costed",0
+LOT,C8,,studies/s39/results/lots.csv,,2,each,,unpriced,,"M5 x 25 socket envelope / M5 head 8.75 x 5, verify against slot and driver",0
+LOT,C9,,studies/s39/results/lots.csv,,4,each,,unpriced,,"M4 x 8 socket envelope / 5 nominal engagement, 1 bottom margin only",0
+LOT,C10,,studies/s39/results/lots.csv,,1,each,,gauge only,,"unpowered E-2D-F3 fit dummy only / mechanical blank to represent assumed depth, no purchase of controller",0
+BLANK,24273,02,studies/s39/results/stock.csv,P1,1,blank,224.3,stock ref,,"300 square by 12.7. Edge stock 4.8 total, thickness assumed as delivered.",0
+BLANK,1174,02,studies/s39/results/stock.csv,S1,1,blank,29.06,stock ref,,"16 x 30, 3 kerf each leaves 81.6. Confirm nominal 0.275 and 0.39 total cross trim.",0
+BLANK,24271,02,studies/s39/results/stock.csv,C1 + C3,1,blank,112.15,stock ref,,"215 x 106 and two 124 x 31.75 rows, machine 6 and 4 thick.",0
+BLANK,1115,02,studies/s39/results/stock.csv,C2,1,blank,10.28,stock ref,,2 x 96. Nominal 19.05 faces without cleanup.,0
+BLANK,17673,02,studies/s39/results/stock.csv,C4,1,blank,23.02,stock ref,,2 x 20. Trim 25.4 to 20. Check as received width 31.75.,0
+CUT,1,02,studies/s39/results/cuts.csv,R1,1,supplier cut,3.00,cut ref,,Planned local cuts in mm 657 657 230 230,0
+CUT,2,02,studies/s39/results/cuts.csv,R1,1,supplier cut,3.00,cut ref,,Planned local cuts in mm 657 657 230 230,0
+CUT,3,02,studies/s39/results/cuts.csv,R1,1,supplier cut,3.00,cut ref,,Planned local cuts in mm 230 230 220 220 104 104 104 104 104 104,0
+OCCURRENCE,post-1_-1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 1 / frame / bounds -72.00000 -135.00000 208.00000 -52.00000 -115.00000 865.00000,0
+OCCURRENCE,floor_M5_-1_-1,05,studies/s39/results/parts.csv,P2,1,body,,digital only,,BREP 2 / base / bounds -66.25000 -129.25000 177.00000 -57.75000 -120.75000 222.00000,0
+OCCURRENCE,post-1_1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 3 / frame / bounds -72.00000 115.00000 208.00000 -52.00000 135.00000 865.00000,0
+OCCURRENCE,floor_M5_-1_1,05,studies/s39/results/parts.csv,P2,1,body,,digital only,,BREP 4 / base / bounds -66.25000 120.75000 177.00000 -57.75000 129.25000 222.00000,0
+OCCURRENCE,post1_-1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 5 / frame / bounds 52.00000 -135.00000 208.00000 72.00000 -115.00000 865.00000,0
+OCCURRENCE,floor_M5_1_-1,05,studies/s39/results/parts.csv,P2,1,body,,digital only,,BREP 6 / base / bounds 57.75000 -129.25000 177.00000 66.25000 -120.75000 222.00000,0
+OCCURRENCE,post1_1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 7 / frame / bounds 52.00000 115.00000 208.00000 72.00000 135.00000 865.00000,0
+OCCURRENCE,floor_M5_1_1,05,studies/s39/results/parts.csv,P2,1,body,,digital only,,BREP 8 / base / bounds 57.75000 120.75000 177.00000 66.25000 129.25000 222.00000,0
+OCCURRENCE,bench_plate,05,studies/s39/results/parts.csv,P1,1,body,,digital only,,BREP 9 / base / bounds -150.00000 -150.00000 175.30000 150.00000 150.00000 188.00000,0
+OCCURRENCE,skid-1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 10 / base / bounds -110.00000 -135.00000 188.00000 110.00000 -115.00000 208.00000,0
+OCCURRENCE,skid1,05,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 11 / base / bounds -110.00000 115.00000 188.00000 110.00000 135.00000 208.00000,0
+OCCURRENCE,rib_-1_218,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 12 / frame / bounds -72.00000 -115.00000 208.00000 -52.00000 115.00000 228.00000,0
+OCCURRENCE,beam_-1_218,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 13 / frame / bounds -52.00000 -135.00000 208.00000 52.00000 -115.00000 228.00000,0
+OCCURRENCE,rib_1_218,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 14 / frame / bounds 52.00000 -115.00000 208.00000 72.00000 115.00000 228.00000,0
+OCCURRENCE,beam_1_218,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 15 / frame / bounds -52.00000 115.00000 208.00000 52.00000 135.00000 228.00000,0
+OCCURRENCE,rib_-1_415,04,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 16 / frame / bounds -72.00000 -115.00000 405.00000 -52.00000 115.00000 425.00000,0
+OCCURRENCE,beam_-1_415,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 17 / frame / bounds -52.00000 -135.00000 405.00000 52.00000 -115.00000 425.00000,0
+OCCURRENCE,rib_1_415,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 18 / frame / bounds 52.00000 -115.00000 405.00000 72.00000 115.00000 425.00000,0
+OCCURRENCE,beam_1_415,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 19 / frame / bounds -52.00000 115.00000 405.00000 52.00000 135.00000 425.00000,0
+OCCURRENCE,rib_-1_855,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 20 / frame / bounds -72.00000 -115.00000 845.00000 -52.00000 115.00000 865.00000,0
+OCCURRENCE,beam_-1_855,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 21 / frame / bounds -52.00000 -135.00000 845.00000 52.00000 -115.00000 865.00000,0
+OCCURRENCE,rib_1_855,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 22 / frame / bounds 52.00000 -115.00000 845.00000 72.00000 115.00000 865.00000,0
+OCCURRENCE,beam_1_855,03,studies/s39/results/parts.csv,R1,1,body,,digital only,,BREP 23 / frame / bounds -52.00000 115.00000 845.00000 52.00000 135.00000 865.00000,0
+OCCURRENCE,rib_218_-1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 24 / bracket / bounds -71.00000 -116.25000 226.75000 -53.00000 -97.00000 246.00000,0
+OCCURRENCE,rib_218_-1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 25 / bracket / bounds -66.66000 -109.16000 222.00000 -57.34000 -99.84000 232.63000,0
+OCCURRENCE,rib_218_-1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 26 / bracket / bounds -66.50000 -109.00000 223.50000 -57.50000 -100.00000 226.50000,0
+OCCURRENCE,rib_218_-1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 27 / bracket / bounds -66.66000 -121.00000 233.84000 -57.34000 -110.37000 243.16000,0
+OCCURRENCE,rib_218_-1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 28 / bracket / bounds -66.50000 -119.50000 234.00000 -57.50000 -116.50000 243.00000,0
+OCCURRENCE,rib_218_-1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 29 / bracket / bounds -71.00000 97.00000 226.75000 -53.00000 116.25000 246.00000,0
+OCCURRENCE,rib_218_-1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 30 / bracket / bounds -66.66000 99.84000 222.00000 -57.34000 109.16000 232.63000,0
+OCCURRENCE,rib_218_-1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 31 / bracket / bounds -66.50000 100.00000 223.50000 -57.50000 109.00000 226.50000,0
+OCCURRENCE,rib_218_-1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 32 / bracket / bounds -66.66000 110.37000 233.84000 -57.34000 121.00000 243.16000,0
+OCCURRENCE,rib_218_-1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 33 / bracket / bounds -66.50000 116.50000 234.00000 -57.50000 119.50000 243.00000,0
+OCCURRENCE,rib_218_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 34 / bracket / bounds 53.00000 -116.25000 226.75000 71.00000 -97.00000 246.00000,0
+OCCURRENCE,rib_218_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 35 / bracket / bounds 57.34000 -109.16000 222.00000 66.66000 -99.84000 232.63000,0
+OCCURRENCE,rib_218_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 36 / bracket / bounds 57.50000 -109.00000 223.50000 66.50000 -100.00000 226.50000,0
+OCCURRENCE,rib_218_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 37 / bracket / bounds 57.34000 -121.00000 233.84000 66.66000 -110.37000 243.16000,0
+OCCURRENCE,rib_218_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 38 / bracket / bounds 57.50000 -119.50000 234.00000 66.50000 -116.50000 243.00000,0
+OCCURRENCE,rib_218_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 39 / bracket / bounds 53.00000 97.00000 226.75000 71.00000 116.25000 246.00000,0
+OCCURRENCE,rib_218_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 40 / bracket / bounds 57.34000 99.84000 222.00000 66.66000 109.16000 232.63000,0
+OCCURRENCE,rib_218_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 41 / bracket / bounds 57.50000 100.00000 223.50000 66.50000 109.00000 226.50000,0
+OCCURRENCE,rib_218_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 42 / bracket / bounds 57.34000 110.37000 233.84000 66.66000 121.00000 243.16000,0
+OCCURRENCE,rib_218_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 43 / bracket / bounds 57.50000 116.50000 234.00000 66.50000 119.50000 243.00000,0
+OCCURRENCE,rib_415_-1_-1_gusset,04,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 44 / bracket / bounds -71.00000 -116.25000 387.00000 -53.00000 -97.00000 406.25000,0
+OCCURRENCE,rib_415_-1_-1_rail_M5,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 45 / bracket / bounds -66.66000 -109.16000 400.37000 -57.34000 -99.84000 411.00000,0
+OCCURRENCE,rib_415_-1_-1_rail_nut,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 46 / bracket / bounds -66.50000 -109.00000 406.50000 -57.50000 -100.00000 409.50000,0
+OCCURRENCE,rib_415_-1_-1_wall_M5,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 47 / bracket / bounds -66.66000 -121.00000 389.84000 -57.34000 -110.37000 399.16000,0
+OCCURRENCE,rib_415_-1_-1_wall_nut,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 48 / bracket / bounds -66.50000 -119.50000 390.00000 -57.50000 -116.50000 399.00000,0
+OCCURRENCE,rib_415_-1_1_gusset,04,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 49 / bracket / bounds -71.00000 97.00000 387.00000 -53.00000 116.25000 406.25000,0
+OCCURRENCE,rib_415_-1_1_rail_M5,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 50 / bracket / bounds -66.66000 99.84000 400.37000 -57.34000 109.16000 411.00000,0
+OCCURRENCE,rib_415_-1_1_rail_nut,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 51 / bracket / bounds -66.50000 100.00000 406.50000 -57.50000 109.00000 409.50000,0
+OCCURRENCE,rib_415_-1_1_wall_M5,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 52 / bracket / bounds -66.66000 110.37000 389.84000 -57.34000 121.00000 399.16000,0
+OCCURRENCE,rib_415_-1_1_wall_nut,04,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 53 / bracket / bounds -66.50000 116.50000 390.00000 -57.50000 119.50000 399.00000,0
+OCCURRENCE,rib_415_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 54 / bracket / bounds 53.00000 -116.25000 387.00000 71.00000 -97.00000 406.25000,0
+OCCURRENCE,rib_415_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 55 / bracket / bounds 57.34000 -109.16000 400.37000 66.66000 -99.84000 411.00000,0
+OCCURRENCE,rib_415_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 56 / bracket / bounds 57.50000 -109.00000 406.50000 66.50000 -100.00000 409.50000,0
+OCCURRENCE,rib_415_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 57 / bracket / bounds 57.34000 -121.00000 389.84000 66.66000 -110.37000 399.16000,0
+OCCURRENCE,rib_415_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 58 / bracket / bounds 57.50000 -119.50000 390.00000 66.50000 -116.50000 399.00000,0
+OCCURRENCE,rib_415_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 59 / bracket / bounds 53.00000 97.00000 387.00000 71.00000 116.25000 406.25000,0
+OCCURRENCE,rib_415_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 60 / bracket / bounds 57.34000 99.84000 400.37000 66.66000 109.16000 411.00000,0
+OCCURRENCE,rib_415_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 61 / bracket / bounds 57.50000 100.00000 406.50000 66.50000 109.00000 409.50000,0
+OCCURRENCE,rib_415_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 62 / bracket / bounds 57.34000 110.37000 389.84000 66.66000 121.00000 399.16000,0
+OCCURRENCE,rib_415_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 63 / bracket / bounds 57.50000 116.50000 390.00000 66.50000 119.50000 399.00000,0
+OCCURRENCE,rib_855_-1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 64 / bracket / bounds -71.00000 -116.25000 827.00000 -53.00000 -97.00000 846.25000,0
+OCCURRENCE,rib_855_-1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 65 / bracket / bounds -66.66000 -109.16000 840.37000 -57.34000 -99.84000 851.00000,0
+OCCURRENCE,rib_855_-1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 66 / bracket / bounds -66.50000 -109.00000 846.50000 -57.50000 -100.00000 849.50000,0
+OCCURRENCE,rib_855_-1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 67 / bracket / bounds -66.66000 -121.00000 829.84000 -57.34000 -110.37000 839.16000,0
+OCCURRENCE,rib_855_-1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 68 / bracket / bounds -66.50000 -119.50000 830.00000 -57.50000 -116.50000 839.00000,0
+OCCURRENCE,rib_855_-1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 69 / bracket / bounds -71.00000 97.00000 827.00000 -53.00000 116.25000 846.25000,0
+OCCURRENCE,rib_855_-1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 70 / bracket / bounds -66.66000 99.84000 840.37000 -57.34000 109.16000 851.00000,0
+OCCURRENCE,rib_855_-1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 71 / bracket / bounds -66.50000 100.00000 846.50000 -57.50000 109.00000 849.50000,0
+OCCURRENCE,rib_855_-1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 72 / bracket / bounds -66.66000 110.37000 829.84000 -57.34000 121.00000 839.16000,0
+OCCURRENCE,rib_855_-1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 73 / bracket / bounds -66.50000 116.50000 830.00000 -57.50000 119.50000 839.00000,0
+OCCURRENCE,rib_855_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 74 / bracket / bounds 53.00000 -116.25000 827.00000 71.00000 -97.00000 846.25000,0
+OCCURRENCE,rib_855_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 75 / bracket / bounds 57.34000 -109.16000 840.37000 66.66000 -99.84000 851.00000,0
+OCCURRENCE,rib_855_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 76 / bracket / bounds 57.50000 -109.00000 846.50000 66.50000 -100.00000 849.50000,0
+OCCURRENCE,rib_855_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 77 / bracket / bounds 57.34000 -121.00000 829.84000 66.66000 -110.37000 839.16000,0
+OCCURRENCE,rib_855_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 78 / bracket / bounds 57.50000 -119.50000 830.00000 66.50000 -116.50000 839.00000,0
+OCCURRENCE,rib_855_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 79 / bracket / bounds 53.00000 97.00000 827.00000 71.00000 116.25000 846.25000,0
+OCCURRENCE,rib_855_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 80 / bracket / bounds 57.34000 99.84000 840.37000 66.66000 109.16000 851.00000,0
+OCCURRENCE,rib_855_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 81 / bracket / bounds 57.50000 100.00000 846.50000 66.50000 109.00000 849.50000,0
+OCCURRENCE,rib_855_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 82 / bracket / bounds 57.34000 110.37000 829.84000 66.66000 121.00000 839.16000,0
+OCCURRENCE,rib_855_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 83 / bracket / bounds 57.50000 116.50000 830.00000 66.50000 119.50000 839.00000,0
+OCCURRENCE,beam_218_-1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 84 / bracket / bounds -53.25000 -134.00000 226.75000 -34.00000 -116.00000 246.00000,0
+OCCURRENCE,beam_218_-1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 85 / bracket / bounds -46.16000 -129.66000 222.00000 -36.84000 -120.34000 232.63000,0
+OCCURRENCE,beam_218_-1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 86 / bracket / bounds -46.00000 -129.50000 223.50000 -37.00000 -120.50000 226.50000,0
+OCCURRENCE,beam_218_-1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 87 / bracket / bounds -58.00000 -129.66000 233.84000 -47.37000 -120.34000 243.16000,0
+OCCURRENCE,beam_218_-1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 88 / bracket / bounds -56.50000 -129.50000 234.00000 -53.50000 -120.50000 243.00000,0
+OCCURRENCE,beam_218_-1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 89 / bracket / bounds -53.25000 116.00000 226.75000 -34.00000 134.00000 246.00000,0
+OCCURRENCE,beam_218_-1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 90 / bracket / bounds -46.16000 120.34000 222.00000 -36.84000 129.66000 232.63000,0
+OCCURRENCE,beam_218_-1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 91 / bracket / bounds -46.00000 120.50000 223.50000 -37.00000 129.50000 226.50000,0
+OCCURRENCE,beam_218_-1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 92 / bracket / bounds -58.00000 120.34000 233.84000 -47.37000 129.66000 243.16000,0
+OCCURRENCE,beam_218_-1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 93 / bracket / bounds -56.50000 120.50000 234.00000 -53.50000 129.50000 243.00000,0
+OCCURRENCE,beam_218_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 94 / bracket / bounds 34.00000 -134.00000 226.75000 53.25000 -116.00000 246.00000,0
+OCCURRENCE,beam_218_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 95 / bracket / bounds 36.84000 -129.66000 222.00000 46.16000 -120.34000 232.63000,0
+OCCURRENCE,beam_218_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 96 / bracket / bounds 37.00000 -129.50000 223.50000 46.00000 -120.50000 226.50000,0
+OCCURRENCE,beam_218_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 97 / bracket / bounds 47.37000 -129.66000 233.84000 58.00000 -120.34000 243.16000,0
+OCCURRENCE,beam_218_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 98 / bracket / bounds 53.50000 -129.50000 234.00000 56.50000 -120.50000 243.00000,0
+OCCURRENCE,beam_218_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 99 / bracket / bounds 34.00000 116.00000 226.75000 53.25000 134.00000 246.00000,0
+OCCURRENCE,beam_218_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 100 / bracket / bounds 36.84000 120.34000 222.00000 46.16000 129.66000 232.63000,0
+OCCURRENCE,beam_218_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 101 / bracket / bounds 37.00000 120.50000 223.50000 46.00000 129.50000 226.50000,0
+OCCURRENCE,beam_218_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 102 / bracket / bounds 47.37000 120.34000 233.84000 58.00000 129.66000 243.16000,0
+OCCURRENCE,beam_218_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 103 / bracket / bounds 53.50000 120.50000 234.00000 56.50000 129.50000 243.00000,0
+OCCURRENCE,beam_415_-1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 104 / bracket / bounds -53.25000 -134.00000 423.75000 -34.00000 -116.00000 443.00000,0
+OCCURRENCE,beam_415_-1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 105 / bracket / bounds -46.16000 -129.66000 419.00000 -36.84000 -120.34000 429.63000,0
+OCCURRENCE,beam_415_-1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 106 / bracket / bounds -46.00000 -129.50000 420.50000 -37.00000 -120.50000 423.50000,0
+OCCURRENCE,beam_415_-1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 107 / bracket / bounds -58.00000 -129.66000 430.84000 -47.37000 -120.34000 440.16000,0
+OCCURRENCE,beam_415_-1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 108 / bracket / bounds -56.50000 -129.50000 431.00000 -53.50000 -120.50000 440.00000,0
+OCCURRENCE,beam_415_-1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 109 / bracket / bounds -53.25000 116.00000 423.75000 -34.00000 134.00000 443.00000,0
+OCCURRENCE,beam_415_-1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 110 / bracket / bounds -46.16000 120.34000 419.00000 -36.84000 129.66000 429.63000,0
+OCCURRENCE,beam_415_-1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 111 / bracket / bounds -46.00000 120.50000 420.50000 -37.00000 129.50000 423.50000,0
+OCCURRENCE,beam_415_-1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 112 / bracket / bounds -58.00000 120.34000 430.84000 -47.37000 129.66000 440.16000,0
+OCCURRENCE,beam_415_-1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 113 / bracket / bounds -56.50000 120.50000 431.00000 -53.50000 129.50000 440.00000,0
+OCCURRENCE,beam_415_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 114 / bracket / bounds 34.00000 -134.00000 423.75000 53.25000 -116.00000 443.00000,0
+OCCURRENCE,beam_415_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 115 / bracket / bounds 36.84000 -129.66000 419.00000 46.16000 -120.34000 429.63000,0
+OCCURRENCE,beam_415_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 116 / bracket / bounds 37.00000 -129.50000 420.50000 46.00000 -120.50000 423.50000,0
+OCCURRENCE,beam_415_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 117 / bracket / bounds 47.37000 -129.66000 430.84000 58.00000 -120.34000 440.16000,0
+OCCURRENCE,beam_415_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 118 / bracket / bounds 53.50000 -129.50000 431.00000 56.50000 -120.50000 440.00000,0
+OCCURRENCE,beam_415_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 119 / bracket / bounds 34.00000 116.00000 423.75000 53.25000 134.00000 443.00000,0
+OCCURRENCE,beam_415_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 120 / bracket / bounds 36.84000 120.34000 419.00000 46.16000 129.66000 429.63000,0
+OCCURRENCE,beam_415_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 121 / bracket / bounds 37.00000 120.50000 420.50000 46.00000 129.50000 423.50000,0
+OCCURRENCE,beam_415_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 122 / bracket / bounds 47.37000 120.34000 430.84000 58.00000 129.66000 440.16000,0
+OCCURRENCE,beam_415_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 123 / bracket / bounds 53.50000 120.50000 431.00000 56.50000 129.50000 440.00000,0
+OCCURRENCE,beam_855_-1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 124 / bracket / bounds -53.25000 -134.00000 827.00000 -34.00000 -116.00000 846.25000,0
+OCCURRENCE,beam_855_-1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 125 / bracket / bounds -46.16000 -129.66000 840.37000 -36.84000 -120.34000 851.00000,0
+OCCURRENCE,beam_855_-1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 126 / bracket / bounds -46.00000 -129.50000 846.50000 -37.00000 -120.50000 849.50000,0
+OCCURRENCE,beam_855_-1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 127 / bracket / bounds -58.00000 -129.66000 829.84000 -47.37000 -120.34000 839.16000,0
+OCCURRENCE,beam_855_-1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 128 / bracket / bounds -56.50000 -129.50000 830.00000 -53.50000 -120.50000 839.00000,0
+OCCURRENCE,beam_855_-1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 129 / bracket / bounds -53.25000 116.00000 827.00000 -34.00000 134.00000 846.25000,0
+OCCURRENCE,beam_855_-1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 130 / bracket / bounds -46.16000 120.34000 840.37000 -36.84000 129.66000 851.00000,0
+OCCURRENCE,beam_855_-1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 131 / bracket / bounds -46.00000 120.50000 846.50000 -37.00000 129.50000 849.50000,0
+OCCURRENCE,beam_855_-1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 132 / bracket / bounds -58.00000 120.34000 829.84000 -47.37000 129.66000 839.16000,0
+OCCURRENCE,beam_855_-1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 133 / bracket / bounds -56.50000 120.50000 830.00000 -53.50000 129.50000 839.00000,0
+OCCURRENCE,beam_855_1_-1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 134 / bracket / bounds 34.00000 -134.00000 827.00000 53.25000 -116.00000 846.25000,0
+OCCURRENCE,beam_855_1_-1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 135 / bracket / bounds 36.84000 -129.66000 840.37000 46.16000 -120.34000 851.00000,0
+OCCURRENCE,beam_855_1_-1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 136 / bracket / bounds 37.00000 -129.50000 846.50000 46.00000 -120.50000 849.50000,0
+OCCURRENCE,beam_855_1_-1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 137 / bracket / bounds 47.37000 -129.66000 829.84000 58.00000 -120.34000 839.16000,0
+OCCURRENCE,beam_855_1_-1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 138 / bracket / bounds 53.50000 -129.50000 830.00000 56.50000 -120.50000 839.00000,0
+OCCURRENCE,beam_855_1_1_gusset,03,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 139 / bracket / bounds 34.00000 116.00000 827.00000 53.25000 134.00000 846.25000,0
+OCCURRENCE,beam_855_1_1_rail_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 140 / bracket / bounds 36.84000 120.34000 840.37000 46.16000 129.66000 851.00000,0
+OCCURRENCE,beam_855_1_1_rail_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 141 / bracket / bounds 37.00000 120.50000 846.50000 46.00000 129.50000 849.50000,0
+OCCURRENCE,beam_855_1_1_wall_M5,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 142 / bracket / bounds 47.37000 120.34000 829.84000 58.00000 129.66000 839.16000,0
+OCCURRENCE,beam_855_1_1_wall_nut,03,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 143 / bracket / bounds 53.50000 120.50000 830.00000 56.50000 129.50000 839.00000,0
+OCCURRENCE,heel_198_-1_-1_gusset,05,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 144 / bracket / bounds -90.00000 -134.00000 206.75000 -70.75000 -116.00000 226.00000,0
+OCCURRENCE,heel_198_-1_-1_rail_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 145 / bracket / bounds -87.16000 -129.66000 202.00000 -77.84000 -120.34000 212.63000,0
+OCCURRENCE,heel_198_-1_-1_rail_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 146 / bracket / bounds -87.00000 -129.50000 203.50000 -78.00000 -120.50000 206.50000,0
+OCCURRENCE,heel_198_-1_-1_wall_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 147 / bracket / bounds -76.63000 -129.66000 213.84000 -66.00000 -120.34000 223.16000,0
+OCCURRENCE,heel_198_-1_-1_wall_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 148 / bracket / bounds -70.50000 -129.50000 214.00000 -67.50000 -120.50000 223.00000,0
+OCCURRENCE,heel_198_-1_1_gusset,05,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 149 / bracket / bounds -90.00000 116.00000 206.75000 -70.75000 134.00000 226.00000,0
+OCCURRENCE,heel_198_-1_1_rail_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 150 / bracket / bounds -87.16000 120.34000 202.00000 -77.84000 129.66000 212.63000,0
+OCCURRENCE,heel_198_-1_1_rail_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 151 / bracket / bounds -87.00000 120.50000 203.50000 -78.00000 129.50000 206.50000,0
+OCCURRENCE,heel_198_-1_1_wall_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 152 / bracket / bounds -76.63000 120.34000 213.84000 -66.00000 129.66000 223.16000,0
+OCCURRENCE,heel_198_-1_1_wall_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 153 / bracket / bounds -70.50000 120.50000 214.00000 -67.50000 129.50000 223.00000,0
+OCCURRENCE,heel_198_1_-1_gusset,05,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 154 / bracket / bounds 70.75000 -134.00000 206.75000 90.00000 -116.00000 226.00000,0
+OCCURRENCE,heel_198_1_-1_rail_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 155 / bracket / bounds 77.84000 -129.66000 202.00000 87.16000 -120.34000 212.63000,0
+OCCURRENCE,heel_198_1_-1_rail_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 156 / bracket / bounds 78.00000 -129.50000 203.50000 87.00000 -120.50000 206.50000,0
+OCCURRENCE,heel_198_1_-1_wall_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 157 / bracket / bounds 66.00000 -129.66000 213.84000 76.63000 -120.34000 223.16000,0
+OCCURRENCE,heel_198_1_-1_wall_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 158 / bracket / bounds 67.50000 -129.50000 214.00000 70.50000 -120.50000 223.00000,0
+OCCURRENCE,heel_198_1_1_gusset,05,studies/s39/results/parts.csv,R2,1,body,,digital only,,BREP 159 / bracket / bounds 70.75000 116.00000 206.75000 90.00000 134.00000 226.00000,0
+OCCURRENCE,heel_198_1_1_rail_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 160 / bracket / bounds 77.84000 120.34000 202.00000 87.16000 129.66000 212.63000,0
+OCCURRENCE,heel_198_1_1_rail_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 161 / bracket / bounds 78.00000 120.50000 203.50000 87.00000 129.50000 206.50000,0
+OCCURRENCE,heel_198_1_1_wall_M5,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 162 / bracket / bounds 66.00000 120.34000 213.84000 76.63000 129.66000 223.16000,0
+OCCURRENCE,heel_198_1_1_wall_nut,05,studies/s39/results/parts.csv,R3,1,body,,digital only,,BREP 163 / bracket / bounds 67.50000 120.50000 214.00000 70.50000 129.50000 223.00000,0
+OCCURRENCE,T9_U0_front_L_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 164 / skin_hardware / bounds 59.00000 157.94000 502.00000 65.00000 168.94000 508.00000,0
+OCCURRENCE,spacer_M5_U0_front_L_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 165 / mount / bounds 57.34000 129.50000 490.84000 66.66000 162.25000 500.16000,0
+OCCURRENCE,spacer_nut_U0_front_L_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 166 / mount / bounds 57.50000 130.50000 491.00000 66.50000 133.50000 500.00000,0
+OCCURRENCE,spacer_M5_U0_front_L_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 167 / mount / bounds 57.34000 129.50000 509.84000 66.66000 162.25000 519.16000,0
+OCCURRENCE,spacer_nut_U0_front_L_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 168 / mount / bounds 57.50000 130.50000 510.00000 66.50000 133.50000 519.00000,0
+OCCURRENCE,stop_U0_front_L_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 169 / stop / bounds 60.00000 119.00000 503.00000 64.00000 144.00000 507.00000,0
+OCCURRENCE,tab_U0_front_L_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 170 / tab / bounds 54.20000 135.00000 490.00000 69.80000 166.36000 520.00000,0
+OCCURRENCE,T9_U0_front_L_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 171 / skin_hardware / bounds 59.20000 166.01000 502.20000 64.80000 166.46000 507.67415,0
+OCCURRENCE,T9_U0_front_L_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 172 / skin_hardware / bounds 59.00000 157.94000 587.00000 65.00000 168.94000 593.00000,0
+OCCURRENCE,spacer_M5_U0_front_L_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 173 / mount / bounds 57.34000 129.50000 575.84000 66.66000 162.25000 585.16000,0
+OCCURRENCE,spacer_nut_U0_front_L_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 174 / mount / bounds 57.50000 130.50000 576.00000 66.50000 133.50000 585.00000,0
+OCCURRENCE,spacer_M5_U0_front_L_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 175 / mount / bounds 57.34000 129.50000 594.84000 66.66000 162.25000 604.16000,0
+OCCURRENCE,spacer_nut_U0_front_L_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 176 / mount / bounds 57.50000 130.50000 595.00000 66.50000 133.50000 604.00000,0
+OCCURRENCE,stop_U0_front_L_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 177 / stop / bounds 60.00000 119.00000 588.00000 64.00000 144.00000 592.00000,0
+OCCURRENCE,tab_U0_front_L_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 178 / tab / bounds 54.20000 135.00000 575.00000 69.80000 166.36000 605.00000,0
+OCCURRENCE,T9_U0_front_L_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 179 / skin_hardware / bounds 59.20000 166.01000 587.20000 64.80000 166.46000 592.67415,0
+OCCURRENCE,T9_U0_front_R_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 180 / skin_hardware / bounds 59.00000 -168.94000 502.00000 65.00000 -157.94000 508.00000,0
+OCCURRENCE,spacer_M5_U0_front_R_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 181 / mount / bounds 57.34000 -162.25000 490.84000 66.66000 -129.50000 500.16000,0
+OCCURRENCE,spacer_nut_U0_front_R_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 182 / mount / bounds 57.50000 -133.50000 491.00000 66.50000 -130.50000 500.00000,0
+OCCURRENCE,spacer_M5_U0_front_R_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 183 / mount / bounds 57.34000 -162.25000 509.84000 66.66000 -129.50000 519.16000,0
+OCCURRENCE,spacer_nut_U0_front_R_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 184 / mount / bounds 57.50000 -133.50000 510.00000 66.50000 -130.50000 519.00000,0
+OCCURRENCE,stop_U0_front_R_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 185 / stop / bounds 60.00000 -144.00000 503.00000 64.00000 -119.00000 507.00000,0
+OCCURRENCE,tab_U0_front_R_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 186 / tab / bounds 54.20000 -166.36000 490.00000 69.80000 -135.00000 520.00000,0
+OCCURRENCE,T9_U0_front_R_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 187 / skin_hardware / bounds 59.20000 -166.46000 502.20000 64.80000 -166.01000 507.67415,0
+OCCURRENCE,T9_U0_front_R_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 188 / skin_hardware / bounds 59.00000 -168.94000 587.00000 65.00000 -157.94000 593.00000,0
+OCCURRENCE,spacer_M5_U0_front_R_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 189 / mount / bounds 57.34000 -162.25000 575.84000 66.66000 -129.50000 585.16000,0
+OCCURRENCE,spacer_nut_U0_front_R_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 190 / mount / bounds 57.50000 -133.50000 576.00000 66.50000 -130.50000 585.00000,0
+OCCURRENCE,spacer_M5_U0_front_R_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 191 / mount / bounds 57.34000 -162.25000 594.84000 66.66000 -129.50000 604.16000,0
+OCCURRENCE,spacer_nut_U0_front_R_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 192 / mount / bounds 57.50000 -133.50000 595.00000 66.50000 -130.50000 604.00000,0
+OCCURRENCE,stop_U0_front_R_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 193 / stop / bounds 60.00000 -144.00000 588.00000 64.00000 -119.00000 592.00000,0
+OCCURRENCE,tab_U0_front_R_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 194 / tab / bounds 54.20000 -166.36000 575.00000 69.80000 -135.00000 605.00000,0
+OCCURRENCE,T9_U0_front_R_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 195 / skin_hardware / bounds 59.20000 -166.46000 587.20000 64.80000 -166.01000 592.67415,0
+OCCURRENCE,T9_U0_rear_L_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 196 / skin_hardware / bounds -65.00000 157.94000 502.00000 -59.00000 168.94000 508.00000,0
+OCCURRENCE,spacer_M5_U0_rear_L_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 197 / mount / bounds -66.66000 129.50000 490.84000 -57.34000 162.25000 500.16000,0
+OCCURRENCE,spacer_nut_U0_rear_L_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 198 / mount / bounds -66.50000 130.50000 491.00000 -57.50000 133.50000 500.00000,0
+OCCURRENCE,spacer_M5_U0_rear_L_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 199 / mount / bounds -66.66000 129.50000 509.84000 -57.34000 162.25000 519.16000,0
+OCCURRENCE,spacer_nut_U0_rear_L_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 200 / mount / bounds -66.50000 130.50000 510.00000 -57.50000 133.50000 519.00000,0
+OCCURRENCE,stop_U0_rear_L_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 201 / stop / bounds -64.00000 119.00000 503.00000 -60.00000 144.00000 507.00000,0
+OCCURRENCE,tab_U0_rear_L_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 202 / tab / bounds -69.80000 135.00000 490.00000 -54.20000 166.36000 520.00000,0
+OCCURRENCE,T9_U0_rear_L_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 203 / skin_hardware / bounds -64.80000 166.01000 502.20000 -59.20000 166.46000 507.67415,0
+OCCURRENCE,T9_U0_rear_L_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 204 / skin_hardware / bounds -65.00000 157.94000 587.00000 -59.00000 168.94000 593.00000,0
+OCCURRENCE,spacer_M5_U0_rear_L_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 205 / mount / bounds -66.66000 129.50000 575.84000 -57.34000 162.25000 585.16000,0
+OCCURRENCE,spacer_nut_U0_rear_L_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 206 / mount / bounds -66.50000 130.50000 576.00000 -57.50000 133.50000 585.00000,0
+OCCURRENCE,spacer_M5_U0_rear_L_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 207 / mount / bounds -66.66000 129.50000 594.84000 -57.34000 162.25000 604.16000,0
+OCCURRENCE,spacer_nut_U0_rear_L_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 208 / mount / bounds -66.50000 130.50000 595.00000 -57.50000 133.50000 604.00000,0
+OCCURRENCE,stop_U0_rear_L_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 209 / stop / bounds -64.00000 119.00000 588.00000 -60.00000 144.00000 592.00000,0
+OCCURRENCE,tab_U0_rear_L_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 210 / tab / bounds -69.80000 135.00000 575.00000 -54.20000 166.36000 605.00000,0
+OCCURRENCE,T9_U0_rear_L_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 211 / skin_hardware / bounds -64.80000 166.01000 587.20000 -59.20000 166.46000 592.67415,0
+OCCURRENCE,T9_U0_rear_R_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 212 / skin_hardware / bounds -65.00000 -168.94000 502.00000 -59.00000 -157.94000 508.00000,0
+OCCURRENCE,spacer_M5_U0_rear_R_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 213 / mount / bounds -66.66000 -162.25000 490.84000 -57.34000 -129.50000 500.16000,0
+OCCURRENCE,spacer_nut_U0_rear_R_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 214 / mount / bounds -66.50000 -133.50000 491.00000 -57.50000 -130.50000 500.00000,0
+OCCURRENCE,spacer_M5_U0_rear_R_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 215 / mount / bounds -66.66000 -162.25000 509.84000 -57.34000 -129.50000 519.16000,0
+OCCURRENCE,spacer_nut_U0_rear_R_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 216 / mount / bounds -66.50000 -133.50000 510.00000 -57.50000 -130.50000 519.00000,0
+OCCURRENCE,stop_U0_rear_R_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 217 / stop / bounds -64.00000 -144.00000 503.00000 -60.00000 -119.00000 507.00000,0
+OCCURRENCE,tab_U0_rear_R_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 218 / tab / bounds -69.80000 -166.36000 490.00000 -54.20000 -135.00000 520.00000,0
+OCCURRENCE,T9_U0_rear_R_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 219 / skin_hardware / bounds -64.80000 -166.46000 502.20000 -59.20000 -166.01000 507.67415,0
+OCCURRENCE,T9_U0_rear_R_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 220 / skin_hardware / bounds -65.00000 -168.94000 587.00000 -59.00000 -157.94000 593.00000,0
+OCCURRENCE,spacer_M5_U0_rear_R_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 221 / mount / bounds -66.66000 -162.25000 575.84000 -57.34000 -129.50000 585.16000,0
+OCCURRENCE,spacer_nut_U0_rear_R_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 222 / mount / bounds -66.50000 -133.50000 576.00000 -57.50000 -130.50000 585.00000,0
+OCCURRENCE,spacer_M5_U0_rear_R_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 223 / mount / bounds -66.66000 -162.25000 594.84000 -57.34000 -129.50000 604.16000,0
+OCCURRENCE,spacer_nut_U0_rear_R_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 224 / mount / bounds -66.50000 -133.50000 595.00000 -57.50000 -130.50000 604.00000,0
+OCCURRENCE,stop_U0_rear_R_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 225 / stop / bounds -64.00000 -144.00000 588.00000 -60.00000 -119.00000 592.00000,0
+OCCURRENCE,tab_U0_rear_R_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 226 / tab / bounds -69.80000 -166.36000 575.00000 -54.20000 -135.00000 605.00000,0
+OCCURRENCE,T9_U0_rear_R_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 227 / skin_hardware / bounds -64.80000 -166.46000 587.20000 -59.20000 -166.01000 592.67415,0
+OCCURRENCE,T9_U1_front_L_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 228 / skin_hardware / bounds 59.00000 157.94000 634.00000 65.00000 168.94000 640.00000,0
+OCCURRENCE,spacer_M5_U1_front_L_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 229 / mount / bounds 57.34000 129.50000 622.84000 66.66000 162.25000 632.16000,0
+OCCURRENCE,spacer_nut_U1_front_L_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 230 / mount / bounds 57.50000 130.50000 623.00000 66.50000 133.50000 632.00000,0
+OCCURRENCE,spacer_M5_U1_front_L_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 231 / mount / bounds 57.34000 129.50000 641.84000 66.66000 162.25000 651.16000,0
+OCCURRENCE,spacer_nut_U1_front_L_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 232 / mount / bounds 57.50000 130.50000 642.00000 66.50000 133.50000 651.00000,0
+OCCURRENCE,stop_U1_front_L_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 233 / stop / bounds 60.00000 119.00000 635.00000 64.00000 144.00000 639.00000,0
+OCCURRENCE,tab_U1_front_L_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 234 / tab / bounds 54.20000 135.00000 622.00000 69.80000 166.36000 652.00000,0
+OCCURRENCE,T9_U1_front_L_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 235 / skin_hardware / bounds 59.20000 166.01000 634.20000 64.80000 166.46000 639.67415,0
+OCCURRENCE,T9_U1_front_L_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 236 / skin_hardware / bounds 59.00000 157.94000 730.00000 65.00000 168.94000 736.00000,0
+OCCURRENCE,spacer_M5_U1_front_L_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 237 / mount / bounds 57.34000 129.50000 718.84000 66.66000 162.25000 728.16000,0
+OCCURRENCE,spacer_nut_U1_front_L_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 238 / mount / bounds 57.50000 130.50000 719.00000 66.50000 133.50000 728.00000,0
+OCCURRENCE,spacer_M5_U1_front_L_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 239 / mount / bounds 57.34000 129.50000 737.84000 66.66000 162.25000 747.16000,0
+OCCURRENCE,spacer_nut_U1_front_L_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 240 / mount / bounds 57.50000 130.50000 738.00000 66.50000 133.50000 747.00000,0
+OCCURRENCE,stop_U1_front_L_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 241 / stop / bounds 60.00000 119.00000 731.00000 64.00000 144.00000 735.00000,0
+OCCURRENCE,tab_U1_front_L_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 242 / tab / bounds 54.20000 135.00000 718.00000 69.80000 166.36000 748.00000,0
+OCCURRENCE,T9_U1_front_L_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 243 / skin_hardware / bounds 59.20000 166.01000 730.20000 64.80000 166.46000 735.67415,0
+OCCURRENCE,T9_U1_front_R_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 244 / skin_hardware / bounds 59.00000 -168.94000 634.00000 65.00000 -157.94000 640.00000,0
+OCCURRENCE,spacer_M5_U1_front_R_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 245 / mount / bounds 57.34000 -162.25000 622.84000 66.66000 -129.50000 632.16000,0
+OCCURRENCE,spacer_nut_U1_front_R_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 246 / mount / bounds 57.50000 -133.50000 623.00000 66.50000 -130.50000 632.00000,0
+OCCURRENCE,spacer_M5_U1_front_R_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 247 / mount / bounds 57.34000 -162.25000 641.84000 66.66000 -129.50000 651.16000,0
+OCCURRENCE,spacer_nut_U1_front_R_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 248 / mount / bounds 57.50000 -133.50000 642.00000 66.50000 -130.50000 651.00000,0
+OCCURRENCE,stop_U1_front_R_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 249 / stop / bounds 60.00000 -144.00000 635.00000 64.00000 -119.00000 639.00000,0
+OCCURRENCE,tab_U1_front_R_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 250 / tab / bounds 54.20000 -166.36000 622.00000 69.80000 -135.00000 652.00000,0
+OCCURRENCE,T9_U1_front_R_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 251 / skin_hardware / bounds 59.20000 -166.46000 634.20000 64.80000 -166.01000 639.67415,0
+OCCURRENCE,T9_U1_front_R_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 252 / skin_hardware / bounds 59.00000 -168.94000 730.00000 65.00000 -157.94000 736.00000,0
+OCCURRENCE,spacer_M5_U1_front_R_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 253 / mount / bounds 57.34000 -162.25000 718.84000 66.66000 -129.50000 728.16000,0
+OCCURRENCE,spacer_nut_U1_front_R_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 254 / mount / bounds 57.50000 -133.50000 719.00000 66.50000 -130.50000 728.00000,0
+OCCURRENCE,spacer_M5_U1_front_R_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 255 / mount / bounds 57.34000 -162.25000 737.84000 66.66000 -129.50000 747.16000,0
+OCCURRENCE,spacer_nut_U1_front_R_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 256 / mount / bounds 57.50000 -133.50000 738.00000 66.50000 -130.50000 747.00000,0
+OCCURRENCE,stop_U1_front_R_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 257 / stop / bounds 60.00000 -144.00000 731.00000 64.00000 -119.00000 735.00000,0
+OCCURRENCE,tab_U1_front_R_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 258 / tab / bounds 54.20000 -166.36000 718.00000 69.80000 -135.00000 748.00000,0
+OCCURRENCE,T9_U1_front_R_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 259 / skin_hardware / bounds 59.20000 -166.46000 730.20000 64.80000 -166.01000 735.67415,0
+OCCURRENCE,T9_U1_rear_L_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 260 / skin_hardware / bounds -65.00000 157.94000 634.00000 -59.00000 168.94000 640.00000,0
+OCCURRENCE,spacer_M5_U1_rear_L_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 261 / mount / bounds -66.66000 129.50000 622.84000 -57.34000 162.25000 632.16000,0
+OCCURRENCE,spacer_nut_U1_rear_L_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 262 / mount / bounds -66.50000 130.50000 623.00000 -57.50000 133.50000 632.00000,0
+OCCURRENCE,spacer_M5_U1_rear_L_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 263 / mount / bounds -66.66000 129.50000 641.84000 -57.34000 162.25000 651.16000,0
+OCCURRENCE,spacer_nut_U1_rear_L_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 264 / mount / bounds -66.50000 130.50000 642.00000 -57.50000 133.50000 651.00000,0
+OCCURRENCE,stop_U1_rear_L_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 265 / stop / bounds -64.00000 119.00000 635.00000 -60.00000 144.00000 639.00000,0
+OCCURRENCE,tab_U1_rear_L_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 266 / tab / bounds -69.80000 135.00000 622.00000 -54.20000 166.36000 652.00000,0
+OCCURRENCE,T9_U1_rear_L_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 267 / skin_hardware / bounds -64.80000 166.01000 634.20000 -59.20000 166.46000 639.67415,0
+OCCURRENCE,T9_U1_rear_L_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 268 / skin_hardware / bounds -65.00000 157.94000 730.00000 -59.00000 168.94000 736.00000,0
+OCCURRENCE,spacer_M5_U1_rear_L_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 269 / mount / bounds -66.66000 129.50000 718.84000 -57.34000 162.25000 728.16000,0
+OCCURRENCE,spacer_nut_U1_rear_L_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 270 / mount / bounds -66.50000 130.50000 719.00000 -57.50000 133.50000 728.00000,0
+OCCURRENCE,spacer_M5_U1_rear_L_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 271 / mount / bounds -66.66000 129.50000 737.84000 -57.34000 162.25000 747.16000,0
+OCCURRENCE,spacer_nut_U1_rear_L_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 272 / mount / bounds -66.50000 130.50000 738.00000 -57.50000 133.50000 747.00000,0
+OCCURRENCE,stop_U1_rear_L_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 273 / stop / bounds -64.00000 119.00000 731.00000 -60.00000 144.00000 735.00000,0
+OCCURRENCE,tab_U1_rear_L_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 274 / tab / bounds -69.80000 135.00000 718.00000 -54.20000 166.36000 748.00000,0
+OCCURRENCE,T9_U1_rear_L_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 275 / skin_hardware / bounds -64.80000 166.01000 730.20000 -59.20000 166.46000 735.67415,0
+OCCURRENCE,T9_U1_rear_R_0_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 276 / skin_hardware / bounds -65.00000 -168.94000 696.00000 -59.00000 -157.94000 702.00000,0
+OCCURRENCE,spacer_M5_U1_rear_R_0_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 277 / mount / bounds -66.66000 -162.25000 684.84000 -57.34000 -129.50000 694.16000,0
+OCCURRENCE,spacer_nut_U1_rear_R_0_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 278 / mount / bounds -66.50000 -133.50000 685.00000 -57.50000 -130.50000 694.00000,0
+OCCURRENCE,spacer_M5_U1_rear_R_0_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 279 / mount / bounds -66.66000 -162.25000 703.84000 -57.34000 -129.50000 713.16000,0
+OCCURRENCE,spacer_nut_U1_rear_R_0_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 280 / mount / bounds -66.50000 -133.50000 704.00000 -57.50000 -130.50000 713.00000,0
+OCCURRENCE,stop_U1_rear_R_0,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 281 / stop / bounds -64.00000 -144.00000 697.00000 -60.00000 -119.00000 701.00000,0
+OCCURRENCE,tab_U1_rear_R_0,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 282 / tab / bounds -69.80000 -166.36000 684.00000 -54.20000 -135.00000 714.00000,0
+OCCURRENCE,T9_U1_rear_R_0_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 283 / skin_hardware / bounds -64.80000 -166.46000 696.20000 -59.20000 -166.01000 701.67415,0
+OCCURRENCE,T9_U1_rear_R_1_M3,10,studies/s39/results/parts.csv,S6,1,body,,digital only,,BREP 284 / skin_hardware / bounds -65.00000 -168.94000 730.00000 -59.00000 -157.94000 736.00000,0
+OCCURRENCE,spacer_M5_U1_rear_R_1_-9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 285 / mount / bounds -66.66000 -162.25000 718.84000 -57.34000 -129.50000 728.16000,0
+OCCURRENCE,spacer_nut_U1_rear_R_1_-9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 286 / mount / bounds -66.50000 -133.50000 719.00000 -57.50000 -130.50000 728.00000,0
+OCCURRENCE,spacer_M5_U1_rear_R_1_9,09,studies/s39/results/parts.csv,S3,1,body,,digital only,,BREP 287 / mount / bounds -66.66000 -162.25000 737.84000 -57.34000 -129.50000 747.16000,0
+OCCURRENCE,spacer_nut_U1_rear_R_1_9,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 288 / mount / bounds -66.50000 -133.50000 738.00000 -57.50000 -130.50000 747.00000,0
+OCCURRENCE,stop_U1_rear_R_1,09,studies/s39/results/parts.csv,S2,1,body,,digital only,,BREP 289 / stop / bounds -64.00000 -144.00000 731.00000 -60.00000 -119.00000 735.00000,0
+OCCURRENCE,tab_U1_rear_R_1,09,studies/s39/results/parts.csv,S1,1,body,,digital only,,BREP 290 / tab / bounds -69.80000 -166.36000 718.00000 -54.20000 -135.00000 748.00000,0
+OCCURRENCE,T9_U1_rear_R_1_clip,10,studies/s39/results/parts.csv,S7,1,body,,digital only,,BREP 291 / skin_hardware / bounds -64.80000 -166.46000 730.20000 -59.20000 -166.01000 735.67415,0
+OCCURRENCE,Fit_IO14_S_skin_L,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 292 / panel / bounds -156.42000 0.40000 614.35000 -0.40000 169.06000 751.27500,0
+OCCURRENCE,Fit_IO14_S_skin_R,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 293 / panel / bounds -156.42000 -169.06000 614.35000 -0.40000 -0.40000 751.27500,0
+OCCURRENCE,Fit_T8_U1_front_L,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 294 / panel / bounds 0.40000 0.40000 614.35000 151.68000 169.06000 751.27500,0
+OCCURRENCE,Fit_T8_U1_front_R,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 295 / panel / bounds 0.40000 -169.06000 614.35000 151.68000 -0.40000 751.27500,0
+OCCURRENCE,J11_SL_panel,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 296 / panel / bounds -156.42000 0.40000 405.00000 -0.40000 169.06000 613.55000,0
+OCCURRENCE,J11_TL_panel,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 297 / panel / bounds 0.40000 111.71600 405.00000 151.06467 169.06000 613.55000,0
+OCCURRENCE,J11_SR_panel,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 298 / panel / bounds -156.42000 -169.06000 405.00000 -0.40000 -0.40000 613.55000,0
+OCCURRENCE,J11_TR_panel,10,studies/s39/results/parts.csv,S5,1,body,,digital only,,BREP 299 / panel / bounds 0.40000 -169.06000 405.00000 151.06467 -111.71600 613.55000,0
+OCCURRENCE,D39_-76_436,08,studies/s39/results/parts.csv,C9,1,body,,digital only,,BREP 300 / controller / bounds 1.00000 -79.50000 432.50000 13.00000 -72.50000 439.50000,0
+OCCURRENCE,D39_-76_528,08,studies/s39/results/parts.csv,C9,1,body,,digital only,,BREP 301 / controller / bounds 1.00000 -79.50000 524.50000 13.00000 -72.50000 531.50000,0
+OCCURRENCE,D39_86_436,08,studies/s39/results/parts.csv,C9,1,body,,digital only,,BREP 302 / controller / bounds 1.00000 82.50000 432.50000 13.00000 89.50000 439.50000,0
+OCCURRENCE,D39_86_528,08,studies/s39/results/parts.csv,C9,1,body,,digital only,,BREP 303 / controller / bounds 1.00000 82.50000 524.50000 13.00000 89.50000 531.50000,0
+OCCURRENCE,C39_ctrl,08,studies/s39/results/parts.csv,C10,1,body,,digital only,,BREP 304 / controller / bounds -47.00000 -101.00000 431.00000 8.00000 111.00000 533.00000,0
+OCCURRENCE,F39_tnut-1,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 305 / carrier / bounds -66.50000 -67.50000 420.50000 -57.50000 -58.50000 423.50000,0
+OCCURRENCE,F39_railbolt-1,04,studies/s39/results/parts.csv,C8,1,body,,digital only,,BREP 306 / carrier / bounds 27.00000 -67.37500 410.62500 57.00000 -58.62500 419.37500,0
+OCCURRENCE,F39_slot-1,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 307 / carrier / bounds 53.50000 -67.50000 410.50000 56.50000 -58.50000 419.50000,0
+OCCURRENCE,F39_tnut1,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 308 / carrier / bounds -66.50000 58.50000 420.50000 -57.50000 67.50000 423.50000,0
+OCCURRENCE,F39_railbolt1,04,studies/s39/results/parts.csv,C8,1,body,,digital only,,BREP 309 / carrier / bounds 27.00000 58.62500 410.62500 57.00000 67.37500 419.37500,0
+OCCURRENCE,F39_slot1,03,studies/s39/results/parts.csv,S4,1,body,,digital only,,BREP 310 / carrier / bounds 53.50000 58.50000 410.50000 56.50000 67.50000 419.50000,0
+OCCURRENCE,F39_screw-1,07,studies/s39/results/parts.csv,C6,1,body,,digital only,,BREP 311 / carrier / bounds -67.00000 -68.00000 418.90000 -57.00000 -58.00000 428.90000,0
+OCCURRENCE,F39_lugbolt_-1_-9,07,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 312 / carrier / bounds 37.00000 -76.00000 416.90000 45.00000 -68.00000 428.90000,0
+OCCURRENCE,F39_lugbolt_-1_9,07,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 313 / carrier / bounds 37.00000 -58.00000 416.90000 45.00000 -50.00000 428.90000,0
+OCCURRENCE,F39_b_-1_18.6,06,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 314 / carrier / bounds 14.60000 -67.00000 425.10000 22.60000 -59.00000 437.10000,0
+OCCURRENCE,F39_b_-1_28.4,06,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 315 / carrier / bounds 24.40000 -67.00000 425.10000 32.40000 -59.00000 437.10000,0
+OCCURRENCE,F39_foot-1,06,studies/s39/results/parts.csv,C3,1,body,,digital only,,BREP 316 / carrier / bounds -74.00000 -78.87500 425.00000 50.00000 -47.12500 429.00000,0
+OCCURRENCE,F39_column-1,06,studies/s39/results/parts.csv,C2,1,body,,digital only,,BREP 317 / carrier / bounds 14.00000 -72.52500 429.00000 33.05000 -53.47500 525.00000,0
+OCCURRENCE,F39_lug-1,04,studies/s39/results/parts.csv,C4,1,body,,digital only,,BREP 318 / carrier / bounds 32.00000 -78.87500 405.00000 52.00000 -47.12500 425.00000,0
+OCCURRENCE,F39_screw1,07,studies/s39/results/parts.csv,C6,1,body,,digital only,,BREP 319 / carrier / bounds -67.00000 58.00000 418.90000 -57.00000 68.00000 428.90000,0
+OCCURRENCE,F39_lugbolt_1_-9,07,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 320 / carrier / bounds 37.00000 50.00000 416.90000 45.00000 58.00000 428.90000,0
+OCCURRENCE,F39_lugbolt_1_9,07,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 321 / carrier / bounds 37.00000 68.00000 416.90000 45.00000 76.00000 428.90000,0
+OCCURRENCE,F39_b_1_18.6,06,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 322 / carrier / bounds 14.60000 59.00000 425.10000 22.60000 67.00000 437.10000,0
+OCCURRENCE,F39_b_1_28.4,06,studies/s39/results/parts.csv,C5,1,body,,digital only,,BREP 323 / carrier / bounds 24.40000 59.00000 425.10000 32.40000 67.00000 437.10000,0
+OCCURRENCE,F39_foot1,06,studies/s39/results/parts.csv,C3,1,body,,digital only,,BREP 324 / carrier / bounds -74.00000 47.12500 425.00000 50.00000 78.87500 429.00000,0
+OCCURRENCE,F39_column1,06,studies/s39/results/parts.csv,C2,1,body,,digital only,,BREP 325 / carrier / bounds 14.00000 53.47500 429.00000 33.05000 72.52500 525.00000,0
+OCCURRENCE,F39_lug1,04,studies/s39/results/parts.csv,C4,1,body,,digital only,,BREP 326 / carrier / bounds 32.00000 47.12500 405.00000 52.00000 78.87500 425.00000,0
+OCCURRENCE,face_M5_-63_446,06,studies/s39/results/parts.csv,C7,1,body,,digital only,,BREP 327 / carrier / bounds 8.10000 -68.00000 441.00000 24.10000 -58.00000 451.00000,0
+OCCURRENCE,face_M5_-63_510,06,studies/s39/results/parts.csv,C7,1,body,,digital only,,BREP 328 / carrier / bounds 8.10000 -68.00000 505.00000 24.10000 -58.00000 515.00000,0
+OCCURRENCE,face_M5_63_446,06,studies/s39/results/parts.csv,C7,1,body,,digital only,,BREP 329 / carrier / bounds 8.10000 58.00000 441.00000 24.10000 68.00000 451.00000,0
+OCCURRENCE,face_M5_63_510,06,studies/s39/results/parts.csv,C7,1,body,,digital only,,BREP 330 / carrier / bounds 8.10000 58.00000 505.00000 24.10000 68.00000 515.00000,0
+OCCURRENCE,carrier_plate,06,studies/s39/results/parts.csv,C1,1,body,,digital only,,BREP 331 / carrier / bounds 8.00000 -103.00000 429.00000 14.00000 112.00000 535.00000,0
+PLATE,practice_34_R_-Y,01,studies/s39/results/skin.zip,offboard,1,mesh,,coupon only,891bef6c991ffdff8ce8fb47fdc5e6cfe4bd67b195f4531d12658f86bcdef821,practice_34_R.stl / 5.14 g / 700 s / tool T0,0
+PLATE,practice_85_L_+Y,01,studies/s39/results/skin.zip,offboard,1,mesh,,coupon only,ee0aea8ccde6945daf1df0e230076ea0f945048c43405e35937685177a2f080b,practice_85_L.stl / 9.05 g / 1097 s / tool T0,0
+PLATE,Fit_IO14_S_skin_L_+Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,4a3a76b7d46c02147fa97883985f7fb3b6b91a32c0f254b6f17c861d0393bd6b,Fit_IO14_S_skin_L.stl / 584.74 g / 53797 s / tool T0,0
+PLATE,Fit_IO14_S_skin_R_-Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,24aae567979d5ed102512b367a932e64175c20c5bec3b88c612de4859d2fb8e6,Fit_IO14_S_skin_R.stl / 584.73 g / 53669 s / tool T0,0
+PLATE,Fit_T8_U1_front_L_+Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,6ee77384bc5735fff4b2c8c208e07db26afe24dbe3e89dae259ddc6e643b40d1,Fit_T8_U1_front_L.stl / 562.17 g / 51998 s / tool T0,0
+PLATE,Fit_T8_U1_front_R_-Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,a5dc04d95f501b28adfeb526dae6d568b2a85ec69772393cada8b9ff05137661,Fit_T8_U1_front_R.stl / 562.14 g / 52209 s / tool T0,0
+PLATE,J11_SL_panel_+Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,25845b2c3dc027ab938606317c40acd99f3ece08856c7442217a6261851b5a7b,J11_SL_panel.stl / 893.28 g / 80368 s / tool T0,0
+PLATE,J11_TL_panel_+Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,e2d872eabdbe2200887feaebf579c8ceaf700fb09f0708161c0eea25e098ce22,J11_TL_panel.stl / 335.72 g / 34118 s / tool T0,0
+PLATE,J11_SR_panel_-Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,88ac4e5de68a7f3cc55f18b4c7eabbb3998cf51683597af1f177d06e9574ce51,J11_SR_panel.stl / 891.68 g / 80792 s / tool T0,0
+PLATE,J11_TR_panel_-Y,10,studies/s39/results/skin.zip,S5,1,mesh,,excluded alternate,133f6a0f58fddcc9945192c7721d292fed6a6335c2a8241760877e1fe0491ea5,J11_TR_panel.stl / 334.78 g / 34125 s / tool T0,0
+PLATE,Fit_IO14_S_skin_L_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,07bdddaab7bf1eac8fb570d4af50d28dac9e3e736e762866960fb7e637835d7b,Fit_IO14_S_skin_L.stl / 105.92 g / 11715 s / tool T0,0
+PLATE,Fit_IO14_S_skin_R_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,9a2484c6ad22dab4ac674cb91efdbf421815d6660df5172f9c3ebf74356d3619,Fit_IO14_S_skin_R.stl / 105.89 g / 11621 s / tool T0,0
+PLATE,Fit_T8_U1_front_L_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,014e64ecd002502a6a7e5ea1551743cb8528b0aaaad266587ce3040a0a62e6bb,Fit_T8_U1_front_L.stl / 102.15 g / 11490 s / tool T0,0
+PLATE,Fit_T8_U1_front_R_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,229dc49ecf51b8da9288f8ec07d9b0d2d60b41911034487b59f527b809d048eb,Fit_T8_U1_front_R.stl / 101.98 g / 11644 s / tool T0,0
+PLATE,J11_SL_panel_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,89dd9fcf874d76e2041e376f5c735db9705e086fea5a12e398646d60202f8e8c,J11_SL_panel.stl / 159.95 g / 17052 s / tool T0,0
+PLATE,J11_TL_panel_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,3b05d3ce7f39035b61b568f559dff2a73736263702bfe7c49d2537551058d056,J11_TL_panel.stl / 94.17 g / 10521 s / tool T0,0
+PLATE,J11_SR_panel_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,4f217c22fe9bb2443ce2dccfce2d42301d5404a2fa9f7969fb275e441dd1ec47,J11_SR_panel.stl / 160.07 g / 17380 s / tool T0,0
+PLATE,J11_TR_panel_+Z,10,studies/s39-kit/results/upright.zip,S5,1,mesh,,orientation study,f9514c12eb1c96580205f5eeccc1792497472dae6ab16f92dd307a457edfa613,J11_TR_panel.stl / 93.51 g / 10563 s / tool T0,0
+PLATE,section_34_+Z,01,studies/s39-kit/results/sections.zip,offboard,1,mesh,,coupon only,dbc27450485da71cd518eade5572117c35c9fcfc5b08b7aa192610a7f4126be5,section_34.stl / 6.12 g / 2880 s / tool T0,0
+PLATE,section_85_+Z,01,studies/s39-kit/results/sections.zip,offboard,1,mesh,,coupon only,a45c0937c49abbaeb521ddf6f4f252d1da4d34f549fcd2decd6a1f0e1e1a1e02,section_85.stl / 10.5 g / 5113 s / tool T0,0
+PLATE,section_96_+Z,01,studies/s39-kit/results/sections.zip,offboard,1,mesh,,coupon only,67f9127756e60f1c946dac658f49bbf59ed36463b2b69ce9ad41354591b31489,section_96.stl / 11.43 g / 5585 s / tool T0,0
+SCENARIO,PETG,01+10,procurement/filament/prices.csv,S5 and coupons,2,kg spool,,separate,,"USD 43.98 one color with 20% excess, material only. Print rejects, color and real supports open.",0
+EXCLUDED,foundations,,studies/s39-kit/README.md,,,,,excluded,,"Table anchors, jig, independent secondary capture and supplied tool approvals missing",0
+EXCLUDED,L16,,studies/s39-kit/README.md,,,,,excluded,,Incompatible. USD 33.83 separate,0
+EXCLUDED,L17,,studies/s39-kit/README.md,,,,,excluded,,Six substitutions and separate receiver. USD 205.63 separate,0
+EXCLUDED,vehicle,,studies/s39-kit/README.md,,,,,excluded,,"2343 parked comparison bodies only. All EE, drive and physical gates open",0

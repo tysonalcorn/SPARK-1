@@ -1,0 +1,39 @@
+# SPARK-1 · R44 independent decisions
+
+**Hold the physical stand, all mounted components and all machine use.** The S40 packet supports a digital assembly review and an offline comparison of loose coupons. The unsupported stand can tip under modest force. A complete inert build has no substantiated retention, bench anchorage or assembly safety case. No fabrication, procurement, loading or power test was performed.
+
+## Evidence boundary
+
+The saved **SPARK-1-S40-review.zip** is 10,853,486 bytes with SHA-256 `ebd70ec304605c3375ce41aead01f885956cc0ba5fba8caa0bc8e0a9f45c440f`. All 70 inner file entries agree with the archive manifest. S40-files.csv includes the manifest itself as entry 71. The 45 original S39 files also reproduce the earlier S39 file-inventory digest exactly. G40, EE40 and L18B originals were unavailable after the workspace reset. Later studies and the earlier L17 geometry do not establish their compatibility. See R43-CONTINUITY.md for the outstanding original files.
+
+## Three decisions before an inert trial
+
+1. **Close the foundation load path before the frame is stood up.** Independently retain both the frame and any supported mass. Resolve anchor hardware, supporting substrate, post threads, assembly clamps, rated joint preload and slips under eccentric loading, including a missing anchor and loss of an entire support row. Obtain a common mounting drawing before considering any upper fixture.
+2. **Prove one loose corner stack before committing to a stand.** Compare the delivered rail throat, corner wall, locking tab, nut position and driver path with the same screw and an actual tolerance stack. Combine that measurement with an isolated panel seat, captive clip and positive travel stop. A zero-clearance cast-tab gauge, unknown usable thread and a 0.10 mm clip gap make the full assembly premature.
+3. **Resolve the filament ancestry and machine exclusions before any coupon decision.** Preserve the full native resolved settings export for this printer, material, bed and nozzle. Require parked-head, tool-change, purge and hardware clearance review. Only after separate approval would the least consequential next physical evidence be detached pitch/seat coupons and a supported loose corner, without overhead loads, electrical hardware or installed panels.
+
+## Independent results
+
+**Retention.** Reimported 331 BREP solids with their volume and center. The known torso model weighs 8.47658 kg excluding the unspecified controller dummy. Simulated gravity and horizontal forces reproduce 72 three-support reactions within 0.0001 N and 64 detached head comparisons within 0.00001 N. At Z865 a free-standing rigid model reaches a tipping edge near 12.27 N for the open frame or 17.85 N for the skinned stand. It could slide earlier. With a 2 kg inert gauge and a missing support, the 100 N challenge demands up to 377.68 N of bench hold-down and 596.25 N at the post. The separate 5.5 kg, 4.5 g per-axis challenge is a severe bounding comparison. Peaks are 1.736 and 2.627 kN, increasing to 1.738 and 2.631 kN when the dummy assembly dead reactions are included. The actual post-to-skid face is 102.44 mm² and the underside M5 bears on 32.11 mm². A direct 2.63 kN load over the latter area is about 82 MPa before preload. These are demands, with no material, thread or substrate rating established.
+
+One independent adverse case adds a horizontal 100 N pull at the surviving (+62,+125) corner with (−62,+125) missing. The force has 16.77 N·m yaw about the surviving centroid. Equal translational stiffness would give 88.30 N peak shear, far above the 33.33 N equal-force estimate. Bearing clearance and friction make sharing uncertain. Losing both supports on one X row leaves 70.60 N·m to be reacted by another load path. An axial-only two-point representation cannot resist it. A Ø22 straight anchor tool with panels present has only 0.300 mm front clearance. Ø32 intersects both panels on each path. Require verified anchors and restraint before closure.
+
+**Hardware.** The [20-2020 rail](https://8020.net/20-2020.html) lists 6,826 mm⁴ against 7,377.6 mm⁴ for the uncut CAD rib. Equal material and simple bending imply 8.08% greater deflection before joint flexibility. The [14060 drawing](https://8020.net/media/catalog/product/1/4/14060_dimensional_1.png) indicates 3 mm wall and 2 mm tab against the 2 and 1.25 mm proxy. A rectangular 4.75 × 3 × 2 mm tab sensitivity gauge leaves zero axial space to the representative rib nut. A 0.10 mm outward shift overlaps by 0.2375 mm³. This is a gauge comparison. The casting contour and clamped position remain unknown.
+
+A 0.05 mm lateral bias with 0.4° rotation clears 32 tab screws. At 0.5°, 16 intersect their posts. At 4.25 mm retraction all 16 clips have a minimum 0.10 mm gap. At 4.58 mm all bind. Controller gauge checks on both sides give first touch at Ø8.80 on the outer M4 cone and Ø10.80 on the face M5 cone. Rear M5 stock with a 0.30 mm rim loses its 0.24 mm core allowance at Ø10.48. Ø10.57 overlaps 0.884 mm³ per side. The archived L17 comparison would cut into four post cores and four rib holes on two ribs. The separate parked vehicle saddle major envelopes intersect by 1.260 mm³ on the +18 mm axis. Moving the comparison to +16 mm gives a 1.5 mm bore gap without qualifying the surrounding ligament.
+
+**Scope and costs.** The 22 lots account for each of 331 bodies once. The [corner](https://8020.net/14060.html) demand is 28. The 112 R3 bodies require 56 [paired sets](https://8020.net/75-3581.html). Only the additional 36 [nuts](https://8020.net/14122.html) count separately. Purchased extrusion 5,200 mm covers 5,072 mm installed plus 54 mm kerf and 74 mm residual. The four extrusion and hardware lines plus three supplier cuts reconcile to $177.52. The five raw blank references in S39 stock.csv add $398.81, counting shared C1/C3 stock once. The $576.33 result excludes machining, several fasteners, anchors, catch, tax, freight, rework and printing. Some blank minima are below finished size. The archival $43.98 single-color PETG comparison uses two whole 1 kg spools with 20% excess. Keep both scopes separate from the 712-row vehicle BOM, replacement arms, head and electrical alternatives.
+
+## Creator 5 Pro digital replay
+
+OrcaSlicer v2.5.4 verified offline with all 21 original mesh hashes, the 256 mm cube, 0.4 mm nozzle, 0.20 mm process, textured PEI, single T0, 8 mm external brim and no tower. All material, time, reported width, deposited bounds, support and layer values match the archived 21 summaries. These are new offline outputs. The original machine files were absent. No machine commands or upstream preset files are included.
+
+| Alternative | Jobs | Slicer grams | Support XY grams | Seconds | Minimum XY edge after 0.50 mm |
+|---|---:|---:|---:|---:|---:|
+| Side panels laid down | 8 | 4,749.24 | 3,841.26 | 441,076 | 16.207 mm |
+| Same panels upright | 8 | 923.64 | 29.96 | 101,986 | 36.152 mm |
+| Upright plus five coupons | 13 | 965.88 | 33.53 | 117,361 | 36.152 mm |
+
+These are overlapping alternatives. Highest deposited Z is 208.45 mm. Positive XY moves exclude the machine startup purge at X256, Y0. Toolhead clearance, support damage, thermal movement and tall-edge adhesion remain open.
+
+Two archived parent preset links are wrong. Rows 2 and 3 in profile-sources.csv give the Flashforge paths matching the archived hashes. Four controlled alternate runs using the [library](https://github.com/OrcaSlicer/OrcaSlicer/blob/v2.5.4/resources/profiles/OrcaFilamentLibrary.json) base parents at rows 15 and 16 matched geometry and time yet changed first/running nozzle temperatures from 240/235 °C to 255/255 °C. This is a material difference hidden by the dimensional replay. Neither configuration has physical approval. Check the actual resolved native profile and the filament supplier's permitted range before any future coupon decision.

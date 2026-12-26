@@ -1,0 +1,17 @@
+resources/profiles/Flashforge/filament/Flashforge PETG Pro @FF C5P.json
+resources/profiles/OrcaFilamentLibrary/filament/Generic PETG @System.json
+resources/profiles/Flashforge/filament/fdm_filament_common.json
+resources/profiles/Flashforge/filament/fdm_filament_pet.json
+resources/profiles/Flashforge/machine/Flashforge Adventurer 5M Pro 0.4 Nozzle.json
+resources/profiles/Flashforge/machine/Flashforge Creator 5 Pro 0.4 nozzle.json
+resources/profiles/Flashforge/machine/Flashforge Creator 5 Pro.json
+resources/profiles/Flashforge/machine/fdm_adventurer5m_common.json
+resources/profiles/Flashforge/machine/fdm_flashforge_common.json
+resources/profiles/Flashforge/machine/fdm_machine_common.json
+resources/profiles/Flashforge/process/0.20mm Standard @FF C5.json
+resources/profiles/Flashforge/process/0.20mm Standard @Flashforge AD5M Pro 0.4 Nozzle.json
+resources/profiles/Flashforge/process/fdm_process_common.json
+resources/profiles/Flashforge/process/fdm_process_flashforge_0.20.json
+resources/profiles/Flashforge/process/fdm_process_flashforge_common.json
+resources/profiles/OrcaFilamentLibrary/filament/base/fdm_filament_common.json
+resources/profiles/OrcaFilamentLibrary/filament/base/fdm_filament_pet.json

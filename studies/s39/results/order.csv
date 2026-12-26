@@ -1,0 +1,137 @@
+stage,id,candidates,narrow,hits,objects,release
+seven up mock,F39_b_-1_18.6,267,0,0,,0
+lower mock,F39_b_-1_18.6,267,0,0,,0
+seven up mock,F39_b_-1_28.4,267,0,0,,0
+lower mock,F39_b_-1_28.4,267,0,0,,0
+seven up mock,F39_foot-1,267,0,0,,0
+lower mock,F39_foot-1,267,0,0,,0
+seven up mock,F39_column-1,267,0,0,,0
+lower mock,F39_column-1,267,0,0,,0
+seven up mock,F39_b_1_18.6,267,0,0,,0
+lower mock,F39_b_1_18.6,267,0,0,,0
+seven up mock,F39_b_1_28.4,267,0,0,,0
+lower mock,F39_b_1_28.4,267,0,0,,0
+seven up mock,F39_foot1,267,0,0,,0
+lower mock,F39_foot1,267,0,0,,0
+seven up mock,F39_column1,267,0,0,,0
+lower mock,F39_column1,267,0,0,,0
+seven up mock,face_M5_-63_446,267,0,0,,0
+lower mock,face_M5_-63_446,267,0,0,,0
+seven up mock,face_M5_-63_510,267,0,0,,0
+lower mock,face_M5_-63_510,267,0,0,,0
+seven up mock,face_M5_63_446,267,0,0,,0
+lower mock,face_M5_63_446,267,0,0,,0
+seven up mock,face_M5_63_510,267,0,0,,0
+lower mock,face_M5_63_510,267,0,0,,0
+seven up mock,carrier_plate,267,0,0,,0
+lower mock,carrier_plate,267,0,0,,0
+feed mock,F39_screw-1,285,0,0,,0
+bore mock,F39_screw-1,285,3,0,,0
+feed mock,F39_lugbolt_-1_-9,285,0,0,,0
+bore mock,F39_lugbolt_-1_-9,285,2,0,,0
+feed mock,F39_lugbolt_-1_9,285,0,0,,0
+bore mock,F39_lugbolt_-1_9,285,2,0,,0
+feed mock,F39_screw1,285,0,0,,0
+bore mock,F39_screw1,285,3,0,,0
+feed mock,F39_lugbolt_1_-9,285,0,0,,0
+bore mock,F39_lugbolt_1_-9,285,2,0,,0
+feed mock,F39_lugbolt_1_9,285,0,0,,0
+bore mock,F39_lugbolt_1_9,285,2,0,,0
+3 mm rehearsal,mock,286,0,0,,0
+post-electronics mock,2,286,0,0,,0
+post-electronics mock,2.5,286,0,0,,0
+post-electronics mock,3,286,0,0,,0
+align at X6 mock,Z +2 to 0,286,0,0,,0
+seat mock,X6 to X8,286,0,0,,0
+seven up body,F39_b_-1_18.6,154,0,0,,0
+lower body,F39_b_-1_18.6,154,0,0,,0
+seven up body,F39_b_-1_28.4,154,0,0,,0
+lower body,F39_b_-1_28.4,154,0,0,,0
+seven up body,F39_foot-1,154,0,0,,0
+lower body,F39_foot-1,154,0,0,,0
+seven up body,F39_column-1,154,0,0,,0
+lower body,F39_column-1,154,0,0,,0
+seven up body,F39_b_1_18.6,154,0,0,,0
+lower body,F39_b_1_18.6,154,0,0,,0
+seven up body,F39_b_1_28.4,154,0,0,,0
+lower body,F39_b_1_28.4,154,0,0,,0
+seven up body,F39_foot1,154,0,0,,0
+lower body,F39_foot1,154,0,0,,0
+seven up body,F39_column1,154,0,0,,0
+lower body,F39_column1,154,0,0,,0
+seven up body,face_M5_-63_446,154,0,0,,0
+lower body,face_M5_-63_446,154,0,0,,0
+seven up body,face_M5_-63_510,154,0,0,,0
+lower body,face_M5_-63_510,154,0,0,,0
+seven up body,face_M5_63_446,154,0,0,,0
+lower body,face_M5_63_446,154,0,0,,0
+seven up body,face_M5_63_510,154,0,0,,0
+lower body,face_M5_63_510,154,0,0,,0
+seven up body,carrier_plate,154,0,0,,0
+lower body,carrier_plate,154,0,0,,0
+feed body,F39_screw-1,172,0,0,,0
+bore body,F39_screw-1,172,3,0,,0
+feed body,F39_lugbolt_-1_-9,172,0,0,,0
+bore body,F39_lugbolt_-1_-9,172,2,0,,0
+feed body,F39_lugbolt_-1_9,172,0,0,,0
+bore body,F39_lugbolt_-1_9,172,2,0,,0
+feed body,F39_screw1,172,0,0,,0
+bore body,F39_screw1,172,3,0,,0
+feed body,F39_lugbolt_1_-9,172,0,0,,0
+bore body,F39_lugbolt_1_-9,172,2,0,,0
+feed body,F39_lugbolt_1_9,172,0,0,,0
+bore body,F39_lugbolt_1_9,172,2,0,,0
+3 mm rehearsal,body,173,0,0,,0
+post-electronics body,2,194,0,0,,0
+post-electronics body,2.5,194,0,0,,0
+post-electronics body,3,194,0,0,,0
+align at X6 body,Z +2 to 0,173,0,0,,0
+seat body,X6 to X8,173,0,0,,0
+post cross-hole 0.2,tab_U0_front_L_0,1,1,0,,0
+post cross-hole 0.3,tab_U0_front_L_0,1,1,0,,0
+post cross-hole 0.35,tab_U0_front_L_0,1,1,1,post1_1=0.25058,0
+post cross-hole 0.2,tab_U0_front_L_1,1,1,0,,0
+post cross-hole 0.3,tab_U0_front_L_1,1,1,0,,0
+post cross-hole 0.35,tab_U0_front_L_1,1,1,1,post1_1=0.25058,0
+post cross-hole 0.2,tab_U0_front_R_0,1,1,0,,0
+post cross-hole 0.3,tab_U0_front_R_0,1,1,0,,0
+post cross-hole 0.35,tab_U0_front_R_0,1,1,1,post1_-1=0.25058,0
+post cross-hole 0.2,tab_U0_front_R_1,1,1,0,,0
+post cross-hole 0.3,tab_U0_front_R_1,1,1,0,,0
+post cross-hole 0.35,tab_U0_front_R_1,1,1,1,post1_-1=0.25058,0
+post cross-hole 0.2,tab_U0_rear_L_0,1,1,0,,0
+post cross-hole 0.3,tab_U0_rear_L_0,1,1,0,,0
+post cross-hole 0.35,tab_U0_rear_L_0,1,1,1,post-1_1=0.25058,0
+post cross-hole 0.2,tab_U0_rear_L_1,1,1,0,,0
+post cross-hole 0.3,tab_U0_rear_L_1,1,1,0,,0
+post cross-hole 0.35,tab_U0_rear_L_1,1,1,1,post-1_1=0.25058,0
+post cross-hole 0.2,tab_U0_rear_R_0,1,1,0,,0
+post cross-hole 0.3,tab_U0_rear_R_0,1,1,0,,0
+post cross-hole 0.35,tab_U0_rear_R_0,1,1,1,post-1_-1=0.25058,0
+post cross-hole 0.2,tab_U0_rear_R_1,1,1,0,,0
+post cross-hole 0.3,tab_U0_rear_R_1,1,1,0,,0
+post cross-hole 0.35,tab_U0_rear_R_1,1,1,1,post-1_-1=0.25058,0
+post cross-hole 0.2,tab_U1_front_L_0,1,1,0,,0
+post cross-hole 0.3,tab_U1_front_L_0,1,1,0,,0
+post cross-hole 0.35,tab_U1_front_L_0,1,1,1,post1_1=0.25058,0
+post cross-hole 0.2,tab_U1_front_L_1,1,1,0,,0
+post cross-hole 0.3,tab_U1_front_L_1,1,1,0,,0
+post cross-hole 0.35,tab_U1_front_L_1,1,1,1,post1_1=0.25058,0
+post cross-hole 0.2,tab_U1_front_R_0,1,1,0,,0
+post cross-hole 0.3,tab_U1_front_R_0,1,1,0,,0
+post cross-hole 0.35,tab_U1_front_R_0,1,1,1,post1_-1=0.25058,0
+post cross-hole 0.2,tab_U1_front_R_1,1,1,0,,0
+post cross-hole 0.3,tab_U1_front_R_1,1,1,0,,0
+post cross-hole 0.35,tab_U1_front_R_1,1,1,1,post1_-1=0.25058,0
+post cross-hole 0.2,tab_U1_rear_L_0,1,1,0,,0
+post cross-hole 0.3,tab_U1_rear_L_0,1,1,0,,0
+post cross-hole 0.35,tab_U1_rear_L_0,1,1,1,post-1_1=0.25058,0
+post cross-hole 0.2,tab_U1_rear_L_1,1,1,0,,0
+post cross-hole 0.3,tab_U1_rear_L_1,1,1,0,,0
+post cross-hole 0.35,tab_U1_rear_L_1,1,1,1,post-1_1=0.25058,0
+post cross-hole 0.2,tab_U1_rear_R_0,1,1,0,,0
+post cross-hole 0.3,tab_U1_rear_R_0,1,1,0,,0
+post cross-hole 0.35,tab_U1_rear_R_0,1,1,1,post-1_-1=0.25058,0
+post cross-hole 0.2,tab_U1_rear_R_1,1,1,0,,0
+post cross-hole 0.3,tab_U1_rear_R_1,1,1,0,,0
+post cross-hole 0.35,tab_U1_rear_R_1,1,1,1,post-1_-1=0.25058,0

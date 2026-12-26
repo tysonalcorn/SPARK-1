@@ -1,0 +1,44 @@
+bench frame kg CG 5.751837093966541 [6.68017591e-09 6.88655504e-07 3.22404428e+02] uplift N 375.1473539662357 tip N 12.267562631270943
+bench torso kg CG 8.47658295226597 [-1.87969740e+00  2.52542677e-01  4.00423221e+02] uplift N 375.82907100517104 tip N 17.852369069666892
+bench dummy2 kg CG 10.47658295226597 [ -5.24344733   1.15884149 415.99638603] uplift N 377.67724735132487 tip N 21.563454541611215
+bench per-axis detached peak 1735.7827076826923 with dummy dead load 1738.3126012186326
+posts frame kg CG 2.450697772180735 [1.42491279e-06 1.63791469e-06 5.10463256e+02] uplift N 591.4329484104014 tip N -
+posts torso kg CG 5.175443630480193 [-3.07865539e+00  4.13626185e-01  5.39237651e+02] uplift N 592.7770279824882 tip N -
+posts dummy2 kg CG 7.175443630480193 [ -7.65575068   1.69197887 523.28389118] uplift N 596.2536435792624 tip N -
+posts per-axis detached peak 2626.6259479137098 with dummy dead load 2631.446643516198
+eccentric pull N [-89.58559664  44.43445593] yaw Nm 16.767556952380314 equal-stiffness shear N [12.24717182 28.31464949 88.30050464] same-X-row loss Nm 70.6014706853969
+post to skid mm2 102.4369308234298 under M5 mm2 32.11493090132177
+angle + bias 0.4 0 of 32. clip min gap and number overlapped at separate travel 4.25 0.099999999999367 0
+angle + bias 0.5 16 of 32. clip min gap and number overlapped at separate travel 4.58 0.0 16
+anchor access diameter 22 min skin gaps mm [4.2814, 4.2814, 0.2998, 0.2998] intersecting panels per path [0, 0, 0, 0]
+anchor access diameter 32 min skin gaps mm [0.0, 0.0, 0.0, 0.0] intersecting panels per path [2, 2, 2, 2]
+catalog dimension rectangular gauge gap, 0.1 drift overlap mm3 0.0 0.2374999999999875
+rib area mm2, inferred I mm4, deflection multiplier 169.87845477415533 7377.615787673515 1.0808109855952996
+separate saddle bore 16 to tap envelope gap, common volume 1.5 0
+separate saddle bore 18 to tap envelope gap, common volume 0.0 1.260112539320215
+lot IDs 331 331 331
+cut total 5072
+stock only 576.33
+L17 bore into unmodified post and rib mm3 1 1 105.23565699325664 190.38236615121164
+L17 bore into unmodified post and rib mm3 -1 -1 105.2356569932567 190.38236634407076
+L17 bore into unmodified post and rib mm3 1 -1 105.23565699325664 190.38236634408366
+L17 bore into unmodified post and rib mm3 -1 1 105.2356569932567 190.3823661512113
+rear Ø seat, gap and common mm3 -63 10 0.23999999999995225 0
+rear Ø seat, gap and common mm3 -63 10.48 5.684341886080802e-14 0
+rear Ø seat, gap and common mm3 -63 10.57 0.0 0.8835729338235598
+outer lug Ø cone, gap and common mm3 -63 8.0 0.39999999999997726 0
+outer lug Ø cone, gap and common mm3 -63 8.8 0.0 0
+outer lug Ø cone, gap and common mm3 -63 8.96 0.0 0.23773079729166025
+controller Ø cone, gap and common mm3 -63 10.0 0.40000000000000036 0
+controller Ø cone, gap and common mm3 -63 10.8 0.0 0
+controller Ø cone, gap and common mm3 -63 11.2 0.0 19.00872994931991
+rear Ø seat, gap and common mm3 63 10 0.23999999999995225 0
+rear Ø seat, gap and common mm3 63 10.48 5.684341886080802e-14 0
+rear Ø seat, gap and common mm3 63 10.57 0.0 0.8835729338235598
+outer lug Ø cone, gap and common mm3 63 8.0 0.39999999999997726 0
+outer lug Ø cone, gap and common mm3 63 8.8 0.0 0
+outer lug Ø cone, gap and common mm3 63 8.96 0.0 0.23773079729166113
+controller Ø cone, gap and common mm3 63 10.0 0.40000000000000036 0
+controller Ø cone, gap and common mm3 63 10.8 0.0 0
+controller Ø cone, gap and common mm3 63 11.2 0.0 19.00872994931991
+all 331 bodies accounted once in 22 lots

@@ -1,0 +1,11 @@
+id,source,qty_if_adopted,status,up,plastic,finish,bed_x,bed_y,height,brim8_edge,hash,release
+practice_34_R,skin.zip/practice_34_R.stl,1,"off-board, fit only",-Y,PETG Pro study,ivory or navy reference,30.0,64.0,2.7,88.0,891bef6c991ffdff8ce8fb47fdc5e6cfe4bd67b195f4531d12658f86bcdef821,0
+practice_85_L,skin.zip/practice_85_L.stl,1,"off-board, fit only",+Y,PETG Pro study,ivory or navy reference,30.0,115.0,2.7,62.5,ee0aea8ccde6945daf1df0e230076ea0f945048c43405e35937685177a2f080b,0
+Fit_IO14_S_skin_L,skin.zip/Fit_IO14_S_skin_L.stl,1,"mesh only, support HOLD",+Y,PETG Pro study,ivory or navy reference,156.02,136.925,168.66,41.99,4a3a76b7d46c02147fa97883985f7fb3b6b91a32c0f254b6f17c861d0393bd6b,0
+Fit_IO14_S_skin_R,skin.zip/Fit_IO14_S_skin_R.stl,1,"mesh only, support HOLD",-Y,PETG Pro study,ivory or navy reference,156.02,136.925,168.66,41.99,24aae567979d5ed102512b367a932e64175c20c5bec3b88c612de4859d2fb8e6,0
+Fit_T8_U1_front_L,skin.zip/Fit_T8_U1_front_L.stl,1,"mesh only, support HOLD",+Y,PETG Pro study,ivory or navy reference,151.28,136.925,168.66,44.36,6ee77384bc5735fff4b2c8c208e07db26afe24dbe3e89dae259ddc6e643b40d1,0
+Fit_T8_U1_front_R,skin.zip/Fit_T8_U1_front_R.stl,1,"mesh only, support HOLD",-Y,PETG Pro study,ivory or navy reference,151.28,136.925,168.66,44.36,a5dc04d95f501b28adfeb526dae6d568b2a85ec69772393cada8b9ff05137661,0
+J11_SL_panel,skin.zip/J11_SL_panel.stl,1,"mesh only, support HOLD",+Y,PETG Pro study,ivory or navy reference,156.02,208.55,168.66,15.725,25845b2c3dc027ab938606317c40acd99f3ece08856c7442217a6261851b5a7b,0
+J11_TL_panel,skin.zip/J11_TL_panel.stl,1,"mesh only, support HOLD",+Y,PETG Pro study,ivory or navy reference,150.665,208.55,57.344,15.725,e2d872eabdbe2200887feaebf579c8ceaf700fb09f0708161c0eea25e098ce22,0
+J11_SR_panel,skin.zip/J11_SR_panel.stl,1,"mesh only, support HOLD",-Y,PETG Pro study,ivory or navy reference,156.02,208.55,168.66,15.725,88ac4e5de68a7f3cc55f18b4c7eabbb3998cf51683597af1f177d06e9574ce51,0
+J11_TR_panel,skin.zip/J11_TR_panel.stl,1,"mesh only, support HOLD",-Y,PETG Pro study,ivory or navy reference,150.665,208.55,57.344,15.725,133f6a0f58fddcc9945192c7721d292fed6a6335c2a8241760877e1fe0491ea5,0
