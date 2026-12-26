@@ -1,0 +1,5 @@
+option,item,static_zone,facing_count,box,release
+shared,protect0,U,3,150.00000 -330.00000 387.00000 181.00000 -200.00000 459.00000,0
+shared,protect1,U,2,-216.00000 -330.00000 375.00000 -86.00000 -299.00000 447.00000,0
+split,protect0,none,0,,0
+split,protect1,none,0,,0

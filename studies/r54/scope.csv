@@ -1,0 +1,515 @@
+study,input,bytes,sha256,exact_copy,reason
+S49F,studies/s49/INDEX.md,21040,94b25ffe0f50ff0ea57478a3a424389af0e1d95fe7cd02314eca2bed52a79b16,,Outside chosen replay or superseded
+S49F,studies/s49/access.py,1322,68d3172c2c74e0025c5cddc7115d414bcda684c20780d991662bb57ae5553c1f,,Outside chosen replay or superseded
+S49F,studies/s49/account/README.md,7384,282c9bc1a176d8890b86c545fc3340cc21d9c62dfd84f0739f6c7bb72597a08e,,Outside chosen replay or superseded
+S49F,studies/s49/account/adjusted.csv,202223,a30e06457d854d2fc5cc1bbe62889b9c78bcecc5b26355fa309f8b2cea587326,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/audit.sha256,944,818c7258d0b2c0ca1796f85157d8eaf51c2977e91e2f4081c4d71d3a9027a1b8,,Outside chosen replay or superseded
+S49F,studies/s49/account/center-check.csv,190877,32b790dfd81875766750591efb81820c1a3b30ad55a1ab0b9b11d9915ec8fb7b,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/covered.csv,1245,2ec0c6856f0c9df5fd5e3d59cec52c1bdb7dabba02e0ca4702eb5e8ab7283db4,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/g49-bridge.csv,1099,c9d07a101e772db882522e3d10bbb9d0140695648a8c78bddebdd2d072caad07,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/geometry.csv,301650,d7ef663aef393732435f1d048c419bab84411e3a354bebe8eccff996d5e8f0dd,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/geometry.py,966,bffa76a0f1a656c54daf861ca67bbd2b3e1d64076df40f841acd4791f9669075,,Outside chosen replay or superseded
+S49F,studies/s49/account/handled.csv,278,9e4d26ac43aee72548cc3cc9308e6141f29b46a88625541ad8e987431879f46c,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/pareto.csv,1608,13416504e9e48543225b679291531dedca3c8719a62dd70bd418fe824e109975,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/pools.csv,4571,cb981ab0d17bd10e6e6a3de539ae4a611335d406ec6ce9324937bc110c17066a,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/account/reconcile.py,14340,c6a3b5054bacffc4b447485bab256f16d449ee2fe614a4a7ddb4989c6449f248,,Outside chosen replay or superseded
+S49F,studies/s49/account/scenarios.csv,2391,38724666e564d09b8883b40568fb00734805648d2f3541eabfc959347d23be96,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/alternate.py,1945,a983e294d70596f13fdd3e5dcdfc26d31d6bd7a98441f05ecaf16d3f25e9dbba,,Outside chosen replay or superseded
+S49F,studies/s49/angle.py,2184,5aa9c2c072aa931441dd15be351419c30d60e8862c54c7642e79056e6205811a,,Outside chosen replay or superseded
+S49F,studies/s49/assembly.py,1046,7ce78381f8069361271d92df344e24c3a0cbd9ef3760cfaab1b39a1364228639,,Outside chosen replay or superseded
+S49F,studies/s49/audit.py,2720,0c37222eac2b2e859a49d82f70fc20b67e200713e89e5e4672501de0a639dcb5,,Outside chosen replay or superseded
+S49F,studies/s49/basis.py,2541,fc1aefaaac975c990d1685b1a7133363eef841d07f12413eccdddd81469621a2,S49F/studies/s49/basis.py,Exact project member
+S49F,studies/s49/book.py,12102,e1f752fb3b73ef1e941f4142a84fccc5f3f606478b68310b44d941c682d4ba6b,,Outside chosen replay or superseded
+S49F,studies/s49/carrier/C49.step,1111396,f2db161af06db32bbeebc0631310f18cbf5dbae150cc35c05f482e5cdb5491ac,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/carrier/README.md,5573,1f53cfc03e12afed36a44cb92a0a4175b5983b177afc7e32deaed04d5b833b0d,,Outside chosen replay or superseded
+S49F,studies/s49/carrier/__init__.py,1776,9bdd3f0cdb7fae60d7594a07b662c00f87fe2350e3e9b353c7a781bc722ff6dd,,Outside chosen replay or superseded
+S49F,studies/s49/carrier/check.py,3792,4a8b47a0f011bc19932e3931d6f30e329d5da78ba963375d2895a7c720900506,,Outside chosen replay or superseded
+S49F,studies/s49/carrier/contacts.csv,2238,cd316ad245a95b77f79b56f3318306fb9a8c85556701b306ca4066b80a05d344,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/carrier/delta.csv,641,a7e08026d6b400bee5bfb023797adadb2bd01396cfee316a7253588a5f0b6217,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/carrier/guides.png,105254,c5827c255a6a3876cd80333ddeb1b8081d4df455979518fc0ac3c40dd1cb779f,,Illustration excluded
+S49F,studies/s49/carrier/interfaces.csv,228,f9f27033fb8d80381225ba8fe12e5b968fcbe668ff7334ae7948ea2ae80ded12,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/carrier/screen.py,3536,fb7656e308a086c027bbc06622fad6c0ae27e00bff05ad327e3e221e89cb4bb1,,Outside chosen replay or superseded
+S49F,studies/s49/carrier/service.csv,3104,136170735c35a34eba1ad195a744325635e6e44ec48c5f68f2ff3624adfc5a6c,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/carrier/supports.csv,6851,7da60785f9379a346b8cda5cdd60387ae2692b6d2d56abbb8a7419f7c390eb90,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/common.py,1886,0758de68b55bd1c39db9d54e7ad8a1bbccba033071943617b8fc81633a494211,S49F/studies/s49/common.py,Exact project member
+S49F,studies/s49/depend.py,1674,630849d90f62fa1d41ccde0345ea31e27007bc2f7de4c47f5ccf764c8f71c060,,Outside chosen replay or superseded
+S49F,studies/s49/depth.cpp,1062,b56c8a6b2415f3dbedba8e1b5fd53e57b9742f5c7ad377cf2a26668325756759,,Outside chosen replay or superseded
+S49F,studies/s49/drawer.py,2565,e59c48a4136b631484b3ca43bec613177e33ee29a17e6c96e2a6cd6745b373ef,S49F/studies/s49/drawer.py,Exact project member
+S49F,studies/s49/early.py,2080,d228a4f2ad569b9ad2576ba6d89851c2ba8e4c7e73f570d804f1adc118249948,,Outside chosen replay or superseded
+S49F,studies/s49/exchange/F-frame-body.step,19700352,5ee19cd9adeb223f811dc40796a0d4a29bad14fceb0b17534252e7e680bb739b,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange/F-frame-head.step,20347692,724d885d8289dc1a68e4a959515a6a3487404a24dc6f2bccf6cc8da14d927bca,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange/Receiver-study.step,112168,6e320ca83d630db803a5c3eb59a1cb3c2fde267a1250317234db20a0f6cca060,S49F/studies/s49/exchange/Receiver-study.step,Exact project member
+S49F,studies/s49/exchange/frame-base.step,24758333,5c32eb1e3ae25e80ed367c5294ad76100911dad0fcbffb5f935699b06c34951d,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange/panels-base.step,12945149,13e2f32775a0cdeca4c7951ffebeb89f2ae752fdfa7b7cc7f08464cee9e27309,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange/panels-body.step,10225204,5ac2e525a24cd771476f41c55b75a5242cd4ce1a79f9988822d88a32a3a60699,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange/panels-head.step,8208463,e7a1379dd2f32e3685149455ba49326fe3c07afbecf2a4b10720c0c83b92877b,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/exchange.py,1544,77f52060bc8b14867249e348bce1e983c09b828c2660c60d929aea9aa6f06b6c,,Outside chosen replay or superseded
+S49F,studies/s49/fold.py,1830,a1a37309173014b4dedae8eaf2a37e1da86ab3aba5480056c29330e348fc716b,S49F/studies/s49/fold.py,Exact project member
+S49F,studies/s49/frame/README.md,9332,d3e76db1f825d0c3627bb9883b60f2f47610d0df0f459dd8fd2280e8e325262d,,Outside chosen replay or superseded
+S49F,studies/s49/frame/T49.step,127054,25fc34415ae50cb62d366bf54f7b5557315613f9a6014c0097dd7b1896f92f39,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/frame/__init__.py,132,6273e31f2ba65c85c23e9de57173b2ecee48728e9bfb45e1ab96fbd5ab0b4774,,Outside chosen replay or superseded
+S49F,studies/s49/frame/catch.csv,16559,f31980518c7cc3a5dd5a9c6800bd95e9eb0003eef577616a364aa3dd461dc934,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/check.py,7491,ccd1f5b9bf846f24b5292e127cbcbc164836b6fd3d1ecc2aa63926c07b15f532,,Outside chosen replay or superseded
+S49F,studies/s49/frame/figure.py,4293,bc0f7b4c5e54284f2331be90fe9453e8246d76db3285f252a7b312e89207d63a,,Outside chosen replay or superseded
+S49F,studies/s49/frame/fit.csv,4431,a5fa118f0dcce8efa54068c22e19140e518c264709c7f3d8efe3216b59083080,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/interference.csv,393,5fdf5a4bf1d6127c85b22b2b64e640c631d25dc7f2f13945c6a3b6b00153debd,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/mass.csv,150,1c6b31b4112d4681315b15f0b0baf623efc534a4b57dc0165dc4a43f9de5dfa4,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/primary.csv,3970,a6b93b62404c56930879ff9e0cd26db310c407a561dec90fdeccd074024ee688,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/readback.csv,332,7d9b1cf001c49e6d4b54403528bb32e6ef74e69ab539b1abcd84ab3f1991720f,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/sections.csv,1552,4ec5c6b8173d2a2dad83f9e72e4cf8a54355d4e4f3f0fd73f798e03d9eb5443c,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/sections.png,184010,ffea812ad5053dc745e9bfbf8b28189587a75714474c09f5de017f3c97543185,,Illustration excluded
+S49F,studies/s49/frame/service.csv,534,9c8e6992f46772716a58c5d1c0f1aab17937e8dfe1fb36af82b53d0a09a645fc,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/thermal.csv,462,4b7c14abd19aaccfbc9f0ffff9cbc99d0f690548a83c6fd26124e207992fc91d,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/thread.csv,2066,eb29cdcd65eae43a42614aa3073e18a5e87a532fd799afdf84404c00212af740,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/frame/ties.py,988,298d28fdde157f26c05205a5556bd803d348c31b774964f3f68ceb2bb315d337,,Outside chosen replay or superseded
+S49F,studies/s49/geom.py,284,fb7c312add155276a0a746ab2d87de28949dc389855b81934e99eb23e3c8ed8a,S49F/studies/s49/geom.py,Exact project member
+S49F,studies/s49/hardware.py,758,9f9f2de100796ee6bca79af8c54b284027b993a2cf623e202ed0de4c79a0f9e3,S49F/studies/s49/hardware.py,Exact project member
+S49F,studies/s49/illustration/S49-assembly.pdf,11478032,930acc83ac8563f90cb9ff46b1fda204098fd4a4a594d1f5c4f98d1e7983093f,,Document excluded. No PDF bytes or fragments staged.
+S49F,studies/s49/illustration/S49-exterior.png,5120837,fc4734c199d5feb8592dccf305139f8a04a14b8b60ec9c98cf163f6ea9c46ad0,,Illustration excluded
+S49F,studies/s49/illustration/S49-pair.png,8540870,56a82867f3566c328425ddf370fbdaf1fd5e5110cbf4961b408c8cfb76038a4b,,Illustration excluded
+S49F,studies/s49/in/EE50-separate.csv,709,83891d25ec6ca59738a66a9010e716c528afd8aa67d40742d1bdd060c6fe9428,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/S48.zip,4393493,488cf7fd5c832dc892840ac345a09b63edd5048c540dabd493db4016da4caa07,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/in/body.csv,181323,cdddd7cf4a88906143cd1dc67ed8524c94890fce6981d34a1298f32822f6ad28,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/bay_shared.csv,658,7de8d9df5f5429ce7dfac5a05cc907798044dae6691a5df681a833033fc9b22c,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/bay_split.csv,489,87954853669406bc9d0ab1e0162c2c13cf03f27a30e6234df7e3ed5adca4ad6d,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/changes.csv,4934,903754b5835a9b10ee0e02dfe4d95a13158979d8426a8e633e93caf4357ea33c,S49F/studies/s49/in/ee/changes.csv,Exact project member
+S49F,studies/s49/in/ee/delta.csv,5950,27112fd3370fc09d48c30fda335d859a70eb5f195a61eac6ca1df25a5d791cdf,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/energy.csv,85409,26cdabb6fdc7276792d40ded86268f4847533eba833ffa8ca067825e2258625f,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/mass.csv,2558,d234f1e25b108ef4e54b3c7085f6271ff118a86c00a637df9de6ba57a78be15e,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/profile.csv,16178,72f63835f39239022c05264d26c70b9b7eb0ca69babb56503e8b2759d5947069,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/protection.csv,106356,1032e25261bc43b61ff296d488c800ab5de1b3ed577684e494ec5112c6350de8,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ee/transport.csv,2845,7dec293d18044b89431cf1b1657c5cfa1ba45bc005cd384b1effae334b1f5b12,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/finish.zip,702464,3c0d8e9ef77891a53841ada552a319d69489d1eb0cac730548b44c29092c6833,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/in/groups.csv,3510,49a2e7527a55f5be17579cebd6f83b279d8949efc53b187b23ce3df71084fda6,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/head/delta.csv,36368,782814ac6ad43b1db34f5b19d676ab017fb35eda68f3701914785e15f12f7b67,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/head/fixed-fit.csv,1304,1fdd62887fdf21db89b2a1c1a81c0c93529812a16b915cb043ff856e4fbb4916,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/head/fixed-weight.csv,6228,0a4875c9ff9b248afdd816120839133ba3f0a608311f28c9e4a46bec63eb35da,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/head/inert.zip,143529,28b4d9ed087b4ce00f89464967da076c4e70973088e8342d1f918262795843cb,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/in/head/mass.csv,2495,c5ef52290e9d0177da3a98e4a68952857fa695a92ef7e7079de06353c7841155,S49F/studies/s49/in/head/mass.csv,Exact project member
+S49F,studies/s49/in/head-display.csv,1943,b306fd26aa4234bb3ba6dcfc0358355e512a441984b18e92ce31c3d8c49be4fd,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/ledger.csv,204310,305d0bfac6dace4bdf9fcc5121c7c5a93edf7eeb4f5610dd5295d0ce66419274,S49F/studies/s49/in/ledger.csv,Exact project member
+S49F,studies/s49/in/lots.csv,7751,a45f6ce51b284067eaff25a7af52087f301c33af20ca59831dce574c94f12d6a,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/mech/axle_mass.csv,2784,55b6139523aac5fad625f0f3dd785f142e92c833dc468344a8c05cd930e31d11,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/mech/mount_mass.csv,5319,c114df8f1be1584ef858bee1d87a8fa9e6fd18fbb10161c324c5548c48738fbf,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/mech/options.zip,241407,b10923ad5f7beb7c802cec308e9143b8228ca9325817dc6013c7549ea318e614,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/in/mech/overlay.csv,164340,f168a6dd2db72b7090dcf09a94cf5f523f6fff9d8f47d421ad8e71311edc796a,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/mech/overlay_ledger.csv,838,e3c2bcce0f852df90a167401f75513d123bc248cf86a459d20ea34450e1b58c1,S49F/studies/s49/in/mech/overlay_ledger.csv,Exact project member
+S49F,studies/s49/in/mech/overlay_remove.csv,944,492f474fc275161c0a40270bcb78fff6cea2c9a1a06e5ecd3c477ace2344e806,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/mission.csv,21912,9a0e8b17554404050a79cb5895a69d4092f40c6ca01136aee8be3c654d231d35,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/modules.csv,95432,ac2436d5ff94fb01fa8e2aa0d871fa8cf769e84e3dca2a328b8b9f5479382e5a,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/narrow-surfaces.csv,113737,8b87377a94b54348ded97084e4d0d4a8331b9973bcf80d755b7935924e96529c,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/provisions.csv,2925,90496e3c563d5c9803029a3674d673026bac09c9ef758cc8b298d691c2bd8423,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/reconcile.csv,1252,d915b45a2493730d4120f4f6599f0cabd556659d28999834d665167387d98f91,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/route.csv,1250,a85a7f23952435ce3100194a476365d80fefce52e0327492f4a30eae7a31c6a3,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/signoff.csv,3403,8d9202bcccc5232902d5c6a750bdca40ea4782965516927c3d1083ac3f75bcbf,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/skin.csv,1686,1a6635d340ec8bedb70f3d9b975d6d594d79494a5043f0e00dd77708ba87df37,S49F/studies/s49/in/skin.csv,Exact project member
+S49F,studies/s49/in/skin.zip,1434036,9678a7055faa96db350fad12db7a90941de9d778dae32f54d5b362f204c6968c,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/in/sub.csv,3458,c2e5bcbdc441feb048f1316855c206de33b7e0f78c2e837138b1f18bb18bf725,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/in/surfaces.csv,101863,4478b412ea7dba9755f04e0d2ca961b455260edb39d02bb3c145e012e90c4c65,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/inspection.py,4056,cd55f61773a07170c745d89be61ae964e21b9006e44cae964be988553f324760,,Outside chosen replay or superseded
+S49F,studies/s49/measure.py,6968,5049beae978106ff18b62ca6dbb7f13fb72943d35eb15f968f8a1707aa83b136,S49F/studies/s49/measure.py,Exact project member
+S49F,studies/s49/mesh.py,2587,7e4d45ccfefb3dea65703826291968f5aec5abf7df0acb5a83cd0b0d20cbaed5,,Outside chosen replay or superseded
+S49F,studies/s49/out/S49.zip,4420251,61c68801148395562e574aaa21d023cdd56ee2d63f6d9a38fd9db2c2be2ae68c,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/out/S49F.zip,4429298,5e2b37241706b5e4026121ddd921370be09cabc0458c56365dc9c2cfe20b6b49,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/out/body.csv,181729,fb41f7ca0c1f76975a0b1ac9b9851b5d9f3b8a058faf7596171e37210e1527d9,S49F/studies/s49/out/body.csv,Exact project member
+S49F,studies/s49/out/bridge.csv,820,5b980f19605794be3d4a7e7e123286e40a2d09a5b34ac7da1b2ee9f8d8c15900,S49F/studies/s49/out/bridge.csv,Exact project member
+S49F,studies/s49/out/cantilever.csv,567,b45a3c4da6e772576e0e0241e2ed079e96b86cf1edd856cf391e98a0aadbd939,S49F/studies/s49/out/cantilever.csv,Exact project member
+S49F,studies/s49/out/changed.csv,2102,23b1595244d786752728af00585edcb04fc4eb568c60031eedb0ef4ee644b255,S49F/studies/s49/out/changed.csv,Exact project member
+S49F,studies/s49/out/combined.csv,2288,654ce93c0d64e36a87807f1a6400d95c81468883dd4f5768404eb5a3572d65b8,S49F/studies/s49/out/combined.csv,Exact project member
+S49F,studies/s49/out/dependencies.csv,356,250679cad10d6a29092df720f1efff36e700b2a79b35acbab308eab7750e4c92,S49F/studies/s49/out/dependencies.csv,Exact project member
+S49F,studies/s49/out/early-absent.csv,33551,7137d936e1129b507a7e23834b0d17fc9d2c4d5aca115bac7cc68d6fdac46993,S49F/studies/s49/out/early-absent.csv,Exact project member
+S49F,studies/s49/out/edits.csv,5774,1f988e614acaef907a3e070b94ad603f244480077d010b3cc0cfc8a720f4a5a0,S49F/studies/s49/out/edits.csv,Exact project member
+S49F,studies/s49/out/errors.csv,10946,cec06706e207781b0cb6a6280c0e9db987d11c3109614b06f79a27cca7b290ea,S49F/studies/s49/out/errors.csv,Exact project member
+S49F,studies/s49/out/exchange.csv,172131,fbefd3ac1eee59617a78de7e0a5be41d56082a9058fc0211adb084d33de7ecc4,S49F/studies/s49/out/exchange.csv,Exact project member
+S49F,studies/s49/out/handled-ids.csv,42040,942e174c47e4cb718d9bec25375f614dd72895c3143f9d8ac1547b5e5d2415cd,S49F/studies/s49/out/handled-ids.csv,Exact project member
+S49F,studies/s49/out/handling.csv,1568,bcdde2057f6137a2c6f39bfb4770f4f112048e33bf9630f463a2e2fa9ff713ed,S49F/studies/s49/out/handling.csv,Exact project member
+S49F,studies/s49/out/head-installed.csv,6244,eb49700369f525678856428f724c2141b91027d7360692619ce2714c51e465e1,S49F/studies/s49/out/head-installed.csv,Exact project member
+S49F,studies/s49/out/installed-step.csv,174898,7314109d091a8f56840d9584cc8126b820b445da05bed9e9bdddacdfd735937f,S49F/studies/s49/out/installed-step.csv,Exact project member
+S49F,studies/s49/out/installed.csv,78746,2b5ef85b1433da9b18528b3a6a9e4c7512731dfb7929b5daf73304938e869463,S49F/studies/s49/out/installed.csv,Exact project member
+S49F,studies/s49/out/ledger.csv,268484,9510a381032854557c86e85e3bd44b8ae35150f7ed348917dd756d557563cbf3,S49F/studies/s49/out/ledger.csv,Exact project member
+S49F,studies/s49/out/mass.csv,1966,7e044f3e3a7f4740e8e92dc2bb72fc051c10d3d27dcea66ad0d708ceca90d76a,S49F/studies/s49/out/mass.csv,Exact project member
+S49F,studies/s49/out/mechanical-neighbours.csv,16592,3f2a96e65e8405905b07612c015de3e328b6b1124714c661c42abf7e1ad8266b,S49F/studies/s49/out/mechanical-neighbours.csv,Exact project member
+S49F,studies/s49/out/mechanical-sensitivity.csv,17057,fa4a36e71939af6b5ca83bc5b8da5a3ad249a54952f91cc70e318a590996f917,S49F/studies/s49/out/mechanical-sensitivity.csv,Exact project member
+S49F,studies/s49/out/mechanical-service.csv,1548,64f0f25b21c05b628e0fe8bad13dd341338468d7626ffe349cc77048bc2cb8b3,S49F/studies/s49/out/mechanical-service.csv,Exact project member
+S49F,studies/s49/out/modules.csv,95689,06f9d8ba9a19c0b8cef780839284422594f393fadaea5188fc8ebf63f81fe883,S49F/studies/s49/out/modules.csv,Exact project member
+S49F,studies/s49/out/neighbours.csv,1598,0ac2e833ac34b6716f614f8f6b42d2194c641b7b73e191441b9adbd9e46d3fd3,S49F/studies/s49/out/neighbours.csv,Exact project member
+S49F,studies/s49/out/order-delta.csv,9467,e2e8d5eb952cc3b97b2ebaa6f192132be539416f04384160922cf75305a3047f,S49F/studies/s49/out/order-delta.csv,Exact project member
+S49F,studies/s49/out/panel-early.csv,3523,6941b06265ff3f6131038ef459ae4e4ea86d081e2114bf4ec3be33fa128de348,S49F/studies/s49/out/panel-early.csv,Exact project member
+S49F,studies/s49/out/panel-gates.csv,3038,b71e677462af40ad677a8b158ff0e58277565744904c1cad423a1be2a6f3fd48,S49F/studies/s49/out/panel-gates.csv,Exact project member
+S49F,studies/s49/out/panel-staging.csv,3760,3641e9c7b0af5eaa12e0a39aa73818a3dfd9d86ce5318030d5c8c22fb966e038,S49F/studies/s49/out/panel-staging.csv,Exact project member
+S49F,studies/s49/out/panel-tools.zip,1096,a3bfc890e6ace7fbe5f2bbc107b3255a637821781845546130b60eab339e4dac,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/out/pareto.csv,1745,8ac141e7cc88cddc1adf7f7dedb8976cd2f3df8f414c4f1ba3f282780cfe03b5,S49F/studies/s49/out/pareto.csv,Exact project member
+S49F,studies/s49/out/ratchet.zip,3755,5c798f971243675e9869a3318d0ce72eb90abd24f5305220fd79ff6a0ad312ef,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/out/recheck-motion-close.csv,8778,faefd49b8c208a7ed587ac37464e4773af95717791fcf3d71ce6a5946178714e,S49F/studies/s49/out/recheck-motion-close.csv,Exact project member
+S49F,studies/s49/out/recheck-motion.csv,5562,6a128ce775e2f9d64e5d16390de661aca7c278bc2bd720029a3014994cdc9cc0,S49F/studies/s49/out/recheck-motion.csv,Exact project member
+S49F,studies/s49/out/replace.csv,973,0dc625b01c97b30d498df47ba01259248f0460d6e8a95ce2ff153fe773631857,S49F/studies/s49/out/replace.csv,Exact project member
+S49F,studies/s49/out/rests.csv,24106,4926e75d25d6793a236460dafdc0fc7ebfbf9138039426c78eba39ef5f53799f,S49F/studies/s49/out/rests.csv,Exact project member
+S49F,studies/s49/out/roof-gaps.csv,132,aaaf6356b2e25f076b409004792114fbae58658c619344c58520a74282854f49,S49F/studies/s49/out/roof-gaps.csv,Exact project member
+S49F,studies/s49/out/route.csv,1250,a85a7f23952435ce3100194a476365d80fefce52e0327492f4a30eae7a31c6a3,S49F/studies/s49/out/route.csv,Exact project member
+S49F,studies/s49/out/same-route.csv,7336,353fdb0d4bdf47856bdbf932835ed5a8556f3fc89e892937eeda8d62b0112a1e,S49F/studies/s49/out/same-route.csv,Exact project member
+S49F,studies/s49/out/service-fixture.csv,111,89787e45a69b5efc557f5a466d808ba1907085cae792e7678180c5141460887f,S49F/studies/s49/out/service-fixture.csv,Exact project member
+S49F,studies/s49/out/signoff.csv,4515,b4781fc2cd27544daa8a079db38bd4db2232a6f03beb9deefed359f8a778adc1,S49F/studies/s49/out/signoff.csv,Exact project member
+S49F,studies/s49/out/stand-off.csv,32717,036d51f8a1b6d1a5b245ba61c3a52590fef1b1005affc4968d327155d8a4faf9,S49F/studies/s49/out/stand-off.csv,Exact project member
+S49F,studies/s49/out/support.csv,6655,1ff8686ffe8cfe5a12f8e94c5fbb19d1c5d4f752815b30cd07a7f03da59a2e5e,S49F/studies/s49/out/support.csv,Exact project member
+S49F,studies/s49/out/surfaces.csv,102031,95d0940a66ebfd8cfeacd28da7d7d951a167b20fa6cbe55daafeba805ef3772d,S49F/studies/s49/out/surfaces.csv,Exact project member
+S49F,studies/s49/out/tools.csv,6523,858c30d053c1550058ac3bfbbd81fc20bf84f757d8a54c982d389dd20739794d,S49F/studies/s49/out/tools.csv,Exact project member
+S49F,studies/s49/panels/README.md,5769,2d22e6772f2c21d83204810e9ec25a175474d44fe2e9c24434786196a84eb275,,Outside chosen replay or superseded
+S49F,studies/s49/panels/compare.png,236190,afbbed4e460320f934fefd1c8a04342b22081a1ed6125f22d0b19b5c44e096a5,,Illustration excluded
+S49F,studies/s49/panels/compare.py,2926,e3d45cd82c329a86ba11c815b593abe7beb4b0ef959a36086366433bc2e241ac,,Outside chosen replay or superseded
+S49F,studies/s49/panels/current.csv,2252,d9348e7bc12405473205585566ba3843746d6ddc8ca59c69ff000860abaa55bb,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/panels/delta.csv,1568,e406754cf740c3b56867e4326afaacf178af7f597f091c90df6875458ae4f15a,S49F/studies/s49/panels/delta.csv,Exact project member
+S49F,studies/s49/panels/deposition.py,7012,9891239efd62c84323fb439f6283069b76cb71d2fec2fd569bc94dd9bf280590,,Outside chosen replay or superseded
+S49F,studies/s49/panels/mounts.csv,561,68fd401d0cb2c628cb728d53f7ca415b02565f3e40936b4026871f26e072e495,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/panels/neighbors.csv,13012,45c78f81f270f1e0c763f5dc34ba95bdabdabc0379451da0001f74543eabacf7,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/panels/original-mesh.zip,606017,654e5f693003e35d9181a7079ce7ea198525a7aa4dec984583c0d8e6e4239037,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/panels/original-slice.csv,2241,f34acca22ac200cb502d61d56ac769bfc07c09cda399688d23af3aab4f949a52,S49F/studies/s49/panels/original-slice.csv,Exact project member
+S49F,studies/s49/panels/original.zip,27854,0f3e3a077623305476abf16fd0bca8e1b775ede920b8d40e147fb78c900e7af1,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/panels/pod-evidence.csv,1686,1a6635d340ec8bedb70f3d9b975d6d594d79494a5043f0e00dd77708ba87df37,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/panels/reconcile.py,2776,26c1aa28a6dc90f1ffce21026f6e9507d7bde36c04cfb51ab62dffa095d6e914,,Outside chosen replay or superseded
+S49F,studies/s49/panels/relief.py,3984,5764ee23f42986e3a663d8671a2d786163b0b7cdc9742c568400e34a6c6b8acd,,Outside chosen replay or superseded
+S49F,studies/s49/panels/relieved-mesh.zip,735790,e0c1ccc620bcf718aed3e4bde023a2b70ce16294d48238b2c7ae1ca87ea15e51,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/panels/relieved-slice.csv,2469,2c7df9bf219c8ff48ef998853953d267e13c0e9d1557891a9bdb2116fd16a426,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/panels/relieved.zip,104041,19aa43733aa7b4251bce168a04e17956e8ba8aba6f84eb0bd2b396a7c6f3e90a,,Container excluded. Selected CAD separately verified in native and derived.
+S49F,studies/s49/panels/summary.csv,509,91f0c8b565876fc1da07be7db03e9512528eb3baa9d8a9ebe16612fda80de27e,S49F/studies/s49/panels/summary.csv,Exact project member
+S49F,studies/s49/plates.py,2604,7971f449eba83625835b5c2f2a51b3311d3edc7b04fd71bfe596a70cc1a5021d,,Outside chosen replay or superseded
+S49F,studies/s49/proof.py,3110,84bb840f10a08269537cb3d0fd90ac34c7ebd6ec309200eb9b7516f7338d1a80,S49F/studies/s49/proof.py,Exact project member
+S49F,studies/s49/relay/README.md,5013,dd3b8ddfc763350e5cbca60c7c75bc45b942fa932bc3b381fd695704a48051ce,,Outside chosen replay or superseded
+S49F,studies/s49/relay/SHA256SUMS,690,67142c830dece842b014b6c1339343a927a6a10b074dce659ea32c7b98b5d975,,Outside chosen replay or superseded
+S49F,studies/s49/relay/allocation.csv,271,f36c8991901caf3e6d03240faa2693ac874cafd8b0dd2f9a0ab1f0bfaae06cb1,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/relay/bank.py,5983,ef150f44f18e08b984e163115f6586bbd8a03e71717d8010503acd241f82d78c,,Outside chosen replay or superseded
+S49F,studies/s49/relay/clash.csv,7376,fc1b5e248d9c6117a179bb4d72cbc6f6c85c0e61f9ee60073f69cb729511607a,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/relay/delta.csv,1025,c1276e3091ba885467a9fc2c60409fcd9246c416b63cd49fc3079d2192c28f97,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/relay/drill.csv,568,6bf0357a04a8d5c4cfa2d64cce385c6cb285628827bacacc80540f35f15699f1,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/relay/journal.csv,1504,ecfe21ad94d18e728c532992b2a6811a1a5d30e6e1299904ce6bb1c0201e5590,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/relay/pair.step,316861,c1e9a83f55eeb758ae9d53eea46acd7f2f38970a9f526f1be1c34f2bf006006b,,Alternate or superseded geometry. See native and derived for reviewed solids.
+S49F,studies/s49/relay/result.csv,238,d802c5ad268f06bbe4585c64efe1a36db0971bc3b85aa42df0db32ca15265bf7,,"Earlier input, alternate or auxiliary table excluded"
+S49F,studies/s49/route.py,1386,594d11c43478fad0b684843fa8dc0c1be94c0c5cd133c007a75f19b69cdf9bd3,,Outside chosen replay or superseded
+S49F,studies/s49/seat.py,2444,970bfc3393c6fb123cccce2a1bdf98ee4dce4c302fadd9d05a51a247e9e81738,S49F/studies/s49/seat.py,Exact project member
+S49F,studies/s49/seatview.py,1320,e78abf6ff4963d65e3805f7d3ce6647a84167847514b9f03dd7d601023bd3205,,Outside chosen replay or superseded
+S49F,studies/s49/service.py,3951,c078b3cd8ad2a45adb0cfe1ecbc152d77cbdd0d98e75aa89e3bb3664155197b9,S49F/studies/s49/service.py,Exact project member
+S49F,studies/s49/sheets.py,2707,fc1b4cec7659e7afbd5adad9461137afb04711f5e9c001f1a8f33a270f875f7c,,Outside chosen replay or superseded
+S49F,studies/s49/signoff.py,4950,3a0525edf008ca973ecba4538d7f517b1d756c84593e2e227d55e198c83b4eab,S49F/studies/s49/signoff.py,Exact project member
+S49F,studies/s49/stage.py,1966,e04f7447e5355aa19e819dd661c177ada7b596272f61639be8c0ab4e0eae7a8b,,Outside chosen replay or superseded
+S49F,studies/s49/studio.py,12078,f556912bee7f3da3c58e8c1fec520b3f31ac76f20a622a14b2d5ac249a312b52,,Outside chosen replay or superseded
+S49F,studies/s49/views.py,6334,6a4daab52b5c737d93a5731cf0d98c5fd0efe987649444769cb000fef1d44c68,,Outside chosen replay or superseded
+G50,studies/g50/ASSEMBLY.md,9953,e68eeab71229ee4b6150dcff22e48814e4dd568ddce0a598d63ad21ca58d21db,,Outside chosen replay or superseded
+G50,studies/g50/DRIVE.md,8062,cc734c8ba50c93ad2994d42c482864889e303faeb0a3da4b35d2cbbce02b384f,,Outside chosen replay or superseded
+G50,studies/g50/README.md,4972,31801a9120790e117d906737f0991f170afe27aaeab76c6283f0279a7cf8806b,,Outside chosen replay or superseded
+G50,studies/g50/REPLAY.md,4668,f8cbc44b7541fcf8126dc3e3954a60f0075bdf130d2474d44ba81a0155fd0296,,Outside chosen replay or superseded
+G50,studies/g50/SOURCES.md,6510,ccde4e4155cc633ce4ed137c17ef3604862a76e8fd99e178273e246ff518ede6,,Outside chosen replay or superseded
+G50,studies/g50/core.py,6052,d7d81102e7a032a9b6dd91bdea2d9ba7ae606c6404ae4e382c121d2ab7121048,G50/studies/g50/core.py,Exact project member
+G50,studies/g50/delta.csv,4859,1c55f21636f90bc3d6ed45e92346862246c755f5aa9d567686481b7d5a920f92,G50/studies/g50/delta.csv,Exact project member
+G50,studies/g50/detail.py,2575,019baf581bc8209008517b53b68e45b1a9e1318caa078f69ced802c1ef613d51,,Outside chosen replay or superseded
+G50,studies/g50/dock.py,5295,6d0930d20e46ea89deeb03eab39e0e703e8904b80a824452c28aacd13b5b48bf,G50/studies/g50/dock.py,Exact project member
+G50,studies/g50/fault.py,1871,d0c40ec8c3df6ec352549a8af3d25b55c605278d606dde3c7db061f61d4001b0,G50/studies/g50/fault.py,Exact project member
+G50,studies/g50/host.py,1572,1b2d633afa46092025acd2bd93d5c0aad0cd1f2feecc83144bb0f3648816db14,,Outside chosen replay or superseded
+G50,studies/g50/host_screens.py,550,990434aeb455cf1f1f7d52f77625283d57b9e12b051835d3b4c462c8183209f5,G50/studies/g50/host_screens.py,Exact project member
+G50,studies/g50/input/S49F.zip,4429298,5e2b37241706b5e4026121ddd921370be09cabc0458c56365dc9c2cfe20b6b49,,Container excluded. Selected CAD separately verified in native and derived.
+G50,studies/g50/input/bay_shared.csv,658,7de8d9df5f5429ce7dfac5a05cc907798044dae6691a5df681a833033fc9b22c,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/bay_shared.step,130977,4b8dfbcb3b3bd32a9a6fa448a422e94f3aedd016845ad47ac7d5a17811adedd5,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/input/bay_split.csv,489,87954853669406bc9d0ab1e0162c2c13cf03f27a30e6234df7e3ed5adca4ad6d,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/bay_split.step,98048,b77e8c1429a7e7c636841a1c2a37cb0ac26b5e046a1f63608da3aed50719e164,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/input/ee51_changes.csv,2460,ae35337fa36c5887e92041c73e2891e7dde8a3b73f3ed79ed35e369d30965606,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/ee51_components.csv,7211,bd9d87073faa140f47b2d8297d5e7810e31f3a4dca3d4c8a964271c1ab9055fa,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/ee51_energy.csv,1571,e1f55437dba1bcfa0940e49e13240124d0ea03ff979613b3cf14812d3e9bb850,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/ee51_mass.csv,1324,c699bc56a6462c9ecf0d812839a78321e2a0dee2abdbc8cb86e81ee82285f4e4,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/ee51_protection.csv,54438,0edf1452d6dba4c245c90a8c926c0e942e6da56c865577761ec776e363e45fc1,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/inputs.sha256,1819,bb8fc0e36abfced6dd22acba9193a29797c1599c4183b1ebdd2ece93d50955e5,,Outside chosen replay or superseded
+G50,studies/g50/input/installed.csv,4252,a98f43cc8c836c01eb80931db05fe1f314797ee6796c3224651746848ad40c01,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/installed.step,1432840,9c831d274465b181a42f6387d8c62924280426feda1dc1ce2e0ebff03e35213f,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/input/protected.csv,369,8fafd2ef6d91c3fdf16657ffe6e0f77f23bcd1818d7b6e2aa5df8272d9e196c4,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/protected.step,146342,59989a8cc950aa301b0c508fd768f785940bb5543e07cfffd80a2d00a544c88a,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/input/s49_adjustment.csv,7748,5dd54cefc03af9c1d3e0f55fad6d40c51099b5151f430b361bcf2c15039326ea,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/s49_combined.csv,2288,654ce93c0d64e36a87807f1a6400d95c81468883dd4f5768404eb5a3572d65b8,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/s49_edits.csv,5774,1f988e614acaef907a3e070b94ad603f244480077d010b3cc0cfc8a720f4a5a0,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/source_files.csv,587,ef50596d1b9ead925bad249d10fd4777cad437b5fb23a20f3f97d04be20c425f,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/update_installed.csv,4252,87dded09fa890831d07d6ced9c77f3f717387568409bc5fb1810ea94375151f1,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/update_installed.step,1449000,fb60f651db2a8474f051b8b285195f912a20ac623e549e4f6c3b8fc67e62b418,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/input/update_protected.csv,369,8fafd2ef6d91c3fdf16657ffe6e0f77f23bcd1818d7b6e2aa5df8272d9e196c4,,"Earlier input, alternate or auxiliary table excluded"
+G50,studies/g50/input/update_protected.step,146342,0be0cd5f574934a0ab888116cc05efd3242e76b79738a4e9bae6c15569f84762,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/joints.py,5715,45404bc0751c8fbc52d93509b2f3a4f07b4c9e431666cd0b784e7f77482cfc6b,G50/studies/g50/joints.py,Exact project member
+G50,studies/g50/offset.py,1449,9325ce2035fde789f4df82ffe120cec90f8d2b518c0751333386a58670910fa2,G50/studies/g50/offset.py,Exact project member
+G50,studies/g50/rear.py,3058,1768cda1854d61667c5f7de6985f2e95ab54fa03a11438a7e545aab615a3a3e6,G50/studies/g50/rear.py,Exact project member
+G50,studies/g50/reconcile.py,1860,67b6275409fff9031954f664ce6695fe147876fb39b2940d17c640ce5117de61,G50/studies/g50/reconcile.py,Exact project member
+G50,studies/g50/results/G50-receiver.png,238031,8597d3f098357d956a6b9cc1df8e4af98928584873191d5970f51ff240df6971,,Illustration excluded
+G50,studies/g50/results/G50.png,814392,f29bd68f8d981ea82a0ab37c038ed04adcf60f2ff4500d8bf8f9d1621c5600f2,,Illustration excluded
+G50,studies/g50/results/aft.brep,430692,fa6658d4c3da78879adb2621c34cb2af057d0f23d48670a89049b16208438b71,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/aft.csv,3350,e9441f2ccdee91ab3894ceaa1d016d7b403d3a53fda75b33064e02e398fd5da9,G50/studies/g50/results/aft.csv,Exact project member
+G50,studies/g50/results/alternate.brep,26971464,b4b8392a07bff7005bfd6aae4b8c2f27fc668fb10a5679042785be4cc585acb3,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/alternate.csv,165808,5b48918a5f5911069ca0ee892531215bdab74555f0d3b8930474b604053eb908,G50/studies/g50/results/alternate.csv,Exact project member
+G50,studies/g50/results/blade.csv,7945,4af7fd547d7cb0606ba50b83f22f60ae3e100a344d65526c233370d203baa0dd,G50/studies/g50/results/blade.csv,Exact project member
+G50,studies/g50/results/brake.csv,924763,1b5cf6556796b7466839391b7a1bf7c06b9d9c335cfbacea1ebf71a64160e283,G50/studies/g50/results/brake.csv,Exact project member
+G50,studies/g50/results/cargo.csv,1303,5dcca3a6d136bda704d7e5475a722b929f75ce2b92dd1a8d986aed57ca98b5a1,G50/studies/g50/results/cargo.csv,Exact project member
+G50,studies/g50/results/contacts.csv,14314,97bd46fcc9371af47594351c24d706716b6fb624268f8d167d776a217a18d488,G50/studies/g50/results/contacts.csv,Exact project member
+G50,studies/g50/results/contents.csv,1303,5dcca3a6d136bda704d7e5475a722b929f75ce2b92dd1a8d986aed57ca98b5a1,G50/studies/g50/results/contents.csv,Exact project member
+G50,studies/g50/results/controller_fit.csv,13532,50e28a598d71864b224864d44821c72854d4f3ff6eb9921afd2399d963c4bc9b,G50/studies/g50/results/controller_fit.csv,Exact project member
+G50,studies/g50/results/controller_mass.csv,799,b64e3ce6d94ced1df34526ec7bc1d15949217cd2bcbfc18b97ca8b9ce03eb185,G50/studies/g50/results/controller_mass.csv,Exact project member
+G50,studies/g50/results/dock.brep,211647,79ccf0d68be86e37d143a72c36b7abb3d4cb7fc19d7d1e7ca1be48c34bd30c92,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/dock.csv,3869,464ba0206e51a0b8bc9dd21f757562afa4cafaa3de22aef0698fc4397cc4e63e,G50/studies/g50/results/dock.csv,Exact project member
+G50,studies/g50/results/dock.step,1043304,c7e4bf88d74f9f2554240445a2234a80f8ccdfbbdd92fdbbb88be2f6575b06f2,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/dock_contacts.csv,20511,33dfa27210b79ffcd73a357f488fafd24439066aace00c952fbb56cb982d203b,G50/studies/g50/results/dock_contacts.csv,Exact project member
+G50,studies/g50/results/dock_route.csv,3916,1f37ceb4c62427bf21754dc81d8db7bc61a792b0c1e795acf46bb7c72496bf03,G50/studies/g50/results/dock_route.csv,Exact project member
+G50,studies/g50/results/door.csv,2802,1bb1ec56eb5de06c98e59af57f6ce03fedbce0750c6780bbbc5b1d5244a2a87e,G50/studies/g50/results/door.csv,Exact project member
+G50,studies/g50/results/duty.csv,3184,9c2becb0e9deaee2206c5eeba52c0ba30a74c5eea7a0697ca435adb2831da7c4,G50/studies/g50/results/duty.csv,Exact project member
+G50,studies/g50/results/ee_bay_shared.brep,19018,520480c0c9c272596a0e84880abe5a8ec9a633b8664a328c1236455195ed4328,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/ee_bay_shared.csv,531,0a351cbd95e8b26d49daedbad75bd35b42a48c0062a611c0d61320a7e0026f64,G50/studies/g50/results/ee_bay_shared.csv,Exact project member
+G50,studies/g50/results/ee_bay_split.brep,14257,e591ab9e1365a21504b4da9a72db76c1607a68731a25a3bdda615c7dbb779b90,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/ee_bay_split.csv,392,702fb918c48eaa0e1b168499d633ac3bf9a65ad879302efabdc3d9a0d503d9b7,G50/studies/g50/results/ee_bay_split.csv,Exact project member
+G50,studies/g50/results/ee_installed.brep,251415,a57900caba7d6f535e25439d9da50c8c14447f49f5aa46aa51c043b1e12ce295,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/ee_installed.csv,3324,425d73b6f2d86101b50e61cdd5dff9b5f5b2e2ef3b3fb44180ec5c9eb93d0a71,G50/studies/g50/results/ee_installed.csv,Exact project member
+G50,studies/g50/results/ee_protected.brep,24048,d58ba11fb1509204f3a8594ecdf6ee3ba4e67f5f1e75944ca94f145104c92479,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/ee_protected.csv,288,329c95ecce236f2d768f20b57bbe76091fe29d3de86371b362e7f74adf586cd0,G50/studies/g50/results/ee_protected.csv,Exact project member
+G50,studies/g50/results/foundation.csv,1472,894270c66eaa076aa92c61b113356614b5c9dedd50ba9dba451d2da1015602eb,G50/studies/g50/results/foundation.csv,Exact project member
+G50,studies/g50/results/host_brake.csv,927520,7eb281b1e2f574c7de6dd4a354be04cc0c40ed361dff0c18a8434a405819550b,G50/studies/g50/results/host_brake.csv,Exact project member
+G50,studies/g50/results/host_contacts.csv,14400,4b701be7b2218964d49a1f6bc1d302dd3737e6b0056b5aa0c1fd4ee943517593,G50/studies/g50/results/host_contacts.csv,Exact project member
+G50,studies/g50/results/host_lateral.csv,373285,f7594064e80b91527887170ef076e153b1c9d715c7999ef39a1872e588f498ed,G50/studies/g50/results/host_lateral.csv,Exact project member
+G50,studies/g50/results/host_lip.csv,124456,1706d1b27b0a5db470c8baf0d67d457c27c5cd2a5c1df2b7ebdb122dbe07f790,G50/studies/g50/results/host_lip.csv,Exact project member
+G50,studies/g50/results/host_loss.csv,26550,6756e256e8dc0f50165fa84fa199cff6b629e0099ab965517794c480499a9f5f,G50/studies/g50/results/host_loss.csv,Exact project member
+G50,studies/g50/results/host_park.csv,88616,c443c9de36a224b37dab3e9bc5201484a5e700be6e77ff7cb53eda61f10f19bb,G50/studies/g50/results/host_park.csv,Exact project member
+G50,studies/g50/results/host_turn.csv,36305,366278ee302f903088e933266cdc0f250fea43e955d799c94078ef83e3345b3d,G50/studies/g50/results/host_turn.csv,Exact project member
+G50,studies/g50/results/integrated.csv,15541,83e7c70b1b976cc4d8fc82b728517b036224c1904a50140a5791ae1c46a3c764,G50/studies/g50/results/integrated.csv,Exact project member
+G50,studies/g50/results/joint.csv,28271,8434c45afc16de9eef667f4a1fa745d43b8cd78d8000d59f16b4250fa4b375da,G50/studies/g50/results/joint.csv,Exact project member
+G50,studies/g50/results/lateral.csv,375031,da8a031e898b3a73578e5d14440a981f906ec464b9cb68a39cad6675ba46e5b4,G50/studies/g50/results/lateral.csv,Exact project member
+G50,studies/g50/results/lip.csv,123763,a4f451a26aeebdbb9ce4184662ebc32c49ceccbeb152b4781ab3b6e96209f66b,G50/studies/g50/results/lip.csv,Exact project member
+G50,studies/g50/results/loss.csv,26342,cdff093c35d6c186ded7269b488c25b687ee250963495e4ace24b1c1a98cd7c8,G50/studies/g50/results/loss.csv,Exact project member
+G50,studies/g50/results/low.brep,6118647,39ca4d56a608d3a02d99dc3b4d1fffbefec8369df05bad38b111821e2253aebb,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/low.csv,26912,2a586c0e1ab4726e20a264d6ecf0eddb2a5e5a6debb764c0f9569d15046703c4,G50/studies/g50/results/low.csv,Exact project member
+G50,studies/g50/results/mass.csv,1518,62579af9bfc566493654e60905cfc24b7381ac1b2915512e6d91cbabc809967e,G50/studies/g50/results/mass.csv,Exact project member
+G50,studies/g50/results/moments.csv,447,7be78aa2a06e571d6e84e94bc3599dc46298dca9c0ec0ef1aaff127f76fec2ff,G50/studies/g50/results/moments.csv,Exact project member
+G50,studies/g50/results/offset.brep,22121,a2066a0d1d9c8230d1e9bac17f168104b76f15dc65b0fa02f56f868c088a234c,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/offset.csv,512,8bcfd3b257e624b9bb1a960bfa8ba9c136d111cf1f9743ba3280b241157dfbcd,G50/studies/g50/results/offset.csv,Exact project member
+G50,studies/g50/results/offset.step,112929,f6156be8c9b6a27ff0118733e406dbceed069aab38862e0448efc13c1aa1f0cc,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/offset_fit.csv,2118,3037f580531a5260caffcddaefeb75dfd484a3fec9597dbcd05a4a7a769099ee,G50/studies/g50/results/offset_fit.csv,Exact project member
+G50,studies/g50/results/offset_probes.csv,8485,628c118d1b06039ca8beccdae53ecd93ae4056842454a2c61fbda6149d5f988b,G50/studies/g50/results/offset_probes.csv,Exact project member
+G50,studies/g50/results/parity.csv,1684,1498325cf8e196cb5b862738bee92d768123e86f1b3a426cbef8ec7e41024047,G50/studies/g50/results/parity.csv,Exact project member
+G50,studies/g50/results/park.csv,88538,f9e55ba7f25b54241cdac4d31008b1d6f51d2078c859b3ef01fdb05ef5ea587e,G50/studies/g50/results/park.csv,Exact project member
+G50,studies/g50/results/passive.brep,438433,136636b8fa5887213531f1f5a59e1c23619545d16d17ff84cff27b20c139a4ab,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/passive.csv,5151,d65aa0d64ff48eed6484adea02de8f3166db0769db4cf95cb4f3cc8cfde09216,G50/studies/g50/results/passive.csv,Exact project member
+G50,studies/g50/results/passive.step,1913663,cf1e804c56f7ba7417f6a65262c49681ac48bb2cd67621cfe9b5aa44e53c2d24,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/passive_mass.csv,3095,22efb83520f82111ea1141cb3924f04d16da408de4f6d9fcdf7906c589aeb9c9,G50/studies/g50/results/passive_mass.csv,Exact project member
+G50,studies/g50/results/projection.csv,42861,c0b2b68725e16e66f7ed924583c385bff79a3b26bda4d15e5febc5d63e54ff4d,G50/studies/g50/results/projection.csv,Exact project member
+G50,studies/g50/results/qa.csv,112,4b0805397998f11a77b4964eab67ce76bbd50a1d16f8886bb75f8d191e71b164,G50/studies/g50/results/qa.csv,Exact project member
+G50,studies/g50/results/readback.csv,4435,6725fa02b6ca9cb7f254b5ef3d9e00d7bb003ce29cffbc90ce24257d1022895d,G50/studies/g50/results/readback.csv,Exact project member
+G50,studies/g50/results/rear_checks.csv,4906,535f03558648d5fc34129e77d795bb0976ca06a326a51bd52c52334f2c9ac1aa,G50/studies/g50/results/rear_checks.csv,Exact project member
+G50,studies/g50/results/rear_tools.csv,1652,efd8942f30ad459b8dab012746d6ee8bfbfd16ae70d6feacce81935d8eb10db5,G50/studies/g50/results/rear_tools.csv,Exact project member
+G50,studies/g50/results/relief.brep,65359,7b9e1bae32c6fcdc9ce3c14716a58e5850001df7ba6a6aec6d451f6a63d64f58,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/relief.csv,287,a3d2c1f31afaf2d50d5da871a5c5910ac207a6fd9154e362ecfecb68bf826ece,G50/studies/g50/results/relief.csv,Exact project member
+G50,studies/g50/results/relief.step,273353,95441e49695489303f12846eac854a1691b6b74f0b4e53f5dcbddef29f3f943f,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/relief_mass.csv,174,c5ac73b7111ff0ea8ccc0f401d744dd8ab94e2214c249ab3aba3578b8d9eca16,G50/studies/g50/results/relief_mass.csv,Exact project member
+G50,studies/g50/results/revised_back.csv,1019,b446692bd558f13326a34445178b92912c98b5a003704c81a0ee70de6507a3ca,G50/studies/g50/results/revised_back.csv,Exact project member
+G50,studies/g50/results/spindle.csv,3067,fedc49a3640574928643cf43c57ffafb2cc8be20afbf4809f1fb4eb117ad87c0,G50/studies/g50/results/spindle.csv,Exact project member
+G50,studies/g50/results/station.brep,212646,348e7932ad46db6154bf84ccc8f3db1894438ab761390e93b3401553a06c181c,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/station.csv,4571,e4260e3c22ab5fb6ecdaef46a4bfb2c1966bdd61a1a009ffa7f4711831c66c7b,G50/studies/g50/results/station.csv,Exact project member
+G50,studies/g50/results/station.step,1065368,db9dde5519ccc1df69912c804647d1dd022847803e84fdabf27ee765391fcc66,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/stop_shock.csv,894,1036c67a64c2ed064d3126cb0f2331c32716d4a4a296e8d2527b9afc6f5f7f18,G50/studies/g50/results/stop_shock.csv,Exact project member
+G50,studies/g50/results/supported.brep,597474,c789c92de54cdcd50a594515ce3515e05a203f2b89111e3242f849aa420b3aa5,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/supported.csv,9337,37103ea37dd7f6e4221588f002a1d51265c9de96991044d4ddbc0de6c7c3955b,G50/studies/g50/results/supported.csv,Exact project member
+G50,studies/g50/results/swivel.brep,4673,e285159b00c146a201bf7b945fe8827bf61a1035d714f8dde3c8e0c430e501e8,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/swivel.csv,283,bd2458121b093222b64773f72385707b5965e52886159c2a41b431fb628127c9,G50/studies/g50/results/swivel.csv,Exact project member
+G50,studies/g50/results/swivel.step,28726,822eb055939ae6bc0c1b38a160777aa1ee24dfc85b2ac44400acaa554fcb542e,,Alternate or superseded geometry. See native and derived for reviewed solids.
+G50,studies/g50/results/swivel_bounds.csv,3269,ab651deca64d35adb9f580acfe4f5c2d55ee9fd45216273af7c9bac7a940bee6,G50/studies/g50/results/swivel_bounds.csv,Exact project member
+G50,studies/g50/results/swivel_hits.csv,7514,aa8f54eb483649e9b8aab469f346f7ba278017c39e91b825dc61d4fb0b3c4df7,G50/studies/g50/results/swivel_hits.csv,Exact project member
+G50,studies/g50/results/tie.csv,5410,fab07498274320997abeeb51d58d17096ecfa800991187783e49c7a3fa12d8ee,G50/studies/g50/results/tie.csv,Exact project member
+G50,studies/g50/results/transfer.csv,4368,d34df8549756b8ed762b77d55bdb3a524a5f247c395a61dc8d17d2d6c50f74d0,G50/studies/g50/results/transfer.csv,Exact project member
+G50,studies/g50/results/transfer_contacts.csv,21156,acb22c3520b34766c16658bef7a53de366a176a9a55a732619c070360cb933df,G50/studies/g50/results/transfer_contacts.csv,Exact project member
+G50,studies/g50/results/turn.csv,36101,39c4b0b63bcbcf224eff422b6a7d431a96df81b3832db5889985b46bfb68e774,G50/studies/g50/results/turn.csv,Exact project member
+G50,studies/g50/results/vehicle.brep,26574658,0db34326cd995c6cff44e8728962ef8dcb492dd580e536262dabfed60dff8c8a,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/vehicle.csv,165176,5c41bb445955a8c4301b66bc43e90ca6420e1d4375fcaff7531367e39aa51766,G50/studies/g50/results/vehicle.csv,Exact project member
+G50,studies/g50/results/version.csv,2333,ca7932009ed708147c52c9592d866d563931c6511130e135fb8e84f4d7ff7fab,G50/studies/g50/results/version.csv,Exact project member
+G50,studies/g50/results/wire.csv,5547,b550c9bfd20794a58669a501c7133a9717b9d64077e74cc2b78b64017dc9990a,G50/studies/g50/results/wire.csv,Exact project member
+G50,studies/g50/results/wire_fit.csv,44569,871f55f2a141fbac8c45621dd5e4c6beb1db0ca41ff945747130e7fa28ec2d89,G50/studies/g50/results/wire_fit.csv,Exact project member
+G50,studies/g50/results/withdrawn.brep,596490,e79e62173b4767bc48651d239bd2fe884b9e2fc5f79de44702d800023140b2bd,,Candidate variants excluded. See derived/drive.
+G50,studies/g50/results/withdrawn.csv,8757,6db644cd1fd8850b98a6915450e6492e1700dfa5f0296768dac9b45841a5d43e,G50/studies/g50/results/withdrawn.csv,Exact project member
+G50,studies/g50/station.py,5499,5a845edd18d3e5888daa8c31d1b68f08158bb24150796079ccfbef14ea4075c2,G50/studies/g50/station.py,Exact project member
+G50,studies/g50/stats.py,8479,bb8ecbe47a85c4cdc831adc465e6cec10c9d021d9832e51ba82a87662dbb0680,,Outside chosen replay or superseded
+G50,studies/g50/swivel.py,1254,c5bd4c91f0dc9d81b804bb0fcd0fa652d86bf2e8d86b3fff6560dc7c30f2018b,G50/studies/g50/swivel.py,Exact project member
+G50,studies/g50/system.py,1836,567ccd76ef2eb3158b8ee8a08ae6180f18e0b8b6299bc60996c7897daef395d8,G50/studies/g50/system.py,Exact project member
+G50,studies/g50/verify.py,2422,68ea71ef2cbc4de36e452635c7f666bbe4103c41fede1671f2e0408027d1b2bb,,Outside chosen replay or superseded
+G50,studies/g50/view.py,8173,c7309a79f25b3021038e9afe09dc958e7e78c53279c71ece1a7770336a6df605,,Outside chosen replay or superseded
+G50,studies/g50/wire.py,1654,b3c3ab3d62a6183c507304126a4996f8bbe24ba725b823db57c334a4fd92156a,G50/studies/g50/wire.py,Exact project member
+EE51,hardware/electrical/ee51/README.md,8012,0f06f52728ada7d1ebc483f85c8593b8f896589c68db4073bdadac82dfbd93f1,,Outside chosen replay or superseded
+EE51,hardware/electrical/ee51/base.py,1932,eb678d2751fbd970a89cd48509d2a9376728c14641330c87c97c42d95bd961bd,EE51/hardware/electrical/ee51/base.py,Exact project member
+EE51,hardware/electrical/ee51/bay.py,3441,a2a29848f27116bdc58cc76cfa2f3984043135a8891fa4703a748709b36fbb49,EE51/hardware/electrical/ee51/bay.py,Exact project member
+EE51,hardware/electrical/ee51/bay_shared.step,130977,4b8dfbcb3b3bd32a9a6fa448a422e94f3aedd016845ad47ac7d5a17811adedd5,EE51/hardware/electrical/ee51/bay_shared.step,Exact project member
+EE51,hardware/electrical/ee51/bay_split.step,98048,b77e8c1429a7e7c636841a1c2a37cb0ac26b5e046a1f63608da3aed50719e164,EE51/hardware/electrical/ee51/bay_split.step,Exact project member
+EE51,hardware/electrical/ee51/checkCAD.py,1198,5547b92082c1cfd6bb1169ff89415b924f5fcf97393502fdc6e794363c0b8b6e,EE51/hardware/electrical/ee51/checkCAD.py,Exact project member
+EE51,hardware/electrical/ee51/context.csv,4492,60bb0b84f8d0e3084dc18c617d8c819a1b8dec1890bb6206493afc125242627d,EE51/hardware/electrical/ee51/context.csv,Exact project member
+EE51,hardware/electrical/ee51/delta.csv,5950,27112fd3370fc09d48c30fda335d859a70eb5f195a61eac6ca1df25a5d791cdf,EE51/hardware/electrical/ee51/delta.csv,Exact project member
+EE51,hardware/electrical/ee51/energy.py,12320,5011adcc4dbd36eb8e87357926b3c984bf639a89f93255cb618c284666c3fe92,EE51/hardware/electrical/ee51/energy.py,Exact project member
+EE51,hardware/electrical/ee51/fit.py,8881,166d009c8c72c565ded5b9b9c7ced5e0763dd7defd75981799aeb42bdbdf1104,EE51/hardware/electrical/ee51/fit.py,Exact project member
+EE51,hardware/electrical/ee51/guides.py,2088,c533805239e2e0a90a3b8446186ee16c3e47edbd8ddf0400f51c4a57255b9c8c,EE51/hardware/electrical/ee51/guides.py,Exact project member
+EE51,hardware/electrical/ee51/installed.step,1449000,fb60f651db2a8474f051b8b285195f912a20ac623e549e4f6c3b8fc67e62b418,EE51/hardware/electrical/ee51/installed.step,Exact project member
+EE51,hardware/electrical/ee51/limits.py,5922,578fe402997bb87e4f56025df4ff7a5df2a333b550c5fef7a09d51d9923e4ace,EE51/hardware/electrical/ee51/limits.py,Exact project member
+EE51,hardware/electrical/ee51/mass.py,3003,df405430c8389e8797fa164e988e7d31453ae11b84862f8191bbcddfb25640c9,EE51/hardware/electrical/ee51/mass.py,Exact project member
+EE51,hardware/electrical/ee51/protected.step,146342,0be0cd5f574934a0ab888116cc05efd3242e76b79738a4e9bae6c15569f84762,EE51/hardware/electrical/ee51/protected.step,Exact project member
+EE51,hardware/electrical/ee51/protection.md,9590,4ae4ab367f2ff8dc8ec9f12bea79d622f89222d5b2556e5db0e7a6abac55477f,EE51/hardware/electrical/ee51/protection.md,Exact project member
+EE51,hardware/electrical/ee51/replay.md,7482,09385a2d21f221647562c2f2b05ae6a5d1635523d0863933c2e1ef001a37d3e9,,Outside chosen replay or superseded
+EE51,hardware/electrical/ee51/service.md,8854,ee6576c792226c3fa839ae12240304ae84717442777ace09a4f3d4cced8b8985,,Outside chosen replay or superseded
+EE51,hardware/electrical/ee51/sources.md,18286,7cea64144ead7fc4adbab851071345d629c43cfb7d6c107151ce33b65c32685f,EE51/hardware/electrical/ee51/sources.md,Exact project member
+EE51,hardware/electrical/ee51/tables/bay_access.csv,20482,d9362142226c596fd74ff353a0eefd460a8e7852941d8b3de25d6f057f19f903,EE51/hardware/electrical/ee51/tables/bay_access.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/bay_cuts.csv,1346,ebc07ce864014868d15d321e6cd743aacdb53f0478a6058596173be4dfc9320b,EE51/hardware/electrical/ee51/tables/bay_cuts.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/bay_shared.csv,658,7de8d9df5f5429ce7dfac5a05cc907798044dae6691a5df681a833033fc9b22c,EE51/hardware/electrical/ee51/tables/bay_shared.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/bay_split.csv,489,87954853669406bc9d0ab1e0162c2c13cf03f27a30e6234df7e3ed5adca4ad6d,EE51/hardware/electrical/ee51/tables/bay_split.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/changes.csv,4934,903754b5835a9b10ee0e02dfe4d95a13158979d8426a8e633e93caf4357ea33c,EE51/hardware/electrical/ee51/tables/changes.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/checks.csv,10345,b17171f465cb766f98079c207c67a82f44610c0f492db1dcb081fdfb27cd3233,EE51/hardware/electrical/ee51/tables/checks.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/collision.csv,1423,2f8a9789546563eb73d85d422c3d858feddca57e3b8520fd2e62e7fb0b70b0de,EE51/hardware/electrical/ee51/tables/collision.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/components.csv,415955,8d209fe64476cfa433110d5c84376c9d0d08167ac986fba9c7cbc6c511b20fb3,EE51/hardware/electrical/ee51/tables/components.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/energy.csv,85409,26cdabb6fdc7276792d40ded86268f4847533eba833ffa8ca067825e2258625f,EE51/hardware/electrical/ee51/tables/energy.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/host_subtractions.csv,1606,94951ea090e677e2f3956caa3f739e9231db0970da4163eec5f2d1b9af039995,EE51/hardware/electrical/ee51/tables/host_subtractions.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/inrush.csv,1286,fa1d962c621cd9f6df6b229bca27fa54d0e2283fdf956b77ed4331f879723e74,EE51/hardware/electrical/ee51/tables/inrush.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/installed.csv,4252,87dded09fa890831d07d6ced9c77f3f717387568409bc5fb1810ea94375151f1,EE51/hardware/electrical/ee51/tables/installed.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/kits.csv,223,13ca0f7767605e1fc90ece6db2062963ea72767e430d5aac275d40331547232f,EE51/hardware/electrical/ee51/tables/kits.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/levers.csv,1449,48698c69d29417dfc0946a102f50544e70420407fff8b7e0a0ff74f9d4858431,EE51/hardware/electrical/ee51/tables/levers.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/logistics.csv,14104,7890564bc7ab6a9489b7128a9c5d2250fd5a113489bcb0baf6e1340a71907025,EE51/hardware/electrical/ee51/tables/logistics.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/mass.csv,2558,d234f1e25b108ef4e54b3c7085f6271ff118a86c00a637df9de6ba57a78be15e,EE51/hardware/electrical/ee51/tables/mass.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/phases.csv,83069,0faf3ecd92793baabf037366cd94cec9a16b75a09f2ec044ead32f1e6e8d6011,EE51/hardware/electrical/ee51/tables/phases.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/pieces.csv,5829,34dc92251b988965a54f9b7ff611a974ba725ccb9fa6ecd32bc4306a460e1de8,EE51/hardware/electrical/ee51/tables/pieces.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/places.csv,268,6df3e5a3fba79f778d3402ec20482ae3bec3a0b62814339c4cf889c0cbc181ed,EE51/hardware/electrical/ee51/tables/places.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/profile.csv,16178,72f63835f39239022c05264d26c70b9b7eb0ca69babb56503e8b2759d5947069,EE51/hardware/electrical/ee51/tables/profile.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/protected.csv,369,8fafd2ef6d91c3fdf16657ffe6e0f77f23bcd1818d7b6e2aa5df8272d9e196c4,EE51/hardware/electrical/ee51/tables/protected.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/protection.csv,106356,1032e25261bc43b61ff296d488c800ab5de1b3ed577684e494ec5112c6350de8,EE51/hardware/electrical/ee51/tables/protection.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/queue.csv,105313,87532dcc4fe47e15958962640e731c5f23f12dbb1d5a3f7c611115ff252b3e99,EE51/hardware/electrical/ee51/tables/queue.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/regen.csv,4223,a46c7c56eeae133652fe7a777e7ada4dbff3b970d8234e885495b1bb16396e22,EE51/hardware/electrical/ee51/tables/regen.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/regulated.csv,2094,4323b0eb26f7982896f4be420e1349691c562afedd1b3f66264d7571c4bd2f83,EE51/hardware/electrical/ee51/tables/regulated.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/replay.csv,2281,a6bcfe2969a7b68897537e533d4546979e8be4c0da41f5c4c54e6724998b0f07,EE51/hardware/electrical/ee51/tables/replay.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/thermal.csv,1687,042fa3683ef9c6beeec79c08b2ba2e4a3a35c0fcbd272f2bd87c510fcf8c514c,EE51/hardware/electrical/ee51/tables/thermal.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/thermal_fit.csv,402,56aa853bc99dd64751a4fd8da1a292d102f42173f0b3d8b40c424a14a6ab1954,EE51/hardware/electrical/ee51/tables/thermal_fit.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/thresholds.csv,873,0865f73b8e675795d669144279266e7b12ada1b19fcf5558667225a1dec08974,EE51/hardware/electrical/ee51/tables/thresholds.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/transfer.csv,1948,5d0d5623b7d63fdcc06351e4c466deb4f9ed0b0c23165daa8628f3b57d834fd6,EE51/hardware/electrical/ee51/tables/transfer.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/transport.csv,2845,7dec293d18044b89431cf1b1657c5cfa1ba45bc005cd384b1effae334b1f5b12,EE51/hardware/electrical/ee51/tables/transport.csv,Exact project member
+EE51,hardware/electrical/ee51/tables/uninterrupted.csv,3994,5bf340e8513d0728ab68c69d3ab6a5a8d9fc9a987a487b7e3f4eb91c73a875b6,EE51/hardware/electrical/ee51/tables/uninterrupted.csv,Exact project member
+EE51,hardware/electrical/ee51/verify.py,2709,1f370e3690feb5526ecb72e2d79590a0cd3e8f5402edb080b89bfe97233c3f4f,,Outside chosen replay or superseded
+L28,ASSEMBLY.md,12151,820425d2e2bbf2d796d086989788a29c7d7f7cd633bf52c962ddd904dca5ed55,,Outside chosen replay or superseded
+L28,G48-fit.csv,2022,b4d508090d2823020331bc78c76dfc06fb9894b881975dc3e480fb127ec44744,,"Earlier input, alternate or auxiliary table excluded"
+L28,G48-review.zip,2393172,3da493f0112c9baf59879ad09342087c5b19463fd990a6137cbd0b34cd22177a,,Container excluded. Selected CAD separately verified in native and derived.
+L28,G48-signed.csv,3042,522942c080d96be0ef1c4057c7fae0b045ad598f46d6fb73b0b3ade93d97c168,,"Earlier input, alternate or auxiliary table excluded"
+L28,L23-allowance.csv,590,5ae7e8981b1a99a2aea2edd99e50ebb3454ad6a21483ebe00dfbe6e3c59a602f,,"Earlier input, alternate or auxiliary table excluded"
+L28,L23-eye.csv,1250,233c75a2ee9a1f9be173e833067ca35b1341fe75ee97f982ab1032cc9c8f325f,,"Earlier input, alternate or auxiliary table excluded"
+L28,RATINGS.md,8988,72c99dcf82e3d8eae0f0ee2117c54454289bace2adc835ae198db38e53b14eee,L28/RATINGS.md,Exact project member
+L28,README.md,5826,8cef860dc8dae0383b95f1f6477d7ed2e94a04ab49cc1f0575b90d20c0233361,,Outside chosen replay or superseded
+L28,REPLAY.md,5060,dd018246c204842db3d9b6c008b8ff14af68eef99138c941cb2ee3afb7e0a0a9,,Outside chosen replay or superseded
+L28,S48.zip,4393493,488cf7fd5c832dc892840ac345a09b63edd5048c540dabd493db4016da4caa07,,Container excluded. Selected CAD separately verified in native and derived.
+L28,SPARK-1-L28-cuts.png,334684,366eb7ba9ce17d1209dae68cb768d78776e8618efc0ba1f0cb440af90fc55acf,,Illustration excluded
+L28,SPARK-1-L28-pair.png,6306285,f4618448bfcf0097bba523d610faa1b4a0664cc7f6f2927b4e35d366e9478c86,,Illustration excluded
+L28,access.py,2996,b3902627e31e839d9ba4d06c9adf37a8c53fcf772ac3590fcaed2187549a948a,L28/access.py,Exact project member
+L28,adverse.csv,2111,9b6b93141acef9989bb990076a5570c12cca67f5279269e854a25f20b8f94fdf,L28/adverse.csv,Exact project member
+L28,alignment.csv,900,0394680dabda6b070941ded251d210b625d2561297c4aed160e4b166160c5499,L28/alignment.csv,Exact project member
+L28,analysis.py,4401,a8849db6ef8d0dd43ecec4fe2c5be60b43aab2a78d946c06c62d1f97ba3b3983,L28/analysis.py,Exact project member
+L28,anchor.py,2924,f2f6e572c7dcadb995ba9d9dbcf57088fa83a394e1537d3f4b337e535a076e13,L28/anchor.py,Exact project member
+L28,arm-limit.csv,10389,986ce050aa3832734e6175ab9e160c2a8597bc78234fa2f8db1e32355128dec7,L28/arm-limit.csv,Exact project member
+L28,axial.csv,572,4fc1522caca1349bbeb030a617de78a6a220e856cec4cf70377a283a6bc92b33,L28/axial.csv,Exact project member
+L28,bearing.csv,3633,c3e014572486e9313fdcf85a86a6d5ccb34618f610182a897597e0288a512205,L28/bearing.csv,Exact project member
+L28,body.csv,181323,cdddd7cf4a88906143cd1dc67ed8524c94890fce6981d34a1298f32822f6ad28,L28/body.csv,Exact project member
+L28,bounded-gaze.csv,41439,1877cbcf4fc2a737c07518ffdacfa5107da98118309598893cd6ea422767aa10,L28/bounded-gaze.csv,Exact project member
+L28,bounds.py,1806,00a8dfdf9b2dc477c01c4a2d6823a6ea54ed3b39599fb15bb29520e0caa2e7dd,,Outside chosen replay or superseded
+L28,braking.csv,26794,7da5077335496decdeade25efdb83ad3a8e6c73f5c93941bd8d0339a1e7bd7c0,L28/braking.csv,Exact project member
+L28,bundle.py,2384,3bda9bccae842f7d031d28abf93e0cd9e4884609aa4eba4856a4ffa2d0462b86,,Outside chosen replay or superseded
+L28,cable.csv,783,1d5ca22b2150fd9b5f86c9ca4955a2bca57323f01850526de0554640f1335181,L28/cable.csv,Exact project member
+L28,carrier-fit.csv,2787,c0113c22b514bba30c1bbe6d011517942176e0c5da6da6758376d871b3dee35e,L28/carrier-fit.csv,Exact project member
+L28,carrier-mass.csv,14259,d19c1b219ee455b5e76876a321dbacb3dbcdd9112ba6de5751817790d19e773e,L28/carrier-mass.csv,Exact project member
+L28,carrier.py,2496,04194cc6854adcc8932fe740fe66c0a50720c205b855e6ce0b79053579a997b8,L28/carrier.py,Exact project member
+L28,carrier.step,5826247,2e4f1c2d5adc378fcaa4d467912f47920fbebd5cf80cdc76fcdd0e6783ae5a7b,,Alternate or superseded geometry. See native and derived for reviewed solids.
+L28,carrier.txt,997,bd949536850c6d54523f0c697e612f49c0ae03e60349e557b609b5d686736507,,Outside chosen replay or superseded
+L28,carrier.zip,217261,e265002a4f26986a3a7e1a0feff3a620fab40e9de5b73d882991b1ba6e05971c,,Container excluded. Selected CAD separately verified in native and derived.
+L28,case-change.csv,2230,6fefc52feb5ff58c1fca8ea6eb7cc89e8e04ec5254697c64c934a961fae4c24f,L28/case-change.csv,Exact project member
+L28,case-lift.step,229101,c9339f40692912c7a32f300ffc8100e1e2f51bfc70c208dfc273ad3e7074da50,,Alternate or superseded geometry. See native and derived for reviewed solids.
+L28,case-metal.csv,770,90f440a554da2f14574c4833415bb0bd134551c3794b182b54d419f54aa24561,L28/case-metal.csv,Exact project member
+L28,case-ports.csv,1536,b0b92963bb83e57fecdabd11db84356d5fa65d657ffdc4741d1ad96f83b00ad5,L28/case-ports.csv,Exact project member
+L28,case.py,1135,a1fa71edf42a66a24e062ffac044e840cdcf4daa3c822f269f4341fd15975677,L28/case.py,Exact project member
+L28,chassis-turn.csv,1229,f944a0e7f27139a8b56d843ca29f47fc465425c4dff6b1404ef9da2a1178664a,L28/chassis-turn.csv,Exact project member
+L28,clearance.csv,1148,b6edc93e8410c50d1e0fb6d2429219c34f71a395207a2046782d430e0bb4520e,L28/clearance.csv,Exact project member
+L28,close.py,351,3351a78e066a714e98bf5c5af4e800ec47eec30297151e7e0b25c6278eed271a,,Outside chosen replay or superseded
+L28,colors.csv,34322,cf31520c1516dca4c97a3c476f1e7a16c5cdf1ec896a510d48aa4aa2866c3348,,"Earlier input, alternate or auxiliary table excluded"
+L28,copper.csv,4723,abc5252deb8bfd11af3550285f2a30aaf7615b9ff380e419269a6c352e2d79c6,L28/copper.csv,Exact project member
+L28,core.py,2523,4a89ccec864adb154e94616700997e85778080b18112a3153bee53ffe1f5fe0f,,Outside chosen replay or superseded
+L28,cuts.py,4393,df34c52565640f99dd0be735e3f96be52a8edc0c4da9f406ed0c364a7e438d98,,Outside chosen replay or superseded
+L28,cuts.svg,90391,30c26f48d9f67d8848807bd49829c7dfd81dc40a5b2811329ee321f10bec4531,,Illustration excluded
+L28,deck.csv,1770,fae911d66c42b3cb5798c03ad355ea57ec709ba08e620abf785ed4b15fb38c75,L28/deck.csv,Exact project member
+L28,delta.csv,36368,782814ac6ad43b1db34f5b19d676ab017fb35eda68f3701914785e15f12f7b67,L28/delta.csv,Exact project member
+L28,dog-angle.csv,1279,af6edf1c5532c515d12b4bc477d0edeb3a87f28b2c09340cda9994e4e5265e0b,L28/dog-angle.csv,Exact project member
+L28,drive.py,4527,61ce2396dd4dd0718f7b7be1771f9393da1618e562850582d961c0105f8443ba,,Outside chosen replay or superseded
+L28,drivers.csv,17007,f058eaceb6a92594f3e47f5f71e55219f85d4edcaf90ee2fa7aa69aa14810875,L28/drivers.csv,Exact project member
+L28,energy.csv,1427,4dd5117867e0d7c64a506d91faa477f6fd015fe22cc4fd9de52c9a2b69ef3ffa,L28/energy.csv,Exact project member
+L28,eye.csv,1430,7bc019d307751bb77458a5cda7b7b4762f0e2c3109d7e83b556031ff61161e72,L28/eye.csv,Exact project member
+L28,fault.py,289,fff3fd3aec75cc177a0fea7d9d2697fe799c93d3f916a8c733537c37cd122da9,,Outside chosen replay or superseded
+L28,finish.zip,702464,3c0d8e9ef77891a53841ada552a319d69489d1eb0cac730548b44c29092c6833,,Container excluded. Selected CAD separately verified in native and derived.
+L28,fixed-fit.csv,1304,1fdd62887fdf21db89b2a1c1a81c0c93529812a16b915cb043ff856e4fbb4916,L28/fixed-fit.csv,Exact project member
+L28,fixed-tools.csv,1419,2d63fceaa9f32d11801fc0b00b0564c9c0bc0377e580a39af2f9dad21e980315,L28/fixed-tools.csv,Exact project member
+L28,fixed-weight.csv,6228,0a4875c9ff9b248afdd816120839133ba3f0a608311f28c9e4a46bec63eb35da,L28/fixed-weight.csv,Exact project member
+L28,fixed.py,1817,df214f43ee17efcd7a6603882eddbeb066987d41e043c0ee89fdaf116d1a08d3,L28/fixed.py,Exact project member
+L28,frame.py,2477,80efa4616fcb3effa0803cc97d29d3b941035a4c0ac6b0cee648e04d86ce70a8,L28/frame.py,Exact project member
+L28,ground.zip,103550,b687f4a64fa9a8924c33e458dfb675b7c1c884a929467d38f92e138302c463a8,,Container excluded. Selected CAD separately verified in native and derived.
+L28,groups.csv,3510,49a2e7527a55f5be17579cebd6f83b279d8949efc53b187b23ce3df71084fda6,,"Earlier input, alternate or auxiliary table excluded"
+L28,high-lip.csv,1092,1bb4a42b98babe367915c0c730e43732504c18838f54b58d3a55b3a7c34a3ff7,L28/high-lip.csv,Exact project member
+L28,impact.csv,7138,45be830960b22e1bb355bc3f5b53e1261571871313d3d333f3f3a096411a46e3,L28/impact.csv,Exact project member
+L28,in-out.csv,449,642390a5d565162d197fcd2dda6eacee40bbff4993f836ba97d26ece43427675,L28/in-out.csv,Exact project member
+L28,inert.step,3297774,d481aaa373fb0c4e0a8f001f66b58dbe3e6cf4a06015d8d81046c8ef9166be34,,Alternate or superseded geometry. See native and derived for reviewed solids.
+L28,inert.txt,436,041e79703c749a86ea7ef16feb95a1fc288ec526e671fb1360b305c54e694ba2,,Outside chosen replay or superseded
+L28,inert.zip,143529,28b4d9ed087b4ce00f89464967da076c4e70973088e8342d1f918262795843cb,,Container excluded. Selected CAD separately verified in native and derived.
+L28,inputs.csv,2100,d2897080fe2a2211e2c208e400ea90bc9536e1ad0595fe19f5a45d077489687f,,"Earlier input, alternate or auxiliary table excluded"
+L28,inputs.py,1153,4d8102e54f64cabc41f3d8fc85a067311c8dc32a33a2d1fe4c8ce9d189096e32,,Outside chosen replay or superseded
+L28,integrated.csv,92,0941915e4894996129eed799c823e455819b60a45578964d320c8f35aa5ce696,L28/integrated.csv,Exact project member
+L28,integrated.py,1274,7453a5e232f58733458ecdc3f299b9b3d4775a8ec77c854421fd22aaad85d7f1,L28/integrated.py,Exact project member
+L28,items.csv,12289,381966fed1a5e34b12c235f09aa14967465858d0089d06d9bc1813ac37c31953,,"Earlier input, alternate or auxiliary table excluded"
+L28,items.py,2036,361a593d80710dc42ad95edf7541a9fd7074a4419d18994b50e37d24b8b6b07f,,Outside chosen replay or superseded
+L28,joint.csv,95781,b919bb968f4eedffec57120571633324aaed97946e502f48682d3d4da67c706c,L28/joint.csv,Exact project member
+L28,keeper-stock.csv,181,235af425aac1d5346cdc7e363c79082820b8695e88e3f138f81982171701d5f3,L28/keeper-stock.csv,Exact project member
+L28,lands_Y_plate.csv,31105,0eaa9c4993713ebae4ff226491e01082c47d04b8ac2a8f38c8385cf48f6df3ea,L28/lands_Y_plate.csv,Exact project member
+L28,lands_crown.csv,32387,c5a05969b2a9ec0caa623398357534d4d08a16c319a053574844b5987f68f45f,L28/lands_crown.csv,Exact project member
+L28,ledger.csv,204310,305d0bfac6dace4bdf9fcc5121c7c5a93edf7eeb4f5610dd5295d0ce66419274,L28/ledger.csv,Exact project member
+L28,legs.csv,86696,927667878f45f3384a66da7b68917c3720612307600d65bca3f2e6d197f96c36,,"Earlier input, alternate or auxiliary table excluded"
+L28,limited.step,5894715,3c560aec32deb65c8fd4d80e479b45d1f6616db4c1b94a0452e2c91a00de91df,,Alternate or superseded geometry. See native and derived for reviewed solids.
+L28,limited.txt,997,bd949536850c6d54523f0c697e612f49c0ae03e60349e557b609b5d686736507,,Outside chosen replay or superseded
+L28,limited.zip,221063,3a6629ae4ab3aea13113abbbd5949c98ae6db22ac7d5838ada1a9f37fc32b4ab,,Container excluded. Selected CAD separately verified in native and derived.
+L28,locked.step,5894592,de8c29bf6bdac0c40a02bffd9b7548cea93d69dc80fdee5889f3b8aea2a78759,,Alternate or superseded geometry. See native and derived for reviewed solids.
+L28,locked.txt,997,bd949536850c6d54523f0c697e612f49c0ae03e60349e557b609b5d686736507,,Outside chosen replay or superseded
+L28,locked.zip,220989,31dcf66c3eb3e40a29166bdb21ba7459033e69bec0549b4c85fc12e088ef163b,,Container excluded. Selected CAD separately verified in native and derived.
+L28,masks.zip,550267,81737cb50e1684eddcf77ce7691fbb24f8dddd4db22fc341b5977092378284b0,,Container excluded. Selected CAD separately verified in native and derived.
+L28,mass.csv,2495,c5ef52290e9d0177da3a98e4a68952857fa695a92ef7e7079de06353c7841155,L28/mass.csv,Exact project member
+L28,mass.py,2705,255754657ceebe62838747c8adc7902bdbed6b7f91044469369405869140421c,,Outside chosen replay or superseded
+L28,measures.py,615,60d83cba0a24c4c86abec5b463c1e6e8328771affdcef3ae5ac55e4999a906cb,L28/measures.py,Exact project member
+L28,mesh-index.csv,106099,2ac24330f28e117cb60df4100b3443d58dc8d29da4b99edf2926057db33f4a80,L28/mesh-index.csv,Exact project member
+L28,mesh.py,1286,84321535fff61f5d015c197752b04c6dd69d01242cafff6e8c373867710d6f00,,Outside chosen replay or superseded
+L28,mission.csv,21912,9a0e8b17554404050a79cb5895a69d4092f40c6ca01136aee8be3c654d231d35,L28/mission.csv,Exact project member
+L28,motion.py,2658,f0842c8dcd6f94776069e0443a5d9795f7b0340e321b150a71cec7fde1875f2a,L28/motion.py,Exact project member
+L28,neck-fit.csv,2787,c0113c22b514bba30c1bbe6d011517942176e0c5da6da6758376d871b3dee35e,L28/neck-fit.csv,Exact project member
+L28,neck-mass.csv,14257,19603fcf13eea68eb4c390330cf63254570f545693572d827af7e05783398724,L28/neck-mass.csv,Exact project member
+L28,neck.py,3343,b5a63111ef728431ee7b846169a47e804a15fffa073b889804a0d18905bf45a2,,Outside chosen replay or superseded
+L28,neck.zip,217258,70945ddd59b4d18ba63cd59e17718c59ea2a5634865308263e1fcf578ad8eda1,,Container excluded. Selected CAD separately verified in native and derived.
+L28,new-upper.zip,2423660,01a59b2d50428772bb1877e341a27fc97f4be3e605b3caffa6a9dab5739e4279,,Container excluded. Selected CAD separately verified in native and derived.
+L28,options.py,2014,73c883c7e2b381734df6938c91b353db1fe5e1399187c0edbcbad7997e37fe63,L28/options.py,Exact project member
+L28,options.zip,9272,44713096ea65c8e526c1bdbd86520f755afa96148b84fb721b65b58be8cbcc40,,Container excluded. Selected CAD separately verified in native and derived.
+L28,pair.py,2113,1779e552726db670fec24104ead50ec8db429d6ed642729e39da8ec78e000b42,,Outside chosen replay or superseded
+L28,paired.csv,127,8ea19dd6b90d66fb5e0432e64ee624a7392cde4ec2f8e8b6ebe50d5b57b8d25c,L28/paired.csv,Exact project member
+L28,provisions.csv,2925,90496e3c563d5c9803029a3674d673026bac09c9ef758cc8b298d691c2bd8423,L28/provisions.csv,Exact project member
+L28,quality.py,2452,e308805bf804452b46cbad1f997884917795c33325cf54152eb9b0c49820b835,,Outside chosen replay or superseded
+L28,raised-clearance.zip,2423653,8eb6b6cbe7507fdff0f938c950b1191bc02b0774471440100634135af5769d57,,Container excluded. Selected CAD separately verified in native and derived.
+L28,rotating.csv,213,7b34a00944c13e0670f1022d2371f394512daec5648d79e990c98b2ae8702635,L28/rotating.csv,Exact project member
+L28,roundtrip.csv,1592,54e0bb9f225d476d63a4597848ad883dc003af424b48702570d465819de5e98b,L28/roundtrip.csv,Exact project member
+L28,seat-access.csv,9208,80ab4bc7e38ca91e0661d5aab3eeab2e9fa7aa44295a6a1378abfcefdce3072a,L28/seat-access.csv,Exact project member
+L28,seat-remove.csv,2017,8244e6a5e562dcf4d8aff97d8699f7d7bd36c50cfafbf131974d1472d8f44076,L28/seat-remove.csv,Exact project member
+L28,seat.py,1055,ddbea1a2acec98c9e8d6a0fae78a6fcb71df3fdd2cf8391bd49f3c632f7f4bfb,L28/seat.py,Exact project member
+L28,shock.csv,973,0543a64254a9bf7064ebe23c6e5a883331ba8afbe962c6bfdf1803dbc7327d5e,L28/shock.csv,Exact project member
+L28,sleeve.csv,2512,682a59d8789bfee1f1506a19cbd8a6ed9a42a4354ad4b4c251624c02352d3fa4,L28/sleeve.csv,Exact project member
+L28,snapshot.csv,3467,8f8dc032a290b8324d5d93c1fc72530c708270f0bda0986203ab423b55cffe05,,"Earlier input, alternate or auxiliary table excluded"
+L28,snapshot.py,1312,e426192254af587ef9375778ce7392b9b73310688c6de120c02e7144b8ec3065,,Outside chosen replay or superseded
+L28,station-grip.csv,1094,ffe5e36200700c44586445381f3ec33a0c6f1c160b725e9193a9305402943c80,L28/station-grip.csv,Exact project member
+L28,station.zip,1615580,07aa571a30bb0b7ca1c4cf2b386ceea331f9e6bfc74727e57473f163c58493fb,,Container excluded. Selected CAD separately verified in native and derived.
+L28,step0.csv,1894,3cfe465686348df08d06592490b9d7522a6c9d2ffcad2eaccea1546e4368cd12,L28/step0.csv,Exact project member
+L28,step1.csv,2820,e84b7657cc8bd7735b7bb7f264ebfeecfbf0a05cdb74d86b7c48519a5fb9323c,L28/step1.csv,Exact project member
+L28,studio.py,12066,cecceceae14c390832c12701867562b08af5857cb05c0a87c4980462a22458ba,,Outside chosen replay or superseded
+L28,surfaces.csv,101863,4478b412ea7dba9755f04e0d2ca961b455260edb39d02bb3c145e012e90c4c65,,"Earlier input, alternate or auxiliary table excluded"
+L28,surround.csv,6343,ce3ff6032f9f4c93e54c08f73980fa2373cd7d2c09fc1231928707a783f6f318,L28/surround.csv,Exact project member
+L28,surround.py,1276,a043dd1ee5ee81107cdf1013b0ae0514053d2c91605554fc5f71f23e7ffbb945,,Outside chosen replay or superseded
+L28,survey.py,554,7f3dd3b6f64a8524dc5632d08cf8d68fcb6535ae85cb7d0b890abf4cf178ba02,,Outside chosen replay or superseded
+L28,tools.csv,3934,56564f1e6373fb66a57ec5025fee57242c30485aec75ae3e49616949f6ccce23,L28/tools.csv,Exact project member
+L28,transport.csv,2828,059bff37902e9561a33db49ecd42a4f3af5051740eb93d4984444e6dc4bfe1a1,L28/transport.csv,Exact project member
+L28,trial.py,4523,30abaa8710510150b0135e1247b30fe34a508630619f275625145f64fddd3a12,L28/trial.py,Exact project member
+L28,turning.csv,40199,7170a5082a6252db8e1472a18facb3248c8245544edabd450835495b670238e9,L28/turning.csv,Exact project member
+L28,upper.csv,6268,b568054f502e12306d37f7c358baba2e62011693039a81a2f0844638f73a2b64,L28/upper.csv,Exact project member
+L28,upper.zip,2339869,cc1510fa31f606a7bc554952e9540f680d0c535e24c8c8016f5b1df99afef255,,Container excluded. Selected CAD separately verified in native and derived.
+L28,vehicle-fixed.zip,4403125,fad3b7a4ca0d0a6aef400fef14988a12a5f46db63e450063ed93989044c071ec,,Container excluded. Selected CAD separately verified in native and derived.
+L28,vehicle.zip,4479663,09765d334f30704f23ec51949ddc704b6a045945234da24cb80b0a7f7e2ca305,,Container excluded. Selected CAD separately verified in native and derived.
+L28,verify.py,1204,6e0898e10a141199908f424f84417bfd080c7d2b44ce8aca467b5b49f7e5c1c4,,Outside chosen replay or superseded
+L28,voltage.csv,130,0c1a51a3b66c35fbe04386a48eb8789bcae5b75f01b66f7fed2704de7366160d,L28/voltage.csv,Exact project member
+L28,waterfall.csv,1677,5dc48e7a7d768cc3c769e244c5562e491aa09b174cc89f386c3b13e29575add6,L28/waterfall.csv,Exact project member

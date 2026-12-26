@@ -1,0 +1,623 @@
+label,key,other,mm3,hit,release
+D_seated dock,D_beam-15,D_floor,0,0,0
+D_seated dock,D_beam15,D_floor,0,0,0
+D_seated dock,D_stop0_-83,D_rail_foot-83_246,0,0,0
+D_seated dock,D_stop0_-83,D_catch-83,0,0,0
+D_seated dock,D_stop0_83,D_rail_foot83_246,0,0,0
+D_seated dock,D_stop0_83,D_catch83,0,0,0
+D_tools,D_latch_M5_0,D_mouth0,0,0,0
+D_tools,D_latch_M5_1,D_mouth1,0,0,0
+D_screws,D_toe_M4_-47,D_wing-47,0,0,0
+D_screws,D_toe_M4_-47,D_floor,0,0,0
+D_screws,D_toe_M4_-47,D_toe-47,0,0,0
+D_screws,D_toe_M4_47,D_wing47,0,0,0
+D_screws,D_toe_M4_47,D_floor,0,0,0
+D_screws,D_toe_M4_47,D_toe47,0,0,0
+D_screws,D_latch_M5_0,D_guide0,0,0,0
+D_screws,D_latch_M5_0,D_floor,0,0,0
+D_screws,D_latch_M5_0,D_latch0,0,0,0
+D_screws,D_latch_M5_1,D_guide1,0,0,0
+D_screws,D_latch_M5_1,D_floor,0,0,0
+D_screws,D_latch_M5_1,D_latch1,0,0,0
+D_screws,D_toe_M4_-47,D_toe-47,0,0,0
+D_screws,D_toe_M4_47,D_toe47,0,0,0
+D_screws,D_latch_M5_0,D_guide0,0,0,0
+D_screws,D_latch_M5_0,D_latch0,0,0,0
+D_screws,D_latch_M5_1,D_guide1,0,0,0
+D_screws,D_latch_M5_1,D_latch1,0,0,0
+D_screws,D_latch_M5_0,D_mouth0,0,0,0
+D_screws,D_latch_M5_1,D_mouth1,0,0,0
+D_screws,D_latch_M5_0,D_mouth0,0,0,0
+D_screws,D_latch_M5_1,D_mouth1,0,0,0
+D_screws,D_latch_M5_0,D_mouth0,0,0,0
+D_screws,D_latch_M5_1,D_mouth1,0,0,0
+D_stops,D_toe-47,D_wing-47,0,0,0
+D_stops,D_toe-47,D_floor,0,0,0
+D_stops,D_toe-47,D_sled,0,0,0
+D_stops,D_toe47,D_wing47,0,0,0
+D_stops,D_toe47,D_floor,0,0,0
+D_stops,D_toe47,D_sled,0,0,0
+D_stops,D_latch0,D_guide0,0,0,0
+D_stops,D_latch0,D_floor,0,0,0
+D_stops,D_latch0,D_sled,0,0,0
+D_stops,D_latch1,D_guide1,0,0,0
+D_stops,D_latch1,D_floor,0,0,0
+D_stops,D_latch1,D_sled,0,0,0
+D_stops,D_latch0,D_guide0,0,0,0
+D_stops,D_latch1,D_guide1,0,0,0
+D_stops,D_latch0,D_guide0,0,0,0
+D_stops,D_latch1,D_guide1,0,0,0
+D_blade entry,D_beam-15,D_floor,0,0,0
+D_blade entry,D_beam15,D_floor,0,0,0
+D_blade entry,D_beam-15,D_floor,0,0,0
+D_blade entry,D_beam15,D_floor,0,0,0
+D_blade entry,D_beam-15,D_floor,0,0,0
+D_blade entry,D_beam15,D_floor,0,0,0
+D_blade entry,D_beam-15,D_floor,0,0,0
+D_blade entry,D_beam15,D_floor,0,0,0
+D_lifted,D_beam-15,D_floor,0,0,0
+D_lifted,D_beam15,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base01_-8,D_floor,0,0,0
+D_draw,D_M3base01_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_M3base11_-8,D_floor,0,0,0
+D_draw,D_M3base11_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap01,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,D_strap11,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base01_-8,D_floor,0,0,0
+D_draw,D_M3base01_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_M3base11_-8,D_floor,0,0,0
+D_draw,D_M3base11_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap01,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,D_strap11,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot151,D_floor,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,foot188,D_floor,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,D_pad,D_floor,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,pack_in_foam,D_floor,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_capped,D_guide1,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,foot188,D_guide1,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_back,D_guide1,0,0,0
+D_draw,D_back,D_floor,0,0,0
+D_draw,D_M3base00_-8,D_floor,0,0,0
+D_draw,D_M3base00_8,D_floor,0,0,0
+D_draw,D_M3base10_-8,D_floor,0,0,0
+D_draw,D_M3base10_8,D_floor,0,0,0
+D_draw,D_pad,D_guide0,0,0,0
+D_draw,pack_in_foam,D_guide0,0,0,0
+D_draw,D_strap00,D_floor,0,0,0
+D_draw,D_strap10,D_floor,0,0,0
+D_draw,charge_tail,D_guide1,0,0,0
+D_draw,D_sled,D_guide0,0,0,0
+D_draw,D_sled,D_guide1,0,0,0
+D_draw,D_sled,D_floor,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_draw,D_strap11,D_stop0_83,0,0,0
+D_draw,D_sled,D_mouth0,0,0,0
+D_draw,D_sled,D_mouth1,0,0,0
+D_anti_return,D_stop1_-83,D_catch-83,0,0,0
+D_anti_return,D_stop1_83,D_catch83,0,0,0
+D_pin tool,D_stop0_83,D_strap11,48.61680062,1,0
+D_arrest,D_M3base10_-8,D_stop1_83,0,0,0
+D_arrest,D_strap10,D_stop1_83,269.19361393,1,0
+D_arrest,D_sled,D_stop1_-83,10.8794821,1,0
+D_arrest,D_sled,D_stop1_83,10.85630647,1,0
+D_arrest,D_M3base11_-8,D_stop0_83,0,0,0
+D_arrest,D_strap11,D_stop0_83,269.19361393,1,0
+D_arrest,D_sled,D_stop0_-83,10.8794821,1,0
+D_arrest,D_sled,D_stop0_83,10.85630648,1,0
+D_floor loss,D_sled,D_mouth0,0,0,0
+D_floor loss,D_sled,D_mouth1,0,0,0
+D_floor loss,D_M3base10_-8,D_catch83,17.95210762,1,0
+D_floor loss,D_M3base10_8,D_catch83,1.71687174,1,0
+D_floor loss,D_M3base11_-8,D_catch83,17.95210762,1,0
+D_floor loss,D_M3base11_8,D_catch83,1.71687174,1,0
+D_floor loss,D_sled,D_mouth0,0,0,0
+D_floor loss,D_sled,D_mouth1,0,0,0
+D_floor loss,D_sled,D_catch-83,1612.8,1,0
+D_floor loss,D_sled,D_catch83,1563.43085591,1,0
+D_floor loss,D_M3base10_-8,D_catch83,30.78027762,1,0
+D_floor loss,D_M3base10_8,D_catch83,1.91683251,1,0
+D_floor loss,D_M3base11_-8,D_catch83,30.78027762,1,0
+D_floor loss,D_M3base11_8,D_catch83,1.91683251,1,0
+D_floor loss,D_sled,D_mouth0,0,0,0
+D_floor loss,D_sled,D_mouth1,0,0,0
+D_floor loss,D_sled,D_catch-83,3916.8,1,0
+D_floor loss,D_sled,D_catch83,3832.33205044,1,0
+D_floor loss,D_M3base10_-8,D_catch83,44.91744456,1,0
+D_floor loss,D_M3base10_8,D_catch83,1.91683251,1,0
+D_floor loss,D_M3base11_-8,D_catch83,44.91744456,1,0
+D_floor loss,D_M3base11_8,D_catch83,1.91683251,1,0
+D_floor loss,D_pad,D_catch-83,1344.0,1,0
+D_floor loss,D_pad,D_catch83,1344.0,1,0
+D_floor loss,D_strap10,D_catch83,112.65199157,1,0
+D_floor loss,D_strap11,D_catch83,112.65199157,1,0
+D_floor loss,D_sled,D_mouth0,0,0,0
+D_floor loss,D_sled,D_mouth1,0,0,0
+D_floor loss,D_sled,D_catch-83,6912.0,1,0
+D_floor loss,D_sled,D_catch83,6803.81721469,1,0
+U_seated dock,U_beam-15,U_floor,0,0,0
+U_seated dock,U_beam15,U_floor,0,0,0
+U_seated dock,U_stop0_-83,U_rail_foot-83_246,0,0,0
+U_seated dock,U_stop0_-83,U_catch-83,0,0,0
+U_seated dock,U_stop0_83,U_rail_foot83_246,0,0,0
+U_seated dock,U_stop0_83,U_catch83,0,0,0
+U_tools,U_latch_M5_0,U_mouth0,0,0,0
+U_tools,U_latch_M5_1,U_mouth1,0,0,0
+U_screws,U_toe_M4_-47,U_wing-47,0,0,0
+U_screws,U_toe_M4_-47,U_toe-47,0,0,0
+U_screws,U_toe_M4_47,U_wing47,0,0,0
+U_screws,U_toe_M4_47,U_toe47,0,0,0
+U_screws,U_latch_M5_0,U_guide0,0,0,0
+U_screws,U_latch_M5_0,U_floor,0,0,0
+U_screws,U_latch_M5_0,U_latch0,0,0,0
+U_screws,U_latch_M5_1,U_guide1,0,0,0
+U_screws,U_latch_M5_1,U_floor,0,0,0
+U_screws,U_latch_M5_1,U_latch1,0,0,0
+U_screws,U_toe_M4_-47,U_toe-47,0,0,0
+U_screws,U_toe_M4_47,U_toe47,0,0,0
+U_screws,U_latch_M5_0,U_guide0,0,0,0
+U_screws,U_latch_M5_0,U_latch0,0,0,0
+U_screws,U_latch_M5_1,U_guide1,0,0,0
+U_screws,U_latch_M5_1,U_latch1,0,0,0
+U_screws,U_latch_M5_0,U_mouth0,0,0,0
+U_screws,U_latch_M5_1,U_mouth1,0,0,0
+U_screws,U_latch_M5_0,U_mouth0,0,0,0
+U_screws,U_latch_M5_1,U_mouth1,0,0,0
+U_screws,U_latch_M5_0,U_mouth0,0,0,0
+U_screws,U_latch_M5_1,U_mouth1,0,0,0
+U_stops,U_toe-47,U_wing-47,0,0,0
+U_stops,U_toe-47,U_floor,0,0,0
+U_stops,U_toe-47,U_pan,0,0,0
+U_stops,U_toe47,U_wing47,0,0,0
+U_stops,U_toe47,U_floor,0,0,0
+U_stops,U_toe47,U_pan,0,0,0
+U_stops,U_latch0,U_guide0,0,0,0
+U_stops,U_latch0,U_floor,0,0,0
+U_stops,U_latch0,U_pan,0,0,0
+U_stops,U_latch1,U_guide1,0,0,0
+U_stops,U_latch1,U_floor,0,0,0
+U_stops,U_latch1,U_pan,0,0,0
+U_stops,U_latch0,U_guide0,0,0,0
+U_stops,U_latch1,U_guide1,0,0,0
+U_stops,U_latch0,U_guide0,0,0,0
+U_stops,U_latch1,U_guide1,0,0,0
+U_blade entry,U_beam-15,U_floor,0,0,0
+U_blade entry,U_beam15,U_floor,0,0,0
+U_blade entry,U_beam-15,U_floor,0,0,0
+U_blade entry,U_beam15,U_floor,0,0,0
+U_blade entry,U_beam-15,U_floor,0,0,0
+U_blade entry,U_beam15,U_floor,0,0,0
+U_blade entry,U_beam-15,U_floor,0,0,0
+U_blade entry,U_beam15,U_floor,0,0,0
+U_blade entry,U_beam-15,U_floor,0,0,0
+U_blade entry,U_beam15,U_floor,0,0,0
+U_lifted,U_beam-15,U_floor,0,0,0
+U_lifted,U_beam15,U_floor,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base01_-8,U_floor,0,0,0
+U_draw,U_M3base01_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_M3base11_-8,U_floor,0,0,0
+U_draw,U_M3base11_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap01,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_strap11,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_lock189,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base01_-8,U_floor,0,0,0
+U_draw,U_M3base01_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_M3base11_-8,U_floor,0,0,0
+U_draw,U_M3base11_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap01,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_strap11,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_lock189,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_lock189,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_lock189,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_foot149_-268,U_floor,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_foot189_-268,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_guard,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_foot189_-268,U_guide1,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_XT60,U_guide1,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_foot149_-232,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_foot189_-232,U_guide1,0,0,0
+U_draw,U_foot189_-232,U_floor,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_back,U_guide1,0,0,0
+U_draw,U_back,U_floor,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_pad,U_floor,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_foam,U_floor,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_chg_exit,U_guide1,0,0,0
+U_draw,U_M3base00_-8,U_floor,0,0,0
+U_draw,U_M3base00_8,U_floor,0,0,0
+U_draw,U_M3base10_-8,U_floor,0,0,0
+U_draw,U_M3base10_8,U_floor,0,0,0
+U_draw,U_pad,U_guide0,0,0,0
+U_draw,U_strap00,U_floor,0,0,0
+U_draw,U_strap10,U_floor,0,0,0
+U_draw,U_foam,U_guide0,0,0,0
+U_draw,U_pan,U_guide0,0,0,0
+U_draw,U_pan,U_guide1,0,0,0
+U_draw,U_pan,U_floor,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_draw,U_strap11,U_stop0_83,0,0,0
+U_draw,U_pan,U_mouth0,0,0,0
+U_draw,U_pan,U_mouth1,0,0,0
+U_anti_return,U_stop1_-83,U_rail_foot-83_49,0,0,0
+U_anti_return,U_stop1_-83,U_catch-83,0,0,0
+U_anti_return,U_stop1_83,U_rail_foot83_49,0,0,0
+U_anti_return,U_stop1_83,U_catch83,0,0,0
+U_pin tool,U_stop0_83,U_strap11,48.61680062,1,0
+U_arrest,U_M3base10_-8,U_stop1_83,0,0,0
+U_arrest,U_strap10,U_stop1_83,269.19361393,1,0
+U_arrest,U_pan,U_stop1_-83,10.8794821,1,0
+U_arrest,U_pan,U_stop1_83,10.85630646,1,0
+U_arrest,U_M3base11_-8,U_stop0_83,0,0,0
+U_arrest,U_strap11,U_stop0_83,269.19361393,1,0
+U_arrest,U_pan,U_stop0_-83,10.8794821,1,0
+U_arrest,U_pan,U_stop0_83,10.85630654,1,0
+U_floor loss,U_pan,U_mouth0,0,0,0
+U_floor loss,U_pan,U_mouth1,0,0,0
+U_floor loss,U_M3base10_-8,U_catch83,17.95210762,1,0
+U_floor loss,U_M3base10_8,U_catch83,1.71687174,1,0
+U_floor loss,U_M3base11_-8,U_catch83,17.95210762,1,0
+U_floor loss,U_M3base11_8,U_catch83,1.71687174,1,0
+U_floor loss,U_pan,U_mouth0,0,0,0
+U_floor loss,U_pan,U_mouth1,0,0,0
+U_floor loss,U_pan,U_catch-83,2620.8,1,0
+U_floor loss,U_pan,U_catch83,2571.43085593,1,0
+U_floor loss,U_M3base10_-8,U_catch83,30.78027762,1,0
+U_floor loss,U_M3base10_8,U_catch83,1.91683251,1,0
+U_floor loss,U_M3base11_-8,U_catch83,30.78027762,1,0
+U_floor loss,U_M3base11_8,U_catch83,1.91683251,1,0
+U_floor loss,U_pan,U_mouth0,0,0,0
+U_floor loss,U_pan,U_mouth1,0,0,0
+U_floor loss,U_pan,U_catch-83,6364.8,1,0
+U_floor loss,U_pan,U_catch83,6280.33205045,1,0
+U_floor loss,U_M3base10_-8,U_catch83,44.91744456,1,0
+U_floor loss,U_M3base10_8,U_catch83,1.91683251,1,0
+U_floor loss,U_M3base11_-8,U_catch83,44.91744456,1,0
+U_floor loss,U_M3base11_8,U_catch83,1.91683251,1,0
+U_floor loss,U_pad,U_catch-83,2352.0,1,0
+U_floor loss,U_pad,U_catch83,2352.0,1,0
+U_floor loss,U_strap10,U_catch83,112.65199157,1,0
+U_floor loss,U_strap11,U_catch83,112.65199157,1,0
+U_floor loss,U_pan,U_mouth0,0,0,0
+U_floor loss,U_pan,U_mouth1,0,0,0
+U_floor loss,U_pan,U_catch-83,11232.0,1,0
+U_floor loss,U_pan,U_catch83,11123.8172147,1,0

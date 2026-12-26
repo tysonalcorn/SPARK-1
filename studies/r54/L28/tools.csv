@@ -1,0 +1,81 @@
+stage,part,possible,near,blocks,against,release
+early_driver,neck0BL_,73,0,0,[],0
+early_lower,neck0BL_,73,0,0,[],0
+early_insert,neck0BL_,73,2,0,[],0
+late_driver,neck0BL_,765,17,7,"[('H9_skin_nut_5_0', 24.103464), ('H9_panel_5', 401.905131), ('S5_lower', 1.499294), ('H12_M3_5_0', 46.447704), ('J24_boss2', 106.539617), ('L2_panel', 362.91654), ('fixed_crown', 1785.360169)]",0
+late_lower,neck0BL_,765,0,0,[],0
+early_driver,end0BL_,40,0,0,[],0
+early_lower,end0BL_,40,0,0,[],0
+early_insert,end0BL_,40,2,0,[],0
+late_driver,end0BL_,765,2,0,[],0
+late_lower,end0BL_,765,0,0,[],0
+early_driver,neck0BR_,73,0,0,[],0
+early_lower,neck0BR_,73,0,0,[],0
+early_insert,neck0BR_,73,2,0,[],0
+late_driver,neck0BR_,765,22,6,"[('H9_skin_nut_7_0', 21.430695), ('H9_panel_7', 413.05684), ('H12_M3_7_0', 34.597419), ('J24_boss3', 106.539617), ('L3_panel', 362.919599), ('fixed_crown', 1152.534677)]",0
+late_lower,neck0BR_,765,0,0,[],0
+early_driver,end0BR_,40,0,0,[],0
+early_lower,end0BR_,40,0,0,[],0
+early_insert,end0BR_,40,2,0,[],0
+late_driver,end0BR_,765,0,0,[],0
+late_lower,end0BR_,765,0,0,[],0
+early_driver,neck0AL_,73,0,0,[],0
+early_lower,neck0AL_,73,0,0,[],0
+early_insert,neck0AL_,73,2,0,[],0
+late_driver,neck0AL_,765,14,6,"[('H9_skin_nut_3_0', 21.430695), ('H9_panel_3', 413.05684), ('H12_M3_3_0', 34.597419), ('J24_boss1', 106.539617), ('L1_panel', 362.913907), ('fixed_crown', 1790.800156)]",0
+late_lower,neck0AL_,765,0,0,[],0
+early_driver,end0AL_,40,0,0,[],0
+early_lower,end0AL_,40,0,0,[],0
+early_insert,end0AL_,40,2,0,[],0
+late_driver,end0AL_,765,0,0,[],0
+late_lower,end0AL_,765,0,0,[],0
+early_driver,neck0AR_,73,0,0,[],0
+early_lower,neck0AR_,73,0,0,[],0
+early_insert,neck0AR_,73,2,0,[],0
+late_driver,neck0AR_,765,14,6,"[('H9_skin_nut_1_1', 21.430695), ('C7_blind_panel', 413.05684), ('H12_M3_1_1', 34.597419), ('J24_boss0', 106.539617), ('L0_panel', 362.915446), ('fixed_crown', 1152.534672)]",0
+late_lower,neck0AR_,765,0,0,[],0
+early_driver,end0AR_,40,0,0,[],0
+early_lower,end0AR_,40,0,0,[],0
+early_insert,end0AR_,40,2,0,[],0
+late_driver,end0AR_,765,0,0,[],0
+late_lower,end0AR_,765,0,0,[],0
+early_driver,direct1BL_,101,0,0,[],0
+early_lower,direct1BL_,101,0,0,[],0
+early_insert,direct1BL_,101,4,0,[],0
+late_driver,direct1BL_,765,14,7,"[('H9_Halo_carrier', 1455.851332), ('H9_Halo_LED_18', 13.371203), ('H9_Halo_LED_19', 27.5), ('H9_Halo_LED_20', 19.675567), ('H9_Halo_diffuser_diaphragm', 49.20446), ('H9_Halo_rim_bead', 42.50456), ('S5_upper', 1759.642022)]",0
+late_lower,direct1BL_,765,0,0,[],0
+early_driver,end1BL_,40,0,0,[],0
+early_lower,end1BL_,40,0,0,[],0
+early_insert,end1BL_,40,2,0,[],0
+late_driver,end1BL_,765,2,0,[],0
+late_lower,end1BL_,765,0,0,[],0
+early_driver,direct1BR_,101,0,0,[],0
+early_lower,direct1BR_,101,0,0,[],0
+early_insert,direct1BR_,101,4,0,[],0
+late_driver,direct1BR_,765,17,1,"[('H9_panel_7', 1759.662094)]",0
+late_lower,direct1BR_,765,0,0,[],0
+early_driver,end1BR_,40,0,0,[],0
+early_lower,end1BR_,40,0,0,[],0
+early_insert,end1BR_,40,2,0,[],0
+late_driver,end1BR_,765,3,3,"[('H9_IR_lip', 873.364529), ('H9_S04_visor', 272.962528), ('P6_cup', 579.081531)]",0
+late_lower,end1BR_,765,0,0,[],0
+early_driver,direct1AL_,101,0,0,[],0
+early_lower,direct1AL_,101,0,0,[],0
+early_insert,direct1AL_,101,4,0,[],0
+late_driver,direct1AL_,765,2,1,"[('H9_panel_3', 1759.660853)]",0
+late_lower,direct1AL_,765,0,0,[],0
+early_driver,end1AL_,40,0,0,[],0
+early_lower,end1AL_,40,0,0,[],0
+early_insert,end1AL_,40,2,0,[],0
+late_driver,end1AL_,765,0,0,[],0
+late_lower,end1AL_,765,0,0,[],0
+early_driver,direct1AR_,101,0,0,[],0
+early_lower,direct1AR_,101,0,0,[],0
+early_insert,direct1AR_,101,4,0,[],0
+late_driver,direct1AR_,765,3,1,"[('C7_blind_panel', 1759.658235)]",0
+late_lower,direct1AR_,765,0,0,[],0
+early_driver,end1AR_,40,0,0,[],0
+early_lower,end1AR_,40,0,0,[],0
+early_insert,end1AR_,40,2,0,[],0
+late_driver,end1AR_,765,3,3,"[('H9_IR_lip', 873.362698), ('H9_S04_visor', 272.962531), ('P6_cup', 579.085838)]",0
+late_lower,end1AR_,765,0,0,[],0

@@ -1,0 +1,33 @@
+alternate solids 2335
+GL_ hub [196.0, 256.0] ring [256.8, 258.0] end [260.4, 263.4] play 0.3 ring lost 3.9
+outward, panel gap, ring hit, cap hit, journal hit 0 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 0.3 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.89 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.9 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.91 4.3737 0 2.1046 0
+bore radial fit, wheel v shaft clash with 0.05 mm transverse offset 0.0 59.99994
+module kg 1.9009794075362803
+GR_ hub [196.0, 256.0] ring [256.8, 258.0] end [260.4, 263.4] play 0.3 ring lost 3.9
+outward, panel gap, ring hit, cap hit, journal hit 0 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 0.3 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.89 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.9 4.3737 0 0 0
+outward, panel gap, ring hit, cap hit, journal hit 3.91 4.3737 0 2.1046 0
+bore radial fit, wheel v shaft clash with 0.05 mm transverse offset 0.0 59.99994
+module kg 1.9009794075362803
+stationary parked kg, f, ideal rear mu, proportional rear mu, adverse rear mu, tip g, demand Nm, with equal front share Nm, passive mu 99.26398933 0.59967 0.475982 0.468433 0.102753 0.418878 33.266104 21.5263 0.706762
+yaw comparison parked kg, f, ideal rear mu, proportional rear mu, adverse rear mu, tip g, demand Nm, with equal front share Nm, passive mu 103.03976034 0.597278 0.471267 0.464357 0.101417 0.398836 34.431868 22.285602 0.712782
+pooled passes at mu rear=.6 21 of 72 limits 0.3523548196181316 0.6482733210843984
+proportional passes at mu rear=.6 14 of 72 limits 0.32689165574125845 0.6482671051063971
+extreme passes at mu rear=.6 0 of 72 limits 0.0 0.402447214164388
+tip threshold g range 0.333548855192654 0.4858707295982286 below 0.6 72
+6.35 + gap worst, ideal equal sharing and rear grip [37.70610801 24.52278837  0.91789634]
+maximum sample torque from prior 37.70610801
+limiting minimum grade/static front fraction at conditional mu .6 0.6455182709330138
+stationary pivot requires >= x, min x nominal with 24 mm sensitivity, tip onset there, 0.60g level max nominal x before tip at +24 45.124165166335615 69.12416516633562 0.22940691091638624 -64.75676945199999
+nominal tip speed loss over .05 s, illustrative only 0.2053897355887981
+yaw comparison pivot requires >= x, min x nominal with 24 mm sensitivity, tip onset there, 0.60g level max nominal x before tip at +24 45.124165166335615 69.12416516633562 0.21713293783198082 -77.00947869399997
+nominal tip speed loss over .05 s, illustrative only 0.19556234764007968
+host unilateral cases, nonzero missing torque, translation, favorable lateral balance 3888 3888 3308 3306
+min, max individual L/R demand Nm, twice maximum 0.43832312598341994 3.0343478291166734 6.068695658233347
+minimum and maximum available front tire torque Nm 0.0 25.78671269365361

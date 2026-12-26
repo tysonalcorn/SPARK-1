@@ -1,0 +1,289 @@
+model,check,n,pool,candidates,clashes,release
+Sbody,installed,49,2164,129,0,0
+Sbody,internal,49,49,65,0,0
+Sbody,D_lock255 driver,1,2201,0,0,0
+Sbody,D_lock269 driver,1,2201,0,0,0
+Sbody,D_lock255 protected_driver,1,2199,0,0,0
+Sbody,D_lock269 protected_driver,1,2199,0,0,0
+Sbody,D protected,4,2195,6,0,0
+Sbody,D protected internal,4,4,3,0,0
+Sbody,D remove_gate 0,1,2198,4,0,0
+Sbody,D cover 0,1,2196,4,0,0
+Sbody,D depart 0,3,2196,8,0,0
+Sbody,D remove_gate 2,1,2198,4,0,0
+Sbody,D cover 2,1,2196,4,0,0
+Sbody,D depart 2,3,2196,8,0,0
+Sbody,D remove_gate 6,1,2198,4,0,0
+Sbody,D cover 6,1,2196,4,0,0
+Sbody,D depart 6,3,2196,8,0,0
+Sbody,D remove_gate 12,1,2198,4,0,0
+Sbody,D cover 12,1,2196,3,0,0
+Sbody,D depart 12,3,2196,8,0,0
+Sbody,D remove_gate 24,1,2198,3,0,0
+Sbody,D cover 24,1,2196,3,0,0
+Sbody,D depart 24,3,2196,7,0,0
+Sbody,D remove_gate 36,1,2198,2,0,0
+Sbody,D cover 36,1,2196,3,0,0
+Sbody,D depart 36,3,2196,6,0,0
+Sbody,D remove_gate 48,1,2198,0,0,0
+Sbody,D cover 48,1,2196,0,0,0
+Sbody,D depart 48,3,2196,4,0,0
+Sbody,D remove_gate 64,1,2198,0,0,0
+Sbody,D cover 64,1,2196,0,0,0
+Sbody,D depart 64,3,2196,2,0,0
+Sbody,D remove_gate 88,1,2198,0,0,0
+Sbody,D cover 88,1,2196,0,0,0
+Sbody,D depart 88,3,2196,0,0,0
+Sbody,D remove_gate 110,1,2198,0,0,0
+Sbody,D cover 110,1,2196,0,0,0
+Sbody,D depart 110,3,2196,0,0,0
+Sbody,D remove_gate 144,1,2198,0,0,0
+Sbody,D cover 144,1,2196,0,0,0
+Sbody,D depart 144,3,2196,0,0,0
+Sbody,D travel 0,3,2195,7,0,0
+Sbody,D travel 8,3,2195,7,0,0
+Sbody,D travel 16,4,2196,8,0,0
+Sbody,D travel 20,4,2196,9,0,0
+Sbody,D travel 24,4,2196,9,0,0
+Sbody,D travel 26,4,2196,9,0,0
+Sbody,D travel 28,4,2196,9,2,0
+Sbody,D lateral 0 stroke 0,3,2195,7,0,0
+Sbody,D lateral 0 stroke 24,3,2195,8,0,0
+Sbody,D lateral 1 stroke 0,3,2195,7,0,0
+Sbody,D lateral 1 stroke 24,3,2195,8,0,0
+Sbody,D lateral 2 stroke 0,3,2195,7,0,0
+Sbody,D lateral 2 stroke 24,3,2195,8,0,0
+Sbody,D lateral -2 stroke 0,3,2195,7,1,0
+Sbody,D lateral -2 stroke 24,3,2195,8,0,0
+Sbody,D lateral -3 stroke 0,3,2195,7,1,0
+Sbody,D lateral -3 stroke 24,3,2195,8,0,0
+Sbody,D lateral -4 stroke 0,3,2195,7,1,0
+Sbody,D lateral -4 stroke 24,3,2195,8,1,0
+Sbody,legacy unrelieved -2 stroke 0,3,1,3,1,0
+Sbody,legacy unrelieved -2 stroke 24,3,1,3,1,0
+Sbody,legacy unrelieved 2 stroke 0,3,1,3,0,0
+Sbody,legacy unrelieved 2 stroke 24,3,1,3,0,0
+Sbody,moving tip 0,1,2196,1,0,0
+Sbody,U moving tip 0,1,2196,0,0,0
+Sbody,moving tip 6,1,2196,1,0,0
+Sbody,U moving tip 6,1,2196,0,0,0
+Sbody,moving tip 18,1,2196,1,0,0
+Sbody,U moving tip 18,1,2196,0,0,0
+Sbody,moving tip 35,1,2196,1,0,0
+Sbody,U moving tip 35,1,2196,0,0,0
+Sbody,moving tip 60,1,2196,0,0,0
+Sbody,U moving tip 60,1,2196,0,0,0
+Sbody,moving tip 90,1,2196,0,0,0
+Sbody,U moving tip 90,1,2196,0,0,0
+Sbody,moving tip 150,1,2196,0,0,0
+Sbody,U moving tip 150,1,2196,0,0,0
+Sbody,seated growth 0.5,4,2207,14,0,0
+Sbody,24 growth 0.5,2,2195,6,0,0
+Sbody,seated growth 1,4,2207,14,0,0
+Sbody,24 growth 1,2,2195,7,0,0
+Sbody,seated growth 2,4,2207,14,2,0
+Sbody,24 growth 2,2,2195,7,1,0
+Sbody,D 134G1 outside,1,2190,2,1,0
+Sbody,U_lock149 driver,1,2201,0,0,0
+Sbody,U_lock189 driver,1,2201,1,0,0
+Sbody,U_lock149 protected_driver,1,2199,0,0,0
+Sbody,U_lock189 protected_driver,1,2199,1,0,0
+Sbody,U protected,4,2195,5,0,0
+Sbody,U protected internal,4,4,2,0,0
+Sbody,U remove_gate 0,1,2198,3,0,0
+Sbody,U cover 0,1,2196,2,0,0
+Sbody,U depart 0,3,2196,0,0,0
+Sbody,U remove_gate 2,1,2198,3,0,0
+Sbody,U cover 2,1,2196,2,0,0
+Sbody,U depart 2,3,2196,0,0,0
+Sbody,U remove_gate 6,1,2198,3,0,0
+Sbody,U cover 6,1,2196,2,0,0
+Sbody,U depart 6,3,2196,0,0,0
+Sbody,U remove_gate 12,1,2198,3,0,0
+Sbody,U cover 12,1,2196,2,0,0
+Sbody,U depart 12,3,2196,0,0,0
+Sbody,U remove_gate 24,1,2198,3,0,0
+Sbody,U cover 24,1,2196,2,0,0
+Sbody,U depart 24,3,2196,0,0,0
+Sbody,U remove_gate 36,1,2198,0,0,0
+Sbody,U cover 36,1,2196,1,0,0
+Sbody,U depart 36,3,2196,0,0,0
+Sbody,U remove_gate 48,1,2198,0,0,0
+Sbody,U cover 48,1,2196,1,0,0
+Sbody,U depart 48,3,2196,0,0,0
+Sbody,U remove_gate 64,1,2198,0,0,0
+Sbody,U cover 64,1,2196,0,0,0
+Sbody,U depart 64,3,2196,0,0,0
+Sbody,U remove_gate 88,1,2198,0,0,0
+Sbody,U cover 88,1,2196,0,0,0
+Sbody,U depart 88,3,2196,0,0,0
+Sbody,U remove_gate 110,1,2198,0,0,0
+Sbody,U cover 110,1,2196,0,0,0
+Sbody,U depart 110,3,2196,0,0,0
+Sbody,U remove_gate 144,1,2198,0,0,0
+Sbody,U cover 144,1,2196,0,0,0
+Sbody,U depart 144,3,2196,0,0,0
+Sbody,U travel 0,3,2195,0,0,0
+Sbody,U travel 8,3,2195,0,0,0
+Sbody,U travel 16,4,2196,0,0,0
+Sbody,U travel 20,4,2196,0,0,0
+Sbody,U travel 24,4,2196,0,0,0
+Sbody,U travel 26,4,2196,0,0,0
+Sbody,U travel 28,4,2196,0,0,0
+Sbody,U lateral 0 stroke 0,3,2195,0,0,0
+Sbody,U lateral 0 stroke 24,3,2195,0,0,0
+Sbody,U lateral 1 stroke 0,3,2195,0,0,0
+Sbody,U lateral 1 stroke 24,3,2195,0,0,0
+Sbody,U lateral 2 stroke 0,3,2195,0,0,0
+Sbody,U lateral 2 stroke 24,3,2195,0,0,0
+Sbody,U lateral -2 stroke 0,3,2195,0,0,0
+Sbody,U lateral -2 stroke 24,3,2195,0,0,0
+Sbody,U lateral -3 stroke 0,3,2195,0,0,0
+Sbody,U lateral -3 stroke 24,3,2195,0,0,0
+Sbody,U lateral -4 stroke 0,3,2195,0,0,0
+Sbody,U lateral -4 stroke 24,3,2195,0,0,0
+Sbody,U 134G1 outside,1,2190,2,1,0
+overlay,installed,49,2260,149,0,0
+overlay,internal,49,49,65,0,0
+overlay,D_lock255 driver,1,2297,0,0,0
+overlay,D_lock269 driver,1,2297,0,0,0
+overlay,D_lock255 protected_driver,1,2295,0,0,0
+overlay,D_lock269 protected_driver,1,2295,0,0,0
+overlay,D protected,4,2291,6,0,0
+overlay,D protected internal,4,4,3,0,0
+overlay,D remove_gate 0,1,2294,4,0,0
+overlay,D cover 0,1,2292,4,0,0
+overlay,D depart 0,3,2292,10,0,0
+overlay,D remove_gate 2,1,2294,4,0,0
+overlay,D cover 2,1,2292,4,0,0
+overlay,D depart 2,3,2292,10,0,0
+overlay,D remove_gate 6,1,2294,4,0,0
+overlay,D cover 6,1,2292,4,0,0
+overlay,D depart 6,3,2292,10,0,0
+overlay,D remove_gate 12,1,2294,4,0,0
+overlay,D cover 12,1,2292,3,0,0
+overlay,D depart 12,3,2292,10,0,0
+overlay,D remove_gate 24,1,2294,3,0,0
+overlay,D cover 24,1,2292,3,0,0
+overlay,D depart 24,3,2292,9,0,0
+overlay,D remove_gate 36,1,2294,2,0,0
+overlay,D cover 36,1,2292,3,0,0
+overlay,D depart 36,3,2292,8,0,0
+overlay,D remove_gate 48,1,2294,0,0,0
+overlay,D cover 48,1,2292,0,0,0
+overlay,D depart 48,3,2292,5,0,0
+overlay,D remove_gate 64,1,2294,0,0,0
+overlay,D cover 64,1,2292,0,0,0
+overlay,D depart 64,3,2292,2,0,0
+overlay,D remove_gate 88,1,2294,0,0,0
+overlay,D cover 88,1,2292,0,0,0
+overlay,D depart 88,3,2292,0,0,0
+overlay,D remove_gate 110,1,2294,0,0,0
+overlay,D cover 110,1,2292,0,0,0
+overlay,D depart 110,3,2292,0,0,0
+overlay,D remove_gate 144,1,2294,0,0,0
+overlay,D cover 144,1,2292,0,0,0
+overlay,D depart 144,3,2292,0,0,0
+overlay,D travel 0,3,2291,7,0,0
+overlay,D travel 8,3,2291,7,0,0
+overlay,D travel 16,4,2292,8,0,0
+overlay,D travel 20,4,2292,9,0,0
+overlay,D travel 24,4,2292,11,0,0
+overlay,D travel 26,4,2292,11,0,0
+overlay,D travel 28,4,2292,11,2,0
+overlay,D lateral 0 stroke 0,3,2291,7,0,0
+overlay,D lateral 0 stroke 24,3,2291,10,0,0
+overlay,D lateral 1 stroke 0,3,2291,7,0,0
+overlay,D lateral 1 stroke 24,3,2291,10,0,0
+overlay,D lateral 2 stroke 0,3,2291,7,0,0
+overlay,D lateral 2 stroke 24,3,2291,10,0,0
+overlay,D lateral -2 stroke 0,3,2291,7,1,0
+overlay,D lateral -2 stroke 24,3,2291,10,0,0
+overlay,D lateral -3 stroke 0,3,2291,7,1,0
+overlay,D lateral -3 stroke 24,3,2291,10,0,0
+overlay,D lateral -4 stroke 0,3,2291,7,1,0
+overlay,D lateral -4 stroke 24,3,2291,10,1,0
+overlay,legacy unrelieved -2 stroke 0,3,1,3,1,0
+overlay,legacy unrelieved -2 stroke 24,3,1,3,1,0
+overlay,legacy unrelieved 2 stroke 0,3,1,3,0,0
+overlay,legacy unrelieved 2 stroke 24,3,1,3,0,0
+overlay,moving tip 0,1,2292,1,0,0
+overlay,U moving tip 0,1,2292,0,0,0
+overlay,moving tip 6,1,2292,1,0,0
+overlay,U moving tip 6,1,2292,0,0,0
+overlay,moving tip 18,1,2292,1,0,0
+overlay,U moving tip 18,1,2292,0,0,0
+overlay,moving tip 35,1,2292,1,0,0
+overlay,U moving tip 35,1,2292,0,0,0
+overlay,moving tip 60,1,2292,0,0,0
+overlay,U moving tip 60,1,2292,0,0,0
+overlay,moving tip 90,1,2292,0,0,0
+overlay,U moving tip 90,1,2292,0,0,0
+overlay,moving tip 150,1,2292,0,0,0
+overlay,U moving tip 150,1,2292,0,0,0
+overlay,seated growth 0.5,4,2303,14,0,0
+overlay,24 growth 0.5,2,2291,8,0,0
+overlay,seated growth 1,4,2303,14,0,0
+overlay,24 growth 1,2,2291,9,0,0
+overlay,seated growth 2,4,2303,14,2,0
+overlay,24 growth 2,2,2291,9,1,0
+overlay,D 134G1 outside,1,2286,2,1,0
+overlay,U_lock149 driver,1,2297,0,0,0
+overlay,U_lock189 driver,1,2297,1,0,0
+overlay,U_lock149 protected_driver,1,2295,0,0,0
+overlay,U_lock189 protected_driver,1,2295,1,0,0
+overlay,U protected,4,2291,5,0,0
+overlay,U protected internal,4,4,2,0,0
+overlay,U remove_gate 0,1,2294,3,0,0
+overlay,U cover 0,1,2292,2,0,0
+overlay,U depart 0,3,2292,0,0,0
+overlay,U remove_gate 2,1,2294,3,0,0
+overlay,U cover 2,1,2292,2,0,0
+overlay,U depart 2,3,2292,0,0,0
+overlay,U remove_gate 6,1,2294,3,0,0
+overlay,U cover 6,1,2292,2,0,0
+overlay,U depart 6,3,2292,0,0,0
+overlay,U remove_gate 12,1,2294,3,0,0
+overlay,U cover 12,1,2292,2,0,0
+overlay,U depart 12,3,2292,0,0,0
+overlay,U remove_gate 24,1,2294,3,0,0
+overlay,U cover 24,1,2292,2,0,0
+overlay,U depart 24,3,2292,0,0,0
+overlay,U remove_gate 36,1,2294,0,0,0
+overlay,U cover 36,1,2292,1,0,0
+overlay,U depart 36,3,2292,0,0,0
+overlay,U remove_gate 48,1,2294,0,0,0
+overlay,U cover 48,1,2292,1,0,0
+overlay,U depart 48,3,2292,0,0,0
+overlay,U remove_gate 64,1,2294,0,0,0
+overlay,U cover 64,1,2292,0,0,0
+overlay,U depart 64,3,2292,0,0,0
+overlay,U remove_gate 88,1,2294,0,0,0
+overlay,U cover 88,1,2292,0,0,0
+overlay,U depart 88,3,2292,0,0,0
+overlay,U remove_gate 110,1,2294,0,0,0
+overlay,U cover 110,1,2292,0,0,0
+overlay,U depart 110,3,2292,0,0,0
+overlay,U remove_gate 144,1,2294,0,0,0
+overlay,U cover 144,1,2292,0,0,0
+overlay,U depart 144,3,2292,0,0,0
+overlay,U travel 0,3,2291,0,0,0
+overlay,U travel 8,3,2291,0,0,0
+overlay,U travel 16,4,2292,0,0,0
+overlay,U travel 20,4,2292,0,0,0
+overlay,U travel 24,4,2292,0,0,0
+overlay,U travel 26,4,2292,0,0,0
+overlay,U travel 28,4,2292,0,0,0
+overlay,U lateral 0 stroke 0,3,2291,0,0,0
+overlay,U lateral 0 stroke 24,3,2291,0,0,0
+overlay,U lateral 1 stroke 0,3,2291,0,0,0
+overlay,U lateral 1 stroke 24,3,2291,0,0,0
+overlay,U lateral 2 stroke 0,3,2291,0,0,0
+overlay,U lateral 2 stroke 24,3,2291,0,0,0
+overlay,U lateral -2 stroke 0,3,2291,0,0,0
+overlay,U lateral -2 stroke 24,3,2291,0,0,0
+overlay,U lateral -3 stroke 0,3,2291,0,0,0
+overlay,U lateral -3 stroke 24,3,2291,0,0,0
+overlay,U lateral -4 stroke 0,3,2291,0,0,0
+overlay,U lateral -4 stroke 24,3,2291,0,0,0
+overlay,U 134G1 outside,1,2286,2,1,0

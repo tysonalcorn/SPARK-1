@@ -1,0 +1,8 @@
+face unfastened 25 gauges / candidates 128 positive 0 []
+receiver travel 76 gauges / candidates 208 positive 0 []
+lock tool and screw 4 gauges / candidates 4 positive 0 []
+straight stroke 443 mm conservative 64 gauges / candidates 62 positive 0 []
+free pitch at first nose support, lift 0 stroke 0.1 62 gauges / candidates 50 positive 0 []
+free pitch at first nose support, lift 0 stroke 1 62 gauges / candidates 50 positive 0 []
+free pitch at first nose support, lift -0.4 stroke 0.1 62 gauges / candidates 50 positive 2 [('tray49', 'rail49_L0', 6.20192), ('tray49', 'rail49_R0', 6.20192)]
+free pitch at first nose support, lift -0.4 stroke 1 62 gauges / candidates 50 positive 2 [('tray49', 'rail49_L0', 5.1285), ('tray49', 'rail49_R0', 5.1285)]

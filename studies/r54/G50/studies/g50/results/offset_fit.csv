@@ -1,0 +1,11 @@
+s,rotation,ground,plate_crossings,hits,objects,release
+1,0,0.0,B100~Lwall cable~Lwall,9,offset~S9_cap1 B100~S9_cap1 B100~L_rail B100~Lfore_0_bolt B100~Lfore_1_bolt B100~Lwall cable~L_rail cable~Lfore_1_bolt cable~Lwall,0
+-1,0,0.0,B100~Rwall cable~Rwall,9,offset~S9_cap0 B100~S9_cap0 B100~R_rail B100~Rfore_0_bolt B100~Rfore_1_bolt B100~Rwall cable~R_rail cable~Rfore_1_bolt cable~Rwall,0
+1,45,-1.13961031,B100~Lwall,15,offset~S9_cap1 offset~W9_L_nose_door offset~D14_L_fascia offset~S9_bumper1 B100~G9_L_cap0 B100~G9_L_cap1 B100~G9_L_spacer0 B100~G9_L_spacer1 B100~S9_cap1 B100~D14_L_fascia B100~S9_bumper1 B100~L_rail B100~Lfore_1_bolt B100~Lwall cable~D14_L_fascia,0
+-1,45,-1.13961031,B100~Rwall,15,offset~S9_cap0 offset~W9_R_nose_door offset~D14_R_fascia offset~S9_bumper0 B100~G9_R_cap0 B100~G9_R_cap1 B100~G9_R_spacer0 B100~G9_R_spacer1 B100~S9_cap0 B100~D14_R_fascia B100~S9_bumper0 B100~R_rail B100~Rfore_1_bolt B100~Rwall cable~D14_R_fascia,0
+1,90,0.0,B100~Lwall,8,offset~W9_L_nose_door offset~D14_L_accent offset~D14_L_fascia B100~G9_L_cap0 B100~G9_L_spacer0 B100~D14_L_accent B100~D14_L_fascia B100~Lwall,0
+-1,90,0.0,B100~Rwall,8,offset~W9_R_nose_door offset~D14_R_accent offset~D14_R_fascia B100~G9_R_cap0 B100~G9_R_spacer0 B100~D14_R_accent B100~D14_R_fascia B100~Rwall,0
+1,-45,-1.13961031,B100~Lwall,10,offset~P9_L_hex2 B100~D24_exclusion B100~K29_bolt_L1 B100~K29_low_L1 B100~L_rail B100~Lfore_0_bolt B100~transverse_1 B100~Lwall cable~L_rail cable~Lfore_0_bolt,0
+-1,-45,-1.13961031,B100~Rwall,10,offset~P9_R_hex2 B100~D24_exclusion B100~K29_bolt_R1 B100~K29_low_R1 B100~R_rail B100~Rfore_0_bolt B100~transverse_1 B100~Rwall cable~R_rail cable~Rfore_0_bolt,0
+1,-90,0.0,B100~Lwall,10,B100~D24_exclusion B100~transverse_1 B100~Ltie_1_26 B100~Ltie_1_54 B100~Lbackup_20_25_bolt B100~Lbackup_20_25_washer B100~Lbackup_20_63_bolt B100~Lbackup_20_63_washer B100~Lbackup_stub B100~Lwall,0
+-1,-90,0.0,B100~Rwall,10,B100~D24_exclusion B100~transverse_1 B100~Rtie_1_26 B100~Rtie_1_54 B100~Rbackup_20_25_bolt B100~Rbackup_20_25_washer B100~Rbackup_20_63_bolt B100~Rbackup_20_63_washer B100~Rbackup_stub B100~Rwall,0

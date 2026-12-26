@@ -1,0 +1,119 @@
+side,stage,n,x,y,z,pairs,hits,issue,release
+D,seated dock,22,0,0,0,6,0,,0
+D,tools,4,0,0,0,2,0,,0
+D,screws,4,0,1,0,12,0,,0
+D,screws,4,0,12,0,6,0,,0
+D,screws,4,0,23,0,0,0,,0
+D,screws,4,0,40,0,0,0,,0
+D,screws,4,0,70,0,2,0,,0
+D,screws,4,0,132,0,2,0,,0
+D,screws,4,0,224,0,2,0,,0
+D,screws,4,0,307,0,0,0,,0
+D,stops,4,0,1,0,12,0,,0
+D,stops,4,0,4,0,2,0,,0
+D,stops,4,0,9,0,2,0,,0
+D,stops,4,0,15,0,0,0,,0
+D,lateral,1,-4,15,0,0,0,,0
+D,lateral,1,-20,15,0,0,0,,0
+D,lateral,1,-44,15,0,0,0,,0
+D,lateral,1,-64,15,0,0,0,,0
+D,lateral,1,4,15,0,0,0,,0
+D,lateral,1,20,15,0,0,0,,0
+D,lateral,1,44,15,0,0,0,,0
+D,lateral,1,64,15,0,0,0,,0
+D,toe pull,1,0,18,0,0,0,,0
+D,toe pull,1,0,35,0,0,0,,0
+D,toe pull,1,0,72,0,0,0,,0
+D,toe pull,1,0,135,0,0,0,,0
+D,toe pull,1,0,18,0,0,0,,0
+D,toe pull,1,0,35,0,0,0,,0
+D,toe pull,1,0,72,0,0,0,,0
+D,toe pull,1,0,135,0,0,0,,0
+D,blade entry,2,0,98,0,0,0,,0
+D,blade entry,2,0,45,0,2,0,,0
+D,blade entry,2,0,12,0,2,0,,0
+D,blade entry,2,0,2,0,2,0,,0
+D,blade entry,2,0,0,0,2,0,,0
+D,lifted,6,0,0,0,2,0,,0
+D,draw,41,0,0,0.55,26,0,,0
+D,draw,41,0,3,0.55,26,0,,0
+D,draw,41,0,12,0.55,20,0,,0
+D,draw,41,0,24,0.55,20,0,,0
+D,draw,41,0,40,0.55,20,0,,0
+D,draw,41,0,51,0.55,20,0,,0
+D,draw,41,0,69,0.55,20,0,,0
+D,draw,41,0,96,0.55,14,0,,0
+D,draw,41,0,126,0.55,2,0,,0
+D,draw,41,0,156,0.55,2,0,,0
+D,draw,41,0,184,0.55,2,0,,0
+D,draw,41,0,208,0.55,2,0,,0
+D,draw,41,0,228,0.55,2,0,,0
+D,draw,41,0,240,0.55,3,0,,0
+D,anti_return,4,0,0,0,2,0,,0
+D,pin tool,4,0,0,0,0,0,,0
+D,arrest,41,0,-7,0,5,4,D_sled~D_stop1_bush_-83 D_sled~D_stop1_-83 D_sled~D_stop1_bush_68 D_sled~D_stop1_68,0
+D,arrest,41,0,7,0,5,4,D_sled~D_stop0_bush_-83 D_sled~D_stop0_-83 D_sled~D_stop0_bush_68 D_sled~D_stop0_68,0
+D,floor loss,41,0,0,0,2,0,,0
+D,floor loss,41,0,0,-2,4,2,D_sled~D_catch-83 D_sled~D_catch68,0
+D,floor loss,41,0,0,-3,4,2,D_sled~D_catch-83 D_sled~D_catch68,0
+D,floor loss,41,0,0,-5,8,6,D_pad~D_catch-83 D_pad~D_catch68 D_strap10~D_catch68 D_strap11~D_catch68 D_sled~D_catch-83 D_sled~D_catch68,0
+D,pin_mating,8,0,0,0,8,0,,0
+U,seated dock,22,0,0,0,6,0,,0
+U,tools,4,0,0,0,2,0,,0
+U,screws,4,0,1,0,10,0,,0
+U,screws,4,0,12,0,6,0,,0
+U,screws,4,0,23,0,0,0,,0
+U,screws,4,0,40,0,0,0,,0
+U,screws,4,0,70,0,2,0,,0
+U,screws,4,0,132,0,2,0,,0
+U,screws,4,0,224,0,2,0,,0
+U,screws,4,0,307,0,0,0,,0
+U,stops,4,0,1,0,12,0,,0
+U,stops,4,0,4,0,2,0,,0
+U,stops,4,0,9,0,2,0,,0
+U,stops,4,0,15,0,0,0,,0
+U,lateral,1,-4,15,0,0,0,,0
+U,lateral,1,-20,15,0,0,0,,0
+U,lateral,1,-44,15,0,0,0,,0
+U,lateral,1,-64,15,0,0,0,,0
+U,lateral,1,4,15,0,0,0,,0
+U,lateral,1,20,15,0,0,0,,0
+U,lateral,1,44,15,0,0,0,,0
+U,lateral,1,64,15,0,0,0,,0
+U,toe pull,1,0,18,0,0,0,,0
+U,toe pull,1,0,35,0,0,0,,0
+U,toe pull,1,0,72,0,0,0,,0
+U,toe pull,1,0,135,0,0,0,,0
+U,toe pull,1,0,18,0,0,0,,0
+U,toe pull,1,0,35,0,0,0,,0
+U,toe pull,1,0,72,0,0,0,,0
+U,toe pull,1,0,135,0,0,0,,0
+U,blade entry,2,0,98,0,2,0,,0
+U,blade entry,2,0,45,0,2,0,,0
+U,blade entry,2,0,12,0,2,0,,0
+U,blade entry,2,0,2,0,2,0,,0
+U,blade entry,2,0,0,0,2,0,,0
+U,lifted,6,0,0,0,2,0,,0
+U,draw,43,0,0,0.55,31,0,,0
+U,draw,43,0,3,0.55,31,0,,0
+U,draw,43,0,12,0.55,25,0,,0
+U,draw,43,0,24,0.55,25,0,,0
+U,draw,43,0,40,0.55,24,0,,0
+U,draw,43,0,51,0.55,24,0,,0
+U,draw,43,0,69,0.55,23,0,,0
+U,draw,43,0,96,0.55,22,0,,0
+U,draw,43,0,126,0.55,16,0,,0
+U,draw,43,0,156,0.55,13,0,,0
+U,draw,43,0,184,0.55,2,0,,0
+U,draw,43,0,208,0.55,2,0,,0
+U,draw,43,0,228,0.55,2,0,,0
+U,draw,43,0,240,0.55,3,0,,0
+U,anti_return,4,0,0,0,2,0,,0
+U,pin tool,4,0,0,0,0,0,,0
+U,arrest,43,0,-7,0,5,4,U_pan~U_stop1_bush_-83 U_pan~U_stop1_-83 U_pan~U_stop1_bush_68 U_pan~U_stop1_68,0
+U,arrest,43,0,7,0,5,4,U_pan~U_stop0_bush_-83 U_pan~U_stop0_-83 U_pan~U_stop0_bush_68 U_pan~U_stop0_68,0
+U,floor loss,43,0,0,0,2,0,,0
+U,floor loss,43,0,0,-2,4,2,U_pan~U_catch-83 U_pan~U_catch68,0
+U,floor loss,43,0,0,-3,4,2,U_pan~U_catch-83 U_pan~U_catch68,0
+U,floor loss,43,0,0,-5,8,6,U_pad~U_catch-83 U_pad~U_catch68 U_strap10~U_catch68 U_strap11~U_catch68 U_pan~U_catch-83 U_pan~U_catch68,0
+U,pin_mating,8,0,0,0,8,0,,0

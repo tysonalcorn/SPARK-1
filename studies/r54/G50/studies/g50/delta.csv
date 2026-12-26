@@ -1,0 +1,32 @@
+id,group,qty,unit,action,description,source,price_basis,observed_utc,currency,order_packs,pack_price,extended,rollup,release
+G50-1,ALEV,2,ea,buy,Blickle 1701 ALEV 140/20K,https://www.blickle.com/product/alev-140-20k-1701,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-2,journal,2,ea,machine,17-4 PH flanged pin Ø76 envelope 84.4 length. Bearing seats to verify,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-3,plate,2,ea,machine,6061 plate 104 x 110 x 12 six hub and four support holes,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-4,post,8,ea,machine,6061 Ø16 x 51.8 two pilots and flats. Tap verification open,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-5,hub screw,12,ea,buy,M6 x 20 socket head 8.8 flange,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-6,wall root,8,ea,reuse,M6 x 20 socket head 8.8 inspect engagement,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-7,post outer,8,ea,buy,M6 x 20 socket head 8.8 replaces original countersunk,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-8,washer,8,ea,reuse,6.4 x 12 x 1.2 check grade,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-9,thrust shim,2,ea,machine,20.2 x 26 x 0.50,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-10,ring,2,ea,buy,external Ø20 t1.2 near DIN 471 groove retention not rated,https://www.dueemmesidol.it/wp-content/plugins/dueemme-ring-docs-1/din-471-en.pdf#page=21,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-11,retainer,2,ea,machine,Ø30 x 3 hole 6.6. Retention overlap unverified,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-12,cap screw,2,ea,buy,M6 x 16 button head AF4 reduced load approval open,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-13,front,2,ea,retain,eWheel X GA-05 754 W nominal 48 V. Retained first pair,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=9,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-14,aft,2,ea,retire,rear OEM wheel modules remove only in two-drive study,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-15,hardware,2,ea,retire,two aft mounting sets removed and replaced. Count washer and root reuse once,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-16,D_back,1,ea,modify,EE51 bracket alternate relief and right tap Y203,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-17,D_sled,1,ea,modify,Reposition one countersink before cutting blank,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-18,D_foot188,1,ea,reuse,Y203 foot working envelope only,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-19,D-U receiving rails,4,ea,fixture,two 275 mm catch rails per side. one 22 x 20 and one 16 x 20,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-20,D-U lips,4,ea,fixture,two 229 mm longitudinal side support channels per station,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-21,D blades,2,ea,fixture,steel 12 x 13.5 x 364 nominal,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-22,U blades,2,ea,fixture,steel 12 x 13.5 x 424 nominal,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-23,pylons,24,ea,fixture,12 per station incl lift supports and outboard legs. Foundations unresolved,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-24,sleeves,8,ea,fixture,turned steel Ø12 x 14 Ø8.4 bore,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-25,stops,8,ea,fixture,M8 x 30 socket hold posts matching sleeve. Strength to verify,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-26,actuator,TBD,ea,spec hold,independent slide restraint and anchorage system per side. Count TBD,ASSEMBLY.md,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-27,brake,2,ea,rejected comparison,BXR-08-10-012 static only,https://www.mikipulley.co.jp/en/electromagnetic-clutches-brakes/offbrakes/holding/bxr,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-28,twin caster,2,ea,rejected comparison,Blickle LHD-ALEV 125K packaging study only,https://www.blickle.com/wheels-castors/standard-range/premium-rubber-wheels/premium-rubber-wheels-alev-series,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0
+G50-29,OM,2,ea,rejected comparison,BLMR5100KM-GFV-B GFS5G200FR BLVD-KRD kit,https://catalog.orientalmotor.com/en-us/item/blv-r-series-brushless-dc-motor-speed-control/shop-blv-r-series-brushless-dc-motors/blmr5100km-gfv-b-gfs5g200fr-blvd-krd,catalog USD per one not landed,2026-12-26,USD,2,1404,2808,EXCLUDED,0
+G50-30,power lead,2,ea,rejected comparison,Oriental Motor LC03D06A required supply lead,https://catalog.orientalmotor.com/en-us/item/blv-r-series-brushless-dc-motor-speed-control/shop-blv-r-series-brushless-dc-motors/blmr5100km-gfv-b-gfs5g200fr-blvd-krd,catalog USD per one not landed,2026-12-26,USD,2,34,68,EXCLUDED,0
+G50-31,wheel option,2,ea,rejected comparison,Blickle 754419 GTHN 125/20H7,https://www.blickle.com/product/gthn-125-20h7-754419,unpriced,TBD,USD,TBD,TBD,TBD,EXCLUDED,0

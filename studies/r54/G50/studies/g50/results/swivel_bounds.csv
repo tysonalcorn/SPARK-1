@@ -1,0 +1,17 @@
+pivot,heading,port_over,aft_over,bounds,pairs,hits,obstacles,release
+226,0,-2.0,-17.5,-264.5000 171.0000 0.0000 -82.0000 281.0000 170.0000,5,3,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door,0
+226,45,-2.0,-22.16621587,-259.8338 118.1662 0.0000 -82.0000 281.0000 170.0000,11,3,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door,0
+226,90,-2.0,-60.0,-222.0000 113.5000 0.0000 -82.0000 281.0000 170.0000,11,8,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door inward~transverse_0 inward~Ltie_0_26 inward~Ltie_0_54 inward~Lwall outward~Lwall,0
+226,135,-2.0,-60.0,-222.0000 118.1662 0.0000 -44.1662 281.0000 170.0000,11,4,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door outward~Lwall,0
+226,180,-2.0,-60.0,-222.0000 171.0000 0.0000 -39.5000 281.0000 170.0000,5,3,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door,0
+226,225,50.83378413,-60.0,-222.0000 171.0000 0.0000 -44.1662 333.8338 170.0000,8,6,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door inward~W9_L_tail_door outward~W9_L_mid_door outward~W9_L_tail_door,0
+226,270,55.5,-60.0,-222.0000 171.0000 0.0000 -82.0000 338.5000 170.0000,6,6,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door inward~W9_L_heel_tab inward~W9_L_tail_door outward~W9_L_tail_door,0
+226,315,50.83378413,-22.16621587,-259.8338 171.0000 0.0000 -82.0000 333.8338 170.0000,7,7,plate~P9_L_rail plate~W9_L_mid_door plate~W9_L_tail_door inward~W9_L_heel_tab inward~W9_L_tail_door outward~W9_L_heel_tab outward~W9_L_tail_door,0
+165,0,-63.0,-17.5,-264.5000 110.0000 0.0000 -82.0000 220.0000 170.0000,8,5,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~Lwall,0
+165,45,-63.0,-22.16621587,-259.8338 57.1662 0.0000 -82.0000 220.0000 170.0000,16,8,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~Ltie_0_26 inward~Ltie_0_54 inward~Lwall outward~Lwall,0
+165,90,-63.0,-60.0,-222.0000 52.5000 0.0000 -82.0000 220.0000 170.0000,15,11,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~T9_rear_L inward~T8_L0_rear_L inward~transverse_0 inward~Ltie_0_26 inward~Ltie_0_54 inward~Lwall outward~Lwall,0
+165,135,-63.0,-60.0,-222.0000 57.1662 0.0000 -44.1662 220.0000 170.0000,21,14,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~D24_exclusion inward~T8_L0_rear_L inward~Ltie_0_26 inward~Ltie_0_54 inward~Lwall outward~D24_exclusion outward~transverse_0 outward~Ltie_0_26 outward~Ltie_0_54 outward~Lwall,0
+165,180,-63.0,-60.0,-222.0000 110.0000 0.0000 -39.5000 220.0000 170.0000,10,8,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt outward~T8_L0_rear_L outward~Ltie_0_26 outward~Ltie_0_54 outward~Lwall,0
+165,225,-10.16621587,-60.0,-222.0000 110.0000 0.0000 -44.1662 272.8338 170.0000,13,7,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~W9_L_mid_door inward~W9_L_tail_door outward~Ltie_0_54,0
+165,270,-5.5,-60.0,-222.0000 110.0000 0.0000 -82.0000 277.5000 170.0000,9,6,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt inward~W9_L_tail_door outward~W9_L_tail_door,0
+165,315,-10.16621587,-22.16621587,-259.8338 110.0000 0.0000 -82.0000 272.8338 170.0000,10,5,plate~T8_L0_rear_L plate~K29_bolt_L0 plate~L_rail plate~Laft_1_bolt outward~W9_L_tail_door,0

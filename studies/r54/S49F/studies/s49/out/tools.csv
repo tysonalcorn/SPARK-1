@@ -1,0 +1,173 @@
+id,path,near,hits,obstacles,release
+tie49_L0,feed,1,0,,0
+tie49_L0,socket,2,0,,0
+tie49_L0,swing,1,0,,0
+tie49_L0,screw-lift,2,0,,0
+tie49_L0,hand,1,0,,0
+rail49_L0,rail lift,1,0,,0
+rail49_L0,rail leave,1,0,,0
+tie49_L1,feed,0,0,,0
+tie49_L1,socket,1,0,,0
+tie49_L1,swing,0,0,,0
+tie49_L1,screw-lift,1,0,,0
+tie49_L1,hand,0,0,,0
+rail49_L1,rail lift,0,0,,0
+rail49_L1,rail leave,0,0,,0
+tie49_R0,feed,1,0,,0
+tie49_R0,socket,2,0,,0
+tie49_R0,swing,1,0,,0
+tie49_R0,screw-lift,2,0,,0
+tie49_R0,hand,1,0,,0
+rail49_R0,rail lift,1,0,,0
+rail49_R0,rail leave,1,0,,0
+tie49_R1,feed,0,0,,0
+tie49_R1,socket,1,0,,0
+tie49_R1,swing,0,0,,0
+tie49_R1,screw-lift,1,0,,0
+tie49_R1,hand,0,0,,0
+rail49_R1,rail lift,0,0,,0
+rail49_R1,rail leave,0,0,,0
+D_M4shell0_240,clothed,0,0,,0
+D_M4shell0_240,pods absent,0,0,,0
+D_M4shell0_240,staged open skeleton,0,0,,0
+D_M4shell0_369,clothed,0,0,,0
+D_M4shell0_369,pods absent,0,0,,0
+D_M4shell0_369,staged open skeleton,0,0,,0
+D_M4shell1_240,clothed,0,0,,0
+D_M4shell1_240,pods absent,0,0,,0
+D_M4shell1_240,staged open skeleton,0,0,,0
+D_M4shell1_369,clothed,0,0,,0
+D_M4shell1_369,pods absent,0,0,,0
+D_M4shell1_369,staged open skeleton,0,0,,0
+T9_L0_rear_L_0_M3,clothed,4,0,,0
+T9_L0_rear_L_0_M3,pods absent,4,0,,0
+T9_L0_rear_L_0_M3,staged open skeleton,2,0,,0
+T9_L0_rear_L_1_M3,clothed,2,0,,0
+T9_L0_rear_L_1_M3,pods absent,2,0,,0
+T9_L0_rear_L_1_M3,staged open skeleton,2,0,,0
+T9_L0_rear_R_0_M3,clothed,4,0,,0
+T9_L0_rear_R_0_M3,pods absent,4,0,,0
+T9_L0_rear_R_0_M3,staged open skeleton,2,0,,0
+T9_L0_rear_R_1_M3,clothed,2,0,,0
+T9_L0_rear_R_1_M3,pods absent,2,0,,0
+T9_L0_rear_R_1_M3,staged open skeleton,2,0,,0
+T9_L1_front_L_0_M3,clothed,3,2,D_fore_lid pack_in_foam,0
+T9_L1_front_L_0_M3,pods absent,2,1,pack_in_foam,0
+T9_L1_front_L_0_M3,staged open skeleton,1,0,,0
+T9_L1_front_L_1_M3,clothed,4,3,D_AM D_fore_lid D_isolator,0
+T9_L1_front_L_1_M3,pods absent,3,2,D_AM D_isolator,0
+T9_L1_front_L_1_M3,staged open skeleton,1,0,,0
+T9_L1_front_R_0_M3,clothed,1,0,,0
+T9_L1_front_R_0_M3,pods absent,1,0,,0
+T9_L1_front_R_0_M3,staged open skeleton,1,0,,0
+T9_L1_front_R_1_M3,clothed,4,0,,0
+T9_L1_front_R_1_M3,pods absent,4,0,,0
+T9_L1_front_R_1_M3,staged open skeleton,1,0,,0
+T9_L1_rear_L_0_M3,clothed,2,0,,0
+T9_L1_rear_L_0_M3,pods absent,2,0,,0
+T9_L1_rear_L_0_M3,staged open skeleton,2,0,,0
+T9_L1_rear_L_1_M3,clothed,1,0,,0
+T9_L1_rear_L_1_M3,pods absent,1,0,,0
+T9_L1_rear_L_1_M3,staged open skeleton,1,0,,0
+T9_L1_rear_R_0_M3,clothed,2,0,,0
+T9_L1_rear_R_0_M3,pods absent,2,0,,0
+T9_L1_rear_R_0_M3,staged open skeleton,2,0,,0
+T9_L1_rear_R_1_M3,clothed,1,0,,0
+T9_L1_rear_R_1_M3,pods absent,1,0,,0
+T9_L1_rear_R_1_M3,staged open skeleton,1,0,,0
+T9_U0_front_L_0_M3,clothed,1,0,,0
+T9_U0_front_L_0_M3,pods absent,1,0,,0
+T9_U0_front_L_0_M3,staged open skeleton,1,0,,0
+T9_U0_front_L_1_M3,clothed,1,0,,0
+T9_U0_front_L_1_M3,pods absent,1,0,,0
+T9_U0_front_L_1_M3,staged open skeleton,1,0,,0
+T9_U0_front_R_0_M3,clothed,2,1,S46_return,0
+T9_U0_front_R_0_M3,pods absent,2,1,S46_return,0
+T9_U0_front_R_0_M3,staged open skeleton,1,0,,0
+T9_U0_front_R_1_M3,clothed,1,0,,0
+T9_U0_front_R_1_M3,pods absent,1,0,,0
+T9_U0_front_R_1_M3,staged open skeleton,1,0,,0
+T9_U0_rear_L_0_M3,clothed,1,0,,0
+T9_U0_rear_L_0_M3,pods absent,1,0,,0
+T9_U0_rear_L_0_M3,staged open skeleton,1,0,,0
+T9_U0_rear_L_1_M3,clothed,1,0,,0
+T9_U0_rear_L_1_M3,pods absent,1,0,,0
+T9_U0_rear_L_1_M3,staged open skeleton,1,0,,0
+T9_U0_rear_R_0_M3,clothed,2,1,S46_rear,0
+T9_U0_rear_R_0_M3,pods absent,2,1,S46_rear,0
+T9_U0_rear_R_0_M3,staged open skeleton,1,0,,0
+T9_U0_rear_R_1_M3,clothed,1,0,,0
+T9_U0_rear_R_1_M3,pods absent,1,0,,0
+T9_U0_rear_R_1_M3,staged open skeleton,1,0,,0
+T9_U1_front_L_0_M3,clothed,1,0,,0
+T9_U1_front_L_0_M3,pods absent,1,0,,0
+T9_U1_front_L_0_M3,staged open skeleton,1,0,,0
+T9_U1_front_L_1_M3,clothed,1,0,,0
+T9_U1_front_L_1_M3,pods absent,1,0,,0
+T9_U1_front_L_1_M3,staged open skeleton,1,0,,0
+T9_U1_front_R_0_M3,clothed,3,0,,0
+T9_U1_front_R_0_M3,pods absent,3,0,,0
+T9_U1_front_R_0_M3,staged open skeleton,1,0,,0
+T9_U1_front_R_1_M3,clothed,2,0,,0
+T9_U1_front_R_1_M3,pods absent,2,0,,0
+T9_U1_front_R_1_M3,staged open skeleton,1,0,,0
+T9_U1_rear_L_0_M3,clothed,1,0,,0
+T9_U1_rear_L_0_M3,pods absent,1,0,,0
+T9_U1_rear_L_0_M3,staged open skeleton,1,0,,0
+T9_U1_rear_L_1_M3,clothed,1,0,,0
+T9_U1_rear_L_1_M3,pods absent,1,0,,0
+T9_U1_rear_L_1_M3,staged open skeleton,1,0,,0
+T9_U1_rear_R_0_M3,clothed,2,0,,0
+T9_U1_rear_R_0_M3,pods absent,2,0,,0
+T9_U1_rear_R_0_M3,staged open skeleton,1,0,,0
+T9_U1_rear_R_1_M3,clothed,2,0,,0
+T9_U1_rear_R_1_M3,pods absent,2,0,,0
+T9_U1_rear_R_1_M3,staged open skeleton,1,0,,0
+T9_U2_front_L_0_M3,clothed,1,0,,0
+T9_U2_front_L_0_M3,pods absent,1,0,,0
+T9_U2_front_L_0_M3,staged open skeleton,1,0,,0
+T9_U2_front_L_1_M3,clothed,1,0,,0
+T9_U2_front_L_1_M3,pods absent,1,0,,0
+T9_U2_front_L_1_M3,staged open skeleton,1,0,,0
+T9_U2_front_R_0_M3,clothed,1,0,,0
+T9_U2_front_R_0_M3,pods absent,1,0,,0
+T9_U2_front_R_0_M3,staged open skeleton,1,0,,0
+T9_U2_front_R_1_M3,clothed,1,0,,0
+T9_U2_front_R_1_M3,pods absent,1,0,,0
+T9_U2_front_R_1_M3,staged open skeleton,1,0,,0
+T9_U2_rear_L_0_M3,clothed,1,0,,0
+T9_U2_rear_L_0_M3,pods absent,1,0,,0
+T9_U2_rear_L_0_M3,staged open skeleton,1,0,,0
+T9_U2_rear_L_1_M3,clothed,1,0,,0
+T9_U2_rear_L_1_M3,pods absent,1,0,,0
+T9_U2_rear_L_1_M3,staged open skeleton,1,0,,0
+T9_U2_rear_R_0_M3,clothed,1,0,,0
+T9_U2_rear_R_0_M3,pods absent,1,0,,0
+T9_U2_rear_R_0_M3,staged open skeleton,1,0,,0
+T9_U2_rear_R_1_M3,clothed,1,0,,0
+T9_U2_rear_R_1_M3,pods absent,1,0,,0
+T9_U2_rear_R_1_M3,staged open skeleton,1,0,,0
+U_M4shell0_240,clothed,0,0,,0
+U_M4shell0_240,pods absent,0,0,,0
+U_M4shell0_240,staged open skeleton,0,0,,0
+U_M4shell0_309,clothed,0,0,,0
+U_M4shell0_309,pods absent,0,0,,0
+U_M4shell0_309,staged open skeleton,0,0,,0
+U_M4shell1_240,clothed,0,0,,0
+U_M4shell1_240,pods absent,0,0,,0
+U_M4shell1_240,staged open skeleton,0,0,,0
+U_M4shell1_309,clothed,0,0,,0
+U_M4shell1_309,pods absent,0,0,,0
+U_M4shell1_309,staged open skeleton,0,0,,0
+tower_M4-135_396,clothed,0,0,,0
+tower_M4-135_396,pods absent,0,0,,0
+tower_M4-135_396,staged open skeleton,0,0,,0
+tower_M4-135_416,clothed,0,0,,0
+tower_M4-135_416,pods absent,0,0,,0
+tower_M4-135_416,staged open skeleton,0,0,,0
+tower_M4198_396,clothed,0,0,,0
+tower_M4198_396,pods absent,0,0,,0
+tower_M4198_396,staged open skeleton,0,0,,0
+tower_M4198_416,clothed,0,0,,0
+tower_M4198_416,pods absent,0,0,,0
+tower_M4198_416,staged open skeleton,0,0,,0

@@ -1,0 +1,41 @@
+case valid True
+inert 48
+roof lower envelope minus tie head nominal mm 0.6999998999831405
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 0 0 54.70409 85.67551 139.18409
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 1 18.11488 199.26372 201.06193 359.68094
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 2 0 63.40209 87.96459 157.36041
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 3 2.54867 82.5171 93.23335 180.27503
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 4 18.11488 199.26372 201.06193 359.68094
+tie vs roof, i, 1mm, 4mm axial interference mm3, bit and insertion gauges 5 0 54.70409 85.67551 139.18409
+axial .8/.81 mm, yaw contact by degrees 0 [0, 4.0379533] [0, 0.0140535, 0.1021562, 0.2719999, 0.5246213, 0.861075]
+locked 102
+axial .8/.81 mm, yaw contact by degrees 0 [0, 4.0379533] [0, 0.0140535, 0.1021562, 0.2719999, 0.5246213, 0.861075]
+limited 102
+axial .8/.81 mm, yaw contact by degrees 40 [0, 3.2619205] [0, 0.0140535, 0.1021562, 0.2719999, 0.5246213, 0.861075]
+carrier 102
+case mass delta g 10.141113839117606
+side and equivalent land -1 6.0
+side and equivalent land -1 10.5
+raised case nominal d8, z+0.50 and +0.51, d10 at z890.5 -1 [0, 0, 0.05806, 45.22446]
+side and equivalent land 1 6.0
+side and equivalent land 1 10.5
+raised case nominal d8, z+0.50 and +0.51, d10 at z890.5 1 [0, 0, 0.05806, 45.22446]
+inert head, gross, cg z, broader power case kg 4.612676 104.072296 345.73526 107.288296
+locked head, gross, cg z, broader power case kg 8.388447 107.848067 365.78955 111.064067
+limited head, gross, cg z, broader power case kg 8.372107 107.831727 365.698976 111.047727
+carrier head, gross, cg z, broader power case kg 8.388237 107.847857 365.788379 111.063857
+unbounded, >=10deg, <10deg [180, 48, 132]
+rpm, torque, arrest boundary ms, travel 30/60ms deg 1 9 60.398 2.6429 9.8732
+rpm, torque, arrest boundary ms, travel 30/60ms deg 1 6.3 47.0151 4.279 15.9738
+rpm, torque, arrest boundary ms, travel 30/60ms deg 3 9 56.1191 3.3711 11.2821
+rpm, torque, arrest boundary ms, travel 30/60ms deg 3 6.3 42.7006 5.4898 18.2855
+high case kg, tilt, yaw, P0, indentation factor, Dpw for adjusted factor 3 6.355456017261497 94.67445917688953 28.05589152833069 2711.6414633894065 3.4050715988802454 74.83780316392175
+axial drop, stroke, peak N, M4 tensile proxy MPa both bolts/one 0.8 0.25 2880.4324870552905 428.83106502694295 857.6621300538859
+axial drop, stroke, peak N, M4 tensile proxy MPa both bolts/one 1.2 0.1 8915.624364694946 1327.3342488929184 2654.6684977858367
+traversed deg, tangential impact N, pressure MPa 0.25 3032.8361489323283 174.30092809955912
+traversed deg, tangential impact N, pressure MPa 0.5 5481.174557691101 315.0100320512127
+traversed deg, tangential impact N, pressure MPa 0.52 5677.041630391804 326.26676036734506
+x extrema -282.0 (348.0, 'TR_pan')
+y extrema -346.7 (283.0, 'W9_L_hub')
+z extrema 0.0 (1219.2, 'H9_Integral_antenna_cap')
+nonmast maximum Z (1141.35, 'R5_button_6')

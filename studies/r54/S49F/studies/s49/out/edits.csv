@@ -1,0 +1,133 @@
+id,action,group,delta_kg,release
+rail49_L0,new,S48 rack,0.025689262856838497,0
+tie49_L0,new,S48 rack,0.0037886067086449044,0
+rail49_L1,new,S48 rack,0.03434456156087503,0
+tie49_L1,new,S48 rack,0.0037886067086449044,0
+link49_L0,new,S48 rack,0.0022624541731479254,0
+link49_L1,new,S48 rack,0.002262454173147925,0
+dog49_L,new,S48 rack,0.011485309704867391,0
+lock49_L,new,S48 rack,0.0035472996821343757,0
+rail49_R0,new,S48 rack,0.025689262856838497,0
+tie49_R0,new,S48 rack,0.0037886067086449044,0
+rail49_R1,new,S48 rack,0.03434456156087502,0
+tie49_R1,new,S48 rack,0.0037886067086449044,0
+link49_R0,new,S48 rack,0.0022624541731479254,0
+link49_R1,new,S48 rack,0.002262454173147925,0
+dog49_R,new,S48 rack,0.011485309704867393,0
+lock49_R,new,S48 rack,0.0035472996821343757,0
+tray49,new,S48 rack,0.5029587632406479,0
+B49_M4_0_180,new,G48 fixed,0.0015230720736016735,0
+B49_M4_0_244.5,new,G48 fixed,0.0015230720736016735,0
+B49_M4_0_309,new,G48 fixed,0.0015230720736016754,0
+B49_M4_1_180,new,G48 fixed,0.0015230720736016737,0
+B49_M4_1_244.5,new,G48 fixed,0.0015230720736016737,0
+B49_M4_1_309,new,G48 fixed,0.0015230720736016759,0
+B49_lid,new,G48 fixed,0.29738487650124296,0
+S48_M5x20_L0,retired,S48 rack,-0.005021681825178895,0
+S48_M5x20_L1,retired,S48 rack,-0.005021681825178896,0
+S48_M5x20_R0,retired,S48 rack,-0.005021681825178895,0
+S48_M5x20_R1,retired,S48 rack,-0.005021681825178896,0
+S48_post_L0,retired,S48 rack,-0.007438366267379239,0
+S48_post_L1,retired,S48 rack,-0.007438366267379239,0
+S48_post_R0,retired,S48 rack,-0.007438366267379239,0
+S48_post_R1,retired,S48 rack,-0.007438366267379239,0
+U_deck_M4_0_180,retired,G48 fixed,-0.00119742,0
+U_deck_M4_0_244.5,retired,G48 fixed,-0.00119742,0
+U_deck_M4_0_309,retired,G48 fixed,-0.00119742,0
+U_deck_M4_1_180,retired,G48 fixed,-0.00119742,0
+U_deck_M4_1_244.5,retired,G48 fixed,-0.00119742,0
+U_deck_M4_1_309,retired,G48 fixed,-0.00119742,0
+U_roof,retired,G48 fixed,-0.579297,0
+service_plinth,retired,S48 rack,-0.6074311077279873,0
+CRBS808VUU,retired,seat,-0.122,0
+K24_SL09_body,retired,seat,-0.53,0
+K24_SL09_hub,retired,seat,-0.128153497,0
+K24_backplate,retired,seat,-0.190810402,0
+K24_brake_M4_0,retired,seat,-0.002280095,0
+K24_brake_M4_1,retired,seat,-0.002280095,0
+K24_brake_M4_2,retired,seat,-0.002280095,0
+K24_bridge_M2_0,retired,seat,-0.000406316,0
+K24_bridge_M2_1,retired,seat,-0.000406316,0
+K24_bridge_M2_2,retired,seat,-0.000406316,0
+K24_bridge_M2_3,retired,seat,-0.000406316,0
+TBM2G09413A,retired,seat,-0.51,0
+Y_plate,retired,seat,-0.40826527,0
+case_M4_0,retired,seat,-0.002871971,0
+case_M4_1,retired,seat,-0.002871971,0
+case_M4_2,retired,seat,-0.002871971,0
+case_M4_3,retired,seat,-0.002871971,0
+case_M4_4,retired,seat,-0.002871971,0
+case_M4_5,retired,seat,-0.002871971,0
+crown,retired,seat,-0.467919268,0
+fork,retired,seat,-0.024266154,0
+fork_M3_-1,retired,seat,-0.001075132,0
+fork_M3_1,retired,seat,-0.001075132,0
+housing,retired,seat,-0.423900823,0
+inner_M4_0,retired,seat,-0.002477387,0
+inner_M4_1,retired,seat,-0.002477387,0
+inner_M4_2,retired,seat,-0.002477387,0
+inner_M4_3,retired,seat,-0.002477387,0
+inner_M4_4,retired,seat,-0.002477387,0
+inner_M4_5,retired,seat,-0.002477387,0
+inner_M4_6,retired,seat,-0.002477387,0
+inner_M4_7,retired,seat,-0.002477387,0
+inner_clamp,retired,seat,-0.085045905,0
+outer_M3_0,retired,seat,-0.001186109,0
+outer_M3_1,retired,seat,-0.001186109,0
+outer_M3_2,retired,seat,-0.001186109,0
+outer_M3_3,retired,seat,-0.001186109,0
+outer_M3_4,retired,seat,-0.001186109,0
+outer_M3_5,retired,seat,-0.001186109,0
+outer_M3_6,retired,seat,-0.001186109,0
+outer_M3_7,retired,seat,-0.001186109,0
+outer_clamp,retired,seat,-0.064623717,0
+rotary_driver,retired,seat,-0.035663162,0
+rotor,retired,seat,-0.842693249,0
+tie_0,new,seat,0.02544728683989185,0
+pipe_0,new,seat,0.03717983013938404,0
+tie_1,new,seat,0.02544728683989185,0
+pipe_1,new,seat,0.03717983013938405,0
+tie_2,new,seat,0.02544728683989185,0
+pipe_2,new,seat,0.03717983013938404,0
+tie_3,new,seat,0.02544728683989185,0
+pipe_3,new,seat,0.03717983013938405,0
+tie_4,new,seat,0.02544728683989185,0
+pipe_4,new,seat,0.03717983013938405,0
+tie_5,new,seat,0.025447286839891857,0
+pipe_5,new,seat,0.03717983013938404,0
+compact_cap,new,seat,0.3564017178671502,0
+fixed_base,new,seat,0.44451828456973747,0
+tiefoot_0_0,new,seat,0.004197143708351991,0
+tiefoot_0_1,new,seat,0.004197143708351992,0
+lipfix_0_0,new,seat,0.0025126531438748314,0
+lipfix_0_1,new,seat,0.002512653143874832,0
+column_0,new,seat,0.05617914721648386,0
+lip_0,new,seat,0.008964695262153688,0
+tiefoot_1_0,new,seat,0.004197143708351991,0
+tiefoot_1_1,new,seat,0.004197143708351991,0
+lipfix_1_0,new,seat,0.0025126531438748314,0
+lipfix_1_1,new,seat,0.002512653143874832,0
+column_1,new,seat,0.05617914721648385,0
+lip_1,new,seat,0.008318423262153693,0
+tiefoot_2_0,new,seat,0.004197143708351991,0
+tiefoot_2_1,new,seat,0.004197143708351991,0
+lipfix_2_0,new,seat,0.0025126531438748314,0
+lipfix_2_1,new,seat,0.0025126531438748314,0
+column_2,new,seat,0.05617914721648387,0
+lip_2,new,seat,0.008318423262153693,0
+tiefoot_3_0,new,seat,0.004197143708351992,0
+tiefoot_3_1,new,seat,0.004197143708351992,0
+lipfix_3_0,new,seat,0.0025126531438748314,0
+lipfix_3_1,new,seat,0.0025126531438748314,0
+column_3,new,seat,0.05617914721648386,0
+lip_3,new,seat,0.008964695262153688,0
+topflat_0,new,seat,0.0015360146838561,0
+topflat_1,new,seat,0.0015360146838560996,0
+topflat_2,new,seat,0.0015360146838560992,0
+topflat_3,new,seat,0.0015360146838560987,0
+topflat_4,new,seat,0.0015360146838561,0
+topflat_5,new,seat,0.0015360146838560998,0
+topflat_6,new,seat,0.0015360146838560996,0
+topflat_7,new,seat,0.0015360146838560994,0
+ledge,new,seat,0.3702521986136231,0
+roof,new,seat,0.4687060882436042,0

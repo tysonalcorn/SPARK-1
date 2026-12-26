@@ -1,0 +1,27 @@
+zone,test,id,travel_mm,near,conflicts,mm3,obstacles,release
+left front,dressed,T9_L1_front_L_0_M3,0,3,2,1641.482161500669,D_fore_lid pack_in_foam,0
+left front,blockers absent,T9_L1_front_L_0_M3,0,1,0,0,,0
+left front,dressed,T9_L1_front_L_1_M3,0,4,3,1988.3115540582405,D_isolator D_AM D_fore_lid,0
+left front,blockers absent,T9_L1_front_L_1_M3,0,1,0,0,,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,1,36,0,0,,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,4,38,1,58.711035257024434,D_roof,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,8,44,5,1638.223976195542,D_M3top10_-8 D_M3top10_8 D_strap10 D_bridge1 D_roof,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,24,28,9,3644.5313079092293,D_floor D_M3base10_8 D_strap10 D_bridge1 D_upperpad1 D_sled D_pad D_AMends D_roof,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,64,27,8,9290.537512358364,D_floor D_bridge1 D_upperpad1 D_sled D_pad D_AMends D_roof charge_tail,0
+left front,skin only after fasteners and direct blockers absent,T8_L1_front_L,180,0,0,0,,0
+right front,dressed,T9_U0_front_R_0_M3,0,2,1,18.6532063806892,S46_return,0
+right front,blockers absent,T9_U0_front_R_0_M3,0,1,0,0,,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,1,42,0,0,,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,4,39,0,0,,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,8,36,0,0,,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,24,20,1,579.6292784642158,S45_perch,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,64,12,2,890.7119321005226,S25_line S45_perch,0
+right front,skin only after fasteners and direct blockers absent,T8_U0_front_R,180,4,1,6.771818262272775,S45_perch,0
+right rear,dressed,T9_U0_rear_R_0_M3,0,2,1,47.12388980384709,S46_rear,0
+right rear,blockers absent,T9_U0_rear_R_0_M3,0,1,0,0,,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,1,65,0,0,,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,4,65,0,0,,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,8,73,8,170.14865811842347,S45_insert_0 S45_M4x30_0 S45_insert_1 S45_M4x30_1 S45_insert_2 S45_M4x30_2 S45_insert_3 S45_M4x30_3,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,24,76,5,931.6590686543286,S45_M4x30_0 S45_M4x30_1 S45_M4x30_2 S45_M4x30_3 S46_return,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,64,69,6,1100.567934307618,S25_line G28_E_gauge G28_F_yoke G44_cuff G44_cuff_trim S46_return,0
+right rear,skin only after fasteners and direct blockers absent,T8_U0_rear_R,180,29,10,3190.869650822592,S25_line G28_E_case08 G28_E_out11 G28_E_gauge G28_F_yoke V25_dist_shell G44_cuff G44_cuff_line G44_cuff_trim G46_channel,0

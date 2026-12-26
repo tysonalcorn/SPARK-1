@@ -1,0 +1,29 @@
+id,scope,part,quantity,unit,price,extension,currency,review_UTC,reference,caveat,release
+"B30","Carry only","BOOANT 13S6P Samsung 50G JBD50 SB50 comparison",2,"each","649.99","1299.98","USD","2026-12-26","https://booant.com/products/48v-30ah-ebike-battery-pvc","U and D independent, charger included, exact keyed SKU and orientation held",0
+"CHG","Bundled","54.6 V 5 A OEM charger",2,"each","TBD","TBD","USD","2026-12-26","https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812","Two physical chargers, included once with vehicle kits",0
+"COLD","Optional extra set","B30 replacement pair offboard",2,"each","649.99","1299.98","USD","2026-12-26","https://booant.com/products/48v-30ah-ebike-battery-pvc","No simultaneous installation, includes unused spare chargers",0
+"FMAIN","Reference","LP-CC-30",2,"each","TBD","TBD","USD","2026-12-26","https://www.eaton.com/us/en-us/skuPage.LP-CC-30.html","Fault SCCR coordination unknown",0
+"FMNT","Reference","USCC1",2,"each","TBD","TBD","USD","2026-12-26","https://us.mersen.com/en/products/ultrasafe-uscc-class-cc-fuse-holders/uscc1","DC pairing and location open",0
+"U48","Common yaw","TEP 200-4818WIRCMF",1,"each","395.96","395.96","USD","2026-12-26","https://www.digikey.com/en/products/detail/traco-power/TEP-200-4818WIRCMF/9343628","Separate local yaw rail, thermal path unresolved",0
+"SB","Carry factory pair","SB50 kit two halves",2,"each","TBD","TBD","USD","2026-12-26","https://cdn.powerwerx.com/productattachments/ds-sb50.pdf","Confirm factory leads and supplied extension, no duplication",0
+"CAP","Excluded","134G1",2,"each","TBD","TBD","USD","2026-12-26","https://docs.rs-online.com/eefe/0900766b80ec3a17.pdf","No protective or fit credit",0
+"NO","Alternative only no mass credit","P115BDA",4,"each","99.90","399.60","USD","2026-12-26","https://us.rs-online.com/product/sensata-gigavac-clean-energy/p115bda/74166057/","Two per source, replace prior contactor reserve, no auxiliary feedback evidence",0
+"BOX","SWT alternative","SWT118 40",4,"each","TBD","TBD","USD","2026-12-26","https://www.smdgearbox.com/pdf/AGV-Series.pdf#page=2","Excludes tire adapter and assembly",0
+"M","SWT alternative","ELVM6040V48EH-M17-HD",4,"each","TBD","TBD","USD","2026-12-26","https://www.leadshine.com/upfiles/downloads/dcf29fd51fb6a0da7cb64d5333a394e0_1689761239171.pdf","Motor brake not a dynamic arrest",0
+"CAN","Alternative to existing four single drives","2ELD2-CAN7020B",2,"each","TBD","TBD","USD","2026-12-26","https://en.leadshine.com/product-detail/2ELD2-CAN7020B.html","Rejected grid, no interchange credit",0
+"X","G49 only","b-drives eWheel X GA05 7360/247 140 mm",4,"each","TBD","TBD","USD","2026-12-26","https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf#page=9","Alternative sets 293, 503, 754 or mixed, count just four total",0
+"OPEN","Review","Independent interruption and containment package",1,"each","TBD","TBD","USD","2026-12-26","power.md","Isolators, terminal guard, wiring, separate control feeds, precharge, reverse blocking, protection coordination, cooling, independent arrest and mounting are open",0
+A-ARM,Common replacement,RSD-300C-48,1,each,178.99,178.99,USD,2026-12-26,https://www.trcelectronics.com/collections/mean-well/products/mean-well-rsd-300c-48,Used in upper arm position instead of older 500 W U unit. Duty qualification required,0
+A-AUX,Shared only,TEP 200-4815WIRCMF,1,each,265.50,265.50,USD,2026-12-26,https://us.rs-online.com/product/traco-power/tep-200-4815wircmf/70421897/,D aux only. Previous single unit price before freight and stock confirmation,0
+A-DRIVE,Shared only,RSD-500C-24,1,each,316.47,316.47,USD,2026-12-26,https://www.trcelectronics.com/products/mean-well-rsd-500c-24,26 V candidate replaces earlier RSD-500C-48 envelope,0
+A-CA,Shared only,CA1-B0-12-620-121-D,2,each,17.05,34.10,USD,2026-12-26,https://us.rs-online.com/product/carling-technologies/ca1-b0-12-620-121-d/72424815/,Supplementary only. RS attributes inconsistent verify suffix before selection,0
+B-TEP,Split only,TEP 200-4815WIRCMF,4,each,265.50,1062.00,USD,2026-12-26,https://us.rs-online.com/product/traco-power/tep-200-4815wircmf/70421897/,Two traction and two independent auxiliary modules. No jumper. Fourth lacks space,0
+B-ESX,Split only,ESX10-TC-101-DC48V-16A,4,each,111.95,447.80,USD,2026-12-26,https://www.mouser.com/es/ProductDetail/E-T-A/ESX10-TC-101-DC48V-16A?qs=TiOZkKH1s2QM0y6jxeszMg%3D%3D,Four solo banks required. Unplaced and grouping fails,0
+T-20,Shared 2 or split 5,20 A fast acting DC TEP feed,TBD,each,TBD,TBD,USD,2026-12-26,https://www.tracopower.com/series/tep-200wircmf,Holder and interrupt rating unresolved,0
+G-BR,Replacement for EE50,D and U backings and two running gates,4,parts,TBD,TBD,USD,2026-12-26,installed.step,Unqualified insulated material,0
+G-GUARD,Offboard transfer,D and U protective shields,2,parts,TBD,TBD,USD,2026-12-26,protected.step,Source tips represent existing housings. Not additional parts,0
+G-M3,Already counted in bracket mass,6 foot plus 4 mount plus 4 gate screws,14,each,TBD,TBD,USD,2026-12-26,tables/installed.csv,Conditional length and thread study. Reuse gate screws on shields,0
+G-CM,Unpriced,Positive brackets and insulated power spreads and cold plates,1,set,TBD,TBD,USD,2026-12-26,tables/thermal_fit.csv,No release or verified part. Avoid counting S48 reserve twice,0
+D-C,Shared 3 or split 4,BC72-50 clamp validation gauges,TBD,each,TBD,TBD,USD,2026-12-26,https://www.nanotec.com/us/en/products/10754-brake-chopper,Separate protected D branch outlets plus yaw and arm. Insufficient as sole OVP,0
+D-S,Required,Source disconnect and contact feedback plus qualified precharge and OVP and touch covers,2,assemblies,TBD,TBD,USD,2026-12-26,protection.md,Requirements and retained reserve only. OPEN is parent gap not a purchase,0
+CTEST,Test only,Passive fit and supervised charger qualification equipment,1,set,TBD,TBD,USD,2026-12-26,service.md,Not installed. Separate BOM,0

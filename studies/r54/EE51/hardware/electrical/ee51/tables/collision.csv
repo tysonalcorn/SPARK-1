@@ -1,0 +1,27 @@
+model,check,item,other,overlap,release
+Sbody,D travel 28,D_feed212,D_sled,0.75913237,0
+Sbody,D travel 28,D_feed228,D_sled,0.75913237,0
+Sbody,D lateral -2 stroke 0,D_load,D_back,444.175,0
+Sbody,D lateral -3 stroke 0,D_load,D_back,666.2625,0
+Sbody,D lateral -4 stroke 0,D_load,D_back,1995.975,0
+Sbody,D lateral -4 stroke 24,D_load,D_back,1483.725,0
+Sbody,legacy unrelieved -2 stroke 0,D_load,D_back,2659.425,0
+Sbody,legacy unrelieved -2 stroke 24,D_load,D_back,2967.45,0
+Sbody,seated growth 2,load212,D_fork,3.50290515,0
+Sbody,seated growth 2,load228,D_fork,3.50290515,0
+Sbody,24 growth 2,load212,D_back,32.64721762,0
+Sbody,D 134G1 outside,boot,D_back,11306.47699835,0
+Sbody,U 134G1 outside,boot,U_back,14311.57699835,0
+overlay,D travel 28,D_feed212,D_sled,0.75913237,0
+overlay,D travel 28,D_feed228,D_sled,0.75913237,0
+overlay,D lateral -2 stroke 0,D_load,D_back,444.175,0
+overlay,D lateral -3 stroke 0,D_load,D_back,666.2625,0
+overlay,D lateral -4 stroke 0,D_load,D_back,1995.975,0
+overlay,D lateral -4 stroke 24,D_load,D_back,1483.725,0
+overlay,legacy unrelieved -2 stroke 0,D_load,D_back,2659.425,0
+overlay,legacy unrelieved -2 stroke 24,D_load,D_back,2967.45,0
+overlay,seated growth 2,load212,D_fork,3.50290515,0
+overlay,seated growth 2,load228,D_fork,3.50290515,0
+overlay,24 growth 2,load212,D_back,32.64721762,0
+overlay,D 134G1 outside,boot,D_back,11306.47699835,0
+overlay,U 134G1 outside,boot,U_back,14311.57699835,0

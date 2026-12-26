@@ -1,0 +1,38 @@
+revision,topic,condition,challenge,unit,margin,note,evidence,release
+S49F,inspection mass,parked plus test object,103.86220776832863,kg,6.137792231671369,110 kg internal comparison only,out/mass.csv,0
+S49F,handling,front drawer,3.2007974729266584,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,shield and 4 screws,0.33601232000000003,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,fixed cleats and two locks,0.14231667503427542,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,head budgeted hardware,4.612675823888062,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,arm gauge,6.050872646200001,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,tray and cable,2.736058167700001,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,detached cold station 0,0.5091848078027772,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,detached cold station 1,0.5091848078027772,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,detached cold station 2,0.5091848078027772,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,detached cold station 3,0.5091848078027773,kg,TBD,installed scope only,out/handling.csv,0
+S49F,handling,front plus safety provision,5.300797472926661,kg,TBD,"move entire 2.10 kg pool to protected volume, no double count",out/handling.csv,0
+S49F,handling,D battery plus transfer bar,7.9080332409,kg,TBD,independent receiver required,out/handling.csv,0
+S49F,handling,U battery plus transfer bar,7.9465886558,kg,TBD,independent receiver required,out/handling.csv,0
+S49F,rectangular opening,intrusion 0 mm zero_floor,5,deg,16.42008365767268,per side mm after allowance. No leaf sweep,out/route.csv,0
+S49F,rectangular opening,intrusion 0 mm biased_floor,5,deg,46.30592460042508,per side mm after allowance. No leaf sweep,out/route.csv,0
+S49F,rectangular opening,intrusion 70 mm zero_floor,5,deg,-18.57991634232732,per side mm after allowance. No leaf sweep,out/route.csv,0
+S49F,rectangular opening,intrusion 70 mm biased_floor,5,deg,11.305924600425076,per side mm after allowance. No leaf sweep,out/route.csv,0
+S49F,split energy,EE50 U mixed3,13.35474095,Ah,2.2452590499999996,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,EE50 D mixed3,12.76871333,Ah,2.831286669999999,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,EE50 U mixed4,18.19189188,Ah,-2.5918918800000004,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,EE50 D mixed4,17.4594707,Ah,-1.859470700000001,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,requested survey,EE50 U,1980.53660495,Wh,FAIL,three floors 24 rooms. Unpowered here,in/ee/profile.csv,0
+S49F,requested survey,EE50 D,1617.32556992,Wh,FAIL,three floors 24 rooms. Unpowered here,in/ee/profile.csv,0
+S49F,split energy,shared U mixed3,13.36849184,Ah,2.231508159999999,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,shared D mixed3,13.97197056,Ah,1.6280294399999988,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,shared U mixed4,18.21113768,Ah,-2.6111376800000006,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,split energy,shared D mixed4,19.16027125,Ah,-3.5602712500000013,"conditional demand comparison. No pooling, no power",in/ee/profile.csv,0
+S49F,requested survey,shared U,1982.74670378,Wh,FAIL,three floors 24 rooms. Unpowered here,in/ee/profile.csv,0
+S49F,requested survey,shared D,1753.37524136,Wh,FAIL,three floors 24 rooms. Unpowered here,in/ee/profile.csv,0
+S49F,apron and termination,all,HOLD,gate,TBD,wiring still unmated and unbounded,out/recheck-motion.csv,0
+S49F,power,all,HOLD,gate,TBD,"interrupts, thermal and fault stop unresolved",in/ee/protection.csv,0
+S49F,long arm,all,HOLD,gate,TBD,arm restraint absent. Separate 20.31 mm parked sleeve gap only,in/signoff.csv,0
+S49F,arrest,all,HOLD,gate,TBD,fixed seat does not rotate. Secondary restraint unresolved,in/head/fixed-fit.csv,0
+S49F,opening,all,HOLD,gate,TBD,"unlocking, manual controls, fire and egress functions excluded. No door, button or host use",in/signoff.csv,0
+S49F,wheel support,all,HOLD,gate,TBD,wheel and tie failures remain,frame/README.md,0
+S49F,mock service,all,HOLD,gate,TBD,"positive catcher, dual foundations, anti-runback, harness custody unqualified",out/rests.csv,0

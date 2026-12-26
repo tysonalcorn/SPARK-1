@@ -1,0 +1,73 @@
+lot,description,id,disposition,reference,limit,price,release
+rail49,4 individually oriented captive guide blocks,rail49_L0,machine,INDEX.md,replace old interface only,TBD,0
+rail49,4 individually oriented captive guide blocks,rail49_L1,machine,INDEX.md,replace old interface only,TBD,0
+rail49,4 individually oriented captive guide blocks,rail49_R0,machine,INDEX.md,replace old interface only,TBD,0
+rail49,4 individually oriented captive guide blocks,rail49_R1,machine,INDEX.md,replace old interface only,TBD,0
+dog49,two keyed integral abutments,dog49_L,machine,INDEX.md,replace old interface only,TBD,0
+dog49,two keyed integral abutments,dog49_R,machine,INDEX.md,replace old interface only,TBD,0
+tray49,"352 x 192 x 4 blank, windowed",tray49,machine,INDEX.md,replace old interface only,TBD,0
+B49_lid,451 x developed 5052-H32 1.5 offset cover,B49_lid,form,INDEX.md,replace old interface only,TBD,0
+tie49_,M5 x 12 ISO4762,tie49_L0,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386791-SSCF-M5-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+tie49_,M5 x 12 ISO4762,tie49_L1,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386791-SSCF-M5-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+tie49_,M5 x 12 ISO4762,tie49_R0,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386791-SSCF-M5-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+tie49_,M5 x 12 ISO4762,tie49_R1,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386791-SSCF-M5-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+link49_,M4 x 12 ISO4762,link49_L0,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386776-SSCF-M4-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+link49_,M4 x 12 ISO4762,link49_L1,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386776-SSCF-M4-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+link49_,M4 x 12 ISO4762,link49_R0,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386776-SSCF-M4-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+link49_,M4 x 12 ISO4762,link49_R1,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386776-SSCF-M4-12-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+lock49_,M4 x 25 ISO4762,lock49_L,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386780-SSC-M4-25-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+lock49_,M4 x 25 ISO4762,lock49_R,buy comparison,https://www.accu.co.uk/metric-cap-head-screws/386780-SSC-M4-25-12-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_0_180,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_0_244.5,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_0_309,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_1_180,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_1_244.5,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+B49_M4_,M4 x 8 ISO7380-1,B49_M4_1_309,buy comparison,https://www.accu.co.uk/socket-button-screws/494850-SSB-M4-8-10-9-Z,"compare actual tip, underhead and drive limits",TBD,0
+H49-column,column L28 parked only,column_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-column,column L28 parked only,column_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-column,column L28 parked only,column_2,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-column,column L28 parked only,column_3,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-compact,compact L28 parked only,compact_cap,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-fixed,fixed L28 parked only,fixed_base,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-ledge,ledge L28 parked only,ledge,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lip,lip L28 parked only,lip_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lip,lip L28 parked only,lip_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lip,lip L28 parked only,lip_2,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lip,lip L28 parked only,lip_3,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_0_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_0_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_1_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_1_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_2_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_2_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_3_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-lipfix,lipfix L28 parked only,lipfix_3_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_2,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_3,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_4,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-pipe,pipe L28 parked only,pipe_5,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-roof,roof L28 parked only,roof,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_2,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_3,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_4,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tie,tie L28 parked only,tie_5,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_0_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_0_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_1_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_1_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_2_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_2_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_3_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-tiefoot,tiefoot L28 parked only,tiefoot_3_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_0,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_1,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_2,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_3,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_4,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_5,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_6,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0
+H49-topflat,topflat L28 parked only,topflat_7,seat study,in/head/fixed-weight.csv,not incremental to any moving neck,TBD,0

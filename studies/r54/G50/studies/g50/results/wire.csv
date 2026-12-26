@@ -1,0 +1,158 @@
+task,dx,dy,dz,pairs,hit,names,release
+cap,0,0,0,6,0,,0
+release fork,0,0,0,4,0,,0
+engage shield,0,0,0,4,0,,0
+depart,0,0,-24,10,0,,0
+release fork,0,1,0,4,0,,0
+engage shield,0,1,0,4,0,,0
+depart,0,1,-24,10,0,,0
+release fork,0,3,0,4,0,,0
+engage shield,0,3,0,4,0,,0
+depart,0,3,-24,10,0,,0
+release fork,0,8,0,4,0,,0
+engage shield,0,8,0,4,0,,0
+depart,0,8,-24,10,0,,0
+release fork,0,16,0,4,0,,0
+engage shield,0,16,0,3,0,,0
+depart,0,16,-24,10,0,,0
+release fork,0,24,0,3,0,,0
+engage shield,0,24,0,3,0,,0
+depart,0,24,-24,9,0,,0
+release fork,0,36,0,2,0,,0
+engage shield,0,36,0,3,0,,0
+depart,0,36,-24,8,0,,0
+release fork,0,55,0,0,0,,0
+engage shield,0,55,0,0,0,,0
+depart,0,55,-24,4,0,,0
+release fork,0,75,0,0,0,,0
+engage shield,0,75,0,0,0,,0
+depart,0,75,-24,0,0,,0
+release fork,0,132,0,0,0,,0
+engage shield,0,132,0,0,0,,0
+depart,0,132,-24,0,0,,0
+EE51 input,-2,-2,0,7,1,D_load~D_back,0
+EE51 input,-2,0,0,7,1,D_load~D_back,0
+EE51 input,-2,2,0,7,1,D_load~D_back,0
+EE51 input,0,-2,0,7,0,,0
+EE51 input,0,0,0,7,0,,0
+EE51 input,0,2,0,7,0,,0
+EE51 input,2,-2,0,7,0,,0
+EE51 input,2,0,0,7,0,,0
+EE51 input,2,2,0,7,0,,0
+EE51 input,-2,-2,-8,7,1,D_load~D_back,0
+EE51 input,-2,0,-8,7,1,D_load~D_back,0
+EE51 input,-2,2,-8,7,1,D_load~D_back,0
+EE51 input,0,-2,-8,7,0,,0
+EE51 input,0,0,-8,7,0,,0
+EE51 input,0,2,-8,7,0,,0
+EE51 input,2,-2,-8,7,0,,0
+EE51 input,2,0,-8,7,0,,0
+EE51 input,2,2,-8,7,0,,0
+EE51 input,-2,-2,-16,8,2,D_load~D_back moving_nose~D_back,0
+EE51 input,-2,0,-16,8,2,D_load~D_back moving_nose~D_back,0
+EE51 input,-2,2,-16,8,2,D_load~D_back moving_nose~D_back,0
+EE51 input,0,-2,-16,8,0,,0
+EE51 input,0,0,-16,8,0,,0
+EE51 input,0,2,-16,8,0,,0
+EE51 input,2,-2,-16,8,0,,0
+EE51 input,2,0,-16,8,0,,0
+EE51 input,2,2,-16,8,0,,0
+EE51 input,-2,-2,-20,10,3,D_feed212~D_back D_load~D_back moving_nose~D_back,0
+EE51 input,-2,0,-20,9,2,D_load~D_back moving_nose~D_back,0
+EE51 input,-2,2,-20,9,2,D_load~D_back moving_nose~D_back,0
+EE51 input,0,-2,-20,10,1,D_feed212~D_back,0
+EE51 input,0,0,-20,9,0,,0
+EE51 input,0,2,-20,9,0,,0
+EE51 input,2,-2,-20,10,1,D_feed212~D_back,0
+EE51 input,2,0,-20,9,0,,0
+EE51 input,2,2,-20,9,0,,0
+EE51 input,-2,-2,-24,12,3,D_feed212~D_back D_load~D_back moving_nose~D_back,0
+EE51 input,-2,0,-24,11,2,D_load~D_back moving_nose~D_back,0
+EE51 input,-2,2,-24,11,2,D_load~D_back moving_nose~D_back,0
+EE51 input,0,-2,-24,12,1,D_feed212~D_back,0
+EE51 input,0,0,-24,11,0,,0
+EE51 input,0,2,-24,11,0,,0
+EE51 input,2,-2,-24,12,1,D_feed212~D_back,0
+EE51 input,2,0,-24,11,0,,0
+EE51 input,2,2,-24,11,0,,0
+EE51 input,-2,-2,-26,12,3,D_feed212~D_back D_load~D_back moving_nose~D_back,0
+EE51 input,-2,0,-26,11,2,D_load~D_back moving_nose~D_back,0
+EE51 input,-2,2,-26,11,2,D_load~D_back moving_nose~D_back,0
+EE51 input,0,-2,-26,12,1,D_feed212~D_back,0
+EE51 input,0,0,-26,11,0,,0
+EE51 input,0,2,-26,11,0,,0
+EE51 input,2,-2,-26,12,1,D_feed212~D_back,0
+EE51 input,2,0,-26,11,0,,0
+EE51 input,2,2,-26,11,0,,0
+EE51 input,-2,-2,-28,12,5,D_feed212~D_sled D_feed212~D_back D_feed228~D_sled D_load~D_back moving_nose~D_back,0
+EE51 input,-2,0,-28,11,4,D_feed212~D_sled D_feed228~D_sled D_load~D_back moving_nose~D_back,0
+EE51 input,-2,2,-28,11,4,D_feed212~D_sled D_feed228~D_sled D_load~D_back moving_nose~D_back,0
+EE51 input,0,-2,-28,12,3,D_feed212~D_sled D_feed212~D_back D_feed228~D_sled,0
+EE51 input,0,0,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+EE51 input,0,2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+EE51 input,2,-2,-28,12,3,D_feed212~D_sled D_feed212~D_back D_feed228~D_sled,0
+EE51 input,2,0,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+EE51 input,2,2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,-2,-2,0,7,0,,0
+G50 relief,-2,0,0,7,0,,0
+G50 relief,-2,2,0,7,0,,0
+G50 relief,0,-2,0,7,0,,0
+G50 relief,0,0,0,7,0,,0
+G50 relief,0,2,0,7,0,,0
+G50 relief,2,-2,0,7,0,,0
+G50 relief,2,0,0,7,0,,0
+G50 relief,2,2,0,7,0,,0
+G50 relief,-2,-2,-8,7,0,,0
+G50 relief,-2,0,-8,7,0,,0
+G50 relief,-2,2,-8,7,0,,0
+G50 relief,0,-2,-8,7,0,,0
+G50 relief,0,0,-8,7,0,,0
+G50 relief,0,2,-8,7,0,,0
+G50 relief,2,-2,-8,7,0,,0
+G50 relief,2,0,-8,7,0,,0
+G50 relief,2,2,-8,7,0,,0
+G50 relief,-2,-2,-16,8,0,,0
+G50 relief,-2,0,-16,8,0,,0
+G50 relief,-2,2,-16,8,0,,0
+G50 relief,0,-2,-16,8,0,,0
+G50 relief,0,0,-16,8,0,,0
+G50 relief,0,2,-16,8,0,,0
+G50 relief,2,-2,-16,8,0,,0
+G50 relief,2,0,-16,8,0,,0
+G50 relief,2,2,-16,8,0,,0
+G50 relief,-2,-2,-20,9,0,,0
+G50 relief,-2,0,-20,9,0,,0
+G50 relief,-2,2,-20,9,0,,0
+G50 relief,0,-2,-20,9,0,,0
+G50 relief,0,0,-20,9,0,,0
+G50 relief,0,2,-20,9,0,,0
+G50 relief,2,-2,-20,9,0,,0
+G50 relief,2,0,-20,9,0,,0
+G50 relief,2,2,-20,9,0,,0
+G50 relief,-2,-2,-24,11,0,,0
+G50 relief,-2,0,-24,11,0,,0
+G50 relief,-2,2,-24,11,0,,0
+G50 relief,0,-2,-24,11,0,,0
+G50 relief,0,0,-24,11,0,,0
+G50 relief,0,2,-24,11,0,,0
+G50 relief,2,-2,-24,11,0,,0
+G50 relief,2,0,-24,11,0,,0
+G50 relief,2,2,-24,11,0,,0
+G50 relief,-2,-2,-26,11,0,,0
+G50 relief,-2,0,-26,11,0,,0
+G50 relief,-2,2,-26,11,0,,0
+G50 relief,0,-2,-26,11,0,,0
+G50 relief,0,0,-26,11,0,,0
+G50 relief,0,2,-26,11,0,,0
+G50 relief,2,-2,-26,11,0,,0
+G50 relief,2,0,-26,11,0,,0
+G50 relief,2,2,-26,11,0,,0
+G50 relief,-2,-2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,-2,0,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,-2,2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,0,-2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,0,0,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,0,2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,2,-2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,2,0,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0
+G50 relief,2,2,-28,11,2,D_feed212~D_sled D_feed228~D_sled,0

@@ -1,0 +1,19 @@
+stage,part,possible,near,blocks,against,release
+insertion,tie_0,38,4,0,[],0
+bit,tie_0,38,2,0,[],0
+closed,tie_0,945,9,4,"[('R5_lid', 1402.406961), ('E5_fascia', 101.628689), ('C7_blind_panel', 54.533146), ('roof', 85.675512)]",0
+insertion,tie_1,38,4,0,[],0
+bit,tie_1,38,2,0,[],0
+closed,tie_1,945,7,5,"[('R5_panel_2', 1772.030461), ('R5_insert_2', 54.437518), ('R5_button_2', 145.537421), ('R5_lid', 1367.249397), ('roof', 201.06193)]",0
+insertion,tie_2,38,4,0,[],0
+bit,tie_2,38,2,0,[],0
+closed,tie_2,945,13,3,"[('H9_panel_3', 159.812072), ('R5_lid', 1402.406961), ('roof', 87.964594)]",0
+insertion,tie_3,38,4,0,[],0
+bit,tie_3,38,2,0,[],0
+closed,tie_3,945,26,10,"[('H9_Pico_USB_audio_board', 26.015396), ('H9_Halo_carrier', 2096.37838), ('H9_RGB_tape', 9.52302), ('H9_1586_RGB_PCB', 122.487375), ('H9_Halo_LED_00', 18.473157), ('H9_Halo_LED_01', 39.074948), ('H9_Halo_LED_02', 4.184231), ('R5_lid', 1308.678046), ('S5_upper', 159.812072), ('roof', 93.233349)]",0
+insertion,tie_4,38,4,0,[],0
+bit,tie_4,38,2,0,[],0
+closed,tie_4,945,8,5,"[('R5_panel_6', 1772.030461), ('R5_insert_6', 54.437518), ('R5_button_6', 145.537421), ('R5_lid', 1367.249397), ('roof', 201.06193)]",0
+insertion,tie_5,38,4,0,[],0
+bit,tie_5,38,2,0,[],0
+closed,tie_5,945,11,6,"[('H9_panel_7', 54.53315), ('H9_CP_Pi_USB_A_plug0', 26.836056), ('H9_CP_Pi_USB_A_plug1', 26.836056), ('R5_lid', 1402.406961), ('E5_fascia', 101.628688), ('roof', 85.675512)]",0

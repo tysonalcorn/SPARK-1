@@ -1,0 +1,25 @@
+route,source,comparison,Wh_gain,h,release
+mixed3,U,Pi5 parked to 3.1 W board only,0.98166667,3.0,0
+mixed3,U,Pi5 idle throughout lower bound,15.31666667,3.0,0
+mixed3,U,SSD 4 W to 1.5 while capture - throughput hold,1.25,3.0,0
+mixed3,U,keep all safety 24 V,0,3.0,0
+mixed3,either,one additional 10 W continuous,-30.0,3.0,0
+mixed3,U,24 arm restarts x 2s 300W,-4,3.0,0
+mixed3,U,100 extra 2s 300W wake events,-16.66666667,3.0,0
+mixed3,D,remove 50 W brake output at same duty,112.80487805,3.0,0
+mixed4,U,Pi5 parked to 3.1 W board only,1.39333333,4.0,0
+mixed4,U,Pi5 idle throughout lower bound,20.23333333,4.0,0
+mixed4,U,SSD 4 W to 1.5 while capture - throughput hold,1.66666667,4.0,0
+mixed4,U,keep all safety 24 V,0,4.0,0
+mixed4,either,one additional 10 W continuous,-40.0,4.0,0
+mixed4,U,24 arm restarts x 2s 300W,-4,4.0,0
+mixed4,U,100 extra 2s 300W wake events,-16.66666667,4.0,0
+mixed4,D,remove 50 W brake output at same duty,150.40650406,4.0,0
+survey,U,Pi5 parked to 3.1 W board only,1.17166667,7.82297598,0
+survey,U,Pi5 idle throughout lower bound,43.28583869,7.82297598,0
+survey,U,SSD 4 W to 1.5 while capture - throughput hold,3.25,7.82297598,0
+survey,U,keep all safety 24 V,0,7.82297598,0
+survey,either,one additional 10 W continuous,-78.22975978,7.82297598,0
+survey,U,24 arm restarts x 2s 300W,-4,7.82297598,0
+survey,U,100 extra 2s 300W wake events,-16.66666667,7.82297598,0
+survey,D,remove 50 W brake output at same duty,275.69193767,7.82297598,0

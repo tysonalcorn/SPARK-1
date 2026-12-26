@@ -1,0 +1,12 @@
+stage,delta,mx,my,mz,release
+S48 exact,105.62190301,1024.83676926,-2333.48601891,37382.30433333,0
+retire S48 P and both cheeks,-3.42651888,-18.07893167,-0.0,-186.19457535,0
+new axle hardware except cheeks and HTH,2.0355688,51.29633376,-0.0,87.0793597,0
+drive non-OEM including cheeks,2.93560254,-38.46116113,-0.0,195.71086436,0
+machined floors and sleds out,-2.00284218,-56.49773793,143.16867869,-426.38847648,0
+machined floors and sleds in,1.90371516,64.18565568,-133.12794791,404.70435038,0
+EE50 bracket difference at inherited body locations,0.07314471,12.30430962,-32.90730188,15.81676381,0
+HTH source discrepancy allowance,0.086,2.1672,0.0,3.612,0
+optional broader S48 power allowance,3.13,0.0,0.0,1572.24,0
+optional rib replacement,0.98377982,-12.03582976,0.0,41.53265581,0
+optional local yaw only,0.287,51.5165,-77.3465,102.3155,0

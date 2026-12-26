@@ -1,0 +1,163 @@
+stage,part,possible,near,blocks,against,release
+early,br_M5_0,17,0,0,[],0
+late,br_M5_0,999,3,1,"[('rib-21', 117.416563)]",0
+early,br_M5_1,17,0,0,[],0
+late,br_M5_1,999,1,0,[],0
+early,br_M5_2,17,0,0,[],0
+late,br_M5_2,999,1,0,[],0
+early,foot_M4_0,24,1,0,[],0
+late,foot_M4_0,999,3,1,"[('rib-21', 205.771312)]",0
+early,foot_M4_1,24,1,0,[],0
+late,foot_M4_1,999,3,0,[],0
+early,foot_M4_2,24,1,0,[],0
+late,foot_M4_2,999,3,1,"[('rib-20', 205.77132)]",0
+early,foot_M4_3,24,1,0,[],0
+late,foot_M4_3,999,3,1,"[('rib-20', 205.77132)]",0
+early,foot_M4_4,24,1,0,[],0
+late,foot_M4_4,999,3,0,[],0
+early,foot_M4_5,24,1,0,[],0
+late,foot_M4_5,999,3,1,"[('rib-21', 205.771312)]",0
+early,disk_M3_0,37,3,0,[],0
+late,disk_M3_0,999,5,0,[],0
+early,disk_M3_1,37,3,0,[],0
+late,disk_M3_1,999,4,0,[],0
+early,disk_M3_2,37,3,0,[],0
+late,disk_M3_2,999,5,0,[],0
+early,disk_M3_3,37,3,0,[],0
+late,disk_M3_3,999,5,0,[],0
+early,disk_M3_4,37,3,0,[],0
+late,disk_M3_4,999,4,0,[],0
+early,disk_M3_5,37,3,0,[],0
+late,disk_M3_5,999,5,0,[],0
+early,disk_M3_6,37,3,0,[],0
+late,disk_M3_6,999,4,0,[],0
+early,disk_M3_7,37,3,0,[],0
+late,disk_M3_7,999,5,0,[],0
+early,disk_M3_8,37,3,0,[],0
+late,disk_M3_8,999,5,0,[],0
+early,disk_M3_9,37,3,0,[],0
+late,disk_M3_9,999,4,0,[],0
+early,shelf_M4_0,46,1,0,[],0
+late,shelf_M4_0,999,10,4,"[('H9_CP_Pi_USB_A_plug0', 5.58288), ('H9_CP_Pi_USB_A_plug1', 10.328328), ('R5_lid', 1243.442464), ('E5_fascia', 465.040712)]",0
+early,shelf_M4_1,46,1,0,[],0
+late,shelf_M4_1,999,14,3,"[('R5_lid', 1192.150979), ('C7_blind_panel', 465.040762), ('roof', 16.913106)]",0
+early,shelf_M4_2,46,1,0,[],0
+late,shelf_M4_2,999,10,5,"[('R5_panel_2', 2108.587345), ('R5_insert_2', 54.437518), ('R5_button_2', 145.537421), ('R5_lid', 1156.9934), ('roof', 120.762822)]",0
+early,shelf_M4_3,46,1,0,[],0
+late,shelf_M4_3,999,14,3,"[('H9_panel_3', 465.040796), ('R5_lid', 1192.150966), ('roof', 52.833734)]",0
+early,shelf_M4_4,46,1,0,[],0
+late,shelf_M4_4,999,20,4,"[('H9_Halo_carrier', 1012.361109), ('R5_lid', 1243.442456), ('S5_upper', 465.040703), ('roof', 120.762822)]",0
+early,shelf_M4_5,46,1,0,[],0
+late,shelf_M4_5,999,25,10,"[('H9_Pico_USB_audio_board', 30.190705), ('H9_Pico_RP2040', 6.347006), ('H9_Halo_carrier', 1335.757493), ('H9_RGB_tape', 0.972621), ('H9_1586_RGB_PCB', 8.635276), ('H9_Halo_LED_23', 0.468971), ('H9_CP_Pi_USB_C_plug', 20.263533), ('R5_lid', 1192.150974), ('S5_upper', 465.040703), ('roof', 52.833734)]",0
+early,shelf_M4_6,46,1,0,[],0
+late,shelf_M4_6,999,10,5,"[('R5_panel_6', 2108.587319), ('R5_insert_6', 54.437518), ('R5_button_6', 145.537421), ('R5_lid', 1156.993414), ('roof', 120.762822)]",0
+early,shelf_M4_7,46,1,0,[],0
+late,shelf_M4_7,999,14,3,"[('H9_panel_7', 465.040797), ('R5_lid', 1192.150979), ('roof', 16.913106)]",0
+early,outer_M5_0,55,1,0,[],0
+late,outer_M5_0,999,15,6,"[('H9_CP_shelf', 10.9328), ('H9_CP_Pi_RJ45', 34.371423), ('R5_lid', 1402.406961), ('E5_fascia', 12.993693), ('hub_cap', 224.866903), ('top', 302.499524)]",0
+early,outer_M5_1,55,1,0,[],0
+late,outer_M5_1,999,10,6,"[('R5_panel_2', 2.054997), ('R5_lid', 1402.406961), ('C7_blind_panel', 10.625051), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 186.265028)]",0
+early,outer_M5_2,55,1,0,[],0
+late,outer_M5_2,999,10,6,"[('H9_panel_3', 10.625051), ('R5_panel_2', 2.054997), ('R5_lid', 1402.406961), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 186.265028)]",0
+early,outer_M5_3,55,1,0,[],0
+late,outer_M5_3,999,21,9,"[('H9_panel_3', 12.993695), ('H9_CP_bridge_post_1', 67.16881), ('H9_CP_bridge_M25x6_1', 64.702868), ('H9_CP_shelf', 10.9328), ('H9_CP_bridge', 170.661201), ('R5_lid', 1402.406961), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 81.49095)]",0
+early,outer_M5_4,55,1,0,[],0
+late,outer_M5_4,999,33,16,"[('H9_Pico_insulator_1', 33.153765), ('H9_Pico_M1_6x8_1', 25.437372), ('H9_Pico_USB_audio_board', 21.033797), ('H9_Pico_micro_B', 1.343861), ('H9_Halo_carrier', 1298.488161), ('H9_RGB_tape', 0.008085), ('H9_1586_RGB_PCB', 2.874329), ('H9_CP_bridge_post_0', 67.16881), ('H9_CP_bridge_M25x6_0', 64.702868), ('H9_CP_shelf', 10.9328), ('H9_CP_bridge', 170.661201), ('R5_lid', 1402.406961), ('S5_upper', 12.993691), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 176.487671)]",0
+early,outer_M5_5,55,1,0,[],0
+late,outer_M5_5,999,13,7,"[('H9_panel_5', 10.625051), ('H9_CP_Pi_microHDMI_plug', 94.698296), ('R5_panel_6', 2.054997), ('R5_lid', 1402.406961), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 186.265028)]",0
+early,outer_M5_6,55,1,0,[],0
+late,outer_M5_6,999,10,6,"[('H9_panel_7', 10.62505), ('R5_panel_6', 2.054997), ('R5_lid', 1402.406961), ('hub_cap', 224.866903), ('top', 302.499524), ('roof', 186.265028)]",0
+early,outer_M5_7,55,1,0,[],0
+late,outer_M5_7,999,17,8,"[('H9_CP_shelf', 10.9328), ('H9_CP_Pi_USB2', 44.539347), ('H9_CP_Pi_USB_A_plug0', 323.990854), ('H9_CP_Pi_USB_A_plug1', 323.990854), ('R5_lid', 1402.406961), ('E5_fascia', 12.993693), ('hub_cap', 224.866903), ('top', 302.499524)]",0
+early,inner_M5_0,70,1,0,[],0
+late,inner_M5_0,999,31,13,"[('mount_M4_0', 42.336122), ('H9_lid_rim', 309.649398), ('H9_CP_logic_Pololu5671', 70.365793), ('H9_CP_logic_cap_5', 39.944655), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 74.506011), ('H9_CP_Pi_RJ45', 545.498506), ('H9_opticV_grille', 148.477978), ('H9_opticV_duct', 557.561854), ('H9_opticV_duct_tape', 42.280116), ('R5_lid', 734.134011), ('top', 500.604853), ('roof', 157.085398)]",0
+early,inner_M5_1,70,1,0,[],0
+late,inner_M5_1,999,37,12,"[('H9_lid_rim', 309.649398), ('H9_CP_bridge_M25x6_3', 12.72345), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 13.497153), ('H9_CP_Pi_GPIO', 7.17206), ('H9_CP_bridge', 16.871441), ('H9_opticV_grille', 163.799354), ('H9_opticV_duct', 701.003194), ('H9_opticV_duct_tape', 42.280116), ('R5_lid', 734.134011), ('top', 526.198705), ('roof', 186.265028)]",0
+early,inner_M5_2,70,1,0,[],0
+late,inner_M5_2,999,30,13,"[('H9_lid_rim', 309.649398), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 13.497153), ('H9_CP_Pi_GPIO', 7.17206), ('H9_CP_bridge', 16.871441), ('H9_CP_NF_A4x10_5V', 115.675816), ('H9_opticV_grille', 163.799354), ('H9_opticV_duct', 1302.4507), ('H9_opticV_duct_tape', 42.280116), ('H9_opticV_fan_seal', 10.565242), ('R5_lid', 734.134011), ('top', 526.198705), ('roof', 186.265028)]",0
+early,inner_M5_3,70,1,0,[],0
+late,inner_M5_3,999,43,19,"[('mount_M4_2', 42.336122), ('H9_lid_rim', 309.649398), ('H9_CP_mast_Pololu5671', 70.365793), ('H9_CP_mast_cap_4', 39.944655), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 74.506011), ('H9_CP_Pi_radio', 91.201904), ('H9_CP_fan_M3x16_1', 156.992022), ('H9_CP_fan_nut_1', 19.608868), ('H9_CP_bridge', 70.23922), ('H9_CP_NF_A4x10_5V', 824.6148), ('H9_CP_fan_rotor', 60.586776), ('H9_opticV_grille', 148.477978), ('H9_opticV_duct', 1682.372501), ('H9_opticV_duct_tape', 42.280116), ('H9_opticV_fan_seal', 29.194516), ('R5_lid', 734.134011), ('top', 500.604853), ('roof', 155.292574)]",0
+early,inner_M5_4,70,1,0,[],0
+late,inner_M5_4,999,45,18,"[('mount_M4_3', 42.336123), ('H9_lid_rim', 309.649398), ('H9_CP_mast_Pololu5671', 70.365793), ('H9_CP_mast_cap_5', 39.944655), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 74.506011), ('H9_CP_fan_M3x16_0', 156.992022), ('H9_CP_fan_nut_0', 19.608868), ('H9_CP_bridge', 70.23922), ('H9_CP_NF_A4x10_5V', 824.6148), ('H9_CP_fan_rotor', 87.222486), ('H9_opticV_grille', 148.477978), ('H9_opticV_duct', 1682.3725), ('H9_opticV_duct_tape', 42.280116), ('H9_opticV_fan_seal', 29.194516), ('R5_lid', 734.134011), ('top', 500.604853), ('roof', 155.29257)]",0
+early,inner_M5_5,70,1,0,[],0
+late,inner_M5_5,999,29,14,"[('H9_lid_rim', 309.649398), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 13.497153), ('H9_CP_Pi_HDMI0', 20.569362), ('H9_CP_bridge', 16.871441), ('H9_CP_NF_A4x10_5V', 115.675816), ('H9_CP_Pi_microHDMI_plug', 134.528005), ('H9_opticV_grille', 163.799354), ('H9_opticV_duct', 1302.450763), ('H9_opticV_duct_tape', 42.280116), ('H9_opticV_fan_seal', 10.565242), ('R5_lid', 734.134011), ('top', 526.198705), ('roof', 186.265028)]",0
+early,inner_M5_6,70,1,0,[],0
+late,inner_M5_6,999,36,12,"[('H9_lid_rim', 309.649398), ('H9_CP_bridge_M25x6_2', 12.72345), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 13.497153), ('H9_CP_Pi_AV', 156.492846), ('H9_CP_bridge', 16.871441), ('H9_opticV_grille', 163.799354), ('H9_opticV_duct', 700.268369), ('H9_opticV_duct_tape', 42.280116), ('R5_lid', 734.134011), ('top', 526.198705), ('roof', 186.265028)]",0
+early,inner_M5_7,70,1,0,[],0
+late,inner_M5_7,999,31,13,"[('mount_M4_5', 42.336122), ('H9_lid_rim', 309.649398), ('H9_CP_logic_Pololu5671', 70.365793), ('H9_CP_logic_cap_4', 39.944655), ('H9_CP_shelf', 93.132514), ('H9_CP_Pi4B_2GB', 74.506011), ('H9_CP_Pi_USB2', 293.84745), ('H9_opticV_grille', 148.477978), ('H9_opticV_duct', 558.773987), ('H9_opticV_duct_tape', 42.280116), ('R5_lid', 734.134011), ('top', 500.604853), ('roof', 157.085403)]",0
+early,hub_M4_0,70,1,0,[],0
+late,hub_M4_0,999,26,14,"[('H9_lid_rim', 73.391926), ('H9_CP_logic_Pololu5671', 47.399407), ('H9_CP_logic_choke_0', 51.369952), ('H9_CP_logic_choke_1', 51.369952), ('H9_CP_logic_driver', 1.216225), ('H9_CP_shelf', 60.381411), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_bridge', 48.036997), ('H9_opticV_grille', 275.08664), ('H9_opticV_duct', 1334.928036), ('H9_opticV_duct_tape', 39.746633), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,hub_M4_1,70,1,0,[],0
+late,hub_M4_1,999,41,18,"[('H9_lid_rim', 73.391927), ('H9_CP_logic_isolator_0', 26.712107), ('H9_CP_logic_M2x12_0', 42.209953), ('H9_CP_logic_nut_0', 8.825085), ('H9_CP_logic_Pololu5671', 42.738614), ('H9_CP_bridge_M25x6_3', 12.154921), ('H9_CP_shelf', 54.634652), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_fan_M3x16_3', 127.375874), ('H9_CP_bridge', 60.381411), ('H9_CP_NF_A4x10_5V', 488.807405), ('H9_opticV_grille', 283.156215), ('H9_opticV_duct', 1596.1785), ('H9_opticV_duct_tape', 39.746633), ('H9_opticV_fan_seal', 8.929263), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,hub_M4_2,70,1,0,[],0
+late,hub_M4_2,999,40,18,"[('H9_lid_rim', 73.391927), ('H9_CP_mast_isolator_1', 26.712107), ('H9_CP_mast_M2x12_1', 42.209953), ('H9_CP_mast_nut_1', 8.825085), ('H9_CP_mast_Pololu5671', 42.738614), ('H9_CP_shelf', 54.634652), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_fan_M3x16_3', 7.462469), ('H9_CP_bridge', 32.322664), ('H9_CP_NF_A4x10_5V', 530.470243), ('H9_CP_fan_rotor', 126.412473), ('H9_opticV_grille', 283.156207), ('H9_opticV_duct', 1870.645907), ('H9_opticV_duct_tape', 39.746633), ('H9_opticV_fan_seal', 31.110268), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,hub_M4_3,70,1,0,[],0
+late,hub_M4_3,999,31,18,"[('H9_lid_rim', 73.391927), ('H9_CP_mast_Pololu5671', 47.399407), ('H9_CP_mast_choke_0', 51.369952), ('H9_CP_mast_choke_1', 51.369952), ('H9_CP_mast_driver', 1.216225), ('H9_CP_shelf', 60.381411), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_Pi_BCM2711', 25.178397), ('H9_CP_Adafruit3082', 87.946727), ('H9_CP_NF_A4x10_5V', 138.057406), ('H9_CP_fan_rotor', 1299.084571), ('H9_opticV_grille', 275.086631), ('H9_opticV_duct', 1621.427344), ('H9_opticV_duct_tape', 39.746633), ('H9_opticV_fan_seal', 18.384387), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,hub_M4_4,70,1,0,[],0
+late,hub_M4_4,999,36,18,"[('H9_lid_rim', 73.391927), ('H9_CP_mast_isolator_0', 26.712107), ('H9_CP_mast_M2x12_0', 42.209953), ('H9_CP_mast_nut_0', 8.825085), ('H9_CP_mast_Pololu5671', 42.738614), ('H9_CP_shelf', 54.634652), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_fan_M3x16_2', 7.462469), ('H9_CP_bridge', 32.322664), ('H9_CP_NF_A4x10_5V', 530.470243), ('H9_CP_fan_rotor', 157.103461), ('H9_opticV_grille', 283.156209), ('H9_opticV_duct', 1870.645882), ('H9_opticV_duct_tape', 39.746633), ('H9_opticV_fan_seal', 31.110268), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,hub_M4_5,70,1,0,[],0
+late,hub_M4_5,999,40,19,"[('H9_lid_rim', 73.391927), ('H9_CP_logic_isolator_1', 26.712107), ('H9_CP_logic_M2x12_1', 42.209953), ('H9_CP_logic_nut_1', 8.825085), ('H9_CP_logic_Pololu5671', 42.738614), ('H9_CP_bridge_M25x6_2', 12.154921), ('H9_CP_shelf', 54.634652), ('H9_CP_Pi4B_2GB', 48.305129), ('H9_CP_Pi_AV', 152.026777), ('H9_CP_fan_M3x16_2', 127.375874), ('H9_CP_bridge', 60.381411), ('H9_CP_NF_A4x10_5V', 488.807405), ('H9_opticV_grille', 283.156223), ('H9_opticV_duct', 1596.177311), ('H9_opticV_duct_tape', 39.746633), ('H9_opticV_fan_seal', 8.929263), ('R5_lid', 206.307745), ('top', 341.154971), ('roof', 120.762822)]",0
+early,top_M4_0,79,1,0,[],0
+late,top_M4_0,999,16,6,"[('H9_lid_rim', 83.174468), ('H9_CP_shelf', 30.190705), ('H9_CP_Pi_USB3', 192.141544), ('R5_pickup_2', 54.437518), ('R5_lid', 1601.391706), ('roof', 107.401522)]",0
+early,top_M4_1,79,1,0,[],0
+late,top_M4_1,999,25,4,"[('H9_lid_rim', 83.174468), ('H9_CP_shelf', 60.381411), ('R5_lid', 1310.480226), ('roof', 120.762822)]",0
+early,top_M4_2,79,1,0,[],0
+late,top_M4_2,999,10,6,"[('H9_lid_rim', 83.174468), ('R5_panel_2', 525.52153), ('R5_insert_2', 35.589514), ('R5_button_2', 109.930996), ('R5_lid', 1282.078179), ('roof', 120.762822)]",0
+early,top_M4_3,79,1,0,[],0
+late,top_M4_3,999,28,4,"[('H9_lid_rim', 83.174468), ('H9_CP_shelf', 60.381411), ('R5_lid', 1310.480226), ('roof', 113.473602)]",0
+early,top_M4_4,79,1,0,[],0
+late,top_M4_4,999,19,6,"[('H9_lid_rim', 83.174468), ('H9_CP_shelf', 30.190705), ('H9_CP_bridge', 0.208955), ('R5_pickup_6', 54.437518), ('R5_lid', 1601.391706), ('roof', 120.762822)]",0
+early,top_M4_5,79,1,0,[],0
+late,top_M4_5,999,34,6,"[('H9_lid_rim', 83.174468), ('H9_Pico_USB_audio_board', 25.127374), ('H9_CP_shelf', 60.381411), ('H9_CP_Pi_USB_C_plug', 181.144232), ('R5_lid', 1310.480226), ('roof', 113.473602)]",0
+early,top_M4_6,79,1,0,[],0
+late,top_M4_6,999,11,6,"[('H9_lid_rim', 83.174468), ('R5_panel_6', 525.52153), ('R5_insert_6', 35.589514), ('R5_button_6', 109.930996), ('R5_lid', 1282.078179), ('roof', 120.762822)]",0
+early,top_M4_7,79,1,0,[],0
+late,top_M4_7,999,25,4,"[('H9_lid_rim', 83.174468), ('H9_CP_shelf', 60.381411), ('R5_lid', 1310.480226), ('roof', 120.762822)]",0
+early,tiefoot_0_0,12,1,0,[],0
+late,tiefoot_0_0,999,6,0,[],0
+early,tiefoot_0_1,12,1,0,[],0
+late,tiefoot_0_1,999,10,2,"[('rib-20', 228.861675), ('rib-20_R_gusset', 120.838958)]",0
+early,lipfix_0_0,92,2,0,[],0
+late,lipfix_0_0,999,7,3,"[('H9_panel_5', 1021.322458), ('S5_upper', 221.333874), ('roof', 52.833734)]",0
+early,lipfix_0_1,92,2,0,[],0
+late,lipfix_0_1,999,7,2,"[('H9_panel_5', 1276.998333), ('roof', 52.833734)]",0
+early,tiefoot_1_0,12,1,0,[],0
+late,tiefoot_1_0,999,4,0,[],0
+early,tiefoot_1_1,12,1,0,[],0
+late,tiefoot_1_1,999,6,2,"[('rib-20', 228.861675), ('rib-20_L_gusset', 11.061312)]",0
+early,lipfix_1_0,92,2,0,[],0
+late,lipfix_1_0,999,6,2,"[('H9_panel_3', 1276.999752), ('roof', 52.833734)]",0
+early,lipfix_1_1,92,2,0,[],0
+late,lipfix_1_1,999,6,2,"[('H9_panel_3', 1277.331853), ('roof', 52.833734)]",0
+early,tiefoot_2_0,12,1,0,[],0
+late,tiefoot_2_0,999,6,0,[],0
+early,tiefoot_2_1,12,1,0,[],0
+late,tiefoot_2_1,999,10,2,"[('rib-21', 228.861665), ('rib-21_R_gusset', 120.838958)]",0
+early,lipfix_2_0,92,2,0,[],0
+late,lipfix_2_0,999,7,1,"[('H9_panel_7', 1276.993565)]",0
+early,lipfix_2_1,92,2,0,[],0
+late,lipfix_2_1,999,7,2,"[('H9_panel_7', 1277.346376), ('roof', 6.561916)]",0
+early,tiefoot_3_0,12,1,0,[],0
+late,tiefoot_3_0,999,4,0,[],0
+early,tiefoot_3_1,12,1,0,[],0
+late,tiefoot_3_1,999,6,2,"[('rib-21', 228.861665), ('rib-21_L_gusset', 11.061312)]",0
+early,lipfix_3_0,92,2,0,[],0
+late,lipfix_3_0,999,7,2,"[('C7_blind_panel', 1277.32539), ('roof', 6.561916)]",0
+early,lipfix_3_1,92,2,0,[],0
+late,lipfix_3_1,999,7,1,"[('C7_blind_panel', 1276.994549)]",0
+early,topflat_0,101,1,0,[],0
+late,topflat_0,999,6,2,"[('P6_cup', 193.735547), ('E5_fascia', 1165.280244)]",0
+early,topflat_1,101,1,0,[],0
+late,topflat_1,999,4,2,"[('R5_panel_2', 475.207626), ('C7_blind_panel', 660.568509)]",0
+early,topflat_2,101,1,0,[],0
+late,topflat_2,999,4,2,"[('H9_panel_3', 660.568903), ('R5_panel_2', 475.20815)]",0
+early,topflat_3,101,1,0,[],0
+late,topflat_3,999,6,1,"[('H9_panel_3', 1165.273191)]",0
+early,topflat_4,101,1,0,[],0
+late,topflat_4,999,18,9,"[('H9_1374_touch_PCB', 5.096579), ('H9_Halo_carrier', 1876.04768), ('H9_1586_RGB_PCB', 119.482928), ('H9_Halo_LED_05', 32.068391), ('H9_Halo_LED_06', 39.75579), ('H9_Halo_LED_07', 2.174711), ('H9_Halo_diffuser_diaphragm', 31.902722), ('H9_Halo_rim_bead', 27.604713), ('S5_upper', 1165.27219)]",0
+early,topflat_5,101,1,0,[],0
+late,topflat_5,999,27,11,"[('H9_1967_fixed_shoe', 90.572116), ('H9_1967_yaw_yoke', 90.572116), ('H9_Stem_M2x10_1', 9.294043), ('H9_Stem_nut_M2_1', 5.158107), ('H9_1967_tilt_platform', 88.550738), ('H9_Stalk_flange_clamp', 147.584563), ('H9_Flexible_antenna_stem', 1503.052113), ('H9_1586_RGB_PCB', 0.479283), ('H9_Halo_diffuser_diaphragm', 680.145625), ('H9_Halo_rim_bead', 16.729762), ('S5_upper', 30.966313)]",0
+early,topflat_6,101,1,0,[],0
+late,topflat_6,999,8,2,"[('H9_panel_5', 660.569387), ('R5_panel_6', 475.208181)]",0
+early,topflat_7,101,1,0,[],0
+late,topflat_7,999,4,2,"[('H9_panel_7', 660.568499), ('R5_panel_6', 475.208342)]",0

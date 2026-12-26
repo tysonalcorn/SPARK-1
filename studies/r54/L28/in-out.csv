@@ -1,0 +1,15 @@
+stage,part,possible,near,blocks,against,release
+in_out,brake before shaft,13,1,0,[],0
+in_out,case,18,6,0,[],0
+in_out,motor reference,25,1,0,[],0
+in_out,field and hub,26,3,0,[],0
+in_out,bearing shelf,38,1,0,[],0
+in_out,bearing,47,1,0,[],0
+in_out,rotating cap,56,0,0,[],0
+in_out,upper,71,0,0,[],0
+in_out,capture ring,80,28,0,[],0
+in_out,lip0,81,2,0,[],0
+in_out,lip1,81,1,0,[],0
+in_out,lip2,81,1,0,[],0
+in_out,lip3,81,2,0,[],0
+in_out,crown,93,0,0,[],0

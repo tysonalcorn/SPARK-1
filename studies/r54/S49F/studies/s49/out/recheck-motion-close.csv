@@ -1,0 +1,230 @@
+step,id,peer,mm3,release
+02 shield 0,shield,mast-85,0,0
+02 shield 0,shield,mast85,0,0
+02 shield 0,shield,protected_volume,0,0
+02 shield 0,shield,toe-85_267,0,0
+02 shield 0,shield,toe-85_278,0,0
+02 shield 0,shield,toe85_267,0,0
+02 shield 0,shield,toe85_278,0,0
+02 shield 0,shield,tray49,0,0
+02 shield 1,shield,mast-85,0,0
+02 shield 1,shield,mast85,0,0
+02 shield 1,shield,protected_volume,0,0
+02 shield 1,shield,toe-85_267,0,0
+02 shield 1,shield,toe-85_278,0,0
+02 shield 1,shield,toe85_267,0,0
+02 shield 1,shield,toe85_278,0,0
+02 shield 1,shield,tray49,0,0
+02 shield 16,shield,mast-85,0,0
+02 shield 16,shield,mast85,0,0
+02 shield 16,shield,protected_volume,0,0
+02 shield 16,shield,toe-85_267,0,0
+02 shield 16,shield,toe-85_278,0,0
+02 shield 16,shield,toe85_267,0,0
+02 shield 16,shield,toe85_278,0,0
+02 shield 16,shield,tray49,0,0
+02 shield 2,shield,mast-85,0,0
+02 shield 2,shield,mast85,0,0
+02 shield 2,shield,protected_volume,0,0
+02 shield 2,shield,toe-85_267,0,0
+02 shield 2,shield,toe-85_278,0,0
+02 shield 2,shield,toe85_267,0,0
+02 shield 2,shield,toe85_278,0,0
+02 shield 2,shield,tray49,0,0
+02 shield 22,shield,mast-85,0,0
+02 shield 22,shield,mast85,0,0
+02 shield 22,shield,protected_volume,0,0
+02 shield 22,shield,toe-85_267,0,0
+02 shield 22,shield,toe-85_278,0,0
+02 shield 22,shield,toe85_267,0,0
+02 shield 22,shield,toe85_278,0,0
+02 shield 22,shield,tray49,0,0
+02 shield 32,shield,mast-85,0,0
+02 shield 32,shield,mast85,0,0
+02 shield 32,shield,protected_volume,0,0
+02 shield 32,shield,toe-85_267,0,0
+02 shield 32,shield,toe-85_278,0,0
+02 shield 32,shield,toe85_267,0,0
+02 shield 32,shield,toe85_278,0,0
+02 shield 32,shield,tray49,0,0
+02 shield 4,shield,mast-85,0,0
+02 shield 4,shield,mast85,0,0
+02 shield 4,shield,protected_volume,0,0
+02 shield 4,shield,toe-85_267,0,0
+02 shield 4,shield,toe-85_278,0,0
+02 shield 4,shield,toe85_267,0,0
+02 shield 4,shield,toe85_278,0,0
+02 shield 4,shield,tray49,0,0
+02 shield 50,shield,mast-85,0,0
+02 shield 50,shield,mast85,0,0
+02 shield 50,shield,protected_volume,0,0
+02 shield 50,shield,toe-85_267,0,0
+02 shield 50,shield,toe-85_278,0,0
+02 shield 50,shield,toe85_267,0,0
+02 shield 50,shield,toe85_278,0,0
+02 shield 50,shield,tray49,0,0
+02 shield 8,shield,mast-85,0,0
+02 shield 8,shield,mast85,0,0
+02 shield 8,shield,protected_volume,0,0
+02 shield 8,shield,toe-85_267,0,0
+02 shield 8,shield,toe-85_278,0,0
+02 shield 8,shield,toe85_267,0,0
+02 shield 8,shield,toe85_278,0,0
+02 shield 8,shield,tray49,0,0
+03 dock offset 0,catch-1,mast-85,0,0
+03 dock offset 0,catch-1,protected_volume,0,0
+03 dock offset 0,catch-1,toe-85_267,0,0
+03 dock offset 0,catch-1,toe-85_278,0,0
+03 dock offset 0,catch-1,tray49,0,0
+03 dock offset 0,catch1,mast85,0,0
+03 dock offset 0,catch1,protected_volume,0,0
+03 dock offset 0,catch1,toe85_267,0,0
+03 dock offset 0,catch1,toe85_278,0,0
+03 dock offset 0,catch1,tray49,0,0
+03 dock offset 100,catch-1,mast-85,0,0
+03 dock offset 100,catch-1,toe-85_278,0,0
+03 dock offset 100,catch-1,tray49,0,0
+03 dock offset 100,catch1,mast85,0,0
+03 dock offset 100,catch1,toe85_278,0,0
+03 dock offset 100,catch1,tray49,0,0
+03 dock offset 12,catch-1,mast-85,0,0
+03 dock offset 12,catch-1,protected_volume,0,0
+03 dock offset 12,catch-1,toe-85_267,0,0
+03 dock offset 12,catch-1,toe-85_278,0,0
+03 dock offset 12,catch-1,tray49,0,0
+03 dock offset 12,catch1,mast85,0,0
+03 dock offset 12,catch1,protected_volume,0,0
+03 dock offset 12,catch1,toe85_267,0,0
+03 dock offset 12,catch1,toe85_278,0,0
+03 dock offset 12,catch1,tray49,0,0
+03 dock offset 30,catch-1,mast-85,0,0
+03 dock offset 30,catch-1,protected_volume,0,0
+03 dock offset 30,catch-1,toe-85_267,0,0
+03 dock offset 30,catch-1,toe-85_278,0,0
+03 dock offset 30,catch-1,tray49,0,0
+03 dock offset 30,catch1,mast85,0,0
+03 dock offset 30,catch1,protected_volume,0,0
+03 dock offset 30,catch1,toe85_267,0,0
+03 dock offset 30,catch1,toe85_278,0,0
+03 dock offset 30,catch1,tray49,0,0
+03 dock offset 65,catch-1,mast-85,0,0
+03 dock offset 65,catch-1,protected_volume,0,0
+03 dock offset 65,catch-1,toe-85_267,0,0
+03 dock offset 65,catch-1,toe-85_278,0,0
+03 dock offset 65,catch-1,tray49,0,0
+03 dock offset 65,catch1,mast85,0,0
+03 dock offset 65,catch1,protected_volume,0,0
+03 dock offset 65,catch1,toe85_267,0,0
+03 dock offset 65,catch1,toe85_278,0,0
+03 dock offset 65,catch1,tray49,0,0
+04 locks,lock49_L,catch1,0,0
+04 locks,lock49_R,catch-1,0,0
+05 screw out,lock49_L,catch1,0,0
+05 screw out,lock49_R,catch-1,0,0
+06 follower,J0-1,T8_L1_rear_R,0,0
+06 follower,J01,T8_L1_rear_L,0,0
+06 follower,S48_face_0_0_-30,T8_L1_rear_R,0,0
+06 follower,S48_face_0_0_0,T8_L1_rear_L,0,0
+06 follower,S48_face_0_0_0,T8_L1_rear_R,0,0
+06 follower,S48_face_0_0_30,T8_L1_rear_L,0,0
+06 follower,S48_face_0_1_-30,T8_L1_rear_R,0,0
+06 follower,S48_face_0_1_0,T8_L1_rear_L,0,0
+06 follower,S48_face_0_1_0,T8_L1_rear_R,0,0
+06 follower,S48_face_0_1_30,T8_L1_rear_L,0,0
+06 follower,S48_face_1_0_-30,T8_L1_rear_R,0,0
+06 follower,S48_face_1_0_0,T8_L1_rear_L,0,0
+06 follower,S48_face_1_0_0,T8_L1_rear_R,0,0
+06 follower,S48_face_1_0_30,T8_L1_rear_L,0,0
+06 follower,S48_face_1_1_-30,T8_L1_rear_R,0,0
+06 follower,S48_face_1_1_0,T8_L1_rear_L,0,0
+06 follower,S48_face_1_1_0,T8_L1_rear_R,0,0
+06 follower,S48_face_1_1_30,T8_L1_rear_L,0,0
+06 follower,S48_lug_0_-42,T8_L1_rear_R,0,0
+06 follower,S48_lug_0_42,T8_L1_rear_L,0,0
+06 follower,S48_lug_1_-42,T8_L1_rear_R,0,0
+06 follower,S48_lug_1_42,T8_L1_rear_L,0,0
+06 follower,cold0,T8_L1_rear_L,0,0
+06 follower,cold0,T8_L1_rear_R,0,0
+06 follower,cold0,catch-1,0,0
+06 follower,cold0,catch1,0,0
+06 follower,cold1,T8_L1_rear_L,0,0
+06 follower,cold1,T8_L1_rear_R,0,0
+06 follower,cold1,catch-1,0,0
+06 follower,cold1,catch1,0,0
+06 follower,cold2,catch-1,0,0
+06 follower,cold2,catch1,0,0
+06 follower,cold3,catch-1,0,0
+06 follower,cold3,catch1,0,0
+06 follower,dog49_L,catch1,0,0
+06 follower,dog49_R,catch-1,0,0
+06 follower,iGVD0,T8_L1_rear_L,0,0
+06 follower,iGVD0,T8_L1_rear_R,0,0
+06 follower,link49_L0,catch1,0,0
+06 follower,link49_L1,catch1,0,0
+06 follower,link49_R0,catch-1,0,0
+06 follower,link49_R1,catch-1,0,0
+06 follower,mast-85,catch-1,0,0
+06 follower,mast85,catch1,0,0
+06 follower,protected_volume,catch-1,0,0
+06 follower,protected_volume,catch1,0,0
+06 follower,toe-85_267,catch-1,0,0
+06 follower,toe-85_278,catch-1,0,0
+06 follower,toe85_267,catch1,0,0
+06 follower,toe85_278,catch1,0,0
+06 plate 0,tray49,T8_L1_rear_L,0,0
+06 plate 0,tray49,T8_L1_rear_R,0,0
+06 plate 0,tray49,catch-1,0,0
+06 plate 0,tray49,catch1,0,0
+06 plate 0,tray49,rail49_L0,0,0
+06 plate 0,tray49,rail49_L1,0,0
+06 plate 0,tray49,rail49_R0,0,0
+06 plate 0,tray49,rail49_R1,0,0
+06 plate 1,tray49,catch-1,0,0
+06 plate 1,tray49,catch1,0,0
+06 plate 2,tray49,catch-1,0,0
+06 plate 2,tray49,catch1,0,0
+09 detached 0,S48_face_0_0_-30,iGVD0,0,0
+09 detached 0,S48_face_0_0_0,iGVD0,0,0
+09 detached 0,S48_face_0_0_30,iGVD0,0,0
+09 detached 0,S48_face_0_1_-30,iGVD0,0,0
+09 detached 0,S48_face_0_1_0,iGVD0,0,0
+09 detached 0,S48_face_0_1_30,iGVD0,0,0
+09 detached 1,S48_face_1_0_-30,iGVD1,0,0
+09 detached 1,S48_face_1_0_0,iGVD1,0,0
+09 detached 1,S48_face_1_0_30,iGVD1,0,0
+09 detached 1,S48_face_1_1_-30,iGVD1,0,0
+09 detached 1,S48_face_1_1_0,iGVD1,0,0
+09 detached 1,S48_face_1_1_30,iGVD1,0,0
+09 detached 2,S48_face_2_0_-30,iGVD2,0,0
+09 detached 2,S48_face_2_0_0,iGVD2,0,0
+09 detached 2,S48_face_2_0_30,iGVD2,0,0
+09 detached 2,S48_face_2_1_-30,iGVD2,0,0
+09 detached 2,S48_face_2_1_0,iGVD2,0,0
+09 detached 2,S48_face_2_1_30,iGVD2,0,0
+09 detached 3,S48_face_3_0_-30,iGVD3,0,0
+09 detached 3,S48_face_3_0_0,iGVD3,0,0
+09 detached 3,S48_face_3_0_30,iGVD3,0,0
+09 detached 3,S48_face_3_1_-30,iGVD3,0,0
+09 detached 3,S48_face_3_1_0,iGVD3,0,0
+09 detached 3,S48_face_3_1_30,iGVD3,0,0
+10 anchor late,tie49_L0,T8_L1_rear_L,0,0
+10 anchor late,tie49_L0,T8_U0_rear_L,0,0
+10 anchor late,tie49_L0,foot1,128.67963509103797,0
+10 anchor late,tie49_L0,rail49_L0,0,0
+10 anchor late,tie49_L0,rib-10,160.73849414507114,0
+10 anchor late,tie49_L1,R28_rib,160.73849414508246,0
+10 anchor late,tie49_L1,T29_frame,146.6947840037833,0
+10 anchor late,tie49_L1,rail49_L1,0,0
+10 anchor late,tie49_R0,T8_L1_rear_R,0,0
+10 anchor late,tie49_R0,T8_U0_rear_R,0,0
+10 anchor late,tie49_R0,foot-1,128.67963509103797,0
+10 anchor late,tie49_R0,rail49_R0,0,0
+10 anchor late,tie49_R0,rib-10,160.7384936058251,0
+10 anchor late,tie49_R1,R28_rib,160.73849360568417,0
+10 anchor late,tie49_R1,T29_frame,146.6947840037833,0
+10 anchor late,tie49_R1,rail49_R1,0,0
+11 anchor bare,tie49_L0,rail49_L0,0,0
+11 anchor bare,tie49_L1,rail49_L1,0,0
+11 anchor bare,tie49_R0,rail49_R0,0,0
+11 anchor bare,tie49_R1,rail49_R1,0,0
+13 battery lid exterior absent,B49_M4_0_244.5,S25_line,0,0

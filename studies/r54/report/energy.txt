@@ -1,0 +1,25 @@
+Leg energy totals 364 ordered single-leg integrations 84
+shared mixed3 service EE51 Ah 13.36849184 13.97197056 1 s Ah/min to end or cutoff 13.3746 13.9794 180.0 first reserve min None burst V 42.92298178 42.65285371
+shared mixed3 cold EE51 Ah 13.93719466 14.58486101 1 s Ah/min to end or cutoff 13.9452 14.5945 180.0 first reserve min None burst V 39.64462985 39.33589118
+shared mixed4 service EE51 Ah 18.21113768 19.16027125 1 s Ah/min to end or cutoff 18.2201 19.171 240.0 first reserve min 175.733 burst V 39.12721486 37.14099572
+shared mixed4 cold EE51 Ah 18.26384057 19.27084217 1 s Ah/min to end or cutoff 18.2032 19.153 225.933 first reserve min 171.733 burst V  
+shared survey service EE51 Ah 23.08005177 19.34415204 1 s Ah/min to end or cutoff 23.055 19.3157 210.431 first reserve min 141.114 burst V  
+Demand Wh, scaled Ah @45 V/52%, bare kg linear [1982.74670378, 1753.37524136] [84.7328, 74.9306] 31.9327
+shared survey cold EE51 Ah 19.24174752 15.40285345 1 s Ah/min to end or cutoff 19.1563 15.3168 168.948 first reserve min 135.865 burst V  
+trim mixed4 service EE51 Ah 14.16329178 15.39956098 1 s Ah/min to end or cutoff 14.1691 15.4062 240.0 first reserve min None burst V 42.4486877 41.75896091
+trim mixed4 cold EE51 Ah 14.7762085 16.08995627 1 s Ah/min to end or cutoff 14.784 16.0987 240.0 first reserve min 228.783 burst V 39.03870515 37.4480181
+trim service four-hour D incremental W to reserve, 10 s step 2.133
+lean two pairs service 3.75 min 657.624 all depth screens True
+lean two pairs service 3.0 min 767.876 all depth screens True
+lean two pairs cold 3.75 min 666.128 all depth screens False
+lean two pairs cold 3.0 min 778.506 all depth screens False
+Calendars matching and failing at least one depth test 138 54
+Protection powers and voltage checks 720
+at 40 V pre, W/A/post V, headroom to 20 A at pre 40 in W 792.15247 19.86547 39.87584 5.34753
+max dispatch Ah at 40 V post, same simultaneous load service 15.6
+max dispatch Ah at 40 V post, same simultaneous load cold 13.2686
+at 40 V pre, W/A/post V, headroom to 20 A at pre 40 in W 658.61973 16.50807 39.89682 138.88027
+max dispatch Ah at 40 V post, same simultaneous load service 15.6
+max dispatch Ah at 40 V post, same simultaneous load cold 13.5845
+yaw headroom ms 0.6801097560975602 split axle short W 14
+First 180 min of shared four-hour stress profile, upper and drive Ah, first limit min 14.8888 16.1941 175.7333

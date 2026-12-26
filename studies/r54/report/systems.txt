@@ -1,0 +1,22 @@
+width length height mm 629.7 630.0 1219.2
+S48 vs F matching skin occurrence IDs / bounds / volumes 493
+mass x y z 103.86220776832883 9.84443413072078 -21.781889180467726 345.63632992664117 off-solid 38.496749343
+retained stationary fraction of apparent saving 0.8806108632527838
+shared stationary 106.223399 kg. Per-drive margin g 944.1501
+shared yaw comparison 109.99917 kg. Per-drive margin g 0.2074
+split stationary 105.670399 kg. Per-drive margin g 1082.4001
+split yaw comparison 109.44617 kg. Per-drive margin g 138.4574
+drawer 62 3.2007974729266615 74.34823433506182 7.159459686200764e-16 299.566673217817
+with relocated safety reserve kg,X,Y,Z 5.300797472926662 134.42762984543927 4.32311941517347e-16 304.88851137267284
+fore/aft N 260.6393785224672 -104.69018190883847 single runner Nm 7.797459830681437 static gravity moment at x78 2.9332811804024908
+plate proxy tip mm 2.3258553158193984
+rigid stack positive 42 160
+receiver runners (173.0, 45.0, 207.0, 740.0, 106.0, 250.0) (173.0, -106.0, 207.0, 740.0, -45.0, 250.0)
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 0 0 0.280863 0 0 7.916003 7.916003 0.0 0.0
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 0 0.4 0.393209 6.327787 6.327787 11.082463 11.082463 0.0 0.0
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 0.1 0 0.280725 0 0 0 0 0.0 0.0
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 0.1 0.4 0.393017 6.201915 6.201915 0 0 0.0 0.0
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 1 0 0.279493 0 0 0 0 0.0 0.0
+stroke mm,dock low mm,angle deg,heel mm3/side,abutment mm3/side,runner gap mm 1 0.4 0.391291 5.128504 5.128504 0 0 0.0 0.0
+throat, limiting pitch deg, first nose drop, downward dock margin 0.9 0.34845106581745383 1.240642501858088 0.240642501858088
+throat, limiting pitch deg, first nose drop, downward dock margin 0.7 0.27101188526128583 0.9649265426894985 -0.03507345731050149
