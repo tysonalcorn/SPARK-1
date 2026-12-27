@@ -1,0 +1,17 @@
+part,x,z,frame_hole,head_seat,face,thread,entry,model_end_reserve,usable_engagement,order,release
+LF_flange0_-22,137,53,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LF_flange0_22,137,97,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LF_flange1_-22,215,53,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LF_flange1_22,215,97,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RF_flange0_-22,137,53,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RF_flange0_22,137,97,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RF_flange1_-22,215,53,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RF_flange1_22,215,97,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LB_flange0_-22,-237,53,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LB_flange0_22,-237,97,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LB_flange1_-22,-159,53,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+LB_flange1_22,-159,97,6.9,208.15,214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RB_flange0_-22,-237,53,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RB_flange0_22,-237,97,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RB_flange1_-22,-159,53,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0
+RB_flange1_22,-159,97,6.9,-208.15,-214.5,M6 through per sheet,7.65,1.85,unknown,after both pins align before keeper,0

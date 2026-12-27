@@ -1,0 +1,129 @@
+G77_axis,stage,joint,role,G77_item,id,native_index,STEP,release
+LF_wn0,2 rail before wheel and tables,M6x70,id,LF_wn0,LF_wn0,1977,WF#6,0
+LF_wn0,2 rail before wheel and tables,M6x70,stud,LF_up0,LF_up0,1976,WF#5,0
+LF_wn0,2 rail before wheel and tables,M6x70,sleeve,LF_tube0,LF_tube0,1896,WF#1,0
+LF_wn0,2 rail before wheel and tables,M6x70,washer,LF_flat0,LF_flat0,1978,WF#7,0
+LF_wn1,2 rail before wheel and tables,M6x70,id,LF_wn1,LF_wn1,1980,WF#9,0
+LF_wn1,2 rail before wheel and tables,M6x70,stud,LF_up1,LF_up1,1979,WF#8,0
+LF_wn1,2 rail before wheel and tables,M6x70,sleeve,LF_tube1,LF_tube1,1897,WF#2,0
+LF_wn1,2 rail before wheel and tables,M6x70,washer,LF_flat1,LF_flat1,1981,WF#10,0
+LF_wn2,2 rail before wheel and tables,M6x70,id,LF_wn2,LF_wn2,1983,WF#12,0
+LF_wn2,2 rail before wheel and tables,M6x70,stud,LF_up2,LF_up2,1982,WF#11,0
+LF_wn2,2 rail before wheel and tables,M6x70,sleeve,LF_tube2,LF_tube2,1898,WF#3,0
+LF_wn2,2 rail before wheel and tables,M6x70,washer,LF_flat2,LF_flat2,1984,WF#13,0
+LF_wn3,2 rail before wheel and tables,M6x70,id,LF_wn3,LF_wn3,1986,WF#15,0
+LF_wn3,2 rail before wheel and tables,M6x70,stud,LF_up3,LF_up3,1985,WF#14,0
+LF_wn3,2 rail before wheel and tables,M6x70,sleeve,LF_tube3,LF_tube3,1899,WF#4,0
+LF_wn3,2 rail before wheel and tables,M6x70,washer,LF_flat3,LF_flat3,1987,WF#16,0
+LF_wn4,2 rail before wheel and tables,M6x70,id,LF_wn4,M69_LF_wn4,2206,WF#37,0
+LF_wn4,2 rail before wheel and tables,M6x70,stud,LF_up4,M69_LF_up4,2207,WF#38,0
+LF_wn4,2 rail before wheel and tables,M6x70,sleeve,LF_tube4,M69_LF_tube4,2204,WF#35,0
+LF_wn4,2 rail before wheel and tables,M6x70,washer,LF_flat4,M69_LF_flat4,2205,WF#36,0
+LF_wn5,2 rail before wheel and tables,M6x70,id,LF_wn5,M69_LF_wn5,2210,WF#41,0
+LF_wn5,2 rail before wheel and tables,M6x70,stud,LF_up5,M69_LF_up5,2211,WF#42,0
+LF_wn5,2 rail before wheel and tables,M6x70,sleeve,LF_tube5,M69_LF_tube5,2208,WF#39,0
+LF_wn5,2 rail before wheel and tables,M6x70,washer,LF_flat5,M69_LF_flat5,2209,WF#40,0
+LF_jam0,4 keeper before cover,M6x120,id,LF_jam0,LF_jam0,2039,WF#22,0
+LF_jam0,4 keeper before cover,M6x120,stud,LF_tie0,LF_tie0,2037,WF#20,0
+LF_jam0,4 keeper before cover,M6x120,sleeve,LF_limiter0,LF_limiter0,2036,WF#19,0
+LF_jam0,4 keeper before cover,M6x120,washer,LF_flatplate0,LF_flatplate0,2038,WF#21,0
+LF_jam1,4 keeper before cover,M6x120,id,LF_jam1,LF_jam1,2043,WF#26,0
+LF_jam1,4 keeper before cover,M6x120,stud,LF_tie1,LF_tie1,2041,WF#24,0
+LF_jam1,4 keeper before cover,M6x120,sleeve,LF_limiter1,LF_limiter1,2040,WF#23,0
+LF_jam1,4 keeper before cover,M6x120,washer,LF_flatplate1,LF_flatplate1,2042,WF#25,0
+RF_wn0,2 rail before wheel and tables,M6x70,id,RF_wn0,RF_wn0,2001,WR#6,0
+RF_wn0,2 rail before wheel and tables,M6x70,stud,RF_up0,RF_up0,2000,WR#5,0
+RF_wn0,2 rail before wheel and tables,M6x70,sleeve,RF_tube0,RF_tube0,1892,WR#1,0
+RF_wn0,2 rail before wheel and tables,M6x70,washer,RF_flat0,RF_flat0,2002,WR#7,0
+RF_wn1,2 rail before wheel and tables,M6x70,id,RF_wn1,RF_wn1,2004,WR#9,0
+RF_wn1,2 rail before wheel and tables,M6x70,stud,RF_up1,RF_up1,2003,WR#8,0
+RF_wn1,2 rail before wheel and tables,M6x70,sleeve,RF_tube1,RF_tube1,1893,WR#2,0
+RF_wn1,2 rail before wheel and tables,M6x70,washer,RF_flat1,RF_flat1,2005,WR#10,0
+RF_wn2,2 rail before wheel and tables,M6x70,id,RF_wn2,RF_wn2,2007,WR#12,0
+RF_wn2,2 rail before wheel and tables,M6x70,stud,RF_up2,RF_up2,2006,WR#11,0
+RF_wn2,2 rail before wheel and tables,M6x70,sleeve,RF_tube2,RF_tube2,1894,WR#3,0
+RF_wn2,2 rail before wheel and tables,M6x70,washer,RF_flat2,RF_flat2,2008,WR#13,0
+RF_wn3,2 rail before wheel and tables,M6x70,id,RF_wn3,RF_wn3,2010,WR#15,0
+RF_wn3,2 rail before wheel and tables,M6x70,stud,RF_up3,RF_up3,2009,WR#14,0
+RF_wn3,2 rail before wheel and tables,M6x70,sleeve,RF_tube3,RF_tube3,1895,WR#4,0
+RF_wn3,2 rail before wheel and tables,M6x70,washer,RF_flat3,RF_flat3,2011,WR#16,0
+RF_wn4,2 rail before wheel and tables,M6x70,id,RF_wn4,M69_RF_wn4,2214,WR#37,0
+RF_wn4,2 rail before wheel and tables,M6x70,stud,RF_up4,M69_RF_up4,2215,WR#38,0
+RF_wn4,2 rail before wheel and tables,M6x70,sleeve,RF_tube4,M69_RF_tube4,2212,WR#35,0
+RF_wn4,2 rail before wheel and tables,M6x70,washer,RF_flat4,M69_RF_flat4,2213,WR#36,0
+RF_wn5,2 rail before wheel and tables,M6x70,id,RF_wn5,M69_RF_wn5,2218,WR#41,0
+RF_wn5,2 rail before wheel and tables,M6x70,stud,RF_up5,M69_RF_up5,2219,WR#42,0
+RF_wn5,2 rail before wheel and tables,M6x70,sleeve,RF_tube5,M69_RF_tube5,2216,WR#39,0
+RF_wn5,2 rail before wheel and tables,M6x70,washer,RF_flat5,M69_RF_flat5,2217,WR#40,0
+RF_jam0,4 keeper before cover,M6x120,id,RF_jam0,RF_jam0,2051,WR#22,0
+RF_jam0,4 keeper before cover,M6x120,stud,RF_tie0,RF_tie0,2049,WR#20,0
+RF_jam0,4 keeper before cover,M6x120,sleeve,RF_limiter0,RF_limiter0,2048,WR#19,0
+RF_jam0,4 keeper before cover,M6x120,washer,RF_flatplate0,RF_flatplate0,2050,WR#21,0
+RF_jam1,4 keeper before cover,M6x120,id,RF_jam1,RF_jam1,2055,WR#26,0
+RF_jam1,4 keeper before cover,M6x120,stud,RF_tie1,RF_tie1,2053,WR#24,0
+RF_jam1,4 keeper before cover,M6x120,sleeve,RF_limiter1,RF_limiter1,2052,WR#23,0
+RF_jam1,4 keeper before cover,M6x120,washer,RF_flatplate1,RF_flatplate1,2054,WR#25,0
+LB_wn0,2 rail before wheel and tables,M6x70,id,LB_wn0,LB_wn0,1989,WB#6,0
+LB_wn0,2 rail before wheel and tables,M6x70,stud,LB_up0,LB_up0,1988,WB#5,0
+LB_wn0,2 rail before wheel and tables,M6x70,sleeve,LB_tube0,LB_tube0,1904,WB#1,0
+LB_wn0,2 rail before wheel and tables,M6x70,washer,LB_flat0,LB_flat0,1990,WB#7,0
+LB_wn1,2 rail before wheel and tables,M6x70,id,LB_wn1,LB_wn1,1992,WB#9,0
+LB_wn1,2 rail before wheel and tables,M6x70,stud,LB_up1,LB_up1,1991,WB#8,0
+LB_wn1,2 rail before wheel and tables,M6x70,sleeve,LB_tube1,LB_tube1,1905,WB#2,0
+LB_wn1,2 rail before wheel and tables,M6x70,washer,LB_flat1,LB_flat1,1993,WB#10,0
+LB_wn2,2 rail before wheel and tables,M6x70,id,LB_wn2,LB_wn2,1995,WB#12,0
+LB_wn2,2 rail before wheel and tables,M6x70,stud,LB_up2,LB_up2,1994,WB#11,0
+LB_wn2,2 rail before wheel and tables,M6x70,sleeve,LB_tube2,LB_tube2,1906,WB#3,0
+LB_wn2,2 rail before wheel and tables,M6x70,washer,LB_flat2,LB_flat2,1996,WB#13,0
+LB_wn3,2 rail before wheel and tables,M6x70,id,LB_wn3,LB_wn3,1998,WB#15,0
+LB_wn3,2 rail before wheel and tables,M6x70,stud,LB_up3,LB_up3,1997,WB#14,0
+LB_wn3,2 rail before wheel and tables,M6x70,sleeve,LB_tube3,LB_tube3,1907,WB#4,0
+LB_wn3,2 rail before wheel and tables,M6x70,washer,LB_flat3,LB_flat3,1999,WB#16,0
+LB_wn4,2 rail before wheel and tables,M6x70,id,LB_wn4,M69_LB_wn4,2222,WB#37,0
+LB_wn4,2 rail before wheel and tables,M6x70,stud,LB_up4,M69_LB_up4,2223,WB#38,0
+LB_wn4,2 rail before wheel and tables,M6x70,sleeve,LB_tube4,M69_LB_tube4,2220,WB#35,0
+LB_wn4,2 rail before wheel and tables,M6x70,washer,LB_flat4,M69_LB_flat4,2221,WB#36,0
+LB_wn5,2 rail before wheel and tables,M6x70,id,LB_wn5,M69_LB_wn5,2226,WB#41,0
+LB_wn5,2 rail before wheel and tables,M6x70,stud,LB_up5,M69_LB_up5,2227,WB#42,0
+LB_wn5,2 rail before wheel and tables,M6x70,sleeve,LB_tube5,M69_LB_tube5,2224,WB#39,0
+LB_wn5,2 rail before wheel and tables,M6x70,washer,LB_flat5,M69_LB_flat5,2225,WB#40,0
+LB_jam0,4 keeper before cover,M6x120,id,LB_jam0,LB_jam0,2063,WB#22,0
+LB_jam0,4 keeper before cover,M6x120,stud,LB_tie0,LB_tie0,2061,WB#20,0
+LB_jam0,4 keeper before cover,M6x120,sleeve,LB_limiter0,LB_limiter0,2060,WB#19,0
+LB_jam0,4 keeper before cover,M6x120,washer,LB_flatplate0,LB_flatplate0,2062,WB#21,0
+LB_jam1,4 keeper before cover,M6x120,id,LB_jam1,LB_jam1,2067,WB#26,0
+LB_jam1,4 keeper before cover,M6x120,stud,LB_tie1,LB_tie1,2065,WB#24,0
+LB_jam1,4 keeper before cover,M6x120,sleeve,LB_limiter1,LB_limiter1,2064,WB#23,0
+LB_jam1,4 keeper before cover,M6x120,washer,LB_flatplate1,LB_flatplate1,2066,WB#25,0
+RB_wn0,2 rail before wheel and tables,M6x70,id,RB_wn0,RB_wn0,2013,WX#6,0
+RB_wn0,2 rail before wheel and tables,M6x70,stud,RB_up0,RB_up0,2012,WX#5,0
+RB_wn0,2 rail before wheel and tables,M6x70,sleeve,RB_tube0,RB_tube0,1900,WX#1,0
+RB_wn0,2 rail before wheel and tables,M6x70,washer,RB_flat0,RB_flat0,2014,WX#7,0
+RB_wn1,2 rail before wheel and tables,M6x70,id,RB_wn1,RB_wn1,2016,WX#9,0
+RB_wn1,2 rail before wheel and tables,M6x70,stud,RB_up1,RB_up1,2015,WX#8,0
+RB_wn1,2 rail before wheel and tables,M6x70,sleeve,RB_tube1,RB_tube1,1901,WX#2,0
+RB_wn1,2 rail before wheel and tables,M6x70,washer,RB_flat1,RB_flat1,2017,WX#10,0
+RB_wn2,2 rail before wheel and tables,M6x70,id,RB_wn2,RB_wn2,2019,WX#12,0
+RB_wn2,2 rail before wheel and tables,M6x70,stud,RB_up2,RB_up2,2018,WX#11,0
+RB_wn2,2 rail before wheel and tables,M6x70,sleeve,RB_tube2,RB_tube2,1902,WX#3,0
+RB_wn2,2 rail before wheel and tables,M6x70,washer,RB_flat2,RB_flat2,2020,WX#13,0
+RB_wn3,2 rail before wheel and tables,M6x70,id,RB_wn3,RB_wn3,2022,WX#15,0
+RB_wn3,2 rail before wheel and tables,M6x70,stud,RB_up3,RB_up3,2021,WX#14,0
+RB_wn3,2 rail before wheel and tables,M6x70,sleeve,RB_tube3,RB_tube3,1903,WX#4,0
+RB_wn3,2 rail before wheel and tables,M6x70,washer,RB_flat3,RB_flat3,2023,WX#16,0
+RB_wn4,2 rail before wheel and tables,M6x70,id,RB_wn4,M69_RB_wn4,2230,WX#37,0
+RB_wn4,2 rail before wheel and tables,M6x70,stud,RB_up4,M69_RB_up4,2231,WX#38,0
+RB_wn4,2 rail before wheel and tables,M6x70,sleeve,RB_tube4,M69_RB_tube4,2228,WX#35,0
+RB_wn4,2 rail before wheel and tables,M6x70,washer,RB_flat4,M69_RB_flat4,2229,WX#36,0
+RB_wn5,2 rail before wheel and tables,M6x70,id,RB_wn5,M69_RB_wn5,2234,WX#41,0
+RB_wn5,2 rail before wheel and tables,M6x70,stud,RB_up5,M69_RB_up5,2235,WX#42,0
+RB_wn5,2 rail before wheel and tables,M6x70,sleeve,RB_tube5,M69_RB_tube5,2232,WX#39,0
+RB_wn5,2 rail before wheel and tables,M6x70,washer,RB_flat5,M69_RB_flat5,2233,WX#40,0
+RB_jam0,4 keeper before cover,M6x120,id,RB_jam0,RB_jam0,2075,WX#22,0
+RB_jam0,4 keeper before cover,M6x120,stud,RB_tie0,RB_tie0,2073,WX#20,0
+RB_jam0,4 keeper before cover,M6x120,sleeve,RB_limiter0,RB_limiter0,2072,WX#19,0
+RB_jam0,4 keeper before cover,M6x120,washer,RB_flatplate0,RB_flatplate0,2074,WX#21,0
+RB_jam1,4 keeper before cover,M6x120,id,RB_jam1,RB_jam1,2079,WX#26,0
+RB_jam1,4 keeper before cover,M6x120,stud,RB_tie1,RB_tie1,2077,WX#24,0
+RB_jam1,4 keeper before cover,M6x120,sleeve,RB_limiter1,RB_limiter1,2076,WX#23,0
+RB_jam1,4 keeper before cover,M6x120,washer,RB_flatplate1,RB_flatplate1,2078,WX#25,0

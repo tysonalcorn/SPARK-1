@@ -1,0 +1,79 @@
+family,first,native_A,STEP_A,second,native_B,STEP_B,relation,prior_distance_mm,basis,release
+pod,G74_L0_boss,2269,PR#3,M69_R1,2256,R0#4,touch,0.0,inherited S70 pair,0
+pod,G74_L0_boss,2269,PR#3,P9_L_rail,2259,PR#1,touch,0.0,inherited S70 pair,0
+pod,G74_L0_flush,2273,PR#7,P9_L_rail,2259,PR#1,gap,0.1414214,inherited S70 pair,0
+pod,P9_L_nose00_captive,2257,PN#47,W9_L_nose_door,2267,PN#51,touch,0.0,inherited S70 pair,0
+pod,P9_L_rail,2259,PR#1,W9_L_nose_door,2267,PN#51,touch,0.0,inherited S70 pair,0
+wheel,M69_LF_joined,2236,WF#43,M69_R1,2256,R0#4,touch,0.0,inherited S70 pair,0
+wheel,M69_LF_joined,2236,WF#43,LF_housing,2035,WF#18,touch,0.0,inherited S70 pair,0
+wheel,M69_LF_joined,2236,WF#43,LF_tube0,1896,WF#1,touch,0.0,inherited S70 pair,0
+wheel,LF_tube0,1896,WF#1,M69_R1,2256,R0#4,gap,0.1,inherited S70 pair,0
+wheel,M69_LF_up4,2207,WF#38,M69_R1,2256,R0#4,gap,2.1,inherited S70 pair,0
+wheel,M69_LF_up4,2207,WF#38,M69_LF_joined,2236,WF#43,touch,0.0,inherited S70 pair,0
+pack,D58_base,1973,DP#8,railP0,1959,DB#9,touch,0.0,inherited S70 pair,0
+pack,railP0,1959,DB#9,hnut01,1953,DB#4,touch,0.0,inherited S70 pair,0
+pack,U_pan,461,UP#29,U_guide0,415,UG#6,gap,3.0,inherited S70 pair,0
+pack,U_aft_S53,537,UU#4,U53_button240,538,UU#5,touch,0.0,inherited S70 pair,0
+dock,EE74_new_roof,2299,DS#1,D_rack0,560,ED#24,touch,0.0,inherited S70 pair,0
+dock,EE74_SO0,2300,DS#2,EE74_new_roof,2299,DS#1,gap,0.01,inherited S70 pair,0
+dock,EE74_screw0,2312,DC#9,EE74_SO0,2300,DS#2,touch,0.0,inherited S70 pair,0
+dock,EE74_shell,2330,DC#27,EE74_base0,2305,DC#2,touch,0.0,inherited S70 pair,0
+frame,G60_table,1860,F0#15,G60_C30_post_L0,1863,F1#103,touch,0.0,inherited S70 pair,0
+frame,G60_C30_post_L0,1863,F1#103,U24_web_L,1871,F1#111,touch,0.0,inherited S70 pair,0
+cover,U24_web_L,1871,F1#111,U24_tab_U0_front_L_0_post,220,PS#39,touch,0.0,inherited S70 pair,0
+cover,U24_tab_U0_front_L_0_post,220,PS#39,T9_U0_front_L_0_tab,99,PS#21,touch,0.0,inherited S70 pair,0
+cover,T9_U0_front_L_0_tab,99,PS#21,T8_U0_front_L,77,P1#1,touch,0.0,inherited S70 pair,0
+cover,T9_U0_front_L_0_M3,592,PS#67,T8_U0_front_L,77,P1#1,touch,0.0,inherited S70 pair,0
+tray,T29_frame,366,TC#15,G60_C30_post_R1,1885,F1#125,touch,0.0,inherited S70 pair,0
+tray,T29_frame,366,TC#15,T28_beam0,349,TC#1,touch,0.0,inherited S70 pair,0
+tray,T28_beam0,349,TC#1,T29_yoke,367,TC#16,touch,0.0,inherited S70 pair,0
+tray,T29_yoke,367,TC#16,T26_beam0,324,TB#5,touch,0.0,inherited S70 pair,0
+tray,T26_beam0,324,TB#5,T26_root_M5x20_0_0,320,TB#1,touch,0.0,inherited S70 pair,0
+tray,T26_beam0,324,TB#5,T26_stringer0,339,TB#11,touch,0.0,inherited S70 pair,0
+tray,T26_stringer0,339,TB#11,TR_pan,104,TP#1,touch,0.0,inherited S70 pair,0
+tray,TR_pan,104,TP#1,T26_flush_M4x10_0_0,332,TP#4,touch,0.0,inherited S70 pair,0
+tray,T26_stringer1,346,TB#12,S46_apron,398,TP#20,touch,0.0,inherited S70 pair,0
+cable,S45_perch,379,CC#41,H27_nest,347,CC#31,touch,0.0,inherited S70 pair,0
+cable,H27_nest,347,CC#31,H27_key,348,CC#32,touch,0.0,inherited S70 pair,0
+cable,H27_key,348,CC#32,S25_sleeve,308,CP#1,touch,0.0,inherited S70 pair,0
+cable,G44_USB_grip,817,CP#5,S25_sleeve,308,CP#1,touch,0.0,inherited S70 pair,0
+arm,G23_tie,1587,AR#1,G28_R_web1,1677,AR#7,touch,0.0,inherited S70 pair,0
+arm,G28_R_web1,1677,AR#7,G46_cup,1736,AR#32,touch,0.0,inherited S70 pair,0
+arm,G46_cup,1736,AR#32,S48_housing,1738,AR#33,gap,0.5,inherited S70 pair,0
+arm,S48_output_face,1739,AL#19,G46_channel,1737,AL#18,touch,0.0,inherited S70 pair,0
+arm,G46_channel,1737,AL#18,G28_E_gauge,814,AE#29,touch,0.0,inherited S70 pair,0
+arm,G28_E_gauge,814,AE#29,G28_F_yoke,815,AE#30,touch,0.0,inherited S70 pair,0
+arm,G28_F_yoke,815,AE#30,G28_W_gauge,765,AW#9,touch,0.0,inherited S70 pair,0
+arm,G28_W_gauge,765,AW#9,G28_P_output,2099,AW#22,touch,0.0,inherited S70 pair,0
+arm,G28_P_output,2099,AW#22,K69_standoff,2252,AH#14,touch,0.0,inherited S70 pair,0
+arm,K69_standoff,2252,AH#14,K69_box,2253,AH#15,touch,0.0,inherited S70 pair,0
+arm,K69_box,2253,AH#15,K69_button,2254,AH#16,touch,0.0,inherited S70 pair,0
+arm,K69_box,2253,AH#15,G44_cheek,2100,AH#1,gap,1.2,inherited S70 pair,0
+compute,C24F_ear_L546,673,EC#8,E73_panel_tray_revision,2169,EC#71,touch,0.0,inherited S70 pair,0
+compute,C24_base8_0,688,EC#23,C24_Pi5,682,EC#17,touch,0.0,inherited S70 pair,0
+compute,C24_base8_0,688,EC#23,E73_panel_tray_revision,2169,EC#71,touch,0.0,inherited S70 pair,0
+compute,E73_panel_plate,2168,EV#17,E73_panel_spacer7_0,2154,EV#3,touch,0.0,inherited S70 pair,0
+compute,E73_panel_tray_revision,2169,EC#71,E73_panel_spacer7_0,2154,EV#3,touch,0.0,inherited S70 pair,0
+neck,beam-L2,2097,F3#59,deck41,2338,NC#32,touch,0.0,inherited S70 pair,0
+neck,deck41,2338,NC#32,foot50,2337,NC#31,touch,0.0,inherited S70 pair,0
+neck,foot50,2337,NC#31,column0,2134,NC#8,touch,0.0,inherited S70 pair,0
+neck,column0,2134,NC#8,roof,2336,NH#82,touch,0.0,inherited S70 pair,0
+neck,roof,2336,NH#82,rail51_1,2340,NC#34,touch,0.0,inherited S70 pair,0
+neck,beam51,2333,NC#28,liner51,2332,NC#27,touch,0.0,inherited S70 pair,0
+neck,liner51,2332,NC#27,tie51,2331,NC#26,gap,0.25,inherited S70 pair,0
+neck,tie51,2331,NC#26,cap50,2131,NC#5,touch,0.0,inherited S70 pair,0
+face,roof,2336,NH#82,H9_CP_leg_0,942,NH#7,touch,0.0,inherited S70 pair,0
+face,H9_CP_leg_0,942,NH#7,H9_CP_shelf,1008,NH#73,touch,0.0,inherited S70 pair,0
+face,H9_GL_guard_PC,1052,NV#42,H9_GL_guard_flange,1053,NV#43,touch,0.0,inherited S70 pair,0
+face,H9_GL_guard_PC,1052,NV#42,H9_IR_privacy_disc,1148,NE#94,gap,12.4625352,inherited S70 pair,0
+link,L52_J_head_grip,2382,ET#33,L52_J_head_run,2380,ET#31,bounds and clearance,TBD,gauge only,0
+link,L52_J_head_plug,2378,ET#29,L52_J_body_mate,2379,ET#30,bounds and clearance,TBD,gauge only,0
+link,L52_U_head_grip,2389,ET#40,L52_U_head_run,2385,ET#36,bounds and clearance,TBD,gauge only,0
+link,L52_U_head_plug,2383,ET#34,L52_U_body_mate,2384,ET#35,bounds and clearance,TBD,gauge only,0
+guide,D71_plate,2349,ET#3,D71_bezel,2350,ET#4,bounds and clearance,TBD,gauge only,0
+guide,D71_spacer,2348,ET#2,U24_web_L,1871,F1#111,bounds and clearance,TBD,gauge only,0
+guide,D71_hatch,2351,P2#21,D71_bezel,2350,ET#4,bounds and clearance,TBD,gauge only,0
+guide,D71_capnut_0,2361,ET#13,D71_bezel,2350,ET#4,bounds and clearance,TBD,gauge only,0
+guide,D71_capnut_1,2363,ET#14,D71_bezel,2350,ET#4,bounds and clearance,TBD,gauge only,0
+guide,D71_pin_0,2352,ET#5,D71_comb,2347,ET#1,bounds and clearance,TBD,gauge only,0
+guide,D71_pin_3,2358,ET#11,D71_comb,2347,ET#1,bounds and clearance,TBD,gauge only,0

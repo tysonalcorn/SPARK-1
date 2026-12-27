@@ -1,0 +1,7 @@
+115 comparisons, 73 hardware refs incl desk/fixture USD 2414.4489 and EUR 261.97, 9 excluded, 33 open overall
+45 hardware refs marked price matches, 0 station additions. Never add these partials to station totals.
+73 tagged paths, 146 open dry endpoints, 35 stock lengths TBD incl sealed vacancy
+6 request/lamp groups, 24 loose leads. 32 cover/lead states, 1 permitted (covered, disconnected). No enable or fault proof.
+J51 cavity map vs J52 hardware: 7 contacts per side, 6100 mm singles, 1220 mm pair. No cut release.
+P05 voltage only: 4/24 pass at 2 m, 11/24 at 1.2 m. Both 24 V rail limits open.
+5.10 V, 300 mA, 60 C, +0.10 ohm: max 1141.96 mm vs route plus allowances 1154.51 mm, deficit 12.55 mm.

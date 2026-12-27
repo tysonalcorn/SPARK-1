@@ -1,0 +1,61 @@
+stock,stick,blank_length,part,index,nominal,high,kerf,face,remaining,id,CAD_kg,matched,release
+14952,1,1219.2,rail,1,463,463,2,1,753.2,R1,0.7188836,nominal blank,0
+14952,1,1219.2,rail,2,463,463,2,1,287.2,R-1,0.7188836,nominal blank,0
+1006,1,609.6,joined,1,106,106,2,1,500.6,LF_joined,0.2014455,nominal blank,0
+1006,1,609.6,joined,2,106,106,2,1,391.6,RF_joined,0.2014455,nominal blank,0
+1006,1,609.6,joined,3,106,106,2,1,282.6,LB_joined,0.2014455,nominal blank,0
+1006,1,609.6,joined,4,106,106,2,1,173.6,RB_joined,0.2014455,nominal blank,0
+1180,1,914.4,shield,1,100,100,2,1,811.4,LF_shield,0.0401477,nominal blank,0
+1180,1,914.4,shield,2,100,100,2,1,708.4,RF_shield,0.0401477,nominal blank,0
+1180,1,914.4,shield,3,100,100,2,1,605.4,LB_shield,0.0401477,nominal blank,0
+1180,1,914.4,shield,4,100,100,2,1,502.4,RB_shield,0.0401477,nominal blank,0
+1180,1,914.4,roof,1,51.675,51.675,2,1,447.725,LF_roof,0.1026798,nominal blank,0
+1180,1,914.4,roof,2,51.675,51.675,2,1,393.05,RF_roof,0.1026798,nominal blank,0
+1180,1,914.4,roof,3,51.675,51.675,2,1,338.375,LB_roof,0.1026798,nominal blank,0
+1180,1,914.4,roof,4,51.675,51.675,2,1,283.7,RB_roof,0.1026798,nominal blank,0
+1168,1,1219.2,P9 rail,1,509,509,2,1,707.2,P9_L_rail,0.3247654,nominal blank,0
+1168,1,1219.2,P9 rail,2,509,509,2,1,195.2,P9_R_rail,0.3247654,nominal blank,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,1,50.8,51.689,2,1,1748.711,LF_tube0,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,2,50.8,51.689,2,1,1694.022,LF_tube1,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,3,50.8,51.689,2,1,1639.333,LF_tube2,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,4,50.8,51.689,2,1,1584.644,LF_tube3,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,5,50.8,51.689,2,1,1529.955,LF_tube4,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,6,50.8,51.689,2,1,1475.266,LF_tube5,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,7,50.8,51.689,2,1,1420.577,RF_tube0,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,8,50.8,51.689,2,1,1365.888,RF_tube1,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,9,50.8,51.689,2,1,1311.199,RF_tube2,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,10,50.8,51.689,2,1,1256.51,RF_tube3,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,11,50.8,51.689,2,1,1201.821,RF_tube4,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,12,50.8,51.689,2,1,1147.132,RF_tube5,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,13,50.8,51.689,2,1,1092.443,LB_tube0,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,14,50.8,51.689,2,1,1037.754,LB_tube1,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,15,50.8,51.689,2,1,983.065,LB_tube2,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,16,50.8,51.689,2,1,928.376,LB_tube3,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,17,50.8,51.689,2,1,873.687,LB_tube4,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,18,50.8,51.689,2,1,818.998,LB_tube5,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,19,50.8,51.689,2,1,764.309,RB_tube0,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,20,50.8,51.689,2,1,709.62,RB_tube1,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,21,50.8,51.689,2,1,654.931,RB_tube2,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,22,50.8,51.689,2,1,600.242,RB_tube3,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,23,50.8,51.689,2,1,545.553,RB_tube4,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID6.7 vertical,24,50.8,51.689,2,1,490.864,RB_tube5,0.0172605,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,1,50.8,51.689,2,1,436.175,LF_limiter0,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,2,50.8,51.689,2,1,381.486,LF_limiter1,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,3,50.8,51.689,2,1,326.797,RF_limiter0,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,4,50.8,51.689,2,1,272.108,RF_limiter1,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,5,50.8,51.689,2,1,217.419,LB_limiter0,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,6,50.8,51.689,2,1,162.73,LB_limiter1,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,7,50.8,51.689,2,1,108.041,RB_limiter0,0.0159733,individual rail span,0
+44r.5,1,1803.4,OD10 ID7 keeper,8,50.8,51.689,2,1,53.352,RB_limiter1,0.0159733,individual rail span,0
+4100-0608-0200,1,200,OD8 liner,1,50.8,51.689,2,1,145.311,G74_L0_liner,0.0030163,individual rail span,0
+4100-0608-0200,1,200,OD8 liner,2,50.8,51.689,2,1,90.622,G74_L1_liner,0.0030163,individual rail span,0
+4100-0608-0200,1,200,OD8 liner,3,50.8,51.689,2,1,35.933,G74_L2_liner,0.0030163,individual rail span,0
+4100-0608-0200,2,200,OD8 liner,1,50.8,51.689,2,1,145.311,G74_R0_liner,0.0030163,individual rail span,0
+4100-0608-0200,2,200,OD8 liner,2,50.8,51.689,2,1,90.622,G74_R1_liner,0.0030163,individual rail span,0
+4100-0608-0200,2,200,OD8 liner,3,50.8,51.689,2,1,35.933,G74_R2_liner,0.0030163,individual rail span,0
+boss,1,300,65.7 boss,1,65.7,65.7,2,1,231.3,G74_L0_boss,0.0185249,nominal blank,0
+boss,1,300,65.7 boss,2,65.7,65.7,2,1,162.6,G74_L1_boss,0.0185249,nominal blank,0
+boss,1,300,65.7 boss,3,65.7,65.7,2,1,93.9,G74_L2_boss,0.0185249,nominal blank,0
+boss,2,300,65.7 boss,1,65.7,65.7,2,1,231.3,G74_R0_boss,0.0185249,nominal blank,0
+boss,2,300,65.7 boss,2,65.7,65.7,2,1,162.6,G74_R1_boss,0.0185249,nominal blank,0
+boss,2,300,65.7 boss,3,65.7,65.7,2,1,93.9,G74_R2_boss,0.0185249,nominal blank,0

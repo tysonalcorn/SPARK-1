@@ -1,0 +1,17 @@
+case,ref,item,use,price_qty,unit,unit_USD,ext_USD,source,limit,landed_USD,release
+instead,7362,44r.5,32,1,72 in,26.98,26.98,https://www.speedymetals.com/p-1581-12-rd-stressproof-or-equivalent-cold-finished.aspx,Certification mandatory. 12.7 OD blank needs turning,TBD,0
+instead,6550,6550,24,24,ea,0.53,12.72,https://boltdepot.com/Product-Details?product=6550,Point price refresh only,TBD,0
+stock_risk,1006,1007,4,1,24 in,97.37,97.37,https://www.onlinemetals.com/en/buy/aluminum/4-x-4-x-0-375-aluminum-angle-6061-t6-extruded-structural/pid/1007,"Extra outside stock. Face removal, inspection, properties and stock grading needed",TBD,0
+candidate,pin,1TY35,8,1,25 pk,18.62,18.62,https://www.raptorsupplies.com/c/fasteners/p/6mm-grade-a1-stainless-steel-standard-dowel-pins,Unhardened h8. No positive anchor or steel proof. Verify actual ten mm and tolerances,TBD,0
+candidate,ears,T3555004,8,8,ea,1.3,10.4,https://triumphparts.crosscountrycycle.net/products/triumph/t3555004/washer-6-4-x-14-x-1-6,"Size reference only. Washer class, hardness, flatness and availability open",TBD,0
+outside_revision,custom,SSCHS-M3-10-SD,8,8,ea,7.39,59.12,https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/lowsmallheadscrew/SSCHS-SD/SSCHS-M3-SD/SSCHS-M3-10-SD/,G75 alternative only. Requires separate backing study,TBD,0
+rejected,clip,HACW-M3-A2,8,8,ea,TBD,TBD,https://accu-components.com/us/captive-washers/654115-HACW-M3-A2,Minimum OD8.6 and thickness0.6 exceed keeper 5.5 x 0.4,TBD,0
+if_missing,motor,0430251800,4,4,ea,1.1,4.4,https://www.digikey.com/en/products/detail/molex/0430251800/531407,Listed in accessory kit. Distinct from 8-way head,TBD,0
+if_missing,motor,0430300004,80,100,contacts,0.068,6.8,https://www.digikey.com/en/products/detail/molex/0430300004/5218836,"Price break 100. 20 in kit per wheel, only 18 signal positions. Actual populated count open",TBD,0
+tools_alt,tools,J4710LM,1,1,ea,9.99,9.99,https://www.zoro.com/proto-14-in-drive-10mm-hex-metric-socket-6-points-steel-chrome-10-mm-j4710lm/i/G2768241/,In place of 2300MZ-10. Owner tool,TBD,0
+tools_compare,tools,01010010,1,1,ea,15.81,15.81,https://hausoftools.com/products/stahlwille-1010010-hex-socket-1-4drive-6-point-10mm,Short. Adverse relief margin only 0.111,TBD,0
+tools_compare,tools,01240010,1,1,ea,29.15,29.15,https://hausoftools.com/products/stahlwille-1240010-40dl-extra-deep-12-pt-socket-10-mm-1-4-drive,"40DL. Compare effective usable depth, fit and torque",TBD,0
+shop_if_needed,tools,00032,1,1,ea,28.7,28.7,https://www.helicaltool.com/products/tool-details-00032,Short flute round-corner motor window option only,TBD,0
+shop_if_needed,tools,18327,1,1,ea,211.9,211.9,https://www.helicaltool.com/products/tool-details-18327,Optional long reach inside fillet comparison. Not a credit for tooling owned by shop,TBD,0
+comparison,sleeve,PR10-1.5ST52,8,1,6 m,TBD,TBD,https://shop.hansa-flex.us/en_US/tubes/hydraulic-tubes/pr-10-1-5-st52/p/PR10-1-5ST52,Keeper only. Higher preload fails piping comparison,TBD,0
+comparison,sleeve,4140 TGP 24542,32,2,36 in,223.35,446.7,https://www.onlinemetals.com/en/buy/alloy-steel/10mm-alloy-steel-round-bar-4140-tgp-metric-36-length/pid/24542,Annealed. Insufficient strength comparison and more costly,TBD,0

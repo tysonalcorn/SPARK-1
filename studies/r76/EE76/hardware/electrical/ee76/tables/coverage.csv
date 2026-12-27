@@ -1,0 +1,116 @@
+id,station,mode,quantity,station_qty,price_match,quantity_match,add_to_station,release
+P01,63-E-COMP-01,substitution only,1,1,0,1,0,0
+X01,63-E-COMP-01,"already represented, no addition",1,1,1,1,0,0
+P02,,fixture or unresolved allocation,1,,0,0,0,0
+payload/COMP-03,63-E-COMP-03,"already represented, no addition",1,1,1,1,0,0
+P03,,fixture or unresolved allocation,1,,0,0,0,0
+payload/COMP-05,63-E-COMP-05,"already represented, no addition",1,1,1,1,0,0
+payload/COMP-06,63-E-COMP-06,"already represented, no addition",1,1,1,1,0,0
+payload/SENS-01,63-E-SENS-01,"already represented, no addition",1,1,1,1,0,0
+payload/SENS-02,63-E-SENS-02,"already represented, no addition",2,2,1,1,0,0
+payload/SENS-04,63-E-SENS-04,"requirement, resolve together",1,1,0,1,0,0
+payload/SENS-08,63-E-SENS-08,"requirement, resolve together",TBD,TBD,0,1,0,0
+payload/SENS-09,63-E-SENS-09,"requirement, resolve together",1,1,0,1,0,0
+U4,73-U4,"already represented, no addition",1,1,1,1,0,0
+U6,Pololu3415,two lines pooled at station,4,8,0,0,0,0
+U7,Pololu3415,two lines pooled at station,4,8,0,0,0,0
+L44/L44-062,50-L44-062,"already represented, no addition",4,4,1,1,0,0
+L44/L44-063,50-L44-063,"already represented, no addition",1,1,1,1,0,0
+L44/L44-064,Pico4864,two lines pooled at station,1,2,0,0,0,0
+L44/L44-065,50-L44-065,"already represented, no addition",1,1,1,1,0,0
+L44/L44-066,50-L44-066,"already represented, no addition",1,1,1,1,0,0
+L44/L44-067,50-L44-067,"already represented, no addition",1,1,1,1,0,0
+L44/L44-068,50-L44-068,"already represented, no addition",1,1,1,1,0,0
+L44/L44-069,50-L44-069,"material only, new comparison",3,3,0,1,0,0
+L44/L44-087,Pico4864,two lines pooled at station,1,2,0,0,0,0
+L44/L44-088,50-L44-088,"already represented, no addition",1,1,1,1,0,0
+L44/L44-089,50-L44-089,"already represented, no addition",1,1,1,1,0,0
+L44/L44-090,ISO7720FDR,"one of two, second under L44-073",1,2,0,0,0,0
+L44/L44-091,50-L44-091,"already represented, no addition",1,1,1,1,0,0
+L44/L44-092,50-L44-092,"already represented, no addition",3,3,1,1,0,0
+L44/L44-093,50-L44-093,"already represented, no addition",1,1,1,1,0,0
+L44/L44-094,50-L44-094,"already represented, no addition",2,2,1,1,0,0
+L44/L44-096,50-L44-096,"requirement, resolve together",1,1,0,1,0,0
+L44/L44-097,50-L44-097,"requirement, resolve together",1,1,0,1,0,0
+L44/L44-098,50-L44-098,"already represented, no addition",56,56,1,1,0,0
+L44/L44-099,50-L44-099,"already represented, no addition",56,56,1,1,0,0
+L44/L44-100,50-L44-100,"already represented, no addition",1,1,1,1,0,0
+L44/L44-101,50-L44-101,"already represented, no addition",1,1,1,1,0,0
+L44/L44-102,50-L44-102,"already represented, no addition",1,1,1,1,0,0
+L44/L44-103,50-L44-103,"already represented, no addition",1,1,1,1,0,0
+L44/L44-104,50-L44-104,"already represented, no addition",1,1,1,1,0,0
+L44/L44-105,50-L44-105,"already represented, no addition",3,3,1,1,0,0
+L44/L44-106,50-L44-106,"already represented, no addition",1,1,1,1,0,0
+L44/L44-107,50-L44-107,"already represented, no addition",1,1,1,1,0,0
+L44/L44-108,50-L44-108,"already represented, no addition",1,1,1,1,0,0
+L44/L44-109,50-L44-109,"already represented, no addition",1,1,1,1,0,0
+L44/L44-110,50-L44-110,"already represented, no addition",1,1,1,1,0,0
+L44/L44-111,50-L44-111,"already represented, no addition",1,1,1,1,0,0
+L44/L44-112,50-L44-112,"already represented, no addition",3,3,1,1,0,0
+J05,,fixture or unresolved allocation,2,,0,0,0,0
+J06,50-L48-238,"requirement, resolve together",2,2,0,1,0,0
+J07,J52-C,"requirement, resolve together",1,1,0,1,0,0
+J08,,fixture or unresolved allocation,1,,0,0,0,0
+R1,EE74/R1,"already represented, no addition",4,4,1,1,0,0
+R2,EE74/R2,"already represented, no addition",8,8,1,1,0,0
+R3,EE74/R3,"already represented, no addition",12,12,1,1,0,0
+R4,73-R-integration,"requirement, resolve together",1,1,0,1,0,0
+R5,EE74/R5,"requirement, resolve together",3,3,0,1,0,0
+R6,EE74/R6,"requirement, resolve together",3,3,0,1,0,0
+R7,EE74/R7,"requirement, resolve together",1,1,0,1,0,0
+F1,,fixture or unresolved allocation,2,,0,0,0,0
+F0,,fixture or unresolved allocation,2,,0,0,0,0
+F2,,fixture or unresolved allocation,1,,0,0,0,0
+A1,73-U10,"requirement, resolve together",1,1,0,1,0,0
+A2,73-U11,substitution only,1,1,0,1,0,0
+A3,,fixture or unresolved allocation,1,,0,0,0,0
+A4,,fixture or unresolved allocation,1,,0,0,0,0
+A11,,fixture or unresolved allocation,1,,0,0,0,0
+payload/USB-04,63-E-USB-04,"already represented, no addition",1,1,1,1,0,0
+U8,73-U8,"already represented, no addition",1,1,1,1,0,0
+U9,73-U9,"already represented, no addition",1,1,1,1,0,0
+U12,73-U12,"requirement, resolve together",1,1,0,1,0,0
+A5,,fixture or unresolved allocation,1,,0,0,0,0
+A6,,fixture or unresolved allocation,1,,0,0,0,0
+A7,,fixture or unresolved allocation,1,,0,0,0,0
+A8,,fixture or unresolved allocation,1,,0,0,0,0
+A9,,fixture or unresolved allocation,1,,0,0,0,0
+A10,,fixture or unresolved allocation,1,,0,0,0,0
+power/S265,,fixture or unresolved allocation,2,,0,0,0,0
+power/S272,,fixture or unresolved allocation,2,,0,0,0,0
+power/S273,,fixture or unresolved allocation,2,,0,0,0,0
+power/S274,,fixture or unresolved allocation,2,,0,0,0,0
+power/S275,,fixture or unresolved allocation,2,,0,0,0,0
+power/R4,,fixture or unresolved allocation,4,,0,0,0,0
+B2,,fixture or unresolved allocation,2,,0,0,0,0
+B3,,fixture or unresolved allocation,2,,0,0,0,0
+U1,73-U1,"already represented, no addition",1,1,1,1,0,0
+U2,73-U2,"already represented, no addition",1,1,1,1,0,0
+U3,73-U3,"requirement, resolve together",1,1,0,1,0,0
+X02,,fixture or unresolved allocation,1,,0,0,0,0
+F3,,fixture or unresolved allocation,1,,0,0,0,0
+K1,,fixture or unresolved allocation,6,,0,0,0,0
+K2,,fixture or unresolved allocation,6,,0,0,0,0
+K3,,fixture or unresolved allocation,6,,0,0,0,0
+K4,,fixture or unresolved allocation,1,,0,0,0,0
+K5,,fixture or unresolved allocation,1,,0,0,0,0
+A13,,fixture or unresolved allocation,1,,0,0,0,0
+A14,,fixture or unresolved allocation,1,,0,0,0,0
+J09,U52-I,"requirement, resolve together",1,1,0,1,0,0
+J10,T52-G,"requirement, resolve together",1,1,0,1,0,0
+F4,,fixture or unresolved allocation,1,,0,0,0,0
+R8,,fixture or unresolved allocation,1,,0,0,0,0
+J11,,fixture or unresolved allocation,1,,0,0,0,0
+K6,,fixture or unresolved allocation,1,,0,0,0,0
+J52-P,J52-P,"already represented, no addition",1,1,1,1,0,0
+J52-S,J52-S,"already represented, no addition",1,1,1,1,0,0
+J52-H,J52-H,"already represented, no addition",7,7,1,1,0,0
+J52-B,J52-B,"already represented, no addition",7,7,1,1,0,0
+U52-H,U52-H,"already represented, no addition",1,1,1,1,0,0
+U52-B,U52-B,"already represented, no addition",1,1,1,1,0,0
+W76a,J52-W,"material only, new comparison",6.10 m,5,0,0,0,0
+W76b,J52-A,"material only, new comparison",1.22 m,1,0,0,0,0
+Y76,T52-G,"material only, new comparison",4,1,0,0,0,0
+K76a,,fixture or unresolved allocation,1,,0,0,0,0
+K76b,,fixture or unresolved allocation,48 numbered ends,,0,0,0,0
+V76,,fixture or unresolved allocation,1,,0,0,0,0

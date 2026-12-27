@@ -1,0 +1,16 @@
+phase,unit,feature,reference,requires,actual,disposition,release
+00,system,independent capture / isolation,unqualified,"No service, motion or physical work",unmeasured,HOLD,0
+01,rails,end / span / wall,463 x 50.8 x 3.175,"Cert, section, corner flat, both wall axes and perpendicularity",unmeasured,HOLD,0
+01,receiver,stock / crop,106 x 74.7 x 92 by 6.35,"Wall after skim, R6.35 achieved, no stock radius substitution",unmeasured,HOLD,0
+01,receiver,opening,"63 x 79, sharp top corners","Unresolved finish radius, validate form and stress before release",unmeasured,HOLD,0
+02,rail pair,drill axes,"25 per hand, 18 Z 7 Y","Both walls and matched sleeve, end margin and no sleeve contact",unmeasured,HOLD,0
+02,receiver,seating,6 x 6.8 clear per angle,"No rocking, relief, clamp and reaction proof required",unmeasured,HOLD,0
+02,steel tubes,matched length,"local rail width, OD10 with ID6.7 or 7","Cert, ends, seating, thread, anti-loosening and proof",unmeasured,HOLD,0
+02,socket,5 AF reaction / 10 AF nut,"verify projection, socket depth and holder","Before clocked obstructions, check actual driver engagement",unmeasured,HOLD,0
+03,motor,bore pairs and pitch,"6.000 to 6.020, pitch TBD","Controlled pitch, location, perpendicularity and datum required",unmeasured,HOLD,0
+03,frame,location and projection,"round 6.05 / slot 6.53 x 6.05, depth 5","No positive anchor, need true positions, protrusion, wear, pullout and shear",unmeasured,HOLD,0
+03,interface,pin size and projection,"gauge 5.995 x 10, 5.5 exposed","Lot length conflict, pin material and anti-migration unresolved",unmeasured,HOLD,0
+03,flange,M6 x14 axial takeup,7.65 nominal,"Check usable thread, grade pair, engagement, rotating clearance, locking and torque",unmeasured,HOLD,0
+04,keeper,two M6 x120 per corner,"10/7 limiter, 14 x1.6 washer","Hardness, depth, preload, reaction and independent retention unresolved",unmeasured,HOLD,0
+05,harness,power and signal,4 pairs per vehicle,"Pinout, independent strain relief, bend and cover clearance",unmeasured,HOLD,0
+05,skin,six bosses total,M5 both sides,"Boss engagement, panel keeper proof and captive travel",unmeasured,HOLD,0

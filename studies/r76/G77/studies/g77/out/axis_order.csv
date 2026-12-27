@@ -1,0 +1,33 @@
+id,stud,from_x,from_y,from_z,direction,sleeve,washer,step,bolt,reaction,late_socket_hits,late_holder_hits,dependency,early_gauge,release
+LF_wn0,LF_up0,144.0,161.0,172.4,0 0 1,LF_tube0,LF_flat0,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LF_wn1,LF_up1,144.0,187.0,172.4,0 0 1,LF_tube1,LF_flat1,2 rail before wheel and tables,M6x70,bottom 5 AF,,EE61_bracket,defer EE61_bracket,"lower model clear, torque tool not validated",0
+LF_wn2,LF_up2,208.0,161.0,172.4,0 0 1,LF_tube2,LF_flat2,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LF_wn3,LF_up3,208.0,187.0,172.4,0 0 1,LF_tube3,LF_flat3,2 rail before wheel and tables,M6x70,bottom 5 AF,,EE61_bracket,defer EE61_bracket,"lower model clear, torque tool not validated",0
+LF_wn4,LF_up4,169.5,161.0,172.4,0 0 1,LF_tube4,LF_flat4,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LF_wn5,LF_up5,182.5,187.0,172.4,0 0 1,LF_tube5,LF_flat5,2 rail before wheel and tables,M6x70,bottom 5 AF,,EE61_bracket,defer EE61_bracket,"lower model clear, torque tool not validated",0
+LF_jam0,LF_tie0,129.0,145.4,160.9375,0 -1 0,LF_limiter0,LF_flatplate0,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+LF_jam1,LF_tie1,159.0,145.4,160.9375,0 -1 0,LF_limiter1,LF_flatplate1,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+RF_wn0,RF_up0,144.0,-161.0,172.4,0 0 1,RF_tube0,RF_flat0,2 rail before wheel and tables,M6x70,bottom 5 AF,,G60_table transfer,"defer G60_table,transfer","lower model clear, torque tool not validated",0
+RF_wn1,RF_up1,144.0,-187.0,172.4,0 0 1,RF_tube1,RF_flat1,2 rail before wheel and tables,M6x70,bottom 5 AF,G60_table,U_pan G60_table,"defer G60_table,U_pan","lower model clear, torque tool not validated",0
+RF_wn2,RF_up2,208.0,-161.0,172.4,0 0 1,RF_tube2,RF_flat2,2 rail before wheel and tables,M6x70,bottom 5 AF,,U_guide1 G60_table transfer,"defer G60_table,U_guide1,transfer","lower model clear, torque tool not validated",0
+RF_wn3,RF_up3,208.0,-187.0,172.4,0 0 1,RF_tube3,RF_flat3,2 rail before wheel and tables,M6x70,bottom 5 AF,G60_table,U_pan G60_table,"defer G60_table,U_pan","lower model clear, torque tool not validated",0
+RF_wn4,RF_up4,169.5,-161.0,172.4,0 0 1,RF_tube4,RF_flat4,2 rail before wheel and tables,M6x70,bottom 5 AF,,G60_table transfer,"defer G60_table,transfer","lower model clear, torque tool not validated",0
+RF_wn5,RF_up5,182.5,-187.0,172.4,0 0 1,RF_tube5,RF_flat5,2 rail before wheel and tables,M6x70,bottom 5 AF,G60_table,U_pan G60_table,"defer G60_table,U_pan","lower model clear, torque tool not validated",0
+RF_jam0,RF_tie0,129.0,-145.4,160.9375,0 1 0,RF_limiter0,RF_flatplate0,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+RF_jam1,RF_tie1,159.0,-145.4,160.9375,0 1 0,RF_limiter1,RF_flatplate1,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn0,LB_up0,-230.0,161.0,172.4,0 0 1,LB_tube0,LB_flat0,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn1,LB_up1,-230.0,187.0,172.4,0 0 1,LB_tube1,LB_flat1,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn2,LB_up2,-166.0,161.0,172.4,0 0 1,LB_tube2,LB_flat2,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn3,LB_up3,-166.0,187.0,172.4,0 0 1,LB_tube3,LB_flat3,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn4,LB_up4,-191.5,161.0,172.4,0 0 1,LB_tube4,LB_flat4,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_wn5,LB_up5,-204.5,187.0,172.4,0 0 1,LB_tube5,LB_flat5,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_jam0,LB_tie0,-181.0,145.4,160.9375,0 -1 0,LB_limiter0,LB_flatplate0,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+LB_jam1,LB_tie1,-151.0,145.4,160.9375,0 -1 0,LB_limiter1,LB_flatplate1,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+RB_wn0,RB_up0,-230.0,-161.0,172.4,0 0 1,RB_tube0,RB_flat0,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+RB_wn1,RB_up1,-230.0,-187.0,172.4,0 0 1,RB_tube1,RB_flat1,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+RB_wn2,RB_up2,-166.0,-161.0,172.4,0 0 1,RB_tube2,RB_flat2,2 rail before wheel and tables,M6x70,bottom 5 AF,,U_guide0 G60_table transfer,"defer G60_table,U_guide0,transfer","lower model clear, torque tool not validated",0
+RB_wn3,RB_up3,-166.0,-187.0,172.4,0 0 1,RB_tube3,RB_flat3,2 rail before wheel and tables,M6x70,bottom 5 AF,G60_table,U_guide0 U_pad U_foam U_pan G60_table,"defer G60_table,U_foam,U_guide0,U_pad,U_pan","lower model clear, torque tool not validated",0
+RB_wn4,RB_up4,-191.5,-161.0,172.4,0 0 1,RB_tube4,RB_flat4,2 rail before wheel and tables,M6x70,bottom 5 AF,,U_guide0 end_M4x25_0_266 G60_table transfer,"defer G60_table,U_guide0,end_M4x25_0_266,transfer","lower model clear, torque tool not validated",0
+RB_wn5,RB_up5,-204.5,-187.0,172.4,0 0 1,RB_tube5,RB_flat5,2 rail before wheel and tables,M6x70,bottom 5 AF,,,early common sequence,"lower model clear, torque tool not validated",0
+RB_jam0,RB_tie0,-181.0,-145.4,160.9375,0 1 0,RB_limiter0,RB_flatplate0,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0
+RB_jam1,RB_tie1,-151.0,-145.4,160.9375,0 1 0,RB_limiter1,RB_flatplate1,4 keeper before cover,M6x120,outside 5 AF stepped,,,early common sequence,"lower model clear, torque tool not validated",0

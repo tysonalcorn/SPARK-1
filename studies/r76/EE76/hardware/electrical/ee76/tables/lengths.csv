@@ -1,0 +1,17 @@
+id,side,material,model_mm,tail_allowance,terminal_allowance,proposed_mm,residual_mm,notes,release
+J51.1,head,6714,452.23513731,180,15,670,22.76486269,"no production cut. Pair measured once per side, not per wire",0
+J51.2,head,6714,452.1250632,180,15,670,22.8749368,"no production cut. Pair measured once per side, not per wire",0
+J51.4,head,CAN24TST120,452.56297149,180,15,670,22.43702851,"no production cut. Pair measured once per side, not per wire",0
+J51.5,head,6714,452.23513731,180,15,670,22.76486269,"no production cut. Pair measured once per side, not per wire",0
+J51.6,head,6714,452.120631,180,15,670,22.879369,"no production cut. Pair measured once per side, not per wire",0
+J51.7,head,6714,452.22770046,180,15,670,22.77229954,"no production cut. Pair measured once per side, not per wire",0
+J51.8,head,CAN24TST120,452.56297149,180,15,670,22.43702851,"no production cut. Pair measured once per side, not per wire",0
+J51.1,body,6714,201.25130411,320,15,550,13.74869589,"no production cut. Pair measured once per side, not per wire",0
+J51.2,body,6714,201.14123,320,15,550,13.85877,"no production cut. Pair measured once per side, not per wire",0
+J51.4,body,CAN24TST120,201.57913829,320,15,550,13.42086171,"no production cut. Pair measured once per side, not per wire",0
+J51.5,body,6714,201.25130411,320,15,550,13.74869589,"no production cut. Pair measured once per side, not per wire",0
+J51.6,body,6714,201.1367978,320,15,550,13.8632022,"no production cut. Pair measured once per side, not per wire",0
+J51.7,body,6714,201.24386726,320,15,550,13.75613274,"no production cut. Pair measured once per side, not per wire",0
+J51.8,body,CAN24TST120,201.57913829,320,15,550,13.42086171,"no production cut. Pair measured once per side, not per wire",0
+P05,head,10-02352,418.0138332,180,15,635,21.9861668,keep molded end. Untrimmed length 1000 mm. Only shop transition proposed,0
+P05,body,10-02336,206.5,320,15,565,23.5,keep molded end. Untrimmed length 1000 mm. Only shop transition proposed,0

@@ -1,0 +1,136 @@
+test,objects,tested,hits,names,mm3,release
+external pilots,4,31,19,driver0/beam-R1 driver0/T8_U0_rear_R driver0/S45_perch driver0/S46_rear driver0/S46_return driver0/G60_C30_post_R0 driver0/U24_web_R driver1/beam-R1 driver1/T8_U0_rear_R driver1/S45_perch driver1/S46_return driver2/beam-R1 driver2/T8_U0_front_R driver2/S45_perch driver3/beam-R1 driver3/T8_U0_front_R driver3/S45_perch driver3/G60_C30_post_R1 driver3/U24_web_R,2342.93088488,0
+pilot before F2,4,0,0,,0,0
+"key before F2 (-1, 0)",2,2,0,,0,0
+"slide key (-1, 0)",2,4,0,,0,0
+"key before F2 (-1, 25)",2,1,0,,0,0
+"slide key (-1, 25)",2,4,1,key0/G60_C30_post_L0,111.42410787,0
+"key before F2 (-1, 50)",2,0,0,,0,0
+"slide key (-1, 50)",2,3,1,key1/G60_C30_post_L0,89.28,0
+"key before F2 (-1, 80)",2,0,0,,0,0
+"slide key (-1, 80)",2,2,0,,0,0
+"key before F2 (-1, 101)",2,0,0,,0,0
+"slide key (-1, 101)",2,2,0,,0,0
+"key before F2 (1, 0)",2,2,0,,0,0
+"slide key (1, 0)",2,4,0,,0,0
+"key before F2 (1, 25)",2,1,0,,0,0
+"slide key (1, 25)",2,6,2,key3/R28_pin_L key3/G60_C30_post_L1,154.79465478,0
+"key before F2 (1, 50)",2,0,0,,0,0
+"slide key (1, 50)",2,6,2,key2/R28_pin_L key2/G60_C30_post_L1,136.28594224,0
+"key before F2 (1, 80)",2,0,0,,0,0
+"slide key (1, 80)",2,3,0,,0,0
+"key before F2 (1, 101)",2,0,0,,0,0
+"slide key (1, 101)",2,3,1,key3/T8_U0_front_L,1.65322438,0
+approach 0,6,11,0,,0,0
+approach 2,6,11,0,,0,0
+approach 6,6,6,0,,0,0
+approach 12,6,4,0,,0,0
+approach 20,6,4,0,,0,0
+"feed (0, 0)",4,6,0,,0,0
+"feed (0, 8)",4,6,0,,0,0
+"feed (0, 16)",4,9,3,J_fork/U24_web_L J_stay/U24_web_L U_fork/U24_web_L,285.89878049,0
+"feed (0, 27)",4,8,2,J_fork/U24_web_L U_fork/U24_web_L,15.19634146,0
+"feed (0, 40)",4,6,0,,0,0
+"feed (0, 56)",4,6,2,J_fork/T8_U0_rear_L J_key/T8_U0_rear_L,141.24,0
+"feed (0, 78)",4,0,0,,0,0
+"feed (0, 94)",4,0,0,,0,0
+"feed (7, 0)",4,5,0,,0,0
+"feed (7, 8)",4,5,0,,0,0
+"feed (7, 16)",4,8,3,J_fork/U24_web_L J_stay/U24_web_L U_fork/U24_web_L,153.95731707,0
+"feed (7, 27)",4,7,0,,0,0
+"feed (7, 40)",4,5,0,,0,0
+"feed (7, 56)",4,5,2,J_fork/T8_U0_rear_L J_key/T8_U0_rear_L,165.6,0
+"feed (7, 78)",4,0,0,,0,0
+"feed (7, 94)",4,0,0,,0,0
+"feed (16, 0)",4,6,0,,0,0
+"feed (16, 8)",4,6,0,,0,0
+"feed (16, 16)",4,9,2,J_fork/U24_web_L J_stay/U24_web_L,72.29329268,0
+"feed (16, 27)",4,8,0,,0,0
+"feed (16, 40)",4,6,0,,0,0
+"feed (16, 56)",4,6,3,J_fork/T8_U0_rear_L J_key/T8_U0_rear_L U_fork/T8_U0_front_L,263.448,0
+"feed (16, 78)",4,0,0,,0,0
+"feed (16, 94)",4,0,0,,0,0
+"collar ('J', -1.0)",2,5,2,J_grip0/D71_comb J_grip1/D71_spacer,4.16228044,0
+"collar ('J', -0.9)",2,5,0,,0,0
+"collar ('J', -0.8)",2,5,0,,0,0
+"collar ('J', 0.8)",2,3,0,,0,0
+"collar ('J', 0.9)",2,2,0,,0,0
+"collar ('J', 1.0)",2,2,2,J_grip0/D71_comb J_grip1/D71_spacer,4.16228044,0
+"collar ('U', -1.0)",2,2,2,U_grip0/D71_comb U_grip1/D71_spacer,4.26148795,0
+"collar ('U', -0.9)",2,2,2,U_grip0/D71_comb U_grip1/D71_spacer,0.28841126,0
+"collar ('U', -0.8)",2,2,0,,0,0
+"collar ('U', 0.8)",2,4,0,,0,0
+"collar ('U', 0.9)",2,4,2,U_grip0/D71_comb U_grip1/D71_spacer,0.28841126,0
+"collar ('U', 1.0)",2,4,2,U_grip0/D71_comb U_grip1/D71_spacer,4.26148795,0
+"feed envelope (0, -70, 0)",4,13,7,J_fork/E73_panel_PD12 J_fork/E73_panel_MM20_2 J_fork/E73_panel_MM20_3 J_stay/E73_panel_MM20_2 J_stay/E73_panel_MM20_3 U_fork/E73_panel_MM20_2 U_fork/E73_panel_MM20_3,22704.8,0
+"feed envelope (0, 0, -96)",4,8,0,,0,0
+"feed envelope (0, 0, 80)",4,13,7,J_fork/D71_comb J_fork/D71_spacer J_fork/D71_pin_0 J_key/D71_spacer J_stay/D71_spacer U_fork/D71_comb U_fork/D71_spacer,6754.40814745,0
+"feed envelope (0, 103, 0)",4,10,5,J_fork/T8_U0_rear_L J_fork/U24_web_L J_key/T8_U0_rear_L J_stay/U24_web_L U_fork/U24_web_L,898.11280488,0
+"axial J (0, 0)",3,7,0,,0,0
+"axial J (1, 0)",3,6,0,,0,0
+"axial J (2, 0)",3,6,0,,0,0
+"axial J (3, 0)",3,6,0,,0,0
+"axial J (4, 0)",3,6,0,,0,0
+"axial J (5, 0)",3,6,0,,0,0
+"axial J (6, 0)",3,6,0,,0,0
+"axial J (7, 0)",3,6,0,,0,0
+"axial J (8, 0)",3,6,0,,0,0
+"axial J (9, 0)",3,6,0,,0,0
+"axial J (10, 0)",3,6,0,,0,0
+"axial J (11, 0)",3,6,0,,0,0
+"axial J (12, 0)",3,6,0,,0,0
+"axial J (13, 0)",3,5,0,,0,0
+"axial J (14, 0)",3,5,0,,0,0
+"axial J (15, 0)",3,5,0,,0,0
+"axial J (16, 0)",3,5,0,,0,0
+"axial J (0, 16)",3,7,0,,0,0
+"axial J (1, 16)",3,6,0,,0,0
+"axial J (2, 16)",3,6,0,,0,0
+"axial J (3, 16)",3,6,0,,0,0
+"axial J (4, 16)",3,6,0,,0,0
+"axial J (5, 16)",3,6,0,,0,0
+"axial J (6, 16)",3,6,0,,0,0
+"axial J (7, 16)",3,6,0,,0,0
+"axial J (8, 16)",3,6,0,,0,0
+"axial J (9, 16)",3,6,0,,0,0
+"axial J (10, 16)",3,6,0,,0,0
+"axial J (11, 16)",3,6,0,,0,0
+"axial J (12, 16)",3,6,0,,0,0
+"axial J (13, 16)",3,5,0,,0,0
+"axial J (14, 16)",3,5,0,,0,0
+"axial J (15, 16)",3,5,0,,0,0
+"axial J (16, 16)",3,5,0,,0,0
+"axial U (0, 0)",2,3,0,,0,0
+"axial U (1, 0)",2,3,0,,0,0
+"axial U (2, 0)",2,3,0,,0,0
+"axial U (3, 0)",2,3,0,,0,0
+"axial U (4, 0)",2,3,0,,0,0
+"axial U (5, 0)",2,3,0,,0,0
+"axial U (6, 0)",2,3,0,,0,0
+"axial U (7, 0)",2,3,0,,0,0
+"axial U (8, 0)",2,4,0,,0,0
+"axial U (9, 0)",2,4,0,,0,0
+"axial U (10, 0)",2,4,0,,0,0
+"axial U (11, 0)",2,4,0,,0,0
+"axial U (12, 0)",2,4,0,,0,0
+"axial U (13, 0)",2,4,0,,0,0
+"axial U (14, 0)",2,4,0,,0,0
+"axial U (15, 0)",2,4,0,,0,0
+"axial U (16, 0)",2,4,0,,0,0
+"axial U (0, 16)",2,3,0,,0,0
+"axial U (1, 16)",2,3,0,,0,0
+"axial U (2, 16)",2,3,0,,0,0
+"axial U (3, 16)",2,3,0,,0,0
+"axial U (4, 16)",2,3,0,,0,0
+"axial U (5, 16)",2,3,0,,0,0
+"axial U (6, 16)",2,3,0,,0,0
+"axial U (7, 16)",2,3,0,,0,0
+"axial U (8, 16)",2,4,0,,0,0
+"axial U (9, 16)",2,4,0,,0,0
+"axial U (10, 16)",2,4,0,,0,0
+"axial U (11, 16)",2,4,0,,0,0
+"axial U (12, 16)",2,4,0,,0,0
+"axial U (13, 16)",2,4,0,,0,0
+"axial U (14, 16)",2,4,0,,0,0
+"axial U (15, 16)",2,4,0,,0,0
+"axial U (16, 16)",2,4,0,,0,0

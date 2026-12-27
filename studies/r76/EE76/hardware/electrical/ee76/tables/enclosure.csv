@@ -1,0 +1,25 @@
+test,objects,tested,hits,names,mm3,release
+full desk,40,72,0,,0.0,0
+tools,14,0,0,,0.0,0
+tools to parts,14,16,0,,0,0
+inhibit C_finger,1,1,1,C_finger/shield,796.39373769,0
+install C_tool,1,1,0,,0,0
+install C_rear,1,1,0,,0,0
+inhibit D_finger,1,1,1,D_finger/shield,796.39373769,0
+install D_tool,1,1,0,,0,0
+install D_rear,1,1,0,,0,0
+inhibit M_finger,1,1,1,M_finger/shield,796.39373769,0
+install M_tool,1,1,0,,0,0
+install M_rear,1,1,0,,0,0
+inhibit V_finger,1,1,1,V_finger/shield,796.39373769,0
+install V_tool,1,1,0,,0,0
+install V_rear,1,1,0,,0,0
+inhibit H_finger,1,1,1,H_finger/shield,796.39373769,0
+install H_tool,1,1,0,,0,0
+install H_rear,1,1,0,,0,0
+inhibit X_finger,1,1,1,X_finger/shield,796.39373769,0
+install X_tool,1,1,0,,0,0
+install X_rear,1,1,0,,0,0
+alignment 0.0,4,12,0,,0,0
+alignment 0.2,4,12,0,,0,0
+alignment 0.32,4,12,12,G_screw0/face G_screw0/lid G_screw0/guard G_screw1/face G_screw1/lid G_screw1/guard G_screw2/face G_screw2/lid G_screw2/guard G_screw3/face G_screw3/lid G_screw3/guard,0.37285353,0

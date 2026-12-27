@@ -1,0 +1,7 @@
+axis,gauge,part,n,hits,mm3,obstacles,release
+AZ,3.03,gauge,3,0,0,{},0
+AZ,3.075,gauge,3,0,0,{},0
+AZ,3.09,gauge,3,2,0.581038,"{'H9_GV_AZ_bushing_-1': 0.290519, 'H9_GV_AZ_bushing_1': 0.290519}",0
+EL,3.03,gauge,4,0,0,{},0
+EL,3.075,gauge,4,0,0,{},0
+EL,3.09,gauge,4,2,0.581038,"{'H9_GV_EL_bushing_-1': 0.290519, 'H9_GV_EL_bushing_1': 0.290519}",0

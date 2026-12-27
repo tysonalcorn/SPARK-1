@@ -1,0 +1,375 @@
+id,item,unit_index,scope,release
+R1,14952,1,cut from purchased stock,0
+R-1,14952,2,cut from purchased stock,0
+LF_joined,1006,1,cut from purchased stock,0
+RF_joined,1006,2,cut from purchased stock,0
+LB_joined,1006,3,cut from purchased stock,0
+RB_joined,1006,4,cut from purchased stock,0
+LF_shield,1180,1,cut from purchased stock,0
+RF_shield,1180,2,cut from purchased stock,0
+LB_shield,1180,3,cut from purchased stock,0
+RB_shield,1180,4,cut from purchased stock,0
+LF_roof,1180,5,cut from purchased stock,0
+RF_roof,1180,6,cut from purchased stock,0
+LB_roof,1180,7,cut from purchased stock,0
+RB_roof,1180,8,cut from purchased stock,0
+P9_L_rail,1168,1,cut from purchased stock,0
+P9_R_rail,1168,2,cut from purchased stock,0
+LF_tube0,44r.5,1,cut from purchased stock,0
+LF_tube1,44r.5,2,cut from purchased stock,0
+LF_tube2,44r.5,3,cut from purchased stock,0
+LF_tube3,44r.5,4,cut from purchased stock,0
+LF_tube4,44r.5,5,cut from purchased stock,0
+LF_tube5,44r.5,6,cut from purchased stock,0
+RF_tube0,44r.5,7,cut from purchased stock,0
+RF_tube1,44r.5,8,cut from purchased stock,0
+RF_tube2,44r.5,9,cut from purchased stock,0
+RF_tube3,44r.5,10,cut from purchased stock,0
+RF_tube4,44r.5,11,cut from purchased stock,0
+RF_tube5,44r.5,12,cut from purchased stock,0
+LB_tube0,44r.5,13,cut from purchased stock,0
+LB_tube1,44r.5,14,cut from purchased stock,0
+LB_tube2,44r.5,15,cut from purchased stock,0
+LB_tube3,44r.5,16,cut from purchased stock,0
+LB_tube4,44r.5,17,cut from purchased stock,0
+LB_tube5,44r.5,18,cut from purchased stock,0
+RB_tube0,44r.5,19,cut from purchased stock,0
+RB_tube1,44r.5,20,cut from purchased stock,0
+RB_tube2,44r.5,21,cut from purchased stock,0
+RB_tube3,44r.5,22,cut from purchased stock,0
+RB_tube4,44r.5,23,cut from purchased stock,0
+RB_tube5,44r.5,24,cut from purchased stock,0
+LF_limiter0,44r.5,25,cut from purchased stock,0
+LF_limiter1,44r.5,26,cut from purchased stock,0
+RF_limiter0,44r.5,27,cut from purchased stock,0
+RF_limiter1,44r.5,28,cut from purchased stock,0
+LB_limiter0,44r.5,29,cut from purchased stock,0
+LB_limiter1,44r.5,30,cut from purchased stock,0
+RB_limiter0,44r.5,31,cut from purchased stock,0
+RB_limiter1,44r.5,32,cut from purchased stock,0
+G74_L0_liner,4100-0608-0200,1,cut from purchased stock,0
+G74_L1_liner,4100-0608-0200,2,cut from purchased stock,0
+G74_L2_liner,4100-0608-0200,3,cut from purchased stock,0
+G74_R0_liner,4100-0608-0200,4,cut from purchased stock,0
+G74_R1_liner,4100-0608-0200,5,cut from purchased stock,0
+G74_R2_liner,4100-0608-0200,6,cut from purchased stock,0
+G74_L0_boss,boss,1,cut from purchased stock,0
+G74_L1_boss,boss,2,cut from purchased stock,0
+G74_L2_boss,boss,3,cut from purchased stock,0
+G74_R0_boss,boss,4,cut from purchased stock,0
+G74_R1_boss,boss,5,cut from purchased stock,0
+G74_R2_boss,boss,6,cut from purchased stock,0
+LF_housing,K,1,paired wheel and housing count once,0
+LF_wheel,K,1,paired wheel and housing count once,0
+RF_housing,K,2,paired wheel and housing count once,0
+RF_wheel,K,2,paired wheel and housing count once,0
+LB_housing,K,3,paired wheel and housing count once,0
+LB_wheel,K,3,paired wheel and housing count once,0
+RB_housing,K,4,paired wheel and housing count once,0
+RB_wheel,K,4,paired wheel and housing count once,0
+LF_flange0_-22,6538,1,fastener,0
+LF_flange0_22,6538,2,fastener,0
+LF_flange1_-22,6538,3,fastener,0
+LF_flange1_22,6538,4,fastener,0
+RF_flange0_-22,6538,5,fastener,0
+RF_flange0_22,6538,6,fastener,0
+RF_flange1_-22,6538,7,fastener,0
+RF_flange1_22,6538,8,fastener,0
+LB_flange0_-22,6538,9,fastener,0
+LB_flange0_22,6538,10,fastener,0
+LB_flange1_-22,6538,11,fastener,0
+LB_flange1_22,6538,12,fastener,0
+RB_flange0_-22,6538,13,fastener,0
+RB_flange0_22,6538,14,fastener,0
+RB_flange1_-22,6538,15,fastener,0
+RB_flange1_22,6538,16,fastener,0
+LF_up0,6550,1,fastener,0
+LF_up1,6550,2,fastener,0
+LF_up2,6550,3,fastener,0
+LF_up3,6550,4,fastener,0
+LF_up4,6550,5,fastener,0
+LF_up5,6550,6,fastener,0
+RF_up0,6550,7,fastener,0
+RF_up1,6550,8,fastener,0
+RF_up2,6550,9,fastener,0
+RF_up3,6550,10,fastener,0
+RF_up4,6550,11,fastener,0
+RF_up5,6550,12,fastener,0
+LB_up0,6550,13,fastener,0
+LB_up1,6550,14,fastener,0
+LB_up2,6550,15,fastener,0
+LB_up3,6550,16,fastener,0
+LB_up4,6550,17,fastener,0
+LB_up5,6550,18,fastener,0
+RB_up0,6550,19,fastener,0
+RB_up1,6550,20,fastener,0
+RB_up2,6550,21,fastener,0
+RB_up3,6550,22,fastener,0
+RB_up4,6550,23,fastener,0
+RB_up5,6550,24,fastener,0
+LF_wn0,6883,1,fastener,0
+LF_wn1,6883,2,fastener,0
+LF_wn2,6883,3,fastener,0
+LF_wn3,6883,4,fastener,0
+LF_wn4,6883,5,fastener,0
+LF_wn5,6883,6,fastener,0
+LF_jam0,6883,7,fastener,0
+LF_jam1,6883,8,fastener,0
+RF_wn0,6883,9,fastener,0
+RF_wn1,6883,10,fastener,0
+RF_wn2,6883,11,fastener,0
+RF_wn3,6883,12,fastener,0
+RF_wn4,6883,13,fastener,0
+RF_wn5,6883,14,fastener,0
+RF_jam0,6883,15,fastener,0
+RF_jam1,6883,16,fastener,0
+LB_wn0,6883,17,fastener,0
+LB_wn1,6883,18,fastener,0
+LB_wn2,6883,19,fastener,0
+LB_wn3,6883,20,fastener,0
+LB_wn4,6883,21,fastener,0
+LB_wn5,6883,22,fastener,0
+LB_jam0,6883,23,fastener,0
+LB_jam1,6883,24,fastener,0
+RB_wn0,6883,25,fastener,0
+RB_wn1,6883,26,fastener,0
+RB_wn2,6883,27,fastener,0
+RB_wn3,6883,28,fastener,0
+RB_wn4,6883,29,fastener,0
+RB_wn5,6883,30,fastener,0
+RB_jam0,6883,31,fastener,0
+RB_jam1,6883,32,fastener,0
+LF_tie0,M6120,1,fastener,0
+LF_tie1,M6120,2,fastener,0
+RF_tie0,M6120,3,fastener,0
+RF_tie1,M6120,4,fastener,0
+LB_tie0,M6120,5,fastener,0
+LB_tie1,M6120,6,fastener,0
+RB_tie0,M6120,7,fastener,0
+RB_tie1,M6120,8,fastener,0
+G74_L0_inner,inner,1,fastener,0
+G74_L1_inner,inner,2,fastener,0
+G74_L2_inner,inner,3,fastener,0
+G74_R0_inner,inner,4,fastener,0
+G74_R1_inner,inner,5,fastener,0
+G74_R2_inner,inner,6,fastener,0
+G74_L0_flush,flush,1,fastener,0
+G74_L1_flush,flush,2,fastener,0
+G74_L2_flush,flush,3,fastener,0
+G74_R0_flush,flush,4,fastener,0
+G74_R1_flush,flush,5,fastener,0
+G74_R2_flush,flush,6,fastener,0
+LF_flat0,7741,1,fastener,0
+LF_flat1,7741,2,fastener,0
+LF_flat2,7741,3,fastener,0
+LF_flat3,7741,4,fastener,0
+LF_flat4,7741,5,fastener,0
+LF_flat5,7741,6,fastener,0
+RF_flat0,7741,7,fastener,0
+RF_flat1,7741,8,fastener,0
+RF_flat2,7741,9,fastener,0
+RF_flat3,7741,10,fastener,0
+RF_flat4,7741,11,fastener,0
+RF_flat5,7741,12,fastener,0
+LB_flat0,7741,13,fastener,0
+LB_flat1,7741,14,fastener,0
+LB_flat2,7741,15,fastener,0
+LB_flat3,7741,16,fastener,0
+LB_flat4,7741,17,fastener,0
+LB_flat5,7741,18,fastener,0
+RB_flat0,7741,19,fastener,0
+RB_flat1,7741,20,fastener,0
+RB_flat2,7741,21,fastener,0
+RB_flat3,7741,22,fastener,0
+RB_flat4,7741,23,fastener,0
+RB_flat5,7741,24,fastener,0
+G74_L0_seat,4526,1,fastener,0
+G74_L1_seat,4526,2,fastener,0
+G74_L2_seat,4526,3,fastener,0
+G74_R0_seat,4526,4,fastener,0
+G74_R1_seat,4526,5,fastener,0
+G74_R2_seat,4526,6,fastener,0
+LF_pin0,1TY35,1,fastener,0
+LF_pin1,1TY35,2,fastener,0
+RF_pin0,1TY35,3,fastener,0
+RF_pin1,1TY35,4,fastener,0
+LB_pin0,1TY35,5,fastener,0
+LB_pin1,1TY35,6,fastener,0
+RB_pin0,1TY35,7,fastener,0
+RB_pin1,1TY35,8,fastener,0
+LF_flatplate0,T3555004,1,fastener,0
+LF_flatplate1,T3555004,2,fastener,0
+RF_flatplate0,T3555004,3,fastener,0
+RF_flatplate1,T3555004,4,fastener,0
+LB_flatplate0,T3555004,5,fastener,0
+LB_flatplate1,T3555004,6,fastener,0
+RB_flatplate0,T3555004,7,fastener,0
+RB_flatplate1,T3555004,8,fastener,0
+C-1,whole,TBD,"context only, no incremental quantity",0
+C1,whole,TBD,"context only, no incremental quantity",0
+D14_L_accent,whole,TBD,"context only, no incremental quantity",0
+D14_L_fascia,whole,TBD,"context only, no incremental quantity",0
+D14_R_accent,whole,TBD,"context only, no incremental quantity",0
+D14_R_fascia,whole,TBD,"context only, no incremental quantity",0
+D58_base,whole,TBD,"context only, no incremental quantity",0
+D58_pack,whole,TBD,"context only, no incremental quantity",0
+D_aft_lid,whole,TBD,"context only, no incremental quantity",0
+D_fore_lid,whole,TBD,"context only, no incremental quantity",0
+G9_L_cap0,whole,TBD,"context only, no incremental quantity",0
+G9_L_cap1,whole,TBD,"context only, no incremental quantity",0
+G9_L_spacer0,whole,TBD,"context only, no incremental quantity",0
+G9_L_spacer1,whole,TBD,"context only, no incremental quantity",0
+G9_R_cap0,whole,TBD,"context only, no incremental quantity",0
+G9_R_cap1,whole,TBD,"context only, no incremental quantity",0
+G9_R_spacer0,whole,TBD,"context only, no incremental quantity",0
+G9_R_spacer1,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_-1nut,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_-1tie,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_-1tube,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_1nut,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_1tie,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_1tube,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_table,whole,TBD,"context only, no incremental quantity",0
+J-1_-1_tube,whole,TBD,"context only, no incremental quantity",0
+J-1_1_-1nut,whole,TBD,"context only, no incremental quantity",0
+J-1_1_-1tie,whole,TBD,"context only, no incremental quantity",0
+J-1_1_-1tube,whole,TBD,"context only, no incremental quantity",0
+J-1_1_1nut,whole,TBD,"context only, no incremental quantity",0
+J-1_1_1tie,whole,TBD,"context only, no incremental quantity",0
+J-1_1_1tube,whole,TBD,"context only, no incremental quantity",0
+J-1_1_table,whole,TBD,"context only, no incremental quantity",0
+J-1_1_tube,whole,TBD,"context only, no incremental quantity",0
+J1_-1_-1nut,whole,TBD,"context only, no incremental quantity",0
+J1_-1_-1tie,whole,TBD,"context only, no incremental quantity",0
+J1_-1_-1tube,whole,TBD,"context only, no incremental quantity",0
+J1_-1_1nut,whole,TBD,"context only, no incremental quantity",0
+J1_-1_1tie,whole,TBD,"context only, no incremental quantity",0
+J1_-1_1tube,whole,TBD,"context only, no incremental quantity",0
+J1_-1_table,whole,TBD,"context only, no incremental quantity",0
+J1_-1_tube,whole,TBD,"context only, no incremental quantity",0
+J1_1_-1nut,whole,TBD,"context only, no incremental quantity",0
+J1_1_-1tie,whole,TBD,"context only, no incremental quantity",0
+J1_1_-1tube,whole,TBD,"context only, no incremental quantity",0
+J1_1_1nut,whole,TBD,"context only, no incremental quantity",0
+J1_1_1tie,whole,TBD,"context only, no incremental quantity",0
+J1_1_1tube,whole,TBD,"context only, no incremental quantity",0
+J1_1_table,whole,TBD,"context only, no incremental quantity",0
+J1_1_tube,whole,TBD,"context only, no incremental quantity",0
+P9_L_back0,remaining,TBD,"context only, no incremental quantity",0
+P9_L_back1,remaining,TBD,"context only, no incremental quantity",0
+P9_L_back2,remaining,TBD,"context only, no incremental quantity",0
+P9_L_back3,remaining,TBD,"context only, no incremental quantity",0
+P9_L_lid0,remaining,TBD,"context only, no incremental quantity",0
+P9_L_lid1,remaining,TBD,"context only, no incremental quantity",0
+P9_L_lid2,remaining,TBD,"context only, no incremental quantity",0
+P9_L_lid3,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid00_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid00_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid01_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid01_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_mid11_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_nose00_captive,custom,TBD,"context only, no incremental quantity",0
+P9_L_nose00_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_L_nose01_captive,custom,TBD,"context only, no incremental quantity",0
+P9_L_nose01_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_L_nose10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_nose10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_nose11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_nose11_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_stop0,remaining,TBD,"context only, no incremental quantity",0
+P9_L_stop1,remaining,TBD,"context only, no incremental quantity",0
+P9_L_stop2,remaining,TBD,"context only, no incremental quantity",0
+P9_L_stop3,remaining,TBD,"context only, no incremental quantity",0
+P9_L_tail00_captive,custom,TBD,"context only, no incremental quantity",0
+P9_L_tail00_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_L_tail01_captive,custom,TBD,"context only, no incremental quantity",0
+P9_L_tail01_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_L_tail10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_tail10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_L_tail11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_L_tail11_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_back0,remaining,TBD,"context only, no incremental quantity",0
+P9_R_back1,remaining,TBD,"context only, no incremental quantity",0
+P9_R_back2,remaining,TBD,"context only, no incremental quantity",0
+P9_R_back3,remaining,TBD,"context only, no incremental quantity",0
+P9_R_lid0,remaining,TBD,"context only, no incremental quantity",0
+P9_R_lid1,remaining,TBD,"context only, no incremental quantity",0
+P9_R_lid2,remaining,TBD,"context only, no incremental quantity",0
+P9_R_lid3,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid00_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid00_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid01_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid01_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_mid11_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_nose00_captive,custom,TBD,"context only, no incremental quantity",0
+P9_R_nose00_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_R_nose01_captive,custom,TBD,"context only, no incremental quantity",0
+P9_R_nose01_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_R_nose10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_nose10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_nose11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_nose11_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_stop0,remaining,TBD,"context only, no incremental quantity",0
+P9_R_stop1,remaining,TBD,"context only, no incremental quantity",0
+P9_R_stop2,remaining,TBD,"context only, no incremental quantity",0
+P9_R_stop3,remaining,TBD,"context only, no incremental quantity",0
+P9_R_tail00_captive,custom,TBD,"context only, no incremental quantity",0
+P9_R_tail00_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_R_tail01_captive,custom,TBD,"context only, no incremental quantity",0
+P9_R_tail01_keeper,clip,TBD,"context only, no incremental quantity",0
+P9_R_tail10_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_tail10_keeper,remaining,TBD,"context only, no incremental quantity",0
+P9_R_tail11_captive,remaining,TBD,"context only, no incremental quantity",0
+P9_R_tail11_keeper,remaining,TBD,"context only, no incremental quantity",0
+Pclip0-1,whole,TBD,"context only, no incremental quantity",0
+Pclip01,whole,TBD,"context only, no incremental quantity",0
+Pclip1-1,whole,TBD,"context only, no incremental quantity",0
+Pclip11,whole,TBD,"context only, no incremental quantity",0
+S9_bumper0,whole,TBD,"context only, no incremental quantity",0
+S9_bumper1,whole,TBD,"context only, no incremental quantity",0
+W9_L_cap,remaining,TBD,"context only, no incremental quantity",0
+W9_L_halo,remaining,TBD,"context only, no incremental quantity",0
+W9_L_heel_tab,remaining,TBD,"context only, no incremental quantity",0
+W9_L_hub,remaining,TBD,"context only, no incremental quantity",0
+W9_L_mid_door,remaining,TBD,"context only, no incremental quantity",0
+W9_L_nose_door,skin,TBD,"context only, no incremental quantity",0
+W9_L_nose_flash,remaining,TBD,"context only, no incremental quantity",0
+W9_L_socket,remaining,TBD,"context only, no incremental quantity",0
+W9_L_tail_door,skin,TBD,"context only, no incremental quantity",0
+W9_L_vent_border,remaining,TBD,"context only, no incremental quantity",0
+W9_R_cap,remaining,TBD,"context only, no incremental quantity",0
+W9_R_halo,remaining,TBD,"context only, no incremental quantity",0
+W9_R_heel_tab,remaining,TBD,"context only, no incremental quantity",0
+W9_R_hub,remaining,TBD,"context only, no incremental quantity",0
+W9_R_mid_door,remaining,TBD,"context only, no incremental quantity",0
+W9_R_nose_door,skin,TBD,"context only, no incremental quantity",0
+W9_R_nose_flash,remaining,TBD,"context only, no incremental quantity",0
+W9_R_socket,remaining,TBD,"context only, no incremental quantity",0
+W9_R_tail_door,skin,TBD,"context only, no incremental quantity",0
+W9_R_vent_border,remaining,TBD,"context only, no incremental quantity",0
+hbolt0-1,whole,TBD,"context only, no incremental quantity",0
+hbolt01,whole,TBD,"context only, no incremental quantity",0
+hbolt1-1,whole,TBD,"context only, no incremental quantity",0
+hbolt11,whole,TBD,"context only, no incremental quantity",0
+hnut0-1,whole,TBD,"context only, no incremental quantity",0
+hnut01,whole,TBD,"context only, no incremental quantity",0
+hnut1-1,whole,TBD,"context only, no incremental quantity",0
+hnut11,whole,TBD,"context only, no incremental quantity",0
+lift0-1,whole,TBD,"context only, no incremental quantity",0
+lift01,whole,TBD,"context only, no incremental quantity",0
+lift1-1,whole,TBD,"context only, no incremental quantity",0
+lift11,whole,TBD,"context only, no incremental quantity",0
+liftsleeve0-1,whole,TBD,"context only, no incremental quantity",0
+liftsleeve01,whole,TBD,"context only, no incremental quantity",0
+liftsleeve1-1,whole,TBD,"context only, no incremental quantity",0
+liftsleeve11,whole,TBD,"context only, no incremental quantity",0
+railP0,whole,TBD,"context only, no incremental quantity",0
+railP1,whole,TBD,"context only, no incremental quantity",0
+strap0,whole,TBD,"context only, no incremental quantity",0
+strap1,whole,TBD,"context only, no incremental quantity",0

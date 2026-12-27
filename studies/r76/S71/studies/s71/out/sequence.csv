@@ -1,0 +1,58 @@
+phase,module,family,title,count,revised,review_after,gate,STEP,release
+1,R0,CHASSIS,Lower rails and crossmembers,4,0,-,Inspect rail holes before attaching pods,R0.step,0
+2,WB,CHASSIS,Left rear B44 station,43,0,R0,Keep six early corridors clear,WB.step,0
+2,WF,CHASSIS,Left front B44 station,43,0,R0,Keep six early corridors clear,WF.step,0
+2,WR,CHASSIS,Right front B44 station,43,0,R0,Keep six early corridors clear,WR.step,0
+2,WX,CHASSIS,Right rear B44 station,43,0,R0,Keep six early corridors clear,WX.step,0
+3,DB,POWER,D58 low rails and ties,18,0,R0 WB WF WR WX,Preserve rearward envelope,DB.step,0
+3,F0,FRAME,Table and lower structural ties,55,0,R0 WB WF WR WX,Check post datums and lower fasteners,F0.step,0
+3,PF,CLOSURE,Front fascia accent and bumper,14,0,R0 WB WF WR WX,Check against sensor apertures,PF.step,0
+3,PR,CLOSURE,Pod rails bosses and inserts,32,0,WB WF WR WX,Cover screws remain accessible,PR.step,0
+4,DP,POWER,D58 pack pan straps and clips,8,0,DB,Rearward geometric path only,DP.step,0
+4,ED,POWER,Left tower deck and supply,51,0,F0,Check roof and bracket before closure,ED.step,0
+4,EL,POWER,Lower electronics and cold plates,47,0,F0,Confirm air and connector clearances,EL.step,0
+4,EP,SENSING,Forward reservation and guard,12,0,F0,Keep reserved volume out of consumables,EP.step,0
+4,F1,FRAME,Posts feet and vertical webs,130,0,F0,Audit web fasteners before skin,F1.step,0
+4,PM,CLOSURE,Center pod doors and vents,20,0,PR,Review screw travel,PM.step,0
+4,PT,CLOSURE,Tail doors and captive hardware,20,0,PR,Preserve pilot and retention,PT.step,0
+4,UG,POWER,Side pack guides gate and upper lid,29,0,F0,Audit fixed fasteners separate from sled,UG.step,0
+5,DS,HOST,Dry storage roof and standoffs,5,0,ED,Check locator and tool axes,DS.step,0
+5,EN,SENSING,Body sensor and shutter,24,0,F1,Check apertures against covers,EN.step,0
+5,F2,FRAME,Mid beams and gussets,68,0,F1,Review rib and tie access,F2.step,0
+5,F3,FRAME,Top beams and deck ties,84,0,F1,Review backing and through hardware,F3.step,0
+5,PS,CLOSURE,Panel tabs posts and rear brackets,174,0,F1,Inspect captive hardware before skin,PS.step,0
+5,UP,POWER,Side cartridge and attached leads,45,0,UG,Require disconnection and positive retention evidence,UP.step,0
+6,AR,ARM,Shoulder web cup and housing,33,0,F3,Review web and case access first,AR.step,0
+6,CC,HOST,Cable perch saddle and nest,43,0,F2,Clear tray interface and cable sweep,CC.step,0
+6,DC,HOST,Dry enclosure and parked cord,32,5,DS,Separate jacket and cap geometry from live connectors,DC.step,0
+6,EA,SENSING,Audio and mute,72,0,F3,Preserve acoustic paths,EA.step,0
+6,EM,COMPUTE,Central boards and spacers,22,0,F2,Trace to tray before closing,EM.step,0
+6,NC,HEAD,Parked neck columns and tie,34,0,F3,No moving head inference,NC.step,0
+6,P0,CLOSURE,Lower body panels,4,0,EL PS,Keep lower connectors clear,P0.step,0
+6,PN,CLOSURE,Nose doors and captive hardware,52,0,DB PR UP,Preserve pilot and retention,PN.step,0
+6,TC,TRAY,Tray root frame clamps and yoke,30,0,F2,Keep long ties accessible,TC.step,0
+6,UU,CLOSURE,Side pack service covers,8,0,UP,Verify latch tools after covers leave,UU.step,0
+7,AL,ARM,Shoulder output and upper link,19,0,AR,Check folded return envelope,AL.step,0
+7,CP,HOST,Host lead grip and open termination,5,0,CC,Keep physically disconnected,CP.step,0
+7,DD,CLOSURE,Dry bay lids and tower covers,8,0,DC UP,Check independent cover sweeps,DD.step,0
+7,NB,HEAD,Neck collar and lower plinths,84,0,NC,Leave access to parked tie,NB.step,0
+7,NH,HEAD,Head roof and electronics shelf,82,0,NC,Check leg and roof datums,NH.step,0
+7,PH,CLOSURE,Front hatch and pad stacks,25,0,EM,Check perimeter fasteners,PH.step,0
+7,TB,TRAY,Cantilevers and stringers,12,0,TC,Review ties before pan,TB.step,0
+8,AE,ARM,Elbow and forearm,30,0,AL,Review yoke fasteners before covers,AE.step,0
+8,ES,COMPUTE,Supervision and internal controls,9,0,F1 NH,Trace headers and keying,ES.step,0
+8,NA,HEAD,Antenna touch and mast,30,0,NH,Check mast cap height,NA.step,0
+8,NE,HEAD,Eye camera iris and gaze,215,14,NH,Keep optical paths clear,NE.step,0
+8,NL,HEAD,Head link privacy and controls,65,0,NH,Reserve independent gaze connections,NL.step,0
+8,P3,CLOSURE,Upper torso panels and accents,14,0,EA NB PS,Check collar boundary,P3.step,0
+8,TP,TRAY,Pan and apron,20,0,TB,Preserve upper and lower tool access,TP.step,0
+9,AW,ARM,Wrist and output,22,0,AE,Inspect wrist approach,AW.step,0
+9,EC,COMPUTE,Tray ears bridge and Pi service stack,71,0,ES F1 NH,Keep tray ear tools accessible,EC.step,0
+9,NV,HEAD,Optical shield visor and duct,54,0,NE,Review shutter path and eye clearance,NV.step,0
+10,AH,ARM,End box standoff cheek and button,16,0,AW,Grip and contact unqualified,AH.step,0
+10,EV,COMPUTE,Converter plate and controller volumes,27,0,EC NH,Clear fan and cable exclusion,EV.step,0
+11,AC,ARM,Arm caps elbow covers and trim,53,0,AH TP,Do not infer unrestricted travel,AC.step,0
+11,ET,COMPUTE,Side comb and two detachable leads,40,40,ES EV F1 NL,Review cable paths at host and head,ET.step,0
+12,NS,HEAD,Dome panels rim halo and cheek,119,0,ET NA NE NL NV,Check seams before closing,NS.step,0
+12,P1,CLOSURE,Torso service panels,4,0,EC ET PS TP,Keep tray roots accessible,P1.step,0
+12,P2,CLOSURE,Sensor tier and side hatch,23,3,DC EN ET PS,Check side comb and panel relief,P2.step,0

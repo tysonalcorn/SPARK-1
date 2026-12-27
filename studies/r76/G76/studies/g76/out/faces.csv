@@ -1,0 +1,12 @@
+feature,case,nominal_preload,max_annulus_mm2,pressure_at125_MPa,note,release
+wheel_head,metal angle,6960,38.8052666,224.1963723,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+wheel_head,metal angle,11700,38.8052666,376.8818327,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+face_head,metal angle,6960,37.7292711,230.5901953,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+face_head,metal angle,11700,37.7292711,387.6300697,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+vertical_washer,rail wall only,6960,31.3845106,277.2068078,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+vertical_washer,rail wall only,11700,31.3845106,465.9942027,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+keeper_washer,rail wall only,6960,72.2252151,120.4565468,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+keeper_washer,rail wall only,11700,72.2252151,202.4916088,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+keeper_head,shield seat,6960,39.8655541,218.2335148,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+keeper_head,shield seat,11700,39.8655541,366.8580637,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
+M5_liner,panel tube,1000,21.9911486,56.8410511,"Ideal flat contact. Fillets, material limits, yielding, embedment and prying unresolved",0
