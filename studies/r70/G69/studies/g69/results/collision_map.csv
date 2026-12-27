@@ -1,0 +1,9 @@
+case,corner,in_model,vs_178,housing_hits,release
+parallel,RF,0,10,RF_hold~R-1|RF_small~railP1|RF_journal~lift1-1|RF_pilot~lift1-1|RF_pilot~railP1|RF_gf~lift1-1|RF_gf~hbolt1-1|RF_gf~hnut1-1|RF_gf~railP1|RF_prime~W9_R_mid_door,0
+parallel,RB,0,11,RB_hold~R-1|RB_small~railP0|RB_journal~lift0-1|RB_pilot~lift0-1|RB_pilot~railP0|RB_gf~lift0-1|RB_gf~hbolt0-1|RB_gf~hnut0-1|RB_gf~railP0|RB_prime~W9_R_mid_door|RB_prime~W9_R_tail_door,0
+parallel,LF,0,10,LF_hold~R1|LF_small~railP1|LF_journal~lift11|LF_pilot~lift11|LF_pilot~railP1|LF_gf~lift11|LF_gf~hbolt11|LF_gf~hnut11|LF_gf~railP1|LF_prime~W9_L_mid_door,0
+parallel,LB,0,11,LB_hold~R1|LB_small~railP0|LB_journal~lift01|LB_pilot~lift01|LB_pilot~railP0|LB_gf~lift01|LB_gf~hbolt01|LB_gf~hnut01|LB_gf~railP0|LB_prime~W9_L_mid_door|LB_prime~W9_L_tail_door,0
+hollow,RF,2,10,RF_service~RF_gfs|RF_service~RF_prime|RF_hold~R-1|RF_gfs~J1_-1_-1tie|RF_gfs~J1_-1_-1nut|RF_gfs~J1_-1_1tie|RF_gfs~J1_-1_1nut|RF_gfs~railP1|RF_prime~D58_pack|RF_prime~railP1|RF_prime~strap1|RF_prime~D58_base,0
+hollow,RB,2,10,RB_service~RB_gfs|RB_service~RB_prime|RB_hold~R-1|RB_gfs~J-1_-1_-1tie|RB_gfs~J-1_-1_-1nut|RB_gfs~J-1_-1_1tie|RB_gfs~J-1_-1_1nut|RB_gfs~railP0|RB_prime~D58_pack|RB_prime~railP0|RB_prime~strap0|RB_prime~D58_base,0
+hollow,LF,2,10,LF_service~LF_gfs|LF_service~LF_prime|LF_hold~R1|LF_gfs~J1_1_-1tie|LF_gfs~J1_1_-1nut|LF_gfs~J1_1_1tie|LF_gfs~J1_1_1nut|LF_gfs~railP1|LF_prime~D58_pack|LF_prime~railP1|LF_prime~strap1|LF_prime~D58_base,0
+hollow,LB,2,10,LB_service~LB_gfs|LB_service~LB_prime|LB_hold~R1|LB_gfs~J-1_1_-1tie|LB_gfs~J-1_1_-1nut|LB_gfs~J-1_1_1tie|LB_gfs~J-1_1_1nut|LB_gfs~railP0|LB_prime~D58_pack|LB_prime~railP0|LB_prime~strap0|LB_prime~D58_base,0

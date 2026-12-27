@@ -1,0 +1,15 @@
+parallel reported fixed and internal hits 42 0
+hollow reported fixed and internal hits 40 8
+v 0.150 m/s, delay + decel 89.317 mm, axle+gap travel 2.71 s
+v 0.060 m/s, delay + decel 23.137 mm, axle+gap travel 6.76 s
+v 0.020 m/s, delay + decel 6.980 mm, axle+gap travel 20.29 s
+30T pitch radius 45.5618 mm, ideal 500 N ceiling 20.503 Nm, 30.12 Nm design pull 734.53 N
+GFV5G100 at 3000 rpm corrected 27.4 Nm, theoretical at wheel 49.32, overhang ceiling 20.502 Nm
+GFV5G100 at 4000 rpm corrected 20.6 Nm, theoretical at wheel 37.08, overhang ceiling 18.452 Nm
+BLVD-KRD: 4 x 5 A supply capacity at 48 V = 960 W, versus 499.2 W rated-input comparison. 55 - 54.6 = 0.4 V.
+6.35 mm at +0 deg, travel peak 22.01 against screen 20.50 Nm
+6.35 mm at +0 deg, hold peak 24.81 against screen 12.00 Nm
+6.35 mm at +8 deg, travel peak 16.17 against screen 20.50 Nm
+6.35 mm at +8 deg, hold peak 22.38 against screen 12.00 Nm
+Independent linear interpolation threshold 16.94131 W per coil, carried 16.94330
+Release duty 111 min, coil only 143.56 Wh, source increment 179.18 Wh. Allowed 16.94 W each, margin -23.84 Wh

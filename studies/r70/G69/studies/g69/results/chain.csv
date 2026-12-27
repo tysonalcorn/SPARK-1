@@ -1,0 +1,17 @@
+axle,even_pitches,span,clearance_web_to_tire,hit_count,sum_pair_mm3,events,release
+front,40,80.1167464,-39.8832536,9,141440.05630883,prime-P9_L_back2|prime-W9_L_mid_door|prime-W9_L_nose_door|prime-W9_L_socket|prime-tread|prime-wheel|gf-tread|gf-wheel|gf-hold,0
+front,42,89.99598829,-30.00401171,11,94453.58679887,prime-P9_L_back2|prime-W9_L_mid_door|prime-W9_L_nose_door|prime-W9_L_socket|prime-tread|prime-wheel|gf-lift11|gf-railP1|gf-tread|gf-wheel|gf-hold,0
+front,44,99.80328384,-20.19671616,10,70718.78772818,prime-W9_L_mid_door|prime-W9_L_nose_door|prime-tread|prime-wheel|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|gf-tread|gf-wheel,0
+front,46,109.55895169,-10.44104831,10,52359.85140444,prime-W9_L_mid_door|prime-W9_L_nose_door|prime-tread|prime-wheel|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|gf-tread|gf-wheel,0
+front,48,119.27620084,-0.72379916,10,34170.79567718,prime-W9_L_mid_door|prime-W9_L_nose_door|prime-tread|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|gf-tread|pilot-lift11|small-railP1,0
+front,50,128.96402796,8.96402796,9,34865.61356877,prime-W9_L_mid_door|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|pilot-lift11|pilot-railP1|small-railP1|journal-lift11,0
+front,52,138.62879087,18.62879087,9,36020.07977243,prime-W9_L_mid_door|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|pilot-lift11|pilot-railP1|small-railP1|journal-lift11,0
+front,54,148.27511944,28.27511944,9,36048.75954119,prime-W9_L_mid_door|gf-lift11|gf-hbolt11|gf-hnut11|gf-railP1|pilot-lift11|pilot-railP1|small-railP1|journal-lift11,0
+back,40,80.1167464,-39.8832536,7,139314.0284586,prime-W9_L_mid_door|prime-W9_L_tail_door|prime-tread|prime-wheel|gf-tread|gf-wheel|gf-hold,0
+back,42,89.99598829,-30.00401171,9,94238.05043348,prime-W9_L_mid_door|prime-W9_L_tail_door|prime-tread|prime-wheel|gf-lift01|gf-railP0|gf-tread|gf-wheel|gf-hold,0
+back,44,99.80328384,-20.19671616,10,71573.66180156,prime-W9_L_mid_door|prime-W9_L_tail_door|prime-tread|prime-wheel|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|gf-tread|gf-wheel,0
+back,46,109.55895169,-10.44104831,10,53354.83586452,prime-W9_L_mid_door|prime-W9_L_tail_door|prime-tread|prime-wheel|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|gf-tread|gf-wheel,0
+back,48,119.27620084,-0.72379916,10,34956.16058843,prime-W9_L_mid_door|prime-W9_L_tail_door|prime-tread|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|gf-tread|pilot-lift01|small-railP0,0
+back,50,128.96402796,8.96402796,10,35561.95732572,prime-W9_L_mid_door|prime-W9_L_tail_door|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|pilot-lift01|pilot-railP0|small-railP0|journal-lift01,0
+back,52,138.62879087,18.62879087,10,36659.35644867,prime-W9_L_mid_door|prime-W9_L_tail_door|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|pilot-lift01|pilot-railP0|small-railP0|journal-lift01,0
+back,54,148.27511944,28.27511944,9,36658.49480226,prime-W9_L_mid_door|gf-lift01|gf-hbolt01|gf-hnut01|gf-railP0|pilot-lift01|pilot-railP0|small-railP0|journal-lift01,0

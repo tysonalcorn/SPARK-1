@@ -1,0 +1,39 @@
+option,part,kind,one_qty,four_qty,ccy,unit,one_cost,four_cost,kg_per,source,exclusion,landed,selected,release
+parallel,BLMR5100K-GFV-B / GFV5G100 / BLVD-KRD,index,1,4,USD,1032,1032,4128,2.52,https://catalog.orientalmotor.com/item/blv-r-series-brushless-dc-motor-speed-control/100w-blv-r-series-brushless-dc-motors/blmr5100k-gfv-b-gfv5g100-blvd-krd,Includes driver. Does not include independent stop.,unknown,0,0
+parallel,LC03D06A,index,1,4,USD,34,34,136,open,https://catalog.orientalmotor.com/item/blv-r-series-brushless-dc-motor-speed-control/100w-blv-r-series-brushless-dc-motors/blmr5100k-gfv-b-gfv5g100-blvd-krd,"power lead only. Check decoder, terminal and harness",unknown,0,0
+parallel,111-10-12G-24V-20DIN,index,1,4,JPY,55076,55076,220304,1.07,https://www.askul.co.jp/p/H731972/,Japanese listing before tax. Powered duty and hot minimum unverified,unknown,0,0
+parallel,BXR-08-10-012-24V-20DIN,index,1,4,JPY,19980,19980,79920,1.2,https://www.monotaro.com/p/3343/1686/,Japanese listing before tax. Holding and emergency only,unknown,0,0
+parallel,SKF 6004-2RSH,index,2,8,USD,11.56,23.12,92.48,0.0676,https://www.qualitybearingsonline.com/6004-2rs-skf-deep-groove-bearing-20-x-42-x-12mm/,Hollow option removes inboard separate seat in ideal mass only. CAD retains gauge,unknown,0,0
+parallel,DM 7401201GL,pending,1,4,USD,open,open,open,open,https://www.pro-gm.si/wp-content/uploads/2020/12/Katalog-DM-Wheel-Systems-PRO-GM-2021.pdf#page=26,"No wheel price or actual mass confirmed. Verify lead time, JS9 and reversing torque",unknown,0,0
+parallel,10181518 15T,index,1,4,EUR,18.36,18.36,73.44,0.145,https://www.maedler.de/Article/10181518,shaft engagement and overhang,unknown,0,0
+parallel,10183020 30T,index,1,4,EUR,36.73,36.73,146.92,0.746,https://www.maedler.de/Article/10183020,Ø20 H7 bore. Confirm key and lock,unknown,0,0
+parallel,10100000 06B-1 metre,index,0.47625,1.905,EUR,9.33,4.4434125,17.77365,0.41,https://www.maedler.de/Article/10100000,50 pitches per station. Installed use only. Split links and waste not included,unknown,0,0
+parallel,Connecting link and guarded tension path,pending,1,4,USD,open,open,open,open,https://www.maedler.de/Article/10100000,Lock and chain working limit pending,unknown,0,0
+parallel,4140 alloy HT round 1.25 inch × 12 inch,index,1,4,USD,23.14,23.14,92.56,open,https://speedymetals.com/p-3838-1-14-rd-4140-hot-rolled-heat-treated.aspx,one bar per station. Hardness and grind stock need approval,unknown,0,0
+parallel,0.75 × 12 × 12 inch 7075-T651 plate,stock scenario,0.25,1.0,USD,176.17,44.0425,176.17,open,https://www.onlinemetals.com/en/buy/aluminum/0-75-aluminum-plate-7075-t651/pid/12871,Planning allocation. One full sheet each at first unit. Nest and recovery unknown,unknown,0,0
+parallel,1/4 × 12 × 12 inch 6061-T651 plate,stock scenario,0.25,1.0,USD,45.09,11.2725,45.09,open,https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-6061-t651/pid/1248,Planning allocation. One full sheet each at first unit. Nest and recovery unknown,unknown,0,0
+parallel,Calibrated 24 V brake controls and state monitors,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,Independent reserve and stop logic,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,"Power stage, regeneration clamp and fusing",pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,Wheel and inner race secondary mechanical restraint,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,Housing mounts and locked fasteners,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,"Pod, battery and reaction member changes",pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,Shop inspection and loading fixture,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+parallel,Delivery and tax,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,BLMR5100K-GFV-B / GFS5G200FR / BLVD-KRD,index,1,4,USD,1187,1187,4748,3.42,https://catalog.orientalmotor.com/item/blv-r-series-brushless-dc-motor-speed-control/100w-blv-r-series-brushless-dc-motors/blmr5100k-gfv-b-gfs5g200fr-blvd-krd,Includes driver. Does not include independent stop.,unknown,0,0
+hollow,LC03D06A,index,1,4,USD,34,34,136,open,https://catalog.orientalmotor.com/item/blv-r-series-brushless-dc-motor-speed-control/100w-blv-r-series-brushless-dc-motors/blmr5100k-gfv-b-gfs5g200fr-blvd-krd,"power lead only. Check decoder, terminal and harness",unknown,0,0
+hollow,111-10-12G-24V-20DIN,index,1,4,JPY,55076,55076,220304,1.07,https://www.askul.co.jp/p/H731972/,Japanese listing before tax. Powered duty and hot minimum unverified,unknown,0,0
+hollow,BXR-08-10-012-24V-20DIN,index,1,4,JPY,19980,19980,79920,1.2,https://www.monotaro.com/p/3343/1686/,Japanese listing before tax. Holding and emergency only,unknown,0,0
+hollow,SKF 6004-2RSH,index,1,4,USD,11.56,11.56,46.24,0.0676,https://www.qualitybearingsonline.com/6004-2rs-skf-deep-groove-bearing-20-x-42-x-12mm/,Hollow option removes inboard separate seat in ideal mass only. CAD retains gauge,unknown,0,0
+hollow,DM 7401201GL,pending,1,4,USD,open,open,open,open,https://www.pro-gm.si/wp-content/uploads/2020/12/Katalog-DM-Wheel-Systems-PRO-GM-2021.pdf#page=26,"No wheel price or actual mass confirmed. Verify lead time, JS9 and reversing torque",unknown,0,0
+hollow,4140 alloy HT round 1.25 inch × 12 inch,index,1,4,USD,23.14,23.14,92.56,open,https://speedymetals.com/p-3838-1-14-rd-4140-hot-rolled-heat-treated.aspx,one bar per station. Hardness and grind stock need approval,unknown,0,0
+hollow,0.75 × 12 × 12 inch 7075-T651 plate,stock scenario,0.25,1.0,USD,176.17,44.0425,176.17,open,https://www.onlinemetals.com/en/buy/aluminum/0-75-aluminum-plate-7075-t651/pid/12871,Planning allocation. One full sheet each at first unit. Nest and recovery unknown,unknown,0,0
+hollow,1/4 × 12 × 12 inch 6061-T651 plate,stock scenario,0.25,1.0,USD,45.09,11.2725,45.09,open,https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-6061-t651/pid/1248,Planning allocation. One full sheet each at first unit. Nest and recovery unknown,unknown,0,0
+hollow,Calibrated 24 V brake controls and state monitors,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,Independent reserve and stop logic,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,"Power stage, regeneration clamp and fusing",pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,Wheel and inner race secondary mechanical restraint,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,Housing mounts and locked fasteners,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,"Pod, battery and reaction member changes",pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,Shop inspection and loading fixture,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0
+hollow,Delivery and tax,pending,1,4,USD,open,open,open,open,G69 scope gap,No purchase price or release,unknown,0,0

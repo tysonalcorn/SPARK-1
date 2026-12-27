@@ -1,0 +1,121 @@
+option,lateral,dz,fixture,test,objects,tested,hits,names,mm3,release
+K165,0,7.5,chassis,wheel,4,14,6,LBwheel/P9_L_rail LBwheel/P9_L_tail00_captive LBwheel/W9_L_tail_door RBwheel/P9_R_rail RBwheel/P9_R_tail00_captive RBwheel/W9_R_tail_door,3317.32045484,0
+K165,0,7.5,chassis,drive,4,40,36,LFdrive/LF_tube0 LFdrive/LF_tube1 LFdrive/LF_tube2 LFdrive/LF_tube3 LFdrive/LF_up0 LFdrive/LF_up1 LFdrive/LF_up2 LFdrive/LF_up3 LFdrive/R1 LBdrive/LB_tube0 LBdrive/LB_tube1 LBdrive/LB_tube2 LBdrive/LB_tube3 LBdrive/LB_up0 LBdrive/LB_up1 LBdrive/LB_up2 LBdrive/LB_up3 LBdrive/R1 RFdrive/RF_tube0 RFdrive/RF_tube1 RFdrive/RF_tube2 RFdrive/RF_tube3 RFdrive/RF_up0 RFdrive/RF_up1 RFdrive/RF_up2 RFdrive/RF_up3 RFdrive/R-1 RBdrive/RB_tube0 RBdrive/RB_tube1 RBdrive/RB_tube2 RBdrive/RB_tube3 RBdrive/RB_up0 RBdrive/RB_up1 RBdrive/RB_up2 RBdrive/RB_up3 RBdrive/R-1,67003.84004845,0
+K165,0,7.5,chassis,roof,4,44,42,LFroof/LF_tube0 LFroof/LF_tube1 LFroof/LF_tube2 LFroof/LF_tube3 LFroof/J1_1_1tube LFroof/J1_1_1tie LFroof/LF_up0 LFroof/LF_up1 LFroof/LF_up2 LFroof/LF_up3 LFroof/R1 LBroof/W9_L_tail_door LBroof/LB_tube0 LBroof/LB_tube1 LBroof/LB_tube2 LBroof/LB_tube3 LBroof/LB_up0 LBroof/LB_up1 LBroof/LB_up2 LBroof/LB_up3 LBroof/R1 RFroof/RF_tube0 RFroof/RF_tube1 RFroof/RF_tube2 RFroof/RF_tube3 RFroof/J1_-1_1tube RFroof/J1_-1_1tie RFroof/RF_up0 RFroof/RF_up1 RFroof/RF_up2 RFroof/RF_up3 RFroof/R-1 RBroof/W9_R_tail_door RBroof/RB_tube0 RBroof/RB_tube1 RBroof/RB_tube2 RBroof/RB_tube3 RBroof/RB_up0 RBroof/RB_up1 RBroof/RB_up2 RBroof/RB_up3 RBroof/R-1,53966.78226948,0
+K165,0,7.5,chassis,lead,4,4,4,LFlead/R1 LBlead/R1 RFlead/R-1 RBlead/R-1,13298.72356176,0
+K165,0,7.5,pan,wheel,4,0,0,,0,0
+K165,0,7.5,pan,drive,4,0,0,,0,0
+K165,0,7.5,pan,roof,4,0,0,,0,0
+K165,0,7.5,pan,lead,4,0,0,,0,0
+K165,0,7.5,pan5,wheel,4,0,0,,0,0
+K165,0,7.5,pan5,drive,4,0,0,,0,0
+K165,0,7.5,pan5,roof,4,0,0,,0,0
+K165,0,7.5,pan5,lead,4,0,0,,0,0
+K165,0,0,chassis,wheel,4,8,2,LBwheel/W9_L_tail_door RBwheel/W9_R_tail_door,3614.31026972,0
+K165,0,0,chassis,drive,4,40,20,LFdrive/LF_up0 LFdrive/LF_up1 LFdrive/LF_up2 LFdrive/LF_up3 LFdrive/R1 LBdrive/LB_up0 LBdrive/LB_up1 LBdrive/LB_up2 LBdrive/LB_up3 LBdrive/R1 RFdrive/RF_up0 RFdrive/RF_up1 RFdrive/RF_up2 RFdrive/RF_up3 RFdrive/R-1 RBdrive/RB_up0 RBdrive/RB_up1 RBdrive/RB_up2 RBdrive/RB_up3 RBdrive/R-1,39605.033266,0
+K165,0,0,chassis,roof,4,44,42,LFroof/LF_tube0 LFroof/LF_tube1 LFroof/LF_tube2 LFroof/LF_tube3 LFroof/J1_1_1tube LFroof/J1_1_1tie LFroof/LF_up0 LFroof/LF_up1 LFroof/LF_up2 LFroof/LF_up3 LFroof/R1 LBroof/W9_L_tail_door LBroof/LB_tube0 LBroof/LB_tube1 LBroof/LB_tube2 LBroof/LB_tube3 LBroof/LB_up0 LBroof/LB_up1 LBroof/LB_up2 LBroof/LB_up3 LBroof/R1 RFroof/RF_tube0 RFroof/RF_tube1 RFroof/RF_tube2 RFroof/RF_tube3 RFroof/J1_-1_1tube RFroof/J1_-1_1tie RFroof/RF_up0 RFroof/RF_up1 RFroof/RF_up2 RFroof/RF_up3 RFroof/R-1 RBroof/W9_R_tail_door RBroof/RB_tube0 RBroof/RB_tube1 RBroof/RB_tube2 RBroof/RB_tube3 RBroof/RB_up0 RBroof/RB_up1 RBroof/RB_up2 RBroof/RB_up3 RBroof/R-1,53473.75549882,0
+K165,0,0,chassis,lead,4,4,4,LFlead/R1 LBlead/R1 RFlead/R-1 RBlead/R-1,13680.56606726,0
+K165,0,0,pan,wheel,4,0,0,,0,0
+K165,0,0,pan,drive,4,0,0,,0,0
+K165,0,0,pan,roof,4,0,0,,0,0
+K165,0,0,pan,lead,4,0,0,,0,0
+K165,0,0,pan5,wheel,4,0,0,,0,0
+K165,0,0,pan5,drive,4,0,0,,0,0
+K165,0,0,pan5,roof,4,0,0,,0,0
+K165,0,0,pan5,lead,4,0,0,,0,0
+K165,-8,7.5,chassis,wheel,4,4,2,LBwheel/W9_L_tail_door RBwheel/W9_R_tail_door,2867.369431,0
+K165,-8,7.5,chassis,drive,4,40,36,LFdrive/LF_tube0 LFdrive/LF_tube1 LFdrive/LF_tube2 LFdrive/LF_tube3 LFdrive/LF_up0 LFdrive/LF_up1 LFdrive/LF_up2 LFdrive/LF_up3 LFdrive/R1 LBdrive/LB_tube0 LBdrive/LB_tube1 LBdrive/LB_tube2 LBdrive/LB_tube3 LBdrive/LB_up0 LBdrive/LB_up1 LBdrive/LB_up2 LBdrive/LB_up3 LBdrive/R1 RFdrive/RF_tube0 RFdrive/RF_tube1 RFdrive/RF_tube2 RFdrive/RF_tube3 RFdrive/RF_up0 RFdrive/RF_up1 RFdrive/RF_up2 RFdrive/RF_up3 RFdrive/R-1 RBdrive/RB_tube0 RBdrive/RB_tube1 RBdrive/RB_tube2 RBdrive/RB_tube3 RBdrive/RB_up0 RBdrive/RB_up1 RBdrive/RB_up2 RBdrive/RB_up3 RBdrive/R-1,67003.84004886,0
+K165,-8,7.5,chassis,roof,4,46,44,LFroof/D14_L_fascia LFroof/LF_tube0 LFroof/LF_tube1 LFroof/LF_tube2 LFroof/LF_tube3 LFroof/J1_1_1tube LFroof/J1_1_1tie LFroof/LF_up0 LFroof/LF_up1 LFroof/LF_up2 LFroof/LF_up3 LFroof/R1 LBroof/W9_L_tail_door LBroof/LB_tube0 LBroof/LB_tube1 LBroof/LB_tube2 LBroof/LB_tube3 LBroof/LB_up0 LBroof/LB_up1 LBroof/LB_up2 LBroof/LB_up3 LBroof/R1 RFroof/D14_R_fascia RFroof/RF_tube0 RFroof/RF_tube1 RFroof/RF_tube2 RFroof/RF_tube3 RFroof/J1_-1_1tube RFroof/J1_-1_1tie RFroof/RF_up0 RFroof/RF_up1 RFroof/RF_up2 RFroof/RF_up3 RFroof/R-1 RBroof/W9_R_tail_door RBroof/RB_tube0 RBroof/RB_tube1 RBroof/RB_tube2 RBroof/RB_tube3 RBroof/RB_up0 RBroof/RB_up1 RBroof/RB_up2 RBroof/RB_up3 RBroof/R-1,59112.01208051,0
+K165,-8,7.5,chassis,lead,4,4,4,LFlead/R1 LBlead/R1 RFlead/R-1 RBlead/R-1,10471.4358754,0
+K165,-8,7.5,pan,wheel,4,0,0,,0,0
+K165,-8,7.5,pan,drive,4,0,0,,0,0
+K165,-8,7.5,pan,roof,4,0,0,,0,0
+K165,-8,7.5,pan,lead,4,0,0,,0,0
+K165,-8,7.5,pan5,wheel,4,0,0,,0,0
+K165,-8,7.5,pan5,drive,4,0,0,,0,0
+K165,-8,7.5,pan5,roof,4,0,0,,0,0
+K165,-8,7.5,pan5,lead,4,0,0,,0,0
+K165,8,7.5,chassis,wheel,4,30,20,LFwheel/P9_L_lid0 LFwheel/P9_L_lid1 LFwheel/P9_L_lid2 LFwheel/P9_L_lid3 LFwheel/P9_L_rail LFwheel/W9_L_socket LBwheel/P9_L_rail LBwheel/P9_L_tail00_captive LBwheel/P9_L_tail00_keeper LBwheel/W9_L_tail_door RFwheel/P9_R_lid0 RFwheel/P9_R_lid1 RFwheel/P9_R_lid2 RFwheel/P9_R_lid3 RFwheel/P9_R_rail RFwheel/W9_R_socket RBwheel/P9_R_rail RBwheel/P9_R_tail00_captive RBwheel/P9_R_tail00_keeper RBwheel/W9_R_tail_door,20074.86056909,0
+K165,8,7.5,chassis,drive,4,40,36,LFdrive/LF_tube0 LFdrive/LF_tube1 LFdrive/LF_tube2 LFdrive/LF_tube3 LFdrive/LF_up0 LFdrive/LF_up1 LFdrive/LF_up2 LFdrive/LF_up3 LFdrive/R1 LBdrive/LB_tube0 LBdrive/LB_tube1 LBdrive/LB_tube2 LBdrive/LB_tube3 LBdrive/LB_up0 LBdrive/LB_up1 LBdrive/LB_up2 LBdrive/LB_up3 LBdrive/R1 RFdrive/RF_tube0 RFdrive/RF_tube1 RFdrive/RF_tube2 RFdrive/RF_tube3 RFdrive/RF_up0 RFdrive/RF_up1 RFdrive/RF_up2 RFdrive/RF_up3 RFdrive/R-1 RBdrive/RB_tube0 RBdrive/RB_tube1 RBdrive/RB_tube2 RBdrive/RB_tube3 RBdrive/RB_up0 RBdrive/RB_up1 RBdrive/RB_up2 RBdrive/RB_up3 RBdrive/R-1,67003.84004891,0
+K165,8,7.5,chassis,roof,4,24,22,LFroof/LF_tube1 LFroof/LF_tube3 LFroof/LF_up1 LFroof/LF_up3 LFroof/R1 LBroof/W9_L_tail_door LBroof/LB_tube1 LBroof/LB_tube3 LBroof/LB_up1 LBroof/LB_up3 LBroof/R1 RFroof/RF_tube1 RFroof/RF_tube3 RFroof/RF_up1 RFroof/RF_up3 RFroof/R-1 RBroof/W9_R_tail_door RBroof/RB_tube1 RBroof/RB_tube3 RBroof/RB_up1 RBroof/RB_up3 RBroof/R-1,44255.92391616,0
+K165,8,7.5,chassis,lead,4,4,4,LFlead/R1 LBlead/R1 RFlead/R-1 RBlead/R-1,13298.72356176,0
+K165,8,7.5,pan,wheel,4,0,0,,0,0
+K165,8,7.5,pan,drive,4,0,0,,0,0
+K165,8,7.5,pan,roof,4,0,0,,0,0
+K165,8,7.5,pan,lead,4,0,0,,0,0
+K165,8,7.5,pan5,wheel,4,0,0,,0,0
+K165,8,7.5,pan5,drive,4,0,0,,0,0
+K165,8,7.5,pan5,roof,4,0,0,,0,0
+K165,8,7.5,pan5,lead,4,0,0,,0,0
+N61,0,0,chassis,wheel,4,4,0,,0,0
+N61,0,0,chassis,motor,4,4,0,,0,0
+N61,0,0,chassis,drive,4,4,0,,0,0
+N61,0,0,chassis,roof,4,18,16,LFroof/P9_L_nose00_captive LFroof/P9_L_rail LFroof/R1 LBroof/P9_L_rail LBroof/P9_L_tail00_captive LBroof/P9_L_tail01_captive LBroof/W9_L_tail_door LBroof/R1 RFroof/P9_R_nose00_captive RFroof/P9_R_rail RFroof/R-1 RBroof/P9_R_rail RBroof/P9_R_tail00_captive RBroof/P9_R_tail01_captive RBroof/W9_R_tail_door RBroof/R-1,37224.27720083,0
+N61,0,0,chassis,lead,4,0,0,,0,0
+N61,0,0,pan,wheel,4,0,0,,0,0
+N61,0,0,pan,motor,4,2,2,LBmotor/bed RBmotor/bed,73500.0,0
+N61,0,0,pan,drive,4,0,0,,0,0
+N61,0,0,pan,roof,4,0,0,,0,0
+N61,0,0,pan,lead,4,2,2,LBlead/bed RBlead/bed,28000.0,0
+N61,0,0,pan5,wheel,4,0,0,,0,0
+N61,0,0,pan5,motor,4,2,2,LBmotor/bed RBmotor/bed,102900.0,0
+N61,0,0,pan5,drive,4,0,0,,0,0
+N61,0,0,pan5,roof,4,0,0,,0,0
+N61,0,0,pan5,lead,4,2,2,LBlead/bed RBlead/bed,39200.0,0
+N50,0,0,chassis,wheel,4,4,0,,0,0
+N50,0,0,chassis,motor,4,4,0,,0,0
+N50,0,0,chassis,roof,4,18,16,LFroof/P9_L_nose00_captive LFroof/P9_L_rail LFroof/R1 LBroof/P9_L_rail LBroof/P9_L_tail00_captive LBroof/P9_L_tail01_captive LBroof/W9_L_tail_door LBroof/R1 RFroof/P9_R_nose00_captive RFroof/P9_R_rail RFroof/R-1 RBroof/P9_R_rail RBroof/P9_R_tail00_captive RBroof/P9_R_tail01_captive RBroof/W9_R_tail_door RBroof/R-1,37224.27720083,0
+N50,0,0,chassis,lead,4,0,0,,0,0
+N50,0,0,pan,wheel,4,0,0,,0,0
+N50,0,0,pan,motor,4,2,2,LBmotor/bed RBmotor/bed,8820.0,0
+N50,0,0,pan,roof,4,0,0,,0,0
+N50,0,0,pan,lead,4,2,2,LBlead/bed RBlead/bed,3360.0,0
+N50,0,0,pan5,wheel,4,0,0,,0,0
+N50,0,0,pan5,motor,4,2,2,LBmotor/bed RBmotor/bed,38220.0,0
+N50,0,0,pan5,roof,4,0,0,,0,0
+N50,0,0,pan5,lead,4,2,2,LBlead/bed RBlead/bed,14560.0,0
+N71,0,0,chassis,wheel,4,4,0,,0,0
+N71,0,0,chassis,motor,4,4,0,,0,0
+N71,0,0,chassis,drive,4,4,0,,0,0
+N71,0,0,chassis,roof,4,18,16,LFroof/P9_L_nose00_captive LFroof/P9_L_rail LFroof/R1 LBroof/P9_L_rail LBroof/P9_L_tail00_captive LBroof/P9_L_tail01_captive LBroof/W9_L_tail_door LBroof/R1 RFroof/P9_R_nose00_captive RFroof/P9_R_rail RFroof/R-1 RBroof/P9_R_rail RBroof/P9_R_tail00_captive RBroof/P9_R_tail01_captive RBroof/W9_R_tail_door RBroof/R-1,37224.27720083,0
+N71,0,0,chassis,lead,4,0,0,,0,0
+N71,0,0,pan,wheel,4,0,0,,0,0
+N71,0,0,pan,motor,4,2,2,LBmotor/bed RBmotor/bed,132300.0,0
+N71,0,0,pan,drive,4,0,0,,0,0
+N71,0,0,pan,roof,4,0,0,,0,0
+N71,0,0,pan,lead,4,2,2,LBlead/bed RBlead/bed,50400.0,0
+N71,0,0,pan5,wheel,4,0,0,,0,0
+N71,0,0,pan5,motor,4,2,2,LBmotor/bed RBmotor/bed,161700.0,0
+N71,0,0,pan5,drive,4,0,0,,0,0
+N71,0,0,pan5,roof,4,0,0,,0,0
+N71,0,0,pan5,lead,4,2,2,LBlead/bed RBlead/bed,61600.0,0
+N61,10,0,chassis,wheel,4,32,26,LFwheel/P9_L_back0 LFwheel/P9_L_back2 LFwheel/P9_L_back3 LFwheel/P9_L_lid1 LFwheel/P9_L_lid2 LFwheel/P9_L_lid3 LFwheel/P9_L_stop1 LFwheel/P9_L_stop2 LFwheel/P9_L_stop3 LFwheel/W9_L_nose_door LFwheel/W9_L_socket LBwheel/W9_L_heel_tab LBwheel/W9_L_tail_door RFwheel/P9_R_back0 RFwheel/P9_R_back2 RFwheel/P9_R_back3 RFwheel/P9_R_lid1 RFwheel/P9_R_lid2 RFwheel/P9_R_lid3 RFwheel/P9_R_stop1 RFwheel/P9_R_stop2 RFwheel/P9_R_stop3 RFwheel/W9_R_nose_door RFwheel/W9_R_socket RBwheel/W9_R_heel_tab RBwheel/W9_R_tail_door,137481.16707204,0
+N61,10,0,chassis,motor,4,4,0,,0,0
+N61,10,0,chassis,drive,4,4,0,,0,0
+N61,10,0,chassis,roof,4,28,28,LFroof/P9_L_back1 LFroof/P9_L_nose00_captive LFroof/P9_L_nose00_keeper LFroof/P9_L_rail LFroof/W9_L_mid_door LFroof/W9_L_nose_door LFroof/W9_L_nose_flash LFroof/W9_L_socket LBroof/P9_L_rail LBroof/P9_L_tail00_captive LBroof/P9_L_tail00_keeper LBroof/P9_L_tail01_captive LBroof/P9_L_tail01_keeper LBroof/W9_L_tail_door RFroof/P9_R_back1 RFroof/P9_R_nose00_captive RFroof/P9_R_nose00_keeper RFroof/P9_R_rail RFroof/W9_R_mid_door RFroof/W9_R_nose_door RFroof/W9_R_nose_flash RFroof/W9_R_socket RBroof/P9_R_rail RBroof/P9_R_tail00_captive RBroof/P9_R_tail00_keeper RBroof/P9_R_tail01_captive RBroof/P9_R_tail01_keeper RBroof/W9_R_tail_door,62808.5286955,0
+N61,10,0,chassis,lead,4,0,0,,0,0
+N61,10,0,pan,wheel,4,0,0,,0,0
+N61,10,0,pan,motor,4,2,2,LBmotor/bed RBmotor/bed,14700.0,0
+N61,10,0,pan,drive,4,0,0,,0,0
+N61,10,0,pan,roof,4,0,0,,0,0
+N61,10,0,pan,lead,4,2,2,LBlead/bed RBlead/bed,5600.0,0
+N61,10,0,pan5,wheel,4,0,0,,0,0
+N61,10,0,pan5,motor,4,2,2,LBmotor/bed RBmotor/bed,44100.0,0
+N61,10,0,pan5,drive,4,0,0,,0,0
+N61,10,0,pan5,roof,4,0,0,,0,0
+N61,10,0,pan5,lead,4,2,2,LBlead/bed RBlead/bed,16800.0,0
+N61,20,0,chassis,wheel,4,38,32,LFwheel/P9_L_back0 LFwheel/P9_L_back2 LFwheel/P9_L_back3 LFwheel/P9_L_lid1 LFwheel/P9_L_lid2 LFwheel/P9_L_lid3 LFwheel/P9_L_stop1 LFwheel/P9_L_stop2 LFwheel/P9_L_stop3 LFwheel/W9_L_cap LFwheel/W9_L_halo LFwheel/W9_L_hub LFwheel/W9_L_nose_door LFwheel/W9_L_socket LBwheel/W9_L_heel_tab LBwheel/W9_L_tail_door RFwheel/P9_R_back0 RFwheel/P9_R_back2 RFwheel/P9_R_back3 RFwheel/P9_R_lid1 RFwheel/P9_R_lid2 RFwheel/P9_R_lid3 RFwheel/P9_R_stop1 RFwheel/P9_R_stop2 RFwheel/P9_R_stop3 RFwheel/W9_R_cap RFwheel/W9_R_halo RFwheel/W9_R_hub RFwheel/W9_R_nose_door RFwheel/W9_R_socket RBwheel/W9_R_heel_tab RBwheel/W9_R_tail_door,226345.4991963,0
+N61,20,0,chassis,motor,4,4,0,,0,0
+N61,20,0,chassis,drive,4,4,0,,0,0
+N61,20,0,chassis,roof,4,30,30,LFroof/P9_L_back1 LFroof/P9_L_nose00_captive LFroof/P9_L_nose00_keeper LFroof/P9_L_rail LFroof/W9_L_cap LFroof/W9_L_mid_door LFroof/W9_L_nose_door LFroof/W9_L_nose_flash LFroof/W9_L_socket LBroof/P9_L_rail LBroof/P9_L_tail00_captive LBroof/P9_L_tail00_keeper LBroof/P9_L_tail01_captive LBroof/P9_L_tail01_keeper LBroof/W9_L_tail_door RFroof/P9_R_back1 RFroof/P9_R_nose00_captive RFroof/P9_R_nose00_keeper RFroof/P9_R_rail RFroof/W9_R_cap RFroof/W9_R_mid_door RFroof/W9_R_nose_door RFroof/W9_R_nose_flash RFroof/W9_R_socket RBroof/P9_R_rail RBroof/P9_R_tail00_captive RBroof/P9_R_tail00_keeper RBroof/P9_R_tail01_captive RBroof/P9_R_tail01_keeper RBroof/W9_R_tail_door,64718.02607982,0
+N61,20,0,chassis,lead,4,0,0,,0,0
+N61,20,0,pan,wheel,4,0,0,,0,0
+N61,20,0,pan,motor,4,0,0,,0,0
+N61,20,0,pan,drive,4,0,0,,0,0
+N61,20,0,pan,roof,4,0,0,,0,0
+N61,20,0,pan,lead,4,0,0,,0,0
+N61,20,0,pan5,wheel,4,0,0,,0,0
+N61,20,0,pan5,motor,4,0,0,,0,0
+N61,20,0,pan5,drive,4,0,0,,0,0
+N61,20,0,pan5,roof,4,0,0,,0,0
+N61,20,0,pan5,lead,4,0,0,,0,0

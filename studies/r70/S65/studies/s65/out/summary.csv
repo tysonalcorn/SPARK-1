@@ -1,0 +1,4 @@
+scope,part_count,offboard_kg,conditional_remove_kg,net_kg,subtotal_kg,no_mass_credit_kg,incremental_low_USD,incremental_high_USD,status,release
+lever,30,0.5805174562091718,0.13952255,0.4409949062091718,128.72683518542456,128.86635773542457,510.06,1207.56,partial study only,0
+bar,21,0.5884594520670924,0.13952255,0.44893690206709236,128.73477718128248,128.8742997312825,415.56,955.56,partial study only,0
+both_offboard_stock,32,0.7314732623510195,,,,,550.56,1297.56,partial study only,0

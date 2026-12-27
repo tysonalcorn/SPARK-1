@@ -1,0 +1,23 @@
+lot,scope,description,positions,basis,lot_h_low,lot_h_high,low_USD,high_USD,reference,release
+C1,COMMON,Revised drilled tongue and flatness review,1,shop,0.35,0.8,31.499999999999996,72.0,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+C2,COMMON,Fork and two cross bores plus pair of taps,1,shop,1,2.5,90,225.0,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+C3,COMMON,M4 x 16 threads not modeled,2,open,,,TBD,TBD,no firm source,0
+C4,COMMON,Locking shoulders and spacers. Cut lengths and nut engagement open,7,shop,0.75,2,67.5,180,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+C5,COMMON,Nachi 6800 ZZE shielded reference only,4,index,,,46.56,46.56,https://apollousa.com/products/nachi-6800-zze-deep-groove-ball-bearing-10-mm-id-19-mm-od-5-mm-width,0
+C6,COMMON,Crossed axes and two bearing seats,1,shop,0.8,2,72.0,180,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+C7,COMMON,Roll housing and locking port,1,shop,0.75,1.8,67.5,162.0,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+C8,COMMON,M3 nominal 15 mm shank. Available length and locking unresolved,2,open,,,TBD,TBD,no firm source,0
+L1,LEVER,Frame including spring and tendon path bores,1,shop,0.8,2,72.0,180,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+L2,LEVER,Two relieved shoes and guides,2,shop,0.7,1.8,62.99999999999999,162.0,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+L3,LEVER,4 mm guide pair. Shoulder lengths and locking unresolved,4,open,,,TBD,TBD,no firm source,0
+L4,LEVER,Two compliant R13 inserts. Material and bonding open,2,open,,,TBD,TBD,no firm source,0
+L5,LEVER,Two return spring reservations. No rated springs,2,open,,,TBD,TBD,no firm source,0
+B1,BAR,Pad insert and web,1,shop,0.45,1,40.5,90,assumed lot hours x USD 90 per hour. S64 line S7 rate,0
+B2,BAR,Replaceable contact layer. Fixation open,1,open,,,TBD,TBD,no firm source,0
+U1,GATE,Blanks material waste setup heat treatment finish and inspection,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U2,GATE,Force sensing yaw and roll feedback datums and travel stops,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U3,GATE,Grip actuation and isolated fail-open power or tendon,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U4,GATE,Release sensing emergency load transfer and guarded pinch points,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U5,GATE,Secondary retention fatigue and loaded tool change fixtures,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U6,GATE,Harness and rated exposure guards,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0
+U7,GATE,Tax freight tools installation and independent qualification,TBD,excluded,,,TBD,TBD,separate scope or reconcile against host allocations before assigning,0

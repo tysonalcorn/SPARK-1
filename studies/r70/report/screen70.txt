@@ -1,0 +1,20 @@
+N61 nominal wheel arch hits 16
+K165 nominal wheel arch hits 42
+N61 Y241.5, wheel face 50, pan Y83. Room 133.5 mm vs 135.0 mm motor. Rear pan path overlap 73500 mm^3.
+EE70 single drive-stop loss, reference transition, nominal uniform friction:
+B44 48 rejected records
+K165 48 rejected records
+N61 48 rejected records
+Prior 7+6+6+5 on four precharged pairs 595.379 min. Attended continuations only.
+prior mixed3 742.35 D 630.40 U, 5% limiting reserve -112.63 Wh
+prior mixed4 989.80 D 836.81 U, 5% limiting reserve -372.46 Wh
+prior survey 1979.67 D 1947.63 U, 5% limiting reserve -1411.82 Wh
+kinco46 mixed3 702.99 D 630.40 U, 5% limiting reserve -71.31 Wh
+kinco46 mixed4 937.32 D 836.81 U, 5% limiting reserve -317.35 Wh
+kinco46 survey 1897.94 D 1947.63 U, 5% limiting reserve -1378.17 Wh
+nano mixed3 592.40 D 630.40 U, 5% limiting reserve 4.92 Wh
+nano mixed4 789.87 D 836.81 U, 5% limiting reserve -211.82 Wh
+nano survey 1540.35 D 1947.63 U, 5% limiting reserve -1378.17 Wh
+nanoAdverse mixed3 1008.22 D 656.80 U, 5% limiting reserve -391.80 Wh
+nanoAdverse mixed4 1344.30 D 872.28 U, 5% limiting reserve -744.68 Wh
+nanoAdverse survey 2662.06 D 1978.26 U, 5% limiting reserve -2128.33 Wh
