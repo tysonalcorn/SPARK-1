@@ -1,0 +1,57 @@
+id,group,variant,item,installed,pricing_unit,units,USD_each,USD_line,kg_total_ref,evidence,gate,order_delta,release
+M0,frame,both,G60-U blank PID14480,1,5/16 x 24 x 24 in,1.0,302.09,302.09,1.33379,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,replaces bridge and floor. machine integral pads on custom only. commercial and custom variants exclusive,0,0
+M1,frame,both,G60-stop and inherited S57 web PID1172,1,1/2 x 5 x 24 in bar,1.0,87.74,87.74,TBD,https://www.onlinemetals.com/en/buy/aluminum/0-5-x-5-aluminum-rectangle-bar-6061-t6511-extruded/pid/1172,nest one stop 29 x11.8 x10 plus retained transfer 451x72x12. Charge stock once,0,0
+M2,frame,both,G60 pin,8,7.75 OD 5.50 ID x26.8 steel,8.0,TBD,TBD,0.03940788,G60_revised_mass context,replace 8 sleeves. grade fit wear and finish open,0,0
+M3,frame,both,DIN7991 M5x16 IMS-564054,6,100 pieces,1.0,9.42,9.42,TBD,https://imsbolt.com/m5-0-80-x-16-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,new screws. check listing metric ambiguity and dimensions against head gauges,0,0
+M4,frame,both,DIN7991 M3x10 IMS-564008,2,100 pieces,1.0,4.66,4.66,TBD,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,new screws. check listing metric ambiguity and dimensions against head gauges,0,0
+M5,rack,both,PID18003,4,48 inch length,2.0,42.45,84.9,1.96384,https://www.onlinemetals.com/en/buy/aluminum/1-x-2-x-0-125-aluminum-rectangle-tube-6061-t6-extruded/pid/18003,two 385 and two 437. split one each per bar. Deburr bore square fixture,0,0
+M6,rack,both,M6x70 cap,4,each,4.0,TBD,TBD,TBD,G60_revised_mass context,ISO 4762 dimensional target. traceable grade required,0,0
+M7,rack,both,washer 6.4x12x1.6,8,each,8.0,TBD,TBD,TBD,G60_revised_mass context,steel gauge,0,0
+M8,rack,both,locknut 10AF,4,each,4.0,TBD,TBD,TBD,G60_revised_mass context,6 high gauge. capture and protrusion unconfirmed,0,0
+M9,rack,both,inner crush tube,8,each,8.0,TBD,TBD,TBD,G60_revised_mass context,Al 12 OD x 6.8 ID x19.05. fitted and retained at end. custom,0,0
+M13,rolling,both,RobStride 03,4,motor with control,4.0,225,900.0,3.68,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,allocation toward cheaper comparison. quoted stock and exits unknown,0,0
+M14,rolling,both,ATO-POB-S110,4,parking brake,4.0,148.76,595.04,4.8,https://www.ato.com/8-nm-electromagnetic-power-off-brake,"static only, no dynamic stop rating assigned",0,0
+M15,rolling,both,VK BS 150 050 025,4,piece,4.0,TBD,TBD,8.290663,https://vulkoprin.be/wp-content/uploads/2025/10/Vulkoprin-Productcatalogus-EN-DU-LR.pdf#page=9,center shifted 5 mm. Mass bracket and load spectrum unknown,0,0
+M16,rolling,both,SKF 6005-2Z envelope,8,piece,8.0,11.74,93.92,0.93753168,https://www.qualitybearingsonline.com/6005-zz-skf-deep-groove-bearing-25-x-47-x-12mm/,static only. Mass gross steel. Proper seats and seals TBD,0,0
+M17,rolling,both,machined spindle carrier station,4,assembly,4.0,TBD,TBD,TBD,G60_revised_mass context,"per-corner 29 gauges incl above 4 sourced types plus unresolved mounts. hardware by individual gauge, no BOM total",0,0
+B30,storage,both,13S6P 50G / 5A bundle,2.0,ea,2.0,649.99,1299.98,12.0,https://booant.com/products/48v-30ah-ebike-battery-pvc,require 2 complete matched kits. Approval for vehicle pending,0,0
+D24,rails,both,MEAN WELL RSD-200C-24,1.0,ea,1.0,149.01,149.01,0.94,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,"one converter for all four S110 coils and 60 W controls, 24 V coil version",0,0
+U24,rails,both,MEAN WELL RSD-200C-24,1.0,ea,1.0,149.01,149.01,0.94,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,single-stock reference. 24 V cold pickup limit,0,0
+U5,rails,both,RSD-100C-5,1.0,ea,1.0,97.89,97.89,0.563,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,order-only. Independent overvoltage cut,0,0
+Y48,rails,both,RSD-200C-48,1.0,ea,1.0,116.3,116.3,0.94,https://www.bravoelectro.com/rsd-200c-48.html,48 V brake pulse requires real trip check,0,0
+MPQ,rails,both,Murata MPQ700-50V14-D48NBMC for arm alone,1.0,ea,1.0,96.73,96.73,TBD,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,48 V trim and hold qualification,0,0
+CL,protection,both,ODrive Regen Clamp,3.0,ea,3.0,89,267.0,0.141,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,no external resistor or sink included in mass. Stress gauge only,0,0
+K,protection,stud,G9EA-1-B DC24,4.0,ea,4.0,168.35,673.4,1.24,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,line shutoff reference. Missing feedback,0,0
+KB,protection,PCB,G9KB-1A DC24,4.0,ea,4.0,51.76,207.04,0.44,https://www.digikey.com/en/products/detail/aratas-america-llc/G9KB-1A-DC24/16370102,board and economizer missing,0,0
+QS,protection,both,ABB OTDC32F2,2.0,ea,2.0,95.46,190.92,0.3,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,"pole use, orientation, handle, enclosure and US sourcing TBD",0,0
+PC,protection,both,REC Precharge V3.1,2.0,ea,2.0,99,198.0,0.258,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,43 V minimum mode conflict. Timed closure alone rejected,0,0
+FU,protection,both,KLKR030.T,2.0,ea,2.0,32.86,65.72,TBD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,30 A stress reference only. Stock pack and interrupt coordination open,0,0
+HL,protection,both,USCC1,2.0,ea,2.0,57.86,115.72,TBD,https://us.rs-online.com/product/mersen/uscc1/70978838/,30 A Class CC holder. No load break,0,0
+PCBA,protection,PCB,PCB and economizer integration for KB,1.0,set,1.0,TBD,TBD,TBD,evidence.md,unresolved,0,0
+SP,optional,both,Extra cassette pair before carriers,2.0,ea,2.0,649.99,1299.98,12.0,https://booant.com/products/48v-30ah-ebike-battery-pvc,stored offboard. quantity per spare pair,0,0
+LAB,optional,both,Guarded inert training fixture and bench instrumentation,1.0,set,1.0,TBD,TBD,TBD,evidence.md,unresolved,0,0
+P00,protection,both,"Handle, insulating shield, lock, touch safe verification and plug shroud",2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P01,protection,both,"Matched keyed factory docks, lead proof, battery trays, dual restraint, independent supported transfer",2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P02,protection,both,Non-resetting short protection and fault containment per source,2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P03,protection,both,"Voltage-match precharge proof, failed-contact proof and bleeder",2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P04,protection,both,Protected always-on interlock supply with hold-up,2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P05,protection,both,"E-stop, brake feedback, safe stop coordination, independent current and speed detection",1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P06,protection,both,Rated service and loss-of-power arrest meeting thermal and split grip stop,4.0,set,4.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P07,protection,both,"Cut and proof on D24 U24 ARM U5 Y48 with coordinated fusing, OVP/UVP",5.0,set,5.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P08,protection,both,"Protected direct output for each RS03 including individual fault isolation, CAN isolation, overload sensing and matched loom",4.0,set,4.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P09,protection,both,"Trim carrier, EMI filter, input capacitors, PCB and cold plate",1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P10,protection,both,"Dump resistor, trip, backup containment and guards",3.0,set,3.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P11,protection,both,"Independent thermal sensing, airflow and fan sets",2.0,set,2.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P12,protection,both,"Low voltage point of load, privacy and PD supply protection",1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P13,protection,both,"Controller enclosure, shields, busbars, conduits, glands, grounds and tools",1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P14,protection,both,Rated stationary or rotary head restraint and current limiting,1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P15,protection,both,Yaw clamp or sink and retained harness update,1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P16,protection,both,Dual interlocked motion inhibit including charger or tether,1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P17,protection,both,Backup battery travel restraint and anchoring interface qualification,1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P18,protection,both,Converter support brackets with service fastening kits,1.0,set,1.0,TBD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,0,0
+P19,protection,both,"Rotary passage, rated link and strain relief",1.0,set,1.0,TBD,TBD,TBD,evidence.md,count once after head reconciliation,0,0
+driveAnchor,other,both,"Independent wheel capture, rated supports and suspension",4.0,lot,4.0,TBD,TBD,TBD,evidence.md,reconcile G60 open design,0,0
+restraint,other,both,Positive arm restraint and brake monitoring,1.0,lot,1.0,TBD,TBD,TBD,evidence.md,reconcile G60 open design,0,0
+machining,other,both,"Structural machining, fixture and inspection excluding spindle lot and P18",1.0,lot,1.0,TBD,TBD,TBD,evidence.md,reconcile G60 open design,0,0
+assembly,other,both,"Isolation wiring, thermal and end-of-line inspection labor",1.0,lot,1.0,TBD,TBD,TBD,evidence.md,reconcile G60 open design,0,0
+inbound,other,both,"Hazard-rated delivery, freight, tax and duty",1.0,lot,1.0,TBD,TBD,TBD,evidence.md,reconcile G60 open design,0,0

@@ -1,0 +1,12 @@
+G60. Conditional equilibrium screens only. Lengths mm, forces N.
+T26 M4 pan 6, M5 ties 4, M5 roots 4
+Tie x 204/330, beam y -169/-124, root plane x 177, root pitch 10
+kg x y | outer/inner reactions | inner front tie | outer/inner signed couples / pitch | original axial
+0.25 265 -263 | 15.41/-9.81 | -4.79 | 136.39/-86.79 | 27.04
+0.5 265 -263 | 26.77/-17.50 | -8.50 | 236.35/-154.39 | 44.69
+0.5 348 -331 | 37.88/-28.61 | -31.33 | 614.97/-471.96 | 75.21
+Shoulder 34.944 Nm. Three adjacent shanks only, max shear >= 1204.3 N vs group proxy 425.7 N.
+Full group, clamp concentrated at bolt circle, mu 0.20 and half proof: 144.70 Nm vs 9x gravity screen 194.89 Nm.
+Sleeve radial screen 0.200. First end centered, second reaches bore at 0.382 deg in-plane skew.
+dx=dz=0.12 radial remaining +0.0303. Interfering pins 0/8.
+dx=dz=0.15 radial remaining -0.0121. Interfering pins 8/8.

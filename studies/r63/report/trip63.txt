@@ -1,0 +1,12 @@
+216 staffed schedules reproduce reported margin, time and bundle pricing.
+130kg, 783.36 Wh each, conservative 65% net of nominal charging, 1.05x leg energy.
+stock 1 7/5/5/5/2 margin Wh 77.50, min one/all waits 1818.98/1938.98
+stock 2 7/5/5/5/2 margin Wh 77.50, min one/all waits 1093.57/1123.57
+stock 5 7/5/5/5/2 margin Wh 77.50, min one/all waits 728.38/848.38
+metered 1 8/7/6/3 margin Wh 31.67, min one/all waits 1540.77/1630.77
+metered 2 8/7/6/3 margin Wh 31.67, min one/all waits 897.10/927.10
+metered 4 8/7/6/3 margin Wh 31.67, min one/all waits 658.05/748.05
+cold 1 7/5/5/5/2 margin Wh 64.00, min one/all waits 1848.68/1968.68
+cold 2 7/5/5/5/2 margin Wh 64.00, min one/all waits 1109.79/1139.79
+cold 5 7/5/5/5/2 margin Wh 64.00, min one/all waits 728.38/848.38
+Two separate charging channels. Pack readiness and interlocked cool-down unproven. No autonomous credit.

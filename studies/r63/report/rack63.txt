@@ -1,0 +1,15 @@
+S58-R.zip efdd3e62f127a0d4f6f716a60b533c89aad314b389becd2be15fb366b5b830c9
+D2 before 2242 retirement rule 33 matched 33 absent []
+primary.step c6f1fe1822d4c77e5416b0ade88e8c59cd9c35eef2af085d24dd1cc11eeabb35
+direct 30 gauges 32 narrow pairs 0 clashes 0 mm3 []
+lift10 7 gauges 10 narrow pairs 0 clashes 0 mm3 []
+lift30 7 gauges 18 narrow pairs 8 clashes 1988.0 mm3 [('D24', 'J24_rearL1'), ('D24', 'J24_rearR1'), ('D24', 'T9_rear_L1_bolt'), ('D24', 'T9_rear_R1_bolt'), ('supportD24', 'J24_rearL1')]
+lift70 7 gauges 26 narrow pairs 8 clashes 3104.0 mm3 [('D24', 'J24_rearL1'), ('D24', 'J24_rearR1'), ('D24', 'T9_rear_L1_bolt'), ('D24', 'T9_rear_R1_bolt'), ('supportD24', 'J24_rearL1')]
+closed 8 gauges 16 narrow pairs 16 clashes 2482.71 mm3 [('(-31, -22, -30)', 'EE55_deck55'), ('(-31, -22, -30)', 'tower_aft_lid'), ('(-31, -22, 30)', 'EE55_deck55'), ('(-31, -22, 30)', 'tower_aft_lid'), ('(-31, 22, -30)', 'EE55_deck55')]
+early 8 gauges 0 narrow pairs 0 clashes 0 mm3 []
+bay.step dfadb6e539bf3b7d7b5160b191a45d05bd4e85b63d61a84af44901072ba9f3cf
+leads.step 54c2f614e6eeaae3eb1c9229ea9b5a09314972874cd8085b2605a45f12c831cc
+deep discarded 14 gauges 5 narrow pairs 5 clashes 13877.43 mm3 [('front_carrier', 'D58_pack'), ('front_clamp', 'D58_pack'), ('front_components', 'D58_pack'), ('front_dump', 'D58_pack'), ('front_output', 'D58_pack')]
+dual.step 5cb41f18968b4e5e4ee574346385f979686ae0bba40487999b4330a2eb2a3898
+dual as drawn 38 gauges 35 narrow pairs 5 clashes 13877.43 mm3 [('front_carrier', 'D58_pack'), ('front_clamp', 'D58_pack'), ('front_components', 'D58_pack'), ('front_dump', 'D58_pack'), ('front_output', 'D58_pack')]
+No shift to align old hosts. No combined mass or withdrawal credit. Positive common volume > 0.0001 mm3.

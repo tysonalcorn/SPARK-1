@@ -1,0 +1,31 @@
+R63 L39 digital study. No release.
+One seat lost, continuous azimuth: opposite axial/radial magnitudes 568.86/286.00 N
+Foot bolt at 4.8x 9163.7 N. Proof proxies 8230/13800 N reached at 4.31x/7.23x.
+Build stack 0.720 mm. Min axial/radial gap -0.02/0.08 mm.
+Radial single-spring bound: for <=4.8x at 15000 N/mm, gap <= 0.1281 mm.
+At 0.720 mm gap, k <= 2669.3 N/mm and deflection >= 0.514 mm.
+At 0.80 mm and 15000 N/mm, peak force ratio 10.215x.
+combined, 33+10 ms, 5.4 rpm: 6/9 Nm = 14.569/10.465 deg, need 9.781 Nm
+isolation lost, 33+10 ms, 5.4 rpm: 6/9 Nm = 45.784/16.221 deg, need 17.492 Nm
+retained drive, 33+10 ms, 5.4 rpm: 6/9 Nm = 22.257/15.402 deg, need 32.687 Nm
+Retained drive from rest with 9 Nm: 12.994 deg
+Size 90 model: 98.17 W peak, 10.24 J above 25 W
+Size 100 model: 112.05 W peak, 12.19 J above 25 W
+Capture delta +0.321044 kg, 30 removed/added occurrences
+Custom parked substitutions: 30 records, 0 hits in two separate scenes
+Legacy service early_ obstructed 0/24
+Legacy service late_ obstructed 20/24
+Legacy service top obstructed 0/14
+Legacy service closed obstructed 14/14
+Legacy service lift_ obstructed 1/4
+P39 bench obstructed 0/14 -
+P39 closed obstructed 14/14 retainer_0,retainer_1,retainer_2,retainer_3,retainer_4,retainer_5,retainer_6,retainer_7,base_M6_0,base_M6_1,base_M6_2,base_M6_3,base_M6_4,base_M6_5
+P39 lower obstructed 1/4 hook
+P39 reservation obstructed 4/4 Cobot,RI,wheel,flange_driver
+P39 bearings and locking only 3 references, purchase USD 280.05, installed 141.29
+P39 head kg 6.55292 incl 2.03511 less 2.78323, drive and brake missing
+P39 rotating share 0.0 static 9.2979, impact 1.9371, 6 Nm stop 14.93455 deg
+P39 rotating share 0.5 static 8.8623, impact 1.8463, 6 Nm stop 14.98081 deg
+P39 rotating share 1.0 static 8.4658, impact 1.7637, 6 Nm stop 15.02758 deg
+P39 arm mm 78.4 reported 9830.38 N versus continuous 9830.41 N
+P39 arm mm 35.0 reported 4021.17 N versus continuous 4021.18 N

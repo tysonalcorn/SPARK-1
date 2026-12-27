@@ -1,0 +1,93 @@
+stage,part,n,hits,mm3,obstacles,release
+early_tool,M5lid_0_0,82,0,0,{},0
+early_screw,M5lid_0_0,82,0,0,{},0
+late_tool,M5lid_0_0,2101,3,1471.042199,"{'H9_panel_5': 89.70313, 'R5_panel_6': 1321.609539, 'roof': 59.72953}",0
+late_screw,M5lid_0_0,2101,1,102.141031,{'roof': 102.141031},0
+early_tool,M5lid_0_1,82,0,0,{},0
+early_screw,M5lid_0_1,82,0,0,{},0
+late_tool,M5lid_0_1,2101,2,1523.593466,"{'R5_panel_6': 1463.863936, 'roof': 59.72953}",0
+late_screw,M5lid_0_1,2101,1,102.141031,{'roof': 102.141031},0
+cap_drop,lid_0,70,0,0,{},0
+early_tool,M5lid_1_0,82,0,0,{},0
+early_screw,M5lid_1_0,82,0,0,{},0
+late_tool,M5lid_1_0,2101,2,1460.429691,"{'R5_panel_2': 1400.700161, 'roof': 59.72953}",0
+late_screw,M5lid_1_0,2101,1,102.141031,{'roof': 102.141031},0
+early_tool,M5lid_1_1,82,0,0,{},0
+early_screw,M5lid_1_1,82,0,0,{},0
+late_tool,M5lid_1_1,2101,3,1412.4930630000001,"{'H9_panel_3': 254.188582, 'R5_panel_2': 1098.574951, 'roof': 59.72953}",0
+late_screw,M5lid_1_1,2101,1,102.141031,{'roof': 102.141031},0
+cap_drop,lid_1,70,0,0,{},0
+early_tool,M5lid_2_0,82,0,0,{},0
+early_screw,M5lid_2_0,82,0,0,{},0
+late_tool,M5lid_2_0,2101,10,2225.8411539999997,"{'H9_panel_7': 1766.023665, 'H9_opticV_standoff_0': 52.042671, 'H9_opticV_PCB_M2x6_0': 20.9754, 'H9_opticV_standoff_1': 52.042671, 'H9_opticV_PCB_M2x6_1': 20.9754, 'H9_P13_FR4': 253.824387, 'H9_P13_J1_1': 0.088152, 'H9_P13_J1_2': 0.069639, 'H9_P13_J1_3': 0.069639, 'roof': 59.72953}",0
+late_screw,M5lid_2_0,2101,10,642.369493,"{'H9_opticV_standoff_0': 66.433609, 'H9_opticV_PCB_M2x6_0': 32.36935, 'H9_opticV_standoff_1': 66.433609, 'H9_opticV_PCB_M2x6_1': 32.369352, 'H9_P13_FR4': 342.119007, 'H9_P13_C3': 0.22609, 'H9_P13_J1_1': 0.112511, 'H9_P13_J1_2': 0.082467, 'H9_P13_J1_3': 0.082467, 'roof': 102.141031}",0
+early_tool,M5lid_2_1,82,0,0,{},0
+early_screw,M5lid_2_1,82,0,0,{},0
+late_tool,M5lid_2_1,2101,3,1902.903797,"{'H9_panel_7': 1816.77981, 'H9_P13_FR4': 26.394457, 'roof': 59.72953}",0
+late_screw,M5lid_2_1,2101,1,102.141031,{'roof': 102.141031},0
+cap_drop,lid_2,70,0,0,{},0
+early_tool,M5lid_3_0,82,0,0,{},0
+early_screw,M5lid_3_0,82,0,0,{},0
+late_tool,M5lid_3_0,2101,2,1748.619539,"{'C7_blind_panel': 1688.890009, 'roof': 59.72953}",0
+late_screw,M5lid_3_0,2101,1,102.141031,{'roof': 102.141031},0
+early_tool,M5lid_3_1,82,0,0,{},0
+early_screw,M5lid_3_1,82,0,0,{},0
+late_tool,M5lid_3_1,2101,2,1702.225797,"{'C7_blind_panel': 1642.496267, 'roof': 59.72953}",0
+late_screw,M5lid_3_1,2101,1,102.141031,{'roof': 102.141031},0
+cap_drop,lid_3,70,0,0,{},0
+early_foot,tiefoot_0_0,82,0,0,{},0
+late_foot,tiefoot_0_0,2101,0,0,{},0
+early_foot,tiefoot_0_1,82,0,0,{},0
+late_foot,tiefoot_0_1,2101,2,320.501736,"{'rib-20': 210.925621, 'rib-20_R_gusset': 109.576115}",0
+early_foot,tiefoot_1_0,82,0,0,{},0
+late_foot,tiefoot_1_0,2101,0,0,{},0
+early_foot,tiefoot_1_1,82,0,0,{},0
+late_foot,tiefoot_1_1,2101,2,220.255618,"{'rib-20': 210.925621, 'rib-20_L_gusset': 9.329997}",0
+early_foot,tiefoot_2_0,82,0,0,{},0
+late_foot,tiefoot_2_0,2101,0,0,{},0
+early_foot,tiefoot_2_1,82,0,0,{},0
+late_foot,tiefoot_2_1,2101,2,320.501779,"{'rib-21': 210.925664, 'rib-21_R_gusset': 109.576115}",0
+early_foot,tiefoot_3_0,82,0,0,{},0
+late_foot,tiefoot_3_0,2101,0,0,{},0
+early_foot,tiefoot_3_1,82,0,0,{},0
+late_foot,tiefoot_3_1,2101,2,220.255661,"{'rib-21': 210.925664, 'rib-21_L_gusset': 9.329997}",0
+lift_0,R39,69,0,0,{},0
+lift_0.45,R39,69,0,0,{},0
+lift_0.7,R39,69,0,0,{},0
+lift_0.9,R39,69,4,8.971906,"{'jaw_0': 2.417541, 'jaw_1': 2.068412, 'jaw_2': 2.417541, 'jaw_3': 2.068412}",0
+pilot,spin_M4_0,82,0,0,{},0
+pilot,spin_M4_1,82,0,0,{},0
+pilot,spin_M4_2,82,0,0,{},0
+pilot,spin_M4_3,82,0,0,{},0
+pilot,spin_M4_4,82,0,0,{},0
+pilot,spin_M4_5,82,0,0,{},0
+pilot,spin_M4_6,82,0,0,{},0
+pilot,spin_M4_7,82,0,0,{},0
+top,mount_M4_0,97,0,0,{},0
+closed,mount_M4_0,2101,3,1711.745432,"{'R5_pickup_2': 11.212718, 'R5_lid': 1506.994411, 'E5_fascia': 193.538303}",0
+top,mount_M4_1,97,0,0,{},0
+closed,mount_M4_1,2101,11,1734.629138,"{'H9_lid_rim': 218.110701, 'H9_CP_bridge_post_3': 6.231809, 'H9_CP_bridge_M25x6_3': 0.759101, 'H9_CP_shelf': 44.123669, 'H9_CP_Pi4B_2GB': 35.298935, 'H9_CP_Pi_RJ45': 180.959465, 'H9_CP_bridge': 25.663877, 'H9_opticV_grille': 0.611195, 'H9_opticV_duct': 45.820153, 'H9_opticV_duct_tape': 8.132762, 'R5_lid': 1168.917471}",0
+top,mount_M4_2,97,0,0,{},0
+closed,mount_M4_2,2101,13,3271.4795369999997,"{'H9_CP_logic_Pololu5671': 24.811227, 'H9_CP_logic_cap_1': 24.152848, 'H9_CP_shelf': 44.123669, 'H9_CP_Pi4B_2GB': 35.298935, 'H9_CP_Pi_LPDDR4': 22.201987, 'H9_CP_fan_M3x16_3': 181.803967, 'H9_CP_fan_nut_3': 45.891956, 'H9_CP_bridge': 664.70426, 'H9_CP_NF_A4x10_5V': 809.202603, 'H9_CP_fan_rotor': 47.001534, 'H9_opticV_grille': 194.5227, 'H9_opticV_duct': 1150.620946, 'H9_opticV_fan_seal': 27.142905}",0
+top,mount_M4_3,97,0,0,{},0
+closed,mount_M4_3,2101,21,4284.955221,"{'H9_lid_rim': 64.552792, 'H9_CP_logic_isolator_1': 38.196078, 'H9_CP_logic_M2x12_1': 55.249485, 'H9_CP_logic_nut_1': 12.440992, 'H9_CP_logic_Pololu5671': 15.08138, 'H9_CP_bridge_post_2': 33.847235, 'H9_CP_bridge_M25x6_2': 13.965169, 'H9_CP_shelf': 36.521015, 'H9_CP_Pi4B_2GB': 35.298935, 'H9_CP_Pi_AV': 9.692176, 'H9_CP_Pi_CSI': 18.946576, 'H9_CP_fan_M3x16_2': 181.803967, 'H9_CP_fan_nut_2': 45.891956, 'H9_CP_bridge': 753.305978, 'H9_CP_NF_A4x10_5V': 749.939084, 'H9_CP_fan_rotor': 0.191469, 'H9_opticV_grille': 295.664464, 'H9_opticV_duct': 1674.881523, 'H9_opticV_duct_tape': 38.660471, 'H9_opticV_fan_seal': 15.954457, 'R5_lid': 194.870019}",0
+top,mount_M4_4,97,0,0,{},0
+closed,mount_M4_4,2101,3,1428.044792,"{'H9_lid_rim': 34.501201, 'H9_CP_shelf': 32.404595, 'R5_lid': 1361.138996}",0
+top,mount_M4_5,97,0,0,{},0
+closed,mount_M4_5,2101,4,1981.140713,"{'H9_CP_Pi_USB_A_plug0': 163.257575, 'H9_CP_Pi_USB_A_plug1': 163.257575, 'R5_lid': 1340.570535, 'E5_fascia': 314.055028}",0
+top,topflat_0,97,0,0,{},0
+closed,topflat_0,2101,4,1471.573053,"{'H9_GV_elevation_frame': 54.168311, 'H9_GV_AZ_limit_-1': 1.669895, 'E5_fascia': 180.954673, 'P6_cup': 1234.780174}",0
+top,topflat_1,97,0,0,{},0
+closed,topflat_1,2101,1,1221.054843,{'C7_blind_panel': 1221.054843},0
+top,topflat_2,97,0,0,{},0
+closed,topflat_2,2101,2,2150.537379,"{'R5_panel_2': 1737.108119, 'R5_lid': 413.42926}",0
+top,topflat_3,97,0,0,{},0
+closed,topflat_3,2101,6,1573.1535299999998,"{'H9_panel_3': 66.001829, 'H9_CP_bridge_post_1': 37.212486, 'H9_CP_bridge_M25x6_1': 18.146155, 'H9_CP_shelf': 13.22194, 'H9_CP_bridge': 36.164159, 'R5_lid': 1402.406961}",0
+top,topflat_4,97,0,0,{},0
+closed,topflat_4,2101,4,1804.108042,"{'H9_CP_bridge': 36.012445, 'R5_pickup_6': 54.437518, 'R5_lid': 1693.31844, 'S5_upper': 20.339639}",0
+top,topflat_5,97,0,0,{},0
+closed,topflat_5,2101,5,1696.75669,"{'H9_panel_5': 14.071282, 'H9_Pico_USB_audio_board': 22.061834, 'H9_Pico_RP2040': 19.131469, 'R5_lid': 1308.761146, 'S5_upper': 332.730959}",0
+top,topflat_6,97,0,0,{},0
+closed,topflat_6,2101,1,1228.564408,{'R5_panel_6': 1228.564408},0
+top,topflat_7,97,0,0,{},0
+closed,topflat_7,2101,1,1270.221093,{'H9_panel_7': 1270.221093},0

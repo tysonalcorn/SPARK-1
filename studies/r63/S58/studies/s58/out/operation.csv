@@ -1,0 +1,7 @@
+job,count,low_h_each,high_h_each,low_USD,high_USD,assumptions,release
+bearing block,4,0.8,2,288.0,720,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0
+spindle,4,1,2.5,360,900.0,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0
+four rails and sleeves,1,2,5,180,450,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0
+tray + hanger set,1,2,5,180,450,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0
+"upper table, web, bars, post and foot setup",1,4,10,360,900,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0
+inspection,1,2,5,180,450,"planning only at USD90/h. Excludes jaw, brakes, fixtures, rework, coatings and remaining vehicle",0

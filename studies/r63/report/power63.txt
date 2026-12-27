@@ -1,0 +1,20 @@
+EE61 upper. All 726 phases summed, all 33 Wh and time aggregates matched.
+U30 dispatch multiplier 0.544 nominal 783.36 example 737.34 Wh at assumed factors. Example 37 V terminus, no qualification.
+full mixed3 771.11 Wh, min fresh 1417.49 Wh, slack name/example +12.25/-33.78 Wh (+4.08/-11.26 W), reserve or end 180.00/170.60 min
+full mixed4 1025.69 Wh, min fresh 1885.46 Wh, slack name/example -242.33/-288.36 Wh (-60.58/-72.09 W), reserve or end 174.31/167.59 min
+full survey 2329.47 Wh, min fresh 4282.11 Wh, slack name/example -1546.11/-1592.13 Wh (-197.64/-203.52 W), reserve or end 125.90/119.34 min
+meter mixed3 685.08 Wh, min fresh 1259.35 Wh, slack name/example +98.28/+52.25 Wh (+32.76/+17.42 W), reserve or end 180.00/180.00 min
+meter mixed4 911.40 Wh, min fresh 1675.36 Wh, slack name/example -128.04/-174.06 Wh (-32.01/-43.52 W), reserve or end 199.61/184.43 min
+meter survey 2048.18 Wh, min fresh 3765.03 Wh, slack name/example -1264.82/-1310.84 Wh (-161.68/-167.56 W), reserve or end 142.76/135.16 min
+Sequential shortest upper legs. A single delay assigned to the worst leg for capacity, once in elapsed time. No traction service.
+full 1440 30 min wait. 5 packs, 694.7 min, 2931.7 Wh, 44.5 Wh least slack, $3249.95 pack references
+full 1440 60 min wait. 6 packs, 776.4 min, 3163.3 Wh, 9.7 Wh least slack, $3899.94 pack references
+full 1355.4 30 min wait. 5 packs, 708.4 min, 2985.3 Wh, 20.1 Wh least slack, $3249.95 pack references
+full 1355.4 60 min wait. 7 packs, 828.0 min, 3294.8 Wh, 5.6 Wh least slack, $4549.93 pack references
+meter 1440 30 min wait. 4 packs, 643.0 min, 2468.7 Wh, 17.0 Wh least slack, $2599.96 pack references
+meter 1440 60 min wait. 5 packs, 724.7 min, 2677.1 Wh, 39.9 Wh least slack, $3249.95 pack references
+meter 1355.4 30 min wait. 4 packs, 643.0 min, 2468.7 Wh, 3.0 Wh least slack, $2599.96 pack references
+meter 1355.4 60 min wait. 5 packs, 738.4 min, 2725.3 Wh, 11.4 Wh least slack, $3249.95 pack references
+44 V source R=0.35 ohm, P=651.25 W -> 38.002 V 17.137 A. At 40.5 V guard max 405.00 W, R<=0.2177 ohm
+EE61 regulated 5 V budget: 11.30 A peak and 112.1 C proxy at 40 C ambient
+TEP5 cost reduction screen $199.38, nominal box factor 1.88, extra mass estimate 0.276 kg before mounts.

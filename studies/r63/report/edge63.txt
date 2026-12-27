@@ -1,0 +1,18 @@
+Rows agree on force feasibility and 25 Nm intersection for both phases: 1728
+scope direction RF_open | N relaxed 25Nm 25noassist 8noassist
+growth climb 0 | 144 72 72 72 0
+growth climb 1 | 144 0 0 0 0
+growth descend 0 | 144 96 96 96 0
+growth descend 1 | 144 0 0 0 0
+park climb 0 | 144 72 72 72 0
+park climb 1 | 144 0 0 0 0
+park descend 0 | 144 96 96 96 0
+park descend 1 | 144 0 0 0 0
+reach climb 0 | 144 72 71 71 0
+reach climb 1 | 144 0 0 0 0
+reach descend 0 | 144 87 87 87 0
+reach descend 1 | 144 0 0 0 0
+No-assist bars positive tangent force in descent. 8 Nm per wheel is a sensitivity only.
+G60 RF state, N, relaxed, 20, 24 Nm. Both phases agree for all 640 cases.
+none 320 186 182 186
+RF 320 0 0 0

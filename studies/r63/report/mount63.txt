@@ -1,0 +1,37 @@
+G57BE native 2480 retained 2392 axis aligned housing keepouts, all mm
+LF standoff 5 axle housing hits 1 B53_arm
+  105.6 in=19 B53_arm,J53_seat0,J53_stop0 up=13 B53_arm,D_floor,E56_N52_bank out=5 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+  143.2 in=23 B53_arm,E56_signal_FL,J53_seat0 up=17 B53_arm,D_floor,E56_M3_FL_1_-1 out=7 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+LF standoff 25 axle housing hits 2 B53_arm,Lwall
+  105.6 in=22 B53_arm,E56_signal_FL,J53_seat0 up=17 B53_arm,D_floor,E56_M3_FL_1_-1 out=5 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+  143.2 in=22 B53_arm,E56_signal_FL,J53_seat0 up=19 B53_arm,D_floor,E56_M3_FL_-1_-1 out=7 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+LF standoff 57 axle housing hits 2 B53_arm,Lwall
+  105.6 in=17 B53_arm,E56_signal_FL,J53_seat0 up=18 B53_arm,E56_M3_FL_-1_-1,E56_M3_FL_-1_1 out=6 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+  143.2 in=20 B53_arm,E56_signal_FL,F52_M8_2 up=18 B53_arm,E56_M3_FL_-1_-1,E56_M3_FL_-1_1 out=7 B53_arm,D14_L_accent,D14_L_fascia down=boundary
+RF standoff 5 axle housing hits 0 -
+  105.6 in=15 K56_R1_bolt,K56_R1_low,K56_R1_nut up=12 E56_N52_bank,N52_R154_M5,N52_R154_shim out=4 D14_R_accent,D14_R_fascia,Rwall down=boundary
+  143.2 in=19 E56_signal_FR,K56_R0_bolt,K56_R0_low up=16 E56_M3_FR_-1_-1,E56_M3_FR_-1_1,E56_N52_bank out=6 D14_R_accent,D14_R_fascia,G9_R_cap0 down=boundary
+RF standoff 25 axle housing hits 1 Rwall
+  105.6 in=18 E56_signal_FR,K56_R0_bolt,K56_R0_low up=16 E56_M3_FR_-1_-1,E56_M3_FR_-1_1,E56_N52_bank out=4 D14_R_accent,D14_R_fascia,Rwall down=boundary
+  143.2 in=18 E56_signal_FR,K56_R0_bolt,K56_R0_low up=18 E56_M3_FR_-1_-1,E56_M3_FR_-1_1,E56_M3_FR_1_-1 out=6 D14_R_accent,D14_R_fascia,G9_R_cap0 down=boundary
+RF standoff 57 axle housing hits 1 Rwall
+  105.6 in=13 E56_signal_FR,K56_R0_bolt,K56_R0_low up=17 E56_M3_FR_-1_-1,E56_M3_FR_-1_1,E56_M3_FR_1_-1 out=5 D14_R_accent,D14_R_fascia,G9_R_cap0 down=boundary
+  143.2 in=16 E56_signal_FR,F52_M8_0,F52_M8_1 up=17 E56_M3_FR_-1_-1,E56_M3_FR_-1_1,E56_M3_FR_1_-1 out=6 D14_R_accent,D14_R_fascia,F56_TR622102 down=boundary
+LB standoff 5 axle housing hits 1 B53_arm
+  105.6 in=22 B53_6004_0,B53_6004_1,B53_arm up=13 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+  143.2 in=25 B53_6004_0,B53_6004_1,B53_arm up=14 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+LB standoff 25 axle housing hits 2 B53_arm,Lwall
+  105.6 in=20 B53_6004_0,B53_arm,B53_flange2 up=14 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+  143.2 in=22 B53_6004_0,B53_arm,B53_flange2 up=19 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+LB standoff 57 axle housing hits 2 B53_arm,Lwall
+  105.6 in=19 B53_arm,B53_flange2,B56_barrel up=15 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+  143.2 in=22 B53_arm,B53_flange2,B56_barrel up=18 A52_L-187_M5,A52_L-187_shim,A52_L-226_M5 out=boundary down=boundary
+RB standoff 5 axle housing hits 0 -
+  105.6 in=5 Rtie_0_26,Rtie_0_54,Rwall up=12 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary
+  143.2 in=8 Rtie_0_26,Rtie_0_54,Rwall up=13 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary
+RB standoff 25 axle housing hits 1 Rwall
+  105.6 in=6 Rtie_0_26,Rtie_0_54,Rwall up=13 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary
+  143.2 in=8 Rtie_0_26,Rtie_0_54,Rwall up=17 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary
+RB standoff 57 axle housing hits 1 Rwall
+  105.6 in=8 Rtie_0_26,Rtie_0_54,Rwall up=13 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary
+  143.2 in=11 R52_M8_0,R52_M8_1,R52_fork up=17 A52_R-187_M5,A52_R-187_shim,A52_R-226_M5 out=boundary down=boundary

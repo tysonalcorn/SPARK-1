@@ -1,0 +1,97 @@
+variant,scenario,lot,qty,assumed_each_USD,shop_hr_each,assumed_rate,multiplier,modeled_lot,release
+stud,lean,tire and wheel finish,4,95,0,90,0.65,247.0,0
+stud,lean,spindle parts bearings excluded,4,90,3,90,0.65,936.0,0
+stud,lean,suspension and independent capture,4,120,1.5,90,0.65,663.0,0
+stud,lean,"stop, release proof and containment",4,200,1,90,0.65,754.0,0
+stud,lean,"frame machining, hardware and inspection",1,180,5,90,0.65,409.5,0
+stud,lean,battery docking hardware and cold transfer support,2,155,1.5,90,0.65,377.0,0
+stud,lean,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,0.65,305.5,0
+stud,lean,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,0.65,367.25,0
+stud,lean,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,0.65,406.25,0
+stud,lean,"CAN harness, cable and independent motor isolator",4,75,0.5,90,0.65,312.0,0
+stud,lean,"dump element, PT sensor and backup trip",3,55,0.75,90,0.65,238.88,0
+stud,lean,"arm board, head loom and brake distribution",1,210,1.5,90,0.65,224.25,0
+stud,lean,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,0.65,182.0,0
+stud,lean,guarded support and arm arrest interfaces,1,260,2,90,0.65,286.0,0
+stud,lean,owner assembly supplies and inspection setup,1,75,1,90,0.65,107.25,0
+stud,lean,stud relay fittings and tooling,1,60,0.5,90,0.65,68.25,0
+stud,planning,tire and wheel finish,4,95,0,90,1,380,0
+stud,planning,spindle parts bearings excluded,4,90,3,90,1,1440,0
+stud,planning,suspension and independent capture,4,120,1.5,90,1,1020.0,0
+stud,planning,"stop, release proof and containment",4,200,1,90,1,1160,0
+stud,planning,"frame machining, hardware and inspection",1,180,5,90,1,630,0
+stud,planning,battery docking hardware and cold transfer support,2,155,1.5,90,1,580.0,0
+stud,planning,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,1,470,0
+stud,planning,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,1,565.0,0
+stud,planning,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,1,625.0,0
+stud,planning,"CAN harness, cable and independent motor isolator",4,75,0.5,90,1,480.0,0
+stud,planning,"dump element, PT sensor and backup trip",3,55,0.75,90,1,367.5,0
+stud,planning,"arm board, head loom and brake distribution",1,210,1.5,90,1,345.0,0
+stud,planning,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,1,280,0
+stud,planning,guarded support and arm arrest interfaces,1,260,2,90,1,440,0
+stud,planning,owner assembly supplies and inspection setup,1,75,1,90,1,165,0
+stud,planning,stud relay fittings and tooling,1,60,0.5,90,1,105.0,0
+stud,high,tire and wheel finish,4,95,0,90,1.7,646.0,0
+stud,high,spindle parts bearings excluded,4,90,3,90,1.7,2448.0,0
+stud,high,suspension and independent capture,4,120,1.5,90,1.7,1734.0,0
+stud,high,"stop, release proof and containment",4,200,1,90,1.7,1972.0,0
+stud,high,"frame machining, hardware and inspection",1,180,5,90,1.7,1071.0,0
+stud,high,battery docking hardware and cold transfer support,2,155,1.5,90,1.7,986.0,0
+stud,high,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,1.7,799.0,0
+stud,high,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,1.7,960.5,0
+stud,high,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,1.7,1062.5,0
+stud,high,"CAN harness, cable and independent motor isolator",4,75,0.5,90,1.7,816.0,0
+stud,high,"dump element, PT sensor and backup trip",3,55,0.75,90,1.7,624.75,0
+stud,high,"arm board, head loom and brake distribution",1,210,1.5,90,1.7,586.5,0
+stud,high,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,1.7,476.0,0
+stud,high,guarded support and arm arrest interfaces,1,260,2,90,1.7,748.0,0
+stud,high,owner assembly supplies and inspection setup,1,75,1,90,1.7,280.5,0
+stud,high,stud relay fittings and tooling,1,60,0.5,90,1.7,178.5,0
+PCB,lean,tire and wheel finish,4,95,0,90,0.65,247.0,0
+PCB,lean,spindle parts bearings excluded,4,90,3,90,0.65,936.0,0
+PCB,lean,suspension and independent capture,4,120,1.5,90,0.65,663.0,0
+PCB,lean,"stop, release proof and containment",4,200,1,90,0.65,754.0,0
+PCB,lean,"frame machining, hardware and inspection",1,180,5,90,0.65,409.5,0
+PCB,lean,battery docking hardware and cold transfer support,2,155,1.5,90,0.65,377.0,0
+PCB,lean,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,0.65,305.5,0
+PCB,lean,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,0.65,367.25,0
+PCB,lean,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,0.65,406.25,0
+PCB,lean,"CAN harness, cable and independent motor isolator",4,75,0.5,90,0.65,312.0,0
+PCB,lean,"dump element, PT sensor and backup trip",3,55,0.75,90,0.65,238.88,0
+PCB,lean,"arm board, head loom and brake distribution",1,210,1.5,90,0.65,224.25,0
+PCB,lean,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,0.65,182.0,0
+PCB,lean,guarded support and arm arrest interfaces,1,260,2,90,0.65,286.0,0
+PCB,lean,owner assembly supplies and inspection setup,1,75,1,90,0.65,107.25,0
+PCB,lean,"board, economizer and tooling",1,280,4,90,0.65,416.0,0
+PCB,planning,tire and wheel finish,4,95,0,90,1,380,0
+PCB,planning,spindle parts bearings excluded,4,90,3,90,1,1440,0
+PCB,planning,suspension and independent capture,4,120,1.5,90,1,1020.0,0
+PCB,planning,"stop, release proof and containment",4,200,1,90,1,1160,0
+PCB,planning,"frame machining, hardware and inspection",1,180,5,90,1,630,0
+PCB,planning,battery docking hardware and cold transfer support,2,155,1.5,90,1,580.0,0
+PCB,planning,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,1,470,0
+PCB,planning,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,1,565.0,0
+PCB,planning,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,1,625.0,0
+PCB,planning,"CAN harness, cable and independent motor isolator",4,75,0.5,90,1,480.0,0
+PCB,planning,"dump element, PT sensor and backup trip",3,55,0.75,90,1,367.5,0
+PCB,planning,"arm board, head loom and brake distribution",1,210,1.5,90,1,345.0,0
+PCB,planning,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,1,280,0
+PCB,planning,guarded support and arm arrest interfaces,1,260,2,90,1,440,0
+PCB,planning,owner assembly supplies and inspection setup,1,75,1,90,1,165,0
+PCB,planning,"board, economizer and tooling",1,280,4,90,1,640,0
+PCB,high,tire and wheel finish,4,95,0,90,1.7,646.0,0
+PCB,high,spindle parts bearings excluded,4,90,3,90,1.7,2448.0,0
+PCB,high,suspension and independent capture,4,120,1.5,90,1.7,1734.0,0
+PCB,high,"stop, release proof and containment",4,200,1,90,1.7,1972.0,0
+PCB,high,"frame machining, hardware and inspection",1,180,5,90,1.7,1071.0,0
+PCB,high,battery docking hardware and cold transfer support,2,155,1.5,90,1.7,986.0,0
+PCB,high,"lockable isolation, voltage-match, bleed and interlock hardware",2,145,1,90,1.7,799.0,0
+PCB,high,"safety chain, sensing, monitored relay and proof",1,430,1.5,90,1.7,960.5,0
+PCB,high,"branch protection, supervision, filtering and DC cut",5,80,0.5,90,1.7,1062.5,0
+PCB,high,"CAN harness, cable and independent motor isolator",4,75,0.5,90,1.7,816.0,0
+PCB,high,"dump element, PT sensor and backup trip",3,55,0.75,90,1.7,624.75,0
+PCB,high,"arm board, head loom and brake distribution",1,210,1.5,90,1.7,586.5,0
+PCB,high,"thermal spreaders, airflow, hardware and barriers",1,190,1,90,1.7,476.0,0
+PCB,high,guarded support and arm arrest interfaces,1,260,2,90,1.7,748.0,0
+PCB,high,owner assembly supplies and inspection setup,1,75,1,90,1.7,280.5,0
+PCB,high,"board, economizer and tooling",1,280,4,90,1.7,1088.0,0

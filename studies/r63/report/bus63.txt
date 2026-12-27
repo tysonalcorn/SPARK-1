@@ -1,0 +1,21 @@
+72 profiles checked over 360 pack cases
+stock 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 722.46:743.70 960.97:991.60 2183.46:1986.87
+metered 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 682.70:743.70 908.22:991.60 2041.94:1986.87
+hold 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 682.70:827.84 908.22:1103.79 2041.94:2228.45
+road 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 682.70:806.63 908.22:1075.50 2041.94:2167.67
+cold 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 739.87:878.23 984.32:1170.97 2207.73:2330.09
+pcb 130 kg, separate pairs, 3h / 4h / 24-room, utility:traction Wh 650.32:711.32 865.05:948.43 1957.51:1902.44
+stock pairs,min with one wait,min if each leg waits 4 658.05 748.05
+metered pairs,min with one wait,min if each leg waits 4 644.38 734.38
+high pairs,min with one wait,min if each leg waits 4 658.05 748.05
+road pairs,min with one wait,min if each leg waits 4 658.05 748.05
+pcb pairs,min with one wait,min if each leg waits 4 644.38 734.38
+cold pairs,min with one wait,min if each leg waits 5 714.71 834.71
+Stress branches 1920 simultaneous pass 148 / 960
+44V, .2 ohm, 242W arm, 20Nm comparison A 699.54747243 W 40.5496767 V
+44V, .2 ohm, 242W arm, 20Nm comparison B 446.02378118 W 41.86945504 V
+L39 larger brake, same challenge at 18W control. Additional rail margin assumed zero.
+Utility input 716.477 W. Guard headroom -7.727 W. Bus 40.4582 V. Max R 0.1978 ohm.
+Hourly 25 W yaw allowance. Size 90 and 100 average electrical deltas W 9.235 10.88
+Illustrative sample: 1355.4 Wh x .544 = 737.34 Wh. Metered 3h at 130kg limiting margin -6.36 Wh.
+No parallel pack, no automatic recharge or actual operation assumed.

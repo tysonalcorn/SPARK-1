@@ -1,0 +1,45 @@
+S58-R.zip efdd3e62f127a0d4f6f716a60b533c89aad314b389becd2be15fb366b5b830c9
+2242 installed, lower checked 146
+RF down
+16 axial wheel stations with washer and retainer absent. Obstructions 14 ['P9_R_back0', 'P9_R_back2', 'P9_R_back3', 'P9_R_lid1', 'P9_R_lid2', 'P9_R_lid3', 'P9_R_stop1', 'P9_R_stop2', 'P9_R_stop3', 'W9_R_cap', 'W9_R_halo', 'W9_R_hub', 'W9_R_nose_door', 'W9_R_socket']
+count 11 kg 5.1824 blocked [] / 11 []
+axial access projected 6 blocked 0 /4 []
+axial access projected 25 blocked 4 /4 [['LF_motor']]
+LF down
+16 axial wheel stations with washer and retainer absent. Obstructions 14 ['P9_L_back0', 'P9_L_back2', 'P9_L_back3', 'P9_L_lid1', 'P9_L_lid2', 'P9_L_lid3', 'P9_L_stop1', 'P9_L_stop2', 'P9_L_stop3', 'W9_L_cap', 'W9_L_halo', 'W9_L_hub', 'W9_L_nose_door', 'W9_L_socket']
+count 11 kg 5.1824 blocked [] / 11 []
+axial access projected 6 blocked 0 /4 []
+axial access projected 25 blocked 4 /4 [['RF_motor']]
+RB down
+16 axial wheel stations with washer and retainer absent. Obstructions 2 ['W9_R_heel_tab', 'W9_R_tail_door']
+count 11 kg 5.1824 blocked [] / 11 []
+axial access projected 6 blocked 0 /4 []
+axial access projected 25 blocked 4 /4 [['LB_motor']]
+LB down
+16 axial wheel stations with washer and retainer absent. Obstructions 2 ['W9_L_heel_tab', 'W9_L_tail_door']
+count 11 kg 5.1824 blocked [] / 11 []
+axial access projected 6 blocked 0 /4 []
+axial access projected 25 blocked 4 /4 [['RB_motor']]
+drive tray dropping with both railP after nuts and halo ties removed
+count 10 kg 8.329 blocked [] / 11 []
+rods retained, traveling parts 10 kg 8.329
+1 mm down, shift 0.0 yaw 0.0 hangers struck 0
+1 mm down, shift 0.34 yaw 0 hangers struck 0
+1 mm down, shift 0.36 yaw 0 hangers struck 0
+1 mm down, shift 0.41 yaw 0 hangers struck 4
+1 mm down, shift 0 yaw 0.1 hangers struck 0
+1 mm down, shift 0 yaw 0.125 hangers struck 0
+1 mm down, shift 0 yaw 0.14 hangers struck 4
+rods retained, traveling parts 14 kg 8.5472
+1 mm down, shift 0.0 yaw 0.0 hangers struck 0
+1 mm down, shift 0.34 yaw 0 hangers struck 0
+1 mm down, shift 0.36 yaw 0 hangers struck 4
+1 mm down, shift 0.41 yaw 0 hangers struck 4
+1 mm down, shift 0 yaw 0.1 hangers struck 0
+1 mm down, shift 0 yaw 0.125 hangers struck 4
+1 mm down, shift 0 yaw 0.14 hangers struck 4
+LF nominal key exceeds bore roof by 0.7 mm. Through-rectangle excess 257.6 mm3
+LB nominal key exceeds bore roof by 0.7 mm. Through-rectangle excess 257.6 mm3
+RF nominal key exceeds bore roof by 0.7 mm. Through-rectangle excess 257.6 mm3
+RB nominal key exceeds bore roof by 0.7 mm. Through-rectangle excess 257.6 mm3
+Positive-volume threshold 0.0001 mm3. No floor, connector, handling, dynamic load or tool credit.

@@ -1,0 +1,29 @@
+group,count,kg_R,parent,ids,release
+HG100,4,6.8,M,RF_motor LF_motor RB_motor LB_motor,0
+6205,8,1.0400000000000014,B,RF_bearing0 RF_bearing1 LF_bearing0 LF_bearing1 RB_bearing0 RB_bearing1 LB_bearing0 LB_bearing1,0
+spacer8,4,0.0777310824261166,TBD / hardware or TR,RF_inner LF_inner RB_inner LB_inner,0
+spacer2,4,0.01943277060652915,TBD / hardware or TR,RF_out LF_out RB_out LB_out,0
+stub,4,1.3165034630105135,S,RF_stub LF_stub RB_stub LB_stub,0
+key,4,0.09244159999999998,TBD / hardware or TR,RF_key LF_key RB_key LB_key,0
+459719,4,9.252000000000011,W,RF_tire LF_tire RB_tire LB_tire,0
+washer40,4,0.11290331705013222,TBD / hardware or TR,RF_keeper LF_keeper RB_keeper LB_keeper,0
+lowM8,4,0.04660630669807997,TBD / hardware or TR,RF_retainer LF_retainer RB_retainer LB_retainer,0
+crush6,20,0.34521022993471706,TBD / hardware or TR,RF_tube0 RF_tube1 RF_tube2 RF_tube3 LF_tube0 LF_tube1 LF_tube2 LF_tube3 RB_tube0 RB_tube1 RB_tube2 RB_tube3 LB_tube0 LB_tube1 LB_tube2 LB_tube3 J-1_-1_tube J-1_1_tube J1_-1_tube J1_1_tube,0
+M6x65,16,0.2834516818108083,TBD / hardware or TR,RF_mount0 RF_mount1 RF_mount2 RF_mount3 LF_mount0 LF_mount1 LF_mount2 LF_mount3 RB_mount0 RB_mount1 RB_mount2 RB_mount3 LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+bearing_block,4,1.9718688631125363,H,RF_housing LF_housing RB_housing LB_housing,0
+crush8,8,0.34231625195921656,TBD / hardware or TR,J-1_-1_-1tube J-1_-1_1tube J-1_1_-1tube J-1_1_1tube J1_-1_-1tube J1_-1_1tube J1_1_-1tube J1_1_1tube,0
+M8x115,8,0.425381782450594,TBD / hardware or TR,J-1_-1_-1tie J-1_-1_1tie J-1_1_-1tie J-1_1_1tie J1_-1_-1tie J1_-1_1tie J1_1_-1tie J1_1_1tie,0
+nut8,12,0.06336359942973875,TBD / hardware or TR,J-1_-1_-1nut J-1_-1_1nut J-1_1_-1nut J-1_1_1nut J1_-1_-1nut J1_-1_1nut J1_1_-1nut J1_1_1nut hnut01 hnut0-1 hnut11 hnut1-1,0
+riser,4,0.03420796297138229,TBD / hardware or TR,J-1_-1_seat J-1_1_seat J1_-1_seat J1_1_seat,0
+M6x75,4,0.07958116528939528,TBD / hardware or TR,J-1_-1_table J-1_1_table J1_-1_table J1_1_table,0
+nut6,4,0.009157528419893299,TBD / hardware or TR,J-1_-1_nut J-1_1_nut J1_-1_nut J1_1_nut,0
+B30,1,6.0,BP,D58_pack,0
+M5up,4,0.03248274214048475,TBD / hardware or TR,Pclip01 Pclip0-1 Pclip11 Pclip1-1,0
+drop,4,0.21819470275547134,TBD / hardware or TR,lift01 lift0-1 lift11 lift1-1,0
+crushShort,4,0.0855790629898042,TBD / hardware or TR,liftsleeve01 liftsleeve0-1 liftsleeve11 liftsleeve1-1,0
+M8x150,4,0.2679326564460199,TBD / hardware or TR,hbolt01 hbolt0-1 hbolt11 hbolt1-1,0
+cross28,2,1.0943745148416293,TBD / hardware or TR,railP0 railP1,0
+strap24,2,0.31846284991765356,TBD / hardware or TR,strap0 strap1,0
+pan,1,0.8836881802673416,TBD / hardware or TR,D58_base,0
+rail463,2,1.4657485245164126,R,R-1 R1,0
+cross336,2,1.0757794738992827,R,C-1 C1,0

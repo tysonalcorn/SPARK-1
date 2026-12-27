@@ -1,0 +1,21 @@
+bay 19 valid STEP solids, listed extents within 0.001 mm
+grip 3 valid STEP solids, listed extents within 0.001 mm
+leads 3 valid STEP solids, listed extents within 0.001 mm
+S57.zip 2068
+installed replacing roof 0 positive pairs 0 mm3 sum 
+converter alone 0 positive pairs 0 mm3 sum 
+air and terminal reserves 0 positive pairs 0 mm3 sum 
+RSD100C5 box same center no terminals 0 positive pairs 0 mm3 sum 
+39 moving items. Removed from obstacles 25
+rise 0 angles [0] blocked of 17 []
+rise 0 angles [-0.35, 0.35] blocked of 6 [(-0.35, 0, 7), (-0.35, 80, 7), (-0.35, 150, 5), (0.35, 0, 7)]
+rise 1.25 angles [-0.35, 0.35] blocked of 8 []
+rise 1.25 angles [-0.45, 0.45] blocked of 8 []
+offset -2 mm 0/8/16/24/26 withdrawal overlaps [0, 0, 0, 0, 0]
+offset 0 mm 0/8/16/24/26 withdrawal overlaps [0, 0, 0, 0, 0]
+offset 2 mm 0/8/16/24/26 withdrawal overlaps [0, 0, 0, 0, 0]
+S55.zip 2471
+installed replacing roof 14 positive pairs 125342.89 mm3 sum D_back,D_bridge1,D_fixed,D_load,D_mount320.8,D_upperpad1,charge_tail,pack_in_foam
+converter alone 6 positive pairs 110174.06 mm3 sum D_back,D_fixed,D_load,D_mount320.8,charge_tail,pack_in_foam
+air and terminal reserves 9 positive pairs 142405.37 mm3 sum D_back,D_fixed,D_fork,D_load,D_lock269,charge_capped,charge_tail,pack_in_foam
+RSD100C5 box same center no terminals 7 positive pairs 225174.49 mm3 sum D_back,D_fixed,D_load,D_mount320.8,charge_capped,charge_tail,pack_in_foam

@@ -1,0 +1,54 @@
+Upper kg and CG mm: 87.049311 15.9708 -49.1452 412.7125
+Lower kg and CG mm: 33.754400 -10.7591 -0.0 90.8988
+D2 kg and CG mm: 120.803711 8.5021 -35.4133 322.7928
+No vault credit kg and CG mm: 129.219000 7.4229 -18.7818 319.709
+D2, guard and sizing increments together (same hardware not proved) kg 138.019
+D2 RF removed: outside mm static/dynamic 37.504 55.009
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.386 359.049 264.927 0.271
+Ideal backup RF reaction band at mu=.2, N 224.91 324.76 remaining width 99.84
+Aft-only feasibility needs mu >= 0.1565
+Right side brake loss: yaw demand Nm 21.926
+D2_reach RF removed: outside mm static/dynamic 47.618 65.25
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.386 359.049 240.753 0.298
+Ideal backup RF reaction band at mu=.2, N 266.79 324.76 remaining width 57.97
+Aft-only feasibility needs mu >= 0.1722
+Right side brake loss: yaw demand Nm 21.926
+sizing_only RF removed: outside mm static/dynamic 34.958 51.647
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.726 381.701 286.261 0.267
+Ideal backup RF reaction band at mu=.2, N 226.55 345.24 remaining width 118.69
+Aft-only feasibility needs mu >= 0.1526
+Right side brake loss: yaw demand Nm 23.309
+G60 park RF removed: outside mm static/dynamic 27.456 45.321
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.154 343.586 252.988 0.272
+Ideal backup RF reaction band at mu=.2, N 188.04 310.77 remaining width 122.73
+Aft-only feasibility needs mu >= 0.1474
+Right side brake loss: yaw demand Nm 21.165
+G60 reach RF removed: outside mm static/dynamic 37.422 55.413
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.154 343.586 230.27 0.298
+Ideal backup RF reaction band at mu=.2, N 229.92 310.77 remaining width 80.85
+Aft-only feasibility needs mu >= 0.1619
+Right side brake loss: yaw demand Nm 21.165
+G60 excluded option USD references, TBD lines 2327.08 0
+G60 existing_profile_reference USD references, TBD lines 70.00 0
+G60 fixture only USD references, TBD lines 101.59 0
+G60 frame USD references, TBD lines 403.91 1
+G60 open USD references, TBD lines 0 6
+G60 rack USD references, TBD lines 84.9 4
+G60 rolling USD references, TBD lines 1495.04 3
+At 2% grade + .05g, adverse extended CG shift from allocation grid:
+D2_reach +24 -24 RF removed: outside mm static/dynamic 81.387 99.019
+RF free: right rear design Nm, minimum right rear N at mu=.2, product allocation N, required mu 5.875 391.638 214.742 0.365
+Ideal backup RF reaction band at mu=.2, N 404.86 354.23 remaining width -50.63
+Aft-only feasibility needs mu >= 0.2297
+Right side brake loss: yaw demand Nm 23.916
+Motor reference delta USD 895.6
+Four roof excesses mm 0.7 single-key excess volume 257.6 mm3
+Opposed nominal/min gap mm 17.8 13.8
+Square face corner radial pitch displacement mm 0.1414
+Outer and inner ratios 2.7174 -1.7174
+Illustrative 2100 N vertical plus 25 Nm wheel torque: outer reaction N 5778.0
+Gear product and 25 Nm ceiling at 35 rpm (Nm, W) 30.55 91.63
+Wheel travel at 2.4 degrees play (mm) 3.142
+S58 selected price references only, USD 603.08
+Industrial reference incl cables USD 4884 5752
+No procurement, braking, payload or release credit.

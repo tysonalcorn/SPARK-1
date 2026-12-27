@@ -1,0 +1,31 @@
+scope,item,installed,unit,supply,order_multiple,stock_units,stock_lot_price,currency,stock_extension,url_or_reference,limit,as_of,release
+P39 support only,SKF 6008-2Z,2,each,buy,1,2,53.3,USD,106.6,https://us.rs-online.com/product/skf/6008-2z/73219805/,Only one available at retrieval. Two required. No substitutions.,2026-12-26 MT,0
+P39 support only,SKF KM 8 slotted locknut,1,each,buy,5,5,137.55,USD,137.55,https://us.rs-online.com/product/skf/km-8/73231779/,27.51 each. Five minimum. Backorder.,2026-12-26 MT,0
+P39 support only,SKF MB 8 tab washer,1,each,buy,5,5,35.9,USD,35.9,https://us.rs-online.com/product/skf/mb-8/73231823/,7.18 each. Five minimum. Backorder. Replacement policy open.,2026-12-26 MT,0
+P39 support only,axle39,1,each,machine,1,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining",2026-12-26 MT,0
+P39 support only,shell39,1,each,machine,1,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining",2026-12-26 MT,0
+P39 support only,fixed_cap39,1,each,machine,1,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining",2026-12-26 MT,0
+P39 support only,sleeve39,1,each,machine,1,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining",2026-12-26 MT,0
+P39 support only,abutment39,1,each,machine,1,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining",2026-12-26 MT,0
+P39 support only,M4x16 ISO 4762 3 AF retainer,8,each,buy,1,TBD,TBD,TBD,TBD,P39.step,"Nominal screw envelope. Grade, length, clamp and backing still open",2026-12-26 MT,0
+P39 support only,M6x16 lower mounting screws,6,each,reuse candidate,carry,TBD,TBD,TBD,TBD,pairtools39.csv,Carry. Check deck engagement and tool reach,2026-12-26 MT,0
+K39 retention only,R39 underside rib rail,1,each,machine,1,TBD,TBD,TBD,TBD,K39.step,Replaces annular rail. Structural alloy and finish TBD,2026-12-26 MT,0
+K39 retention only,jaw,4,each,machine,1,TBD,TBD,TBD,TBD,K39.step,"7075 plate study, grain and mill certificates required",2026-12-26 MT,0
+K39 retention only,lid,4,each,machine,1,TBD,TBD,TBD,TBD,K39.step,"7075 plate study, grain and mill certificates required",2026-12-26 MT,0
+K39 retention only,M5x20 ISO 4762 12.9,8,each,buy,10,10,3.7,EUR,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,Lid screws only. VAT included. Does not fix lower bolts.,2026-12-26 MT,0
+K39 retention only,M5 tiefoot,8,each,reuse rejected,carry,TBD,TBD,TBD,TBD,signed39.csv,two per old foot. Actual grade not certified. Fails 8.8 proof comparison,2026-12-26 MT,0
+link gauge only,M4x14 DIN912 A4,3,each,buy,10,10,8.45,EUR,8.45,https://www.screw-express.com/machine-screw-socket-head-hexagon-recess-full-thread-stainless-steel-a4-din-912/28562-machine-screw-socket-head-m4x14-full-thread-hexagon-socket-3-stainless-steel-a4-3663072204614.html,VAT included. Unverified against final flange and locking hardware.,2026-12-26 MT,0
+link gauge only,ME1221-P0604-S03 with 400 mm specification,1,each,buy,1,TBD,TBD,TBD,TBD,https://www.moflon.com/pdf/me1221.pdf,Not orderable as drawn. Family and custom cable only.,2026-12-26 MT,0
+link gauge only,M4 locknut plus washer,3,each,reuse candidate,carry,TBD,TBD,TBD,TBD,link39.step,"Retain 3 paired locations only, thread class open",2026-12-26 MT,0
+reference only,THK RU66UUCC0 / 261700661100000,1,each,buy,1,1,783.03,USD,783.03,https://www.acorn-ind.co.uk/p/thk/cross-roller-bearing/ru66uucc0-thk/,"Dollar display, currency assumed USD, tax and delivered quote unknown. Replaced in P39.",2026-12-26 MT,0
+reference only,Oriental DGM130R-AZMK,1,each,buy,1,1,2639,USD,2639,https://catalog.orientalmotor.com/item/egories-shop-online-components-actuator-components/dgii-az-closed-loop-absolute-rotary-actuators/dgm130r-azmk,Reject including brake. Add separate driver and required cable only for comparison,2026-12-26 MT,0
+reference only,AZD-KED2,1,each,buy,1,1,619,USD,619,https://catalog.orientalmotor.com/item/egories-shop-online-components-actuator-components/dgii-az-closed-loop-absolute-rotary-actuators/dgm130r-azmk,Only for rejected DGM comparison,2026-12-26 MT,0
+reference only,Harmonic Drive SHA25A-SG 51 B,1,each,buy,1,TBD,TBD,TBD,TBD,https://www.harmonicdrive.net/_hd/content/DOCUMENTS1/SHASGANDCGMANUAL.pdf,Rejected before pricing. No substitute,2026-12-26 MT,0
+side drive excluded,Pololu 5121,1,each,buy,1,1,29.95,USD,29.95,https://www.pololu.com/product/5121,Candidate for drive sizing only. Connector excluded.,2026-12-26 MT,0
+side drive excluded,TOK TLEU1-618-30W,1,each,buy,1,TBD,TBD,TBD,TBD,https://torquelimiter-tok-inc.com/products/tleu1-618-30w/,30 mNm. No adverse upper bound demonstrated,2026-12-26 MT,0
+side drive excluded,Output brake and controller,TBD,lot,buy,TBD,TBD,TBD,TBD,TBD,DECISION.md,"No selected product. Include isolation, suppression, independent speed monitor and protection",2026-12-26 MT,0
+unresolved,Secondary reaction into separate frame member,TBD,lot,define,TBD,TBD,TBD,TBD,TBD,README.md,,2026-12-26 MT,0
+unresolved,Motor and brake output hardware,TBD,lot,define,TBD,TBD,TBD,TBD,TBD,README.md,,2026-12-26 MT,0
+unresolved,"Wiring, harness connectors, shields and strain relief",TBD,lot,define,TBD,TBD,TBD,TBD,TBD,README.md,,2026-12-26 MT,0
+unresolved,"Gravity-safe handling, alignment, retention and test fixture",TBD,lot,define,TBD,TBD,TBD,TBD,TBD,README.md,,2026-12-26 MT,0
+unresolved,"Machining, inspection, finishes, assembly and qualification",TBD,lot,define,TBD,TBD,TBD,TBD,TBD,README.md,,2026-12-26 MT,0
