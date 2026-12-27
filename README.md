@@ -15,21 +15,22 @@
 
 ## Current engineering status · December 26, 2026
 
-The latest independently reviewed engineering is **[R68](https://github.com/tysonalcorn/SPARK-1/tree/research/r68-reviewed-studies/studies/r68)**. The CAD, BOM and renders on the main branch are a coherent **parked S30 reference**, not the latest integrated prototype or an order list. Ongoing research is published separately so incompatible experimental parts are not mixed into that reference.
+The latest independently reviewed engineering is **[R69](https://github.com/tysonalcorn/SPARK-1/tree/research/r69-reviewed-studies/studies/r69)**. This review includes [original door-grip and rotating-head diagnostic CAD](https://github.com/tysonalcorn/SPARK-1/blob/research/r69-reviewed-studies/studies/r69/GEOMETRY.md): four loose STEP models, construction inputs and reproducible checks. These are documented failed-fit and restraint studies, not fabrication files. The CAD, BOM and renders on main remain the coherent **parked S30 reference**; research configurations are not interchangeable with it.
 
 | Workstream | Latest reviewed result |
 |---|---|
-| Chassis | Keep the 629.7 mm (approximately 25-inch) width. A 28-inch alternative improves the modeled worst wheel-loss margin by only 2.15 mm while losing 39.56 mm of doorway clearance per side. |
-| Wheel modules | S63-P's inboard service interface and G66B's integrated wheel packaging are under study; independent load-side braking, retention and combined tolerance checks remain open. |
-| Head and expression | Keep the independently moving camera/LED eye, expressive antenna and continuous-yaw goal. Powered yaw and independent restraint are not yet qualified. |
-| Battery and survey | G66B's three-hour mixed-use model is short 75.52 Wh of traction energy; a 24-room multi-floor survey reaches modeled reserve after about 125 of 469 minutes. Larger packs, independent retention and safe controlled stopping remain under review. |
-| Home assembly | 26 exterior panels have current offline Creator 5 Pro plate records. Actual print, fit, loading and assembly still require validation. |
+| Chassis | Keep 629.7 mm (approximately 25 inches) width. The [R68 review](https://github.com/tysonalcorn/SPARK-1/tree/research/r68-reviewed-studies/studies/r68) confirms that widening to 28 inches offers little modeled wheel-loss stability gain and sacrifices doorway clearance. |
+| Wheel modules | Retain the inboard service packaging reference. G68 finds no complete source-rated retained wheel and load-side brake; threshold and single-fault stopping remain unresolved. |
+| Door and arm | All 160 modeled manual opening paths collide; a compliant articulated grip and fully connected open/pass/release/re-latch path are being studied. Original diagnostic CAD is available in R69. |
+| Head and expression | The independent camera eye, 56-LED iris, shutter, antenna and continuous-yaw goal remain intact. Original L46 restraint geometry is available, but combined rail-loss loading, sustained fault stopping and monitored power fail. |
+| Battery and survey | G66B's modeled mild three-hour traction deficit is about 76 Wh. The compared G67 driver cannot directly accept the fully charged battery voltage; a regulated study remains unqualified. Full 24-room autonomous capture is still the benchmark, not proven. |
+| Home assembly | The 26 exterior panel designs have digital Creator 5 Pro plate records. Actual print strength, service, handling and assembly need validation. |
 
-**Current BOM and price comparisons:** [R68 cost reconciliation and alternatives](https://github.com/tysonalcorn/SPARK-1/tree/research/r68-reviewed-studies/studies/r68#alternatives-and-cost-boundaries) · [Home-assembly scope](https://github.com/tysonalcorn/SPARK-1/blob/research/r68-reviewed-studies/studies/r68/report/home68.md) · [Reviewed source register](https://github.com/tysonalcorn/SPARK-1/blob/research/r68-reviewed-studies/studies/r68/scope.csv).
+**Current BOM and price comparisons:** [R69 cost and mass ledger](https://github.com/tysonalcorn/SPARK-1/blob/research/r69-reviewed-studies/studies/r69/report/ledger69.md) · [R68 home-assembly scope](https://github.com/tysonalcorn/SPARK-1/blob/research/r68-reviewed-studies/studies/r68/report/home68.md) · [Reviewed source register](https://github.com/tysonalcorn/SPARK-1/blob/research/r69-reviewed-studies/studies/r69/scope.csv).
 
-S63-P with supported L42 (parked only) is $12,984.56–15,614.56 plus CNY 9,116 and EUR 3.70 in partial installed-cost references, with 55 unresolved rows. G66B with L44 is a separate conditional comparison: $7,556.31 plus CNY 9,116 purchase references are included in its $13,555.25–20,345.25 partial installed estimate; 85 entries remain unresolved or shared. Do not add these alternative estimates together or treat them as complete supplier quotes. The main [BOM](BOM.csv) remains the traceable S30 baseline until a coherent new assembly and purchasing register are independently reviewed.
+The G66B comparison is **$13,685.25–20,475.25 + CNY 9,116**, with 85 unresolved entries. The quoted purchase-reference portion is $7,686.31 + CNY 9,116, already included in the partial estimate. S63-P with supported L42 remains a different parked-only comparison: $12,984.56–15,614.56 + CNY 9,116 and EUR 3.70, with 55 unresolved scopes. These are planning comparisons, not complete supplier quotes or an ordering list. Do not add alternatives together. The main [BOM](BOM.csv) remains the traceable S30 baseline until a coherent updated assembly and purchasing register are independently reviewed.
 
-[Browse all research branches](https://github.com/tysonalcorn/SPARK-1/branches) · [Latest published review and replay instructions](https://github.com/tysonalcorn/SPARK-1/blob/research/r68-reviewed-studies/studies/r68/report/REPLAY.md). No procurement, fabrication or powered operation is released.
+[Browse all research branches](https://github.com/tysonalcorn/SPARK-1/branches) · [Latest replay instructions](https://github.com/tysonalcorn/SPARK-1/blob/research/r69-reviewed-studies/studies/r69/report/REPLAY.md). No procurement, fabrication or powered operation is released.
 
 ## What it takes to move a small box
 
