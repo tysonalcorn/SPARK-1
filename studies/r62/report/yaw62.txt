@@ -1,0 +1,18 @@
+R62 L38 dual brake comparison only. Annuli, share 0.5, no release.
+Guide onset, 17 ms drive, 20 ms onset, 13 ms rise at 5.4 rpm, 5.94135 deg
+Two ideal paths, 5.4 rpm: onset margin 29.33 microseconds
+Hot onset 35 ms, 8.8 Nm, degrees at 0 / 0.5 / 5.4 rpm: 11.9396 / 12.1835 / 14.6355
+Hot onset 35 ms, 11 Nm, degrees at 0 / 0.5 / 5.4 rpm: 10.4934 / 10.7066 / 12.8406
+Hot onset 35 ms, 17.6 Nm, degrees at 0 / 0.5 / 5.4 rpm: 8.7132 / 8.8906 / 10.6532
+Hot onset 35 ms, 22 Nm, degrees at 0 / 0.5 / 5.4 rpm: 8.1623 / 8.3297 / 9.9895
+Minimum aggregate hot torque for 10 deg at 5.4 rpm 21.9131 Nm of 22 ideal
+Offset 207.70 mm vs 95.5 mm radius. One corner lost:
+  compression peak 668.68 N, opposite reverse peak 623.14 N
+Closure collision pairs 13
+8 W controls, 16.8 V hold 22.33 W, pickup 37.71 W vs 25 W
+  44 V / 200 mOhm V1 636.88 W, 40.884 V, 15.578 A
+18 W controls, 16.8 V hold 34.83 W, pickup 50.21 W vs 25 W
+  44 V / 200 mOhm V1 652.72 W, 40.800 V, 15.998 A
+8 W controls, 0.7 rated current target caps coil R at 76.39 ohm vs nominal 61.94 ohm. At 16.8 V, +8% R gives 0.644 rated current.
+U30 XINK trim 112.9204 kg, dual partial 113.2140 kg, margin after reversing 8.415 kg credit 6.3710 kg
+V1 X100M upper only trim 118.7494 kg, dual partial 119.0431 kg, margin after reversing 8.415 kg credit 0.5419 kg

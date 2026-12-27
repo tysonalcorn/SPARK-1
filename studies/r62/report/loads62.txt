@@ -1,0 +1,23 @@
+M56 L32 carried 84.1324 kg. Reach bend 52.760 Nm.
+  level, RF pad lost: reference pattern 320.3 N, full 470 square 157.3 N opposite tie tension
+  contact, RF pad lost: reference pattern 390.6 N, full 470 square 190.3 N opposite tie tension
+  static2g, RF pad lost: reference pattern 640.5 N, full 470 square 314.7 N opposite tie tension
+S57 L37 credited: reach mass 85.927 kg, base included 113.927, B30 slack 14.073, hypothetical V1 slack +8.244 kg
+  dead: deck bend 53.31 Nm, abs yaw 0.00 Nm, line uplift 0.0 N, RF pedestal lost opposite group 377.5 N
+  handle: deck bend 72.21 Nm, abs yaw 13.39 Nm, line uplift 0.0 N, RF pedestal lost opposite group 551.6 N
+  retained: deck bend 113.33 Nm, abs yaw 20.10 Nm, line uplift 275.9 N, RF pedestal lost opposite group 928.2 N
+S57 L37 withheld: reach mass 94.342 kg, base included 122.342, B30 slack 5.658, hypothetical V1 slack -0.171 kg
+  dead: deck bend 39.94 Nm, abs yaw 0.00 Nm, line uplift 0.0 N, RF pedestal lost opposite group 309.1 N
+  handle: deck bend 59.47 Nm, abs yaw 13.03 Nm, line uplift 0.0 N, RF pedestal lost opposite group 483.8 N
+  retained: deck bend 105.55 Nm, abs yaw 18.16 Nm, line uplift 250.6 N, RF pedestal lost opposite group 888.0 N
+S57 L37 rated_test: reach mass 100.000 kg, base included 128.000, B30 slack 0.000, hypothetical V1 slack -5.829 kg
+  dead: deck bend 56.35 Nm, abs yaw 0.00 Nm, line uplift 0.0 N, RF pedestal lost opposite group 435.9 N
+  handle: deck bend 76.20 Nm, abs yaw 13.29 Nm, line uplift 0.0 N, RF pedestal lost opposite group 615.6 N
+  retained: deck bend 126.52 Nm, abs yaw 19.92 Nm, line uplift 345.8 N, RF pedestal lost opposite group 1061.8 N
+AIR_center: payload slack with S57 upper, credit withheld -14.34 kg. G57 16-item screening clashes 16.
+MINI3_center: payload slack with S57 upper, credit withheld 25.66 kg. G57 16-item screening clashes 16.
+ARan_center: payload slack with S57 upper, credit withheld 55.66 kg. G57 16-item screening clashes 16.
+LD90_center: payload slack with S57 upper, credit withheld -4.34 kg. G57 16-item screening clashes 16.
+X1_center: payload slack with S57 upper, credit withheld 5.66 kg. G57 16-item screening clashes 12.
+W1_center: payload slack with S57 upper, credit withheld 5.66 kg. G57 16-item screening clashes 16.
+W2_center: payload slack with S57 upper, credit withheld 5.66 kg. G57 16-item screening clashes 16.

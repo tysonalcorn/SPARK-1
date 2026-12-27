@@ -1,0 +1,26 @@
+R62 EE60 digital bounds only. Frozen load aggregates, no dispatch credit.
+Wh available  U30 783.36  V1 817.20  V2 at 55/45 1485.81
+
+8 W controls. Upper-only U30/V1 and separate shared-bank V2.
+mixed3 U30 demand 657.47 Wh, margins U30 +125.89 V1 +153.72 V2 +34.28 Wh, OEM single 2170.1 Wh nominal
+  U30 at 70% health +27.97 Wh, minimum health 67.14%, V2 maximum sustained fraction 56.30%
+mixed4 U30 demand 874.17 Wh, margins U30 -90.81 V1 -64.97 V2 -449.02 Wh, OEM single 2888.4 Wh nominal
+survey U30 demand 2033.13 Wh, margins U30 -1249.77 V1 -1231.57 V2 -2629.08 Wh, OEM single 6309.7 Wh nominal
+  U30 payload 84.920 kg, unallocated after reversing 8.415 kg credit 6.665 kg
+  V1 payload 90.749 kg, unallocated after reversing 8.415 kg credit 0.836 kg
+Overlap head 55.675 W vs 25 W. OEM accessory 657.63 W. At 44 V, 200 mOhm U30 40.774 V 16.13 A, V1 40.764 V 16.18 A
+  R ceiling at 44 V to hold 40.5 V U30 215.5 or 42 V V1 127.3 mOhm
+  V2 simultaneous D needs 65.73 V at 20 A, ideal equal at 58.1 V 16.99 A each, one surviving at 58.1 V 33.98 A if unabated
+V1 home 3 returns, 150 W base/500 W net, 954.1 Wh OEM nominal, simultaneous/sequential 922.4/1039.9 min
+  tightest upper leg 38.10 Wh, minimum delivered mean 49.385 V at assumed usable Ah
+
+18 W controls. Upper-only U30/V1 and separate shared-bank V2.
+mixed3 U30 demand 703.77 Wh, margins U30 +79.59 V1 +107.42 V2 -12.02 Wh, OEM single 2264.6 Wh nominal
+  U30 at 70% health -18.33 Wh, minimum health 71.87%, V2 maximum sustained fraction 54.56%
+mixed4 U30 demand 935.90 Wh, margins U30 -152.54 V1 -126.71 V2 -510.75 Wh, OEM single 3014.5 Wh nominal
+survey U30 demand 2153.86 Wh, margins U30 -1370.50 V1 -1352.31 V2 -2749.81 Wh, OEM single 6556.3 Wh nominal
+Overlap head 68.175 W vs 25 W. OEM accessory 673.46 W. At 44 V, 200 mOhm U30 40.690 V 16.55 A, V1 40.679 V 16.60 A
+  R ceiling at 44 V to hold 40.5 V U30 210.5 or 42 V V1 124.4 mOhm
+  V2 simultaneous D needs 65.73 V at 20 A, ideal equal at 58.1 V 17.13 A each, one surviving at 58.1 V 34.25 A if unabated
+V1 home 3 returns, 150 W base/500 W net, 891.4 Wh OEM nominal, simultaneous/sequential 977.0/1102.7 min
+  tightest upper leg 12.30 Wh, minimum delivered mean 51.020 V at assumed usable Ah

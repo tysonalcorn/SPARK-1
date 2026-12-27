@@ -1,0 +1,10 @@
+D200 2317 2154
+second TU conflicts 19
+insert pairs 0 volumes mm3 []
+X sweep -20 mm solids []
+X sweep 20 mm solids []
+Y at nominal pack edges, signed X-stop engagement in Y (mm)
+[('V_side_aft0', -2.0), ('V_side_aft1', 0.0), ('V_side_fore0', -2.0), ('V_side_fore1', 0.0)]
+rise to overhead stop mm 25.0
+M56 2001 1908
+insert pairs 6 volumes mm3 [312.0, 312.0, 312.0, 312.0, 25088.0, 27488.0]

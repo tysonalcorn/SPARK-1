@@ -1,0 +1,14 @@
+S57-reservation.step cd16468467c684b2521ad6f077f25e011e2f739b4511d1ae9fca4595e43882eb
+2068 named records via manifest order
+max absolute AABB change mm 0.000000, volume mm3 0.74779
+invalid [] bounds or volume sensitivity flags [('S5_upper', 0.0, 0.74779)]
+S5_upper native valid True
+adaptive tolerance 1e-05, absolute volume difference 0.00003047 mm3
+adaptive tolerance 1e-07, absolute volume difference 0.00003047 mm3
+adaptive tolerance 1e-09, absolute volume difference 0.00003047 mm3
+nominal base yaw +0.20 deg 0 clashes none
+nominal base yaw +0.25 deg 0 clashes none
+nominal base yaw +0.50 deg 0 clashes none
+nominal base yaw +0.75 deg 0 clashes none
+nominal base yaw +1.00 deg 3 clashes G9_R_cap0,G9_R_cap1,U_aft_S53
+nominal base yaw -1.00 deg 3 clashes D_aft_lid,G9_L_cap0,G9_L_cap1

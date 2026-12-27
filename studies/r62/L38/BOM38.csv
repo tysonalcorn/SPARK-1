@@ -1,0 +1,24 @@
+scope,name,qty,unit,method,group_delta_g,source,unit_price_USD,as_of,comment,release
+C38 trim vs C37,Quarter skin,4,pieces,replace,1.7769046558424177,K38.step,TBD,2026-12-26,Keep all 8 M3 inserts and 8 buttons. Pilot geometry precedes heat insertion. Use -K38.stl only,0
+C38 trim vs C37,Backing panel,4,pieces,replace,-1.2070079971674939,K38.step,TBD,2026-12-26,Keep all 8 M3 inserts and 8 buttons. Pilot geometry precedes heat insertion. Use -K38.stl only,0
+rejected dual brake change,"Retired original actuator, land, carrier, brake, join and shaft screws",1,lot,remove if replaced,-1607.1055256607908,light_parts.csv,TBD,2026-12-26,Price credit not assigned,0
+rejected dual brake change,"Kendrion 33008148, BFK551 size 03, 24 V",2,pieces,buy,640,https://www.kendrion.com/en/productfinder/group/product/brakes/33008148,TBD,2026-12-26,"Two nominal 1 Nm holding brakes. Six M3 screws included, verify hub and flange variant",0
+rejected dual brake change,"Blank stock at 7 mm, OD177.6 ID96",3,pieces,machine,994.2124380556405,brake38.py,TBD,2026-12-26,"2700 kg/m3 full aluminum blanks. No interface web, fasteners, teeth or strength credit",0
+rejected dual brake change,End shields,2,pieces,machine,98.00067906778239,brakes38.step,TBD,2026-12-26,"Volume proxy only. Keying, hub, teeth, temper, retaining features and fixation remain open",0
+rejected dual brake change,Shaft gauges,3,pieces,machine,44.34631349102858,brakes38.step,TBD,2026-12-26,"Volume proxy only. Keying, hub, teeth, temper, retaining features and fixation remain open",0
+rejected dual brake change,Pinions at pitch,3,pieces,machine,30.804189331205638,brakes38.step,TBD,2026-12-26,"Volume proxy only. Keying, hub, teeth, temper, retaining features and fixation remain open",0
+rejected dual brake change,DDR-1560ZZ,6,pieces,buy,TBD,https://product.minebeamitsumi.com/en/product/category/bearing/miniature_small/parts/DDR1560ZZ.html,TBD,2026-12-26,"Two per pinion. Housing, static, life and shaft fit unresolved",0
+rejected dual brake change,Pololu 5121,1,pieces,buy,11,https://www.pololu.com/product/5121/specs,29.95,2026-12-26,Includes encoder. Cable excluded. Price checked against Pololu single quantity,0
+rejected dual brake change,TOK TLEU1-618-30W,1,pieces,buy,TBD,https://tok-inc.com/en/catalog/Catalog_Torquelimiters.pdf,TBD,2026-12-26,30 mNm nominal only. Dogs and retention unresolved,0
+rejected dual brake change,THN 30-4815WI,2,pieces,buy,33,https://www.tracopower.com/products/thn30wi.pdf,TBD,2026-12-26,"Isolated body branch comparison, no circuit or thermal approval",0
+rejected dual brake change,TMR 6-4812WI,1,pieces,buy,4.8,https://www.tracopower.com/tmr6wi-datasheet,TBD,2026-12-26,"Isolated body branch comparison, no circuit or thermal approval",0
+rejected dual brake change,D24V5F6,1,pieces,buy,0.6,https://www.pololu.com/product/2844/specs,8.95,2026-12-26,"Isolated body branch comparison, no circuit or thermal approval",0
+rejected dual brake change,DRV8876,1,pieces,buy,TBD,https://www.ti.com/lit/ds/symlink/drv8876.pdf,TBD,2026-12-26,"Isolated body branch comparison, no circuit or thermal approval",0
+rejected dual brake change,G7SA-2A2B DC12,2,pieces,buy,44,https://www.ia.omron.com/products/family/386/specification.html,TBD,2026-12-26,"Isolated body branch comparison, no circuit or thermal approval",0
+rejected dual brake change,Independent load path and captures,TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+rejected dual brake change,Journal support and shaft retainers,TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+rejected dual brake change,"Separate brake isolators, protection and diagnostics",TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+rejected dual brake change,"Cable glands, terminations and fuse coordination",TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+rejected dual brake change,Independent speed and rest measurement,TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+rejected dual brake change,Qualified rotary mounting and shields,TBD,pieces,define,TBD,DECISION.md,TBD,2026-12-26,Excluded from priced or mass estimates,0
+carry only,ME1221-P0604-S03,1,pieces,carry,included,https://www.moflon.com/pdf/me1221.pdf,TBD,2026-12-26,"Retain only the L37 provisional 280g allowance, verify custom Ethernet and independently dimensioned power. No qualified suffix",0

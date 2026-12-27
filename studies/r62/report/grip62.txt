@@ -1,0 +1,18 @@
+G59 six_core70_V2, 138.694216 kg. Calculations only.
+Planar 2% downhill at 0.05g, RF brake open, right grip 0.20: [0, 18, 17] /27 (4, 6 thirds, 6 fixed 200 N)
+RF vs RF+RC support absent, minimum polygon margin (mm): 15.8929 / -72.5303
+Step down 6.35 mm, departure run 30.2369 mm, axle drop 6.3653 mm
+Step down 12.70 mm, departure run 41.7578 mm, axle drop 12.7000 mm
+dr  drop     g  A  B  C B* C* mu_nom T_nom  mu_max T_max  B0 C0
++1  6.35 0.050 27  9  6  6  4 0.5356 6.0910 0.7031 7.6703  0  0
++1  6.35 0.035  -  6  3  0  0 0.4756 5.5271 0.6308 7.0520  0  0
+-1  6.35 0.050 27  0  0  0  0 0.4094 5.2047 0.5414 6.6985  0  0
+-1  6.35 0.035  -  0  0  0  0 0.3580 4.6408 0.4810 6.0802  0  0
++1 12.70 0.050 21 24 24 12 14 0.7998 8.4373 1.1593 11.1135  9  3
++1 12.70 0.035  - 18 21  9 10 0.7226 7.8021 0.9870 10.0650  6  0
+-1 12.70 0.050 27 12 15  1  4 0.5964 7.0905 0.8092 9.2815  0  0
+-1 12.70 0.035  -  9 12  0  0 0.5318 6.4552 0.7314 8.5850  0  0
+A G59 adjustable-drive passes /27. B lead brake open, C all 6.8 Nm only: minimum failures /27.
+B* and C* remove the center fraction ceiling and allow zero rear load. Values at right retain ceiling.
+B0 and C0 additionally remove the 1.5 reserve to distinguish force shortfall from lost margin.
+mu = B required floor grip. T = C required per-brake rating in Nm. A pass is inconclusive.

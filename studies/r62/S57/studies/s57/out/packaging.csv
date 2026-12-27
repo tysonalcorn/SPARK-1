@@ -1,0 +1,17 @@
+projection,exact_checks,clashes,mm3_pair_sum,release
+100M,9,0,0,0
+100M_drop,9,0,0,0
+100M_plus1,9,0,0,0
+100M_plus1.9,13,4,70.68583470577082,0
+100M_plus2Z,18,9,88669.45170351656,0
+100M_top25,83,77,1190496.0304517767,0
+HBOT20P,182,180,3985188.210959739,0
+ARan,211,211,4199543.763606462,0
+Tbot-N_233assumed,23,15,54357.606593070595,0
+travel_box_plus0,0,0,0,0
+travel_box_plus0.5,0,0,0,0
+travel_box_plus1,0,0,0,0
+travel_box_plus2,0,0,0,0
+travel_box_plus3,1,1,16832.16817707257,0
+dock_axis_-1,0,0,0,0
+dock_axis_1,12,12,98375.14683294648,0

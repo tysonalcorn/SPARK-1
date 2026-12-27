@@ -1,0 +1,31 @@
+D200 V1 signed side-stop engagement Y mm [-2.0, -2.0, 0.0, 0.0] rise to hard stop mm 25.0
+Separate initial TU case conflicts 19
+M56 V1 terminal volume deficit 52576.0 mm3, post conflicts 4
+EE60 inherited G58_70 element lost, 1803.46 W, 41.672 V, 43.277 A
+At 46 V open, 0.1 ohm, 31 A continuous ceiling delivers 1329.9 W, minimum load shed 473.6 W before margin.
+Presentation only: 8 W controls. Single OEM nameplate 6309.7 Wh. Separate V1 and OEM docks 922.4 to 1039.9 minutes hypothetical.
+Presentation only: 18 W controls. Single OEM nameplate 6556.3 Wh. Separate V1 and OEM docks 977.0 to 1102.7 minutes hypothetical.
+S57 z  45.3 mm masked 166/720 longest sampled opening 91.5 deg, forward/rear +/-30 deg masked 120/0 of 121
+S57 z  93.3 mm masked 588/720 longest sampled opening 65.5 deg, forward/rear +/-30 deg masked 120/0 of 121
+S57 z 145.3 mm masked 570/720 longest sampled opening 66.5 deg, forward/rear +/-30 deg masked 120/0 of 121
+S57 z 183.3 mm masked 350/720 longest sampled opening 100.5 deg, forward/rear +/-30 deg masked 0/0 of 121
+S57 z 214.3 mm masked 344/720 longest sampled opening 107.0 deg, forward/rear +/-30 deg masked 0/0 of 121
+S57 z 228.3 mm masked 492/720 longest sampled opening 96.5 deg, forward/rear +/-30 deg masked 89/0 of 121
+S57 100M 0 hits
+S57 100M_plus2Z 9 hits
+S57 100M_top25 77 hits
+S57 HBOT20P 180 hits
+S57 ARan 211 hits
+S57 travel_box_plus3 1 hits
+S57 dock_axis_-1 0 hits
+S57 dock_axis_1 12 hits
+S57 0.00 mm pin X error, 0/8 upright hits
+S57 0.05 mm pin X error, 0/8 upright hits
+S57 0.08 mm pin X error, 8/8 upright hits
+S57 0.15 mm pin X error, 8/8 upright hits
+Lateral motion on post center at 135 mm, 0.04 deg skew 0.09425 mm, ideal radial allowance 0.075 mm
+S57 sleeve area equivalent full-wrap length range 7.236 to 20.000 mm
+Late tools blocked 15
+seated recorded nearby pairs 597 nonzero overlaps 0
+bench recorded nearby pairs 4 nonzero overlaps 0
+late recorded nearby pairs 30 nonzero overlaps 22

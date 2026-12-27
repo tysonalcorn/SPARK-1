@@ -1,0 +1,194 @@
+id,qty,scope,disposition,reference_amount,currency,provenance,exclusion,release
+M-bush,4,6061-T6 tube OD16 ID8.8 length 38.1,remove in alternative,TBD,USD,in/lots.csv M-bush,"K registration, clamp loss, tube and bearing evidence held",0
+M-M8x55,4 each,"M8 x 55 ISO 4762 class 8.8, underhead",remove in alternative,TBD,USD,in/lots.csv M-M8x55,"No catch load approval. major OD only, retention open",0
+M-washer,4,hardened D16/8.4 x 1.6,remove in alternative,TBD,USD,in/lots.csv M-washer,"K registration, clamp loss, tube and bearing evidence held",0
+M-fork,2 each,6061-T6 nominal billet envelope 32 x 70.35 x 67,remove in alternative,TBD,USD,in/lots.csv M-fork,No catch load approval. thread pullout and fillets pending,0
+M-step,4 each,steel spacer D16/12.2 length 4.3,remove in alternative,TBD,USD,in/lots.csv M-step,No catch load approval. bearing abutment and clamping unknown,0
+M-shaft,2 each,"shoulder 12 x 50, M10 x 16, 18 x 9 head",remove in alternative,TBD,USD,in/lots.csv M-shaft,"No catch load approval. grade, retention, fit and journal qualification needed",0
+M-HTH,2 each,Blickle 467142 HTH 80x30/12-27K,remove in alternative,TBD,USD,in/lots.csv M-HTH,No catch load approval. https://www.blickle.com/product/hth-80x30-12-27k-467142,0
+T-transverse_0,2 each,"transverse 0/1, new shop bores on 236.4 x 50 x 18 stock",remove in alternative,TBD,USD,in/lots.csv T-transverse_0,"debited drill volume only, no duplicate stock",0
+T-F52_M8_0,4 each,M8x1.25 x20 socket cap 8.8,remove in alternative,TBD,USD,in/lots.csv T-F52_M8_0,"ISO 4762 geometry assumption, torque proof and alloy threads unresolved",0
+T-R52_M8_0,4 each,M8x1.25 x25 socket cap 8.8,remove in alternative,TBD,USD,in/lots.csv T-R52_M8_0,"ISO 4762 geometry assumption, torque proof and alloy threads unresolved",0
+W-face,4 ea,"flange OD124 x 10, register 92.1",remove in alternative,TBD,USD,in/lots.csv W-face,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+W-beam,4,"standoff OD16 x 68.8, check pilot",remove in alternative,TBD,USD,in/lots.csv W-beam,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+W-motorbolt,20 ea,"M6 x 20 socket, max depth 12",remove in alternative,TBD,USD,in/lots.csv W-motorbolt,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+W-bolt,16 ea,"M6 x 20 flush, verify recess standard",remove in alternative,TBD,USD,in/lots.csv W-bolt,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+W-root,8 ea,"M6 x 20 socket, verify washer and tapped fit",remove in alternative,TBD,USD,in/lots.csv W-root,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+W-washer,8 ea,"6.6/12 x 1.2 washer, verify",remove in alternative,TBD,USD,in/lots.csv W-washer,"Includes fore sets, one per mapped occurrence. Tool, threads, retention and combined joint strength open",0
+Q-_M5,8 ea,M5 x 30 socket head grip model,remove in alternative,TBD,USD,in/lots.csv Q-_M5,"Verify rail net section and thermal paths, connector plugs bundled with drive inquiry",0
+Q-_shim,8 ea,positive metal spacer ring OD10 ID5.5 x .5,remove in alternative,TBD,USD,in/lots.csv Q-_shim,"Verify rail net section and thermal paths, connector plugs bundled with drive inquiry",0
+Q-rail,2 ea,"existing lower side rails, 4 additional bores each",remove in alternative,TBD,USD,in/lots.csv Q-rail,"Verify rail net section and thermal paths, connector plugs bundled with drive inquiry",0
+H-carry31,1 set,Rail + 4 keepers + 8 pads,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-carry31,Unrated secondary path. Keep base tie feet and roof fasteners too,0
+H-T103,1 each,TUAKA ACTECY 103 ratio 50 M1 B R1M,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-T103,one braked servo with RLS. Count family upper 1700 vs 1650 specific. Suffix to confirm,0
+H-station,1 each,AlCuMg1 stepped stationary plate,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-station,machine. Pilot fit and thermal transfer open,0
+H-disk,1 each,AlCuMg1 stepped output adapter,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-disk,machine. Verify four OEM occupied holes and thread depth,0
+H-col,6 each,Al tube OD15 ID7 L70.2 mm,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-col,"face to match, new spacers",0
+H-fixed_M3,16 each,M3x30 socket 12.9 thread length 18,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-fixed_M3,"6.5 nominal, class and lot to confirm",0
+H-drive_M3,16 each,M3x14 socket 12.9,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-drive_M3,"4.3 nominal, class and lot to confirm",0
+H-column_M6,6 each,M6x85 socket provisional 12.9,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-column_M6,9.8 nominal. Hole and thread compliance open,0
+H-cup,1 each,P6 revised eye barrel,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-cup,fabrication route held. Verify rigidity and light trapping,0
+H-Node,1 each,Synapticon SOMANET Node 400 Safety,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-Node,External only. Specify once if already in a factory wired scope,0
+H-wire32,1 set,"Brake, phase, feedback and EtherCAT harness with retention, protection and drive cooling",legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-wire32,"Need complete drawing, electrical protection and thermal design",0
+H-mount32,1 set,"Metal drive bracket, connector clamps, locking compound, stop controls and independent load isolation",legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-mount32,Unspecified. Not covered by guard or printed parts,0
+H-carryVC,1 set,MOFLON ME1221-P0604-S03 VC,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-carryVC,Previously allocated 280 g. Keep three protected pairs and dedicated data independent of drive,0
+H-carryOptics,1 set,LED iris camera privacy and gimbal plus mast and body electronics,legacy L32 scope replace or re-verify on L37,TBD,USD,in/lots.csv H-carryOptics,"Retain all 56 iris emitters as one subsystem plus shutter. Cost and mass in host, do not duplicate",0
+B-post,4,"turned two-pilot spacer, two M6 tapped ends",remove in alternative,TBD,USD,in/lots.csv B-post,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M6,8,"M6 x 20 SHCS inboard, no washer / Würth 00846 20 ISO 4762 8.8 A2K reference",remove in alternative,TBD,USD,in/lots.csv B-M6,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M8,5,M8 x 20 spindle flange / Würth 00848 20 ISO 4762 8.8 A2K reference,remove in alternative,TBD,USD,in/lots.csv B-M8,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M8flat,4,8.4 x 16 x 2 hardened washer gauge,remove in alternative,TBD,USD,in/lots.csv B-M8flat,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-stub,1,one-piece 4140 Ø26 register and Ø20 shaft,remove in alternative,TBD,USD,in/lots.csv B-stub,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M5,5,M5 x 16 barrel to beam / Würth 00845 16 ISO 4762 8.8 A2K reference,remove in alternative,TBD,USD,in/lots.csv B-M5,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-inner,1,"inner ring distance tube, ground",remove in alternative,TBD,USD,in/lots.csv B-inner,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-6004,2,SKF 6004-2Z 20 x 42 x 12 allocation,remove in alternative,TBD,USD,in/lots.csv B-6004,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M3,4,M3 x 12 shoulder cover / Würth 00843 12 ISO 4762 8.8 A2K reference,remove in alternative,TBD,USD,in/lots.csv B-M3,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-cap,1,bolted outer-race backstop,remove in alternative,TBD,USD,in/lots.csv B-cap,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-end,1,positive inner ring washer Ø26 x 4,remove in alternative,TBD,USD,in/lots.csv B-end,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-stop,2,Ø16 fixed shoulder with Ø28 safety head,remove in alternative,TBD,USD,in/lots.csv B-stop,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-stop washer,2,hardened flat Ø28 x 3,remove in alternative,TBD,USD,in/lots.csv B-stop washer,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-M10,2,M10 x 25 retainer / Würth 008410 25 ISO 4762 8.8 A2K reference,remove in alternative,TBD,USD,in/lots.csv B-M10,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-beam,1,CNC 6061-T6 486 x 114 x 12 web with stop bores,remove in alternative,TBD,USD,in/lots.csv B-beam,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+B-redrill,1,"Lwall replacement, one bore and six counter positions",remove in alternative,TBD,USD,in/lots.csv B-redrill,"Exact metallurgy, thread, clamp, shock, machining and temperature approval open",0
+P-U_aft_S53,1,U53,carry reference,TBD,USD,in/lots.csv P-U_aft_S53,Fit and capture unqualified,0
+P-U53_button240,1,SSBA-M4-14-A2-R360,carry reference,TBD,USD,in/lots.csv P-U53_button240,Fit and capture unqualified,0
+P-U53_button309,1,SSBA-M4-14-A2-R360,carry reference,TBD,USD,in/lots.csv P-U53_button309,Fit and capture unqualified,0
+P-U53_keeper240,1,WCT-M4-A1,carry reference,TBD,USD,in/lots.csv P-U53_keeper240,Fit and capture unqualified,0
+P-U53_keeper309,1,WCT-M4-A1,carry reference,TBD,USD,in/lots.csv P-U53_keeper309,Fit and capture unqualified,0
+F54_fork,1,"one 6061-T6 fork gauges, 7.5 cheeks, slot 15.4 F54_fork",remove in alternative,TBD,USD,in/lots.csv F54_fork,"New machining, root and slot wall require proof",0
+R54_fork,1,"one 6061-T6 fork gauges, 7.5 cheeks, slot 15.4 R54_fork",remove in alternative,TBD,USD,in/lots.csv R54_fork,"New machining, root and slot wall require proof",0
+T-TR622102,2,"TR622102 idler D100x40, ID15 reservation",remove in alternative,TBD,USD,in/lots.csv T-TR622102,"No impact, true fit, wear or axial retention validation",0
+T-spacer,4,steel spacer OD19 / ID15.2 x 1.35,remove in alternative,TBD,USD,in/lots.csv T-spacer,"No impact, true fit, wear or axial retention validation",0
+T-washer,2,steel washer OD24 / ID15.3 x 2.5,remove in alternative,TBD,USD,in/lots.csv T-washer,"No impact, true fit, wear or axial retention validation",0
+T-cross,4,"formed solid steel Ø4 x 15 grip witness, Ø6.2 ends",remove in alternative,TBD,USD,in/lots.csv T-cross,"No impact, true fit, wear or axial retention validation",0
+T-axle,2,"headed steel shoulder 14.98 x 77.2, two cross holes",remove in alternative,TBD,USD,in/lots.csv T-axle,"No impact, true fit, wear or axial retention validation",0
+skin-reinstate,2,Two B49 screws at previously empty seats,carry reference,TBD,USD,in/lots.csv skin-reinstate,Source model and mass restored once. Access depends on covers.,0
+TEQ-M3,4,3 x 10 auxiliary support screw hypotheses,carry reference,TBD,USD,in/lots.csv TEQ-M3,Check blind depth and torque,0
+TEQ-support,1,Single recut plate and surviving pair of lugs,split and reprice,TBD,USD,in/lots.csv TEQ-support,Distinct from AQ plenum. Retention and heat path pending,0
+E-B30,2 ea,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,replace pair by U-only reference below,TBD,USD,https://booant.com/products/48v-30ah-ebike-battery-pvc,"U and D independent, charger included, exact keyed SKU and orientation held",0
+E-FMAIN,2 ea,LP-CC-30,scope review,TBD,USD,https://us.rs-online.com/product/bussmann-by-eaton/lp-cc-30/70151106/,Fault SCCR coordination unknown,0
+E-FMNT,2 ea,USCC1,scope review,TBD,USD,https://us.rs-online.com/product/mersen/uscc1/70978838/,DC pairing and location open,0
+E-A-AUX,1 ea,TRACO TEQ 200-4815WIR,"pre-existing supply screen, keep one",438.68,USD,https://www.digikey.com/en/products/detail/traco-power/TEQ-200-4815WIR/9343686,"Replaces TEP 200 only. New terminal, fuse and carrier callout required",0
+E-A-CA,2 ea,CA1-B0-12-620-121-D,scope review,TBD,USD,https://us.rs-online.com/product/carling-technologies/ca1-b0-12-620-121-d/72424815/,Supplementary only. RS attributes inconsistent verify suffix before selection,0
+E-CHG,2 ea,54.6 V 5 A OEM charger,scope review,TBD,USD,https://booant.com/cdn/shop/files/BOOANT_48V_30Ah_PVC_eBike_Battery_Datasheet.pdf?v=4232240813619971812,Included in comparison pack bundle. No separate charger cost. Electrical approval open,0
+E-WDRV,4 ea,Technosoft P022.836.E102 iPOS8015 XZ-CAN,remove in alternative,TBD,USD,https://technosoftmotion.com/wp-content/uploads/P091.022.iPOS8015.XZ_.UM_.0825.pdf,"Replaces four iGVD. Brake, angular feedback, STO, energy clamp and heat transfer held",0
+E-SRC,2 ea,Factory-keyed SB50 discharge and XT60 charge with OEM leads,scope review,TBD,USD,EE55 SRC / references.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+E-MAIN,2 ea,"Two-channel interruption, local fusing, precharge, bleed and DC isolator sets",scope review,TBD,USD,EE55 MAIN / references.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+E-RET,2 ea,"Capture, guard, rail, service support and interlock sets",scope review,TBD,USD,EE55 RET / references.md,"Maintain separate branches. Counts excludes overlap with dedicated fuse rows, retirement holds.",0
+E-CHOLDER,2 ea,USCC1 local MPQ fuseholder,scope review,TBD,USD,https://us.rs-online.com/product/mersen/uscc1/70978838/,one retained U MPQ holder and one redirected to Y local 5 A fuse. Qualification open,0
+E-TERMINAL,2 ea,"Phoenix 1868076 MKDS 5/2-7,62",carry reference,TBD,USD,https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-5-2-762-1868076,Recheck or replace for new board and D24 location. backorder reference. Adjacent part prices excluded,0
+E-WIRE,4 stub,Alpha Wire 3080,scope review,TBD,USD,https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=3080,Recheck or replace for new board and D24 location. short stubs only for retained MPQ. Not full harness,0
+E-FAN-D,2 ea,Noctua NF-A4x10 24V PWM,scope review,TBD,USD,https://www.noctua.at/en/products/nf-a4x10-24v-pwm/specifications,"40x40x10 mm tach, validate D24 in spec incl startup",0
+E-FAN-U,2 ea,Noctua NF-A4x10 5V PWM,scope review,TBD,USD,https://www.noctua.at/en/products/nf-a4x10-5v-pwm/specifications,"separately keyed U5 only, reserve current",0
+E-TIE,4 set,M3 connection at existing holes plus sleeve and nut,carry reference,TBD,USD,EE55 TIE / references.md,open drawing and performance,0
+E-SHIELD,2 set,fan guard and mount,scope review,TBD,USD,EE55 SHIELD / references.md,open drawing and performance,0
+E-CE,1 set,"isolated thermal, bonded shield, harness clamps and barriers",scope review,TBD,USD,EE55 CE / references.md,open drawing and performance,0
+E-BUS,2 set,U and D reverse isolation plus dump and branch overvoltage interruption,scope review,TBD,USD,EE55 BUS / references.md,bundled protection requirement. Chopper comparison below replaces portion only,0
+E-A-HOLD,2 set,two independent power cuts and passive restraint for each of arm and head,scope review,TBD,USD,EE55 A-HOLD / references.md,open drawing and performance,0
+E-BRAKE,1 set,independent dynamic and parking restraint system with monitoring,scope review,TBD,USD,EE55 BRAKE / references.md,Separate brake restraint review. Exclude factory wheel brake duplicated in WH-S. open drawing and performance,0
+E-SAFE,2 set,local fused control power and supervision including LV protection,scope review,TBD,USD,EE55 SAFE / references.md,open drawing and performance,0
+E-MPQ,1 ea,Murata MPQ700-50V14-D48NBMC,"pre-existing supply screen, keep one",94.52,USD,https://www.mouser.com/en/c/power/dc-dc-converters/?output+power=700+W,Distributor listing reference only. Verify exact suffix. Tariff may apply,0
+E-FAST,1 ea,KLKR030.T fast CC 300 Vdc,scope review,TBD,USD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,"US catalogue search result each. Factory pack 10. Verify quantity, holder, selectivity, DC test conditions",0
+E-TF,1 set,KLKR020.T 20 A fast CC + separate matched holder,scope review,TBD,USD,EE55 TF / references.md,"Recheck or replace for new board and D24 location. TEP input, holder quantity additional. Verify permitted device",0
+E-UDECK,2 ea,124 x 142 x 3 U plate,carry reference,TBD,USD,EE55 UDECK / references.md,Bottom bridge and isolated upper spreader. Keep TIE once,0
+E-TPOST,4 ea,"U posts with 16 mm stand-off, collars and M3 hardware",carry reference,TBD,USD,EE55 TPOST / references.md,Remove previous long studs,0
+E-TBOLT,4 ea,TEP M4 mounting station,carry reference,TBD,USD,EE55 TBOLT / references.md,Four Y100 M4 retained only. Retire four TEP200 positions. TEQ M3 separate.,0
+E-CARD54,1 ea,"114 x 82 x 3 insulated carrier, factory assembled",carry reference,TBD,USD,EE55 CARD54 / references.md,"No routing, production, insulation or component selection approval",0
+E-MPAD,1 ea,MPQ insulating thermal interface,carry reference,TBD,USD,EE55 MPAD / references.md,0.3 mm gauge,0
+E-HOLE,4 ea,MPQ M3 short case screw station,carry reference,TBD,USD,EE55 HOLE / references.md,Engagement and compression gauge only,0
+E-POST,4 ea,14.7 mm post + M3 through station,carry reference,TBD,USD,EE55 POST / references.md,Four per carrier,0
+E-CIN,1 ea,UPM2A271MHD 270 uF 100V,carry reference,TBD,USD,EE55 CIN / references.md,"Case length, offset, ripple and surge unverified",0
+E-COUT,5 ea,RPF1018331M063K polymer trial quantity,carry reference,TBD,USD,EE55 COUT / references.md,Compare 5 x 330 uF per board. Validate network with supplier One reservation covers the five parts.,0
+E-FILT,1 ea,Local capacitor/filter/feedback/trim network,carry reference,TBD,USD,EE55 FILT / references.md,Additional ceramic+tantalum and monitored trim. EMI and inrush qualification required,0
+E-SENSE,2 ea,"Keyed separated regulatory controls, HV and UV sensors",scope review,TBD,USD,EE55 SENSE / references.md,separate D and U supervisory sets with independently fused channel sensing,0
+E-COV,2 ea,"Tool-safe dielectric disconnection fixture, covers and retention",scope review,TBD,USD,EE55 COV / references.md,Open. Insertion gauges not a design,0
+E-WH-S,4 ea,S 48 V 400 W GA05 7360/247. D150 x 44 tire envelope on S motor proxy,remove in alternative,TBD,USD,https://b-drives.com/wp-content/uploads/eWheel_family_2025.pdf,"D150 fitted option, flange, effective radius, approved matched brake and complete mass require manufacturer evidence. No order code selected",0
+E-AX,4 set,OEM power/feedback/brake cord set per wheel,scope review,TBD,USD,EE55 AX / references.md,separate if not bundled. Fit and crimp TBD,0
+E-DPL55,1 ea,3 mm blank with new bore pattern,carry reference,TBD,USD,EE55 DPL55 / references.md,"Recheck or replace for new board and D24 location. new plate, no reuse of drilled holes",0
+E-BR55,1 ea,formed 2 mm aluminium angle,carry reference,TBD,USD,EE55 BR55 / references.md,bend radii and drill tolerances unqualified,0
+E-DIN,1 length,"TS35x7.5 rail, 38 mm cut with retention",carry reference,TBD,USD,EE55 DIN / references.md,vertical orientation and both end retainers blocked,0
+E-M3,4 set,M3 nut and screw stations,carry reference,TBD,USD,EE55 M3 / references.md,two angle two rail. lock and size TBD,0
+E-Y,1 ea,TEP 100-4818-CMF,"legacy drive supply recheck, excluded",TBD,USD,https://www.trcelectronics.com/products/traco-power-tep-100-4818-cmf,separate 48 V. Does not feed wheel or arm,0
+E-YF,1 ea,LP-CC-5 provisional delay family,scope review,TBD,USD,https://www.eaton.com/us/en-us/skuPage.LP-CC-5.html,verify 5 A slow coordination. holder in CHOLDER,0
+E-YE,1 ea,ESX10-TC-101-DC48V-1A,"legacy drive supply recheck, excluded",TBD,USD,EE55 YE / references.md,1 A isolated yaw branch for L32 only. D2 rejected,0
+E-YW,1 set,separated input/output return pairs + fault contact pair,scope review,TBD,USD,EE55 YW / references.md,"crossfeed, supports, pads, EMC and sheath unplaced",0
+E-YOV,1 set,isolated Y load-side independent OV/current interrupter and reverse energy absorber,scope review,TBD,USD,EE55 YOV / references.md,fault energy and ratings unresolved,0
+E-DPRO,4 channels,"branch fusing, independent current limits, verified braking and reverse containment",scope review,TBD,USD,EE55 DPRO / references.md,"One allocation includes fuse, current and thermal monitor, brake feedback, independent torque cutoff per wheel. Keep scope disjoint from source cuts",0
+E-J1,4 ea,355070900 Sherlock 9 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355070900,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-J4,4 ea,355071000 Sherlock 10 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355071000,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-J5,4 ea,355070200 Sherlock 2 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355070200,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-J6,4 ea,355070600 Sherlock 6 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355070600,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-J7/J21/J22,12 ea,355070400 Sherlock 4 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355070400,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-J9,4 ea,355070700 Sherlock 7 circuits,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/355070700,Only if not supplied with XZ. J6 pending feedback. J21/J22 chain includes two termination positions. J4 optional diagnostic. Pin population TBD,0
+E-CRIMP,184 positions,Molex 502128100 24–30 AWG,scope review,TBD,USD,https://www.molex.com/en-us/products/part-detail/502128100,"Maximum fully populated 46 per channel, not an order quantity",0
+E-PL,2 ea,N52 and A52 cold plates recut at 16 M3 stations,remove in alternative,TBD,USD,stations56.step,"No new base bulk stock included. Confirm thread, tool clearance, level and clamp",0
+E-MT,16 ea,M3x10 e.g. Bossard BN610-M3x10 and PEM KF2-M3-ET interface,remove in alternative,TBD,USD,XZ manual p15,OEM method vs tapped plate gauge not resolved. Replaces prior 24 screws All 16 drivers blocked in proxy.,0
+E-AQ,1 set,TEQ support and fins plenum,scope review,TBD,USD,aux56.step,Mass and retention unbooked. No cold1 weight credit Only extra support and plenum work. Do not count cold plate twice.,0
+K-0,1,"6061 T6 square tube 1.5 x .1875 in wall, cut 470 mm, drill both faces",remove in alternative,TBD,USD,in/lots.csv K-0,"K registration, clamp loss, tube and bearing evidence held",0
+K-1,1,"220 x 270 x 16 mm 6061 blank, retain S53 peripheral features",remove in alternative,TBD,USD,in/lots.csv K-1,"K registration, clamp loss, tube and bearing evidence held",0
+K-2,4,ISO 4762 M8 x 120 class 12.9 geometry comparison,remove in alternative,TBD,USD,in/lots.csv K-2,"K registration, clamp loss, tube and bearing evidence held",0
+K-3,8,"Hardened 8.4 x 16 x 1.6 mm seat, hardness TBD",remove in alternative,TBD,USD,in/lots.csv K-3,"K registration, clamp loss, tube and bearing evidence held",0
+K-4,4,M8 x 1.25 AF13 8.4 max matching class and locking TBD,remove in alternative,TBD,USD,in/lots.csv K-4,"K registration, clamp loss, tube and bearing evidence held",0
+K-5,2,"L/R bored 28.075 x 35, suit measured tube internal height",remove in alternative,TBD,USD,in/lots.csv K-5,"K registration, clamp loss, tube and bearing evidence held",0
+K-6,2,L/R drilled 34 x 35 x 55.9 post,remove in alternative,TBD,USD,in/lots.csv K-6,"K registration, clamp loss, tube and bearing evidence held",0
+K-13,1,6061 bearing carrier w/ internal groove,remove in alternative,TBD,USD,in/lots.csv K-13,"K registration, clamp loss, tube and bearing evidence held",0
+K-14,1,"ground 41.75 OD 37.5 ID shim, 1 mm nominal",remove in alternative,TBD,USD,in/lots.csv K-14,"K registration, clamp loss, tube and bearing evidence held",0
+K-15,1,DIN472-042 internal ring,remove in alternative,TBD,USD,in/lots.csv K-15,"K registration, clamp loss, tube and bearing evidence held",0
+L-saddle,2,"6061-T6 billet with pilot ends, twin tracks and two pass reliefs at station L",remove in alternative,TBD,USD,in/lots.csv L-saddle,"Impact, wear, fit, fatigue, root and escape unresolved",0
+L-shoe,2,TIVAR 1000 profile R69.5. Mill two integral keys at station L,remove in alternative,TBD,USD,in/lots.csv L-shoe,"Impact, wear, fit, fatigue, root and escape unresolved",0
+R-saddle,2,"6061-T6 billet with pilot ends, twin tracks and two pass reliefs at station R",remove in alternative,TBD,USD,in/lots.csv R-saddle,"Impact, wear, fit, fatigue, root and escape unresolved",0
+R-shoe,2,TIVAR 1000 profile R69.5. Mill two integral keys at station R,remove in alternative,TBD,USD,in/lots.csv R-shoe,"Impact, wear, fit, fatigue, root and escape unresolved",0
+no-stop,4 interfaces,Independent restraint at each wheel downstream of reduction,scope review,TBD,USD,in/lots.csv no-stop,No fitted part. No credited mass,0
+no-web,4 interfaces,"Independent capture after wall, face or hub loss",scope review,TBD,USD,in/lots.csv no-web,No fitted part. No credited mass,0
+M01,1,XINK-Base 100M,base envelope only,TBD,USD,https://www.xinkai.ai/en/products/base/,"future only. Require exact configuration, charge, duty and stop proofs",0
+M02,1,previous 6 mm bridge and wings,superseded by RX rows,TBD,USD,in/lots.csv M02,plus two thin outboard tongues and two webs. Replace by engineered adapter,0
+M03,1,shell and spar interface set,delta,TBD,USD,in/lots.csv M03,"cut schedule in out/carrier_cut.csv, opening, wiring and sealing TBD",0
+M04,1,upper power tray,superseded by RX rows,TBD,USD,in/lots.csv M04,"support, strain relief, loss of retention, service sled TBD",0
+M05,1,conditioned OEM interface,delta,TBD,USD,in/lots.csv M05,"isolation, E-stop interaction, sensors, auxiliary power and connector access TBD",0
+M06,1,unpowered separation equipment,delta,TBD,USD,in/lots.csv M06,external independent lifting and containment not developed,0
+M90,1,"future yaw, utility arm and independent load catches",delta,TBD,USD,in/lots.csv M90,"replace own reference modules only, pricing unavailable",0
+M91,1,integration and inspection,delta,TBD,USD,in/lots.csv M91,"material minimums, waste, machining, tools, support equipment, wiring, tax and delivery not in references",0
+RX01,1,"bridge with two apertures, ties relief and 8 countersunk seats, 252 x 302 x 6",replace,TBD,USD,out/changes.csv,"no base tie pattern, counterbore and bending open",0
+RX02,1,"transfer web 451 x 72 x 12, three R6 windows",new,TBD,USD,out/changes.csv,beam and tapped-end tolerances open,0
+RX03L,2,"post foot 30 x 12 x 64, bored and relieved",new,TBD,USD,build.py,open,0
+RX03R,2,"post foot 30 x 20 x 64, bored and relieved",new,TBD,USD,build.py,open,0
+RX04,2,"handed guide including solid ends, 11 x 21 x 75 local envelopes",replace guides in upper tray,TBD,USD,build.py,counts filled channel volume delta only,0
+RX05,4,"upright pair 20 x 20 and pair 40 x 20, cross-bores","revise, no duplicate stock",TBD,USD,out/sleeves.csv,open,0
+RX06,2,"3 mm web, 4 reliefs per hand",revise,TBD,USD,build.py,open,0
+RX07,2,right torso panel front and rear revised,print study only,TBD,USD,out/panel.csv,"pilot holes, retention, warpage, layer strength unknown",0
+RX08,6,M4x25 socket gauge,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX09,4,M5x35 socket gauge,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX10,4,M5x55 socket gauge,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX11,8,"M5x16 countersunk envelope, 10 mm OD",new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX12,8,8 x 5.5 x 26.8 tubular pilot,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX13,4,10 x 5.5 x 1.5 seat,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+RX14,4,10 x 5.5 x 2 seat,new,TBD,USD,build.py,"fit gauge, confirm grade and size, locking, proof and actual head diameter",0
+UT01,1,BOOANT 13S6P Samsung 50G JBD50 SB50 comparison,historical pack price only,649.99,USD,https://booant.com/products/48v-30ah-ebike-battery-pvc,"inactive placeholder, keyed orientation charge rules and guard unknown",0
+C37-00,2,Replace R5 panels 2 and 6,C37 versus B36,TBD,TBD,delta37.csv,Integrated closure. Keep vent slots. Thermal and pitch review required,0
+C37-01,4,Replace U2 backings,C37 versus B36,TBD,TBD,delta37.csv,Use pilot geometry prior to brass fitting,0
+C37-02,4,Independent fairing quarters,C37 versus B36,TBD,TBD,delta37.csv,"Remove in X, not with bonded audio panels",0
+C37-03,8,CNC Kitchen M3 x 5.7,C37 versus B36,9.4,EUR,https://cnckitchen.store/products/heat-set-insert-m3-x-5-7-100-pieces,"Price shown, mixed stock indications. Confirm variant. No volume discount credit",0
+C37-04,8,Accu SSB-M3-8-A2,C37 versus B36,TBD,TBD,https://www.accu.co.uk/socket-button-screws/8102-SSB-M3-8-A2,"8 installed. Controlled capture, locking and torque TBD",0
+C37-05,0.96618,Generic resin equivalent incl brim and supports,Gross comparison only,TBD,TBD,edge_slice37.csv and slices37.csv,Not a net new spool. Reconcile retired panels and colors separately,0
+C37-06,68.2131,Machine time,Gross comparison only,TBD,TBD,same rows,No energy or reprints,0
+C37-07,1,Pololu 5121,"Future only, excluded",29.95,USD,https://www.pololu.com/product/5121/specs,"Encoder and motor. Cable separate, provisional single-unit price",0
+C37-08,1,TOK TLEU1-618-30W,"Future only, excluded",TBD,TBD,https://torquelimiter-tok-inc.com/products/tleu1-618-30w/,Torque suffix is mNm,0
+C37-09,2,Minebea DDR-1560ZZ,"Future only, excluded",TBD,TBD,https://product.minebeamitsumi.com/en/product/category/bearing/miniature_small/parts/DDR1560ZZ.html,Pinion shaft only,0
+C37-10,1,KEB COMBISTOP S1 Flat 770,"Future only, excluded",TBD,TBD,https://www.keb-automation.com/products/brakes-clutches/spring-applied-brakes/holding-brake-in-flat-design-combistop-s1-flat,"Would replace Cobot90, not additive",0
+C37-11,1,MOFLON ME1221-P0604-S03,"Future only, excluded",TBD,TBD,https://www.moflon.com/pdf/me_catalog.pdf#page=2,"Carried provisional 0.280 kg, actual unknown",0
+C37-12,1,THK RU66,"Future only, excluded",TBD,TBD,https://tech.thk.com/en/products/pdf/en_a18_022.pdf,"Existing 0.620 kg allocation, count once",0
+C37-13,TBD,"180 and 18 tooth pair, rim and output interface","Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-14,TBD,"Shaft, guides and captive seats","Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-15,TBD,Output brake rotor coupling and independent catch,"Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-16,TBD,Isolated dual cutoff and monitored supply,"Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-17,TBD,Independent angle and speed trip,"Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-18,TBD,"Harness, thermal and communication retention","Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+C37-19,TBD,"Guard backing clips, color finish and locking provision","Open, excluded",TBD,TBD,ARCHITECTURE.md and BUILD.md,No count or price assigned,0
+GATE00,TBD,"OEM bearing deck adapter, load-bypass and anchors","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE01,TBD,Independent tray capture and transfer cart,"unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE02,TBD,"Base-specific scanner windows, bumper and dock apertures","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE03,TBD,Complete rolling side panels and standoffs,"unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE04,TBD,"Mechanical arm, shoulder arrest and end-tool validation","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE05,TBD,"Validated safety IO, monitored stop and host consent isolation","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE06,TBD,"Battery charge supervision, protection and service lockout","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE07,TBD,"Independent bench foundation, anti-tip and distributed support","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE08,TBD,Qualified test house and owner documentation,"unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0
+GATE09,TBD,"Carriage, stock wastage, metrology, machining and taxes","unresolved scope, overlaps prior lots",TBD,USD,README.md,open,0

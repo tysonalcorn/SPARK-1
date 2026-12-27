@@ -1,0 +1,13 @@
+stage,part,possible,near,blocks,against,release
+host,upper_0,611,2,0,[],0
+gauge,upper_0,22,2,0,[],0
+host,upper_180,611,2,0,[],0
+gauge,upper_180,22,2,0,[],0
+host,upper_90,611,2,0,[],0
+gauge,upper_90,22,2,0,[],0
+host,column,611,17,0,[],0
+gauge,column,22,3,3,"[('brakeA', 23750.440461), ('brakeB', 23750.440461), ('motor', 23750.440461)]",0
+host,inner_bridge,611,4,0,[],0
+gauge,inner_bridge,22,1,1,"[('brakeB', 914.203462)]",0
+host,upper_bridge,611,13,8,"[('fixed_M4_0', 30.159289), ('fixed_M4_1', 30.159289), ('fixed_M4_2', 30.159289), ('fixed_M4_3', 30.159289), ('fixed_M4_4', 30.159289), ('fixed_M4_5', 30.159289), ('fixed_M4_6', 30.159289), ('fixed_M4_7', 30.159289)]",0
+gauge,upper_bridge,22,1,1,"[('motor', 914.203462)]",0

@@ -1,0 +1,23 @@
+Signed identities 130 scope lines 193 unpriced 188 including superseded and open scope
+Price references only [('E-A-AUX', '1 ea', '438.68', 'USD'), ('E-MPQ', '1 ea', '94.52', 'USD'), ('UT01', '1', '649.99', 'USD'), ('C37-03', '8', '9.4', 'EUR'), ('C37-07', '1', '29.95', 'USD')]
+Versus C37, C38 trim +0.5699 g, rejected stack with trim +294.2280 g. V1 swap +5.82901 kg.
+S57 U30 headroom +14.0733 / +5.6580 kg (credit applied / withheld)
+U30 trim headroom +14.0727 / +5.6574 kg (credit applied / withheld)
+V1 trim headroom +8.2437 / -0.1716 kg (credit applied / withheld)
+V1 rejected partial headroom +7.9500 / -0.4653 kg (credit applied / withheld)
+RANGER AIR: 80 kg headroom even after deleting 6 kg U30 outright 0.073 / -8.342 kg
+24 V at 25 A shortfall vs EE60 673.46 W comparison 73.46 W
+Woosh nominal 48 V x 40 Ah shortfall vs 2153.86 Wh EE60 upper-only 233.86 Wh assuming unity conversion and no drive
+L38 mixed3 guide upper 729.17 Wh. 85/65 percent temperature margins +54.19 / -130.13 Wh
+L38 mixed3 cold upper 778.68 Wh. 85/65 percent temperature margins +4.68 / -179.64 Wh
+L38 mixed4 guide upper 969.77 Wh. 85/65 percent temperature margins -186.41 / -370.73 Wh
+L38 mixed4 cold upper 1035.79 Wh. 85/65 percent temperature margins -252.43 / -436.75 Wh
+L38 survey guide upper 2220.10 Wh. 85/65 percent temperature margins -1436.74 / -1621.06 Wh
+L38 survey cold upper 2349.20 Wh. 85/65 percent temperature margins -1565.84 / -1750.16 Wh
+low 12.7 mm, both signs/directions of 108. Variable, catalog and constant target [93, 46, 48]
+high 12.7 mm, both signs/directions of 108. Variable, catalog and constant target [108, 93, 105]
+M56 root_only, one path, twice gravity: elastic comparison 0.388 mm
+M56 root_gap2, one path, twice gravity: elastic comparison 2.169 mm
+S57 torsional offset at 1 g, 0.4745 mm
+S57 torsional offset at 2 g, 0.9490 mm
+S57 torsional offset at 3 g, 1.4235 mm

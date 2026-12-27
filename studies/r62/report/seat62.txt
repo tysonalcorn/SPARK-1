@@ -1,0 +1,20 @@
+S57 cca73ff0e59bb56234a05904a5ba4ad859da90dc95b5ecb2bb4480fb3da57775
+tools 29b8934bf23e5cd364c7800ce249bc2bdc05c1dc19056d9f3594e8ab2df66374
+interface e6c157aa233fdfa16fd0bee7d709f4cbd00553a2874ed63370d06bc910f5feb4
+2068 body records 54 receiver STEP solids matched
+lateral growth 0 pairs 0 0 mm3
+lateral growth 1 pairs 0 0 mm3
+lateral growth 1.05 pairs 4 3.927 mm3
+lateral growth 1.5 pairs 4 39.2699 mm3
+lateral growth 1.9 pairs 4 70.6858 mm3
+OEM X offset -1.01 mm: clear
+OEM X offset 0 mm: clear
+OEM X offset 1.01 mm: G9_L_cap0,G9_L_cap1,G9_R_cap0,G9_R_cap1
+dock approach -539 0 hits 0
+dock approach 231 12 hits 98375.1468
+late paths blocked 15 of 22
+pattern skew +0.000 deg 0 of 8 pin/post conflicts, total 0 mm3
+pattern skew +0.030 deg 0 of 8 pin/post conflicts, total 0 mm3
+pattern skew +0.040 deg 8 of 8 pin/post conflicts, total 3.37303 mm3
+pattern skew -0.040 deg 8 of 8 pin/post conflicts, total 3.37303 mm3
+minimum bolt to OEM mm 0.35
