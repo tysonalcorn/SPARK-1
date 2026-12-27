@@ -17,6 +17,8 @@
 
 The latest independently reviewed engineering is **[R77](https://github.com/tysonalcorn/SPARK-1/tree/research/r77-reviewed-studies/studies/r77)**. Its [four original local diagnostic CAD files](https://github.com/tysonalcorn/SPARK-1/blob/research/r77-reviewed-studies/studies/r77/GEOMETRY.md) and 22 reproducible checks are research, not fabrication files. The CAD, BOM and renders on main remain the coherent **parked S30 reference**; research configurations are not interchangeable with it.
 
+**Newer S73 planning checkpoint:** [live cost and print register](checkpoints/s73/README.md) preserves the 225-lot BOM and 42-part cosmetic print comparison while cross-discipline R78 review is pending. The partial estimate is **$16,501.81–23,465.37 + CNY 9,116 + GBP 15.12 + AUD 7.16**, with 82 cost scopes open and seven shared checks. This is not an updated fabrication release.
+
 S72 is the current stationary dimensional and assembly-order study of S71-B. It indexes 2,389 bodies across 57 STEP modules, 62 assembly groups and 18 stages, retaining the 629.7 × 630 × 1,219.2 mm envelope. Conditional S71-B mass remains about 128.2 kg before payload and unresolved burdens. The full mobile companion and autonomous multi-floor survey requirements remain unchanged.
 
 | Workstream | Latest reviewed result |
