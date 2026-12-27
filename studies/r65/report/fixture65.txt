@@ -1,0 +1,22 @@
+EE64 STEP readback. Four moving shapes, three raised 62 mm beds, four approach gauges.
+pitch 0 deg travel 0 mm interference per bed mm3 0 0 0
+pitch 0 deg travel 100 mm interference per bed mm3 0 0 0
+pitch 0 deg travel 250 mm interference per bed mm3 0 0 0
+pitch 0 deg travel 500 mm interference per bed mm3 0 0 0
+pitch -0.35 deg travel 0 mm interference per bed mm3 6933.87 160.23 0
+pitch -0.35 deg travel 100 mm interference per bed mm3 8150.74 0 0
+pitch -0.35 deg travel 250 mm interference per bed mm3 8150.74 0 0
+pitch -0.35 deg travel 500 mm interference per bed mm3 8150.74 0 0
+pitch 0.35 deg travel 0 mm interference per bed mm3 0 224.93 5285.13
+pitch 0.35 deg travel 100 mm interference per bed mm3 565.05 3284.51 0
+pitch 0.35 deg travel 250 mm interference per bed mm3 8150.74 0 0
+pitch 0.35 deg travel 500 mm interference per bed mm3 8150.74 0 0
+pitch -1 deg travel 0 mm interference per bed mm3 19702.47 469.06 0
+pitch -1 deg travel 100 mm interference per bed mm3 23210.37 0 0
+pitch -1 deg travel 250 mm interference per bed mm3 23210.37 0 0
+pitch -1 deg travel 500 mm interference per bed mm3 23210.37 0 0
+pitch 1 deg travel 0 mm interference per bed mm3 0 656.0 15140.91
+pitch 1 deg travel 100 mm interference per bed mm3 1635.61 9409.4 0
+pitch 1 deg travel 250 mm interference per bed mm3 23210.37 0 0
+pitch 1 deg travel 500 mm interference per bed mm3 23210.37 0 0
+Rigid imposed rotation cannot pass through a bed. Real lift-off, tilt, jam and restraint reactions require contact geometry and test.

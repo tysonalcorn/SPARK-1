@@ -1,0 +1,20 @@
+G62 bodies, RF checked extents and volumes 2411 48
+extents mm -282.0 -346.7 0.0 348.0 283.0 1219.2
+RF axial penetration into brake housing mm 0.0 outboard BFK06 conflicts [('P9_R_back3', 53.12), ('P9_R_lid2', 88.53), ('P9_R_stop2', 5.38), ('W9_R_cap', 15036.78), ('W9_R_halo', 1876.44), ('W9_R_hub', 8114.09), ('W9_R_nose_door', 3890.3), ('W9_R_socket', 4951.26)]
+RF inward mm 0.1 fixed host interference []
+RF inward mm 0.6 fixed host interference [('tab', 'RF_tire', 0.4)]
+RF inward mm 1.3 fixed host interference [('tab', 'RF_tire', 22.99)]
+RB axial penetration into brake housing mm 0.0 outboard BFK06 conflicts [('W9_R_heel_tab', 3196.12), ('W9_R_tail_door', 13131.98)]
+RB inward mm 0.1 fixed host interference []
+RB inward mm 0.6 fixed host interference [('tab', 'RB_tire', 0.4)]
+RB inward mm 1.3 fixed host interference [('tab', 'RB_tire', 22.99)]
+LF axial penetration into brake housing mm 0.0 outboard BFK06 conflicts [('P9_L_back3', 53.12), ('P9_L_lid2', 88.53), ('P9_L_stop2', 5.38), ('W9_L_cap', 15036.78), ('W9_L_halo', 1876.44), ('W9_L_hub', 8114.09), ('W9_L_nose_door', 3890.3), ('W9_L_socket', 4951.26)]
+LF inward mm 0.1 fixed host interference []
+LF inward mm 0.6 fixed host interference [('tab', 'LF_tire', 0.4)]
+LF inward mm 1.3 fixed host interference [('tab', 'LF_tire', 22.99)]
+LB axial penetration into brake housing mm 0.0 outboard BFK06 conflicts [('W9_L_heel_tab', 3196.12), ('W9_L_tail_door', 13131.98)]
+LB inward mm 0.1 fixed host interference []
+LB inward mm 0.6 fixed host interference [('tab', 'LB_tire', 0.4)]
+LB inward mm 1.3 fixed host interference [('tab', 'LB_tire', 22.99)]
+opposing motor interference at +18 mm inboard travel 632.81
+No credit for attachment, wiring, preload, guard clearance or stopping.

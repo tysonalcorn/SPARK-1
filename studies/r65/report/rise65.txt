@@ -1,0 +1,21 @@
+rise, radius loss, gap to just clear mm -12.7 0.0 9.0574 remaining at design gap -3.0556
+rise, radius loss, gap to just clear mm -12.7 2.0 11.0585 remaining at design gap -5.0556
+rise, radius loss, gap to just clear mm -6.35 0.0 4.5397 remaining at design gap 1.4601
+rise, radius loss, gap to just clear mm -6.35 2.0 6.5483 remaining at design gap -0.5482
+rise, radius loss, gap to just clear mm 6.35 0.0 4.5397 remaining at design gap 1.4601
+rise, radius loss, gap to just clear mm 6.35 2.0 6.5483 remaining at design gap -0.5482
+rise, radius loss, gap to just clear mm 12.7 0.0 9.0574 remaining at design gap -3.0556
+rise, radius loss, gap to just clear mm 12.7 2.0 11.0585 remaining at design gap -5.0556
+Necessary geometric benchmarks only. No reserve, no new hardware or brake credit.
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 6 0.5 7830.06 5246.54 1.248 0.624
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 6 1 4403.57 2950.62 2.22 1.11
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 6 2 2690.33 1802.66 3.634 1.817
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 8 0.5 10139.44 6793.94 0.964 0.482
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 8 1 5570.79 3732.71 1.755 0.877
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 8 2 3286.46 2202.1 2.974 1.487
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 9.0574 0.5 11360.4 7612.04 0.86 0.43
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 9.0574 1 6187.89 4146.2 1.58 0.79
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 9.0574 2 3601.63 2413.28 2.714 1.357
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 11.0585 0.5 13671.11 9160.34 0.715 0.358
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 11.0585 1 7355.78 4928.74 1.329 0.664
+gap stroke mean_N outboard_N C0/mean C0/linear_peak 11.0585 2 4198.11 2812.95 2.329 1.164

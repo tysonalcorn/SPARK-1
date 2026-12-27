@@ -1,0 +1,59 @@
+scope,item,installed,unit,order_qty,currency,unit_or_lot,extended,source,note,as_of,release
+support,SKF 6008-2Z,2,each,2,USD,22.43,44.86,https://www.qualitybearingsonline.com/6008-zz-skf-deep-groove-bearing-40-x-68-x-15mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",2026-12-26 MT,0
+support,SKF KM 8 slotted locknut,1,each,1,USD,17.31,17.31,https://www.qualitybearingsonline.com/km8-skf-lock-nut-50x58x9mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",2026-12-26 MT,0
+support,SKF MB 8 tab washer,1,each,1,USD,3.17,3.17,https://www.qualitybearingsonline.com/mb8-skf-lock-washer-40x50x1.25mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",2026-12-26 MT,0
+inherited,axle39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining  | Removed in moving package. Only one axle is required.",2026-12-26 MT,0
+inherited,shell39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,fixed_cap39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,sleeve39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,abutment39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,M4x16 ISO 4762 3 AF retainer,8,each,TBD,TBD,TBD,TBD,P39.step,"Nominal screw envelope. Grade, length, clamp and backing still open ",2026-12-26 MT,0
+inherited,M6x16 lower mounting screws,6,each,TBD,TBD,TBD,TBD,service41.csv,Carry. Check deck engagement and tool reach ,2026-12-26 MT,0
+inherited,R39 underside rib rail,1,each,TBD,TBD,TBD,TBD,K39.zip,Replaces annular rail. Structural alloy and finish TBD ,2026-12-26 MT,0
+inherited,M5x20 ISO 4762 12.9,8,each,1,EUR,3.7,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,"Inherited eight lid screws, verify shoulder and locking",2026-12-26 MT,0
+support,61s.875 6061-T6511 7/8 square x 24in,2,blank,1,USD,19.15,19.15,https://www.speedymetals.com/showproduct.aspx?productid=2497,"229.4 mm bars, nominal finished 20 square",2026-12-26 MT,0
+support,61f2x2.5 6061-T6511 2 x 2.5 x 18in,4,blank,1,USD,129.86,129.86,https://www.speedymetals.com/showproduct.aspx?productid=2363,Four jaws and one additional common slice for four lids. Retain machining allowance. New sockets use these same blanks.,2026-12-26 MT,0
+support,61f.3125x2 6061-T6511 5/16 x 2 x 18in,2,blank,1,USD,15.76,15.76,https://www.speedymetals.com/showproduct.aspx?productid=2258,144 x 44 x 6 plates with four fitted holes each,2026-12-26 MT,0
+support,M6 x 50 12.9 6546,8,screw,8,USD,0.37,2.96,https://boltdepot.com/Product-Details?product=6546,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,M6 x 25 12.9 6541,8,screw,8,USD,0.19,1.52,https://boltdepot.com/Product-Details?product=6541,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,M5 x 16 12.9 6522,4,screw,4,USD,0.14,0.56,https://boltdepot.com/Product-Details?product=6522,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,Deck41,1,required,TBD,TBD,TBD,TBD,added41.zip,"new windows, recheck ligaments and machining",2026-12-26 MT,0
+support,9.98 x 6.60 x 20 sleeve,8,required,TBD,TBD,TBD,TBD,added41.zip,foot seat,2026-12-26 MT,0
+support,9.98 x 6.60 x 12 sleeve,8,required,TBD,TBD,TBD,TBD,added41.zip,web seat,2026-12-26 MT,0
+support,6.4 x 12 x 1.6,8,required,TBD,TBD,TBD,TBD,added41.zip,hardened M6 seat,2026-12-26 MT,0
+support,6.4 x 16 x 2,8,required,TBD,TBD,TBD,TBD,added41.zip,hardened web seat,2026-12-26 MT,0
+support,5.3 x 12 x 1.6,4,required,TBD,TBD,TBD,TBD,added41.zip,hardened gusset backing,2026-12-26 MT,0
+support,Locking hardware and retained installation aid,1,required,TBD,TBD,TBD,TBD,added41.zip,specify jointly with opening and loosening proof,2026-12-26 MT,0
+yaw only,Pololu 5121 298:1 LP 6V,1,motor,1,USD,29.95,29.95,https://www.pololu.com/product/5121,"10 to 1 side reduction target, encoder does not sense load after separation",2026-12-26 MT,0
+yaw only,TOK TLEU1-618-30W,1,limiter,TBD,TBD,TBD,TBD,https://torquelimiter-tok-inc.com/products/tleu1-618-30w/,"nominal only, no certified cap",2026-12-26 MT,0
+yaw only,KEB 05.P1.110-xxxx,1,set,TBD,TBD,TBD,TBD,https://www.keb-automation.com/en-uk/products/brakes-clutches/permanent-magnet-brakes-and-clutches/standard-permanent-magnet-brake-combiperm-p1,"one 24 V assembly incl armature and magnet, GEN unknown",2026-12-26 MT,0
+yaw only,Brake body M3 and locks,4,screw,TBD,TBD,TBD,TBD,concept41.brep,"PCD58 required, final hardware absent",2026-12-26 MT,0
+yaw only,Brake armature M3 and locks,3,screw,TBD,TBD,TBD,TBD,concept41.brep,"PCD40 required, final hardware absent",2026-12-26 MT,0
+yaw only,MOFLON ME1221-P0604-S03,1,union,TBD,TBD,TBD,TBD,https://www.moflon.com/pdf/me1221.pdf,"replaces host union family comparison only, custom cable",2026-12-26 MT,0
+yaw only,M4 x 14 link,3,screw,TBD,TBD,TBD,TBD,link39.zip,plus 3 locknuts and 3 washers carried,2026-12-26 MT,0
+yaw only,M3 x 12 disk screws,6,screw,TBD,TBD,TBD,TBD,concept41.brep,check floor strength and locking,2026-12-26 MT,0
+yaw only,3 mm x 12 dowels,2,pin,TBD,TBD,TBD,TBD,concept41.brep,require matched fit,2026-12-26 MT,0
+yaw only,Axle41,1,turn,TBD,TBD,TBD,TBD,concept41.brep,replaces axle39,2026-12-26 MT,0
+yaw only,Drive disk,1,turn,TBD,TBD,TBD,TBD,concept41.brep,pilot interrupted by six clearances,2026-12-26 MT,0
+yaw only,Bridge,1,plate,TBD,TBD,TBD,TBD,concept41.brep,requires independent reaction supports,2026-12-26 MT,0
+yaw only,Split spacer,4,piece,TBD,TBD,TBD,TBD,concept41.brep,two 7 and two 42 replace two 55,2026-12-26 MT,0
+yaw only,"Motor bracket, side reduction and guard",1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,absent,2026-12-26 MT,0
+yaw only,"Independent speed measurement, isolation, suppressor and regulation",1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,"Additional items, excluding the separately itemized switching proposal below.",2026-12-26 MT,0
+yaw only,Power and data termination,1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,include strain relief and disconnect,2026-12-26 MT,0
+support,6061 T6511 3/4 x 1-1/2 x 12 in,2,blank,1,USD,22,22,https://www.speedymetals.com/pc-2300-8351-34-x-1-12-6061-t6511-aluminum-extruded.aspx,"One 304.8 mm length for both 108 mm pieces, 88.8 mm total saw, trim and yield.",2026-12-26 MT,0
+support,65100600 DIN 976-1 A M6 x 1 8.8,4,175 mm stud,1,USD,5.52,5.52,https://maedlernorthamerica.com/partshop/threaded-bar-din-976-1-a-ex-din-975-steel-8-8-zinc-plated-m6-x-1-x-1000mm-rh-marked-with-colour-yellow-pn-65100600/,One 1 m bar. Cross-drill and deburr only after matched metrology. Validate modified capacity.,2026-12-26 MT,0
+support,65315600 ISO 7089 6.4 x 12 x 1.6,8,additional washer,8,USD,0.25,2.0,https://maedlernorthamerica.com/partshop/washer-din-en-iso-7089-din-125-a-for-m6-64x120x16mm-material-steel-zinc-plated-pn-65315600/,"Five-up reference, stock insufficient. Additional to eight heel washers already in shop lot, verify hardness.",2026-12-26 MT,0
+support,76221 DIN 935 M6 class 8,8,nut,1,USD,24.06,24.06,https://fastenerline.com/products/76221,"15 per box. Confirm dimensions, height, slot indexing, locking and proof against supplier lot.",2026-12-26 MT,0
+support,MCP1614 1.6 x 14,8,pin,1,USD,11.72,11.72,https://www.robrandinc.com/metric-cotter-pins-c-688_697_698.html?MredirectCancelled=true,100 per box. Verify actual head and usable split length with nut stack. No reuse.,2026-12-26 MT,0
+support,Selective shims / matched seating inspection,1,set,TBD,TBD,TBD,TBD,STRUCTURE.md,Inspection included in shop. Any residual shims require detailed engineering and a new mass audit.,2026-12-26 MT,0
+yaw only,2130 DRV8833 carrier,1,carrier,1,USD,10.95,10.95,https://www.pololu.com/product/2130,Board sense modification required. Independent cutoff cannot rely on its PWM control.,2026-12-26 MT,0
+yaw only,R-78HB3.3-0.5,1,regulator,1,USD,8.94,8.94,https://us.rs-online.com/product/recom-power-inc-/r-78hb3-3-0-5/70052257/,"Drive only. Review filtered input, transients, load dump and low-current efficiency.",2026-12-26 MT,0
+yaw only,RC1206FR-071R8L,1,component,1,USD,0.17,0.17,https://www.digikey.com/en/products/detail/yageo/RC1206FR-071R8L/728467,"1206 1.8 ohm 1 percent, one half bridge pair",2026-12-26 MT,0
+yaw only,AQY212G3HSX,1,component,1,USD,8.77,8.77,https://www.digikey.com/en/products/detail/panasonic-industry/AQY212G3HSX/21379448,Switch A on one motor lead,2026-12-26 MT,0
+yaw only,VO14642AT,1,component,1,USD,2.66,2.66,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VO14642AT/4074374,Switch B on return lead,2026-12-26 MT,0
+yaw only,SMAJ8.0CA,1,component,1,USD,0.48,0.48,https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ8-0CA/762261,"Motor shunt, not brake coil suppression",2026-12-26 MT,0
+yaw only,LTC6993IS6-2#TRPBF,1,component,1,USD,5.99,5.99,https://www.digikey.com/en/products/detail/analog-devices-inc/LTC6993IS6-2-TRPBF/2399217,Timing element only. No independence credit,2026-12-26 MT,0
+yaw only,INA302A1IPWR,1,component,1,USD,4.46,4.46,https://www.digikey.com/en/products/detail/texas-instruments/INA302A1IPWR/8105886,"Separate shunt, thresholds and latch circuit TBD",2026-12-26 MT,0
+yaw only,Coil converter and independent interrupters,1,package,TBD,TBD,TBD,TBD,ELECTRICAL.md,"Required voltage, thermal accuracy and controlled demagnetization unresolved",2026-12-26 MT,0
+yaw only,Independent speed channels and proof monitoring,1,package,TBD,TBD,TBD,TBD,ELECTRICAL.md,"Sensor targets, pulse accuracy, two independent sensing paths and loss detection open",2026-12-26 MT,0
+yaw only,Energy absorption and containment,1,package,TBD,TBD,TBD,TBD,ELECTRICAL.md,"Capture beyond shared mounts, material and fixture evidence open",2026-12-26 MT,0

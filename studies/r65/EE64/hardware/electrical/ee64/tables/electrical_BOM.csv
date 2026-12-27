@@ -1,0 +1,38 @@
+path,id,item,qty,currency,reference,extended,source,basis,scope,order,release
+shared,E62_B30,13S6P 50G / 5A bundle,2.0,USD,649.99,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,EE63 reference,require 2 complete matched kits. Approval for vehicle pending,0,0
+shared,E62_D24,MEAN WELL RSD-200C-24,1.0,USD,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,EE63 reference,"one converter for all four S110 coils and 60 W controls, 24 V coil version",0,0
+shared,E62_U24,MEAN WELL RSD-200C-24,1.0,USD,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,EE63 reference,single-stock reference. 24 V cold pickup limit,0,0
+shared,E62_U5,RSD-100C-5,1.0,USD,97.89,97.89,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,EE63 reference,order-only. Independent overvoltage cut,0,0
+shared,E62_Y48,RSD-200C-48,1.0,USD,116.3,116.3,https://www.bravoelectro.com/rsd-200c-48.html,EE63 reference,48 V brake pulse requires real trip check,0,0
+shared,E62_MPQ,Murata MPQ700-50V14-D48NBMC for arm alone,1.0,USD,96.73,96.73,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,EE63 reference,48 V trim and hold qualification,0,0
+shared,E62_K,G9EA-1-B DC24,4.0,USD,168.35,673.4,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,EE63 reference,line shutoff reference. Missing feedback,0,0
+shared,E62_QS,ABB OTDC32F2,2.0,USD,95.46,190.92,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,EE63 reference,"pole use, orientation, handle, enclosure and US sourcing TBD",0,0
+shared,E62_PC,REC Precharge V3.1,2.0,USD,99.0,198.0,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,EE63 reference,43 V minimum mode conflict. Timed closure alone rejected,0,0
+shared,E62_FU,KLKR030.T,2.0,USD,32.86,65.72,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,EE63 reference,30 A stress reference only. Stock pack and interrupt coordination open,0,0
+shared,E62_HL,USCC1,2.0,USD,57.86,115.72,https://us.rs-online.com/product/mersen/uscc1/70978838/,EE63 reference,30 A Class CC holder. No load break,0,0
+shared,CL_both,ODrive Regen Clamp,2.0,USD,89.0,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,EE63 reference,DC thermal and reverse protection open,0,0
+HG,CL_split,ODrive Regen Clamp,2.0,USD,89.0,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,EE63 reference,DC thermal and reverse protection open,0,0
+HG,CF_split,Cincon CFB600-48S24,2.0,USD,245.27,490.54,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S24/9684479,EE63 reference,"component only, mounting derating and lead time open",0,0
+HG,HS_split,M-B012,2.0,USD,7.62,15.24,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK/9684744,EE63 reference,forced air not included,0,0
+K,RB,RSD-150C-24,1,USD,98.8,98.8,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,Jameco single,separate brake rail for K. HG 152.16W screened on existing 201.6W rail,0,0
+alternate,KCA,G9EA-1-B-CA-DC24,4,USD,197.23,788.92,https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/G9EA-1-B-CA-DC24/585487,conditional,replace E62_K only. Requalify DC opening,0,0
+alternate,Tn,Nachi 6800 ZZE shielded,8,USD,11.64,93.12,https://apollousa.com/products/nachi-6800-zze-deep-groove-ball-bearing-10-mm-id-19-mm-od-5-mm-width,single price,replace common:T only. Load and seat review,0,0
+alternate,HB,Precima FDB13 special,4,EUR,192,768,https://shop.bj-gear.com/en_eur/precima-spring-applied-brake-fdb-fixed-13-24vdc-25h7o-1m-cable,interferes,not additive,0,0
+alternate,Li,LP13S6P50A50AL011,2,USD,TBD,TBD,https://litechpower.com/product/li-ion-48v-30ah-13s6p-battery-pack-lp13s6p50a50al011/,interferes,needs matched chargers,0,0
+open,X20,two cassette anti-drop paths and monitored interlock,2,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X21,platen and independent articulated support,1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X22,branch wiring and independent motion isolation with feedback,1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X23,"harness strain relief, polarity and shield qualification",1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X24,latched undervoltage and hardware current supervisors,2,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X25,"precharge inhibit, discharge and proved reset",2,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X26,DC-rated fuse coordination/holder upgrade,2,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X27,reverse current isolation and absorber resistor qualification,2,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X28,"24 V redundant brake cut, branch fuses and supervision",1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X29,"thermal seat, cooling, control sockets, cable exits",1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X30,stow arrest and independent capture with proven release,1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X31,"auxiliary converters, charge cover interlock and service gauges",1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+open,X32,"proof, sales tax, freight and custom parts",1,USD,TBD,TBD,README.md,required scope,coordinates with mechanical unknowns. Not extra order counts,0,0
+alternate,RB200,RSD-200C-24,1,USD,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,instead of RB,"+0.21 kg and $50.21 delta to K, pressure on mass and thermal margins",0,0
+alternate,PB,KEB COMBITRON 98 9098210-CE04,4,USD,TBD,TBD,https://www.kebamerica.com/blog/keb-powerbox-brake-power-saving-option/,illustration,One per brake with isolation and feedback also required,0,0
+alternate,KB,"KEB COMBISTOP 38 size 02, 24 V, 25 W",4,USD,TBD,TBD,https://www.keb-automation.com/en-cn/products/brakes-clutches/spring-applied-brakes/standard-spring-applied-brake-combistop-38,geometry pending,"replaces BFK in experiment only. Spring set, mount, torque and air gap TBD",0,0
+alternate,TS,"rail, stop blocks, thermal seat and hardware",1,USD,TBD,TBD,README.md,allowance only,PWM option,0,0

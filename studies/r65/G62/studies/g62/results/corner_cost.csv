@@ -1,0 +1,61 @@
+option,line,item,per_corner,stock_unit_cost,currency,subtotal_low,subtotal_high,kind,standalone,source,note,landed,order,release
+HG,M,57BLR70-24-02-HG100,1.0,65.46,USD,65.46,65.46,reference,65.46,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,TBD,0,0
+HG,D,BLD-515C,1.0,56.11,USD,56.11,56.11,reference,56.11,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",TBD,0,0
+HG,B,6205-2RSH,2.0,14.60,USD,29.2,29.2,reference,29.2,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,TBD,0,0
+HG,H,Housing 6061 stock,1.0,226.29,USD,56.5725,56.5725,reference,226.29,https://www.speedymetals.com/showproduct.aspx?productid=2354,"4 x 78 x 44 x 80 mm nested along 78. Verify stock, grade and bore seats",TBD,0,0
+HG,S,Spindles 4140,1.0,65.17,USD,16.2925,16.2925,reference,65.17,https://www.speedymetals.com/p-62-42gr1375.aspx,4 x 101 mm blanks plus turning and keyway work separate,TBD,0,0
+HG,W,GTHN 150/25H7 459719,1.0,143.99,EUR,143.99,143.99,reference,143.99,https://www.voelkner.de/products/5908303/Blickle-459719-GTHN-150-25H7-Antriebsrad-Rad-Durchmesser-150mm-Tragfaehigkeit-max.-700kg-1St..html,European listing only. US landed price TBD,TBD,0,0
+HG,K8,Mädler 61815300 DIN6885A 8 x 7 x 45,1.0,1.49,USD,1.49,1.49,reference,1.49,https://maedlernorthamerica.com/partshop/feather-key-din-6885-1-version-a-8-x-7-x-45-mm-material-c45-pn-61815300/,Replaces conflicting key in corner.step only,TBD,0,0
+HG,MU,Hillco 912665129 DIN912 12.9 M6 x65,4.0,0.35,USD,1.4,1.4,reference,1.4,https://m.hillcofasteners.com/details/item?itemid=912665129,"8.8 original proof comparator retained, check socket and thread",TBD,0,0
+HG,A6,Bolt Depot 17831 18 OD x1.4–1.8,4.0,0.17,USD,0.68,0.68,analog,0.68,https://boltdepot.com/Product-Details?product=17831,No hardness qualification,TBD,0,0
+HG,MK,Bolt Depot 6520 M5x12,4.0,0.13,USD,0.52,0.52,analog,0.52,https://boltdepot.com/Product-Details?product=6520,"Mount screw orientation, head and engagement not established in CAD",TBD,0,0
+HG,DP1,AMASS MT30 M/F pair,1.0,0.89,USD,0.89,0.89,reference,0.89,https://www.racedayquads.com/products/amass-mt30-connector-male-female-set,"Confirm thermal, secondary latch, solder and strain relief",TBD,0,0
+HG,DP2,Adafruit 1664 5 wire Hall pair,1.0,1.5,USD,1.5,1.5,reference,1.5,https://www.adafruit.com/product/1664,Pinout and lead extension unconfirmed,TBD,0,0
+HG,DP3,Essentra SRCC-2,4.0,0.27,USD,1.08,1.08,reference,1.08,https://www.digikey.com/en/products/detail/essentra-components/SRCC-2/3815183,Check clamp and anchor,TBD,0,0
+HG,SE,Precision inner-ring spacers 8 and 2,2.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,AR,Both bearing outer seats and shaft axial lock,1.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,SR,Compression sleeves 10 OD 6.7 ID matched length,4.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,EL,"Controller mount, mating motor hardware, wires, insulation, clips, fasteners, guards, state sensing",1.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,PC,"Shared conversion, protection, bus and independent shutdown allocate once at system level",1.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,FI,"Fixture, freight, inspection, taxes, fault qualification",1.0,TBD,USD,TBD,TBD,required,TBD,ASSEMBLY.md,,TBD,0,0
+HG,HS,"Spindle machining, twin seat housing, keeper and fits",1,319.5,USD,319.5,810,estimate,319.5,ASSEMBLY.md,G61 3.55 to 9 h at 90 USD,TBD,0,0
+HG,HC,6061 D18x6.6x113 bridge sleeve,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+HG,HC1,Steel 22x6.6x1.6 seat,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+HG,HC2,M6x120 8.8 00826 120,2,TBD,USD,TBD,TBD,open,TBD,https://eshop.wuerth.de/Hexagon-Socket-Head-Cap-Screw-ISO-4762-DIN-912-steel-88-plain-SCR-CYL-ISO4762-88-HS5-M6X120/00826%20%20120.sku/en/US/EUR/,100 pack. Effective thread unresolved,TBD,0,0
+HG,HF,Keeper blank Ø40 and pilot. Steel grade pending,1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+HG,HCS,Flat M8x20 #15713 12.9,1,0.71,USD,0.71,0.71,analog,0.71,https://boltdepot.com/Product-Details?product=15713,"Head fit, coating and hydrogen embrittlement pending",TBD,0,0
+HG,CH,"Cheek profile, bore, rail drill, fixture and miter",1,90,USD,90.0,270,estimate,90.0,ASSEMBLY.md,1 to 3 h at 90 USD,TBD,0,0
+HG,CAR,502 rail and 389 cross cuts allocated from system,1,TBD,USD,TBD,TBD,shared,TBD,https://www.onlinemetals.com/en/buy/aluminum/2-x-0-062-aluminum-square-tube-6061-t6-extruded/pid/21701,System already carries one 72 inch stock. No second order,TBD,0,0
+HG,MC,"Primary housing lands, axial stack and inboard travel limits",1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+K,K,Kinco 3110700186 combined unit,1.0,401,USD,401.0,427.0,proxy,401.0,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Family DDP language only. SKU and variant conflict. Correct MBDT landed US price TBD.,TBD,0,0
+K,A,106 mm angle share,0.12268519,141.58,USD,17.36976852,17.369769,ref,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,864 mm yield plus 24 mm kerfs from one 914.4 mm blank. Shared with catch plates.,TBD,0,0
+K,F,M6x14,4.0,0.15,USD,0.6,0.6,ref,0.6,https://boltdepot.com/Product-Details?product=6538,M6x65 retained identity. Locking scheme not supplied by plain hardware.,TBD,0,0
+K,V,M6x65,4.0,0.5,USD,2.0,2.0,ref,2.0,https://boltdepot.com/Product-Details?product=6549,M6x65 retained identity. Locking scheme not supplied by plain hardware.,TBD,0,0
+K,N,M6 nut AF10,4.0,0.06,USD,0.24,0.24,ref,0.24,https://boltdepot.com/Product-Details?product=6883,M6x65 retained identity. Locking scheme not supplied by plain hardware.,TBD,0,0
+K,S,Plate machining and verification hours x assumed rate,1.0,90,USD,90.0,225.0,allowance,90.0,in/operation.csv,"One to 2.5 hours per corner at 90 USD per hour. Saw, trim, mill throat, drill, ream and inspect.",TBD,0,0
+K,F1,Consumables,1.0,5,USD,5.0,15.0,allowance,5.0,assumption,"Cutting fluid, deburr, identification only. No locking credit.",TBD,0,0
+K,P,6 mm locator pins,2.0,TBD,USD,TBD,TBD,open,TBD,S59,"Fit class, slot and positive retention",TBD,0,0
+K,LS,Crush tubes,4.0,TBD,USD,TBD,TBD,open,TBD,S59,"Carry existing rail inserts, quote after length stack",TBD,0,0
+K,RET,Independent hub capture and locking kit,1.0,TBD,USD,TBD,TBD,open,TBD,S59,Separate guard fails. Independent support also open,TBD,0,0
+K,B,Independent shaft-loss service and stop brake,1.0,TBD,USD,TBD,TBD,open,TBD,S59,"No suitable device selected, includes torque arm and attachment",TBD,0,0
+K,C,"Branch protection, harness, feedback and strain relief",1.0,TBD,USD,TBD,TBD,open,TBD,S59,"EE62 P05 P06 P08 P13 P18, integrate once",TBD,0,0
+K,L,Destination adders and availability,1.0,TBD,USD,TBD,TBD,open,TBD,S59,"US single unit confirmation, tax, freight, duty, MOQ",TBD,0,0
+K,T,Fixtures and qualification,1.0,TBD,USD,TBD,TBD,open,TBD,S59,"Proof, tire, friction, shock, braking, cable and fault capture",TBD,0,0
+K alternate,KOEM,Kinco 3110700186 CNY instead of K USD proxy,1,2279,CNY,2279.0,2279.0,analog,2279.0,https://mall.kinco.cn/product/detail/350835567,Do not add to USD proxy,TBD,0,0
+common,S,"A36 1/4 x6 x90 SKU-9608, face + tab + HG cheek stock share",1,68.83,USD,17.2075,17.2075,reference,68.83,https://www.shapirosupply.com/a36-hot-roll-flat-bar-br-1-4-x-6-x-8.html,"One bar shared. Minimum stock, no flatness or yield guarantee",TBD,0,0
+common,E,24V pilot bore Kendrion BFK458-06N 4 Nm,1,264.16,GBP,264.16,264.16,reference,264.16,https://www.transdrive.co.uk/shop/products/clutches-and-brakes/lenze/lenze-brake-assemblies/type-n-fixed-torque/size-06-4nm/intorq-bfk458-type-n-size-06-4nm-24v,"Pilot bore, friction plate, VAT and key preparation extra",TBD,0,0
+common,T,NTN 6800ZZ 10x19x5,2,101.59,USD,203.18,203.18,reference,203.18,https://www.tristate-bearing.com/ntn-6800zz-ntn6800zz,High retail reference. Not a quote,TBD,0,0
+pricing alternate,Tsub,SKF 61800 10x19x5,2,22.99,USD,45.98,45.98,analog,45.98,https://www.qualitybearingsonline.com/61800-SKF-deep-groove-bearings-10x19x5/,"Open bearings. Sealing, ratings and fits require review. Replace T only",TBD,0,0
+common,AF,M6x60 12.9 #6548,2,0.47,USD,0.94,0.94,reference,0.94,https://boltdepot.com/Product-Details?product=6548,5.4 face depth before lead-ins,TBD,0,0
+common,CR,10 x6.6 x50.8 frame insert,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,PD,Ø14 x6.6 x3 underhead,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,AR,"10 mm arbor blank, key, snap groove",1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,RO,Tread roller Ø24x20 lined and positively driven,1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,CL,M5x55 bridge cap,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,DS,12x5.5x44.8 stand,2,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,SN,"Axial clip, shoulder and race lock set",1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,FA,M4 brake anchors and locking,3,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,SU,"Positive preload and torque control, secondary guards, cables, feedback and output protection",1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,CO,"Single support loss containment including tread, separated mount, certified isolation",1,TBD,USD,TBD,TBD,open,TBD,ASSEMBLY.md,,TBD,0,0
+common,LAB,"Brake package fit, arbor, rotor, plate and bearing seats",1,180,USD,180.0,450,estimate,180.0,ASSEMBLY.md,2 to 5 h at 90 USD. Prototype assumption only,TBD,0,0
+M8 alternate,TIE8,Bolt Depot 15454 M8x130 12.9,2,1.92,USD,3.84,3.84,reference,3.84,https://boltdepot.com/Product-Details?product=15454,"Replaces HC2. Add seats, M8 nuts, enlarged sleeves, pocket operations TBD",TBD,0,0

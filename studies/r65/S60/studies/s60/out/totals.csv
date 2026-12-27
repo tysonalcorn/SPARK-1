@@ -1,0 +1,11 @@
+scope,currency,type,corner_low,corner_high,four_low,four_high,first_low,first_high,release
+U,USD,catalog,38.435,38.435,153.74,153.74,144.62,144.62,0
+U,CNY,catalog,2279,2279,9116,9116,2279,2279,0
+U,EUR,catalog,0,0,0,0,0,0,0
+U,USD,catalog_proxy_allowance,534.435,705.435,2137.74,2821.74,640.62,811.62,0
+U,USD,extended_scenario_excluding_open_prices,NA,NA,7013.61,9047.61,NA,NA,0
+UB,USD,catalog,174.7075,174.7075,698.83,698.83,433.83,433.83,0
+UB,CNY,catalog,2279,2279,9116,9116,2279,2279,0
+UB,EUR,catalog,87.99,87.99,351.96,351.96,87.99,87.99,0
+UB,USD,catalog_proxy_allowance,1047.7075,1851.7075,4190.83,7406.83,1306.83,2110.83,0
+UB,USD,extended_scenario_excluding_open_prices,NA,NA,9066.7,13632.7,NA,NA,0

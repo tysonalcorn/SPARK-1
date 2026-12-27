@@ -1,0 +1,49 @@
+driver,stage,late_count,late,early_count,local,release
+LF_up0,angle,1,LF_Kunit,0,,0
+LF_socket0,angle,0,,0,,0
+LF_up1,angle,1,LF_Kunit,0,,0
+LF_socket1,angle,2,EE61_TEP5 EE61_bracket,0,,0
+LF_up2,angle,1,LF_Kunit,0,,0
+LF_socket2,angle,0,,0,,0
+LF_up3,angle,1,LF_Kunit,0,,0
+LF_socket3,angle,1,EE61_bracket,0,,0
+LF_flange0,drive,0,,0,,0
+LF_flange1,drive,1,D58_pack,0,,0
+LF_flange2,drive,0,,0,,0
+LF_flange3,drive,0,,0,,0
+RF_up0,angle,1,RF_Kunit,0,,0
+RF_socket0,angle,1,transfer,0,,0
+RF_up1,angle,1,RF_Kunit,0,,0
+RF_socket1,angle,2,U_pan G60_table,0,,0
+RF_up2,angle,1,RF_Kunit,0,,0
+RF_socket2,angle,1,transfer,0,,0
+RF_up3,angle,1,RF_Kunit,0,,0
+RF_socket3,angle,2,U_pan G60_table,0,,0
+RF_flange0,drive,0,,0,,0
+RF_flange1,drive,1,D58_pack,0,,0
+RF_flange2,drive,0,,0,,0
+RF_flange3,drive,0,,0,,0
+LB_up0,angle,1,LB_Kunit,0,,0
+LB_socket0,angle,0,,0,,0
+LB_up1,angle,1,LB_Kunit,0,,0
+LB_socket1,angle,0,,0,,0
+LB_up2,angle,1,LB_Kunit,0,,0
+LB_socket2,angle,0,,0,,0
+LB_up3,angle,1,LB_Kunit,0,,0
+LB_socket3,angle,0,,0,,0
+LB_flange0,drive,0,,0,,0
+LB_flange1,drive,0,,0,,0
+LB_flange2,drive,0,,0,,0
+LB_flange3,drive,1,D58_pack,0,,0
+RB_up0,angle,1,RB_Kunit,0,,0
+RB_socket0,angle,0,,0,,0
+RB_up1,angle,1,RB_Kunit,0,,0
+RB_socket1,angle,0,,0,,0
+RB_up2,angle,1,RB_Kunit,0,,0
+RB_socket2,angle,1,transfer,0,,0
+RB_up3,angle,1,RB_Kunit,0,,0
+RB_socket3,angle,4,U_pad U_foam U_pan G60_table,0,,0
+RB_flange0,drive,0,,0,,0
+RB_flange1,drive,0,,0,,0
+RB_flange2,drive,0,,0,,0
+RB_flange3,drive,1,D58_pack,0,,0

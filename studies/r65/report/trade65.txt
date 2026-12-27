@@ -1,0 +1,35 @@
+reach grip 0.6 minimum auxiliary torque with 12 Nm available 2.8468
+reach mu right 0.6 aux Nm 0 ideal passes 70 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.6 aux Nm 2.5 ideal passes 71 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.6 aux Nm 4 ideal passes 72 of 72, minimum controllable road Nm to pass all 8.945
+reach mu right 0.6 aux Nm 5 ideal passes 72 of 72, minimum controllable road Nm to pass all 8.945
+reach mu right 0.6 aux Nm 100 ideal passes 72 of 72, minimum controllable road Nm to pass all 8.945
+reach grip 0.25 minimum auxiliary torque with 12 Nm available 4.9693
+reach mu right 0.25 aux Nm 0 ideal passes 61 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.25 aux Nm 2.5 ideal passes 68 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.25 aux Nm 4 ideal passes 70 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.25 aux Nm 5 ideal passes 72 of 72, minimum controllable road Nm to pass all 8.945
+reach mu right 0.25 aux Nm 100 ideal passes 72 of 72, minimum controllable road Nm to pass all 8.945
+reach mu right 0.08 aux Nm 0 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.08 aux Nm 2.5 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.08 aux Nm 4 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.08 aux Nm 5 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+reach mu right 0.08 aux Nm 100 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+sizing grip 0.6 minimum auxiliary torque with 12 Nm available 3.1921
+sizing mu right 0.6 aux Nm 0 ideal passes 69 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.6 aux Nm 2.5 ideal passes 71 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.6 aux Nm 4 ideal passes 72 of 72, minimum controllable road Nm to pass all 9.774
+sizing mu right 0.6 aux Nm 5 ideal passes 72 of 72, minimum controllable road Nm to pass all 9.774
+sizing mu right 0.6 aux Nm 100 ideal passes 72 of 72, minimum controllable road Nm to pass all 9.774
+sizing grip 0.25 minimum auxiliary torque with 12 Nm available 5.4637
+sizing mu right 0.25 aux Nm 0 ideal passes 61 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.25 aux Nm 2.5 ideal passes 67 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.25 aux Nm 4 ideal passes 70 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.25 aux Nm 5 ideal passes 71 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.25 aux Nm 100 ideal passes 72 of 72, minimum controllable road Nm to pass all 9.774
+sizing mu right 0.08 aux Nm 0 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.08 aux Nm 2.5 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.08 aux Nm 4 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.08 aux Nm 5 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+sizing mu right 0.08 aux Nm 100 ideal passes 0 of 72, minimum controllable road Nm to pass all infeasible
+Study of independent command envelopes only. No torque under drive, shaft, power or control loss has been established.

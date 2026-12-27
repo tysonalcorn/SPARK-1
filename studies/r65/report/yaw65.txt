@@ -1,0 +1,40 @@
+R65 L42 | digital study, no build or motion release
+L41 support +0.450580 kg, L42 tie change +0.437886 kg, total +0.888466 kg
+G62 parked plus support 128.339 kg before powered completion
+U60 parked plus support 117.400 kg before powered completion
+B60 parked plus support 132.736 kg before powered completion
+Section 498.83 mm2. Rigid end restraint at +0.10 mm: 31.87 kN per member
+One stud, fixed grip, 1/6 turn: 4.431 kN. Length change at 2 kN: 0.0752 mm
+M5 proxy, web lost +1, tie loss +0, tie model +1: 4547.5 N, headroom +3682.5 N
+M5 proxy, web lost +1, tie loss +0, tie model -1: 7893.4 N, headroom +336.6 N
+M5 proxy, web lost -1, tie loss +0, tie model -1: 8286.2 N, headroom -56.2 N
+M5 proxy, web lost -1, tie loss -1, tie model +1: 10150.6 N, headroom -1920.6 N
+G62 drop blocked 0/28
+G62 socket_pre_pin blocked 0/8
+G62 socket_late blocked 8/8
+G62 stud_bench blocked 0/8
+G62 stud_late blocked 8/8
+G62 pin_push blocked 0/8
+G62 pin_late blocked 2/8
+P1 24ms jam cut 17ms 9.076 deg, sustained 50.598 deg
+  Sustained drive ceiling for 10 deg: 0.813 Nm
+P1 33ms jam cut 17ms 13.848 deg, sustained 87.926 deg
+  Sustained drive ceiling for 10 deg: 0.092 Nm
+Hot 4 Nm, jam cut at 17 ms: 19.556 deg
+P1_option: run/overlap 24.721/26.583 W. 25 W max coil V 22.382/20.785
+P1_reg: run/overlap 25.704/27.566 W. 25 W max coil V 22.132/20.553
+P1_winter: run/overlap 27.032/28.894 W. 25 W max coil V 21.167/19.656
+G62 nominal fit subjects 124 with zero recorded contacts
+B60 nominal fit subjects 124 with zero recorded contacts
+U60 nominal fit subjects 124 with zero recorded contacts
+L42 exact step and lost-stop comparisons 37
+fault 1.96133 delay 0.024 brake 5.49 angle at 5/10 ms 6.744 7.723 cut deadline ms 21.847
+fault 1.96133 delay 0.033 brake 5.49 angle at 5/10 ms 10.743 12.044 cut deadline ms 2.163
+fault 1.96133 delay 0.024 brake 4 angle at 5/10 ms 13.798 16.123 cut deadline ms fails at zero
+fault 4.95 delay 0.024 brake 5.49 angle at 5/10 ms 8.376 11.216 cut deadline ms 7.905
+fault 4.95 delay 0.033 brake 5.49 angle at 5/10 ms 12.866 16.518 cut deadline ms 0.851
+fault 4.95 delay 0.024 brake 4 angle at 5/10 ms 17.527 24.439 cut deadline ms fails at zero
+L42 goal combined W 24.8226 max coil V at 25 W 22.2978
+L42 drive_fault combined W 25.116 max coil V at 25 W 22.0528
+L42 reg combined W 25.8053 max coil V at 25 W 22.0486
+L42 hot_electronics combined W 25.8171 max coil V at 25 W 21.4877

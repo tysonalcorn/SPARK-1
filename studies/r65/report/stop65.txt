@@ -1,0 +1,27 @@
+core 0 mm 162 of 324 equilibria, peak backup demand with 2 mm energy proxy N 0.0
+option 4 mm 324 of 324 equilibria, peak backup demand with 2 mm energy proxy N 2094.193
+option 6 mm 324 of 324 equilibria, peak backup demand with 2 mm energy proxy N 2690.327
+sizing, 6 mm. Balanced of 72 with live main wheel cap in Nm. Backup modes coast command4 fixed4 fixed5 ideal19
+grip 0.6 Nm 0 0 0 0 0 0
+grip 0.6 Nm 2 0 0 0 0 0
+grip 0.6 Nm 4 0 0 0 0 0
+grip 0.6 Nm 8 21 52 42 26 52
+grip 0.6 Nm 12 69 72 56 40 72
+grip 0.6 Nm 19 69 72 56 40 72
+grip 0.25 Nm 0 0 0 0 0 0
+grip 0.25 Nm 2 0 0 0 0 0
+grip 0.25 Nm 4 0 0 0 0 0
+grip 0.25 Nm 8 19 48 43 33 50
+grip 0.25 Nm 12 61 70 59 49 72
+grip 0.25 Nm 19 61 70 59 49 72
+grip 0.08 Nm 0 0 0 0 0 0
+grip 0.08 Nm 2 0 0 0 0 0
+grip 0.08 Nm 4 0 0 0 0 0
+grip 0.08 Nm 8 0 0 0 0 0
+grip 0.08 Nm 12 0 0 0 0 0
+grip 0.08 Nm 19 0 0 0 0 0
+one active backup at most N at 5 Nm 100.0 vs target N 140.684
+maximum active backups in 72 stops 1
+option 8 mm 324 of 324 equilibria, peak backup demand with 2 mm energy proxy N 3286.461
+replayed 5832 ground cases and 12960 force cases across 180 comparison groups
+Ground contacts are idealized. No passive torque, stopping time or independent holding is established.

@@ -1,0 +1,7 @@
+scenario,powered_adders_included,reference,material_allowance,QBOL_delivery,other_freight_allowance,tax_sensitivity,partial_delivered_USD,hours,labor,assembled_USD,plus_EUR,TBD_rows,complete,release
+lean,0,300.45,270.0,30,35,0.0,635.45,17.0,1020.0,1655.45,3.7,16,0,0
+lean,1,372.82,340.0,30,47,0.0,789.82,22.0,1320.0,2109.82,3.7,34,0,0
+planning,0,300.45,475.0,30,85,53.26,943.71,33.0,2970.0,3913.71,3.7,16,0,0
+planning,1,372.82,640.0,30,110,71.06,1223.88,43.0,3870.0,5093.88,3.7,34,0,0
+high,0,300.45,810.0,30,170,109.74,1420.19,59.0,7080.0,8500.19,3.7,16,0,0
+high,1,372.82,1120.0,30,220,149.89,1892.71,79.0,9480.0,11372.71,3.7,34,0,0

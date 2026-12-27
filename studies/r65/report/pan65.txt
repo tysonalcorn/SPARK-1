@@ -1,0 +1,31 @@
+S60 U native lower cdcb0e7f3dba2f72f4297b15b7e6128ce543cb2416cc7ac5b9d83fd8a4eed07b
+plate clip axes [(-54, -77.8), (-54, 77.8), (31, -77.8), (31, 77.8)] EE64 tool centers [(-54, -77.8), (-54, 77.8), (31, -77.8), (31, 77.8)]
+bed 0 Z 57 solid intersections []
+bed 1 Z 57 solid intersections []
+bed 2 Z 57 solid intersections []
+bed 3 Z 57 solid intersections []
+bed 0 Z 62 solid intersections []
+bed 1 Z 62 solid intersections []
+bed 2 Z 62 solid intersections []
+bed 3 Z 62 solid intersections []
+rear end and forward start mm -72.0 49.0
+pair transverse 25 37 bed conflicts [] 100 micron underside strip void mm3 [0.0, 0.0]
+pair transverse 42 54 bed conflicts [] 100 micron underside strip void mm3 [0.0, 0.0]
+horizontal withdrawal after support and clip removal, one-axis envelope 0 hits []
+horizontal withdrawal after support and clip removal, one-axis envelope 1 hits []
+S60 B native lower 49cd24b999499cae4d13a88c473ba21a98afbe6aa134451d21e1dcab90409191
+plate clip axes [(-31, -77.8), (-31, 77.8), (9, -77.8), (9, 77.8)] EE64 tool centers [(-54, -77.8), (-54, 77.8), (31, -77.8), (31, 77.8)]
+bed 0 Z 57 solid intersections []
+bed 1 Z 57 solid intersections [('railP0', 40320.0), ('railP1', 38080.0)]
+bed 2 Z 57 solid intersections []
+bed 3 Z 57 solid intersections []
+bed 0 Z 62 solid intersections []
+bed 1 Z 62 solid intersections [('railP0', 40320.0), ('railP1', 38080.0)]
+bed 2 Z 62 solid intersections []
+bed 3 Z 62 solid intersections []
+rear end and forward start mm -49.0 27.0
+pair transverse 25 37 bed conflicts [] 100 micron underside strip void mm3 [0.0, 0.0]
+pair transverse 42 54 bed conflicts [] 100 micron underside strip void mm3 [0.0, 0.0]
+horizontal withdrawal after support and clip removal, one-axis envelope 0 hits []
+horizontal withdrawal after support and clip removal, one-axis envelope 1 hits []
+Bed 3 is a separate 8 mm wide X coupon only, not a load-bearing solution. No support or tool-path approval.

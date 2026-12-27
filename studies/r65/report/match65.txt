@@ -1,0 +1,34 @@
+U full lower body count 166 b1 against P0/P1 box test mm3 0.0 0.0
+tool corrections mm 0.0 0.0
+rear/fore edges -72.0 49.0 independent edge error 0 worst forward margin just after 87.0 mm = 2.5 mm
+rear/fore edges -72.0 49.0 independent edge error 2 worst forward margin just after 85.0 mm = -1.5 mm
+Y reaction-center margins inner / outer with +/-24 mm CG and 2 mm error 5 22
+B full lower body count 298 b1 against P0/P1 box test mm3 40320.0 38080.0
+tool corrections mm 23.0 -22.0
+rear/fore edges -49.0 27.0 independent edge error 0 worst forward margin just after 109.0 mm = 47.5 mm
+rear/fore edges -49.0 27.0 independent edge error 2 worst forward margin just after 107.0 mm = 43.5 mm
+Y reaction-center margins inner / outer with +/-24 mm CG and 2 mm error 5 22
+Ideal level contact and rigid bank only. Each surviving bank needs its own coupled fore and aft left/right supports and load-rated frame.
+S60 access early_count 0 blocked of 48
+S60 access late_count 28 blocked of 48
+S60 tools hits 24 blocked of 40
+S60 extraction conflicts 0 blocked of 60
+S60 misalign hits 12 blocked of 64
+S60 slide conflicts 0 blocked of 444
+S60 bolts_in mm3 0 blocked of 64
+0 reserved supports, best of 1 layouts 162 of 324
+1 reserved supports, best of 4 layouts 246 of 324
+2 reserved supports, best of 6 layouts 291 of 324
+3 reserved supports, best of 4 layouts 319 of 324
+4 reserved supports, best of 1 layouts 324 of 324
+G62 before/after 2411 2448 retained LED count 56
+U60 before/after 2262 2299 retained LED count 56
+B60 before/after 2394 2431 retained LED count 56
+core zero RF torque peak paired solutions 0 of 864
+option zero RF torque peak paired solutions 0 of 864
+L42 on S60-U park kg 117.4 of 324 162 2 mm work proxy N 0.0
+L42 on S60-U reach kg 117.4 of 324 162 2 mm work proxy N 0.0
+L42 on S60-U sizing kg 129.01 of 324 162 2 mm work proxy N 0.0
+L42 on S60-B park kg 132.736 of 324 324 2 mm work proxy N 2221.2
+L42 on S60-B reach kg 132.736 of 324 324 2 mm work proxy N 2484.9
+L42 on S60-B sizing kg 144.347 of 324 324 2 mm work proxy N 2705.1

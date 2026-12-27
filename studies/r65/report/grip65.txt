@@ -1,0 +1,12 @@
+HG 146.414 kg | RF contact lost hull margin -91.291 mm
+  RF brake lost needs RF >= 457.396 N yet <= 420.507 N, deficit 36.889 N, rear-right grip >= 0.2172
+  Wheel torque intact / RR brake lost 3.487 / 6.974 Nm, right brakes gone yaw 28.391 Nm
+  Passive 200 N follower yaw intact / RF failed 8.558 / 15.578 Nm
+  Nominal follower at 50 N/mm and +/-1.3 mm, roller grip 0.20, intact / RR failed 297.46 / 529.91 N
+K 133.947 kg | RF contact lost hull margin -98.345 mm
+  RF brake lost needs RF >= 440.758 N yet <= 389.016 N, deficit 51.742 N, rear-right grip >= 0.2274
+  Wheel torque intact / RR brake lost 3.226 / 6.451 Nm, right brakes gone yaw 27.870 Nm
+HG gap -1.2931 to 1.2958 mm, interference/tangent/open [39, 3, 39], support or face hits 41/81, unobstructed tangencies 2/81
+K gap -1.2931 to 1.2958 mm, interference/tangent/open [39, 3, 39], support or face hits 21/81, unobstructed tangencies 3/81
+Keeper tie screens 3/72, all at zero preload. With 3 kN preload and infinite stroke, lowest tie 6286.2 N vs strip proxy 6023.6 N.
+Digital comparisons only. Support, brake response and assembly remain unqualified.

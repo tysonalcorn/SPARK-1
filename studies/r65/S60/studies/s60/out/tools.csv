@@ -1,0 +1,41 @@
+id,hits,against,release
+LF_tie0,2,W9_L_mid_door W9_L_vent_border,0
+LF_tie1,2,P9_L_rail W9_L_mid_door,0
+LF_tie2,1,W9_L_mid_door,0
+LF_tie3,2,P9_L_rail W9_L_mid_door,0
+LF_brake0,1,D58_pack,0
+LF_brake1,0,,0
+LF_brake2,0,,0
+LF_ret0,1,W9_L_mid_door,0
+LF_ret1,0,,0
+LF_ret2,0,,0
+LB_tie0,1,W9_L_mid_door,0
+LB_tie1,2,P9_L_rail W9_L_mid_door,0
+LB_tie2,1,W9_L_tail_door,0
+LB_tie3,2,P9_L_rail W9_L_tail_door,0
+LB_brake0,1,D58_pack,0
+LB_brake1,0,,0
+LB_brake2,0,,0
+LB_ret0,1,W9_L_mid_door,0
+LB_ret1,0,,0
+LB_ret2,0,,0
+RF_tie0,2,W9_R_mid_door W9_R_vent_border,0
+RF_tie1,2,P9_R_rail W9_R_mid_door,0
+RF_tie2,1,W9_R_mid_door,0
+RF_tie3,2,P9_R_rail W9_R_mid_door,0
+RF_brake0,1,D58_pack,0
+RF_brake1,0,,0
+RF_brake2,0,,0
+RF_ret0,1,W9_R_mid_door,0
+RF_ret1,0,,0
+RF_ret2,0,,0
+RB_tie0,1,W9_R_mid_door,0
+RB_tie1,2,P9_R_rail W9_R_mid_door,0
+RB_tie2,1,W9_R_tail_door,0
+RB_tie3,2,P9_R_rail W9_R_tail_door,0
+RB_brake0,1,D58_pack,0
+RB_brake1,0,,0
+RB_brake2,0,,0
+RB_ret0,1,W9_R_mid_door,0
+RB_ret1,0,,0
+RB_ret2,0,,0

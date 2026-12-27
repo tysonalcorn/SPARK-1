@@ -1,0 +1,31 @@
+K source mixed3 Wh U/D 651.39/1154.21 to reserve 104.86 min
+moving min 111.0 extra over 60 percent on-time min 3.0 Wh over sample even at 5 W brake supply 245.63
+K source mixed4 Wh U/D 866.47/1538.94 to reserve 106.88 min
+K source survey Wh U/D 1960.31/3053.97 to reserve 117.99 min
+K target mixed3 Wh U/D 603.03/858.41 to reserve 143.57 min
+K target mixed4 Wh U/D 800.82/1144.55 to reserve 136.52 min
+K target survey Wh U/D 1836.02/2282.64 to reserve 143.88 min
+HG source mixed3 Wh U/D 651.39/831.34 to reserve 152.33 min
+HG source mixed4 Wh U/D 866.47/1108.45 to reserve 139.75 min
+HG source survey Wh U/D 1960.31/2219.59 to reserve 139.47 min
+HG target mixed3 Wh U/D 603.03/798.96 to reserve 164.60 min
+HG target mixed4 Wh U/D 800.82/1065.28 to reserve 144.23 min
+HG target survey Wh U/D 1836.02/2135.16 to reserve 143.88 min
+Conditional 90 percent conversion mixed3 smoothed traction 717.59 margin 19.74
+Conditional 90 percent conversion mixed3 pulsed traction 772.41 margin -35.07
+Conditional 90 percent conversion mixed4 smoothed traction 956.79 margin -219.45
+Conditional 90 percent conversion mixed4 pulsed traction 1029.88 margin -292.54
+Conditional 90 percent conversion survey smoothed traction 1933.84 margin -1196.5
+Conditional 90 percent conversion survey pulsed traction 2067.8 margin -1330.47
+Stress bus, guard W 373.755
+door sill W 835.79 current A at guard 20.14 headroom mOhm for total sag at 41.5V 161.82 resistance bound including 19 A cap mOhm 40.53
+restart W 517.98 current A at guard 12.48 headroom mOhm for total sag at 41.5V 261.11 resistance bound including 19 A cap mOhm 261.11
+target escorted [6, 5, 5, 5, 3] sets 1 min 2454.71 remaining Wh 61.71
+target escorted [6, 5, 5, 5, 3] sets 2 min 1574.16 remaining Wh 61.71
+target escorted [6, 5, 5, 5, 3] sets 5 min 714.71 remaining Wh 61.71
+recomputed 159 dispatches and 135 supply cases
+source [4, 4, 4, 4, 4, 4] all precharged min 757.71 remaining Wh after 5 percent -355.31
+source [4, 4, 4, 4, 4, 4, 0] all precharged min 782.71 remaining Wh after 5 percent -104.32
+source [4, 4, 3, 3, 3, 3, 3, 1, 0] all precharged min 937.05 remaining Wh after 5 percent -17.66
+source [4, 4, 2, 2, 2, 2, 2, 2, 2, 2, 0] all precharged min 1064.05 remaining Wh after 5 percent 77.04
+Bounds only. No charging, swapping or operational release.

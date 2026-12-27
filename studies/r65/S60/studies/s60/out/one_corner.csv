@@ -1,0 +1,41 @@
+scope,id,item,qty_each,basis,currency,allocated_min,allocated_max,four_min,four_max,first_min,first_max,source,caveat,landed,release
+U,K,3110700186 iWMC05710-01230-A150-MBDT,1,catalog,CNY,2279,2279,9116,9116,2279,2279,https://mall.kinco.cn/product/detail/350835567,"OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+U,K_US,Kinco family range replacing CNY entry,1,proxy,USD,401,427,1604,1708,401,427,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,USD planning comparison only. Not an exact delivered quote.,TBD,0
+U,angle,6061 angle 4 x 4 x .25 x 36 in,0.25,catalog,USD,35.395,35.395,141.58,141.58,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",TBD,0
+U,6538,M6 x 14,4,catalog,USD,0.6,0.6,2.4,2.4,0.6,0.6,https://boltdepot.com/Product-Details?product=6538,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+U,6550,M6 x 70,4,catalog,USD,2.2,2.2,8.8,8.8,2.2,2.2,https://boltdepot.com/Product-Details?product=6550,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+U,6883,M6 nut,4,catalog,USD,0.24,0.24,0.96,0.96,0.24,0.24,https://boltdepot.com/Product-Details?product=6883,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+U,shop,"Mill, trim, face and locate 1 to 2.5 hours",1,allowance,USD,90,225,360,900,90,225,S59 angle scenario,"Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",TBD,0
+U,fluid,"Deburr, identification, cutting fluid",1,allowance,USD,5,15,20,60,5,15,S59 scenario,,TBD,0
+U,flat,M6 12 x 1.6 washer,4,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,loc,Fitted pins nominal 6 x 12,2,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,tube,Vertical clamp tubes,4,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,primary,Positive primary hub arrest and torque interface,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,loss,Independent fault-rated bilateral stop and feedback,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,lock,Independent lock and inspection set,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,wire,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,land,"Stock availability, duty, tax, packing and shipping",1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+U,qual,Rated independent fixtures and qualification,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,road,Blickle 459784 GTHN 100/20H7,1,catalog,EUR,87.99,87.99,351.96,351.96,87.99,87.99,https://www.conrad.de/de/p/blickle-459784-gthn-100-20h7-antriebsrad-rad-durchmesser-100-mm-tragfaehigkeit-max-400-kg-1-st-2166025.html,No credit as shock-rated catch,TBD,0
+B,bearing,SKF 6204-2RSH,2,catalog,USD,54.76,54.76,219.04,219.04,54.76,54.76,https://www.motion.com/products/sku/02844211,"Indexed price. Verify suffix, shoulder and interference.",TBD,0
+B,plate,3/4 x 4 x 60 in 6061 T6511,0.25,catalog,USD,40.1175,40.1175,160.47,160.47,160.47,160.47,https://www.speedymetals.com/showproduct.aspx?productid=2308,4 x 156 and 4 x 144 mm blanks plus 24 mm saw losses. No facing reserve on thickness.,TBD,0
+B,spindle,4140 round 1.375 x 24 in,0.5,catalog,USD,32.585,32.585,130.34,130.34,65.17,65.17,https://www.speedymetals.com/p-62-42gr1375.aspx,Two 165 mm pieces per bar. Alternate longer cut not priced.,TBD,0
+B,6577,M8 x 120 tie,4,catalog,USD,7.36,7.36,29.44,29.44,7.36,7.36,https://boltdepot.com/Product-Details?product=6577,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+B,6561,M8 x 20 end screw,1,catalog,USD,0.34,0.34,1.36,1.36,0.34,0.34,https://boltdepot.com/Product-Details?product=6561,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+B,6506,M4 x 10 cover,3,catalog,USD,0.36,0.36,1.44,1.44,0.36,0.36,https://boltdepot.com/Product-Details?product=6506,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+B,6515,M4 x 45 brake,3,catalog,USD,0.75,0.75,3.0,3.0,0.75,0.75,https://boltdepot.com/Product-Details?product=6515,Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+B,pair,Two bearing seats and plates,1,allowance,USD,144.0,360,576.0,1440,144.0,360,S60 hours x USD90,"(1.6, 4) h. Excludes dedicated fixture, proof and finish.",TBD,0
+B,shaft,"Stepped shaft, keyways, end",1,allowance,USD,90,225.0,360,900.0,90,225.0,S60 hours x USD90,"(1, 2.5) h. Excludes dedicated fixture, proof and finish.",TBD,0
+B,small,"Friction face, cap, crush and stand sets",1,allowance,USD,90,270,360,1080,90,270,S60 hours x USD90,"(1, 3) h. Excludes dedicated fixture, proof and finish.",TBD,0
+B,frame,"Side holes, jig and added inspection",1,allowance,USD,45.0,135.0,180.0,540.0,45.0,135.0,S60 hours x USD90,"(0.5, 1.5) h. Excludes dedicated fixture, proof and finish.",TBD,0
+B,fluidB,Shop consumables,1,allowance,USD,8,20,32,80,8,20,Scenario,,TBD,0
+B,BFK,"BFK557-06 15 mm keyed hub, 24 V, torque and ordering suffix unresolved",1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,https://www.kendrion.com/en/productfinder/group/product/brakes/bfk557-06,,TBD,0
+B,friction,Approved shield or ground plate stock and endurance verification,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,key1,Wheel key 6 x 6 x 36,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,key2,Brake key 5 x 5 x 28,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,bush,Crush tube 13 OD,4,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,off,Stand-off 18 OD,4,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,end,Axial guard and end disc stock,1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,collar,Inner-race spacers,2,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,logic,"Independent protection, release monitoring, heat and cables",1,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
+B,pack,New pack reaction and independent drop arrest,0.25,open,USD,TBD,TBD,TBD,TBD,TBD,TBD,Required,,TBD,0
