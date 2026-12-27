@@ -1,0 +1,16 @@
+S68 B: 645 FK poses, 640 segments. Linear absolute angles, no acceleration ramps.
+tray: chords 861.79 mm, 11.24893 s, 54/152 >100 mm/s, peak 100.2860 mm/s near segment ending n=26, max velocity jump 155.82 mm/s, speed-only retime 11.25491 s
+cable: chords 469.24 mm, 7.86287 s, 0/140 >100 mm/s, peak 96.3484 mm/s near segment ending n=21, max velocity jump 169.65 mm/s, speed-only retime 7.86287 s
+button_865: chords 1106.36 mm, 12.08560 s, 64/116 >100 mm/s, peak 100.1259 mm/s near segment ending n=7, max velocity jump 160.01 mm/s, speed-only retime 12.09134 s
+button_1016: chords 1387.99 mm, 14.90694 s, 64/116 >100 mm/s, peak 100.1803 mm/s near segment ending n=7, max velocity jump 159.91 mm/s, speed-only retime 14.92708 s
+button_1219.2: chords 1857.37 mm, 19.56745 s, 64/116 >100 mm/s, peak 100.4935 mm/s near segment ending n=7, max velocity jump 164.77 mm/s, speed-only retime 19.63105 s
+tray 0.5 kg 0 N: 19.326/9.656/0.332 Nm
+cable 0.08 kg 10 N: 5.799/12.178/0.332 Nm
+12 load screens matched. Independent peak demands 23.957/12.178/1.250 Nm.
+tray lower: guard only 0/9, central ray clear False
+tray place_over: guard only 3/9, central ray clear False
+cable seat: guard only 0/9, central ray clear False
+button_865 touch: guard only 6/9, central ray clear False
+button_1016 touch: guard only 5/9, central ray clear False
+button_1219.2 touch: guard only 5/9, central ray clear False
+Ray labels counted, no geometric recast. Digital screens only.

@@ -1,0 +1,12 @@
+72 model rows matched. Survey drive, 41.5 V minimum, 19 A maximum, 5% demand allowance.
+sill 2s 20C paired: need 805.68 W, cap 738.06 W, margin -67.62 W, request 41.163 V 19.573 A, max 0.12872 ohm
+sill 2s 20C retained: need 805.68 W, cap 583.24 W, margin -222.44 W, request 40.055 V 20.114 A, max 0.12872 ohm
+sill 2s 0C paired: need 805.68 W, cap 556.66 W, margin -249.02 W, request 39.846 V 20.220 A, max 0.12393 ohm
+sill 2s 0C retained: need 805.68 W, cap 461.65 W, margin -344.03 W, request 38.652 V 20.844 A, max 0.12393 ohm
+restart 30s 20C paired: need 477.78 W, cap 558.26 W, margin +80.48 W, request 42.018 V 11.371 A, max 0.29098 ohm
+restart 30s 20C retained: need 477.78 W, cap 464.92 W, margin -12.86 W, request 41.399 V 11.541 A, max 0.29098 ohm
+restart 30s 0C paired: need 477.78 W, cap 445.44 W, margin -32.34 W, request 41.241 V 11.585 A, max 0.28308 ohm
+restart 30s 0C retained: need 477.78 W, cap 382.46 W, margin -95.32 W, request 40.597 V 11.769 A, max 0.28308 ohm
+Both sill rows request 594.22 W in motors alone before the 5% allowance, already 37.56 W above the entire cold paired limit.
+Keeping 173.10 W other loads leaves 357.05 W for motors before allowance, 39.9% below modeled demand.
+Aggregated stage times do not establish pulse duration. Failed requests are not delivered power.

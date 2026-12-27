@@ -1,0 +1,7 @@
+face26.step hard conflicts 17/45, compression passes [0, 7, 33]/45 (zero, 0.5 per side, tighter registration). At 15 N per jaw 0.05859 MPa.
+Four axial driver paths obstructed by pads, 90.729 mm^3 each.
+edge26.step hard conflicts 0/45, compression passes [0, 15, 45]/45 (zero, 0.5 per side, tighter registration). At 15 N per jaw 0.08523 MPa.
+Four axial driver paths obstructed by pads, 62.376 mm^3 each.
+B minimum gaps cable 26 and tray 24. 0.5 mm squeeze per side requires 25 and 23.
+Matched 12 button and 24 handle positions. Cable screen requires mu 0.29043 at 15 N per jaw, deficit 1.2128 N at mu 0.25.
+Local geometry only. Grip, lead motion and release remain unproven.

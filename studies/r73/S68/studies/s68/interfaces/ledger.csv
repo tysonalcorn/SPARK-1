@@ -1,0 +1,9 @@
+configuration,role,mass_kg,USD_low,USD_high,additional,unresolved,note,release
+S63-P L42,retained host,128.28584,12984.56,15614.56,CNY 9116 and EUR 3.70,55,includes one 500 g assignment and relay credit. Retained arm catalog references counted,0
+S63-P L42,same without relay credit,128.68584,shared,shared,shared,shared,mass sensitivity only,0
+G72,alternative growth test,137.14526796,TBD,TBD,TBD,TBD,park high B with growth. Bracket change separate. No matched cost,0
+L42,included head,8.18947,3913.71,3913.71,EUR 3.70,pooled,inside S63-P,0
+L49,excluded head,TBD,TBD,TBD,TBD,TBD,only local groups weighed here. No replacement credit,0
+EE72 B44,alternative vehicle,129.74526796,13685.2529,20475.2529,CNY 9116.0,85,whole scenario including shop. Replaces common cost scope,0
+EE72 A24,alternative vehicle,134.10399918,15019.4129,22524.4129,CNY 9116.0,96,whole scenario including shop. Replaces common cost scope,0
+EE72 T51,alternative vehicle,135.21363465,15137.8229,22642.8229,CNY 9116.0,92,whole scenario including shop. Replaces common cost scope,0

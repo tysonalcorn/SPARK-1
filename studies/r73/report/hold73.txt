@@ -1,0 +1,9 @@
+Nominal direct / continuous / half duty (6 starts): 81.018 / 25.259 / 22.285 W
+direct: 48.261 to 120.436 W; 108/108 exceed 25 W
+continuous: 21.082 to 30.072 W; 42/108 exceed 25 W
+half duty: 19.603 to 25.291 W; 1/108 exceed 25 W
+Nominal pickup above 25 W: 56.018 W, 5.602 J per modeled 100 ms pulse
+Mild mixed3 without yaw: upper +126.21 Wh, propulsion -57.33 Wh
+Mild mixed4 without yaw: upper -51.67 Wh, propulsion -298.72 Wh
+Mild survey without yaw: upper -1026.79 Wh, propulsion -1269.40 Wh
+Modeled sensitivity only. A favorable average cannot establish pickup capacity.

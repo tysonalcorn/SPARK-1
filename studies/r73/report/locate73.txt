@@ -1,0 +1,6 @@
+Round ±0.0275 and relieved ±0.2675 mm X travel bracketed to 0.0005 mm. Slot accepts ±0.1 mm pitch change if the first pin is centered.
+0.04 deg relative rotation at pair midpoint. Seated-pin conflicts 0/2.
+0.05 deg relative rotation at pair midpoint. Seated-pin conflicts 2/2.
+Housing 6.000 mm. Upper bound for residual clocking error 0.04407 deg even with both pins floating.
+Housing 6.020 mm. Upper bound for residual clocking error 0.05876 deg even with both pins floating.
+Independent errors from nominal registration only. No thread, lead, retention or preload credit.

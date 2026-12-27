@@ -1,0 +1,12 @@
+G72 matched 64 summaries from 1280 load cases, including 800 missing-tie cases.
+11600 N proof, 12 Nm: 4 ties 1.2096 proof, 58/80 inside | 6 ties 0.9917 proof, 120/120 inside
+11600 N proof, 36.1 Nm: 4 ties 1.2881 proof, 56/80 inside | 6 ties 1.0634 proof, 118/120 inside
+19500 N proof, 12 Nm: 4 ties 0.9626 proof, 80/80 inside | 6 ties 0.8330 proof, 120/120 inside
+19500 N proof, 36.1 Nm: 4 ties 1.0093 proof, 78/80 inside | 6 ties 0.8755 proof, 120/120 inside
+Front loss 1, edge 17.5 mm, 1350 N, -36.1 Nm: tie 2 opening 5365.4 N, shear 287.6 N.
+11600 N proof: preload above 7761.9 N for slip, below 6223.9 N for proof.
+  Sleeve-only at 60% proof: 160.8 MPa, 0.10 mm proud leaves 0.0592 mm.
+19500 N proof: preload above 7761.9 N for slip, below 14128.2 N for proof.
+  Sleeve-only at 60% proof: 270.3 MPa, 0.10 mm proud leaves 0.0313 mm.
+Opposed 0.025 mm errors plus 0.10 deg drift: 0.1387 mm vs 0.1000 mm radial allowance.
+Rigid screens only. No preload prescription, material rating or containment credit.

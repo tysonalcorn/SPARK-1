@@ -1,0 +1,63 @@
+variant,mode,group,operation,allowance,hours,rate,labor,owner_hours,release
+park50,lean,support,Bore and turn fixed tie with lock seats,50,3,60,180.0,0,0
+park50,lean,support,Machine column plate and verify deck,30,1.5,60,90.0,0,0
+park50,lean,support,"Yoke blank, bore, drill and inspect",45,2,60,120.0,0,0
+park50,lean,support,"Matched sleeves, seating and bushes",35,2,60,120.0,0,0
+park50,lean,support,"Open hardware pool, includes nuts and NL6 provisional",65,0,60,0.0,0,0
+park50,lean,support,Gauge and qualify interfaces for workshop inspection only,20,2,60,120.0,0,0
+park50,lean,rails,Check X and cross-drill two Y stations,15,2,60,120.0,0,0
+park50,lean,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",80,4,60,240.0,0,0
+park50,lean,head,"Diffuser, shutter, guard windows and trim",30,0,60,0.0,1,0
+park50,lean,head,"Covers, antenna and non-loadbearing prints, consumables",50,0,60,0.0,7,0
+park50,lean,head,"Unpriced headshell wiring, servo adapters, privacy harness consumables",45,0,60,0.0,5,0
+park50,lean,head,"PCBA setup for eye and privacy, no raw parts rebill",50,1,60,60.0,0,0
+park50,lean,head,"Final head alignment, mounting and passive assembly",10,0,60,0.0,5,0
+park50,lean,audio,"Stationary acoustic mounts, wiring and consumables",30,0,60,0.0,2,0
+park50,planning,support,Bore and turn fixed tie with lock seats,90,6,90,540.0,0,0
+park50,planning,support,Machine column plate and verify deck,65,3,90,270.0,0,0
+park50,planning,support,"Yoke blank, bore, drill and inspect",95,5,90,450.0,0,0
+park50,planning,support,"Matched sleeves, seating and bushes",80,4,90,360.0,0,0
+park50,planning,support,"Open hardware pool, includes nuts and NL6 provisional",145,0,90,0.0,0,0
+park50,planning,support,Gauge and qualify interfaces for workshop inspection only,50,4,90,360.0,0,0
+park50,planning,rails,Check X and cross-drill two Y stations,32,3,90,270.0,0,0
+park50,planning,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",175,9,90,810.0,0,0
+park50,planning,head,"Diffuser, shutter, guard windows and trim",80,0,90,0.0,3,0
+park50,planning,head,"Covers, antenna and non-loadbearing prints, consumables",105,0,90,0.0,7,0
+park50,planning,head,"Unpriced headshell wiring, servo adapters, privacy harness consumables",115,0,90,0.0,8,0
+park50,planning,head,"PCBA setup for eye and privacy, no raw parts rebill",155,3,90,270.0,0,0
+park50,planning,head,"Final head alignment, mounting and passive assembly",30,0,90,0.0,5,0
+park50,planning,audio,"Stationary acoustic mounts, wiring and consumables",65,0,90,0.0,2,0
+yaw50,lean,support,Bore and turn fixed tie with lock seats and stepped direct axle,130,9,60,540.0,0,0
+yaw50,lean,support,"Output face, bosses and nominal deck",80,3,60,180.0,0,0
+yaw50,lean,support,"Yoke blank, bore, drill and inspect",45,2,60,120.0,0,0
+yaw50,lean,support,"Matched sleeves, seating and bushes",35,2,60,120.0,0,0
+yaw50,lean,support,"Open hardware pool, includes nuts and NL6 provisional",65,0,60,0.0,0,0
+yaw50,lean,support,Gauge and qualify interfaces for workshop inspection only,20,2,60,120.0,0,0
+yaw50,lean,rails,Check X and cross-drill two Y stations,15,2,60,120.0,0,0
+yaw50,lean,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",80,4,60,240.0,0,0
+yaw50,lean,head,"Diffuser, shutter, guard windows and trim",30,0,60,0.0,1,0
+yaw50,lean,head,"Covers, antenna and non-loadbearing prints, consumables",50,0,60,0.0,7,0
+yaw50,lean,head,"Unpriced headshell wiring, servo adapters, privacy harness consumables",45,0,60,0.0,5,0
+yaw50,lean,head,"PCBA setup for eye and privacy, no raw parts rebill",50,1,60,60.0,0,0
+yaw50,lean,head,"Final head alignment, mounting and passive assembly",10,0,60,0.0,5,0
+yaw50,lean,audio,"Stationary acoustic mounts, wiring and consumables",30,0,60,0.0,2,0
+yaw50,lean,yaw,"Rim bearing carrier, seats, wheel, custom adapter",60,4,60,240.0,0,0
+yaw50,lean,yaw,Machine brake plate and characterize seat runout,42,3,60,180.0,0,0
+yaw50,lean,yaw,"Pulse circuit, plugs and link, excludes stocked pigtail",75,3,60,180.0,2,0
+yaw50,planning,support,Bore and turn fixed tie with lock seats and stepped direct axle,225,15,90,1350.0,0,0
+yaw50,planning,support,"Output face, bosses and nominal deck",155,5,90,450.0,0,0
+yaw50,planning,support,"Yoke blank, bore, drill and inspect",95,5,90,450.0,0,0
+yaw50,planning,support,"Matched sleeves, seating and bushes",80,4,90,360.0,0,0
+yaw50,planning,support,"Open hardware pool, includes nuts and NL6 provisional",145,0,90,0.0,0,0
+yaw50,planning,support,Gauge and qualify interfaces for workshop inspection only,50,4,90,360.0,0,0
+yaw50,planning,rails,Check X and cross-drill two Y stations,32,3,90,270.0,0,0
+yaw50,planning,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",175,9,90,810.0,0,0
+yaw50,planning,head,"Diffuser, shutter, guard windows and trim",80,0,90,0.0,3,0
+yaw50,planning,head,"Covers, antenna and non-loadbearing prints, consumables",105,0,90,0.0,7,0
+yaw50,planning,head,"Unpriced headshell wiring, servo adapters, privacy harness consumables",115,0,90,0.0,8,0
+yaw50,planning,head,"PCBA setup for eye and privacy, no raw parts rebill",155,3,90,270.0,0,0
+yaw50,planning,head,"Final head alignment, mounting and passive assembly",30,0,90,0.0,5,0
+yaw50,planning,audio,"Stationary acoustic mounts, wiring and consumables",65,0,90,0.0,2,0
+yaw50,planning,yaw,"Rim bearing carrier, seats, wheel, custom adapter",125,8,90,720.0,0,0
+yaw50,planning,yaw,Machine brake plate and characterize seat runout,98,6,90,540.0,0,0
+yaw50,planning,yaw,"Pulse circuit, plugs and link, excludes stocked pigtail",180,7,90,630.0,2,0

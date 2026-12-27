@@ -1,0 +1,7 @@
+L50 stop: 672/1152 finite in 10 s, 469 inside 10 deg, all rows matched.
+Upper hot: J=0.028, 5.4 rpm, 9.2795 deg, only 4.040 ms additional ideal step delay.
+Severe: 47.843 ms exhausts 9 deg before braking at 1.204 rpm, J=0.037506465.
+L50 catch: 162/162 load transformations, reactions and strip screens matched.
+Combined x1, 0.02 mm crush, gravity drop work: 3-anchor peak 4.994 kN, strip 277.8 MPa, 2.507 mm.
+Combined x1, 0.02 mm crush, sustained axial drop work: 3-anchor peak 12.208 kN, strip 1198.0 MPa, 12.430 mm.
+Single rail deficient. Catch does not arrest shaft loss. Conditional model only.

@@ -1,0 +1,12 @@
+19 valid solids, plate 6.700 mm, six stations, axis/radius errors <0.00001 mm
+M4 reach 9.300 mm, blind spare 2.700 mm, M6 projection 9.300 mm
+Thread envelopes only. No upper fasteners or M6 receiving members in this set.
+Plate radial play M4/M6 0.25/0.40 mm, ideal pure clocking limits 0.477/0.388 deg
+Euler ideal K2/K1 2213.100/8852.400 N
+1x lost 0 peak 828.521 N, K2 exceedances 0/1, least margin +1384.579 N
+1x lost 1 peak 1211.663 N, K2 exceedances 0/6, least margin +1001.437 N
+1x lost 2 peak 1778.602 N, K2 exceedances 0/15, least margin +434.498 N
+1.25x lost 0 peak 1035.651 N, K2 exceedances 0/1, least margin +1177.449 N
+1.25x lost 1 peak 1514.579 N, K2 exceedances 0/6, least margin +698.521 N
+1.25x lost 2 peak 2223.253 N, K2 exceedances 6/15, least margin -10.153 N
+Absolute reactions under ideal stiffness. End restraint and compression capacity unqualified.

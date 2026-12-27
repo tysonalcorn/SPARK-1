@@ -1,0 +1,7 @@
+All 80 fixed hardware schedules fail at one or both endpoints even granting a 200 mm tool. Best shortfall 36.280 mm.
+48 radius grids verified. At 181.5 mm: 3 push, 0 pull grids have all 101 point solutions.
+Push 812.8 heading -1. Entry shoulder at least 19.844 Nm. Planar wrist transverse at least 4.598 Nm. Horizontal migration at least 0.000 mm.
+Push 812.8 heading +1. Entry shoulder at least 24.455 Nm. Planar wrist transverse at least 5.667 Nm. Horizontal migration at least 0.000 mm.
+Push 914.4 heading -1. Entry shoulder at least 22.547 Nm. Planar wrist transverse at least 5.225 Nm. Horizontal migration at least 132.757 mm.
+All 16 hinge-plane stops have a rail witness by 5.5857 to 5.9510 s. Contact can be earlier.
+No continuous trajectory, latch control, hold, sliding friction, guarded passage or fault recovery inferred.

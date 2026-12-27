@@ -1,0 +1,49 @@
+wheel,code,face,axial,count,hits,mm3,outside_y,external_shaft,release
+LF,BXR50,out,19,6,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_nose_door W9_L_socket,14385.09092415,279.0,0,0
+LF,BXR50,inside,19,3,LF_housing LF_ear0 LF_ear1,62761.3785459,224.0,0,0
+LF,BXR50,back,19,1,D58_base,62.62681866,86.2,0,0
+LF,BXR40,out,14.5,3,P9_L_back3 W9_L_nose_door W9_L_socket,2000.42205901,274.5,0,0
+LF,BXR40,inside,14.5,1,LF_housing,33481.52370563,224.0,0,0
+LF,BXR40,back,14.5,0,,0,86.2,0,0
+LF,SEB40260,out,47.0408,9,LF_shield P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,25886.29340187,307.0408,0,0
+LF,SEB40260,inside,47.0408,6,LF_housing LF_pin0 LF_pin1 LF_up5 LF_ear0 LF_ear1,159651.01598763,224.0,0,0
+LF,SEB40260,back,47.0408,1,D58_base,2728.57396233,86.2,0,0
+LF,SEB40262,out,53.0098,11,LF_shield P9_L_back3 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,34077.20620326,313.0098,0,0
+LF,SEB40262,inside,53.0098,12,LF_up1 LF_up3 LF_housing LF_flange0_-22 LF_flange0_22 LF_pin0 LF_flange1_-22 LF_flange1_22 LF_pin1 LF_up5 LF_ear0 LF_ear1,204137.09626393,224.0,0,0
+LF,SEB40262,back,53.0098,2,D58_pack D58_base,11944.93420983,86.2,0,0
+RF,BXR50,out,19,6,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_nose_door W9_R_socket,14385.09092415,279.0,0,0
+RF,BXR50,inside,19,3,RF_housing RF_ear0 RF_ear1,62761.3785459,224.0,0,0
+RF,BXR50,back,19,1,D58_base,62.62681866,86.2,0,0
+RF,BXR40,out,14.5,3,P9_R_back3 W9_R_nose_door W9_R_socket,2000.42205836,274.5,0,0
+RF,BXR40,inside,14.5,1,RF_housing,33481.52370563,224.0,0,0
+RF,BXR40,back,14.5,0,,0,86.2,0,0
+RF,SEB40260,out,47.0408,9,RF_shield P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,25886.29340187,307.0408,0,0
+RF,SEB40260,inside,47.0408,6,RF_housing RF_pin0 RF_pin1 RF_up5 RF_ear0 RF_ear1,159651.01598766,224.0,0,0
+RF,SEB40260,back,47.0408,1,D58_base,2728.57396233,86.2,0,0
+RF,SEB40262,out,53.0098,11,RF_shield P9_R_back3 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,34077.20620326,313.0098,0,0
+RF,SEB40262,inside,53.0098,12,RF_up1 RF_up3 RF_housing RF_flange0_-22 RF_flange0_22 RF_pin0 RF_flange1_-22 RF_flange1_22 RF_pin1 RF_up5 RF_ear0 RF_ear1,204137.0969113,224.0,0,0
+RF,SEB40262,back,53.0098,2,D58_pack D58_base,11944.93420983,86.2,0,0
+LB,BXR50,out,19,2,W9_L_heel_tab W9_L_tail_door,10673.83243337,279.0,0,0
+LB,BXR50,inside,19,3,LB_housing LB_ear0 LB_ear1,62761.3785459,224.0,0,0
+LB,BXR50,back,19,2,D58_pack D58_base,1817.39659602,86.2,0,0
+LB,BXR40,out,14.5,2,W9_L_heel_tab W9_L_tail_door,6941.99806545,274.5,0,0
+LB,BXR40,inside,14.5,1,LB_housing,33481.52370563,224.0,0,0
+LB,BXR40,back,14.5,0,,0,86.2,0,0
+LB,SEB40260,out,47.0408,3,LB_shield W9_L_heel_tab W9_L_tail_door,12195.10393434,307.0408,0,0
+LB,SEB40260,inside,47.0408,6,LB_housing LB_pin0 LB_pin1 LB_up5 LB_ear0 LB_ear1,159651.0034753,224.0,0,0
+LB,SEB40260,back,47.0408,2,D58_pack D58_base,8203.03796286,86.2,0,0
+LB,SEB40262,out,53.0098,3,LB_shield W9_L_heel_tab W9_L_tail_door,16565.06115268,313.0098,0,0
+LB,SEB40262,inside,53.0098,12,LB_up1 LB_up3 LB_housing LB_flange0_-22 LB_flange0_22 LB_pin0 LB_flange1_-22 LB_flange1_22 LB_pin1 LB_up5 LB_ear0 LB_ear1,204137.0692511,224.0,0,0
+LB,SEB40262,back,53.0098,2,D58_pack D58_base,21196.33276739,86.2,0,0
+RB,BXR50,out,19,2,W9_R_heel_tab W9_R_tail_door,10673.83243337,279.0,0,0
+RB,BXR50,inside,19,3,RB_housing RB_ear0 RB_ear1,62761.3785459,224.0,0,0
+RB,BXR50,back,19,2,D58_pack D58_base,1817.39659602,86.2,0,0
+RB,BXR40,out,14.5,2,W9_R_heel_tab W9_R_tail_door,6941.99806545,274.5,0,0
+RB,BXR40,inside,14.5,1,RB_housing,33481.52370563,224.0,0,0
+RB,BXR40,back,14.5,0,,0,86.2,0,0
+RB,SEB40260,out,47.0408,3,RB_shield W9_R_heel_tab W9_R_tail_door,12195.10393434,307.0408,0,0
+RB,SEB40260,inside,47.0408,6,RB_housing RB_pin0 RB_pin1 RB_up5 RB_ear0 RB_ear1,159651.0034753,224.0,0,0
+RB,SEB40260,back,47.0408,2,D58_pack D58_base,8203.03796286,86.2,0,0
+RB,SEB40262,out,53.0098,3,RB_shield W9_R_heel_tab W9_R_tail_door,16565.06115268,313.0098,0,0
+RB,SEB40262,inside,53.0098,12,RB_up1 RB_up3 RB_housing RB_flange0_-22 RB_flange0_22 RB_pin0 RB_flange1_-22 RB_flange1_22 RB_pin1 RB_up5 RB_ear0 RB_ear1,204137.07079366,224.0,0,0
+RB,SEB40262,back,53.0098,2,D58_pack D58_base,21196.33276739,86.2,0,0

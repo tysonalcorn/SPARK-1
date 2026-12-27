@@ -1,0 +1,9 @@
+Both samples coincide. Nominal jaw gap 24 mm. Minimum tip to ring 5.500 mm.
+Gap 0.4 mm. Clear 20/90.
+Gap 0.6 mm. Clear 44/90.
+Gap 0.8 mm. Clear 78/90.
+Containment gap > 0.866182 mm required for every incoming case, but <= 0.475 mm for all free positions at zero yaw with optimal symmetric squeeze.
+The nominal ring admits a +0.55 mm block offset with 0.05 mm remaining. A 23 mm closure would demand -0.05 and 1.05 mm compression.
+Yaw 1 deg. At 23 mm closure and no Y offset, allowable X error 0.3122 mm.
+Yaw 2 deg. At 23 mm closure and no Y offset, allowable X error 0.1779 mm.
+A moving sample may reseat, but no such correcting motion is proven. Check registration independently.

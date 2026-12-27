@@ -1,0 +1,9 @@
+Profile direction, paths travel stop hold intact RF_stop RF_hold all
+flat nonrise 16 16 16 16 16 14 16 14
+joint nonrise 16 8 0 9 0 0 0 0
+joint rise 16 0 0 9 0 0 0 0
+rigid nonrise 96 10 10 6 5 0 0 0
+rigid rise 96 7 0 6 0 0 0 0
+seam nonrise 16 10 10 15 10 3 6 3
+seam rise 16 8 0 15 0 0 6 0
+1360 decisions, event counts and peak torques to first miss verified. Static model only.

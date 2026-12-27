@@ -1,0 +1,11 @@
+Split, 0.025 g. B44 347/384 matched all four fault identities per row. Joined 347/384.
+Split, 0.050 g. B44 188/384 matched all four fault identities per row. Joined 188/384.
+Joined park, RF offset up to 0.0 mm. Common downhill ceiling 0.020052 g, weakest .025 g force margin -2.791 N.
+Joined park, RF offset up to 0.5 mm. Common downhill ceiling 0.008135 g, weakest .025 g force margin -9.505 N.
+Joined reach, RF offset up to 0.0 mm. Common downhill ceiling 0.015102 g, weakest .025 g force margin -5.587 N.
+Joined reach, RF offset up to 0.5 mm. Common downhill ceiling 0.003191 g, weakest .025 g force margin -12.302 N.
+38.295 N hold. B44 72/80 matched. Joined 72/80.
+38.295 N stop. B44 0/80 matched. Joined 0/80.
+Joined hand -1, kinematic .05 g stop requires forward push 24.454 N on one track. Pure brake sign requires at least 0.08213 g before grip checks.
+Joined hand +1, kinematic .05 g stop requires forward push 33.173 N on one track. Pure brake sign requires at least 0.10654 g before grip checks.
+Model only. Instant independent brake allocation, assumed ground and compliance. No route or control authorization.

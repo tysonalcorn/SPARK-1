@@ -1,0 +1,39 @@
+code,item,qty,unitUSD,USDL,USDH,ref,parent,kind,scope,note,release
+J,G72 joined6 extra stock,1,4.88,4.88,4.88,basis/g72_price_mass.csv,G66,stock minimum,study,,0
+Jop,G72 joined6 extra machining,1,67.5,67.5,180.0,basis/g72_price_mass.csv,G66,shop,study,,0
+D1,Pilz 750104 PNOZ s4,2,565.51,1131.02,1131.02,https://us.rs-online.com/product/pilz/pnoz-s4-24vdc-3-n-o-1-n-c/70000237/,new,purchase,study,"SR1 and SR2 revision, require manual reset and external feedback",0
+D2,Phoenix 2702375 SP,4,519.27,2077.08,2077.08,https://rspsupply.com/p-836965-phoenix-contact-2702375-safety-relay-module-psr-mm20-2no-1do-24dc-sp.aspx,new,purchase,study,Conditional web price. 623.12 listed. One per wheel,0
+D3,ifm IE5328 PNP NO,8,,,,https://www.ifm.com/us/en/product/IE5328,new,open,study,"Research tach pair. Target teeth, cables, independent mounts and mismatch analysis outstanding",0
+U1,Pololu D36V50F12 4095,1,44.95,44.95,44.95,https://www.pololu.com/product/4095,new,purchase,study,,0
+U2,Geekworm Pi5-5V5APD terminal model,1,16.5,16.5,16.5,https://geekworm.com/products/rpi5-5v5a-pd,new,purchase,study,Page family price. Confirm terminal stock code,0
+U3,20 cm USB-C C 5A E-marked lead,1,,,,https://ugourd.com/product/usb-c-to-c-cable-20gbps-240w-4k/,new,open,study,Exact fitted length and loop R unverified,0
+U4,Adafruit BNO085 4754,1,29.5,29.5,29.5,https://www.adafruit.com/product/4754,payload/SENS-05,purchase,study,,0
+U6,Pololu 3415 VL53L1X,4,21.11,84.44,84.44,https://www.pololu.com/product/3415,payload/SENS-06,purchase,study,8 stock at 5+ tier. Clearance and coverage TBD,0
+U7,Pololu 3415 VL53L1X,4,21.11,84.44,84.44,https://www.pololu.com/product/3415,payload/SENS-07,purchase,study,8 stock at 5+ tier. Clearance and coverage TBD,0
+U8,Coolgear CG-4MGDU3MLR2,1,137.99,137.99,137.99,https://www.coolgear.com/product/4-port-managed-usb-3-2-gen-1-hub-small-footprint-15kv-esd-surge-protection,new,purchase,study,Robot side. USB power switch not a privacy disconnect,0
+U9,Plugable USB3-E1000,1,19.95,19.95,19.95,https://plugable.com/products/usb3-e1000,payload/USB-06,purchase,study,No patch or isolation test cost,0
+U10,Satechi ST-UCMBAK,1,,,,https://support.satechi.com/hc/en-us/articles/53784976267803-User-Manual-USB-C-On-the-Go-Multiport-Adapter-ST-UCMBAM-ST-UCMBAK,payload/USB-01,open,study,Host DP plus removable cable replaces loose cable comparison only after qualification,0
+U11,INOGENI VGA2USB3,1,,,,https://inogeni.com/product/vga2usb3/?tpl=techspecs,payload/USB-03,open,study,No auxiliary audio. Mechanical block and VGA breakout still needed,0
+U12,TI ISO6721F two-domain isolator,1,,,,https://www.ti.com/product/ISO6721,payload/USB-05,open,study,"Fail-low side needs matching polarities, manual approval circuit and creepage review",0
+U13,PEM FHS-M3-10,4,,,,https://catalog.pemnet.com/item/flush-head-threaded-studs-types-fh-fhs-fha-metric/fhs-m3-10,new,open,study,Press in qualified sheet only,0
+R-panel,"2 mm subplate, four C24 holes",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-backer,"2.5 mm deck, spine and four restraints with returns",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-nut,M3 locking nuts,8,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-stud,M3x16 plus 7 mm standoff,4,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-coils,Rated service and parking brake modules plus mount and diagnostics,4,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-contact,Hardwired independent series stop and overspeed path plus monitored reset,1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-stow,Mechanical stow lock and redundant proof switches,1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-integration,"Carrier drilling, pressing, insulating, guard and assembly",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-s68,"S68 short jaws and indexed cuff comparison, no driver purchase credit",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-link,"Body timing, isolated CAN/EtherCAT master and 2 x head link monitors",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-power,"Controller rails, converter carriers, front-end disconnect and shield checks",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-air,PD cooling with fan fail cut and front-end independent OVP,1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-coupling,"Fuse coordination, 24 V and 5 V backfeed stops, positive retention and interlocks",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-assist,"Video DDC and Ethernet all-pole separation, indicators, HID interlock and cable nest",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-sense,"8 phase targets, ToF carriers, hub, cables and calibration",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+R-eye,"LED, privacy and flex interconnect beyond existing head parts",1,,,,interfaces.md,new,open,study,"Unpriced detail of an existing or new open group, never a second allowance",0
+alt-KS,Kendrion KS 16 Nm + 34 70125C01 controller,4,,,,https://www.kendrion.com/en/productfinder/group/product/brakes/ks-10110a00-0001,new,open,excluded,,0
+alt-L49,"Head replacement, compare installed group only",1,,,,basis/l49_cost49.csv,new,open,excluded,,0
+alt-BXR,BXR-050-10LE-320-C plus BEM-24ESN7-120N,4,,,,https://www.mikipulley.co.jp/en/electromagnetic-clutches-brakes/offbrakes/holding/bxr-le,new,open,excluded,,0
+alt-Thor,Future AGX Thor carrier and protected rail,1,,,,https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/,new,open,excluded,,0
+swap,Extra matched pair and 2 chargers,2,649.99,1299.98,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,new,purchase,excluded,,0

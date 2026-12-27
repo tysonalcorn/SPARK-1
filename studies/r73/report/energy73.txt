@@ -1,0 +1,13 @@
+858 phases, 156 mode/route/environment budgets, each independent rail with 5% extra demand.
+audit mixed3 warm. Drive and upper margins +61.45/+141.15 Wh, first limit or end 180.00 min.
+audit mixed3 mild. Drive and upper margins -56.23/+23.48 Wh, first limit or end 164.43 min.
+retained mixed3 mild. Drive and upper margins -117.53/-38.11 Wh, first limit or end 137.88 min.
+audit mixed3 cold. Drive and upper margins -213.13/-133.42 Wh, first limit or end 109.51 min.
+low mixed3 mild. Drive and upper margins -53.63/+119.47 Wh, first limit or end 164.87 min.
+audit mixed4 mild. Drive and upper margins -297.25/-188.57 Wh, first limit or end 142.82 min.
+audit survey mild. Drive and upper margins -1266.19/-1295.35 Wh, first limit or end 125.72 min.
+low survey mild. Drive and upper margins -1260.78/-1085.92 Wh, first limit or end 129.52 min.
+Mean traction cut needed, mild 3 h 17.85 W, cold 67.66 W.
+Same survey energy, room-wise allocation, delays after room 1. First limit 162.13 min on U during moving scan.
+Same survey energy, room-wise allocation, delays after room 24. First limit 148.16 min on D during moving scan.
+Phase order only. No duty, pulse, energy transfer, evacuation or room completion credit.
