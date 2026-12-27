@@ -1,0 +1,24 @@
+mixed3 mild 1 reserve or end (min) 180.0
+mixed3 mild 1.05 reserve or end (min) 169.594
+mixed3 cold 1 reserve or end (min) 127.741
+mixed3 cold 1.05 reserve or end (min) 118.628
+mixed4 mild 1 reserve or end (min) 167.794
+mixed4 mild 1.05 reserve or end (min) 149.897
+mixed4 cold 1 reserve or end (min) 121.504
+mixed4 cold 1.05 reserve or end (min) 116.378
+survey mild 1 reserve or end (min) 124.833
+survey mild 1.05 reserve or end (min) 119.572
+survey cold 1 reserve or end (min) 98.835
+survey cold 1.05 reserve or end (min) 94.811
+reassign 1 D needs >=, U allows <= (W) 19.492 31.203
+reassign 1.05 D needs >=, U allows <= (W) 28.912 22.312
+ideal balanced shift W, max growth % 25.517 3.141
+G9EA 1 D needs >=, U allows <= (W) 27.689 23.024
+G9EA 1.05 D needs >=, U allows <= (W) 37.11 14.133
+ideal balanced shift W, max growth % 25.289 -1.199
+wake margin W, with mean removed 0.022 12.022
+door sill 1.0 available, required W, max pack mOhm 445.436 787.303 136.555
+door sill 1.05 available, required W, max pack mOhm 445.436 826.668 30.566
+restart 1.0 available, required W, max pack mOhm 445.436 454.565 262.302
+restart 1.05 available, required W, max pack mOhm 445.436 477.294 248.134
+UK logic W affordable at 3 h 1.072

@@ -1,0 +1,29 @@
+id,item,qty_per,currency,category,first_low,first_high,four_low,four_high,source,limit,landed,release
+K,3110700186 iWMC05710-01230-A150-MBDT,1,CNY,catalog,2279,2279,9116,9116,https://mall.kinco.cn/product/detail/350835567,"OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",UNKNOWN,0
+angle,6061 angle 4 x 4 x .25 x 36 in,0.25,USD,catalog,141.58,141.58,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",UNKNOWN,0
+6538,M6 x 14,4,USD,catalog,0.6,0.6,2.4,2.4,https://boltdepot.com/Product-Details?product=6538,Gauge fit only. Locking and corrosion protection TBD.,UNKNOWN,0
+6550,M6 x 70,4,USD,catalog,2.2,2.2,8.8,8.8,https://boltdepot.com/Product-Details?product=6550,Gauge fit only. Locking and corrosion protection TBD.,UNKNOWN,0
+6883,M6 nut,4,USD,catalog,0.24,0.24,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,Gauge fit only. Locking and corrosion protection TBD.,UNKNOWN,0
+shop,"Mill, trim, face and locate 1 to 2.5 hours",1,USD,allowance,90,225,360,900,S59 angle scenario,"Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",UNKNOWN,0
+fluid,"Deburr, identification, cutting fluid",1,USD,allowance,5,15,20,60,S59 scenario,,UNKNOWN,0
+flat,M6 12 x 1.6 washer,4,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+loc,"Nominal 6 x 10 pin, fit + blind pocket",2,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+tube,Vertical clamp tubes,4,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+primary,Positive primary hub arrest and torque interface,1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+loss,Independent fault-rated bilateral stop and feedback,1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+lock,Independent lock and inspection set,1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+wire,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+land,"Stock availability, duty, tax, packing and shipping",1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+qual,Rated independent fixtures and qualification,1,USD,open,TBD,TBD,TBD,TBD,Required,,UNKNOWN,0
+bar,"Roof, 5/8 x 2 x 51.675 mm finished",1,USD,catalog,7.23,7.23,7.23,7.23,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,12 in bar,UNKNOWN,0
+ear,"Offset ear, 5/8 x 2 x 100 mm finished",1,USD,catalog,7.23,7.23,10.79,10.79,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,"18 in batch, 12 in first",UNKNOWN,0
+min,NOX $90 minimum adjustment,1,USD,minimum,75.54,75.54,71.98,71.98,same two rows,no unrelated stock credit,UNKNOWN,0
+sleeve,VOSS 400 211B Ø10/7 x 50.8 mm,2,USD,catalog,26.95,26.95,26.95,26.95,https://www.penntoolco.com/02080448/,"1 m, verify grade, flatness and rated preload",UNKNOWN,0
+M6120,DIN 912 M6 x 120 partial 12.9,2,USD,catalog,3.54,3.54,14.16,14.16,https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,"Head access, corrosion and locking open",UNKNOWN,0
+nut,M6 nut stock proxy,2,USD,catalog,0.12,0.12,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,no strength or lock credit,UNKNOWN,0
+guard,"Keeper relief, cross drill, tap-free cap, sleeve facing and rail fixture",1,USD,allowance,135,315,405,900,$90/h scenario,"4.5–10 h batch, 1.5–3.5 h first",UNKNOWN,0
+inspect,"Deburr, check fit, profile and retention pockets",1,USD,allowance,6,15,15,40,shop assumption,,UNKNOWN,0
+ears,14 mm seat washer and retention,2,USD,open,TBD,TBD,TBD,TBD,Unresolved additional scope,,UNKNOWN,0
+brake,Dynamic energy and hold qualification or independently controlled wheel-side substitute,1,USD,open,TBD,TBD,TBD,TBD,Unresolved additional scope,,UNKNOWN,0
+tools,"Service support and containment, alignment gauge",1,USD,open,TBD,TBD,TBD,TBD,Unresolved additional scope,,UNKNOWN,0
+harness,"Mates, cable armor, strain relief, revised control isolation and 24V branch after EE scope reconciliation",1,USD,open,TBD,TBD,TBD,TBD,Unresolved additional scope,,UNKNOWN,0

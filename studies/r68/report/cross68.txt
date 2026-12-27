@@ -1,0 +1,8 @@
+park S63-P increment vs S63 geometry kg 0.232718 P planning / no relay credit kg 128.2095 128.6095 3h traction margin proxy Wh -72.752
+hub S63-P increment vs S63 geometry kg 0.232718 P planning / no relay credit kg 128.9632 129.3632 3h traction margin proxy Wh -74.108
+low S63-P increment vs S63 geometry kg 0.232718 P planning / no relay credit kg 129.6532 130.0532 3h traction margin proxy Wh -75.35
+high S63-P increment vs S63 geometry kg 0.232718 P planning / no relay credit kg 130.7032 131.1032 3h traction margin proxy Wh -77.24
+No revised yaw power, drive duty or performance validation. Upper energy cannot offset traction demand automatically.
+mixed3 with sensor allowance, upper/drive demand Wh 635.162 744.075 equivalent individual dispatches, neglecting overhead 0.953 1.116
+mixed4 with sensor allowance, upper/drive demand Wh 843.165 992.1 equivalent individual dispatches, neglecting overhead 1.264 1.488
+survey with sensor allowance, upper/drive demand Wh 1960.051 1984.684 equivalent individual dispatches, neglecting overhead 2.939 2.976

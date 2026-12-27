@@ -1,0 +1,439 @@
+stage,station,part,pairs,strikes,ids,release
+rail_first_up,LF,0,1,0,,0
+rail_last_up,LF,0,2,1,LF_housing,0
+rail_socket,LF,0,2,0,,0
+rail_first_up,LF,1,1,0,,0
+rail_last_up,LF,1,2,1,LF_housing,0
+rail_socket,LF,1,2,0,,0
+rail_first_up,LF,2,1,0,,0
+rail_last_up,LF,2,2,1,LF_housing,0
+rail_socket,LF,2,2,0,,0
+rail_first_up,LF,3,1,0,,0
+rail_last_up,LF,3,2,1,LF_housing,0
+rail_socket,LF,3,2,0,,0
+rail_horizontal,LF,-39_-22,2,0,,0
+rail_horizontal,LF,-39_22,2,0,,0
+rail_horizontal,LF,39_-22,2,0,,0
+rail_horizontal,LF,39_22,2,0,,0
+rail_shield,LF,0,1,0,,0
+rail_nut,LF,0,2,0,,0
+rail_shield,LF,1,1,0,,0
+rail_nut,LF,1,2,0,,0
+closed_first_up,LF,0,1,0,,0
+closed_last_up,LF,0,2,1,LF_housing,0
+closed_socket,LF,0,2,0,,0
+closed_first_up,LF,1,2,0,,0
+closed_last_up,LF,1,3,1,LF_housing,0
+closed_socket,LF,1,4,0,,0
+closed_first_up,LF,2,1,0,,0
+closed_last_up,LF,2,2,1,LF_housing,0
+closed_socket,LF,2,2,0,,0
+closed_first_up,LF,3,2,0,,0
+closed_last_up,LF,3,3,1,LF_housing,0
+closed_socket,LF,3,4,0,,0
+closed_horizontal,LF,-39_-22,3,0,,0
+closed_horizontal,LF,-39_22,4,1,D58_pack,0
+closed_horizontal,LF,39_-22,3,0,,0
+closed_horizontal,LF,39_22,3,0,,0
+closed_shield,LF,0,5,2,P9_L_rail W9_L_nose_door,0
+closed_nut,LF,0,2,0,,0
+closed_shield,LF,1,5,2,P9_L_rail W9_L_nose_door,0
+closed_nut,LF,1,2,0,,0
+frame_pull,LF,1,10,0,,0
+late_pull,LF,1,16,0,,0
+frame_pull,LF,5,10,0,,0
+late_pull,LF,5,16,0,,0
+frame_pull,LF,10,10,0,,0
+late_pull,LF,10,21,4,P9_L_lid2 P9_L_lid3 P9_L_lid1 W9_L_socket,0
+frame_pull,LF,25,10,0,,0
+late_pull,LF,25,32,14,P9_L_stop3 W9_L_halo W9_L_hub P9_L_lid2 P9_L_lid3 P9_L_lid1 P9_L_back2 P9_L_stop1 P9_L_back3 W9_L_nose_door P9_L_back0 W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,50,10,0,,0
+late_pull,LF,50,32,14,P9_L_stop3 W9_L_halo W9_L_hub P9_L_lid2 P9_L_lid3 P9_L_lid1 P9_L_back2 P9_L_stop1 P9_L_back3 W9_L_nose_door P9_L_back0 W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,75,10,0,,0
+late_pull,LF,75,30,8,W9_L_halo W9_L_hub P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,105,6,0,,0
+late_pull,LF,105,23,8,W9_L_halo W9_L_hub P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,145,0,0,,0
+late_pull,LF,145,17,8,W9_L_halo W9_L_hub P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,185,0,0,,0
+late_pull,LF,185,17,8,W9_L_halo W9_L_hub P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+frame_pull,LF,210,0,0,,0
+late_pull,LF,210,0,0,,0
+axial_roll-1,LF,0,1,0,,0
+floor_roll-1,LF,0,1,0,,0
+axial_roll-1,LF,1,1,0,,0
+floor_roll-1,LF,1,1,0,,0
+axial_roll-1,LF,2.9,1,1,LF_shield,0
+floor_roll-1,LF,2.9,2,0,,0
+axial_roll-1,LF,3.2,1,1,LF_shield,0
+floor_roll-1,LF,3.2,2,1,LF_roof,0
+axial_roll-1,LF,4.6,1,1,LF_shield,0
+floor_roll-1,LF,4.6,2,2,LF_roof LF_shield,0
+axial_roll-1,LF,6,1,1,LF_shield,0
+floor_roll-1,LF,6,2,2,LF_roof LF_shield,0
+axial_roll0,LF,0,1,0,,0
+floor_roll0,LF,0,1,0,,0
+axial_roll0,LF,1,1,0,,0
+floor_roll0,LF,1,1,0,,0
+axial_roll0,LF,2.9,1,1,LF_shield,0
+floor_roll0,LF,2.9,1,0,,0
+axial_roll0,LF,3.2,1,1,LF_shield,0
+floor_roll0,LF,3.2,2,0,,0
+axial_roll0,LF,4.6,1,1,LF_shield,0
+floor_roll0,LF,4.6,2,2,LF_roof LF_shield,0
+axial_roll0,LF,6,1,1,LF_shield,0
+floor_roll0,LF,6,2,2,LF_roof LF_shield,0
+axial_roll1,LF,0,1,0,,0
+floor_roll1,LF,0,1,0,,0
+axial_roll1,LF,1,1,0,,0
+floor_roll1,LF,1,1,0,,0
+axial_roll1,LF,2.9,1,1,LF_shield,0
+floor_roll1,LF,2.9,2,0,,0
+axial_roll1,LF,3.2,1,1,LF_shield,0
+floor_roll1,LF,3.2,2,2,LF_roof LF_shield,0
+axial_roll1,LF,4.6,1,1,LF_shield,0
+floor_roll1,LF,4.6,2,2,LF_roof LF_shield,0
+axial_roll1,LF,6,1,1,LF_shield,0
+floor_roll1,LF,6,2,2,LF_roof LF_shield,0
+BFK457,LF,as_added,13,12,P9_L_stop3 LF_shield W9_L_halo W9_L_hub P9_L_lid2 P9_L_lid3 P9_L_back2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+BFK457,LF,no_shield,12,11,P9_L_stop3 W9_L_halo W9_L_hub P9_L_lid2 P9_L_lid3 P9_L_back2 P9_L_back3 W9_L_nose_door W9_L_socket P9_L_stop2 W9_L_cap,0
+S1_flat,LF,as_added,5,4,P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket,0
+S1_flat,LF,no_shield,4,4,P9_L_lid2 P9_L_back3 W9_L_nose_door W9_L_socket,0
+lead,LF,-1_94.5,0,0,,0
+connector,LF,-1_94.5,0,0,,0
+lead,LF,-1_119.5,0,0,,0
+connector,LF,-1_119.5,0,0,,0
+lead,LF,1_94.5,1,1,D14_L_fascia,0
+connector,LF,1_94.5,1,1,D14_L_fascia,0
+lead,LF,1_119.5,1,1,D14_L_fascia,0
+connector,LF,1_119.5,1,1,D14_L_fascia,0
+rail_first_up,RF,0,1,0,,0
+rail_last_up,RF,0,2,1,RF_housing,0
+rail_socket,RF,0,2,0,,0
+rail_first_up,RF,1,1,0,,0
+rail_last_up,RF,1,2,1,RF_housing,0
+rail_socket,RF,1,2,0,,0
+rail_first_up,RF,2,1,0,,0
+rail_last_up,RF,2,2,1,RF_housing,0
+rail_socket,RF,2,2,0,,0
+rail_first_up,RF,3,1,0,,0
+rail_last_up,RF,3,2,1,RF_housing,0
+rail_socket,RF,3,2,0,,0
+rail_horizontal,RF,-39_-22,2,0,,0
+rail_horizontal,RF,-39_22,2,0,,0
+rail_horizontal,RF,39_-22,2,0,,0
+rail_horizontal,RF,39_22,2,0,,0
+rail_shield,RF,0,1,0,,0
+rail_nut,RF,0,2,0,,0
+rail_shield,RF,1,1,0,,0
+rail_nut,RF,1,2,0,,0
+closed_first_up,RF,0,1,0,,0
+closed_last_up,RF,0,2,1,RF_housing,0
+closed_socket,RF,0,2,0,,0
+closed_first_up,RF,1,2,0,,0
+closed_last_up,RF,1,3,1,RF_housing,0
+closed_socket,RF,1,3,0,,0
+closed_first_up,RF,2,1,0,,0
+closed_last_up,RF,2,2,1,RF_housing,0
+closed_socket,RF,2,2,0,,0
+closed_first_up,RF,3,2,0,,0
+closed_last_up,RF,3,3,1,RF_housing,0
+closed_socket,RF,3,3,0,,0
+closed_horizontal,RF,-39_-22,3,0,,0
+closed_horizontal,RF,-39_22,4,1,D58_pack,0
+closed_horizontal,RF,39_-22,3,0,,0
+closed_horizontal,RF,39_22,3,0,,0
+closed_shield,RF,0,5,2,P9_R_rail W9_R_nose_door,0
+closed_nut,RF,0,2,0,,0
+closed_shield,RF,1,5,2,P9_R_rail W9_R_nose_door,0
+closed_nut,RF,1,2,0,,0
+frame_pull,RF,1,10,0,,0
+late_pull,RF,1,16,0,,0
+frame_pull,RF,5,10,0,,0
+late_pull,RF,5,16,0,,0
+frame_pull,RF,10,10,0,,0
+late_pull,RF,10,21,4,P9_R_lid1 P9_R_lid3 W9_R_socket P9_R_lid2,0
+frame_pull,RF,25,10,0,,0
+late_pull,RF,25,32,14,P9_R_stop2 W9_R_halo P9_R_back2 P9_R_lid1 P9_R_stop3 W9_R_nose_door P9_R_back0 P9_R_back3 P9_R_lid3 W9_R_cap W9_R_hub P9_R_stop1 W9_R_socket P9_R_lid2,0
+frame_pull,RF,50,10,0,,0
+late_pull,RF,50,32,14,P9_R_stop2 W9_R_halo P9_R_back2 P9_R_lid1 P9_R_stop3 W9_R_nose_door P9_R_back0 P9_R_back3 P9_R_lid3 W9_R_cap W9_R_hub P9_R_stop1 W9_R_socket P9_R_lid2,0
+frame_pull,RF,75,10,0,,0
+late_pull,RF,75,30,8,P9_R_stop2 W9_R_halo W9_R_nose_door P9_R_back3 W9_R_cap W9_R_hub W9_R_socket P9_R_lid2,0
+frame_pull,RF,105,6,0,,0
+late_pull,RF,105,23,8,P9_R_stop2 W9_R_halo W9_R_nose_door P9_R_back3 W9_R_cap W9_R_hub W9_R_socket P9_R_lid2,0
+frame_pull,RF,145,0,0,,0
+late_pull,RF,145,17,8,P9_R_stop2 W9_R_halo W9_R_nose_door P9_R_back3 W9_R_cap W9_R_hub W9_R_socket P9_R_lid2,0
+frame_pull,RF,185,0,0,,0
+late_pull,RF,185,17,8,P9_R_stop2 W9_R_halo W9_R_nose_door P9_R_back3 W9_R_cap W9_R_hub W9_R_socket P9_R_lid2,0
+frame_pull,RF,210,0,0,,0
+late_pull,RF,210,0,0,,0
+axial_roll-1,RF,0,1,0,,0
+floor_roll-1,RF,0,1,0,,0
+axial_roll-1,RF,1,1,0,,0
+floor_roll-1,RF,1,1,0,,0
+axial_roll-1,RF,2.9,1,1,RF_shield,0
+floor_roll-1,RF,2.9,2,0,,0
+axial_roll-1,RF,3.2,1,1,RF_shield,0
+floor_roll-1,RF,3.2,2,1,RF_roof,0
+axial_roll-1,RF,4.6,1,1,RF_shield,0
+floor_roll-1,RF,4.6,2,2,RF_roof RF_shield,0
+axial_roll-1,RF,6,1,1,RF_shield,0
+floor_roll-1,RF,6,2,2,RF_roof RF_shield,0
+axial_roll0,RF,0,1,0,,0
+floor_roll0,RF,0,1,0,,0
+axial_roll0,RF,1,1,0,,0
+floor_roll0,RF,1,1,0,,0
+axial_roll0,RF,2.9,1,1,RF_shield,0
+floor_roll0,RF,2.9,1,0,,0
+axial_roll0,RF,3.2,1,1,RF_shield,0
+floor_roll0,RF,3.2,2,0,,0
+axial_roll0,RF,4.6,1,1,RF_shield,0
+floor_roll0,RF,4.6,2,2,RF_roof RF_shield,0
+axial_roll0,RF,6,1,1,RF_shield,0
+floor_roll0,RF,6,2,2,RF_roof RF_shield,0
+axial_roll1,RF,0,1,0,,0
+floor_roll1,RF,0,1,0,,0
+axial_roll1,RF,1,1,0,,0
+floor_roll1,RF,1,1,0,,0
+axial_roll1,RF,2.9,1,1,RF_shield,0
+floor_roll1,RF,2.9,2,0,,0
+axial_roll1,RF,3.2,1,1,RF_shield,0
+floor_roll1,RF,3.2,2,2,RF_roof RF_shield,0
+axial_roll1,RF,4.6,1,1,RF_shield,0
+floor_roll1,RF,4.6,2,2,RF_roof RF_shield,0
+axial_roll1,RF,6,1,1,RF_shield,0
+floor_roll1,RF,6,2,2,RF_roof RF_shield,0
+BFK457,RF,as_added,13,12,P9_R_stop2 W9_R_halo P9_R_back2 P9_R_stop3 W9_R_nose_door P9_R_back3 P9_R_lid3 W9_R_cap W9_R_hub RF_shield W9_R_socket P9_R_lid2,0
+BFK457,RF,no_shield,12,11,P9_R_stop2 W9_R_halo P9_R_back2 P9_R_stop3 W9_R_nose_door P9_R_back3 P9_R_lid3 W9_R_cap W9_R_hub W9_R_socket P9_R_lid2,0
+S1_flat,RF,as_added,5,4,W9_R_nose_door P9_R_back3 W9_R_socket P9_R_lid2,0
+S1_flat,RF,no_shield,4,4,W9_R_nose_door P9_R_back3 W9_R_socket P9_R_lid2,0
+lead,RF,-1_94.5,0,0,,0
+connector,RF,-1_94.5,0,0,,0
+lead,RF,-1_119.5,0,0,,0
+connector,RF,-1_119.5,0,0,,0
+lead,RF,1_94.5,1,1,D14_R_fascia,0
+connector,RF,1_94.5,1,1,D14_R_fascia,0
+lead,RF,1_119.5,1,1,D14_R_fascia,0
+connector,RF,1_119.5,1,1,D14_R_fascia,0
+rail_first_up,LB,0,1,0,,0
+rail_last_up,LB,0,2,1,LB_housing,0
+rail_socket,LB,0,2,0,,0
+rail_first_up,LB,1,1,0,,0
+rail_last_up,LB,1,2,1,LB_housing,0
+rail_socket,LB,1,2,0,,0
+rail_first_up,LB,2,1,0,,0
+rail_last_up,LB,2,2,1,LB_housing,0
+rail_socket,LB,2,2,0,,0
+rail_first_up,LB,3,1,0,,0
+rail_last_up,LB,3,2,1,LB_housing,0
+rail_socket,LB,3,2,0,,0
+rail_horizontal,LB,-39_-22,2,0,,0
+rail_horizontal,LB,-39_22,2,0,,0
+rail_horizontal,LB,39_-22,2,0,,0
+rail_horizontal,LB,39_22,2,0,,0
+rail_shield,LB,0,1,0,,0
+rail_nut,LB,0,2,0,,0
+rail_shield,LB,1,1,0,,0
+rail_nut,LB,1,2,0,,0
+closed_first_up,LB,0,1,0,,0
+closed_last_up,LB,0,2,1,LB_housing,0
+closed_socket,LB,0,2,0,,0
+closed_first_up,LB,1,2,0,,0
+closed_last_up,LB,1,3,1,LB_housing,0
+closed_socket,LB,1,3,0,,0
+closed_first_up,LB,2,1,0,,0
+closed_last_up,LB,2,2,1,LB_housing,0
+closed_socket,LB,2,2,0,,0
+closed_first_up,LB,3,2,0,,0
+closed_last_up,LB,3,3,1,LB_housing,0
+closed_socket,LB,3,4,0,,0
+closed_horizontal,LB,-39_-22,3,0,,0
+closed_horizontal,LB,-39_22,3,0,,0
+closed_horizontal,LB,39_-22,3,0,,0
+closed_horizontal,LB,39_22,4,1,D58_pack,0
+closed_shield,LB,0,3,2,P9_L_rail W9_L_tail_door,0
+closed_nut,LB,0,2,0,,0
+closed_shield,LB,1,3,2,P9_L_rail W9_L_tail_door,0
+closed_nut,LB,1,2,0,,0
+frame_pull,LB,1,10,0,,0
+late_pull,LB,1,11,0,,0
+frame_pull,LB,5,10,0,,0
+late_pull,LB,5,11,0,,0
+frame_pull,LB,10,10,0,,0
+late_pull,LB,10,11,0,,0
+frame_pull,LB,25,10,0,,0
+late_pull,LB,25,12,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,50,10,0,,0
+late_pull,LB,50,12,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,75,10,0,,0
+late_pull,LB,75,12,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,105,6,0,,0
+late_pull,LB,105,8,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,145,0,0,,0
+late_pull,LB,145,2,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,185,0,0,,0
+late_pull,LB,185,2,2,W9_L_tail_door W9_L_heel_tab,0
+frame_pull,LB,210,0,0,,0
+late_pull,LB,210,0,0,,0
+axial_roll-1,LB,0,1,0,,0
+floor_roll-1,LB,0,1,0,,0
+axial_roll-1,LB,1,1,0,,0
+floor_roll-1,LB,1,1,0,,0
+axial_roll-1,LB,2.9,1,1,LB_shield,0
+floor_roll-1,LB,2.9,2,0,,0
+axial_roll-1,LB,3.2,1,1,LB_shield,0
+floor_roll-1,LB,3.2,2,1,LB_roof,0
+axial_roll-1,LB,4.6,1,1,LB_shield,0
+floor_roll-1,LB,4.6,2,2,LB_roof LB_shield,0
+axial_roll-1,LB,6,1,1,LB_shield,0
+floor_roll-1,LB,6,2,2,LB_roof LB_shield,0
+axial_roll0,LB,0,1,0,,0
+floor_roll0,LB,0,1,0,,0
+axial_roll0,LB,1,1,0,,0
+floor_roll0,LB,1,1,0,,0
+axial_roll0,LB,2.9,1,1,LB_shield,0
+floor_roll0,LB,2.9,1,0,,0
+axial_roll0,LB,3.2,1,1,LB_shield,0
+floor_roll0,LB,3.2,2,0,,0
+axial_roll0,LB,4.6,1,1,LB_shield,0
+floor_roll0,LB,4.6,2,2,LB_roof LB_shield,0
+axial_roll0,LB,6,1,1,LB_shield,0
+floor_roll0,LB,6,2,2,LB_roof LB_shield,0
+axial_roll1,LB,0,1,0,,0
+floor_roll1,LB,0,1,0,,0
+axial_roll1,LB,1,1,0,,0
+floor_roll1,LB,1,1,0,,0
+axial_roll1,LB,2.9,1,1,LB_shield,0
+floor_roll1,LB,2.9,2,0,,0
+axial_roll1,LB,3.2,1,1,LB_shield,0
+floor_roll1,LB,3.2,2,2,LB_roof LB_shield,0
+axial_roll1,LB,4.6,1,1,LB_shield,0
+floor_roll1,LB,4.6,2,2,LB_roof LB_shield,0
+axial_roll1,LB,6,1,1,LB_shield,0
+floor_roll1,LB,6,2,2,LB_roof LB_shield,0
+BFK457,LB,as_added,3,3,LB_shield W9_L_tail_door W9_L_heel_tab,0
+BFK457,LB,no_shield,2,2,W9_L_tail_door W9_L_heel_tab,0
+S1_flat,LB,as_added,3,2,W9_L_tail_door W9_L_heel_tab,0
+S1_flat,LB,no_shield,2,2,W9_L_tail_door W9_L_heel_tab,0
+lead,LB,-1_94.5,0,0,,0
+connector,LB,-1_94.5,0,0,,0
+lead,LB,-1_119.5,0,0,,0
+connector,LB,-1_119.5,0,0,,0
+lead,LB,1_94.5,0,0,,0
+connector,LB,1_94.5,0,0,,0
+lead,LB,1_119.5,0,0,,0
+connector,LB,1_119.5,0,0,,0
+rail_first_up,RB,0,1,0,,0
+rail_last_up,RB,0,2,1,RB_housing,0
+rail_socket,RB,0,2,0,,0
+rail_first_up,RB,1,1,0,,0
+rail_last_up,RB,1,2,1,RB_housing,0
+rail_socket,RB,1,2,0,,0
+rail_first_up,RB,2,1,0,,0
+rail_last_up,RB,2,2,1,RB_housing,0
+rail_socket,RB,2,2,0,,0
+rail_first_up,RB,3,1,0,,0
+rail_last_up,RB,3,2,1,RB_housing,0
+rail_socket,RB,3,2,0,,0
+rail_horizontal,RB,-39_-22,2,0,,0
+rail_horizontal,RB,-39_22,2,0,,0
+rail_horizontal,RB,39_-22,2,0,,0
+rail_horizontal,RB,39_22,2,0,,0
+rail_shield,RB,0,1,0,,0
+rail_nut,RB,0,2,0,,0
+rail_shield,RB,1,1,0,,0
+rail_nut,RB,1,2,0,,0
+closed_first_up,RB,0,1,0,,0
+closed_last_up,RB,0,2,1,RB_housing,0
+closed_socket,RB,0,2,0,,0
+closed_first_up,RB,1,2,0,,0
+closed_last_up,RB,1,3,1,RB_housing,0
+closed_socket,RB,1,3,0,,0
+closed_first_up,RB,2,1,0,,0
+closed_last_up,RB,2,2,1,RB_housing,0
+closed_socket,RB,2,2,0,,0
+closed_first_up,RB,3,2,0,,0
+closed_last_up,RB,3,3,1,RB_housing,0
+closed_socket,RB,3,3,0,,0
+closed_horizontal,RB,-39_-22,3,0,,0
+closed_horizontal,RB,-39_22,3,0,,0
+closed_horizontal,RB,39_-22,3,0,,0
+closed_horizontal,RB,39_22,4,1,D58_pack,0
+closed_shield,RB,0,3,2,P9_R_rail W9_R_tail_door,0
+closed_nut,RB,0,2,0,,0
+closed_shield,RB,1,3,2,P9_R_rail W9_R_tail_door,0
+closed_nut,RB,1,2,0,,0
+frame_pull,RB,1,10,0,,0
+late_pull,RB,1,11,0,,0
+frame_pull,RB,5,10,0,,0
+late_pull,RB,5,11,0,,0
+frame_pull,RB,10,10,0,,0
+late_pull,RB,10,11,0,,0
+frame_pull,RB,25,10,0,,0
+late_pull,RB,25,12,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,50,10,0,,0
+late_pull,RB,50,12,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,75,10,0,,0
+late_pull,RB,75,12,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,105,6,0,,0
+late_pull,RB,105,8,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,145,0,0,,0
+late_pull,RB,145,2,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,185,0,0,,0
+late_pull,RB,185,2,2,W9_R_tail_door W9_R_heel_tab,0
+frame_pull,RB,210,0,0,,0
+late_pull,RB,210,0,0,,0
+axial_roll-1,RB,0,1,0,,0
+floor_roll-1,RB,0,1,0,,0
+axial_roll-1,RB,1,1,0,,0
+floor_roll-1,RB,1,1,0,,0
+axial_roll-1,RB,2.9,1,1,RB_shield,0
+floor_roll-1,RB,2.9,2,0,,0
+axial_roll-1,RB,3.2,1,1,RB_shield,0
+floor_roll-1,RB,3.2,2,1,RB_roof,0
+axial_roll-1,RB,4.6,1,1,RB_shield,0
+floor_roll-1,RB,4.6,2,2,RB_roof RB_shield,0
+axial_roll-1,RB,6,1,1,RB_shield,0
+floor_roll-1,RB,6,2,2,RB_roof RB_shield,0
+axial_roll0,RB,0,1,0,,0
+floor_roll0,RB,0,1,0,,0
+axial_roll0,RB,1,1,0,,0
+floor_roll0,RB,1,1,0,,0
+axial_roll0,RB,2.9,1,1,RB_shield,0
+floor_roll0,RB,2.9,1,0,,0
+axial_roll0,RB,3.2,1,1,RB_shield,0
+floor_roll0,RB,3.2,2,0,,0
+axial_roll0,RB,4.6,1,1,RB_shield,0
+floor_roll0,RB,4.6,2,2,RB_roof RB_shield,0
+axial_roll0,RB,6,1,1,RB_shield,0
+floor_roll0,RB,6,2,2,RB_roof RB_shield,0
+axial_roll1,RB,0,1,0,,0
+floor_roll1,RB,0,1,0,,0
+axial_roll1,RB,1,1,0,,0
+floor_roll1,RB,1,1,0,,0
+axial_roll1,RB,2.9,1,1,RB_shield,0
+floor_roll1,RB,2.9,2,0,,0
+axial_roll1,RB,3.2,1,1,RB_shield,0
+floor_roll1,RB,3.2,2,2,RB_roof RB_shield,0
+axial_roll1,RB,4.6,1,1,RB_shield,0
+floor_roll1,RB,4.6,2,2,RB_roof RB_shield,0
+axial_roll1,RB,6,1,1,RB_shield,0
+floor_roll1,RB,6,2,2,RB_roof RB_shield,0
+BFK457,RB,as_added,3,3,RB_shield W9_R_tail_door W9_R_heel_tab,0
+BFK457,RB,no_shield,2,2,W9_R_tail_door W9_R_heel_tab,0
+S1_flat,RB,as_added,3,2,W9_R_tail_door W9_R_heel_tab,0
+S1_flat,RB,no_shield,2,2,W9_R_tail_door W9_R_heel_tab,0
+lead,RB,-1_94.5,0,0,,0
+connector,RB,-1_94.5,0,0,,0
+lead,RB,-1_119.5,0,0,,0
+connector,RB,-1_119.5,0,0,,0
+lead,RB,1_94.5,0,0,,0
+connector,RB,1_94.5,0,0,,0
+lead,RB,1_119.5,0,0,,0
+connector,RB,1_119.5,0,0,,0
+sweep0,central,replacement,78,2,LB_housing RB_housing,0
+sweep0,shoulder,replacement,78,0,,0
+sweep1,central,replacement,78,2,LB_housing RB_housing,0
+sweep1,shoulder,replacement,78,0,,0
+sweep2,central,replacement,78,2,LB_housing RB_housing,0
+sweep2,shoulder,replacement,78,0,,0

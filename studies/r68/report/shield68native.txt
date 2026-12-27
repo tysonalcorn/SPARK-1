@@ -1,0 +1,7 @@
+outboard mm, roll deg 2.2 0 RF tire/shield collisions of 14 0 initial volume mm3 LF LB RF RB [0, 0, 0, 0]
+outboard mm, roll deg 1.45 -0.5 RF tire/shield collisions of 14 0 initial volume mm3 LF LB RF RB [0, 0, 0, 0]
+outboard mm, roll deg 1.45 -1.5 RF tire/shield collisions of 14 9 initial volume mm3 LF LB RF RB [22.789635, 22.788134, 22.789635, 22.788134]
+outboard mm, roll deg 2.2 -0.5 RF tire/shield collisions of 14 9 initial volume mm3 LF LB RF RB [0.351559, 0.35155, 0.351559, 0.35155]
+RF initial outward offset 1.45 bracket on first negative roll magnitude at 0.001 mm3 (1.15894, 1.15918)
+RF initial outward offset 2.2 bracket on first negative roll magnitude at 0.001 mm3 (0.4646, 0.46484)
+Local geometric conflicts only. Hand support, shock, cables and all other pairs remain open.

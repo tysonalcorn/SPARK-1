@@ -1,0 +1,14 @@
+AABB lateral envelopes at full / handle heights, mm (-346.7, 283.0) (-345.29, 172.98055278854235)
+48 sampled routes. Continuous positives, status agreements, sampled clear outside window 36 48 0
+direction 1 sampled yaw ± 0 common interval, mm 35.523 93.609 nonempty True
+direction -1 sampled yaw ± 0 common interval, mm -29.909 93.609 nonempty True
+direction 1 sampled yaw ± 2 common interval, mm 64.311 63.659 nonempty False
+direction -1 sampled yaw ± 2 common interval, mm 0.079 63.659 nonempty True
+direction 1 sampled yaw ± 5 common interval, mm 108.439 17.926 nonempty False
+direction -1 sampled yaw ± 5 common interval, mm 46.018 17.926 nonempty False
+Four core-clear pull paths. Residual distance to plane, absolute yaw, absolute Y offset (mm, degrees, mm)
+1124.12 82.89 44.89
+1211.2 75.08 3.31
+602.17 82.89 20.24
+702.94 75.08 138.75
+No continuous transition between grip/release and parked transit demonstrated.

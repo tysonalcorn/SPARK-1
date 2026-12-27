@@ -1,0 +1,21 @@
+side,wheel,scope,one_head_only,head_USD,partial_USD,JPY,CNY,EUR,release
+low,UK,S62 published basis,L42 parked,3913.71,9957.02,0,9116,3.70,0
+low,UK,EE67 controls and payload,L42 parked,3913.71,12705.05,0,9116,3.70,0
+low,UK,EE67 controls and payload,L42 parked without freight or tax,3745.45,12536.79,0,9116,3.70,0
+low,UK,EE67 controls and payload,L44 moving at USD90 per h without freight or tax,4836.22,13627.56,0,9116,0,0
+low,UK,EE67 controls and payload,L44 moving head team lean or planning incl freight and tax scenario,3781.22,12572.56,0,9116,0,0
+low,CR,S62 published basis,L42 parked,3913.71,13045.04,79920,0,3.70,0
+low,CR,EE67 controls and payload,L42 parked,3913.71,15793.07,79920,0,3.70,0
+low,CR,EE67 controls and payload,L42 parked without freight or tax,3745.45,15624.81,79920,0,3.70,0
+low,CR,EE67 controls and payload,L44 moving at USD90 per h without freight or tax,4836.22,16715.58,79920,0,0,0
+low,CR,EE67 controls and payload,L44 moving head team lean or planning incl freight and tax scenario,3781.22,15660.58,79920,0,0,0
+high,UK,S62 published basis,L42 parked,3913.71,12350.02,0,9116,3.70,0
+high,UK,EE67 controls and payload,L42 parked,3913.71,15098.05,0,9116,3.70,0
+high,UK,EE67 controls and payload,L42 parked without freight or tax,3745.45,14929.79,0,9116,3.70,0
+high,UK,EE67 controls and payload,L44 moving at USD90 per h without freight or tax,9176.22,20360.56,0,9116,0,0
+high,UK,EE67 controls and payload,L44 moving head team lean or planning incl freight and tax scenario,9519.25,20703.59,0,9116,0,0
+high,CR,S62 published basis,L42 parked,3913.71,17247.04,79920,0,3.70,0
+high,CR,EE67 controls and payload,L42 parked,3913.71,19995.07,79920,0,3.70,0
+high,CR,EE67 controls and payload,L42 parked without freight or tax,3745.45,19826.81,79920,0,3.70,0
+high,CR,EE67 controls and payload,L44 moving at USD90 per h without freight or tax,9176.22,25257.58,79920,0,0,0
+high,CR,EE67 controls and payload,L44 moving head team lean or planning incl freight and tax scenario,9519.25,25600.61,79920,0,0,0

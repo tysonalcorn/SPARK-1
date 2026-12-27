@@ -1,0 +1,10 @@
+# R68 · Six-station L45 head comparison
+
+**Keep yaw inhibited.** This is a substitution study. Replaying tabulated displacements checks equilibrium, not safe capture or manufacturability. Qualification would require independent head restraint, measured transient response and a demonstrated stop even with power lost.
+
+Run `python neck68.py L45` on the directory containing the nine L45 CSV inputs. Use these results only against matching frozen data.
+
+* **Count one head.** The signed L45 replacement adds 725.225 g to L44, including the credit for retired rails and fittings. The high estimate becomes 10.607 kg including 1.740 kg unplaced. G66 B’s 129.745 kg high trial already includes L44, so the L45 sensitivity is 130.470 kg. For the separate L42-based S63 table the corresponding increment is 2.417 kg. Existing vehicle stop, energy and geometry results cannot be relabeled as this substitution.
+* **Rail loss.** Recovering spring forces from eight displacement witnesses at 800 N/mm balances the specified axial, radial and overturning loads. After losing X−, modeled roof interference appears at the full wheel-arrest pose and already at 75% of the combined displacement. The latter full pose predicts 8.775 mm edge excursion. Once the roof strikes, the spring-only load path cannot establish impact forces. Require verified clearances under misalignment and independent structural capture beyond a failed rail.
+* **Jam.** At 5.4 rpm with the 3 ms shock, 37 ms brake lag, 0.882 N·m step and 20 ms motor cutoff, the middle inertia gives 9.977° including the 1° allowance. Just 0.062 ms of cutoff slack remains. At 0.028 kg·m² the same input gives 11.494° against 10°, requiring cutoff by 16.673 ms. A sustained jam leaves a 1.289 N·m deficit.
+* **Buffered pickup.** With dual sensing and 2.2 kΩ bleed, the winter 70 ms pulse at 11 W recharge needs a 50.76 s cycle. At 105 ms, storage alone still shows +0.070 J, yet a 10 s cycle would need at least 11.877 W recharge. The 25 W ceiling permits at most 11.843 W under linear interpolation. At 140 ms storage itself misses by 2.856 J. Verify cold energy, bleed, shutdown and refill timing together.

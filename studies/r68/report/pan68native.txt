@@ -1,0 +1,34 @@
+S_transfer0.step 7e7c8a87d70cf4850392e0f396a38d5db0b29292fe10d35f1399382dc6f2d8f3
+S_transfer0.csv dd9ef994a8c9e8d5d52335035bb57c82079200ec6135d18fd424245b89738dbc
+S_transfer0 90 solid labels, volumes and bounds matched
+new.brep affc9e92b34e629a8fb48915f79d22ba63fda1e5a3aad2826d2e547ce024ce73
+new.csv abb91352789d7c88ba7e82966a1e03d4e23a7170fe7d4996e110f4623ece6702
+new 78 solid labels, volumes and bounds matched
+A LB seated longitudinal overlap mm 15.0 transverse gap mm -9.3
+tail offset 0 lateral 0 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 10024.1871, 7666.9797, 8220.3297, 4017.6]
+tail offset 0 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 11950.4871, 9158.4797, 9812.9797, 4800.0]
+tail offset 1.35 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 12333.8871, 9482.4797, 10136.9797, 5016.0]
+tail offset 1.35 lateral 1 yaw 0.2 overlap mm3 at 0/50/150/250/350 mm [91.5206, 11977.1232, 9213.7666, 10002.6718, 4875.4535]
+tail offset 1.35 lateral 1 yaw 0.35 overlap mm3 at 0/50/150/250/350 mm [154.08, 11815.1017, 9192.4804, 10082.2445, 4889.081]
+A RB seated longitudinal overlap mm 15.0 transverse gap mm -9.3
+tail offset 0 lateral 0 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 10024.1871, 7666.9797, 8220.3297, 4017.6]
+tail offset 0 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 11950.4871, 9158.4797, 9812.9797, 4800.0]
+tail offset 1.35 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 12333.8871, 9482.4797, 10136.9797, 5016.0]
+tail offset 1.35 lateral 1 yaw 0.2 overlap mm3 at 0/50/150/250/350 mm [91.5206, 11977.1232, 9213.7666, 10002.6718, 4875.4535]
+tail offset 1.35 lateral 1 yaw 0.35 overlap mm3 at 0/50/150/250/350 mm [154.08, 11815.1017, 9192.4804, 10082.2445, 4889.081]
+option.brep 4760855ae5263df3c54b8b5098e71faec3eab32dc65493178925c9cd2a3e3a73
+option.csv 9beb10ee65fa731d3abfc818c02490d02eda1c3eb88ce77784d542ab61ccd7f2
+option 78 solid labels, volumes and bounds matched
+B LB seated longitudinal overlap mm 15.0 transverse gap mm 3.2
+tail offset 0 lateral 0 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 0 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 1.35 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 162.45, 125.25, 134.175, 64.8]
+tail offset 1.35 lateral 1 yaw 0.2 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 1.35 lateral 1 yaw 0.35 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 17.3638]
+B RB seated longitudinal overlap mm 15.0 transverse gap mm 3.2
+tail offset 0 lateral 0 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 0 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 1.35 lateral 2 yaw 0 overlap mm3 at 0/50/150/250/350 mm [0, 162.45, 125.25, 134.175, 64.8]
+tail offset 1.35 lateral 1 yaw 0.2 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 0]
+tail offset 1.35 lateral 1 yaw 0.35 overlap mm3 at 0/50/150/250/350 mm [0, 0, 0, 0, 17.3638]
+Local stress poses only. A positive common volume invalidates this pose. No whole-vehicle or service release.

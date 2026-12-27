@@ -1,0 +1,149 @@
+id,pool,lot,kind,item,qty_or_lot,currency,low,high,reference,note,release
+S1,article,corner,catalog,K,4.0,CNY,9116,9116,in/S62.csv#1 | https://mall.kinco.cn/product/detail/350835567,"3110700186 iWMC05710-01230-A150-MBDT | OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",0
+S3,article,corner,catalog,angle,1.0,USD,141.58,141.58,in/S62.csv#3 | https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"6061 angle 4 x 4 x .25 x 36 in | Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",0
+S5,article,corner,catalog,6550,16.0,USD,8.8,8.8,in/S62.csv#5 | https://boltdepot.com/Product-Details?product=6550,M6 x 70 | Gauge fit only. Locking and corrosion protection TBD.,0
+S6,article,corner,catalog,6883,16.0,USD,0.96,0.96,in/S62.csv#6 | https://boltdepot.com/Product-Details?product=6883,M6 nut | Gauge fit only. Locking and corrosion protection TBD.,0
+S7,article,corner,shop,shop,4.0,USD,360,900,in/S62.csv#7 | S59 angle scenario,"Mill, trim, face and locate 1 to 2.5 hours | Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",0
+S8,article,corner,burden,fluid,4.0,USD,20,60,in/S62.csv#8 | S59 scenario,"Deburr, identification, cutting fluid | ",0
+S9,article,corner,open,flat,16.0,TBD,TBD,TBD,in/S62.csv#9 | Required,M6 12 x 1.6 washer | ,0
+S11,article,corner,open,tube,16.0,TBD,TBD,TBD,in/S62.csv#11 | Required,Vertical clamp tubes | ,0
+S18,article,power,catalog,E62_B30,2.0,USD,1299.98,1299.98,in/S62.csv#18 | https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,0
+S19,article,power,catalog,E62_D24,1.0,USD,149.01,149.01,in/S62.csv#19 | https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,0
+S20,article,power,catalog,E62_U24,1.0,USD,149.01,149.01,in/S62.csv#20 | https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,0
+S21,article,power,catalog,E62_U5,1.0,USD,97.89,97.89,in/S62.csv#21 | https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,0
+S22,article,power,catalog,E62_Y48,1.0,USD,116.3,116.3,in/S62.csv#22 | https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,0
+S23,article,power,catalog,E62_MPQ,1.0,USD,96.73,96.73,in/S62.csv#23 | https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,0
+S25,article,power,catalog,E62_QS,2.0,USD,190.92,190.92,in/S62.csv#25 | https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,0
+S26,article,power,catalog,E62_PC,2.0,USD,198.0,198.0,in/S62.csv#26 | https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,0
+S27,article,power,catalog,E62_FU,2.0,USD,65.72,65.72,in/S62.csv#27 | https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,0
+S28,article,power,catalog,E62_HL,2.0,USD,115.72,115.72,in/S62.csv#28 | https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,0
+S29,article,power,catalog,CL_both,2.0,USD,178.0,178.0,in/S62.csv#29 | https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,0
+S30,article,power,catalog,RB,1.0,USD,98.8,98.8,in/S62.csv#30 | https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,0
+S31,article,power,open,X20,2.0,TBD,TBD,TBD,in/S62.csv#31 | README.md,two cassette anti-drop paths and monitored interlock,0
+S32,fixture,power,open,X21,1.0,TBD,TBD,TBD,in/S62.csv#32 | README.md,platen and independent articulated support,0
+S33,article,power,open,X22,1.0,TBD,TBD,TBD,in/S62.csv#33 | README.md,branch wiring and independent motion isolation with feedback,0
+S34,article,power,open,X23,1.0,TBD,TBD,TBD,in/S62.csv#34 | README.md,"harness strain relief, polarity and shield qualification",0
+S35,article,power,open,X24,2.0,TBD,TBD,TBD,in/S62.csv#35 | README.md,latched undervoltage and hardware current supervisors,0
+S36,article,power,open,X25,2.0,TBD,TBD,TBD,in/S62.csv#36 | README.md,"precharge inhibit, discharge and proved reset",0
+S37,article,power,open,X26,2.0,TBD,TBD,TBD,in/S62.csv#37 | README.md,DC-rated fuse coordination/holder upgrade,0
+S38,article,power,open,X27,2.0,TBD,TBD,TBD,in/S62.csv#38 | README.md,reverse current isolation and absorber resistor qualification,0
+S39,article,power,open,X28,1.0,TBD,TBD,TBD,in/S62.csv#39 | README.md,"24 V redundant brake cut, branch fuses and supervision",0
+S40,article,power,open,X29,1.0,TBD,TBD,TBD,in/S62.csv#40 | README.md,"thermal seat, cooling, control sockets, cable exits",0
+S41,article,power,open,X30,1.0,TBD,TBD,TBD,in/S62.csv#41 | README.md,stow arrest and independent capture with proven release,0
+S42,article,power,open,X31,1.0,TBD,TBD,TBD,in/S62.csv#42 | README.md,"auxiliary converters, charge cover interlock and service gauges",0
+S44,article,common,catalog,R,4,USD,71.40,71.40,in/S62.csv#44 | https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,0
+S45,article,common,catalog,A,1,USD,302.09,302.09,in/S62.csv#45 | https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,0
+S46,article,common,catalog,X,1,USD,55.26,55.26,in/S62.csv#46 | https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,0
+S47,article,common,catalog,F,4,USD,24.50,24.50,in/S62.csv#47 | https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,0
+S48,article,common,catalog,L,4,USD,0.96,0.96,in/S62.csv#48 | https://boltdepot.com/Product-Details?product=6527,Eight independent fastener locks and witness provisions. No M12 stem in travel.,0
+S49,article,common,catalog,P,4,USD,1.80,1.80,in/S62.csv#49 | https://boltdepot.com/Product-Details?product=6531,M5x60 cap,0
+S50,article,common,catalog,T,14,USD,2.66,2.66,in/S62.csv#50 | https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,0
+S51,article,common,catalog,V,6,USD,0.90,0.90,in/S62.csv#51 | https://boltdepot.com/Product-Details?product=6511,M4x25 cap,0
+S52,article,common,catalog,I,2,USD,4.66,4.66,in/S62.csv#52 | https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,0
+S53,article,common,shop,four rails and sleeves,lot,USD,180,450,in/S62.csv#53 | in/operation.csv,Base frame only. Rail prep includes existing holes and sleeves. The separate catch operation adds only eight new location bores.,0
+S54,article,common,shop,tray + hanger set,lot,USD,180,450,in/S62.csv#54 | in/operation.csv,Base frame only. Rail prep includes existing holes and sleeves. The separate catch operation adds only eight new location bores.,0
+S55,article,common,shop,"upper table, web, bars, post and foot setup",lot,USD,360,900,in/S62.csv#55 | in/operation.csv,Base frame only. Rail prep includes existing holes and sleeves. The separate catch operation adds only eight new location bores.,0
+S56,article,common,shop,inspection,lot,USD,180,450,in/S62.csv#56 | in/operation.csv,Base frame only. Rail prep includes existing holes and sleeves. The separate catch operation adds only eight new location bores.,0
+S57,article,print,home,26 panel allowance,4,USD,91.96,91.96,in/S62.csv#57 | print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,0
+S64,article,whole,open,"Gripper, custom arm mechanics, fall restraint and force feedback beyond payload drive indices",TBD,TBD,TBD,TBD,in/S62.csv#64 | Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+S65,article,whole,open,"Eye LED parts, camera, audio, UI beyond the listed compute and sensor components",TBD,TBD,TBD,TBD,in/S62.csv#65 | Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+S66,article,whole,open,"Other body mounts, skin, tray and approved cable",TBD,TBD,TBD,TBD,in/S62.csv#66 | Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+S67,article,whole,open,"Additional room capture, privacy and export items beyond USB and sensor lots",TBD,TBD,TBD,TBD,in/S62.csv#67 | Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+S79,article,head,catalog,SKF 6008-2Z,2,USD,44.86,44.86,in/S62.csv#79 | https://www.qualitybearingsonline.com/6008-zz-skf-deep-groove-bearing-40-x-68-x-15mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",0
+S80,article,head,catalog,SKF KM 8 slotted locknut,1,USD,17.31,17.31,in/S62.csv#80 | https://www.qualitybearingsonline.com/km8-skf-lock-nut-50x58x9mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",0
+S81,article,head,catalog,SKF MB 8 tab washer,1,USD,3.17,3.17,in/S62.csv#81 | https://www.qualitybearingsonline.com/mb8-skf-lock-washer-40x50x1.25mm/,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",0
+S82,article,head,open,axle39,TBD,TBD,TBD,TBD,in/S62.csv#82 | pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining  | Removed in moving package. Only one axle is required.",0
+S83,article,head,open,shell39,TBD,TBD,TBD,TBD,in/S62.csv#83 | pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",0
+S84,article,head,open,fixed_cap39,TBD,TBD,TBD,TBD,in/S62.csv#84 | pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",0
+S85,article,head,open,sleeve39,TBD,TBD,TBD,TBD,in/S62.csv#85 | pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",0
+S86,article,head,open,abutment39,TBD,TBD,TBD,TBD,in/S62.csv#86 | pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",0
+S87,article,head,open,M4x16 ISO 4762 3 AF retainer,TBD,TBD,TBD,TBD,in/S62.csv#87 | P39.step,"Nominal screw envelope. Grade, length, clamp and backing still open ",0
+S88,article,head,open,M6x16 lower mounting screws,TBD,TBD,TBD,TBD,in/S62.csv#88 | service41.csv,Carry. Check deck engagement and tool reach ,0
+S89,article,head,open,R39 underside rib rail,TBD,TBD,TBD,TBD,in/S62.csv#89 | K39.zip,Replaces annular rail. Structural alloy and finish TBD ,0
+S90,article,head,catalog,M5x20 ISO 4762 12.9,1,EUR,3.7,3.7,in/S62.csv#90 | https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,"Inherited eight lid screws, verify shoulder and locking",0
+S91,article,head,catalog,61s.875 6061-T6511 7/8 square x 24in,1,USD,19.15,19.15,in/S62.csv#91 | https://www.speedymetals.com/showproduct.aspx?productid=2497,"229.4 mm bars, nominal finished 20 square",0
+S92,article,head,catalog,61f2x2.5 6061-T6511 2 x 2.5 x 18in,1,USD,129.86,129.86,in/S62.csv#92 | https://www.speedymetals.com/showproduct.aspx?productid=2363,Four jaws and one additional common slice for four lids. Retain machining allowance. New sockets use these same blanks.,0
+S93,article,head,catalog,61f.3125x2 6061-T6511 5/16 x 2 x 18in,1,USD,15.76,15.76,in/S62.csv#93 | https://www.speedymetals.com/showproduct.aspx?productid=2258,144 x 44 x 6 plates with four fitted holes each,0
+S94,article,head,catalog,M6 x 50 12.9 6546,8,USD,2.96,2.96,in/S62.csv#94 | https://boltdepot.com/Product-Details?product=6546,"Price only. Confirm actual thread runout, full-strength engagement and retention.",0
+S95,article,head,catalog,M6 x 25 12.9 6541,8,USD,1.52,1.52,in/S62.csv#95 | https://boltdepot.com/Product-Details?product=6541,"Price only. Confirm actual thread runout, full-strength engagement and retention.",0
+S96,article,head,catalog,M5 x 16 12.9 6522,4,USD,0.56,0.56,in/S62.csv#96 | https://boltdepot.com/Product-Details?product=6522,"Price only. Confirm actual thread runout, full-strength engagement and retention.",0
+S97,article,head,open,Deck41,TBD,TBD,TBD,TBD,in/S62.csv#97 | added41.zip,"new windows, recheck ligaments and machining",0
+S98,article,head,open,9.98 x 6.60 x 20 sleeve,TBD,TBD,TBD,TBD,in/S62.csv#98 | added41.zip,foot seat,0
+S99,article,head,open,9.98 x 6.60 x 12 sleeve,TBD,TBD,TBD,TBD,in/S62.csv#99 | added41.zip,web seat,0
+S100,article,head,open,6.4 x 12 x 1.6,TBD,TBD,TBD,TBD,in/S62.csv#100 | added41.zip,hardened M6 seat,0
+S101,article,head,open,6.4 x 16 x 2,TBD,TBD,TBD,TBD,in/S62.csv#101 | added41.zip,hardened web seat,0
+S102,article,head,open,5.3 x 12 x 1.6,TBD,TBD,TBD,TBD,in/S62.csv#102 | added41.zip,hardened gusset backing,0
+S103,article,head,open,Locking hardware and retained installation aid,TBD,TBD,TBD,TBD,in/S62.csv#103 | added41.zip,specify jointly with opening and loosening proof,0
+S104,article,head,catalog,6061 T6511 3/4 x 1-1/2 x 12 in,1,USD,22,22,in/S62.csv#104 | https://www.speedymetals.com/pc-2300-8351-34-x-1-12-6061-t6511-aluminum-extruded.aspx,"One 304.8 mm length for both 108 mm pieces, 88.8 mm total saw, trim and yield.",0
+S105,article,head,catalog,65100600 DIN 976-1 A M6 x 1 8.8,1,USD,5.52,5.52,in/S62.csv#105 | https://maedlernorthamerica.com/partshop/threaded-bar-din-976-1-a-ex-din-975-steel-8-8-zinc-plated-m6-x-1-x-1000mm-rh-marked-with-colour-yellow-pn-65100600/,One 1 m bar. Cross-drill and deburr only after matched metrology. Validate modified capacity.,0
+S106,article,head,catalog,65315600 ISO 7089 6.4 x 12 x 1.6,8,USD,2.0,2.0,in/S62.csv#106 | https://maedlernorthamerica.com/partshop/washer-din-en-iso-7089-din-125-a-for-m6-64x120x16mm-material-steel-zinc-plated-pn-65315600/,"Five-up reference, stock insufficient. Additional to eight heel washers already in shop lot, verify hardness.",0
+S107,article,head,catalog,76221 DIN 935 M6 class 8,1,USD,24.06,24.06,in/S62.csv#107 | https://fastenerline.com/products/76221,"15 per box. Confirm dimensions, height, slot indexing, locking and proof against supplier lot.",0
+S108,article,head,catalog,MCP1614 1.6 x 14,1,USD,11.72,11.72,in/S62.csv#108 | https://www.robrandinc.com/metric-cotter-pins-c-688_697_698.html?MredirectCancelled=true,100 per box. Verify actual head and usable split length with nut stack. No reuse.,0
+S109,article,head,open,Selective shims / matched seating inspection,TBD,TBD,TBD,TBD,in/S62.csv#109 | STRUCTURE.md,Inspection included in shop. Any residual shims require detailed engineering and a new mass audit.,0
+S110,article,head,burden,"Turning blanks, finish, deck raw, R39, washers, hardware and sleeves",lot,USD,415.0,415.0,in/S62.csv#110 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S111,article,head,shop,P39 turning and fit inspection,lot,USD,810.0,810.0,in/S62.csv#111 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S112,article,head,shop,Deck and ring machining,lot,USD,360.0,360.0,in/S62.csv#112 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S113,article,head,shop,Four jaw stations and four lids,lot,USD,540.0,540.0,in/S62.csv#113 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S114,article,head,shop,Two slotted rails and two webs,lot,USD,180.0,180.0,in/S62.csv#114 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S115,article,head,shop,"16 matched shear sleeves, bores and fixture",lot,USD,360.0,360.0,in/S62.csv#115 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S116,article,head,shop,"Assembly, alignment and tool sequence",lot,USD,360.0,360.0,in/S62.csv#116 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S117,article,head,shop,"Mill two bars, four seats, drill studs, lock and gauge",lot,USD,360.0,360.0,in/S62.csv#117 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S118,article,head,burden,Matched fixture metrology and inspection consumables,lot,USD,60.0,60.0,in/S62.csv#118 | in/shop42.csv,upper deck and neck only. Exclude the lower table and lower receiver.,0
+S119,article,head,burden,QBOL_delivery,lot,USD,30,30,in/S62.csv#119 | in/cost42.csv,Only L42 shipping and tax sensitivity,0
+S120,article,head,burden,other_freight_allowance,lot,USD,85,85,in/S62.csv#120 | in/cost42.csv,Only L42 shipping and tax sensitivity,0
+S121,article,head,burden,tax_sensitivity,lot,USD,53.26,53.26,in/S62.csv#121 | in/cost42.csv,Only L42 shipping and tax sensitivity,0
+S122,article,capture,open,Independent primary retention beyond offset sector guard,scope,TBD,TBD,TBD,in/S62.csv#122 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S123,article,arrest,open,Independent wheel-side modulation and braking with non-common torque path,scope,TBD,TBD,TBD,in/S62.csv#123 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S124,article,retention,open,Positive locks on secondary and wheel joints,scope,TBD,TBD,TBD,in/S62.csv#124 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S125,fixture,recovery,open,"Load rated body restraint, service cradle and independent recovery hardware",scope,TBD,TBD,TBD,in/S62.csv#125 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S126,validation,proof,open,"External qualification, fixtures, site proof and training, including the floor interface",scope,TBD,TBD,TBD,in/S62.csv#126 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S127,article,fees,open,Duties and landed costs not included in the L42 shipping and sensitivity,scope,TBD,TBD,TBD,in/S62.csv#127 | BOUNDARY.md,Charge once across corresponding aliases. Separate hardware and proof labor when quoted.,0
+S128,article,mission,open,"Net movement/rotation additions only, replace parked structure when selected",scope,TBD,TBD,TBD,in/S62.csv#128 | in/L43_cost43.csv,Full duty replaces L42 where shared. No allocation or release for either yaw drive.,0
+S129,article,mission,open,"Door interaction, return, lift recovery and survey continuation hardware",scope,TBD,TBD,TBD,in/S62.csv#129 | in/G64_route_register.csv,"Account against arm, recovery, power and sensing rows before any future rollup",0
+G-bar,article,corner,catalog,"Roof, 5/8 x 2 x 51.675 mm finished",4,USD,7.23,7.23,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,"12 in bar | four stations, minimum order charged once",0
+G-ear,article,corner,catalog,"Offset ear, 5/8 x 2 x 100 mm finished",4,USD,10.79,10.79,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,"18 in batch, 12 in first | four stations, minimum order charged once",0
+G-min,article,corner,burden,NOX $90 minimum adjustment,1,USD,71.98,71.98,same two rows,"no unrelated stock credit | four stations, minimum order charged once",0
+G-sleeve,article,corner,catalog,VOSS 400 211B Ø10/7 x 50.8 mm,8,USD,26.95,26.95,https://www.penntoolco.com/02080448/,"1 m, verify grade, flatness and rated preload | four stations, minimum order charged once",0
+G-M6120,article,corner,catalog,DIN 912 M6 x 120 partial 12.9,8,USD,14.16,14.16,https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,"Head access, corrosion and locking open | four stations, minimum order charged once",0
+G-nut,article,corner,catalog,M6 nut stock proxy,8,USD,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,"no strength or lock credit | four stations, minimum order charged once",0
+G-guard,article,corner,shop,"Keeper relief, cross drill, tap-free cap, sleeve facing and rail fixture",4,USD,405,900,$90/h scenario,"4.5–10 h batch, 1.5–3.5 h first | four stations, minimum order charged once",0
+G-inspect,article,corner,burden,"Deburr, check fit, profile and retention pockets",4,USD,15,40,shop assumption," | four stations, minimum order charged once",0
+G-ears,article,corner,open,14 mm seat washer and retention,8,USD,TBD,TBD,Unresolved additional scope," | four stations, minimum order charged once",0
+E-R4,article,power,catalog,G9KB-1A DC24 PCB substitution,4,USD,207.04,207.04,https://www.digikey.com/en/products/detail/aratas-america-llc/G9KB-1A-DC24/16370102,"Board, driver and hardware feedback not priced. Replaces four G9EA.",0
+E-I21,article,power,catalog,DDR-30L-24,1,USD,27.6,27.6,https://www.bravoelectro.com/ddr-30l-24.html,Isolation branch. Interlocks and mounting TBD.,0
+E-COMP-01,article,payload,catalog,Raspberry Pi 5 8GB,1,USD,175.0,175.0,https://www.digikey.com/en/products/detail/raspberry-pi/SC1432/21658257,SC1432 | historical comparison only. C24_Pi5. Body only. SC1112 alias. Launch price stale. Stock unit 1 ea.,0
+E-COMP-03,article,payload,catalog,Raspberry Pi Active Cooler,1,USD,5.0,5.0,https://www.digikey.com/en/products/detail/raspberry-pi/SC1148/21658255,SC1148 | historical comparison only. C24_cooler. Validate temperature. Stock unit 1 ea.,0
+E-COMP-05,article,payload,catalog,Raspberry Pi standard M.2 HAT+,1,USD,12.0,12.0,https://www.digikey.com/en/products/detail/raspberry-pi/SC1166/23350779,SC1166 | historical comparison only. C24_SC1166. Includes flex header spacers and M.2 fastening. No second flex line. Stock unit 1 kit.,0
+E-COMP-06,article,payload,catalog,Raspberry Pi 1TB NVMe,1,USD,145.0,145.0,https://www.pishop.us/product/raspberry-pi-nvme-ssd-1tb/,SC1984 | historical comparison only. C24_SC1984. Launch price stale. Stock and thermal endurance open. Stock unit 1 ea.,0
+E-CLOCK,article,payload,open,Sync and floor identity,TBD,TBD,TBD,TBD,docs/bom.md,"TBD | historical comparison only. Calibrated clock, odometry, IMU and verified floor transition. Additional components TBD.",0
+E-SENS-01,article,payload,catalog,RealSense D455 RGB-D,1,USD,499.0,499.0,https://store.realsenseai.com/buy-intel-realsense-depth-camera-d455.html,999WCT | historical comparison only. IO14_D455. Tariff surcharge extra. Integrated IMU cannot substitute fixed chassis reference. Stock unit 1 ea.,0
+E-SENS-02,article,payload,catalog,SLAMTEC RPLIDAR C1,2,USD,143.84,143.84,https://www.robotshop.com/products/slamtec-rplidar-c1-360-dtof-laser-scanner,C1M1 RB-Rpk-35 | historical comparison only. Front and rear. IO14_C1. Regular list. Sale 64.74 excluded. Confirm interface adapter. Stock unit 1 ea. No full-circle visibility assumed. One installed gauge. Additional coverage open.,0
+E-SENS-04,article,payload,open,C1 interface and isolated power loom,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. C1 UART. Confirm kit inclusions and startup current. Stock unit TBD.,0
+E-SENS-05,article,payload,open,Fixed inertial reference,1,TBD,TBD,TBD,https://www.adafruit.com/product/4754,Adafruit 4754 BNO085 | historical comparison only. body. Catalog conflict USD 24.95 vs 29.50. Recheck. Timebase and field disturbance. Stock unit 1 ea.,0
+E-SENS-06,article,payload,open,Rear and flank range array,TBD,TBD,TBD,TBD,https://www.pololu.com/product/3415,Pololu 3415 VL53L1X | historical comparison only. blind coverage. Prove installed overlap. Not protective devices. Stock unit 1 ea.,0
+E-SENS-07,article,payload,open,Downward cliff array,TBD,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. floor. Dark gloss elevator sill qualification. Stock unit TBD.,0
+E-SENS-08,article,payload,open,Perimeter contact edges and independent person protection,TBD,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. obstacle. Unqualified. No autonomy. Stock unit TBD.,0
+E-SENS-09,article,payload,open,RGB-D physical shutter state and active lamp,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. IO14_S_shutter. Mechanical plate separate. Verify actual optical occlusion. Stock unit TBD.,0
+E-USB-01,article,payload,open,DP Alt Mode sink USB hub and Ethernet NIC,1,TBD,TBD,TBD,docs/bom.md,"TBD | historical comparison only. dock. Requires replaceable approved full-feature lead. Captive tether unavailable as arm stow. Stock unit TBD. Owner-approved use only. Separate video, input and data enables.",0
+E-USB-02,article,payload,open,Self-plug cable and positive stow sensor,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. host tether. Avoid duplicate if mechanical cable assembly includes this. Stock unit TBD.,0
+E-USB-03,article,payload,open,Video-only isolated receiver and independent physical disconnect,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. display. Reject audio-capable path without hardware exclusion. Isolate HDMI identification. Stock unit TBD.,0
+E-USB-04,article,payload,catalog,HID microcontroller,1,USD,9.95,9.95,https://www.adafruit.com/product/4900,Adafruit 4900 QT Py RP2040 | historical comparison only. computer side. Requires independent isolation and owner enable. Stock unit 1 ea.,0
+E-USB-05,article,payload,open,HID and data opt-ins indicators and barriers,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. consent. Separate physical channels and no backfeed. Stock unit TBD.,0
+E-USB-06,article,payload,open,Robot Ethernet export interface and patch lead,1,TBD,TBD,TBD,docs/bom.md,TBD | historical comparison only. dock NIC peer. Dedicated. Pi onboard Ethernet reserved for head. Stock unit TBD.,0
+E-S,article,payload,catalog,Leadshine HJ2-90F101D24-BK-EC,1,USD,859,859,https://store.leadshine.com/products/hj2-90f101d24-bk-ec-harmonic-integrated-actuator,"90 / 80 / 52 based on G46 cup and G28 gauges. Supersede EE67 historical 80 / 70 / 52 proxies, wiring, hot duty, fit and arrest still open.",0
+E-E,article,payload,catalog,Leadshine HJ2-80F101D24-BK-EC,1,USD,799,799,https://store.leadshine.com/products/hj2-80f101d24-bk-ec-harmonic-integrated-actuator,"90 / 80 / 52 based on G46 cup and G28 gauges. Supersede EE67 historical 80 / 70 / 52 proxies, wiring, hot duty, fit and arrest still open.",0
+E-W,article,payload,catalog,Leadshine HJ2-52H101D24-BK-EC,1,USD,669,669,https://store.leadshine.com/products/hj2-52h101d24-bk-ec-harmonic-integrated-actuator,"90 / 80 / 52 based on G46 cup and G28 gauges. Supersede EE67 historical 80 / 70 / 52 proxies, wiring, hot duty, fit and arrest still open.",0
+P1,article,corner,catalog,M6 x 25 grade 12.9 reference #6541,16,USD,3.04,3.04,https://boltdepot.com/Product-Details?product=6541,"replaces 16 x 14 mm, net 24 of #6541 incl 8 head",0
+P2,article,corner,catalog,MBS-9091 6061 T6 10 x 15 x 914.4 mm,1,USD,41.18,41.18,https://kmac-distribution.com/aluminum/6061-bar-metric.htm,"8 saddles 58 mm each, blank tolerance and edge finish unconfirmed",0
+P3,article,corner,open,"Headed pin, FIBRO 237.1 6 x 40 blank for comparison",8,USD,TBD,TBD,https://static.shop.fibro.com/assets/EN/document/doc_237_1_english.pdf#page=2,"professionally ground and inspected, stock swelling near head incompatible",0
+P4,article,corner,shop,"Matched saddles, slot, seats, deburr and inspect",8,USD,180,360,2 to 4 incremental h at $90/h,assumption excludes hardened pin grinding,0
+P5,article,corner,open,"Grinding, hardness, crack check, gauge pins, joint proof",1,USD,TBD,TBD,specialist,No home pin alteration,0
+P6,article,power,open,"Interlock boards, switching and wire rating beyond R4 and I21",1,USD,TBD,TBD,new PCB and cold protection unresolved,,0
+P7,owner,common,open,Installed home assembly hours,1,USD,TBD,TBD,"Unpriced owner time, no shop re-charge",Home time excludes shop operations,0
+P8,validation,common,open,Powered stop and bilateral hold validation,1,USD,TBD,TBD,instrumented fixture independent of vehicle,separate from general qualification S126,0
+P9,validation,common,allowance,Independent corner drawing and calculation review only,4-8 h,USD,596,1192,https://edcf.nd.edu/services/,"4 to 8 h at $149/h external reference. No fixture, certification or full-system verification",0
+T0,tools,tools,catalog,Shars 303-1006 6 in,1,USD,23.45,23.45,https://www.shars.com/6-precision-vernier-caliper,basic dimensional screen only. Cradle itself counted at S125,0
+T1,tools,tools,catalog,Pittsburgh 63665 feelers,1,USD,4.99,4.99,https://www.harborfreight.com/saemetric-feeler-gauge-32-piece-63665.html,basic dimensional screen only. Cradle itself counted at S125,0
+T2,tools,tools,catalog,Pittsburgh 67772 square,1,USD,6.99,6.99,https://www.harborfreight.com/6-in-combination-square-67772.html,basic dimensional screen only. Cradle itself counted at S125,0
+T3,tools,tools,catalog,Stanley 33-428 tape,1,USD,18.97,18.97,https://www.homedepot.com/p/100152858,basic dimensional screen only. Cradle itself counted at S125,0
+T4,tools,tools,open,"Certified tools, traceable torque calibration and gauges",1,USD,TBD,TBD,open,basic dimensional screen only. Cradle itself counted at S125,0

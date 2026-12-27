@@ -1,0 +1,35 @@
+mode,group,operation,allowance,hours,rate,labor,owner_hours,release
+lean,support,"Cartridge turning and fits, one shaft only",70,6,60,360,0,0
+lean,support,"R39, deck stock and cuts, bosses and fit",80,3,60,180,0,0
+lean,support,"Six relieved blocks and six pocketed lids, mill and finish",10,10,60,600,0,0
+lean,support,"Twelve sleeves, cap seats and post checks",45,4,60,240,0,0
+lean,support,"Purchased fasteners outside priced rows, finish, retention",35,0,60,0,0,0
+lean,support,Gauge and qualify interfaces for workshop inspection only,20,2,60,120,0,0
+lean,rails,Two pairs of solid rails and backing,5,2,60,120,0,0
+lean,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",80,4,60,240,0,0
+lean,head,"Diffuser, shutter, guard windows and trim",30,1,60,60,0,0
+lean,head,"Covers, antenna and non-loadbearing prints, consumables",50,0,60,0,7,0
+lean,head,"Power conversion outside controller lots, privacy boards, flex harness, connectors",80,2,60,120,3,0
+lean,head,"PCBA setup for eye and privacy, no raw parts rebill",50,1,60,60,0,0
+lean,head,"Final head alignment, mounting and passive assembly",10,0,60,0,5,0
+lean,audio,"Stationary acoustic mounts, wiring and consumables",30,0,60,0,2,0
+lean,yaw,"Additional one-piece spindle operations and reaction plate, standoffs",35,3,60,180,0,0
+lean,yaw,"Drive and brake installation, allowance excludes brake and limiter",30,2,60,120,0,0
+lean,yaw,"Pulse reserve, isolation, termination and sensors outside catalog lines",55,3,60,180,2,0
+planning,support,"Cartridge turning and fits, one shaft only",140,10,90,900,0,0
+planning,support,"R39, deck stock and cuts, bosses and fit",155,5,90,450,0,0
+planning,support,"Six relieved blocks and six pocketed lids, mill and finish",45,18,90,1620,0,0
+planning,support,"Twelve sleeves, cap seats and post checks",95,8,90,720,0,0
+planning,support,"Purchased fasteners outside priced rows, finish, retention",70,0,90,0,0,0
+planning,support,Gauge and qualify interfaces for workshop inspection only,50,4,90,360,0,0
+planning,rails,Two pairs of solid rails and backing,15,4,90,360,0,0
+planning,head,"Optical carrier, pitch pivots, gimbal bearings and metal parts",175,9,90,810,0,0
+planning,head,"Diffuser, shutter, guard windows and trim",80,3,90,270,0,0
+planning,head,"Covers, antenna and non-loadbearing prints, consumables",105,0,90,0,7,0
+planning,head,"Power conversion outside controller lots, privacy boards, flex harness, connectors",210,5,90,450,3,0
+planning,head,"PCBA setup for eye and privacy, no raw parts rebill",155,3,90,270,0,0
+planning,head,"Final head alignment, mounting and passive assembly",30,0,90,0,5,0
+planning,audio,"Stationary acoustic mounts, wiring and consumables",65,0,90,0,2,0
+planning,yaw,"Additional one-piece spindle operations and reaction plate, standoffs",95,5,90,450,0,0
+planning,yaw,"Drive and brake installation, allowance excludes brake and limiter",85,4,90,360,0,0
+planning,yaw,"Pulse reserve, isolation, termination and sensors outside catalog lines",155,6,90,540,2,0

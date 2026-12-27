@@ -1,0 +1,233 @@
+group,id,item,qty,stock,bucket,currency,low,high,note,link,release
+power,S265,E62_B30,2.0,see source,purchase,USD,1299.98,1299.98,13S6P 50G / 5A bundle,https://booant.com/products/48v-30ah-ebike-battery-pvc,0
+power,S266,E62_D24,1.0,see source,purchase,USD,149.01,149.01,MEAN WELL RSD-200C-24,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,0
+power,S267,E62_U24,1.0,see source,purchase,USD,149.01,149.01,MEAN WELL RSD-200C-24,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,0
+power,S268,E62_U5,1.0,see source,purchase,USD,97.89,97.89,RSD-100C-5,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,0
+power,S269,E62_Y48,1.0,see source,purchase,USD,116.3,116.3,RSD-200C-48,https://www.bravoelectro.com/rsd-200c-48.html,0
+power,S270,E62_MPQ,1.0,see source,purchase,USD,96.73,96.73,Murata MPQ700-50V14-D48NBMC for arm alone,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,0
+power,S272,E62_QS,2.0,see source,purchase,USD,190.92,190.92,ABB OTDC32F2,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,0
+power,S273,E62_PC,2.0,see source,purchase,USD,198.0,198.0,REC Precharge V3.1,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,0
+power,S274,E62_FU,2.0,see source,purchase,USD,65.72,65.72,KLKR030.T,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,0
+power,S275,E62_HL,2.0,see source,purchase,USD,115.72,115.72,USCC1,https://us.rs-online.com/product/mersen/uscc1/70978838/,0
+power,S276,CL_both,2.0,see source,purchase,USD,178.0,178.0,ODrive Regen Clamp,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,0
+power,S277,RB,1.0,see source,purchase,USD,98.8,98.8,RSD-150C-24,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,0
+power,S278,X20,2.0,see source,open,USD,open,open,two cassette anti-drop paths and monitored interlock,README.md,0
+power,S279,X21,1.0,see source,open,USD,open,open,platen and independent articulated support,README.md,0
+power,S280,X22,1.0,see source,open,USD,open,open,branch wiring and independent motion isolation with feedback,README.md,0
+power,S281,X23,1.0,see source,open,USD,open,open,"harness strain relief, polarity and shield qualification",README.md,0
+power,S282,X24,2.0,see source,open,USD,open,open,latched undervoltage and hardware current supervisors,README.md,0
+power,S283,X25,2.0,see source,open,USD,open,open,"precharge inhibit, discharge and proved reset",README.md,0
+power,S284,X26,2.0,see source,open,USD,open,open,DC-rated fuse coordination/holder upgrade,README.md,0
+power,S285,X27,2.0,see source,open,USD,open,open,reverse current isolation and absorber resistor qualification,README.md,0
+power,S286,X28,1.0,see source,open,USD,open,open,"24 V redundant brake cut, branch fuses and supervision",README.md,0
+power,S287,X29,1.0,see source,open,USD,open,open,"thermal seat, cooling, control sockets, cable exits",README.md,0
+power,S288,X30,1.0,see source,open,USD,open,open,stow arrest and independent capture with proven release,README.md,0
+power,S289,X31,1.0,see source,open,USD,open,open,"auxiliary converters, charge cover interlock and service gauges",README.md,0
+power,S290,X32,1.0,see source,open,USD,open,open,"proof, sales tax, freight and custom parts",README.md,0
+common,S291,R,4,see source,purchase,USD,71.4,71.4,6061-T6 square 2 x 2 x .125 inch,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,0
+common,S292,A,1,see source,purchase,USD,302.09,302.09,Upper table PID14480,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,0
+common,S293,X,1,see source,purchase,USD,55.26,55.26,Web stock with stop,https://www.speedymetals.com/showproduct.aspx?productid=2294,0
+common,S294,F,4,see source,purchase,USD,24.5,24.5,Foot stock,https://www.speedymetals.com/showproduct.aspx?productid=2336,0
+common,S295,L,4,see source,purchase,USD,0.96,0.96,Eight independent fastener locks and witness provisions. No M12 stem in travel.,https://boltdepot.com/Product-Details?product=6527,0
+common,S296,P,4,see source,purchase,USD,1.8,1.8,M5x60 cap,https://boltdepot.com/Product-Details?product=6531,0
+common,S297,T,14,see source,purchase,USD,2.66,2.66,M5x16 countersunk,https://boltdepot.com/Product-Details?product=13269,0
+common,S298,V,6,see source,purchase,USD,0.9,0.9,M4x25 cap,https://boltdepot.com/Product-Details?product=6511,0
+common,S299,I,2,see source,purchase,USD,4.66,4.66,M3x10 DIN7991,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,0
+common,S300,shared-shop,1,see source,shared machining,USD,900.0,2250.0,Last four entries only. Machining and checks. Reconcile frame setup with shop.,in/operation.csv,0
+print,S301,26 panel allowance,4,see source,home,USD,91.96,91.96,Four 1 kg spools. No duplicate consumed-gram figure.,print/colors.csv,0
+power,R4,G9KB-1A DC24 PCB substitution,4,4,purchase,USD,207.04,207.04,"Board, driver and hardware feedback not priced. Replaces four G9EA.",https://www.digikey.com/en/products/detail/aratas-america-llc/G9KB-1A-DC24/16370102,0
+power,I21,DDR-30L-24,1,1,purchase,USD,27.6,27.6,Isolation branch. Interlocks and mounting TBD.,https://www.bravoelectro.com/ddr-30l-24.html,0
+L44,L44-001,SKF 6008-2Z,2,2,purchase,USD,44.86,44.86,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",https://www.qualitybearingsonline.com/6008-zz-skf-deep-groove-bearing-40-x-68-x-15mm/,0
+L44,L44-002,SKF KM 8 slotted locknut,1,1,purchase,USD,17.31,17.31,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",https://www.qualitybearingsonline.com/km8-skf-lock-nut-50x58x9mm/,0
+L44,L44-003,SKF MB 8 tab washer,1,1,purchase,USD,3.17,3.17,"Qty one each except two bearings. USD site, taxes and duties included per listing. Exact variant, traceability and availability open.",https://www.qualitybearingsonline.com/mb8-skf-lock-washer-40x50x1.25mm/,0
+L44,L44-004,shell39,1,TBD,open,TBD,open,open,"Needs controlled fits, keyway, shoulders and machining ",pairmass39.csv,0
+L44,L44-005,fixed_cap39,1,TBD,open,TBD,open,open,"Needs controlled fits, keyway, shoulders and machining ",pairmass39.csv,0
+L44,L44-006,sleeve39,1,TBD,open,TBD,open,open,"Needs controlled fits, keyway, shoulders and machining ",pairmass39.csv,0
+L44,L44-007,abutment39,1,TBD,open,TBD,open,open,"Needs controlled fits, keyway, shoulders and machining ",pairmass39.csv,0
+L44,L44-008,M4x16 ISO 4762 3 AF retainer,8,TBD,open,TBD,open,open,"Nominal screw envelope. Grade, length, clamp and backing still open ",pairmass39.csv,0
+L44,L44-009,M6x16 lower mounting screws,6,TBD,open,TBD,open,open,Carry. Check deck engagement and tool reach ,pairmass39.csv,0
+L44,L44-010,R39 underside rib rail,1,TBD,open,TBD,open,open,Replaces annular rail. Structural alloy and finish TBD ,pairmass39.csv,0
+L44,L44-011,61s.875 6061-T6511 7/8 square x 24in,2,1,purchase,USD,19.15,19.15,"229.4 mm bars, nominal finished 20 square",https://www.speedymetals.com/showproduct.aspx?productid=2497,0
+L44,L44-012,M5 x 16 12.9 6522,4,4,purchase,USD,0.56,0.56,"Price only. Confirm actual thread runout, full-strength engagement and retention.",https://boltdepot.com/Product-Details?product=6522,0
+L44,L44-013,5.3 x 12 x 1.6,4,TBD,open,TBD,open,open,hardened gusset backing,parts41.csv,0
+L44,L44-014,Locking hardware and retained installation aid,1,TBD,open,TBD,open,open,specify jointly with opening and loosening proof,pairmass39.csv,0
+L44,L44-015,Pololu 5121 298:1 LP 6V,1,1,purchase,USD,29.95,29.95,"10 to 1 side reduction target, encoder does not sense load after separation",https://www.pololu.com/product/5121,0
+L44,L44-020,MOFLON ME1221-P0604-S03,1,TBD,open,TBD,open,open,"One data channel, six 4 A plus three 2 A. Require DC and simultaneous derating. Shared once with basic power path.",https://www.moflon.com/me1221.html,0
+L44,L44-021,M4 x 14 link,3,TBD,open,TBD,open,open,plus 3 locknuts and 3 washers carried,brakemass41.csv,0
+L44,L44-028,"Motor bracket, side reduction and guard",1,TBD,open,TBD,open,open,absent,brakemass41.csv,0
+L44,L44-030,Power and data termination,1,TBD,open,TBD,open,open,include strain relief and disconnect,brakemass41.csv,0
+L44,L44-031,2130 DRV8833 carrier,1,1,purchase,USD,10.95,10.95,Board sense modification required. Independent cutoff cannot rely on its PWM control.,https://www.pololu.com/product/2130,0
+L44,L44-032,R-78HB3.3-0.5,1,1,purchase,USD,8.94,8.94,"Drive only. Review filtered input, transients, load dump and low-current efficiency.",https://us.rs-online.com/product/recom-power-inc-/r-78hb3-3-0-5/70052257/,0
+L44,L44-033,RC1206FR-071R8L,1,1,purchase,USD,0.17,0.17,"1206 1.8 ohm 1 percent, one half bridge pair",https://www.digikey.com/en/products/detail/yageo/RC1206FR-071R8L/728467,0
+L44,L44-034,AQY212G3HSX,1,1,purchase,USD,8.77,8.77,Switch A on one motor lead,https://www.digikey.com/en/products/detail/panasonic-industry/AQY212G3HSX/21379448,0
+L44,L44-035,VO14642AT,1,1,purchase,USD,2.66,2.66,Switch B on return lead,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VO14642AT/4074374,0
+L44,L44-036,SMAJ8.0CA,1,1,purchase,USD,0.48,0.48,"Motor shunt, not brake coil suppression",https://www.digikey.com/en/products/detail/littelfuse-inc/SMAJ8-0CA/762261,0
+L44,L44-037,LTC6993IS6-2#TRPBF,1,1,purchase,USD,5.99,5.99,Timing element only. No independence credit,https://www.digikey.com/en/products/detail/analog-devices-inc/LTC6993IS6-2-TRPBF/2399217,0
+L44,L44-038,INA302A1IPWR,1,1,purchase,USD,4.46,4.46,"Separate shunt, thresholds and latch circuit TBD",https://www.digikey.com/en/products/detail/texas-instruments/INA302A1IPWR/8105886,0
+L44,L44-039,Coil converter and independent interrupters,1,TBD,open,TBD,open,open,"Includes separate current-limited charger, dual disconnects, clamp and bleed path. Excludes cited output IC.",brakemass41.csv,0
+L44,L44-040,Independent speed channels and proof monitoring,1,TBD,open,TBD,open,open,"Complement to load sensing, cannot replace a qualified brake and isolator.",brakemass41.csv,0
+L44,L44-041,Energy absorption and containment,1,TBD,open,TBD,open,open,"Capture beyond shared mounts, material and fixture evidence open",brakemass41.csv,0
+L44,L44-054,Antenna pan and tilt assembly,1,TBD,open,TBD,open,open,Two servo bodies present. Row B010 is unavailable. Confirm supply or reseat an alternate. No cost counted twice.,catalog.csv,0
+L44,L44-055,Rotor-side converters x2,2,TBD,open,TBD,open,open,"Pololu 5671 envelopes only. Confirm actual current, cooling and connector protection. Supersedes old B002 price-only reference.",catalog.csv,0
+L44,L44-056,Flexible touch stem,1,TBD,open,TBD,open,open,"One complete stem, B012 is a raw trial kit.",catalog.csv,0
+L44,L44-062,Adafruit MEMS mic,4,4,purchase,USD,27.8,27.8,"AD_3421_mic_PCB. Fixed audio. Never add L8 body-audio a second time. Stock unit 1 ea. All fixed audio is counted here, not in the rotating head.",https://www.adafruit.com/product/3421,0
+L44,L44-063,Adafruit 40 mm speaker,1,1,purchase,USD,4.95,4.95,AD_3968. 4 ohm 5 W speaker. Stock unit 1 ea. Amplifier and audio interface priced separately.,https://www.adafruit.com/product/3968,0
+L44,L44-064,Raspberry Pi Pico for fixed audio,1,1,purchase,USD,4.0,4.0,AD_Pico. Dedicated headerless board. Stock unit 1 ea.,https://www.adafruit.com/product/4864,0
+L44,L44-065,Physical mute,1,1,purchase,USD,5.36,5.36,AD_1825264-2. Shorting switches require exact power and signal review. Stock unit 1 ea.,https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825264-2/1202298,0
+L44,L44-066,Clock buffer,1,1,purchase,USD,1.534,1.534,1 to 99 bracket. Cut quantity only. Confirm MOQ. Clock buffers only.,https://www.ti.com/product/SN74LVC2G17/part-details/SN74LVC2G17DBVR,0
+L44,L44-067,Adafruit MAX98357A,1,1,purchase,USD,5.95,5.95,AD_3006. 3 W nominal class. Thermal and echo test. Stock unit 1 ea.,https://www.adafruit.com/product/3006,0
+L44,L44-068,Switched indicator,1,1,purchase,USD,0.336,0.336,Red 3 mm low current live lamp. Check visibility and open circuit failure.,https://www.newark.com/kingbright/l-934lid/led-3mm-red-3mcd-625nm/dp/96K2564,0
+L44,L44-069,1 kΩ resistors for independent amber lamp branches,3,TBD,open,TBD,open,open,Power rating and placement open,docs/bom.md,0
+L44,L44-070,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",TBD,TBD,open,TBD,open,open,"Independent rail limits, positive restraint, privacy hard opens, flex and hardware watchdog all unresolved",docs/bom.md,0
+L44,L44-071,Pi 4B local boot medium,1,TBD,open,TBD,open,open,"Endurance, capacity, thermal and power-loss behavior open",https://www.raspberrypi.com/products/sd-cards/,0
+L44,L44-072,"High-flex JU3, head USB-C source, servo adapters, shrouds, latches and thermals",TBD,TBD,open,TBD,open,open,"Independent 5 V logic and motion protection, lead routing and USB proof",docs/bom.md,0
+L44,L44-073,TI ISO7720FDR second pair,1,1,purchase,USD,2.11,2.11,eye / independent AZ and EL PWM Verify S30 revision and fit.,https://www.ti.com/lit/ds/symlink/iso7720.pdf,0
+L44,L44-074,TPS2553DBVR-1,2,2,purchase,USD,2.726,2.726,eye / one chain for each. Verify thresholds Verify S30 revision and fit.,https://www.ti.com/product/TPS2553-1/part-details/TPS2553DBVR-1,0
+L44,L44-075,TPS22917DBVR,2,2,purchase,USD,1.074,1.074,eye / one chain for each. Verify thresholds Verify S30 revision and fit.,https://www.ti.com/product/TPS22917/part-details/TPS22917DBVR,0
+L44,L44-076,TXU0101DBVR,2,2,purchase,USD,1.384,1.384,eye / one chain for each. Verify thresholds Verify S30 revision and fit.,https://www.ti.com/product/TXU0101/part-details/TXU0101DBVR,0
+L44,L44-077,TI ISO7731FDBQR,1,1,purchase,USD,2.5,2.5,logic / Check footprint against current wiring allocation. Verify S30 revision and fit.,https://www.digikey.com/en/products/detail/texas-instruments/ISO7731FDBQR/7732358,0
+L44,L44-078,TI SN74AHCT1G126DBVR,2,2,purchase,USD,0.26,0.26,logic / Check footprint against current wiring allocation. Verify S30 revision and fit.,https://www.digikey.com/en/products/base-product/texas-instruments/296/74AHCT1G126/12861,0
+L44,L44-079,WAGO 221-412 individual retained service splices candidate only,8,TBD,open,TBD,open,open,"Two sets of four keyed captive locations only. Individual inline connections, no sharing",https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-412,0
+L44,L44-080,"RP2040 Pico non-radio, Stationary yaw",1,1,purchase,USD,4.0,4.0,No programmer or backup feed Dedicated yaw function separate from the mast and audio boards.,https://www.adafruit.com/product/4864,0
+L44,L44-081,StarTech UUSBHAUB1 305 mm,1,1,purchase,USD,10.24,10.24,Yaw patch in 83 g allowance,https://www.startech.com/en-us/products/uusbhaub1,0
+L44,L44-082,TI ISO7742F and separate yaw TTL driver,1,TBD,open,TBD,open,open,"No integrated driver selected. Fail-low direction, both domains isolated",https://www.ti.com/product/ISO7742F,0
+L44,L44-083,"Independent absolute output angle, index and overspeed veto",TBD,TBD,open,TBD,open,open,Output encoder only. Monitoring electronics allocated once in lot 040.,docs/bom.md,0
+L44,L44-084,"Head Raspberry Pi 4B, 2 GB. PiShop 2GB-9003 comparison",1,1,purchase,USD,67.5,67.5,"PiShop US 2GB-9003 in stock. One head Pi 4B 2 GB including sockets. Adafruit 4292 out of stock. Confirm board revision. Storage, supply and body Pi excluded.",https://www.pishop.us/product/raspberry-pi-4-model-b-2gb/,0
+L44,L44-085,Adafruit 3082 heatsink 15 × 15 × 15,1,1,purchase,USD,1.95,1.95,"Listed for sale, stock count TBD. One 15 × 15 × 15 mm Pi heatsink. Verify bond, airflow and processor contact.",https://www.adafruit.com/product/3082,0
+L44,L44-086,Noctua NF-A4x10 5V 3-pin,1,1,purchase,USD,15.95,15.95,"Noctua Cooling Solutions on Newegg, 3-day cache. Listed for sale, stock count TBD. Check 40 × 40 × 10 mm fan, 5 V three-pin wiring, seal, airflow and retained nuts.",https://www.newegg.com/p/13K-001X-000E3?Item=9SIAADY8KE0366,0
+L44,L44-087,Raspberry Pi Pico RP2040,1,1,purchase,USD,4.0,4.0,"Listed for sale, stock count TBD. One headerless RP2040 Pico on the moving mast circuit. CAD label mentions audio. The stationary audio Pico is separate.",https://www.adafruit.com/product/4864,0
+L44,L44-088,"Adafruit 1374, AT42QT1010",1,1,purchase,USD,5.95,5.95,"Listed for sale, stock count TBD. AT42QT1010 momentary touch breakout with electrode. Verify sensitivity through mast cover.",https://www.adafruit.com/product/1374,0
+L44,L44-089,Adafruit 1586 24 RGB NeoPixel Ring,1,1,purchase,USD,16.95,16.95,"Listed for sale, stock count TBD. One populated mast ring includes 24 RGB pixels. B020 covers the eye only. Check its separate current limit and translation.",https://www.adafruit.com/product/1586,0
+L44,L44-090,TI ISO7720FDR,1,1,purchase,USD,2.11,2.11,"DigiKey cut tape, 3-month cache showed 993. LCSC C2878308 showed zero. One 2/0 SOIC-8 on mast board, excludes B237. Confirm isolated power, signal direction and fail-low behavior.",https://www.digikey.com/en/products/detail/texas-instruments/ISO7720FDR/7173735,0
+L44,L44-091,"Arducam UB0234 OV2710 M12, require no microphone",1,1,purchase,USD,34.99,34.99,"Arducam manufacturer listing, 1-week cache. Stock TBD. Mic-free OV2710, USB 2.0 UVC, M12, 105° horizontal, 32 mm square. Confirm revision, header, shutter opacity and indicator before use. One camera, harness separate. Different listing currency than former camera comparison. No conversion or duplicate credit.",https://www.arducam.com/arducam-2mp-wide-angle-usb2-0-camera-board-with-m12-lens-1-2-7-cmos-ov2710-uvc-usb-webcam-without-microphone-for-computer-laptop-android-device-and-raspberry-pi.html,0
+L44,L44-092,Adafruit 4202 3 mm lamp pack,3,1,purchase,USD,2.95,2.95,"Listed for sale, stock count TBD. Each mixed 25-pack includes five yellow 3 mm LEDs. Charge pack cost across those five only. Three lamps fitted. Amber compliance TBD. B242 covers the three series resistors separately.",https://www.adafruit.com/product/4202,0
+L44,L44-093,Adafruit 482 latching green button,1,1,purchase,USD,4.95,4.95,"Listed for sale, stock count TBD. Latching NO/NC switch, 16 mm mounting hole, separate green ring rated 3–6 V. Verify seal, tabs and privacy wiring.",https://www.adafruit.com/product/482,0
+L44,L44-094,FEETECH FS0403-FB,2,2,purchase,USD,29.62,29.62,"Pololu 3438 allows backorders, stock TBD. One feedback servo per gaze axis. Confirm horns, retainers, three-wire JR plugs and separate green feedback leads. No stall or backdrive allowance.",https://www.pololu.com/product/3438,0
+L44,L44-095,M0304BU,4,4,purchase,USD,5.52,5.52,"Seller SKU LBB 0304 listed by quantity, stock TBD. Four steel-backed sleeves, 3 ID × 5 OD × 4 mm. Two per gaze axis. Verify fit after pressing.",https://www.bronzebushings.com/m0304bu-steel-backed-metric-sleeve-3-id-x-5-od-x-4-oal,0
+L44,L44-096,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,TBD,open,TBD,open,open,"Custom bare FR4 board, Ø77.30 outside, Ø52.30 inside × 1 mm. Quote, panel minimum and yield TBD. 114 placements listed once in B020–B023. Exclude that population if using a turnkey assembly quote.",cad/parts.csv,0
+L44,L44-097,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,TBD,open,TBD,open,open,"Custom bare FR4 board, 36 × 33 × 1.6 mm. Quote, panel minimum and yield TBD. 15 placements listed once in B024–B034. Exclude that population if using a turnkey assembly quote.",cad/parts.csv,0
+L44,L44-098,Worldsemi WS2812B-2020-V6,56,12,purchase,USD,4.458,4.458,"D1 board, LEDs D1–D56, 2020 RGB V6 only. Use the 50+ tier for 12 increments of five. Fit 56 of 60. Confirm timing, orientation and optical isolation. LCSC showed 765,820 in stock.",https://www.lcsc.com/product-image/C52917434.html,0
+L44,L44-099,Samsung CL05B104KO5NNNC,56,1,purchase,USD,0.24,0.24,"D1 C1–C56, 0402 100 nF 16 V X7R ±10%. LCSC showed 9,661,800 in stock.",https://www.lcsc.com/product-image/C1525.html,0
+L44,L44-100,UNI-ROYAL 0402WGF3300TCE,1,1,purchase,USD,0.1,0.1,"D1 R1, 0402 330 Ω ±1%. LCSC showed 1,066,500 in stock.",https://www.lcsc.com/product-image/C25104.html,0
+L44,L44-101,UNI-ROYAL 0402WGF4702TCE,1,1,purchase,USD,0.17,0.17,"D1 R2, 0402 47 kΩ ±1%. LCSC showed 1,619,500 in stock.",https://www.lcsc.com/product-image/C25792.html,0
+L44,L44-102,Texas Instruments SN74HCS74PWR,1,1,purchase,USD,0.3351,0.3351,"Privacy13 U1, dual D flip-flop, TSSOP-14. LCSC showed 845 in stock in a one-day cache.",https://www.lcsc.com/product-image/C2866652.html,0
+L44,L44-103,Texas Instruments TLV803EA43DBZR,1,1,purchase,USD,0.5633,0.5633,"Privacy13 U2, 4.38 V open-drain supervisor, SOT-23-3. Confirm exact suffix. LCSC showed 14 in stock in a three-day cache.",https://www.lcsc.com/product-image/C2864501.html,0
+L44,L44-104,Texas Instruments TPS22918DBVR,1,1,purchase,USD,1.7215,1.7215,"Privacy13 U3, load switch, SOT-23-6. Trip behavior still requires independent validation. LCSC showed 22,545 in stock.",https://www.lcsc.com/product-image/C131941.html,0
+L44,L44-105,Samsung CL10B104KO8NNNC,3,1,purchase,USD,0.128,0.128,"Privacy13 C1–C3, 0603 100 nF 16 V X7R ±10%. LCSC showed 1,067,300 in stock in a two-day cache.",https://www.lcsc.com/product-image/C66501.html,0
+L44,L44-106,Samsung CL10B105KA8NNNC,1,1,purchase,USD,0.083,0.083,"Privacy13 C4, 0603 1 µF 25 V X7R ±10%. Same MPN as DigiKey 3886842, which showed zero in a 3-month cache. LCSC showed 4,043,590 in stock.",https://www.lcsc.com/product-image/C29936.html,0
+L44,L44-107,TDK C1608C0G1H102J080AA,1,1,purchase,USD,0.15,0.15,"Privacy13 C5, 0603 1 nF 50 V C0G ±5%. DigiKey cut tape, 3-month cache showed 2,093. LCSC C2167700 showed zero.",https://www.digikey.com/en/products/detail/tdk-corporation/C1608C0G1H102J080AA/513735,0
+L44,L44-108,Yageo RC0603FR-0710KL,1,1,purchase,USD,0.17,0.17,"Privacy13 R1, 0603 10 kΩ ±1%. LCSC showed 6,871,200 in stock.",https://www.lcsc.com/product-image/C98220.html,0
+L44,L44-109,Yageo RC0603FR-0747KL,1,1,purchase,USD,0.22,0.22,"Privacy13 R2, 0603 47 kΩ ±1%. LCSC showed 10,008,800 in stock.",https://www.lcsc.com/product-image/C105579.html,0
+L44,L44-110,Yageo RC0603FR-07100KL,1,1,purchase,USD,0.18,0.18,"Privacy13 R3, 0603 100 kΩ ±1%. LCSC showed 8,586,600 in stock.",https://www.lcsc.com/product-image/C14675.html,0
+L44,L44-111,Yageo RC0603FR-07100RL,1,1,purchase,USD,0.21,0.21,"Privacy13 R4, 0603 100 Ω ±1%. LCSC showed 4,920,200 in stock.",https://www.lcsc.com/product-image/C105588.html,0
+L44,L44-112,Yageo RC0603FR-072K2L,3,1,purchase,USD,0.16,0.16,"Privacy13 R5–R7, 0603 2.2 kΩ ±1%. LCSC showed 3,368,400 in stock.",https://www.lcsc.com/product-image/C114662.html,0
+L44,L44-113,FEETECH ST-3215-C018,1,1,purchase,USD,31.71,31.71,"RobotShop RB-Fit-155 listed for restock with no firm ETA. Separate rotating pitch servo. https://www.feetechrc.com/525603.html gives 2.7 A stall at 12 V, exceeding the 1.50 A pitch limit. Verify torque under current limit and screw fit.",https://www.robotshop.com/products/feetech-12v-30kgcm-magnetic-encoding-servo-sts3215,0
+L44,L44-117,MÄDLER 63770500 DIN 71752 M6 external,4,4,purchase,USD,25.4,25.4,"Compare family table row 63770500 only. Axial static, no impact credit.",https://maedlernorthamerica.com/partshop/clevis-joint-din-71752-with-split-pin-size-8-x-16-e-x-ternal-thread-m8-right-handed-steel-zinc-plated-pn-63770700/,0
+L44,L44-118,2 x 2.5 x 24 in 6061 T6511 flat,1,1,purchase,USD,151.5,151.5,Four rough saw blanks of 114 mm plus 4 x 3.2 mm kerf out of minimum 596.9 mm. Finish four integral hook bodies. No offcut credit.,https://www.speedymetals.com/showproduct.aspx?productid=2363,0
+L44,L44-119,1/4 x 1/2 x 12 in cold finished 1018 flat,1,1,purchase,USD,2.41,2.41,"Four 26 mm blanks for 5.6 x 11.35 x 22.7 mm. Require verified grade, strength, finish and edge condition.",https://speedymetals.com/p-381-14-x-12-cold-finished-1018.aspx,0
+L44,L44-120,M6 x 50 class 12.9 socket screw 6546,8,8,purchase,USD,2.96,2.96,Reuse geometry at 55 and 79. Traceability and thread proof pending. Unpriced stock under shop allowance.,https://boltdepot.com/Product-Details?product=6546,0
+L44,L44-121,9.98 OD 6.60 bore 20 long sleeve,8,TBD,open,TBD,open,open,Reuse geometry at 55 and 79. Traceability and thread proof pending. Unpriced stock under shop allowance.,parts41.csv,0
+L44,L44-122,6.4 bore x 12 OD x 1.6 seat washer,8,TBD,open,TBD,open,open,Reuse geometry at 55 and 79. Traceability and thread proof pending. Unpriced stock under shop allowance.,parts41.csv,0
+L44,L44-123,Actual retained corner and rail attachments,4,TBD,open,TBD,open,open,Existing upper structure shared with chassis. No charge to this module for already counted host. Bracket replacements alternate only.,short44.csv,0
+L44,L44-124,"Direct top lock, independent service support and transport restraint",1,TBD,open,TBD,open,open,"Unresolved. No fabrication, handling or rating credit.",STRUCTURE.md,0
+L44,L44-125,mayr 8981.29101 size 60,1,TBD,open,TBD,open,open,"Front installation, manufacturer approval and custom stack outstanding.",https://www.mayr.com/produkte/dokumentationen/bremsen/roba-servostop-cobot/b.8981.en_23-11-2023.pdf,0
+L44,L44-126,"Front M2.5, length and seat TBD",3,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-127,Rotor M2 x 6 comparison,6,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-128,Single hollow replacement spindle,1,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-129,Reaction plate,1,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-130,Trimmed 34 and 7 mm pairs,2,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-131,Screw stack into deck and positive pulley retention,1,TBD,open,TBD,open,open,Machine shop sensitivity. No production dimensions.,hubmass44.csv,0
+L44,L44-132,Dynatect series 16 set to 30 mNm comparison,1,TBD,open,TBD,open,open,Verify actual low-speed torque range and released adapter. Requires separate supported arbor.,https://dynatect.com/product/series-16-slip-clutches/,0
+L44,L44-133,50USC22000MEFCSN35X50,4,4,purchase,USD,45.96,45.96,"Four can corner sensitivity only, end wear and cold performance unresolved.",https://www.digikey.com/en/products/detail/rubycon/50USC22000MEFCSN35X50/5052128,0
+L44,L44-134,LM70840QRRXRQ1,1,1,purchase,USD,8.31,8.31,"Distributor cut tape listing. Output stage only. Passives, envelope, dynamics and isolation unresolved.",https://www.digikey.com/en/products/detail/texas-instruments/LM70840QRRXRQ1/24421026,0
+payload,E-G-E,Leadshine HJ2-70F101D24-BK-EC,1,1,purchase,USD,729.0,729.0,"Leadshine HJ2-70F101D24-BK-EC | historical comparison only. 48 V integrated joint, EtherCAT. DC current, stall, BK and regen unknown Reuse same joint price for mechanical and electrical views. Verify exact suffix and shared electrical BOM. No independent arrest, connector or powered qualification.",https://store.leadshine.com/products/hj2-70f101d24-bk-ec-harmonic-integrated-actuator,0
+payload,E-G-S,Leadshine HJ2-80F101D24-BK-EC,1,1,purchase,USD,799.0,799.0,"Leadshine HJ2-80F101D24-BK-EC | historical comparison only. 48 V integrated joint, EtherCAT. DC current, stall, BK and regen unknown Reuse same joint price for mechanical and electrical views. Verify exact suffix and shared electrical BOM. No independent arrest, connector or powered qualification.",https://store.leadshine.com/products/hj2-80f101d24-bk-ec-harmonic-integrated-actuator,0
+payload,E-G-W,Leadshine HJ2-52H101D24-BK-EC,1,1,purchase,USD,669.0,669.0,"Leadshine HJ2-52H101D24-BK-EC | historical comparison only. 48 V integrated joint, EtherCAT. DC current, stall, BK and regen unknown Reuse same joint price for mechanical and electrical views. Verify exact suffix and shared electrical BOM. No independent arrest, connector or powered qualification.",https://store.leadshine.com/products/hj2-52h101d24-bk-ec-harmonic-integrated-actuator,0
+payload,COMP-01,Raspberry Pi 5 8GB,1,1,purchase,USD,175.0,175.0,SC1432 | historical comparison only. C24_Pi5. Body only. SC1112 alias. Launch price stale. Stock unit 1 ea.,https://www.digikey.com/en/products/detail/raspberry-pi/SC1432/21658257,0
+payload,COMP-03,Raspberry Pi Active Cooler,1,1,purchase,USD,5.0,5.0,SC1148 | historical comparison only. C24_cooler. Validate temperature. Stock unit 1 ea.,https://www.digikey.com/en/products/detail/raspberry-pi/SC1148/21658255,0
+payload,COMP-05,Raspberry Pi standard M.2 HAT+,1,1,purchase,USD,12.0,12.0,SC1166 | historical comparison only. C24_SC1166. Includes flex header spacers and M.2 fastening. No second flex line. Stock unit 1 kit.,https://www.digikey.com/en/products/detail/raspberry-pi/SC1166/23350779,0
+payload,COMP-06,Raspberry Pi 1TB NVMe,1,1,purchase,USD,145.0,145.0,SC1984 | historical comparison only. C24_SC1984. Launch price stale. Stock and thermal endurance open. Stock unit 1 ea.,https://www.pishop.us/product/raspberry-pi-nvme-ssd-1tb/,0
+payload,CLOCK,Sync and floor identity,TBD,TBD,open,,open,open,"TBD | historical comparison only. Calibrated clock, odometry, IMU and verified floor transition. Additional components TBD.",docs/bom.md,0
+payload,SENS-01,RealSense D455 RGB-D,1,1,purchase,USD,499.0,499.0,999WCT | historical comparison only. IO14_D455. Tariff surcharge extra. Integrated IMU cannot substitute fixed chassis reference. Stock unit 1 ea.,https://store.realsenseai.com/buy-intel-realsense-depth-camera-d455.html,0
+payload,SENS-02,SLAMTEC RPLIDAR C1,2,2,purchase,USD,143.84,143.84,C1M1 RB-Rpk-35 | historical comparison only. Front and rear. IO14_C1. Regular list. Sale 64.74 excluded. Confirm interface adapter. Stock unit 1 ea. No full-circle visibility assumed. One installed gauge. Additional coverage open.,https://www.robotshop.com/products/slamtec-rplidar-c1-360-dtof-laser-scanner,0
+payload,SENS-04,C1 interface and isolated power loom,1,TBD,open,,open,open,TBD | historical comparison only. C1 UART. Confirm kit inclusions and startup current. Stock unit TBD.,docs/bom.md,0
+payload,SENS-05,Fixed inertial reference,1,TBD,open,,open,open,Adafruit 4754 BNO085 | historical comparison only. body. Catalog conflict USD 24.95 vs 29.50. Recheck. Timebase and field disturbance. Stock unit 1 ea.,https://www.adafruit.com/product/4754,0
+payload,SENS-06,Rear and flank range array,TBD,TBD,open,,open,open,Pololu 3415 VL53L1X | historical comparison only. blind coverage. Prove installed overlap. Not protective devices. Stock unit 1 ea.,https://www.pololu.com/product/3415,0
+payload,SENS-07,Downward cliff array,TBD,TBD,open,,open,open,TBD | historical comparison only. floor. Dark gloss elevator sill qualification. Stock unit TBD.,docs/bom.md,0
+payload,SENS-08,Perimeter contact edges and independent person protection,TBD,TBD,open,,open,open,TBD | historical comparison only. obstacle. Unqualified. No autonomy. Stock unit TBD.,docs/bom.md,0
+payload,SENS-09,RGB-D physical shutter state and active lamp,1,TBD,open,,open,open,TBD | historical comparison only. IO14_S_shutter. Mechanical plate separate. Verify actual optical occlusion. Stock unit TBD.,docs/bom.md,0
+payload,USB-01,DP Alt Mode sink USB hub and Ethernet NIC,1,TBD,open,,open,open,"TBD | historical comparison only. dock. Requires replaceable approved full-feature lead. Captive tether unavailable as arm stow. Stock unit TBD. Owner-approved use only. Separate video, input and data enables.",docs/bom.md,0
+payload,USB-02,Self-plug cable and positive stow sensor,1,TBD,open,,open,open,TBD | historical comparison only. host tether. Avoid duplicate if mechanical cable assembly includes this. Stock unit TBD.,docs/bom.md,0
+payload,USB-03,Video-only isolated receiver and independent physical disconnect,1,TBD,open,,open,open,TBD | historical comparison only. display. Reject audio-capable path without hardware exclusion. Isolate HDMI identification. Stock unit TBD.,docs/bom.md,0
+payload,USB-04,HID microcontroller,1,1,purchase,USD,9.95,9.95,Adafruit 4900 QT Py RP2040 | historical comparison only. computer side. Requires independent isolation and owner enable. Stock unit 1 ea.,https://www.adafruit.com/product/4900,0
+payload,USB-05,HID and data opt-ins indicators and barriers,1,TBD,open,,open,open,TBD | historical comparison only. consent. Separate physical channels and no backfeed. Stock unit TBD.,docs/bom.md,0
+payload,USB-06,Robot Ethernet export interface and patch lead,1,TBD,open,,open,open,TBD | historical comparison only. dock NIC peer. Dedicated. Pi onboard Ethernet reserved for head. Stock unit TBD.,docs/bom.md,0
+open,O0,"Arm frame, lift or alternative reach, gripper, wrist force sensing and independent arrest beyond three reference joints",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O1,"Body skins and internal fittings beyond panel lot, tray, brackets and mast trim",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O2,"R4 feedback, reject path and isolation carrier, DDR mount and fuse",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O3,"Room quality, consent and site acceptance beyond named hardware",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O4,"Two independent service frames, captured service restraints and proof tooling",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O5,Replacement or additional service brake and overrun protection beyond BXR hold,4,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+open,O6,"Remaining delivery, taxes, protection and validation hours",1,TBD,open,TBD,open,open,"May include several components or existing unpriced interfaces, count once after resolution",separate scope,0
+head process,W0,"Cartridge turning and fits, one shaft only",1,lot,material,USD,70.0,140.0,No component rebill,shop44.csv,0
+head labor,L0,"Cartridge turning and fits, one shaft only",6 to 10,h,shop,USD,540.0,900.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W1,"R39, deck stock and cuts, bosses and fit",1,lot,material,USD,80.0,155.0,No component rebill,shop44.csv,0
+head labor,L1,"R39, deck stock and cuts, bosses and fit",3 to 5,h,shop,USD,270.0,450.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W2,Four relieved bodies and four steel tongues,1,lot,material,USD,10.0,45.0,No component rebill,shop44.csv,0
+head labor,L2,Four relieved bodies and four steel tongues,7 to 13,h,shop,USD,630.0,1170.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W3,"Fit sleeves, match tongues, inspect ring and posts",1,lot,material,USD,45.0,95.0,No component rebill,shop44.csv,0
+head labor,L3,"Fit sleeves, match tongues, inspect ring and posts",3 to 6,h,shop,USD,270.0,540.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W4,"Purchased fasteners outside priced rows, finish, retention",1,lot,material,USD,35.0,70.0,No component rebill,shop44.csv,0
+head labor,L4,"Purchased fasteners outside priced rows, finish, retention",0 to 0,h,no paid hours,USD,0.0,0.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W5,Gauge and qualify interfaces for workshop inspection only,1,lot,material,USD,20.0,50.0,No component rebill,shop44.csv,0
+head labor,L5,Gauge and qualify interfaces for workshop inspection only,2 to 4,h,shop,USD,180.0,360.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W6,Solid rail replacements and backing,1,lot,material,USD,5.0,15.0,No component rebill,shop44.csv,0
+head labor,L6,Solid rail replacements and backing,1 to 2,h,shop,USD,90.0,180.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W7,"Optical carrier, pitch pivots, gimbal bearings and metal parts",1,lot,material,USD,80.0,175.0,No component rebill,shop44.csv,0
+head labor,L7,"Optical carrier, pitch pivots, gimbal bearings and metal parts",4 to 9,h,shop,USD,360.0,810.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W8,"Diffuser, shutter, guard windows and trim",1,lot,material,USD,30.0,80.0,No component rebill,shop44.csv,0
+head labor,L8,"Diffuser, shutter, guard windows and trim",1 to 3,h,shop,USD,90.0,270.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W9,"Covers, antenna and non-loadbearing prints, consumables",1,lot,material,USD,50.0,105.0,No component rebill,shop44.csv,0
+head labor,L9,"Covers, antenna and non-loadbearing prints, consumables",0 to 0,h,no paid hours,USD,0.0,0.0,USD 90/h sensitivity. Plus owner h 7,shop44.csv,0
+head process,W10,"Power conversion outside controller lots, privacy boards, flex harness, connectors",1,lot,material,USD,80.0,210.0,No component rebill,shop44.csv,0
+head labor,L10,"Power conversion outside controller lots, privacy boards, flex harness, connectors",2 to 5,h,shop,USD,180.0,450.0,USD 90/h sensitivity. Plus owner h 3,shop44.csv,0
+head process,W11,"PCBA setup for eye and privacy, no raw parts rebill",1,lot,material,USD,50.0,155.0,No component rebill,shop44.csv,0
+head labor,L11,"PCBA setup for eye and privacy, no raw parts rebill",1 to 3,h,PCBA preparation,USD,90.0,270.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W12,"Final head alignment, mounting and passive assembly",1,lot,material,USD,10.0,30.0,No component rebill,shop44.csv,0
+head labor,L12,"Final head alignment, mounting and passive assembly",0 to 0,h,no paid hours,USD,0.0,0.0,USD 90/h sensitivity. Plus owner h 5,shop44.csv,0
+head process,W13,"Stationary acoustic mounts, wiring and consumables",1,lot,material,USD,30.0,65.0,No component rebill,shop44.csv,0
+head labor,L13,"Stationary acoustic mounts, wiring and consumables",0 to 0,h,no paid hours,USD,0.0,0.0,USD 90/h sensitivity. Plus owner h 2,shop44.csv,0
+head process,W14,"Additional one-piece spindle operations and reaction plate, standoffs",1,lot,material,USD,35.0,95.0,No component rebill,shop44.csv,0
+head labor,L14,"Additional one-piece spindle operations and reaction plate, standoffs",3 to 5,h,shop,USD,270.0,450.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W15,"Drive and brake installation, allowance excludes brake and limiter",1,lot,material,USD,30.0,85.0,No component rebill,shop44.csv,0
+head labor,L15,"Drive and brake installation, allowance excludes brake and limiter",2 to 4,h,shop,USD,180.0,360.0,USD 90/h sensitivity. Plus owner h 0,shop44.csv,0
+head process,W16,"Pulse reserve, isolation, termination and sensors outside catalog lines",1,lot,material,USD,55.0,155.0,No component rebill,shop44.csv,0
+head labor,L16,"Pulse reserve, isolation, termination and sensors outside catalog lines",3 to 6,h,shop,USD,270.0,540.0,USD 90/h sensitivity. Plus owner h 2,shop44.csv,0
+G66,G66-K,3110700186 iWMC05710-01230-A150-MBDT,4 x 1,four-wheel lot,purchase,CNY,9116,9116,"OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",https://mall.kinco.cn/product/detail/350835567,0
+G66,G66-angle,6061 angle 4 x 4 x .25 x 36 in,4 x 0.25,four-wheel lot,purchase,USD,141.58,141.58,"Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,0
+G66,G66-6538,M6 x 14,4 x 4,four-wheel lot,purchase,USD,2.4,2.4,Gauge fit only. Locking and corrosion protection TBD.,https://boltdepot.com/Product-Details?product=6538,0
+G66,G66-6550,M6 x 70,4 x 4,four-wheel lot,purchase,USD,8.8,8.8,Gauge fit only. Locking and corrosion protection TBD.,https://boltdepot.com/Product-Details?product=6550,0
+G66,G66-6883,M6 nut,4 x 4,four-wheel lot,purchase,USD,0.96,0.96,Gauge fit only. Locking and corrosion protection TBD.,https://boltdepot.com/Product-Details?product=6883,0
+G66,G66-shop,"Mill, trim, face and locate 1 to 2.5 hours",4 x 1,four-wheel lot,shop,USD,360,900,"Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",S59 angle scenario,0
+G66,G66-fluid,"Deburr, identification, cutting fluid",4 x 1,four-wheel lot,consumables,USD,20,60,,S59 scenario,0
+G66,G66-flat,M6 12 x 1.6 washer,4 x 4,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-loc,"Nominal 6 x 10 pin, fit + blind pocket",4 x 2,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-tube,Vertical clamp tubes,4 x 4,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-primary,Positive primary hub arrest and torque interface,4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-loss,Independent fault-rated bilateral stop and feedback,4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-lock,Independent lock and inspection set,4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-wire,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-land,"Stock availability, duty, tax, packing and shipping",4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-qual,Rated independent fixtures and qualification,4 x 1,four-wheel lot,open,USD,TBD,TBD,,Required,0
+G66,G66-bar,"Roof, 5/8 x 2 x 51.675 mm finished",4 x 1,four-wheel lot,purchase,USD,7.23,7.23,12 in bar,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,0
+G66,G66-ear,"Offset ear, 5/8 x 2 x 100 mm finished",4 x 1,four-wheel lot,purchase,USD,10.79,10.79,"18 in batch, 12 in first",https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,0
+G66,G66-min,NOX $90 minimum adjustment,4 x 1,four-wheel lot,stock minimum,USD,71.98,71.98,no unrelated stock credit,same two rows,0
+G66,G66-sleeve,VOSS 400 211B Ø10/7 x 50.8 mm,4 x 2,four-wheel lot,purchase,USD,26.95,26.95,"1 m, verify grade, flatness and rated preload",https://www.penntoolco.com/02080448/,0
+G66,G66-M6120,DIN 912 M6 x 120 partial 12.9,4 x 2,four-wheel lot,purchase,USD,14.16,14.16,"Head access, corrosion and locking open",https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,0
+G66,G66-nut,M6 nut stock proxy,4 x 2,four-wheel lot,purchase,USD,0.48,0.48,no strength or lock credit,https://boltdepot.com/Product-Details?product=6883,0
+G66,G66-guard,"Keeper relief, cross drill, tap-free cap, sleeve facing and rail fixture",4 x 1,four-wheel lot,shop,USD,405,900,"4.5–10 h batch, 1.5–3.5 h first",$90/h scenario,0
+G66,G66-inspect,"Deburr, check fit, profile and retention pockets",4 x 1,four-wheel lot,consumables,USD,15,40,,shop assumption,0
+G66,G66-ears,14 mm seat washer and retention,4 x 2,four-wheel lot,open,USD,TBD,TBD,,Unresolved additional scope,0
+G66,G66-brake,Dynamic energy and hold qualification or independently controlled wheel-side substitute,4 x 1,four-wheel lot,open,USD,TBD,TBD,,Unresolved additional scope,0
+G66,G66-tools,"Service support and containment, alignment gauge",4 x 1,four-wheel lot,open,USD,TBD,TBD,,Unresolved additional scope,0
+G66,G66-harness,"Mates, cable armor, strain relief, revised control isolation and 24V branch after EE scope reconciliation",4 x 1,four-wheel lot,open,USD,TBD,TBD,,Unresolved additional scope,0

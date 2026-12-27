@@ -1,0 +1,11 @@
+B static pairs 252 grid all positive / >=1 [213, 108] of 243
+Worst rim, service and rail (mm) -0.05 -0.15 58.2
+Best fixed outward shift, worst gap 0.05 -0.1
+Worst sum rim+service 2.5 centered residual error limit for 1 mm both sides 0.25
+A kg/corner, net vs S60, trial, without relay credit 4.56759 1.26246 130.07908 130.47908443
+B kg/corner, net vs S60, trial, without relay credit 4.48414 0.92864 129.74527 130.14526796
+A traction Wh, upstream continuous reduction W needed 742.9518 25.3721
+B traction Wh, upstream continuous reduction W needed 742.3511 25.1719
+UK traction Wh, upstream continuous reduction W needed 744.1192 25.7612
+B savings vs UK kg and Wh 0.9825 1.7681
+Mass-only saving required, kg at assumed slope (extrapolation) 41.961
