@@ -1,0 +1,18 @@
+T51 research. D drive, U upper, A auxiliary. Separate supplies with 5% load growth.
+mixed3 Wh before growth 620.73 587.54 203.09 net vs stock +38.61 Wh, mild margins 15.07 49.92 21.77
+mixed4 Wh before growth 827.64 779.67 270.78 net vs stock +51.48 Wh, mild margins -202.19 -151.82 -49.31
+survey Wh before growth 1665.46 1835.87 529.58 net vs stock +103.61 Wh, mild margins -1081.9 -1260.83 -321.05
+Grouped survey reaches U reserve at 124.48 min in door path. Net refill 2663.78 Wh.
+Ideal 500 W net with no concurrent travel, no overhead: 789.03 min.
+T51 2 staffed sets 7/6/6/5: A4 +45.38 Wh, 1157.24 min. With 30 min extra and 2 Wh per rail per leg: A4 +7.84 Wh, 1217.24 min.
+T51 4 staffed sets 7/6/6/5: A4 +45.38 Wh, 610.38 min. With 30 min extra and 2 Wh per rail per leg: A4 +7.84 Wh, 730.38 min.
+T51 mild ceilings with extra hold, first/middle/final: 7 7 5
+T51 extra hold 0 min per leg: 83/161 mild splits fit, 6 with mandatory floor breaks, best margin +71.33 Wh.
+T51 extra hold 30 min per leg: 10/161 mild splits fit, 0 with mandatory floor breaks, best margin +19.90 Wh.
+T51all 2 staffed sets 7/6/6/5: A4 +45.38 Wh, 1157.24 min. With 30 min extra and 2 Wh per rail per leg: U4 -7.52 Wh, 1217.24 min.
+T51all 4 staffed sets 7/6/6/5: A4 +45.38 Wh, 610.38 min. With 30 min extra and 2 Wh per rail per leg: U4 -7.52 Wh, 730.38 min.
+T51all mild ceilings with extra hold, first/middle/final: 7 6 4
+T51all extra hold 0 min per leg: 10/161 mild splits fit, 0 with mandatory floor breaks, best margin +56.50 Wh.
+T51all extra hold 30 min per leg: 0/161 mild splits fit, 0 with mandatory floor breaks, best margin -7.52 Wh.
+80 frozen scheduling rows match. Added hold clocks recomputed with charging overlap.
+Room proportionality omits real routes. No docking, autonomy or operation qualified.

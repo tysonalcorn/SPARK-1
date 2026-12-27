@@ -1,0 +1,8 @@
+Separate geometry mass proxy 147.050802 kg. No door or head substitution and no motor energy substitution.
+stock 17 W per wheel, unchanged motor model. D 717.407 Wh, margin -86.442 Wh
+park 17 W per wheel, unchanged motor model. D 681.106 Wh, margin -48.326 Wh
+T51 17 W per wheel, unchanged motor model. D 595.788 Wh, margin +41.258 Wh
+Corresponding additional average rolling power per wheel before losing margin 5.310 W
+T51idle 17 W per wheel, unchanged motor model. D 559.487 Wh, margin +79.375 Wh
+G70 60 mm/s, 6.35 mm descent. Ideal translation plus elevation 9.073 J. Bus-only 4700 uF sensitivity 82.72 V
+164 exposed chassis path records clear. Internal key obstruction checked separately.

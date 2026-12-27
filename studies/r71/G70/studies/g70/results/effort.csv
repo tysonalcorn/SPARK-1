@@ -1,0 +1,6 @@
+scope,times,lo_h,hi_h,release
+program setup batch,1,2,5,0
+rim bore press and runout,4,1,2,0
+spindle key heat finish,4,1.25,2.4,0
+billet and covers,4,1,2.25,0
+shim fit inspection,4,0.75,1.35,0

@@ -1,0 +1,8 @@
+Pass under assumptions only -6.35 0.0 -1 0.02 dryplus
+Pass under assumptions only -6.35 8.0 1 0.02 dryplus
+Pass under assumptions only -6.35 8.0 -1 0.02 dryplus
+Pass under assumptions only -6.35 -8.0 1 0.02 dryplus
+Pass under assumptions only -6.35 -8.0 -1 0.02 dryplus
+Ideal any corner 192 routes. Intact travel, intact with stop and hold, fault counts 99 66 5
+Finite RF 192 routes. Intact travel, intact with stop and hold, fault counts 22 12 0
+No status given to intermediate states or collision, lateral and impact behavior.

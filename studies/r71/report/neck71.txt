@@ -1,0 +1,9 @@
+L48 matched 72 rows at 1 rpm and J=0.028 kg m2, 26 finite, 8 inside 10 deg.
+Ideal stall 0.342007 Nm, rated-point at 80% 0.100322 Nm.
+impact 27/33/43 ms brake terms, total deg 8.8642/10.2323/12.7540
+  At stall, latest full brake step 66.676 ms total, 32.014 ms remaining after modeled 34.662 ms latency.
+  At 67.662 ms, stuck ceiling 0.336174 Nm, legacy 2.68 Nm ideal cut by 10.561 ms.
+upper 27/33/43 ms brake terms, total deg 9.8527/11.3063/13.9705
+  At stall, latest full brake step 62.291 ms total, 27.629 ms remaining after modeled 34.662 ms latency.
+  At 67.662 ms, stuck ceiling 0.309224 Nm, legacy 2.68 Nm ideal cut by 9.524 ms.
+Hot impact holding margin -0.111007 Nm. Rigid torque challenges only, no qualified stopping or hardware settings.

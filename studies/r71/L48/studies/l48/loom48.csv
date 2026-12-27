@@ -1,0 +1,23 @@
+id,group,material,kg,method,bounds,release
+raw_USB2,electrical,space,0,reserve_open,-2.20 -2.20 767.80 2.20 2.20 1014.00,0
+line0,electrical,space,0,reserve_open,1.99 0.95 767.80 2.94 1.90 1014.00,0
+line1,electrical,space,0,reserve_open,-0.47 2.38 767.80 0.48 3.33 1014.00,0
+line2,electrical,space,0,reserve_open,-2.94 0.95 767.80 -1.99 1.90 1014.00,0
+line3,electrical,space,0,reserve_open,-2.94 -1.90 767.80 -1.99 -0.95 1014.00,0
+line4,electrical,space,0,reserve_open,-0.48 -3.33 767.80 0.47 -2.38 1014.00,0
+line5,electrical,space,0,reserve_open,1.99 -1.90 767.80 2.94 -0.95 1014.00,0
+stand0,electrical,brass,0.0010013826583317462,volume,-74.50 -22.00 1036.70 -69.50 -17.00 1044.70,0
+fix0,electrical,steel,0.00046400032931285666,volume,-74.25 -21.75 1041.30 -69.75 -17.25 1048.80,0
+under0,electrical,steel,0.00046400032931285666,volume,-74.25 -21.75 1032.20 -69.75 -17.25 1039.70,0
+stand1,electrical,brass,0.0010013826583317462,volume,-74.50 27.00 1036.70 -69.50 32.00 1044.70,0
+fix1,electrical,steel,0.00046400032931285666,volume,-74.25 27.25 1041.30 -69.75 31.75 1048.80,0
+under1,electrical,steel,0.00046400032931285666,volume,-74.25 27.25 1032.20 -69.75 31.75 1039.70,0
+stand2,electrical,brass,0.0010013826583317466,volume,-16.50 -22.00 1036.70 -11.50 -17.00 1044.70,0
+fix2,electrical,steel,0.0004640003293128566,volume,-16.25 -21.75 1041.30 -11.75 -17.25 1048.80,0
+under2,electrical,steel,0.0004640003293128566,volume,-16.25 -21.75 1032.20 -11.75 -17.25 1039.70,0
+stand3,electrical,brass,0.0010013826583317466,volume,-16.50 27.00 1036.70 -11.50 32.00 1044.70,0
+fix3,electrical,steel,0.0004640003293128566,volume,-16.25 27.25 1041.30 -11.75 31.75 1048.80,0
+under3,electrical,steel,0.0004640003293128566,volume,-16.25 27.25 1032.20 -11.75 31.75 1039.70,0
+link_card,electrical,FR4 bare,0.011059987944466174,volume,-76.00 -23.50 1044.70 -10.00 33.50 1046.30,0
+transceiver,electrical,allocation,0,reserve_open,-33.91 -2.15 1046.30 -21.09 8.15 1049.30,0
+future_pitch,electrical,allocation,0,reserve_open,-67.70 -7.70 1048.30 -42.30 17.70 1057.80,0

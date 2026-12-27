@@ -1,0 +1,12 @@
+tube48 59 valid STEP solids
+Isolated aligned primary slot accepts five axial key positions.
+Centered clocking bound from nominal corner 0.18137 degrees
+Relative clocking +0.18 deg, analytic key interference 0.000000 mm3
+Relative clocking +0.20 deg, analytic key interference 0.105715 mm3
+Relative clocking -0.20 deg, analytic key interference 0.105715 mm3
+Radial +0.00 mm, hub/body 0.000000, tube/plate 0.000000 mm3
+Radial +0.20 mm, hub/body 0.000000, tube/plate 0.000000 mm3
+Radial +0.21 mm, hub/body 0.736219, tube/plate 0.000000 mm3
+Radial -0.21 mm, hub/body 0.736219, tube/plate 0.000000 mm3
+rim48 30 valid STEP solids
+Clearance proxies only. No arrest or service release.

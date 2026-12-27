@@ -1,0 +1,9 @@
+scenario,grade,USD,delta,currency_remainder,unpriced,release
+B44,lo,13685.2529,0.0,CNY 9116,85,0
+B44+T51,lo,15137.8229,1452.57,CNY 9116,92,0
+parallel,lo,19290.2229,5604.97,JPY 300224 EUR 238.13365,10 module only,0
+G70trial,lo,16290.1929,2604.94,EUR 319.96,21 module only,0
+B44,hi,20475.2529,0.0,CNY 9116,85,0
+B44+T51,hi,22642.8229,2167.57,CNY 9116,92,0
+parallel,hi,28035.2229,7559.97,JPY 300224 EUR 238.13365,10 module only,0
+G70trial,hi,25355.1929,4879.94,EUR 319.96,21 module only,0

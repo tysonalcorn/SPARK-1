@@ -1,0 +1,23 @@
+lot,branch,qty,lot_h_min,lot_h_max,USD_min,USD_max,basis,scope,release
+C1,both,3,2.15,5.3,193.5,477.0,shop,Tongue fork and stub. Two-axis seat machining. S65 C1+C2+C6 hours,0
+C2,both,2,0,0,TBD,TBD,open,M4 pair and locking. Verify head and grip,0
+C3,both,7,0.75,2,67.5,180,shop,Spacer and lock stack. Smaller span needs new load evidence,0
+C5,both,4,0,0,46.56,46.56,prior,"Nachi 6800 ZZE proxy only. USD 11.64 each. S65 C5 inherited reference, rating and price date open",0
+T1,lever,3,1.8,4.6,162.0,413.99999999999994,shop,"Integrated lever cup, guide seats, and slides",0
+T2,lever,8,0,0,TBD,TBD,open,"Guide, liner, nut and spring reservations",0
+B1,bar,1,0.8,2.0,72.0,180.0,shop,Bar cup including face support,0
+B2,bar,1,0,0,TBD,TBD,open,Bar facing,0
+P1,transfer,10,1.5,4,135.0,360,shop,"Ten rectangular sleeves. Assumes available sections. End prep only, dimensions not catalog commitments",0
+P2,transfer,6,2.5,6,225.0,540,shop,"Two machined roller bodies, two forks and two roots",0
+P3,transfer,12,0,0,TBD,TBD,open,"Tread, journal, nut and pin pairs. Need actual materials and rating",0
+A1,transfer,6,2.5,6,225.0,540,shop,"Four stems, two crossbars. Profile and holes only",0
+A2,transfer,32,0,0,TBD,TBD,open,"Slot nuts, M5 screw and washer gauges plus eight underside screws",0
+U1,outside,,0,0,TBD,TBD,open,Two independent yaw drives and load-side controlled release,0
+U2,outside,,0,0,TBD,TBD,open,Two independent linear actuators plus nested travel stops and secondary retention,0
+U3,outside,,0,0,TBD,TBD,open,"Guarding, obstruction sensing, compliant tread behavior and contact feedback",0
+U4,outside,,0,0,TBD,TBD,open,"Gripper actuator, powered positioning, roll lock and fail-release override",0
+U5,outside,,0,0,TBD,TBD,open,"Rated connections including hub, roller and root path. Heat, wiring and power",0
+U6,outside,,0,0,TBD,TBD,open,Four printed replacement windows. No S65 slice credit,0
+U7,outside,,0,0,TBD,TBD,open,"Stock blanks, finishing, thread inspection and purchased routing",0
+U8,outside,,0,0,TBD,TBD,open,"Supported fixture, owner tools, home labor, tax and freight",0
+U9,outside,,0,0,TBD,TBD,open,"Independent safety, operator interaction and non-marking tests",0
