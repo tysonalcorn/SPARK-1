@@ -1,0 +1,17 @@
+screw,step,nut,nut_step,head_side,L_mm,modeled_grip_mm,candidate_nut_max_mm,free_nom_mm,after_two_pitch_mm,late_nominal,late_allowance,proposed_dependency,release
+hbolt0-1,DB#7,hnut0-1,DB#8,above,150,133.8,7.5,8.7,6.2,F0#15 F1#117 F1#120 UG#29 UP#29,F0#15 F1#117 F1#120 UG#29 UP#29,before F0#15,0
+hbolt01,DB#3,hnut01,DB#4,above,150,133.8,7.5,8.7,6.2,,,before F0#15,0
+hbolt1-1,DB#16,hnut1-1,DB#17,above,150,133.8,7.5,8.7,6.2,F0#15 UG#28 UG#29 UP#29,F0#15 UG#28 UG#29 UP#29,before F0#15,0
+hbolt11,DB#12,hnut11,DB#13,above,150,133.8,7.5,8.7,6.2,,,before F0#15,0
+J-1_-1_-1tie,F0#17,J-1_-1_-1nut,F0#18,above,115,101.6,7.5,5.9,3.4,F0#15 P0#4 UG#29,F0#15 P0#4 UG#29,before F0#15,0
+J-1_1_-1tie,F0#27,J-1_1_-1nut,F0#28,above,115,101.6,7.5,5.9,3.4,P0#3,P0#3,before F0#15,0
+J-1_-1_table,F0#24,J-1_-1_nut,F0#25,below,75,68.2,5.7,1.1,-0.9,,,"after table pair, check both faces",0
+J-1_1_table,F0#34,J-1_1_nut,F0#35,below,75,68.2,5.7,1.1,-0.9,,,"after table pair, check both faces",0
+J-1_-1_1tie,F0#20,J-1_-1_1nut,F0#21,above,115,101.6,7.5,5.9,3.4,F0#15 F1#121 UG#29,F0#15 F1#121 P0#4 UG#29,before F0#15,0
+J-1_1_1tie,F0#30,J-1_1_1nut,F0#31,above,115,101.6,7.5,5.9,3.4,P0#3,P0#3,before F0#15,0
+J1_-1_-1tie,F0#37,J1_-1_-1nut,F0#38,above,115,101.6,7.5,5.9,3.4,F0#15 F1#129 P0#2 UG#29,F0#15 F1#129 P0#2 UG#29,before F0#15,0
+J1_1_-1tie,F0#47,J1_1_-1nut,F0#48,above,115,101.6,7.5,5.9,3.4,P0#1,P0#1,before F0#15,0
+J1_-1_table,F0#44,J1_-1_nut,F0#45,below,75,68.2,5.7,1.1,-0.9,,,"after table pair, check both faces",0
+J1_1_table,F0#54,J1_1_nut,F0#55,below,75,68.2,5.7,1.1,-0.9,,,"after table pair, check both faces",0
+J1_-1_1tie,F0#40,J1_-1_1nut,F0#41,above,115,101.6,7.5,5.9,3.4,F0#15 P0#2 UG#29,F0#15 P0#2 UG#29,before F0#15,0
+J1_1_1tie,F0#50,J1_1_1nut,F0#51,above,115,101.6,7.5,5.9,3.4,P0#1,P0#1,before F0#15,0

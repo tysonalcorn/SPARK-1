@@ -1,0 +1,23 @@
+priority,scope,observation,remaining_evidence,status,release
+1,Independent support,Unrestrained lateral load is unacceptable and G74 common-side loss passes 0/72,Independent review of retention and full fault loads before handling,HOLD,0
+1,Pack access,Required support obstructs withdrawal and charging. Closed lid adds 2035.8 mm3 at nominal,Supported pack and service acceptance before any physical access,HOLD,0
+1,Arm and tray,Shoulder and tray roots indexed only,Independent support and arrest plus load-rated joints and gripping,HOLD,0
+1,Locating pins,G77 minimum Ø6 bore with Ø5.995 pin permits 0.005 total paired difference,Approved pitch datum tolerance and frame retention plus bearing and shear proof,HOLD,0
+1,Stationary head,Parked S71-B elevation margin 0.00481 mm. Separate L53 inspected journal comparison 0.00730 mm.,Actual journal stack and independent head restraint plus verified eye and shutter limits,HOLD,0
+1,Power integrity,No charged or attached system,Safe fault isolation and protection plus heat paths and interruption evidence,HOLD,0
+1,Computer Assist,Physical host connection kept open,Independent video input and export permission plus fault exclusion and stop verification,HOLD,0
+2,Lower tools,Four late socket paths and twelve late holders obstruct,Resolve all 15 G77 holds including joint engagement torque path and preload,HOLD,0
+2,Monitor and computer,Second relay contacts Pi mounting screw after 14 mm,Verify actual dry disassembly and cooling clearance with vendor terminal and harness geometry,HOLD,0
+2,Guide grip,68 negative control samples allow empty jaw travel,Positive housing purchase and independent lined cable grip plus measured release and crimp limits,HOLD,0
+2,Tool route,6 return collisions on straight path and none in 1068 revised samples,Continuous path tolerance and complete holder volume plus slack and actual cable flex,HOLD,0
+2,Retention lip,Pair offset of 0.35 each axis with 0.10 radius variation leaves 0.075 overlap,Manufacturing capability for bleed warpage and axial stops under load,HOLD,0
+2,Host lead,At 2.45 mm relative displacement both keepers hit jacket,Actual cap retention winding bend abrasion and thermal evidence,HOLD,0
+2,Part identity,"82 open lots, 7 shared checks. EE77 assigns responsibility to 33 issues including 18 with no direct register lot.",Accepted specifications stock and machining reconciliation plus independent qualification and landed price,HOLD,0
+3,Continuous yaw,Stationary geometry only,Rotary wiring independent retention and fail-safe stopping under faults,HOLD,0
+3,Mobility and doors,Neither a pose nor a passive wheel establishes transit,Braking and fault recovery plus grasp pull pass and monitored door closure for both hands,HOLD,0
+3,Elevator and survey,Real route and autonomous duration remain unknown,Site limits signed sill and gap controls coverage revisits recovery and explicit export approval,HOLD,0
+2,Closure order,Six late tie heads collide. 10 of 12 upper M8 tools blocked late.,"Confirm frame reaction access, real bolt stacks and tool tolerances before closure.",HOLD,0
+2,Torso cover,Seven direct removal positions foul. Raised shelf path only tested for rigid parts.,"Validate disconnects, tolerance, grip, heat and restraint independently.",HOLD,0
+2,Wheel trim,0.45 mm web and 0.25 mm radial clearance. Small registration error can close the gap.,"Verify web, swatch, shrinkage, adhesion, wear, retention and true native printer clearance.",HOLD,0
+1,Camera power,Lamp-inclusive 80 C comparison reaches 4.74015 V vs 4.75 V provisional floor.,"Require hot and cold assembled path, tolerances, inrush and fault isolation evidence.",HOLD,0
+1,Head closure,NS#119 has 1.40 mm free. All 49 probes hit NC rail. 104 of 122 screw kit allocations open.,"Resolve access, independent retention and real kit identities before considering closure or disassembly.",HOLD,0

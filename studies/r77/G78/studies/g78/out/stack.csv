@@ -1,0 +1,7 @@
+group,comparison,h_min,h_max,min_projection,max_projection,socket_reserve,washer_ID_CAD,washer_ID_reference_min,shank_radial_nominal,shank_radial_listing,nominal_pitch_screen,release
+vertical,6883,4.7,5.0,4.3578,8.4422,2.7328,6.4,6.4,0.2,0.2,2.3578,0
+vertical,high12,5.4,5.7,3.6578,7.7422,2.7328,6.4,6.4,0.2,0.2,1.6578,0
+vertical,CAD,6,6,3.3578,7.1422,2.7328,6.4,6.4,0.2,0.2,1.3578,0
+keeper,6883,4.7,5.0,5.811,10.089,1.086,6.7,6.4,0.35,0.2,3.811,0
+keeper,high12,5.4,5.7,5.111,9.389,1.086,6.7,6.4,0.35,0.2,3.111,0
+keeper,CAD,6,6,4.811,8.789,1.086,6.7,6.4,0.35,0.2,2.811,0

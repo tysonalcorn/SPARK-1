@@ -1,0 +1,375 @@
+g_id,s_id,brep,step,phase,g73,g74_delta,g75_cut,g76_g77,item77,unit77,s71_scope,G77_inspection,mm3,release
+RF_tube0,RF_tube0,1892,WR#1,2,same volume,0,1,same record,44r.5,7,G75-7362,07 08 13,2198.7912735,0
+RF_tube1,RF_tube1,1893,WR#2,2,same volume,0,1,same record,44r.5,8,G75-7362,07 08 13,2198.7912735,0
+RF_tube2,RF_tube2,1894,WR#3,2,same volume,0,1,same record,44r.5,9,G75-7362,07 08 13,2198.7912735,0
+RF_tube3,RF_tube3,1895,WR#4,2,same volume,0,1,same record,44r.5,10,G75-7362,07 08 13,2198.7912735,0
+LF_tube0,LF_tube0,1896,WF#1,2,same volume,0,1,same record,44r.5,1,G75-7362,07 08 13,2198.7912735,0
+LF_tube1,LF_tube1,1897,WF#2,2,same volume,0,1,same record,44r.5,2,G75-7362,07 08 13,2198.7912735,0
+LF_tube2,LF_tube2,1898,WF#3,2,same volume,0,1,same record,44r.5,3,G75-7362,07 08 13,2198.7912735,0
+LF_tube3,LF_tube3,1899,WF#4,2,same volume,0,1,same record,44r.5,4,G75-7362,07 08 13,2198.7912735,0
+RB_tube0,RB_tube0,1900,WX#1,2,same volume,0,1,same record,44r.5,19,G75-7362,07 08 13,2198.7912735,0
+RB_tube1,RB_tube1,1901,WX#2,2,same volume,0,1,same record,44r.5,20,G75-7362,07 08 13,2198.7912735,0
+RB_tube2,RB_tube2,1902,WX#3,2,same volume,0,1,same record,44r.5,21,G75-7362,07 08 13,2198.7912735,0
+RB_tube3,RB_tube3,1903,WX#4,2,same volume,0,1,same record,44r.5,22,G75-7362,07 08 13,2198.7912735,0
+LB_tube0,LB_tube0,1904,WB#1,2,same volume,0,1,same record,44r.5,13,G75-7362,07 08 13,2198.7912735,0
+LB_tube1,LB_tube1,1905,WB#2,2,same volume,0,1,same record,44r.5,14,G75-7362,07 08 13,2198.7912735,0
+LB_tube2,LB_tube2,1906,WB#3,2,same volume,0,1,same record,44r.5,15,G75-7362,07 08 13,2198.7912735,0
+LB_tube3,LB_tube3,1907,WB#4,2,same volume,0,1,same record,44r.5,16,G75-7362,07 08 13,2198.7912735,0
+LF_up0,LF_up0,1976,WF#5,2,same volume,0,0,same record,6550,1,G75-6550,06 08,2385.4903645,0
+LF_wn0,LF_wn0,1977,WF#6,2,same volume,0,0,same record,6883,1,G75-6883,08,349.969239,0
+LF_flat0,LF_flat0,1978,WF#7,2,same volume,0,0,same record,7741,1,G75-7741,06 08,129.4838828,0
+LF_up1,LF_up1,1979,WF#8,2,same volume,0,0,same record,6550,2,G75-6550,06 08,2385.4903645,0
+LF_wn1,LF_wn1,1980,WF#9,2,same volume,0,0,same record,6883,2,G75-6883,08,349.969239,0
+LF_flat1,LF_flat1,1981,WF#10,2,same volume,0,0,same record,7741,2,G75-7741,06 08,129.4838828,0
+LF_up2,LF_up2,1982,WF#11,2,same volume,0,0,same record,6550,3,G75-6550,06 08,2385.4903645,0
+LF_wn2,LF_wn2,1983,WF#12,2,same volume,0,0,same record,6883,3,G75-6883,08,349.969239,0
+LF_flat2,LF_flat2,1984,WF#13,2,same volume,0,0,same record,7741,3,G75-7741,06 08,129.4838828,0
+LF_up3,LF_up3,1985,WF#14,2,same volume,0,0,same record,6550,4,G75-6550,06 08,2385.4903645,0
+LF_wn3,LF_wn3,1986,WF#15,2,same volume,0,0,same record,6883,4,G75-6883,08,349.969239,0
+LF_flat3,LF_flat3,1987,WF#16,2,same volume,0,0,same record,7741,4,G75-7741,06 08,129.4838828,0
+LB_up0,LB_up0,1988,WB#5,2,same volume,0,0,same record,6550,13,G75-6550,06 08,2385.4903645,0
+LB_wn0,LB_wn0,1989,WB#6,2,same volume,0,0,same record,6883,17,G75-6883,08,349.969239,0
+LB_flat0,LB_flat0,1990,WB#7,2,same volume,0,0,same record,7741,13,G75-7741,06 08,129.4838828,0
+LB_up1,LB_up1,1991,WB#8,2,same volume,0,0,same record,6550,14,G75-6550,06 08,2385.4903645,0
+LB_wn1,LB_wn1,1992,WB#9,2,same volume,0,0,same record,6883,18,G75-6883,08,349.969239,0
+LB_flat1,LB_flat1,1993,WB#10,2,same volume,0,0,same record,7741,14,G75-7741,06 08,129.4838828,0
+LB_up2,LB_up2,1994,WB#11,2,same volume,0,0,same record,6550,15,G75-6550,06 08,2385.4903645,0
+LB_wn2,LB_wn2,1995,WB#12,2,same volume,0,0,same record,6883,19,G75-6883,08,349.969239,0
+LB_flat2,LB_flat2,1996,WB#13,2,same volume,0,0,same record,7741,15,G75-7741,06 08,129.4838828,0
+LB_up3,LB_up3,1997,WB#14,2,same volume,0,0,same record,6550,16,G75-6550,06 08,2385.4903645,0
+LB_wn3,LB_wn3,1998,WB#15,2,same volume,0,0,same record,6883,20,G75-6883,08,349.969239,0
+LB_flat3,LB_flat3,1999,WB#16,2,same volume,0,0,same record,7741,16,G75-7741,06 08,129.4838828,0
+RF_up0,RF_up0,2000,WR#5,2,same volume,0,0,same record,6550,7,G75-6550,06 08,2385.4903645,0
+RF_wn0,RF_wn0,2001,WR#6,2,same volume,0,0,same record,6883,9,G75-6883,08,349.969239,0
+RF_flat0,RF_flat0,2002,WR#7,2,same volume,0,0,same record,7741,7,G75-7741,06 08,129.4838828,0
+RF_up1,RF_up1,2003,WR#8,2,same volume,0,0,same record,6550,8,G75-6550,06 08,2385.4903645,0
+RF_wn1,RF_wn1,2004,WR#9,2,same volume,0,0,same record,6883,10,G75-6883,08,349.969239,0
+RF_flat1,RF_flat1,2005,WR#10,2,same volume,0,0,same record,7741,8,G75-7741,06 08,129.4838828,0
+RF_up2,RF_up2,2006,WR#11,2,same volume,0,0,same record,6550,9,G75-6550,06 08,2385.4903645,0
+RF_wn2,RF_wn2,2007,WR#12,2,same volume,0,0,same record,6883,11,G75-6883,08,349.969239,0
+RF_flat2,RF_flat2,2008,WR#13,2,same volume,0,0,same record,7741,9,G75-7741,06 08,129.4838828,0
+RF_up3,RF_up3,2009,WR#14,2,same volume,0,0,same record,6550,10,G75-6550,06 08,2385.4903645,0
+RF_wn3,RF_wn3,2010,WR#15,2,same volume,0,0,same record,6883,12,G75-6883,08,349.969239,0
+RF_flat3,RF_flat3,2011,WR#16,2,same volume,0,0,same record,7741,10,G75-7741,06 08,129.4838828,0
+RB_up0,RB_up0,2012,WX#5,2,same volume,0,0,same record,6550,19,G75-6550,06 08,2385.4903645,0
+RB_wn0,RB_wn0,2013,WX#6,2,same volume,0,0,same record,6883,25,G75-6883,08,349.969239,0
+RB_flat0,RB_flat0,2014,WX#7,2,same volume,0,0,same record,7741,19,G75-7741,06 08,129.4838828,0
+RB_up1,RB_up1,2015,WX#8,2,same volume,0,0,same record,6550,20,G75-6550,06 08,2385.4903645,0
+RB_wn1,RB_wn1,2016,WX#9,2,same volume,0,0,same record,6883,26,G75-6883,08,349.969239,0
+RB_flat1,RB_flat1,2017,WX#10,2,same volume,0,0,same record,7741,20,G75-7741,06 08,129.4838828,0
+RB_up2,RB_up2,2018,WX#11,2,same volume,0,0,same record,6550,21,G75-6550,06 08,2385.4903645,0
+RB_wn2,RB_wn2,2019,WX#12,2,same volume,0,0,same record,6883,27,G75-6883,08,349.969239,0
+RB_flat2,RB_flat2,2020,WX#13,2,same volume,0,0,same record,7741,21,G75-7741,06 08,129.4838828,0
+RB_up3,RB_up3,2021,WX#14,2,same volume,0,0,same record,6550,22,G75-6550,06 08,2385.4903645,0
+RB_wn3,RB_wn3,2022,WX#15,2,same volume,0,0,same record,6883,28,G75-6883,08,349.969239,0
+RB_flat3,RB_flat3,2023,WX#16,2,same volume,0,0,same record,7741,22,G75-7741,06 08,129.4838828,0
+R-1,M69_R-1,2255,R0#3,1,changed,1,1,same record,14952,2,G75-14952,02 05,266253.1796275,0
+R1,M69_R1,2256,R0#4,1,changed,1,1,same record,14952,1,G75-14952,02 05,266253.1796275,0
+LF_wheel,LF_wheel,2034,WF#17,2,same volume,0,0,same record,K,1,G75-K,09 11 12,616697.0005015,0
+LF_housing,LF_housing,2035,WF#18,2,same volume,0,0,same record,K,1,G75-K,09 11 12 14,560965.1629687,0
+LF_flange0_-22,M69_LF_flange0_-22,2180,WF#29,2,same volume,0,0,same record,6538,1,G75-6538,12,799.9626036,0
+LF_flange0_22,M69_LF_flange0_22,2181,WF#30,2,same volume,0,0,same record,6538,2,G75-6538,12,799.9626036,0
+LF_pin0,M69_LF_pin0,2182,WF#31,2,same volume,0,0,same record,1TY35,1,72-loc,09 10 11,282.2722963,0
+LF_flange1_-22,M69_LF_flange1_-22,2183,WF#32,2,same volume,0,0,same record,6538,3,G75-6538,12,799.9626036,0
+LF_flange1_22,M69_LF_flange1_22,2184,WF#33,2,same volume,0,0,same record,6538,4,G75-6538,12,799.9626036,0
+LF_pin1,M69_LF_pin1,2185,WF#34,2,same volume,0,0,same record,1TY35,2,72-loc,09 10 11,282.2722963,0
+LF_limiter0,LF_limiter0,2036,WF#19,2,same volume,0,1,same record,44r.5,25,G75-7362,07 13,2034.8095617,0
+LF_tie0,LF_tie0,2037,WF#20,2,same volume,0,0,same record,M6120,1,G75-M6120,13,3799.2070586,0
+LF_flatplate0,LF_flatplate0,2038,WF#21,2,same volume,0,0,same record,T3555004,1,63-G-ears,13,189.8904264,0
+LF_jam0,LF_jam0,2039,WF#22,2,same volume,0,0,same record,6883,7,G75-6883,13,349.969239,0
+LF_limiter1,LF_limiter1,2040,WF#23,2,same volume,0,1,same record,44r.5,26,G75-7362,07 13,2034.8095617,0
+LF_tie1,LF_tie1,2041,WF#24,2,same volume,0,0,same record,M6120,2,G75-M6120,13,3799.2070586,0
+LF_flatplate1,LF_flatplate1,2042,WF#25,2,same volume,0,0,same record,T3555004,2,63-G-ears,13,189.8904264,0
+LF_jam1,LF_jam1,2043,WF#26,2,same volume,0,0,same record,6883,8,G75-6883,13,349.969239,0
+LF_roof,LF_roof,2044,WF#27,2,same volume,0,1,same record,1180,5,G75-1180,13,38029.5420406,0
+LF_shield,LF_shield,2045,WF#28,2,same volume,0,1,same record,1180,1,G75-1180,13,14869.5270523,0
+RF_wheel,RF_wheel,2046,WR#17,2,same volume,0,0,same record,K,2,G75-K,09 11 12,616697.0005015,0
+RF_housing,RF_housing,2047,WR#18,2,same volume,0,0,same record,K,2,G75-K,09 11 12 14,560965.1629687,0
+RF_flange0_-22,M69_RF_flange0_-22,2186,WR#29,2,same volume,0,0,same record,6538,5,G75-6538,12,799.9626036,0
+RF_flange0_22,M69_RF_flange0_22,2187,WR#30,2,same volume,0,0,same record,6538,6,G75-6538,12,799.9626036,0
+RF_pin0,M69_RF_pin0,2188,WR#31,2,same volume,0,0,same record,1TY35,3,72-loc,09 10 11,282.2722963,0
+RF_flange1_-22,M69_RF_flange1_-22,2189,WR#32,2,same volume,0,0,same record,6538,7,G75-6538,12,799.9626036,0
+RF_flange1_22,M69_RF_flange1_22,2190,WR#33,2,same volume,0,0,same record,6538,8,G75-6538,12,799.9626036,0
+RF_pin1,M69_RF_pin1,2191,WR#34,2,same volume,0,0,same record,1TY35,4,72-loc,09 10 11,282.2722963,0
+RF_limiter0,RF_limiter0,2048,WR#19,2,same volume,0,1,same record,44r.5,27,G75-7362,07 13,2034.8095617,0
+RF_tie0,RF_tie0,2049,WR#20,2,same volume,0,0,same record,M6120,3,G75-M6120,13,3799.2070586,0
+RF_flatplate0,RF_flatplate0,2050,WR#21,2,same volume,0,0,same record,T3555004,3,63-G-ears,13,189.8904264,0
+RF_jam0,RF_jam0,2051,WR#22,2,same volume,0,0,same record,6883,15,G75-6883,13,349.969239,0
+RF_limiter1,RF_limiter1,2052,WR#23,2,same volume,0,1,same record,44r.5,28,G75-7362,07 13,2034.8095617,0
+RF_tie1,RF_tie1,2053,WR#24,2,same volume,0,0,same record,M6120,4,G75-M6120,13,3799.2070586,0
+RF_flatplate1,RF_flatplate1,2054,WR#25,2,same volume,0,0,same record,T3555004,4,63-G-ears,13,189.8904264,0
+RF_jam1,RF_jam1,2055,WR#26,2,same volume,0,0,same record,6883,16,G75-6883,13,349.969239,0
+RF_roof,RF_roof,2056,WR#27,2,same volume,0,1,same record,1180,6,G75-1180,13,38029.5420406,0
+RF_shield,RF_shield,2057,WR#28,2,same volume,0,1,same record,1180,2,G75-1180,13,14869.5270523,0
+LB_wheel,LB_wheel,2058,WB#17,2,same volume,0,0,same record,K,3,G75-K,09 11 12,616697.0005015,0
+LB_housing,LB_housing,2059,WB#18,2,same volume,0,0,same record,K,3,G75-K,09 11 12 14,560965.1629687,0
+LB_flange0_-22,M69_LB_flange0_-22,2192,WB#29,2,same volume,0,0,same record,6538,9,G75-6538,12,799.9626036,0
+LB_flange0_22,M69_LB_flange0_22,2193,WB#30,2,same volume,0,0,same record,6538,10,G75-6538,12,799.9626036,0
+LB_pin0,M69_LB_pin0,2194,WB#31,2,same volume,0,0,same record,1TY35,5,72-loc,09 10 11,282.2722963,0
+LB_flange1_-22,M69_LB_flange1_-22,2195,WB#32,2,same volume,0,0,same record,6538,11,G75-6538,12,799.9626036,0
+LB_flange1_22,M69_LB_flange1_22,2196,WB#33,2,same volume,0,0,same record,6538,12,G75-6538,12,799.9626036,0
+LB_pin1,M69_LB_pin1,2197,WB#34,2,same volume,0,0,same record,1TY35,6,72-loc,09 10 11,282.2722963,0
+LB_limiter0,LB_limiter0,2060,WB#19,2,same volume,0,1,same record,44r.5,29,G75-7362,07 13,2034.8095617,0
+LB_tie0,LB_tie0,2061,WB#20,2,same volume,0,0,same record,M6120,5,G75-M6120,13,3799.2070586,0
+LB_flatplate0,LB_flatplate0,2062,WB#21,2,same volume,0,0,same record,T3555004,5,63-G-ears,13,189.8904264,0
+LB_jam0,LB_jam0,2063,WB#22,2,same volume,0,0,same record,6883,23,G75-6883,13,349.969239,0
+LB_limiter1,LB_limiter1,2064,WB#23,2,same volume,0,1,same record,44r.5,30,G75-7362,07 13,2034.8095617,0
+LB_tie1,LB_tie1,2065,WB#24,2,same volume,0,0,same record,M6120,6,G75-M6120,13,3799.2070586,0
+LB_flatplate1,LB_flatplate1,2066,WB#25,2,same volume,0,0,same record,T3555004,6,63-G-ears,13,189.8904264,0
+LB_jam1,LB_jam1,2067,WB#26,2,same volume,0,0,same record,6883,24,G75-6883,13,349.969239,0
+LB_roof,LB_roof,2068,WB#27,2,same volume,0,1,same record,1180,7,G75-1180,13,38029.5420406,0
+LB_shield,LB_shield,2069,WB#28,2,same volume,0,1,same record,1180,3,G75-1180,13,14869.5270523,0
+RB_wheel,RB_wheel,2070,WX#17,2,same volume,0,0,same record,K,4,G75-K,09 11 12,616697.0005015,0
+RB_housing,RB_housing,2071,WX#18,2,same volume,0,0,same record,K,4,G75-K,09 11 12 14,560965.1629687,0
+RB_flange0_-22,M69_RB_flange0_-22,2198,WX#29,2,same volume,0,0,same record,6538,13,G75-6538,12,799.9626036,0
+RB_flange0_22,M69_RB_flange0_22,2199,WX#30,2,same volume,0,0,same record,6538,14,G75-6538,12,799.9626036,0
+RB_pin0,M69_RB_pin0,2200,WX#31,2,same volume,0,0,same record,1TY35,7,72-loc,09 10 11,282.2722963,0
+RB_flange1_-22,M69_RB_flange1_-22,2201,WX#32,2,same volume,0,0,same record,6538,15,G75-6538,12,799.9626036,0
+RB_flange1_22,M69_RB_flange1_22,2202,WX#33,2,same volume,0,0,same record,6538,16,G75-6538,12,799.9626036,0
+RB_pin1,M69_RB_pin1,2203,WX#34,2,same volume,0,0,same record,1TY35,8,72-loc,09 10 11,282.2722963,0
+RB_limiter0,RB_limiter0,2072,WX#19,2,same volume,0,1,same record,44r.5,31,G75-7362,07 13,2034.8095617,0
+RB_tie0,RB_tie0,2073,WX#20,2,same volume,0,0,same record,M6120,7,G75-M6120,13,3799.2070586,0
+RB_flatplate0,RB_flatplate0,2074,WX#21,2,same volume,0,0,same record,T3555004,7,63-G-ears,13,189.8904264,0
+RB_jam0,RB_jam0,2075,WX#22,2,same volume,0,0,same record,6883,31,G75-6883,13,349.969239,0
+RB_limiter1,RB_limiter1,2076,WX#23,2,same volume,0,1,same record,44r.5,32,G75-7362,07 13,2034.8095617,0
+RB_tie1,RB_tie1,2077,WX#24,2,same volume,0,0,same record,M6120,8,G75-M6120,13,3799.2070586,0
+RB_flatplate1,RB_flatplate1,2078,WX#25,2,same volume,0,0,same record,T3555004,8,63-G-ears,13,189.8904264,0
+RB_jam1,RB_jam1,2079,WX#26,2,same volume,0,0,same record,6883,32,G75-6883,13,349.969239,0
+RB_roof,RB_roof,2080,WX#27,2,same volume,0,1,same record,1180,8,G75-1180,13,38029.5420406,0
+RB_shield,RB_shield,2081,WX#28,2,same volume,0,1,same record,1180,4,G75-1180,13,14869.5270523,0
+LF_tube4,M69_LF_tube4,2204,WF#35,2,same volume,0,1,same record,44r.5,5,G75-7362,07 08 13,2198.7912735,0
+LF_flat4,M69_LF_flat4,2205,WF#36,2,same volume,0,0,same record,7741,5,G75-7741,06 08,129.4838828,0
+LF_wn4,M69_LF_wn4,2206,WF#37,2,same volume,0,0,same record,6883,5,G75-6883,08,349.969239,0
+LF_up4,M69_LF_up4,2207,WF#38,2,same volume,0,0,same record,6550,5,G75-6550,06 08,2385.4903645,0
+LF_tube5,M69_LF_tube5,2208,WF#39,2,same volume,0,1,same record,44r.5,6,G75-7362,07 08 13,2198.7912735,0
+LF_flat5,M69_LF_flat5,2209,WF#40,2,same volume,0,0,same record,7741,6,G75-7741,06 08,129.4838828,0
+LF_wn5,M69_LF_wn5,2210,WF#41,2,same volume,0,0,same record,6883,6,G75-6883,08,349.969239,0
+LF_up5,M69_LF_up5,2211,WF#42,2,same volume,0,0,same record,6550,6,G75-6550,06 08,2385.4903645,0
+RF_tube4,M69_RF_tube4,2212,WR#35,2,same volume,0,1,same record,44r.5,11,G75-7362,07 08 13,2198.7912735,0
+RF_flat4,M69_RF_flat4,2213,WR#36,2,same volume,0,0,same record,7741,11,G75-7741,06 08,129.4838828,0
+RF_wn4,M69_RF_wn4,2214,WR#37,2,same volume,0,0,same record,6883,13,G75-6883,08,349.969239,0
+RF_up4,M69_RF_up4,2215,WR#38,2,same volume,0,0,same record,6550,11,G75-6550,06 08,2385.4903645,0
+RF_tube5,M69_RF_tube5,2216,WR#39,2,same volume,0,1,same record,44r.5,12,G75-7362,07 08 13,2198.7912735,0
+RF_flat5,M69_RF_flat5,2217,WR#40,2,same volume,0,0,same record,7741,12,G75-7741,06 08,129.4838828,0
+RF_wn5,M69_RF_wn5,2218,WR#41,2,same volume,0,0,same record,6883,14,G75-6883,08,349.969239,0
+RF_up5,M69_RF_up5,2219,WR#42,2,same volume,0,0,same record,6550,12,G75-6550,06 08,2385.4903645,0
+LB_tube4,M69_LB_tube4,2220,WB#35,2,same volume,0,1,same record,44r.5,17,G75-7362,07 08 13,2198.7912735,0
+LB_flat4,M69_LB_flat4,2221,WB#36,2,same volume,0,0,same record,7741,17,G75-7741,06 08,129.4838828,0
+LB_wn4,M69_LB_wn4,2222,WB#37,2,same volume,0,0,same record,6883,21,G75-6883,08,349.969239,0
+LB_up4,M69_LB_up4,2223,WB#38,2,same volume,0,0,same record,6550,17,G75-6550,06 08,2385.4903645,0
+LB_tube5,M69_LB_tube5,2224,WB#39,2,same volume,0,1,same record,44r.5,18,G75-7362,07 08 13,2198.7912735,0
+LB_flat5,M69_LB_flat5,2225,WB#40,2,same volume,0,0,same record,7741,18,G75-7741,06 08,129.4838828,0
+LB_wn5,M69_LB_wn5,2226,WB#41,2,same volume,0,0,same record,6883,22,G75-6883,08,349.969239,0
+LB_up5,M69_LB_up5,2227,WB#42,2,same volume,0,0,same record,6550,18,G75-6550,06 08,2385.4903645,0
+RB_tube4,M69_RB_tube4,2228,WX#35,2,same volume,0,1,same record,44r.5,23,G75-7362,07 08 13,2198.7912735,0
+RB_flat4,M69_RB_flat4,2229,WX#36,2,same volume,0,0,same record,7741,23,G75-7741,06 08,129.4838828,0
+RB_wn4,M69_RB_wn4,2230,WX#37,2,same volume,0,0,same record,6883,29,G75-6883,08,349.969239,0
+RB_up4,M69_RB_up4,2231,WX#38,2,same volume,0,0,same record,6550,23,G75-6550,06 08,2385.4903645,0
+RB_tube5,M69_RB_tube5,2232,WX#39,2,same volume,0,1,same record,44r.5,24,G75-7362,07 08 13,2198.7912735,0
+RB_flat5,M69_RB_flat5,2233,WX#40,2,same volume,0,0,same record,7741,24,G75-7741,06 08,129.4838828,0
+RB_wn5,M69_RB_wn5,2234,WX#41,2,same volume,0,0,same record,6883,30,G75-6883,08,349.969239,0
+RB_up5,M69_RB_up5,2235,WX#42,2,same volume,0,0,same record,6550,24,G75-6550,06 08,2385.4903645,0
+LF_joined,M69_LF_joined,2236,WF#43,2,same volume,0,1,same record,1006,1,G75-1006,03 04 06 10,74609.4397996,0
+RF_joined,M69_RF_joined,2237,WR#43,2,same volume,0,1,same record,1006,2,G75-1006,03 04 06 10,74609.4397996,0
+LB_joined,M69_LB_joined,2238,WB#43,2,same volume,0,1,same record,1006,3,G75-1006,03 04 06 10,74609.4397996,0
+RB_joined,M69_RB_joined,2239,WX#43,2,same volume,0,1,same record,1006,4,G75-1006,03 04 06 10,74609.4397996,0
+G9_L_cap0,G9_L_cap0,1,PF#1,3,outside,0,0,same record,whole,TBD,context,,562.6885382,0
+G9_L_cap1,G9_L_cap1,2,PF#2,3,outside,0,0,same record,whole,TBD,context,,562.6885382,0
+G9_L_spacer0,G9_L_spacer0,3,PF#3,3,outside,0,0,same record,whole,TBD,context,,517.2318145,0
+G9_L_spacer1,G9_L_spacer1,4,PF#4,3,outside,0,0,same record,whole,TBD,context,,517.2318145,0
+G9_R_cap0,G9_R_cap0,5,PF#5,3,outside,0,0,same record,whole,TBD,context,,562.6885382,0
+G9_R_cap1,G9_R_cap1,6,PF#6,3,outside,0,0,same record,whole,TBD,context,,562.6885382,0
+G9_R_spacer0,G9_R_spacer0,7,PF#7,3,outside,0,0,same record,whole,TBD,context,,517.2318145,0
+G9_R_spacer1,G9_R_spacer1,8,PF#8,3,outside,0,0,same record,whole,TBD,context,,517.2318145,0
+P9_L_back0,P9_L_back0,9,PN#1,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_L_back1,P9_L_back1,10,PN#2,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_L_back2,P9_L_back2,11,PN#3,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_L_back3,P9_L_back3,12,PN#4,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_L_lid0,P9_L_lid0,13,PN#5,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_lid1,P9_L_lid1,14,PN#6,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_lid2,P9_L_lid2,15,PN#7,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_lid3,P9_L_lid3,16,PN#8,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_mid00_captive,P9_L_mid00_captive,17,PM#1,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_mid00_keeper,P9_L_mid00_keeper,18,PM#2,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_mid01_captive,P9_L_mid01_captive,19,PM#3,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_mid01_keeper,P9_L_mid01_keeper,20,PM#4,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_mid10_captive,P9_L_mid10_captive,21,PM#5,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_mid10_keeper,P9_L_mid10_keeper,22,PM#6,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_mid11_captive,P9_L_mid11_captive,23,PM#7,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_mid11_keeper,P9_L_mid11_keeper,24,PM#8,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_nose00_captive,P9_L_nose00_captive,2257,PN#47,6,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_L_nose00_keeper,P9_L_nose00_keeper,25,PN#9,6,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_L_nose01_captive,P9_L_nose01_captive,2258,PN#48,6,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_L_nose01_keeper,P9_L_nose01_keeper,26,PN#10,6,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_L_nose10_captive,P9_L_nose10_captive,27,PN#11,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_nose10_keeper,P9_L_nose10_keeper,28,PN#12,6,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_nose11_captive,P9_L_nose11_captive,29,PN#13,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_nose11_keeper,P9_L_nose11_keeper,30,PN#14,6,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_rail,P9_L_rail,2259,PR#1,3,outside,1,1,same record,1168,1,G75-1168,15,120283.4730373,0
+P9_L_stop0,P9_L_stop0,31,PN#15,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_L_stop1,P9_L_stop1,32,PN#16,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_L_stop2,P9_L_stop2,33,PN#17,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_L_stop3,P9_L_stop3,34,PN#18,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_L_tail00_captive,P9_L_tail00_captive,2260,PT#17,4,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_L_tail00_keeper,P9_L_tail00_keeper,35,PT#1,4,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_L_tail01_captive,P9_L_tail01_captive,2261,PT#18,4,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_L_tail01_keeper,P9_L_tail01_keeper,36,PT#2,4,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_L_tail10_captive,P9_L_tail10_captive,37,PT#3,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_tail10_keeper,P9_L_tail10_keeper,38,PT#4,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_L_tail11_captive,P9_L_tail11_captive,39,PT#5,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_L_tail11_keeper,P9_L_tail11_keeper,40,PT#6,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_back0,P9_R_back0,41,PN#19,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_R_back1,P9_R_back1,42,PN#20,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_R_back2,P9_R_back2,43,PN#21,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_R_back3,P9_R_back3,44,PN#22,6,outside,0,0,same record,remaining,TBD,63-S66,15,53.1174281,0
+P9_R_lid0,P9_R_lid0,45,PN#23,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_lid1,P9_R_lid1,46,PN#24,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_lid2,P9_R_lid2,47,PN#25,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_lid3,P9_R_lid3,48,PN#26,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_mid00_captive,P9_R_mid00_captive,49,PM#9,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_mid00_keeper,P9_R_mid00_keeper,50,PM#10,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_mid01_captive,P9_R_mid01_captive,51,PM#11,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_mid01_keeper,P9_R_mid01_keeper,52,PM#12,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_mid10_captive,P9_R_mid10_captive,53,PM#13,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_mid10_keeper,P9_R_mid10_keeper,54,PM#14,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_mid11_captive,P9_R_mid11_captive,55,PM#15,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_mid11_keeper,P9_R_mid11_keeper,56,PM#16,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_nose00_captive,P9_R_nose00_captive,2262,PN#49,6,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_R_nose00_keeper,P9_R_nose00_keeper,57,PN#27,6,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_R_nose01_captive,P9_R_nose01_captive,2263,PN#50,6,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_R_nose01_keeper,P9_R_nose01_keeper,58,PN#28,6,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_R_nose10_captive,P9_R_nose10_captive,59,PN#29,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_nose10_keeper,P9_R_nose10_keeper,60,PN#30,6,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_nose11_captive,P9_R_nose11_captive,61,PN#31,6,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_nose11_keeper,P9_R_nose11_keeper,62,PN#32,6,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_rail,P9_R_rail,2264,PR#2,3,outside,1,1,same record,1168,2,G75-1168,15,120283.4730373,0
+P9_R_stop0,P9_R_stop0,63,PN#33,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_R_stop1,P9_R_stop1,64,PN#34,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_R_stop2,P9_R_stop2,65,PN#35,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_R_stop3,P9_R_stop3,66,PN#36,6,outside,0,0,same record,remaining,TBD,63-S66,15,5.3798725,0
+P9_R_tail00_captive,P9_R_tail00_captive,2265,PT#19,4,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_R_tail00_keeper,P9_R_tail00_keeper,67,PT#7,4,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_R_tail01_captive,P9_R_tail01_captive,2266,PT#20,4,outside,1,0,same record,custom,TBD,G74/keys,15,88.2833849,0
+P9_R_tail01_keeper,P9_R_tail01_keeper,68,PT#8,4,outside,0,0,same record,clip,TBD,G74/keys,15,6.2743415,0
+P9_R_tail10_captive,P9_R_tail10_captive,69,PT#9,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_tail10_keeper,P9_R_tail10_keeper,70,PT#10,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+P9_R_tail11_captive,P9_R_tail11_captive,71,PT#11,4,outside,0,0,same record,remaining,TBD,63-S66,15,88.527604,0
+P9_R_tail11_keeper,P9_R_tail11_keeper,72,PT#12,4,outside,0,0,same record,remaining,TBD,63-S66,15,6.2743415,0
+W9_L_cap,W9_L_cap,105,PN#37,6,outside,0,0,same record,remaining,TBD,63-S66,15,31369.5817611,0
+W9_L_halo,W9_L_halo,106,PN#38,6,outside,0,0,same record,remaining,TBD,63-S66,15,4233.2961007,0
+W9_L_heel_tab,W9_L_heel_tab,107,PT#13,4,outside,0,0,same record,remaining,TBD,63-S66,15,5040.0,0
+W9_L_hub,W9_L_hub,108,PN#39,6,outside,0,0,same record,remaining,TBD,63-S66,15,11259.4680705,0
+W9_L_mid_door,W9_L_mid_door,109,PM#17,4,outside,0,0,same record,remaining,TBD,63-S66,15,56525.1863093,0
+W9_L_nose_door,W9_L_nose_door,2267,PN#51,6,outside,1,0,same record,skin,TBD,63-S66,15,75909.209254,0
+W9_L_nose_flash,W9_L_nose_flash,110,PN#40,6,outside,0,0,same record,remaining,TBD,63-S66,15,5016.25,0
+W9_L_socket,W9_L_socket,111,PN#41,6,outside,0,0,same record,remaining,TBD,63-S66,15,15872.8811743,0
+W9_L_tail_door,W9_L_tail_door,112,PT#14,4,outside,0,0,same record,skin,TBD,63-S66,15,86823.0839905,0
+W9_L_vent_border,W9_L_vent_border,113,PM#18,4,outside,0,0,same record,remaining,TBD,63-S66,15,4270.0,0
+W9_R_cap,W9_R_cap,114,PN#42,6,outside,0,0,same record,remaining,TBD,63-S66,15,31369.5817611,0
+W9_R_halo,W9_R_halo,115,PN#43,6,outside,0,0,same record,remaining,TBD,63-S66,15,4233.2961007,0
+W9_R_heel_tab,W9_R_heel_tab,116,PT#15,4,outside,0,0,same record,remaining,TBD,63-S66,15,5040.0,0
+W9_R_hub,W9_R_hub,117,PN#44,6,outside,0,0,same record,remaining,TBD,63-S66,15,11259.4680705,0
+W9_R_mid_door,W9_R_mid_door,118,PM#19,4,outside,0,0,same record,remaining,TBD,63-S66,15,56525.1863093,0
+W9_R_nose_door,W9_R_nose_door,2268,PN#52,6,outside,1,0,same record,skin,TBD,63-S66,15,75909.209254,0
+W9_R_nose_flash,W9_R_nose_flash,119,PN#45,6,outside,0,0,same record,remaining,TBD,63-S66,15,5016.25,0
+W9_R_socket,W9_R_socket,120,PN#46,6,outside,0,0,same record,remaining,TBD,63-S66,15,15872.8811743,0
+W9_R_tail_door,W9_R_tail_door,121,PT#16,4,outside,0,0,same record,skin,TBD,63-S66,15,86823.0839904,0
+W9_R_vent_border,W9_R_vent_border,122,PM#20,4,outside,0,0,same record,remaining,TBD,63-S66,15,4270.0,0
+D14_L_accent,D14_L_accent,278,PF#9,3,outside,0,0,same record,whole,TBD,context,,4975.619449,0
+D14_L_fascia,D14_L_fascia,279,PF#10,3,outside,0,0,same record,whole,TBD,context,,84311.4910129,0
+D14_R_accent,D14_R_accent,280,PF#11,3,outside,0,0,same record,whole,TBD,context,,4975.619449,0
+D14_R_fascia,D14_R_fascia,281,PF#12,3,outside,0,0,same record,whole,TBD,context,,84311.4910129,0
+S9_bumper0,S9_bumper0,282,PF#13,3,outside,0,0,same record,whole,TBD,context,,1788.0,0
+S9_bumper1,S9_bumper1,283,PF#14,3,outside,0,0,same record,whole,TBD,context,,1788.0,0
+D_aft_lid,D_aft_lid,442,DD#1,7,outside,0,0,same record,whole,TBD,context,,210913.7261089,0
+D_fore_lid,D_fore_lid,443,DD#2,7,outside,0,0,same record,whole,TBD,context,,214453.6291204,0
+J-1_-1_-1tube,J-1_-1_-1tube,1908,F0#16,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J-1_-1_-1tie,J-1_-1_-1tie,1909,F0#17,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J-1_-1_-1nut,J-1_-1_-1nut,1910,F0#18,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J-1_-1_1tube,J-1_-1_1tube,1911,F0#19,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J-1_-1_1tie,J-1_-1_1tie,1912,F0#20,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J-1_-1_1nut,J-1_-1_1nut,1913,F0#21,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J-1_-1_tube,J-1_-1_tube,1914,F0#22,3,outside,0,0,same record,whole,TBD,unallocated F0,,2198.7912735,0
+J-1_-1_table,J-1_-1_table,1916,F0#24,3,outside,0,0,same record,whole,TBD,unallocated F0,,2534.4320156,0
+J-1_1_-1tube,J-1_1_-1tube,1918,F0#26,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J-1_1_-1tie,J-1_1_-1tie,1919,F0#27,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J-1_1_-1nut,J-1_1_-1nut,1920,F0#28,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J-1_1_1tube,J-1_1_1tube,1921,F0#29,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J-1_1_1tie,J-1_1_1tie,1922,F0#30,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J-1_1_1nut,J-1_1_1nut,1923,F0#31,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J-1_1_tube,J-1_1_tube,1924,F0#32,3,outside,0,0,same record,whole,TBD,unallocated F0,,2198.7912735,0
+J-1_1_table,J-1_1_table,1926,F0#34,3,outside,0,0,same record,whole,TBD,unallocated F0,,2534.4320156,0
+J1_-1_-1tube,J1_-1_-1tube,1928,F0#36,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J1_-1_-1tie,J1_-1_-1tie,1929,F0#37,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J1_-1_-1nut,J1_-1_-1nut,1930,F0#38,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J1_-1_1tube,J1_-1_1tube,1931,F0#39,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J1_-1_1tie,J1_-1_1tie,1932,F0#40,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J1_-1_1nut,J1_-1_1nut,1933,F0#41,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J1_-1_tube,J1_-1_tube,1934,F0#42,3,outside,0,0,same record,whole,TBD,unallocated F0,,2198.7912735,0
+J1_-1_table,J1_-1_table,1936,F0#44,3,outside,0,0,same record,whole,TBD,unallocated F0,,2534.4320156,0
+J1_1_-1tube,J1_1_-1tube,1938,F0#46,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J1_1_-1tie,J1_1_-1tie,1939,F0#47,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J1_1_-1nut,J1_1_-1nut,1940,F0#48,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J1_1_1tube,J1_1_1tube,1941,F0#49,3,outside,0,0,same record,whole,TBD,unallocated F0,,5450.8957318,0
+J1_1_1tie,J1_1_1tie,1942,F0#50,3,outside,0,0,same record,whole,TBD,unallocated F0,,6773.595262,0
+J1_1_1nut,J1_1_1nut,1943,F0#51,3,outside,0,0,same record,whole,TBD,unallocated F0,,672.6496755,0
+J1_1_tube,J1_1_tube,1944,F0#52,3,outside,0,0,same record,whole,TBD,unallocated F0,,2198.7912735,0
+J1_1_table,J1_1_table,1946,F0#54,3,outside,0,0,same record,whole,TBD,unallocated F0,,2534.4320156,0
+D58_pack,D58_pack,1948,DP#1,4,outside,0,0,same record,whole,TBD,context,,3437721.0,0
+Pclip01,Pclip01,1949,DP#2,4,outside,0,0,same record,whole,TBD,context,,1034.4822338,0
+lift01,lift01,1950,DB#1,3,outside,0,0,same record,whole,TBD,context,,20203.2132181,0
+liftsleeve01,liftsleeve01,1951,DB#2,3,outside,0,0,same record,whole,TBD,unallocated DB,,2725.4478659,0
+hbolt01,hbolt01,1952,DB#3,3,outside,0,0,same record,whole,TBD,unallocated DB,,8532.887148,0
+hnut01,hnut01,1953,DB#4,3,outside,0,0,same record,whole,TBD,unallocated DB,,672.6496755,0
+Pclip0-1,Pclip0-1,1954,DP#3,4,outside,0,0,same record,whole,TBD,context,,1034.4822338,0
+lift0-1,lift0-1,1955,DB#5,3,outside,0,0,same record,whole,TBD,context,,20203.2132181,0
+liftsleeve0-1,liftsleeve0-1,1956,DB#6,3,outside,0,0,same record,whole,TBD,unallocated DB,,2725.4478659,0
+hbolt0-1,hbolt0-1,1957,DB#7,3,outside,0,0,same record,whole,TBD,unallocated DB,,8532.887148,0
+hnut0-1,hnut0-1,1958,DB#8,3,outside,0,0,same record,whole,TBD,unallocated DB,,672.6496755,0
+railP0,railP0,1959,DB#9,3,outside,0,0,same record,whole,TBD,context,,202661.9471929,0
+strap0,strap0,1960,DP#4,4,outside,0,0,same record,whole,TBD,context,,58974.6018366,0
+Pclip11,Pclip11,1961,DP#5,4,outside,0,0,same record,whole,TBD,context,,1034.4822338,0
+lift11,lift11,1962,DB#10,3,outside,0,0,same record,whole,TBD,context,,20203.2132181,0
+liftsleeve11,liftsleeve11,1963,DB#11,3,outside,0,0,same record,whole,TBD,unallocated DB,,2725.4478659,0
+hbolt11,hbolt11,1964,DB#12,3,outside,0,0,same record,whole,TBD,unallocated DB,,8532.887148,0
+hnut11,hnut11,1965,DB#13,3,outside,0,0,same record,whole,TBD,unallocated DB,,672.6496755,0
+Pclip1-1,Pclip1-1,1966,DP#6,4,outside,0,0,same record,whole,TBD,context,,1034.4822338,0
+lift1-1,lift1-1,1967,DB#14,3,outside,0,0,same record,whole,TBD,context,,20203.2132181,0
+liftsleeve1-1,liftsleeve1-1,1968,DB#15,3,outside,0,0,same record,whole,TBD,unallocated DB,,2725.4478659,0
+hbolt1-1,hbolt1-1,1969,DB#16,3,outside,0,0,same record,whole,TBD,unallocated DB,,8532.887148,0
+hnut1-1,hnut1-1,1970,DB#17,3,outside,0,0,same record,whole,TBD,unallocated DB,,672.6496755,0
+railP1,railP1,1971,DB#18,3,outside,0,0,same record,whole,TBD,context,,202661.9471929,0
+strap1,strap1,1972,DP#7,4,outside,0,0,same record,whole,TBD,context,,58974.6018366,0
+D58_base,D58_base,1973,DP#8,4,outside,0,0,same record,whole,TBD,context,,327291.9186175,0
+C-1,C-1,1974,R0#1,1,outside,0,0,same record,whole,TBD,G75-14952,02 05,199218.4210925,0
+C1,C1,1975,R0#2,1,outside,0,0,same record,whole,TBD,G75-14952,02 05,199218.4210925,0
+G74_L0_boss,G74_L0_boss,2269,PR#3,3,outside,1,1,same record,boss,1,G75-boss,15,6861.0812758,0
+G74_L0_liner,G74_L0_liner,2270,PR#4,3,outside,1,1,same record,4100-0608-0200,1,G75-4100-0608-0200,15,1117.1503476,0
+G74_L0_seat,G74_L0_seat,2271,PR#5,3,outside,1,0,same record,4526,1,G75-4526,15,56.4779819,0
+G74_L0_inner,G74_L0_inner,2272,PR#6,3,outside,1,0,same record,inner,1,G75-inner,15,1537.9411617,0
+G74_L0_flush,G74_L0_flush,2273,PR#7,3,outside,1,0,same record,flush,1,G75-flush,15,365.1079499,0
+G74_L1_boss,G74_L1_boss,2274,PR#8,3,outside,1,1,same record,boss,2,G75-boss,15,6861.0812758,0
+G74_L1_liner,G74_L1_liner,2275,PR#9,3,outside,1,1,same record,4100-0608-0200,2,G75-4100-0608-0200,15,1117.1503476,0
+G74_L1_seat,G74_L1_seat,2276,PR#10,3,outside,1,0,same record,4526,2,G75-4526,15,56.4779819,0
+G74_L1_inner,G74_L1_inner,2277,PR#11,3,outside,1,0,same record,inner,2,G75-inner,15,1537.9411617,0
+G74_L1_flush,G74_L1_flush,2278,PR#12,3,outside,1,0,same record,flush,2,G75-flush,15,365.1079499,0
+G74_L2_boss,G74_L2_boss,2279,PR#13,3,outside,1,1,same record,boss,3,G75-boss,15,6861.0812758,0
+G74_L2_liner,G74_L2_liner,2280,PR#14,3,outside,1,1,same record,4100-0608-0200,3,G75-4100-0608-0200,15,1117.1503476,0
+G74_L2_seat,G74_L2_seat,2281,PR#15,3,outside,1,0,same record,4526,3,G75-4526,15,56.4779819,0
+G74_L2_inner,G74_L2_inner,2282,PR#16,3,outside,1,0,same record,inner,3,G75-inner,15,1537.9411617,0
+G74_L2_flush,G74_L2_flush,2283,PR#17,3,outside,1,0,same record,flush,3,G75-flush,15,365.1079499,0
+G74_R0_boss,G74_R0_boss,2284,PR#18,3,outside,1,1,same record,boss,4,G75-boss,15,6861.0812758,0
+G74_R0_liner,G74_R0_liner,2285,PR#19,3,outside,1,1,same record,4100-0608-0200,4,G75-4100-0608-0200,15,1117.1503476,0
+G74_R0_seat,G74_R0_seat,2286,PR#20,3,outside,1,0,same record,4526,4,G75-4526,15,56.4779819,0
+G74_R0_inner,G74_R0_inner,2287,PR#21,3,outside,1,0,same record,inner,4,G75-inner,15,1537.9411617,0
+G74_R0_flush,G74_R0_flush,2288,PR#22,3,outside,1,0,same record,flush,4,G75-flush,15,365.1079499,0
+G74_R1_boss,G74_R1_boss,2289,PR#23,3,outside,1,1,same record,boss,5,G75-boss,15,6861.0812758,0
+G74_R1_liner,G74_R1_liner,2290,PR#24,3,outside,1,1,same record,4100-0608-0200,5,G75-4100-0608-0200,15,1117.1503476,0
+G74_R1_seat,G74_R1_seat,2291,PR#25,3,outside,1,0,same record,4526,5,G75-4526,15,56.4779819,0
+G74_R1_inner,G74_R1_inner,2292,PR#26,3,outside,1,0,same record,inner,5,G75-inner,15,1537.9411617,0
+G74_R1_flush,G74_R1_flush,2293,PR#27,3,outside,1,0,same record,flush,5,G75-flush,15,365.1079499,0
+G74_R2_boss,G74_R2_boss,2294,PR#28,3,outside,1,1,same record,boss,6,G75-boss,15,6861.0812758,0
+G74_R2_liner,G74_R2_liner,2295,PR#29,3,outside,1,1,same record,4100-0608-0200,6,G75-4100-0608-0200,15,1117.1503476,0
+G74_R2_seat,G74_R2_seat,2296,PR#30,3,outside,1,0,same record,4526,6,G75-4526,15,56.4779819,0
+G74_R2_inner,G74_R2_inner,2297,PR#31,3,outside,1,0,same record,inner,6,G75-inner,15,1537.9411617,0
+G74_R2_flush,G74_R2_flush,2298,PR#32,3,outside,1,0,same record,flush,6,G75-flush,15,365.1079499,0

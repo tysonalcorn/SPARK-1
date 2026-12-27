@@ -1,0 +1,31 @@
+prefix,diameter,nominal_L,count,upper,optics,sound,lot,release
+mount_M4_,4,12,6,6,0,0,L50-356,0
+topflat_,4,12,4,4,0,0,L51-382,0
+H9_Pico_M1_6x8,1.6,8,4,4,0,0,unallocated or supplied,0
+H9_Antenna_M3x6,3,6,4,4,0,0,unallocated or supplied,0
+H9_Kit_M1_6x25,1.6,25,4,4,0,0,unallocated or supplied,0
+H9_Stem_M2x10,2,10,2,2,0,0,unallocated or supplied,0
+H9_CP_floor_M3x10,3,10,4,4,0,0,unallocated or supplied,0
+H9_CP_shelf_M3x8,3,8,4,4,0,0,unallocated or supplied,0
+H9_CP_logic_M2x12,2,12,4,4,0,0,unallocated or supplied,0
+H9_CP_mast_M2x12,2,12,4,4,0,0,unallocated or supplied,0
+H9_return_M3x10,3,10,2,2,0,0,unallocated or supplied,0
+H9_opticV_retainer_M25x12,2.5,12,4,4,0,0,unallocated or supplied,0
+H9_opticV_PCB_M2x6,2,6,4,4,0,0,unallocated or supplied,0
+H9_GV_AZ_M14,1.4,3,4,4,4,0,unallocated or supplied,0
+H9_GV_EL_M14,1.4,3,4,4,4,0,unallocated or supplied,0
+H9_GV_M2x35,2,35,4,4,4,0,unallocated or supplied,0
+H9_IR_PCB_M2x5,2,5,4,4,4,0,unallocated or supplied,0
+H9_IR_clamp_M2p5x12,2.5,12,5,5,5,0,unallocated or supplied,0
+H9_IR_pivot_M2x6,2,6,1,1,1,0,unallocated or supplied,0
+P6_M3x8,3,8,4,4,4,0,unallocated or supplied,0
+H9_LCD_M3x12,3,12,4,4,0,0,unallocated or supplied,0
+R5_button_,3,10,2,2,0,0,unallocated or supplied,0
+S5_cap_,3,12,3,3,0,0,unallocated or supplied,0
+E5_M3x35,3,35,2,2,0,0,unallocated or supplied,0
+C7_M2x8,2,8,4,4,0,0,unallocated or supplied,0
+H12_M3_,3,10,16,16,0,0,unallocated or supplied,0
+fix,2.5,5,4,4,0,0,L48-301,0
+under,2.5,5,4,4,0,0,L48-301,0
+AD_Pico_M1.6x8,1.6,8,4,0,0,4,unallocated or supplied,0
+AD_Speaker_M2.5x8,2.5,8,3,0,0,3,unallocated or supplied,0

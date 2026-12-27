@@ -1,0 +1,36 @@
+id,upper_blocked,installed_blocked,release
+P6_M3x8_0,clear,clear,0
+P6_M3x8_1,clear,clear,0
+P6_M3x8_2,clear,clear,0
+P6_M3x8_3,clear,clear,0
+H9_LCD_M3x12_102_-1,clear,hold,0
+H9_LCD_M3x12_102_1,clear,hold,0
+H9_LCD_M3x12_126_-1,clear,hold,0
+H9_LCD_M3x12_126_1,clear,hold,0
+R5_button_2,clear,clear,0
+R5_button_6,clear,clear,0
+S5_cap_175,clear,clear,0
+S5_cap_202,clear,clear,0
+S5_cap_229,clear,clear,0
+E5_M3x35_-1,clear,clear,0
+E5_M3x35_1,clear,clear,0
+C7_M2x8_0,clear,clear,0
+C7_M2x8_1,clear,clear,0
+C7_M2x8_2,clear,clear,0
+C7_M2x8_3,clear,clear,0
+H12_M3_0_0,clear,hold,0
+H12_M3_0_1,clear,clear,0
+H12_M3_1_0,clear,tip hold pad,0
+H12_M3_1_1,clear,tip hold pad head,0
+H12_M3_2_0,clear,tip hold pad,0
+H12_M3_2_1,clear,tip hold pad,0
+H12_M3_3_0,clear,tip hold pad,0
+H12_M3_3_1,clear,hold,0
+H12_M3_4_0,clear,hold,0
+H12_M3_4_1,clear,tip hold pad,0
+H12_M3_5_0,clear,tip hold pad,0
+H12_M3_5_1,clear,tip hold pad,0
+H12_M3_6_0,clear,tip hold pad,0
+H12_M3_6_1,clear,tip hold pad head,0
+H12_M3_7_0,clear,tip hold pad,0
+H12_M3_7_1,tip pad head,tip hold pad head,0

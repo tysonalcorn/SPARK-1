@@ -1,0 +1,9 @@
+scope,part,qty,unit,unit_USD,extended_USD,group,limit,source,MT,add_to_station,release
+K4,Bolt Depot 23065 M3 x 20,4,each,0.18,0.72,guard,DIN 912 head envelope 5.68 max. Held,https://boltdepot.com/Product-Details?product=23065,2026-12-27,0,0
+K4,Bolt Depot 4773 M3,4,each,0.07,0.28,guard,A2 nut 5.5 maximum flats. Held,https://boltdepot.com/Product-Details?product=4773,2026-12-27,0,0
+K4,RAF M0598-3-N,4,each,1.60,6.40,guard,Nylon OD8 ID3.2 L9 vs gauge OD7 ID3.6. Alignment hold,https://www.mouser.com/en/ProductDetail/RAF-Electronic-Hardware/M0598-3-N?qs=dwkm%252BGAHGA1JUDKvhhkWXQ%3D%3D,2026-12-27,0,0
+J06,TI ISOW1412DFMR,2,IC,10.00,20.00,existing lot material,Unavailable US indexed CT 1 to 9 tier. Bare 20 pin device only. No assembled price,https://www.digikey.com/en/products/detail/texas-instruments/ISOW1412DFMR/15769148,2026-12-27,0,0
+U3,Sabrent CB-T320,1,lead,16.99,16.99,excluded,0.2m 5A listed US comparison only. Manufacturer direct unavailable,https://www.newegg.com/p/181-00D8-001R4,2026-12-27,0,0
+payload/SENS-02,DFRobot DFR1138,2,kit,69.00,138.00,alternate,"C1 kit pair replaces scanner cost only. Verify M1 revision, data and power",https://www.dfrobot.com/product-2803.html,2026-12-27,0,0
+J10,Heyco 3365,1,sample,0.10,0.10,reject,CCL312-170 loose guide. Not a load bearing collar,https://www.digikey.com/en/products/detail/heyco-products-corporation/3365/15906466,2026-12-27,0,0
+J10,3M 1350F-1B-0.25-72,1,roll,24.81,24.81,reject,"Coverage and tolerance screen only, never count for restraint",https://www.digikey.com/en/products/detail/3m-tc/1350F-1B-0-25-72/7581116,2026-12-27,0,0

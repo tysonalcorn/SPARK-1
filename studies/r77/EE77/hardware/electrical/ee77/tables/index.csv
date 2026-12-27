@@ -1,0 +1,147 @@
+net_label,original,end,terminal,prior_mm,desk_card,desk_no,conflicting_code,unrelated_purchase_entry,kind,state,release
+NET/D00-A,D00,A,D OEM load +/−,TBD,,,,,reference,physical open,0
+NET/D00-B,D00,B,D00 cover,TBD,,,,,reference,physical open,0
+NET/D01-A,D01,A,D OEM charge socket,TBD,,,,,reference,physical open,0
+NET/D01-B,D01,B,D01 blank,TBD,,,,,reference,physical open,0
+NET/D02-A,D02,A,D fuse and two-pole lockout,TBD,,,,,reference,physical open,0
+NET/D02-B,D02,B,D supervised precharge and series contact pair,TBD,,,,,reference,physical open,0
+NET/U00-A,U00,A,U OEM load +/−,TBD,,,,,reference,physical open,0
+NET/U00-B,U00,B,U00 cover,TBD,,,,,reference,physical open,0
+NET/U01-A,U01,A,U OEM charge socket,TBD,,,,,reference,physical open,0
+NET/U01-B,U01,B,U01 blank,TBD,,,,,reference,physical open,0
+NET/U02-A,U02,A,U fuse and two-pole lockout,TBD,,,,,reference,physical open,0
+NET/U02-B,U02,B,U supervised precharge and series contact pair,TBD,,,,,reference,physical open,0
+NET/P01-A,P01,A,US 27W brick,1200,,,BOM/P01,Pi 5 4 GB SC1431 form factor,reference,physical open,0
+NET/P01-B,P01,B,Pi5 USB-C,1200,,,BOM/P01,Pi 5 4 GB SC1431 form factor,reference,physical open,0
+NET/P02-A,P02,A,Pi5 PCIe FPC,TBD,,,BOM/P02,Adafruit 5814 US 27W Pi supply,reference,physical open,0
+NET/P02-B,P02,B,SC1166 to SC1984,TBD,,,BOM/P02,Adafruit 5814 US 27W Pi supply,reference,physical open,0
+NET/P03-A,P03,A,Pi5 USB3-A1,TBD,,,BOM/P03,Raspberry Pi SC1628 32 GB A2 blank microSD,reference,physical open,0
+NET/P03-B,P03,B,D455 USB-C,TBD,,,BOM/P03,Raspberry Pi SC1628 32 GB A2 blank microSD,reference,physical open,0
+NET/P04-A,P04,A,Pi5 USB3-A2,TBD,,,,,reference,physical open,0
+NET/P04-B,P04,B,powered hub UP,TBD,,,,,reference,physical open,0
+NET/P05-A,P05,A,Pi5 USB2-A1 via camera lamp and physical open,"two 1000 purchased, 635 and 565 gauge",,,,,reference,physical open,0
+NET/P05-B,P05,B,UB0234 ZHR-4,"two 1000 purchased, 635 and 565 gauge",,,,,reference,physical open,0
+NET/P06-A,P06,A,Pi5 USB2-A2,TBD,,,,,reference,physical open,0
+NET/P06-B,P06,B,AD_Pico USB,TBD,,,,,reference,physical open,0
+NET/P07-A,P07,A,Pi5 40-way pin 8 TX / 10 RX / GND6,TBD,,,,,reference,physical open,0
+NET/P07-B,P07,B,local transceiver D / R and local return,TBD,,,,,reference,physical open,0
+NET/P08-A,P08,A,Pi5 RJ45,TBD,,,,,reference,physical open,0
+NET/P08-B,P08,B,blank,TBD,,,,,reference,physical open,0
+NET/P09-A,P09,A,independent fixture supply,TBD,,,,,reference,physical open,0
+NET/P09-B,P09,B,hub DC jack,TBD,,,,,reference,physical open,0
+NET/J51.1-A,J51.1,A,body 43025 cavity 1,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.1-B,J51.1,B,head 43020 cavity 1,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.2-A,J51.2,A,body 43025 cavity 2,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.2-B,J51.2,B,head 43020 cavity 2,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.3-A,J51.3,A,body 43025 cavity 3,TBD,,,,,vacant,physical open,0
+NET/J51.3-B,J51.3,B,head 43020 cavity 3,TBD,,,,,vacant,physical open,0
+NET/J51.4-A,J51.4,A,body 43025 cavity 4,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.4-B,J51.4,B,head 43020 cavity 4,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.5-A,J51.5,A,body 43025 cavity 5,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.5-B,J51.5,B,head 43020 cavity 5,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.6-A,J51.6,A,body 43025 cavity 6,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.6-B,J51.6,B,head 43020 cavity 6,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.7-A,J51.7,A,body 43025 cavity 7,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.7-B,J51.7,B,head 43020 cavity 7,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.8-A,J51.8,A,body 43025 cavity 8,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J51.8-B,J51.8,B,head 43020 cavity 8,670 head and 550 body design only,,,,,reference,physical open,0
+NET/J52-A,J52,A,head RS485 D / R and DIR,TBD,,,,,group only,physical open,0
+NET/J52-B,J52,B,RP2040 GP0 TX / GP1 RX / GP2 DIR,TBD,,,,,group only,physical open,0
+NET/E1-A,E1,A,Pico GP3 via buffer,TBD,,,,,reference,physical open,0
+NET/E1-B,E1,B,iris D1 DIN,TBD,,,,,reference,physical open,0
+NET/E2-A,E2,A,Pico GP4 via buffer,TBD,,,,,reference,physical open,0
+NET/E2-B,E2,B,1586 DIN,TBD,,,,,reference,physical open,0
+NET/E3-A,E3,A,1374 OUT,TBD,,,,,reference,physical open,0
+NET/E3-B,E3,B,Pico GP5,TBD,,,,,reference,physical open,0
+NET/E4-A,E4,A,Pico GP6/7,TBD,,,,,reference,physical open,0
+NET/E4-B,E4,B,Gaze pair PWM,TBD,,,,,reference,physical open,0
+NET/E5-A,E5,A,Pico GP8/9,TBD,,,,,reference,physical open,0
+NET/E5-B,E5,B,"mast signal reservation, pitch transport lock",TBD,,,,,reference,physical open,0
+NET/M1-A,M1,A,audio Pico GP10/11 buffered,TBD,,,,,reference,physical open,0
+NET/M1-B,M1,B,mics BCLK / WS,TBD,,,,,reference,physical open,0
+NET/M2-A,M2,A,mic pair 1 SD / pair 2 SD,TBD,,,,,reference,physical open,0
+NET/M2-B,M2,B,audio GP12 / GP13,TBD,,,,,reference,physical open,0
+NET/M3-A,M3,A,audio GP14/15/16,TBD,,,,,reference,physical open,0
+NET/M3-B,M3,B,MAX98357A BCLK / LRC / DIN,TBD,,,,,reference,physical open,0
+NET/M4-A,M4,A,amp OUT+ / OUT−,TBD,,,,,reference,physical open,0
+NET/M4-B,M4,B,AD3968 terminals,TBD,,,,,reference,physical open,0
+NET/M5-A,M5,A,1825264-2 four poles,TBD,,,,,reference,physical open,0
+NET/M5-B,M5,B,power / clock / data enables and witness,TBD,,,,,reference,physical open,0
+NET/H0-A,H0,A,authorized computer DP Alt port,1000,,,,,reference,physical open,0
+NET/H0-B,H0,B,Satechi upstream,1000,,,,,reference,physical open,0
+NET/V1-A,V1,A,Satechi VGA,TBD,,,,,reference,physical open,0
+NET/V1-B,V1,B,32080 supplied VGA-to-DVI adapter,TBD,,,,,reference,physical open,0
+NET/V2-A,V2,A,32080,630,,,,,reference,physical open,0
+NET/V2-B,V2,B,ALLDAQ isolated A,630,,,,,reference,physical open,0
+NET/V3-A,V3,A,ALLDAQ B,1500,,,,,reference,physical open,0
+NET/V3-B,V3,B,hub A1,1500,,,,,reference,physical open,0
+NET/V4-A,V4,A,separate 24 V bench source,TBD,,,,,reference,physical open,0
+NET/V4-B,V4,B,DDR-15G-24 VIN pair,TBD,,,,,reference,physical open,0
+NET/V5-A,V5,A,DDR output +/−,TBD,,,,,reference,physical open,0
+NET/V5-B,V5,B,ALLDAQ two pole,TBD,,,,,reference,physical open,0
+NET/H1-A,H1,A,Satechi A1,152,,,,,reference,physical open,0
+NET/H1-B,H1,B,QT Py native C,152,,,,,reference,physical open,0
+NET/H2-A,H2,A,"Hub A3 to 954 UART, red insulated",TBD,,,,,group only,physical open,0
+NET/H2-B,H2,B,U12 barrier to QT RX/TX. Logical group only,TBD,,,,,group only,physical open,0
+NET/X1-A,X1,A,Satechi RJ45,304.8,,,,,reference,physical open,0
+NET/X1-B,X1,B,USB3-E1000 RJ45,304.8,,,,,reference,physical open,0
+NET/X2-A,X2,A,USB3-E1000,TBD,,,,,reference,physical open,0
+NET/X2-B,X2,B,hub A2,TBD,,,,,reference,physical open,0
+NET/S1-A,S1,A,scan gateway,TBD,,,,,group only,physical open,0
+NET/S1-B,S1,B,C1 pair,TBD,,,,,group only,physical open,0
+NET/H3-A,H3,A,954 green TX and white RX,TBD,,,,,reference,physical open,0
+NET/H3-B,H3,B,"U12 3 VIB / 2 VOA, pin 4 return, 1 local 3.3 V",TBD,,,,,reference,physical open,0
+NET/H4-A,H4,A,"U12 6 VOB / 7 VIA, pin 5 return, 8 QT 3.3 V",TBD,,,,,reference,physical open,0
+NET/H4-B,H4,B,QT Py RX and TX,TBD,,,,,reference,physical open,0
+NET/CRa-A,CRa,A,monitored C REQ+,200,1,1,,,wire witness,physical open,0
+NET/CRa-B,CRa,B,C PB COM,200,2,1,,,wire witness,physical open,0
+NET/CRb-A,CRb,A,monitored C REQ_SENSE,200,1,2,,,wire witness,physical open,0
+NET/CRb-B,CRb,B,C PB NO,200,2,2,,,wire witness,physical open,0
+NET/CLp-A,CLp,A,monitored C PROVED +5,152.4,1,3,,,wire witness,physical open,0
+NET/CLp-B,CLp,B,C LED anode,152.4,2,3,,,wire witness,physical open,0
+NET/CLn-A,CLn,A,monitored C SENSE −,152.4,1,4,,,wire witness,physical open,0
+NET/CLn-B,CLn,B,C LED cathode,152.4,2,4,,,wire witness,physical open,0
+NET/DRa-A,DRa,A,monitored D REQ+,200,1,5,,,wire witness,physical open,0
+NET/DRa-B,DRa,B,D PB COM,200,2,5,,,wire witness,physical open,0
+NET/DRb-A,DRb,A,monitored D REQ_SENSE,200,1,6,,,wire witness,physical open,0
+NET/DRb-B,DRb,B,D PB NO,200,2,6,,,wire witness,physical open,0
+NET/DLp-A,DLp,A,monitored D PROVED +5,152.4,1,7,,,wire witness,physical open,0
+NET/DLp-B,DLp,B,D LED anode,152.4,2,7,,,wire witness,physical open,0
+NET/DLn-A,DLn,A,monitored D SENSE −,152.4,1,8,,,wire witness,physical open,0
+NET/DLn-B,DLn,B,D LED cathode,152.4,2,8,,,wire witness,physical open,0
+NET/MRa-A,MRa,A,monitored M REQ+,200,1,9,,,wire witness,physical open,0
+NET/MRa-B,MRa,B,M PB COM,200,2,9,,,wire witness,physical open,0
+NET/MRb-A,MRb,A,monitored M REQ_SENSE,200,1,10,,,wire witness,physical open,0
+NET/MRb-B,MRb,B,M PB NO,200,2,10,,,wire witness,physical open,0
+NET/MLp-A,MLp,A,monitored M PROVED +5,152.4,1,11,,,wire witness,physical open,0
+NET/MLp-B,MLp,B,M LED anode,152.4,2,11,,,wire witness,physical open,0
+NET/MLn-A,MLn,A,monitored M SENSE −,152.4,1,12,,,wire witness,physical open,0
+NET/MLn-B,MLn,B,M LED cathode,152.4,2,12,,,wire witness,physical open,0
+NET/VRa-A,VRa,A,monitored V REQ+,200,1,13,,,wire witness,physical open,0
+NET/VRa-B,VRa,B,V PB COM,200,2,13,,,wire witness,physical open,0
+NET/VRb-A,VRb,A,monitored V REQ_SENSE,200,1,14,,,wire witness,physical open,0
+NET/VRb-B,VRb,B,V PB NO,200,2,14,,,wire witness,physical open,0
+NET/VLp-A,VLp,A,monitored V PROVED +5,152.4,1,15,,,wire witness,physical open,0
+NET/VLp-B,VLp,B,V LED anode,152.4,2,15,,,wire witness,physical open,0
+NET/VLn-A,VLn,A,monitored V SENSE −,152.4,1,16,,,wire witness,physical open,0
+NET/VLn-B,VLn,B,V LED cathode,152.4,2,16,,,wire witness,physical open,0
+NET/HRa-A,HRa,A,monitored H REQ+,200,1,17,,,wire witness,physical open,0
+NET/HRa-B,HRa,B,H PB COM,200,2,17,,,wire witness,physical open,0
+NET/HRb-A,HRb,A,monitored H REQ_SENSE,200,1,18,,,wire witness,physical open,0
+NET/HRb-B,HRb,B,H PB NO,200,2,18,,,wire witness,physical open,0
+NET/HLp-A,HLp,A,monitored H PROVED +5,152.4,1,19,,,wire witness,physical open,0
+NET/HLp-B,HLp,B,H LED anode,152.4,2,19,,,wire witness,physical open,0
+NET/HLn-A,HLn,A,monitored H SENSE −,152.4,1,20,,,wire witness,physical open,0
+NET/HLn-B,HLn,B,H LED cathode,152.4,2,20,,,wire witness,physical open,0
+NET/XRa-A,XRa,A,monitored X REQ+,200,1,21,,,wire witness,physical open,0
+NET/XRa-B,XRa,B,X PB COM,200,2,21,,,wire witness,physical open,0
+NET/XRb-A,XRb,A,monitored X REQ_SENSE,200,1,22,,,wire witness,physical open,0
+NET/XRb-B,XRb,B,X PB NO,200,2,22,,,wire witness,physical open,0
+NET/XLp-A,XLp,A,monitored X PROVED +5,152.4,1,23,,,wire witness,physical open,0
+NET/XLp-B,XLp,B,X LED anode,152.4,2,23,,,wire witness,physical open,0
+NET/XLn-A,XLn,A,monitored X SENSE −,152.4,1,24,,,wire witness,physical open,0
+NET/XLn-B,XLn,B,X LED cathode,152.4,2,24,,,wire witness,physical open,0
+NET/H5-A,H5,A,isolated R3V3 local branch,TBD,,,,,reference,physical open,0
+NET/H5-B,H5,B,U12 VDD1 1 and GND1 4,TBD,,,,,reference,physical open,0
+NET/H6-A,H6,A,QT Py 3V3 local branch,TBD,,,,,reference,physical open,0
+NET/H6-B,H6,B,U12 VDD2 8 and GND2 5,TBD,,,,,reference,physical open,0

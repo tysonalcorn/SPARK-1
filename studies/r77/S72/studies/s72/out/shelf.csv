@@ -1,0 +1,50 @@
+stage,movers,offset_mm,pairs,hits,common_mm3,items,against,release
+DD screws,4,0,8,0,0,,,0
+DD screws,4,0.2,8,0,0,,,0
+DD screws,4,1,8,0,0,,,0
+DD screws,4,5,8,0,0,,,0
+DD screws,4,10,4,0,0,,,0
+DD screws,4,20,0,0,0,,,0
+DD screws,4,40,0,0,0,,,0
+DD screws,4,75,0,0,0,,,0
+DD fore and aft,2,0,21,0,0,,,0
+DD fore and aft,2,0.2,21,0,0,,,0
+DD fore and aft,2,0.5,21,0,0,,,0
+DD fore and aft,2,1,21,0,0,,,0
+DD fore and aft,2,3,21,0,0,,,0
+DD fore and aft,2,7,21,0,0,,,0
+DD fore and aft,2,10,21,0,0,,,0
+DD fore and aft,2,20,12,0,0,,,0
+DD fore and aft,2,35,10,0,0,,,0
+DD fore and aft,2,50,10,0,0,,,0
+DD fore and aft,2,90,5,0,0,,,0
+DD fore and aft,2,130,0,0,0,,,0
+DD fore and aft,2,165,0,0,0,,,0
+ED rack top,4,0,8,0,0,,,0
+ED rack top,4,0.2,8,0,0,,,0
+ED rack top,4,1,8,0,0,,,0
+ED rack top,4,2,8,0,0,,,0
+ED rack top,4,5,8,0,0,,,0
+ED rack top,4,10,0,0,0,,,0
+ED rack top,4,20,0,0,0,,,0
+ED rack top,4,40,0,0,0,,,0
+ED shelf,13,0,4,0,0,,,0
+ED shelf,13,0.1,4,0,0,,,0
+ED shelf,13,0.25,4,0,0,,,0
+ED shelf,13,0.5,4,0,0,,,0
+ED shelf,13,1,4,0,0,,,0
+ED shelf,13,2,4,0,0,,,0
+ED shelf,13,4,4,0,0,,,0
+ED shelf,13,8,4,0,0,,,0
+ED shelf,13,16,5,0,0,,,0
+ED shelf,13,25,5,0,0,,,0
+ED shelf,13,37,4,0,0,,,0
+ED shelf,13,55,5,0,0,,,0
+ED shelf,13,82,4,0,0,,,0
+ED shelf,13,102,4,2,3.825693,EE55_ear EE55_ear,D_aft_lid D_fore_lid,0
+ED shelf,13,128,0,0,0,,,0
+ED shelf,13,156,0,0,0,,,0
+ED shelf,13,184,0,0,0,,,0
+ED rack top tool obstruction proxy,4,55,0,0,0,,,0
+ED rack top tool obstruction proxy,4,70,0,0,0,,,0
+ED rack top tool obstruction proxy,4,85,0,0,0,,,0

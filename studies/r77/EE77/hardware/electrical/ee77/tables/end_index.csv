@@ -1,0 +1,49 @@
+id,logical,side,stock,signal,section_mm,interface,count_rule,status,release
+J51.1-H-mate,J51.1,H,6714,logic +24,670.0,43020-0801 / 43031-0001 cavity 1,1 core,HOLD,0
+J51.1-H-local,J51.1,H,6714,logic +24,670.0,independent covered park,1 core,HOLD,0
+J51.2-H-mate,J51.2,H,6714,motion +24,670.0,43020-0801 / 43031-0001 cavity 2,1 core,HOLD,0
+J51.2-H-local,J51.2,H,6714,motion +24,670.0,independent covered park,1 core,HOLD,0
+J51.4-H-mate,J51.4,H,CAN24TST120,A,670.0,43020-0801 / 43031-0001 cavity 4,shared 4 and 8,HOLD,0
+J51.4-H-local,J51.4,H,CAN24TST120,A,670.0,isolated board end TBD,shared 4 and 8,HOLD,0
+J51.5-H-mate,J51.5,H,6714,logic return,670.0,43020-0801 / 43031-0001 cavity 5,1 core,HOLD,0
+J51.5-H-local,J51.5,H,6714,logic return,670.0,independent covered park,1 core,HOLD,0
+J51.6-H-mate,J51.6,H,6714,motion return,670.0,43020-0801 / 43031-0001 cavity 6,1 core,HOLD,0
+J51.6-H-local,J51.6,H,6714,motion return,670.0,independent covered park,1 core,HOLD,0
+J51.7-H-mate,J51.7,H,6714,isolated bus COM,670.0,43020-0801 / 43031-0001 cavity 7,1 core,HOLD,0
+J51.7-H-local,J51.7,H,6714,isolated bus COM,670.0,isolated board end TBD,1 core,HOLD,0
+J51.8-H-mate,J51.8,H,CAN24TST120,B,670.0,43020-0801 / 43031-0001 cavity 8,shared 4 and 8,HOLD,0
+J51.8-H-local,J51.8,H,CAN24TST120,B,670.0,isolated board end TBD,shared 4 and 8,HOLD,0
+J51.1-B-mate,J51.1,B,6714,logic +24,550.0,43025-0800 / 43030-0001 cavity 1,1 core,HOLD,0
+J51.1-B-local,J51.1,B,6714,logic +24,550.0,independent covered park,1 core,HOLD,0
+J51.2-B-mate,J51.2,B,6714,motion +24,550.0,43025-0800 / 43030-0001 cavity 2,1 core,HOLD,0
+J51.2-B-local,J51.2,B,6714,motion +24,550.0,independent covered park,1 core,HOLD,0
+J51.4-B-mate,J51.4,B,CAN24TST120,A,550.0,43025-0800 / 43030-0001 cavity 4,shared 4 and 8,HOLD,0
+J51.4-B-local,J51.4,B,CAN24TST120,A,550.0,isolated board end TBD,shared 4 and 8,HOLD,0
+J51.5-B-mate,J51.5,B,6714,logic return,550.0,43025-0800 / 43030-0001 cavity 5,1 core,HOLD,0
+J51.5-B-local,J51.5,B,6714,logic return,550.0,independent covered park,1 core,HOLD,0
+J51.6-B-mate,J51.6,B,6714,motion return,550.0,43025-0800 / 43030-0001 cavity 6,1 core,HOLD,0
+J51.6-B-local,J51.6,B,6714,motion return,550.0,independent covered park,1 core,HOLD,0
+J51.7-B-mate,J51.7,B,6714,isolated bus COM,550.0,43025-0800 / 43030-0001 cavity 7,1 core,HOLD,0
+J51.7-B-local,J51.7,B,6714,isolated bus COM,550.0,isolated board end TBD,1 core,HOLD,0
+J51.8-B-mate,J51.8,B,CAN24TST120,B,550.0,43025-0800 / 43030-0001 cavity 8,shared 4 and 8,HOLD,0
+J51.8-B-local,J51.8,B,CAN24TST120,B,550.0,isolated board end TBD,shared 4 and 8,HOLD,0
+P05.1-H-molded,P05,H,10-02352,VBUS red,635.0,reference USB type A only,1 cable / side,HOLD,0
+P05.1-H-free,P05,H,10-02352,VBUS red,635.0,no housing order inferred,1 cable / side,HOLD,0
+P05.2-H-molded,P05,H,10-02352,D- white,635.0,reference USB type A only,1 cable / side,HOLD,0
+P05.2-H-free,P05,H,10-02352,D- white,635.0,no housing order inferred,1 cable / side,HOLD,0
+P05.3-H-molded,P05,H,10-02352,D+ green,635.0,reference USB type A only,1 cable / side,HOLD,0
+P05.3-H-free,P05,H,10-02352,D+ green,635.0,no housing order inferred,1 cable / side,HOLD,0
+P05.4-H-molded,P05,H,10-02352,GND black,635.0,reference USB type A only,1 cable / side,HOLD,0
+P05.4-H-free,P05,H,10-02352,GND black,635.0,no housing order inferred,1 cable / side,HOLD,0
+P05.S-H-molded,P05,H,10-02352,shell plus drain,635.0,reference USB type A only,1 cable / side,HOLD,0
+P05.S-H-free,P05,H,10-02352,shell plus drain,635.0,no housing order inferred,1 cable / side,HOLD,0
+P05.1-B-molded,P05,B,10-02336,VBUS red,565.0,reference USB type A only,1 cable / side,HOLD,0
+P05.1-B-free,P05,B,10-02336,VBUS red,565.0,no housing order inferred,1 cable / side,HOLD,0
+P05.2-B-molded,P05,B,10-02336,D- white,565.0,reference USB type A only,1 cable / side,HOLD,0
+P05.2-B-free,P05,B,10-02336,D- white,565.0,no housing order inferred,1 cable / side,HOLD,0
+P05.3-B-molded,P05,B,10-02336,D+ green,565.0,reference USB type A only,1 cable / side,HOLD,0
+P05.3-B-free,P05,B,10-02336,D+ green,565.0,no housing order inferred,1 cable / side,HOLD,0
+P05.4-B-molded,P05,B,10-02336,GND black,565.0,reference USB type A only,1 cable / side,HOLD,0
+P05.4-B-free,P05,B,10-02336,GND black,565.0,no housing order inferred,1 cable / side,HOLD,0
+P05.S-B-molded,P05,B,10-02336,shell plus drain,565.0,reference USB type A only,1 cable / side,HOLD,0
+P05.S-B-free,P05,B,10-02336,shell plus drain,565.0,no housing order inferred,1 cable / side,HOLD,0

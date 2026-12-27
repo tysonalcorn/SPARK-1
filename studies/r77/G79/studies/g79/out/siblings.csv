@@ -1,0 +1,13 @@
+id,STEP,family,source_parent,separate_owner,decision,release
+C-1,R0#1,cross336,63-S66,G75-14952,already in cuts,0
+C1,R0#2,cross336,63-S66,G75-14952,already in cuts,0
+Pclip0-1,DP#3,M5up,63-S66,context,outside 52. Retain open,0
+Pclip01,DP#2,M5up,63-S66,context,outside 52. Retain open,0
+Pclip1-1,DP#6,M5up,63-S66,context,outside 52. Retain open,0
+Pclip11,DP#5,M5up,63-S66,context,outside 52. Retain open,0
+lift0-1,DB#5,drop,63-S66,context,outside 52. Retain open,0
+lift01,DB#1,drop,63-S66,context,outside 52. Retain open,0
+lift1-1,DB#14,drop,63-S66,context,outside 52. Retain open,0
+lift11,DB#10,drop,63-S66,context,outside 52. Retain open,0
+railP0,DB#9,cross28,63-S66,context,outside 52. Retain open,0
+railP1,DB#18,cross28,63-S66,context,outside 52. Retain open,0

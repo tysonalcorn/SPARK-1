@@ -1,0 +1,93 @@
+pool,lots,item,scope,cc,subtotal,note,release
+50-L48-011,L48-011,7/8 square 6061-T6511 x 36in,S71-B historical,USD,25.53,One S71-B pool,0
+50-L48-012,L48-012,M5 x 16 12.9 6522,S71-B historical,USD,0.56,One S71-B pool,0
+50-L47-013,L47-013,5.3 x 12 x 1.6,unpriced,TBD,TBD,Open requirement,0
+50-L44-014,L44-014,Locking hardware and retained installation aid,unpriced,TBD,TBD,Open requirement,0
+50-L44-062,L44-062,Adafruit MEMS mic,S71-B historical,USD,27.80,One S71-B pool,0
+50-L44-063,L44-063,Adafruit 40 mm speaker,S71-B historical,USD,4.95,One S71-B pool,0
+Pico4864,L44-064 L44-087,Raspberry Pi Pico for fixed audio / Raspberry Pi Pico RP2040,S71-B historical,USD,8.00,Head and audio boards. Two pieces in one reference,0
+50-L44-065,L44-065,Physical mute,S71-B historical,USD,5.36,One S71-B pool,0
+50-L44-066,L44-066,Clock buffer,S71-B historical,USD,1.534,One S71-B pool,0
+50-L44-067,L44-067,Adafruit MAX98357A,S71-B historical,USD,5.95,One S71-B pool,0
+50-L44-068,L44-068,Switched indicator,S71-B historical,USD,0.336,One S71-B pool,0
+50-L44-069,L44-069,Yageo MFR-25FBF52-1K axial 1/4 W,EE76 scenario,USD,0.3,"One conditional allowance, never add to electrical again",0
+50-L48-070,L48-070,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",unpriced,TBD,TBD,Open requirement,0
+50-L48-072,L48-072,"Gaze flex and rotor clamps, local control links",unpriced,TBD,TBD,Open requirement,0
+ISO7720FDR,L44-073 L44-090,TI ISO7720FDR second pair / TI ISO7720FDR,S71-B historical,USD,4.220,"Two functions, two pieces in one reference. Verify schematic",0
+50-L44-074,L44-074,TPS2553DBVR-1,S71-B historical,USD,2.726,One S71-B pool,0
+50-L44-075,L44-075,TPS22917DBVR,S71-B historical,USD,1.074,One S71-B pool,0
+50-L44-076,L44-076,TXU0101DBVR,S71-B historical,USD,1.384,One S71-B pool,0
+50-L44-077,L44-077,TI ISO7731FDBQR,S71-B historical,USD,2.500,One S71-B pool,0
+50-L44-078,L44-078,TI SN74AHCT1G126DBVR,S71-B historical,USD,0.260,One S71-B pool,0
+50-L44-088,L44-088,"Adafruit 1374, AT42QT1010",S71-B historical,USD,5.95,One S71-B pool,0
+50-L44-089,L44-089,Adafruit 1586 24 RGB NeoPixel Ring,S71-B historical,USD,16.95,One S71-B pool,0
+50-L44-091,L44-091,"Arducam UB0234 OV2710 M12, require no microphone",S71-B historical,USD,34.99,One S71-B pool,0
+50-L44-092,L44-092,Adafruit 4202 3 mm lamp pack,S71-B historical,USD,2.95,One S71-B pool,0
+50-L44-093,L44-093,Adafruit 482 latching green button,S71-B historical,USD,4.95,One S71-B pool,0
+50-L44-094,L44-094,FEETECH FS0403-FB,S71-B historical,USD,29.62,One S71-B pool,0
+50-L44-096,L44-096,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",unpriced,TBD,TBD,Open requirement,0
+50-L44-097,L44-097,"Privacy13 FR4, 36 × 33 × 1.6 mm",unpriced,TBD,TBD,Open requirement,0
+50-L44-098,L44-098,Worldsemi WS2812B-2020-V6,S71-B historical,USD,4.4580,One S71-B pool,0
+50-L44-099,L44-099,Samsung CL05B104KO5NNNC,S71-B historical,USD,0.2400,One S71-B pool,0
+50-L44-100,L44-100,UNI-ROYAL 0402WGF3300TCE,S71-B historical,USD,0.1000,One S71-B pool,0
+50-L44-101,L44-101,UNI-ROYAL 0402WGF4702TCE,S71-B historical,USD,0.1700,One S71-B pool,0
+50-L44-102,L44-102,Texas Instruments SN74HCS74PWR,S71-B historical,USD,0.3351,One S71-B pool,0
+50-L44-103,L44-103,Texas Instruments TLV803EA43DBZR,S71-B historical,USD,0.5633,One S71-B pool,0
+50-L44-104,L44-104,Texas Instruments TPS22918DBVR,S71-B historical,USD,1.7215,One S71-B pool,0
+50-L44-105,L44-105,Samsung CL10B104KO8NNNC,S71-B historical,USD,0.1280,One S71-B pool,0
+50-L44-106,L44-106,Samsung CL10B105KA8NNNC,S71-B historical,USD,0.0830,One S71-B pool,0
+50-L44-107,L44-107,TDK C1608C0G1H102J080AA,S71-B historical,USD,0.15,One S71-B pool,0
+50-L44-108,L44-108,Yageo RC0603FR-0710KL,S71-B historical,USD,0.1700,One S71-B pool,0
+50-L44-109,L44-109,Yageo RC0603FR-0747KL,S71-B historical,USD,0.2200,One S71-B pool,0
+50-L44-110,L44-110,Yageo RC0603FR-07100KL,S71-B historical,USD,0.1800,One S71-B pool,0
+50-L44-111,L44-111,Yageo RC0603FR-07100RL,S71-B historical,USD,0.2100,One S71-B pool,0
+50-L44-112,L44-112,Yageo RC0603FR-072K2L,S71-B historical,USD,0.1600,One S71-B pool,0
+50-L48-114,L48-114,Pololu 5671 D42V110F5,S71-B historical,USD,139.90,One S71-B pool,0
+50-L48-115,L48-115,Adafruit 1967 assembled pan/tilt kit,S71-B historical,USD,18.95,One S71-B pool,0
+50-L48-116,L48-116,Flexible stem with integral tip,S71-B historical,USD,38.03,One S71-B pool,0
+50-L48-123,L48-123,"Post, gusset and foundation joint verification",unpriced,TBD,TBD,Open requirement,0
+50-L50-154,L50-154,Nord-Lock NL6,S71-B historical,USD,1.84,Four wedge pairs in S71-B. L53 raw TBD,0
+50-L50-155,L50-155,M6 full height AF10 matched proof nuts,unpriced,TBD,TBD,Open requirement,0
+L51-231,L51-231,SKF KM5,S71-B historical,USD,32.62,One S71-B pool,0
+L51-232,L51-232,SKF MB5,S71-B historical,USD,5.26,One S71-B pool,0
+50-L48-238,L48-238,ISOW1412 x two stations,unpriced,TBD,TBD,Open requirement,0
+50-L48-239,L48-239,TI TS3USBA225,unpriced,TBD,TBD,Open requirement,0
+L51-250,L51-250,Rework deck41 with two wire windows,unpriced,TBD,TBD,Open requirement,0
+50-L48-258,L48-258,Main tube rail and deck terminations additional hardware lot,unpriced,TBD,TBD,Open requirement,0
+50-L48-259,L48-259,Independent transport cradle and second load path,unpriced,TBD,TBD,Open requirement,0
+50-L48-260,L48-260,"Positive connector, rung lock and anti-rotation key retention set",unpriced,TBD,TBD,Open requirement,0
+50-L48-291,L48-291,Bore seals and split conduit,unpriced,TBD,TBD,Open requirement,0
+50-L48-292,L48-292,Guard and passive parked interlock,unpriced,TBD,TBD,Open requirement,0
+50-L48-300,L48-300,Link card 66 x 57,unpriced,TBD,TBD,Open requirement,0
+50-L48-301,L48-301,8mm standoff with M2.5x5 each side,unpriced,TBD,TBD,Open requirement,0
+50-L48-302,L48-302,Stationary USB isolatable downstream port and protected RS485 board,unpriced,TBD,TBD,Open requirement,0
+50-L48-303,L48-303,Rotor rails 24 V x2 with separate cutoff and current limits,unpriced,TBD,TBD,Open requirement,0
+50-L49-320,L49-320,G2004899 / M38430.060.0001 DIN 7349 steel zinc plated case hardened 6.4x17x3,L53 scenario,USD,6.79,One comparison against S71-B open row,0
+50-L49-321,L49-321,Steel bush 9.96 / 6.8 x 20,unpriced,TBD,TBD,Open requirement,0
+L51-350,L51-350,Stepped post with mid shoulder and M25 end locks,unpriced,TBD,TBD,Open requirement,0
+50-L50-351,L50-351,Top stop OD42 ID25.2 x2,unpriced,TBD,TBD,Open requirement,0
+L51-352,L51-352,76 x 270 x 14 relieved beam,unpriced,TBD,TBD,Open requirement,0
+50-L50-353,L50-353,Tube seats 14.5 x 6.8 x 21,unpriced,TBD,TBD,Open requirement,0
+M6-head,L50-354,M6 x 70 class 12.9 socket cap 6550,S71-B historical,USD,2.12,One S71-B pool,0
+50-L50-355,L50-355,M6 x 16 socket cap 6539,S71-B historical,USD,0.90,Six under S71-B at USD 0.15 each. L53 at USD 0.16 only as sensitivity,0
+50-L50-356,L50-356,13259 M4x0.7x12 flat socket 90 deg 12.9 black oxide,L53 scenario,USD,1.02,One comparison against S71-B open row,0
+50-L50-357,L50-357,Vital Parts HFF-M4-90-S7-ALU,S71-B historical,GBP,15.12,One S71-B pool,0
+50-L50-358,L50-358,M4 x 16 socket cap 6509,S71-B historical,USD,0.78,One S71-B pool,0
+L51-359,L51-359,Ø134 disk x6.7 with relief and loom windows,unpriced,TBD,TBD,Open requirement,0
+L51-380,L51-380,Tether pilot liner 30.2 OD with lower flange and two threaded draw lugs,unpriced,TBD,TBD,Open requirement,0
+50-bundle,L51-381 L51-382 L51-383,Roof bars 205 x 15.875 x 12.7 mm from PID19562 / M4 x 12 countersunk support screws / Roof plate with new protected passages,shared allowance,TBD,TBD,"Roof bars already budgeted, four existing screws pending inspection and one rework",0
+63-S57,L51-384,F51 front L cowl,shared allowance,TBD,TBD,One cowl already in full panel pool,0
+L52-E01,L52-E01,igus JSM-0305-04 RS 272-4879,S71-B historical,AUD,7.16,One S71-B pool,0
+50-shop,L52-E02 L52-E03 L52-E04,Stepped journal with integral head / Stepped shoulder pin / Stop-side relief to custom lever,shared allowance,TBD,TBD,Three process changes against existing shop estimate. Net replacement cost required,0
+L52-E06,L52-E06,Retention for non-running lands and positive journal containment,unpriced,TBD,TBD,Open requirement,0
+J52-P,J52-P,Molex 43020-0801,S71-B historical,USD,0.55,One S71-B pool,0
+J52-S,J52-S,Molex 43025-0800,S71-B historical,USD,0.59,One S71-B pool,0
+J52-H,J52-H,Molex 43031-0001,S71-B historical,USD,0.70,One S71-B pool,0
+J52-B,J52-B,Molex 43030-0001,S71-B historical,USD,0.70,One S71-B pool,0
+U52-H,U52-H,Tensility 10-02352,S71-B historical,USD,4.51,One S71-B pool,0
+U52-B,U52-B,Tensility 10-02336,S71-B historical,USD,4.21,One S71-B pool,0
+J52-W,J52-W,Alpha 6714 BK005 black 20 AWG,EE76 scenario,USD,91.67,"One conditional allowance, never add to electrical again",0
+J52-A,J52-A,Carlisle CAN24TST120,EE76 scenario,USD,48.75,"One conditional allowance, never add to electrical again",0
+J52-C,J52-C,TBD qualified pretermination,unpriced,TBD,TBD,Open requirement,0
+U52-I,U52-I,TBD shield and controlled impedance transitions,unpriced,TBD,TBD,Open requirement,0
+T52-G,T52-G,TBD releasable grips and retention,unpriced,TBD,TBD,Y76 0.76 covers lower hardware only. Keep outside,0

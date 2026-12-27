@@ -1,0 +1,36 @@
+source,study,total,blocked,denominator,release
+EE76,Before closing the beam,10,0,sample,0
+EE76,Posts already present,10,5,sample,0
+EE76,Lower tool side feeds,24,7,sample,0
+EE76,Axial handles only,68,0,sample,0
+L53,cartridge bit,24,0,location,0
+L53,cartridge down,9,0,location,0
+L53,cartridge top,9,0,location,0
+L53,pre bit,24,0,location,0
+L53,pre down,9,0,location,0
+L53,pre top,9,9,location,0
+L53,closed bit,24,24,location,0
+L53,closed down,9,9,location,0
+L53,closed top,9,9,location,0
+S71-B,cap_driver,2,0,as recorded by station,0
+S71-B,cap_sweep,2,0,as recorded by station,0
+S71-B,cap_head,2,0,as recorded by station,0
+S71-B,hatch,10,0,as recorded by station,0
+S71-B,pin_driver,4,0,as recorded by station,0
+S71-B,pin_head,4,0,as recorded by station,0
+S71-B,pin_out,4,0,as recorded by station,0
+S71-B,pin_shift,32,32,as recorded by station,0
+S71-B,tool_in,135,0,as recorded by station,0
+S71-B,tool_back,108,6,as recorded by station,0
+S71-B,plug_drop,204,0,as recorded by station,0
+S71-B,jaw_track,76,0,as recorded by station,0
+S71-B,unloaded_negative,68,0,as recorded by station,0
+S71-B,jaw_02,152,0,as recorded by station,0
+S71-B,jaw_05,152,68,as recorded by station,0
+S71-B,tail,34,0,as recorded by station,0
+S71-B,extra_draw,12,0,as recorded by station,0
+S71-B,overrun,25,17,as recorded by station,0
+S71-B,fingers,2,2,as recorded by station,0
+S71-B,release_key,36,0,as recorded by station,0
+S71-B,key_late,45,40,as recorded by station,0
+S71-B,staged return,1068,0,sample,0

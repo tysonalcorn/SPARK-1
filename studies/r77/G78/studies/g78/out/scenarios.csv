@@ -1,0 +1,6 @@
+scenario,delta_USD,stock_USD,stock_CNY,shop_USD_low,shop_USD_high,open,release
+parked R0 included,0,424.94,9116,1725,3729,"including F0, DB hardware and approval",0
+R0 one stock change only,-40.76,384.18,9116,1725,3729,"including F0, DB hardware and approval",0
+R0 and price refresh,-46.22,378.72,9116,1725,3729,"including F0, DB hardware and approval",0
+alternate pins sleeves washers parked price date,12.26,437.2,9116,1725,3729,"including F0, DB hardware and approval",0
+R0 refresh and alternate hardware,-33.96,390.98,9116,1725,3729,"including F0, DB hardware and approval",0

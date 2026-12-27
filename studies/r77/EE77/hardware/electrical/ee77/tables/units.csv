@@ -1,0 +1,116 @@
+purchase,installed,order_units,unit_basis,cc,reference,S71_lot,installed_S71,unit_S71,orders_S71,relationship,needs_price,add_to_S71,release
+BOM/P01,1,1,each,USD,110,63-E-COMP-01,1,ea,1,substitution only,0,0,0
+BOM/X01,1,1,each,USD,175,63-E-COMP-01,1,ea,1,"already represented, no addition",0,0,0
+BOM/P02,1,1,each,USD,14.04,,,,,fixture or unresolved allocation,0,0,0
+BOM/payload/COMP-03,1,1,each,USD,5.0,63-E-COMP-03,1,ea,1,"already represented, no addition",0,0,0
+BOM/P03,1,1,each,USD,19.95,,,,,fixture or unresolved allocation,0,0,0
+BOM/payload/COMP-05,1,1,each,USD,12.0,63-E-COMP-05,1,ea,1,"already represented, no addition",0,0,0
+BOM/payload/COMP-06,1,1,each,USD,145.0,63-E-COMP-06,1,ea,1,"already represented, no addition",0,0,0
+BOM/payload/SENS-01,1,1,each,USD,499.0,63-E-SENS-01,1,ea,1,"already represented, no addition",0,0,0
+BOM/payload/SENS-02,2,2,one scanner,USD,143.84,63-E-SENS-02,2,ea,2,"already represented, no addition",0,0,0
+BOM/payload/SENS-04,1,,each,,,63-E-SENS-04,1,ea,TBD,"requirement, resolve together",1,0,0
+BOM/payload/SENS-08,TBD,,each,,,63-E-SENS-08,TBD,ea,TBD,"requirement, resolve together",1,0,0
+BOM/payload/SENS-09,1,,each,,,63-E-SENS-09,1,ea,TBD,"requirement, resolve together",1,0,0
+BOM/U4,1,1,each,USD,29.5,73-U4,1,ea,1,"already represented, no addition",0,0,0
+BOM/U6,4,4,each,USD,84.44,Pololu3415,8,ea,8,two lines pooled at station,0,0,0
+BOM/U7,4,4,each,USD,84.44,Pololu3415,8,ea,8,two lines pooled at station,0,0,0
+BOM/L44/L44-062,4,4,each,USD,27.80,50-L44-062,4,ea,4,"already represented, no addition",0,0,0
+BOM/L44/L44-063,1,1,each,USD,4.95,50-L44-063,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-064,1,1,each,USD,4.00,Pico4864,2,ea,2,two lines pooled at station,0,0,0
+BOM/L44/L44-065,1,1,each,USD,5.36,50-L44-065,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-066,1,1,each,USD,1.534,50-L44-066,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-067,1,1,each,USD,5.95,50-L44-067,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-068,1,1,each,USD,0.336,50-L44-068,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-069,3,3,each,USD,0.3,50-L44-069,3,ea,TBD,"material only, new comparison",0,0,0
+BOM/L44/L44-087,1,1,each,USD,4,Pico4864,2,ea,2,two lines pooled at station,0,0,0
+BOM/L44/L44-088,1,1,each,USD,5.95,50-L44-088,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-089,1,1,each,USD,16.95,50-L44-089,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-090,1,1,each,USD,2.11,ISO7720FDR,2,ea,2,"one of two, second under L44-073",0,0,0
+BOM/L44/L44-091,1,1,each,USD,34.99,50-L44-091,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-092,3,1,"mixed 25, five yellow",USD,2.95,50-L44-092,3,yellow lamp,1,"already represented, no addition",0,0,0
+BOM/L44/L44-093,1,1,each,USD,4.95,50-L44-093,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-094,2,2,each,USD,29.62,50-L44-094,2,ea,2,"already represented, no addition",0,0,0
+BOM/L44/L44-096,1,,each,,,50-L44-096,1,ea,TBD,"requirement, resolve together",1,0,0
+BOM/L44/L44-097,1,,each,,,50-L44-097,1,ea,TBD,"requirement, resolve together",1,0,0
+BOM/L44/L44-098,56,12,"5 LEDs (60 ordered, 56 fitted)",USD,4.4580,50-L44-098,56,ea,12,"already represented, no addition",0,0,0
+BOM/L44/L44-099,56,1,"line tier covering 56, MOQ open",USD,0.24,50-L44-099,56,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-100,1,1,each,USD,0.1,50-L44-100,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-101,1,1,each,USD,0.17,50-L44-101,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-102,1,1,each,USD,0.3351,50-L44-102,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-103,1,1,each,USD,0.5633,50-L44-103,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-104,1,1,each,USD,1.7215,50-L44-104,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-105,3,1,"line tier covering three, MOQ open",USD,0.128,50-L44-105,3,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-106,1,1,each,USD,0.083,50-L44-106,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-107,1,1,each,USD,0.15,50-L44-107,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-108,1,1,each,USD,0.17,50-L44-108,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-109,1,1,each,USD,0.22,50-L44-109,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-110,1,1,each,USD,0.18,50-L44-110,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-111,1,1,each,USD,0.21,50-L44-111,1,ea,1,"already represented, no addition",0,0,0
+BOM/L44/L44-112,3,1,"line tier covering three, MOQ open",USD,0.16,50-L44-112,3,ea,1,"already represented, no addition",0,0,0
+BOM/J05,2,2,each,USD,141.2,,,,,fixture or unresolved allocation,0,0,0
+BOM/J06,2,2,each,,,50-L48-238,2,ea,2,"requirement, resolve together",1,0,0
+BOM/J07,1,1,each,,,J52-C,1,lot,TBD,"requirement, resolve together",1,0,0
+BOM/J08,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/R1,4,4,each,USD,3.12,EE74/R1,4,ea,4,"already represented, no addition",0,0,0
+BOM/R2,8,1,10 pieces,USD,0.59,EE74/R2,8,ea,1,"already represented, no addition",0,0,0
+BOM/R3,12,12,each,USD,2.28,EE74/R3,12,ea,12,"already represented, no addition",0,0,0
+BOM/R4,1,1,each,,,73-R-integration,1,ea,TBD,"requirement, resolve together",1,0,0
+BOM/R5,3,3,each,,,EE74/R5,3,ea,TBD,"requirement, resolve together",1,0,0
+BOM/R6,3,3,each,,,EE74/R6,3,ea,TBD,"requirement, resolve together",1,0,0
+BOM/R7,1,1,each,,,EE74/R7,1,lot,TBD,"requirement, resolve together",1,0,0
+BOM/F1,2,1,10 pieces,USD,0.73,,,,,fixture or unresolved allocation,0,0,0
+BOM/F0,2,2,each,USD,0.84,,,,,fixture or unresolved allocation,0,0,0
+BOM/F2,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A1,1,1,each,,,73-U10,1,ea,1,"requirement, resolve together",1,0,0
+BOM/A2,1,1,each,USD,469,73-U11,1,ea,1,substitution only,0,0,0
+BOM/A3,1,1,each,EUR,258.82,,,,,fixture or unresolved allocation,0,0,0
+BOM/A4,1,1,each,USD,20.51,,,,,fixture or unresolved allocation,0,0,0
+BOM/A11,1,1,each,USD,9.95,,,,,fixture or unresolved allocation,0,0,0
+BOM/payload/USB-04,1,1,each,USD,9.95,63-E-USB-04,1,ea,1,"already represented, no addition",0,0,0
+BOM/U8,1,1,each,USD,137.99,73-U8,1,ea,1,"already represented, no addition",0,0,0
+BOM/U9,1,1,each,USD,19.95,73-U9,1,ea,1,"already represented, no addition",0,0,0
+BOM/U12,1,1,each,EUR,3.15,73-U12,1,ea,1,"requirement, resolve together",0,0,0
+BOM/A5,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A6,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A7,1,1,each,USD,7.99,,,,,fixture or unresolved allocation,0,0,0
+BOM/A8,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A9,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A10,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/power/S265,2,2,one protected module slot,USD,1299.98,,,,,fixture or unresolved allocation,0,0,0
+BOM/power/S272,2,1,line lot covering 2 positions,USD,190.92,,,,,fixture or unresolved allocation,0,0,0
+BOM/power/S273,2,1,line lot covering 2 positions,USD,198.0,,,,,fixture or unresolved allocation,0,0,0
+BOM/power/S274,2,1,line lot covering 2 positions,USD,65.72,,,,,fixture or unresolved allocation,0,0,0
+BOM/power/S275,2,1,line lot covering 2 positions,USD,115.72,,,,,fixture or unresolved allocation,0,0,0
+BOM/power/R4,4,1,line lot covering 4 positions,USD,207.04,,,,,fixture or unresolved allocation,0,0,0
+BOM/B2,2,2,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/B3,2,2,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/U1,1,1,each,USD,44.95,73-U1,1,ea,1,"already represented, no addition",0,0,0
+BOM/U2,1,1,each,USD,16.5,73-U2,1,ea,1,"already represented, no addition",0,0,0
+BOM/U3,1,1,each,,,73-U3,1,ea,1,"requirement, resolve together",1,0,0
+BOM/X02,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/F3,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/K1,6,6,each,USD,29.70,,,,,fixture or unresolved allocation,0,0,0
+BOM/K2,6,6,each,USD,19.98,,,,,fixture or unresolved allocation,0,0,0
+BOM/K3,6,1,10 wire pairs,USD,4.95,,,,,fixture or unresolved allocation,0,0,0
+BOM/K4,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/K5,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/A13,1,1,each,USD,2.95,,,,,fixture or unresolved allocation,0,0,0
+BOM/A14,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/J09,1,1,each,,,U52-I,1,set,TBD,"requirement, resolve together",1,0,0
+BOM/J10,1,1,each,,,T52-G,1,set,TBD,"requirement, resolve together",1,0,0
+BOM/F4,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/R8,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/J11,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/K6,1,1,each,,,,,,,fixture or unresolved allocation,1,0,0
+BOM/J52-P,1,1,each,USD,0.55,J52-P,1,each,1,"already represented, no addition",0,0,0
+BOM/J52-S,1,1,each,USD,0.59,J52-S,1,each,1,"already represented, no addition",0,0,0
+BOM/J52-H,7,7,each,USD,0.70,J52-H,7,each,7,"already represented, no addition",0,0,0
+BOM/J52-B,7,7,each,USD,0.70,J52-B,7,each,7,"already represented, no addition",0,0,0
+BOM/U52-H,1,1,1m lead,USD,4.51,U52-H,1,1m lead,1,"already represented, no addition",0,0,0
+BOM/U52-B,1,1,1m lead,USD,4.21,U52-B,1,1m lead,1,"already represented, no addition",0,0,0
+BOM/W76a,6.10 m,1,100 ft roll,USD,91.67,J52-W,5,cut lengths,TBD,"material only, new comparison",0,0,0
+BOM/W76b,1.22 m,5,ft,USD,48.75,J52-A,1,cut length,TBD,"material only, new comparison",0,0,0
+BOM/Y76,4,4,each,USD,0.76,T52-G,1,set,TBD,"material only, new comparison",0,0,0
+BOM/K76a,1,1,each,USD,39,,,,,fixture or unresolved allocation,0,0,0
+BOM/K76b,48 numbered ends,1,"five cards, 33 numbers each",USD,19.49,,,,,fixture or unresolved allocation,0,0,0
+BOM/V76,1,1,each,USD,13.99,,,,,fixture or unresolved allocation,0,0,0

@@ -1,0 +1,7 @@
+scenario,currency,included_lines,low,high,limits,release
+S72,USD,133,16501.87,23465.43,All original scopes retained with G78 and matched L53 component price changes,0
+S72,GBP,1,15.12,15.12,All original scopes retained with G78 and matched L53 component price changes,0
+S72,CNY,1,9116.00,9116.00,All original scopes retained with G78 and matched L53 component price changes,0
+S72,AUD,1,7.16,7.16,All original scopes retained with G78 and matched L53 component price changes,0
+with_EE76_raw,USD,see base,16642.59,23606.15,Three excluded L53 shared electrical samples once. Does not close approvals.,0
+material_swap_only,USD,see base,16489.87,23453.43,Four historical spools replaced once by palette including two unavailable colours.,0

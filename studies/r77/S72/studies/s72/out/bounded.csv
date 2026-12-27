@@ -1,0 +1,5 @@
+stage,moving,dy,dz,pad,fixed,pairs,min_AABB_gap_mm,narrow_pairs,box_overlaps,sample_hits,items,release
+vertical lift,13,0,5,0.0,2366,30758,-3.0,4,0,0,,0
+raised draw 0,13,184,0,0,2366,30758,1.94,0,0,0,,0
+raised draw 1,13,184,0,1,2366,30758,1.94,0,0,0,,0
+L face,3,110,0,0.0,2382,7146,0.0,0,0,0,,0

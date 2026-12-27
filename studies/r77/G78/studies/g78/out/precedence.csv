@@ -1,0 +1,33 @@
+nut,step,stud,washer,sleeve,phase,local,socket,holder,defer,release
+LF_wn0,WF#6,LF_up0,LF_flat0,LF_tube0,2,1 vertical before drive,,,,0
+LF_wn1,WF#9,LF_up1,LF_flat1,LF_tube1,2,1 vertical before drive,,EE61_bracket,ED#48@4,0
+LF_wn2,WF#12,LF_up2,LF_flat2,LF_tube2,2,1 vertical before drive,,,,0
+LF_wn3,WF#15,LF_up3,LF_flat3,LF_tube3,2,1 vertical before drive,,EE61_bracket,ED#48@4,0
+M69_LF_wn4,WF#37,M69_LF_up4,M69_LF_flat4,M69_LF_tube4,2,1 vertical before drive,,,,0
+M69_LF_wn5,WF#41,M69_LF_up5,M69_LF_flat5,M69_LF_tube5,2,1 vertical before drive,,EE61_bracket,ED#48@4,0
+LF_jam0,WF#22,LF_tie0,LF_flatplate0,LF_limiter0,2,"3 keeper after drive, before skin",,,,0
+LF_jam1,WF#26,LF_tie1,LF_flatplate1,LF_limiter1,2,"3 keeper after drive, before skin",,,,0
+RF_wn0,WR#6,RF_up0,RF_flat0,RF_tube0,2,1 vertical before drive,,G60_table transfer,F0#15@3 UG#29@4,0
+RF_wn1,WR#9,RF_up1,RF_flat1,RF_tube1,2,1 vertical before drive,G60_table,U_pan G60_table,UP#29@5 F0#15@3,0
+RF_wn2,WR#12,RF_up2,RF_flat2,RF_tube2,2,1 vertical before drive,,U_guide1 G60_table transfer,UG#12@4 F0#15@3 UG#29@4,0
+RF_wn3,WR#15,RF_up3,RF_flat3,RF_tube3,2,1 vertical before drive,G60_table,U_pan G60_table,UP#29@5 F0#15@3,0
+M69_RF_wn4,WR#37,M69_RF_up4,M69_RF_flat4,M69_RF_tube4,2,1 vertical before drive,,G60_table transfer,F0#15@3 UG#29@4,0
+M69_RF_wn5,WR#41,M69_RF_up5,M69_RF_flat5,M69_RF_tube5,2,1 vertical before drive,G60_table,U_pan G60_table,UP#29@5 F0#15@3,0
+RF_jam0,WR#22,RF_tie0,RF_flatplate0,RF_limiter0,2,"3 keeper after drive, before skin",,,,0
+RF_jam1,WR#26,RF_tie1,RF_flatplate1,RF_limiter1,2,"3 keeper after drive, before skin",,,,0
+LB_wn0,WB#6,LB_up0,LB_flat0,LB_tube0,2,1 vertical before drive,,,,0
+LB_wn1,WB#9,LB_up1,LB_flat1,LB_tube1,2,1 vertical before drive,,,,0
+LB_wn2,WB#12,LB_up2,LB_flat2,LB_tube2,2,1 vertical before drive,,,,0
+LB_wn3,WB#15,LB_up3,LB_flat3,LB_tube3,2,1 vertical before drive,,,,0
+M69_LB_wn4,WB#37,M69_LB_up4,M69_LB_flat4,M69_LB_tube4,2,1 vertical before drive,,,,0
+M69_LB_wn5,WB#41,M69_LB_up5,M69_LB_flat5,M69_LB_tube5,2,1 vertical before drive,,,,0
+LB_jam0,WB#22,LB_tie0,LB_flatplate0,LB_limiter0,2,"3 keeper after drive, before skin",,,,0
+LB_jam1,WB#26,LB_tie1,LB_flatplate1,LB_limiter1,2,"3 keeper after drive, before skin",,,,0
+RB_wn0,WX#6,RB_up0,RB_flat0,RB_tube0,2,1 vertical before drive,,,,0
+RB_wn1,WX#9,RB_up1,RB_flat1,RB_tube1,2,1 vertical before drive,,,,0
+RB_wn2,WX#12,RB_up2,RB_flat2,RB_tube2,2,1 vertical before drive,,U_guide0 G60_table transfer,UG#6@4 F0#15@3 UG#29@4,0
+RB_wn3,WX#15,RB_up3,RB_flat3,RB_tube3,2,1 vertical before drive,G60_table,U_guide0 U_pad U_foam U_pan G60_table,UG#6@4 UP#19@5 UP#27@5 UP#29@5 F0#15@3,0
+M69_RB_wn4,WX#37,M69_RB_up4,M69_RB_flat4,M69_RB_tube4,2,1 vertical before drive,,U_guide0 end_M4x25_0_266 G60_table transfer,UG#6@4 UG#20@4 F0#15@3 UG#29@4,0
+M69_RB_wn5,WX#41,M69_RB_up5,M69_RB_flat5,M69_RB_tube5,2,1 vertical before drive,,,,0
+RB_jam0,WX#22,RB_tie0,RB_flatplate0,RB_limiter0,2,"3 keeper after drive, before skin",,,,0
+RB_jam1,WX#26,RB_tie1,RB_flatplate1,RB_limiter1,2,"3 keeper after drive, before skin",,,,0

@@ -1,0 +1,15 @@
+line,description,count,low_USD,high_USD,decision,release
+G75-W1,program and first article,1,90,180,included once,0
+G75-W2,angles root and pilots,4,360,900.0,included once,0
+G75-W3,tube four faces,2,180,360,included once,0
+G75-W4,machined keeper halves,8,324.0,720,included once,0
+G75-W5,steel spacers,32,240.0,480.0,included once,0
+G75-W6,boss and liner pairs,6,81.0,189.0,included once,0
+G75-W7,P9 backing rail,2,360,720,included once,0
+G75-W8,deburr tag inspect,1,90,180,included once,0
+C-pair,"C1 and C-1 only, retain 2 of 4 prior rail allowances",2,90,225,included once,0
+63-S55,"upper table, web, bars, post and foot setup",TBD,360,900,upper excluded,0
+63-S56,"Upper inspection only, excludes G75 lower work",TBD,180,450,upper excluded,0
+M1,Short adjacent sleeves,8,60.00,120.00,"only if excluded from rail, W5 and upper scopes. W5 x1 each",0
+M2,Long adjacent sleeves,8,120.00,240.00,"only if excluded from rail, W5 and upper scopes. W5 x2 each",0
+M3,Seat blanks turned and bored,4,30.00,60.00,"only if excluded from rail, W5 and upper scopes. W5 x1 each",0

@@ -1,0 +1,6 @@
+separate_scenarios,stock_USD,CNY_reference,EUR_reference,USD_stock_delta_to_parked,shop_low_USD,shop_high_USD,USD_partial_low,USD_partial_high,limits,release
+S71-B parked reference,424.94,9116,0.00,0.00,1815,3954,2239.94,4378.94,52 unpriced. No high nuts. Proxy 6883,0
+G78 one stick and price refresh,378.72,9116,0.00,-46.22,1815,3954,2193.72,4332.72,same scope,0
+G79 indexed comparison,412.09,9116,61.15,-12.85,1815,3954,2227.09,4366.09,only if all adjacent machining already within existing labor,0
+G79 indexed with uncovered labor,412.09,9116,61.15,-12.85,2025,4374,2437.09,4786.09,only if all three marginal operations excluded,0
+G79 larger cleanup blank,423.73,9116,61.15,-1.21,2025,4374,2448.73,4797.73,replaces S60. Extra turning time unknown,0

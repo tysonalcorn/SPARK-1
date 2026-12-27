@@ -1,0 +1,63 @@
+review_stage,group,STEP,items,after,module_name,checkpoint,release
+1,R0,R0,4,-,Lower rails and crossmembers,Inspect rail holes before attaching pods,0
+2,WB,WB,43,R0,Left rear B44 station,Six vertical clamps first. Pilot before drive. Two keeper axes before body closure.,0
+2,WF,WF,43,R0,Left front B44 station,Six vertical clamps first. Pilot before drive. Two keeper axes before body closure.,0
+2,WR,WR,43,R0,Right front B44 station,Six vertical clamps first. Pilot before drive. Two keeper axes before body closure.,0
+2,WX,WX,43,R0,Right rear B44 station,Six vertical clamps first. Pilot before drive. Two keeper axes before body closure.,0
+3,DB,DB,18,R0 WB WF WR WX,D58 low rails and ties,M8x150 above before F0 table. Maintain reaction access.,0
+3,PF,PF,14,R0 WB WF WR WX,Front fascia accent and bumper,Check against sensor apertures,0
+3,PR,PR,32,WB WF WR WX,Pod rails bosses and inserts,Cover screws remain accessible,0
+4,DP,DP,8,DB,D58 pack pan straps and clips,Rearward geometric path only,0
+4,F0-stack,F0,32,R0 WB WF WR WX DB,Table and lower structural ties,8 M8x115 from above and four seat stacks. DB four M8x150 also first.,0
+4,PM,PM,20,PR,Center pod doors and vents,Review screw travel,0
+4,PT,PT,20,PR,Tail doors and captive hardware,Preserve pilot and retention,0
+5,F0-table,F0,1,F0-stack,Table and lower structural ties,Table #15. Six M8 heads conflict if delayed.,0
+6,F0-below,F0,8,F0-table,Table and lower structural ties,Four M6x75 from below. Hold thread projection.,0
+7,F0-ends,F0,14,F0-below,Table and lower structural ties,Check remaining ends and tools. Sequence unresolved.,0
+8,ED-core,ED,34,F0-ends,Left tower deck and supply,Keep upper shelf out. Check independent support and open leads.,0
+8,EL,EL,47,F0-ends,Lower electronics and cold plates,Confirm air and connector clearances,0
+8,EP,EP,12,F0-ends,Forward reservation and guard,Keep reserved volume out of consumables,0
+8,F1,F1,130,F0-ends,Posts feet and vertical webs,Audit web fasteners before skin,0
+8,UG,UG,29,F0-ends,Side pack guides gate and upper lid,Audit fixed fasteners separate from sled,0
+9,DS,DS,5,ED-core,Dry storage roof and standoffs,Check locator and tool axes,0
+9,EN,EN,24,F1,Body sensor and shutter,Check apertures against covers,0
+9,F2,F2,68,F1,Mid beams and gussets,Review rib and tie access,0
+9,F3,F3,84,F1,Top beams and deck ties,Review backing and through hardware,0
+9,PS,PS,174,F1,Panel tabs posts and rear brackets,Inspect captive hardware before skin,0
+9,UP,UP,45,UG,Side cartridge and attached leads,Require disconnection and positive retention evidence,0
+10,AR,AR,33,F3,Shoulder web cup and housing,Review web and case access first,0
+10,CC,CC,43,F2,Cable perch saddle and nest,Clear tray interface and cable sweep,0
+10,DC,DC,32,DS,Dry enclosure and parked cord,Separate jacket and cap geometry from live connectors,0
+10,EA,EA,72,F3,Audio and mute,Preserve acoustic paths,0
+10,EM,EM,22,F2,Central boards and spacers,Trace to tray before closing,0
+10,NC,NC,34,F3,Parked neck columns and tie,No moving head inference,0
+10,P0,P0,4,EL PS,Lower body panels,Keep lower connectors clear,0
+10,PN,PN,52,DB PR UP,Nose doors and captive hardware,"Cap, ring and centre as a group. No positive securing method for flat trims yet.",0
+10,TC,TC,30,F2,Tray root frame clamps and yoke,Keep long ties accessible,0
+10,UU,UU,8,UP,Side pack service covers,Verify latch tools after covers leave,0
+11,AL,AL,19,AR,Shoulder output and upper link,Check folded return envelope,0
+11,CP,CP,5,CC,Host lead grip and open termination,Keep physically disconnected,0
+11,DD-core,DD,2,DC UP,Dry bay lids and tower covers,Lower skins only. Do not infer charge or pack access.,0
+11,NB,NB,84,NC,Neck collar and lower plinths,Leave access to parked tie,0
+11,NH,NH,82,NC,Head roof and electronics shelf,Check leg and roof datums,0
+11,PH,PH,25,EM,Front hatch and pad stacks,Check perimeter fasteners,0
+11,TB,TB,12,TC,Cantilevers and stringers,Review ties before pan,0
+12,AE,AE,30,AL,Elbow and forearm,Review yoke fasteners before covers,0
+12,ES,ES,9,F1 NH,Supervision and internal controls,Trace headers and keying,0
+12,NA,NA,30,NH,Antenna touch and mast,Check mast cap height,0
+12,NE,NE,215,NH,Eye camera iris and gaze,Keep optical paths clear,0
+12,NL,NL,65,NH,Head link privacy and controls,Reserve independent gaze connections,0
+12,P3,P3,14,EA NB PS,Upper torso panels and accents,Check collar boundary,0
+12,TP,TP,20,TB,Pan and apron,Preserve upper and lower tool access,0
+13,AW,AW,22,AE,Wrist and output,Inspect wrist approach,0
+13,EC,EC,71,ES F1 NH,Tray ears bridge and Pi service stack,Keep tray ear tools accessible,0
+13,NV,NV,54,NE,Optical shield visor and duct,Review shutter path and eye clearance,0
+14,AH,AH,16,AW,End box standoff cheek and button,Grip and contact unqualified,0
+14,EV,EV,27,EC NH,Converter plate and controller volumes,Clear fan and cable exclusion,0
+15,AC,AC,53,AH TP,Arm caps elbow covers and trim,Do not infer unrestricted travel,0
+15,ET,ET,40,ES EV F1 NL,Side comb and two detachable leads,Review cable paths at host and head,0
+16,NS,NS,119,ET NA NE NL NV,Dome panels rim halo and cheek,HOLD closure and disassembly. H12 M3 at NS#119 has 1.40 mm free before NC#33. No late extraction.,0
+16,P1,P1,4,EC ET PS TP,Torso service panels,P1 #1 must precede upper shelf. Residual fasteners and wiring open.,0
+16,P2,P2,23,DC EN ET PS,Sensor tier and side hatch,Keep hatch away until cable checks. Cap bolts last. No service authorization.,0
+17,ED-late,ED,17,ED-core DD-core P1,Left tower deck and supply,"Shelf from +Y at Z+5 then down, then four top screws. Rigid fit only.",0
+18,DD-late,DD,6,ED-late,Dry bay lids and tower covers,"Tower covers last, four external screws. No energized access.",0

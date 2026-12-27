@@ -1,0 +1,49 @@
+tag,card,number,point,length_mm,state,release
+CRa-A,1,1,monitored C REQ+,200,both ends parked dry,0
+CRa-B,2,1,C PB COM,200,both ends parked dry,0
+CRb-A,1,2,monitored C REQ_SENSE,200,both ends parked dry,0
+CRb-B,2,2,C PB NO,200,both ends parked dry,0
+CLp-A,1,3,monitored C PROVED +5,152.4,both ends parked dry,0
+CLp-B,2,3,C LED anode,152.4,both ends parked dry,0
+CLn-A,1,4,monitored C SENSE −,152.4,both ends parked dry,0
+CLn-B,2,4,C LED cathode,152.4,both ends parked dry,0
+DRa-A,1,5,monitored D REQ+,200,both ends parked dry,0
+DRa-B,2,5,D PB COM,200,both ends parked dry,0
+DRb-A,1,6,monitored D REQ_SENSE,200,both ends parked dry,0
+DRb-B,2,6,D PB NO,200,both ends parked dry,0
+DLp-A,1,7,monitored D PROVED +5,152.4,both ends parked dry,0
+DLp-B,2,7,D LED anode,152.4,both ends parked dry,0
+DLn-A,1,8,monitored D SENSE −,152.4,both ends parked dry,0
+DLn-B,2,8,D LED cathode,152.4,both ends parked dry,0
+MRa-A,1,9,monitored M REQ+,200,both ends parked dry,0
+MRa-B,2,9,M PB COM,200,both ends parked dry,0
+MRb-A,1,10,monitored M REQ_SENSE,200,both ends parked dry,0
+MRb-B,2,10,M PB NO,200,both ends parked dry,0
+MLp-A,1,11,monitored M PROVED +5,152.4,both ends parked dry,0
+MLp-B,2,11,M LED anode,152.4,both ends parked dry,0
+MLn-A,1,12,monitored M SENSE −,152.4,both ends parked dry,0
+MLn-B,2,12,M LED cathode,152.4,both ends parked dry,0
+VRa-A,1,13,monitored V REQ+,200,both ends parked dry,0
+VRa-B,2,13,V PB COM,200,both ends parked dry,0
+VRb-A,1,14,monitored V REQ_SENSE,200,both ends parked dry,0
+VRb-B,2,14,V PB NO,200,both ends parked dry,0
+VLp-A,1,15,monitored V PROVED +5,152.4,both ends parked dry,0
+VLp-B,2,15,V LED anode,152.4,both ends parked dry,0
+VLn-A,1,16,monitored V SENSE −,152.4,both ends parked dry,0
+VLn-B,2,16,V LED cathode,152.4,both ends parked dry,0
+HRa-A,1,17,monitored H REQ+,200,both ends parked dry,0
+HRa-B,2,17,H PB COM,200,both ends parked dry,0
+HRb-A,1,18,monitored H REQ_SENSE,200,both ends parked dry,0
+HRb-B,2,18,H PB NO,200,both ends parked dry,0
+HLp-A,1,19,monitored H PROVED +5,152.4,both ends parked dry,0
+HLp-B,2,19,H LED anode,152.4,both ends parked dry,0
+HLn-A,1,20,monitored H SENSE −,152.4,both ends parked dry,0
+HLn-B,2,20,H LED cathode,152.4,both ends parked dry,0
+XRa-A,1,21,monitored X REQ+,200,both ends parked dry,0
+XRa-B,2,21,X PB COM,200,both ends parked dry,0
+XRb-A,1,22,monitored X REQ_SENSE,200,both ends parked dry,0
+XRb-B,2,22,X PB NO,200,both ends parked dry,0
+XLp-A,1,23,monitored X PROVED +5,152.4,both ends parked dry,0
+XLp-B,2,23,X LED anode,152.4,both ends parked dry,0
+XLn-A,1,24,monitored X SENSE −,152.4,both ends parked dry,0
+XLn-B,2,24,X LED cathode,152.4,both ends parked dry,0

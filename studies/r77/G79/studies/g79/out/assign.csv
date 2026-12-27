@@ -1,0 +1,53 @@
+id,STEP,native_index,x,y,CAD,source_family,parent,shopping_line,prior_crosswalk,existing_kg,mass_action,extra_kg,release
+J-1_-1_-1tube,F0#16,1908,-106.0,-158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490207,already modeled,0,0
+J-1_-1_-1tie,F0#17,1909,-106.0,-158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J-1_-1_-1nut,F0#18,1910,-106.0,-158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J-1_-1_1tube,F0#19,1911,-78.0,-158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490206,already modeled,0,0
+J-1_-1_1tie,F0#20,1912,-78.0,-158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J-1_-1_1nut,F0#21,1913,-78.0,-158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J-1_-1_tube,F0#22,1914,-92.0,-140.0,sleeve 10/6.7 x50.8,crush6,63-S66,S60,context,0.017260511496735846,already modeled,0,0
+J-1_-1_seat,F0#23,1915,-92.0,-140.0,seat OD20 x11.4,riser,63-S66,G75-1180,add index only,0.008551990742845555,already modeled,0,0
+J-1_-1_table,F0#24,1916,-92.0,-140.0,M6x75,M6x75,63-S66,T75,context,0.019935265322936685,already modeled,0,0
+J-1_-1_nut,F0#25,1917,-92.0,-140.0,nut AF10 H5,nut6,63-S66,N6,add index only,0.002289382104973326,already modeled,0,0
+J-1_1_-1tube,F0#26,1918,-106.0,158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490207,already modeled,0,0
+J-1_1_-1tie,F0#27,1919,-106.0,158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J-1_1_-1nut,F0#28,1920,-106.0,158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J-1_1_1tube,F0#29,1921,-78.0,158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490206,already modeled,0,0
+J-1_1_1tie,F0#30,1922,-78.0,158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J-1_1_1nut,F0#31,1923,-78.0,158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J-1_1_tube,F0#32,1924,-92.0,140.0,sleeve 10/6.7 x50.8,crush6,63-S66,S60,context,0.017260511496735846,already modeled,0,0
+J-1_1_seat,F0#33,1925,-92.0,140.0,seat OD20 x11.4,riser,63-S66,G75-1180,add index only,0.008551990742845555,already modeled,0,0
+J-1_1_table,F0#34,1926,-92.0,140.0,M6x75,M6x75,63-S66,T75,context,0.019935265322936692,already modeled,0,0
+J-1_1_nut,F0#35,1927,-92.0,140.0,nut AF10 H5,nut6,63-S66,N6,add index only,0.002289382104973326,already modeled,0,0
+J1_-1_-1tube,F0#36,1928,78.0,-158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490206,already modeled,0,0
+J1_-1_-1tie,F0#37,1929,78.0,-158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J1_-1_-1nut,F0#38,1930,78.0,-158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J1_-1_1tube,F0#39,1931,106.0,-158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490207,already modeled,0,0
+J1_-1_1tie,F0#40,1932,106.0,-158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J1_-1_1nut,F0#41,1933,106.0,-158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J1_-1_tube,F0#42,1934,92.0,-140.0,sleeve 10/6.7 x50.8,crush6,63-S66,S60,context,0.017260511496735843,already modeled,0,0
+J1_-1_seat,F0#43,1935,92.0,-140.0,seat OD20 x11.4,riser,63-S66,G75-1180,add index only,0.008551990742845555,already modeled,0,0
+J1_-1_table,F0#44,1936,92.0,-140.0,M6x75,M6x75,63-S66,T75,context,0.019935265322936692,already modeled,0,0
+J1_-1_nut,F0#45,1937,92.0,-140.0,nut AF10 H5,nut6,63-S66,N6,add index only,0.002289382104973326,already modeled,0,0
+J1_1_-1tube,F0#46,1938,78.0,158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490206,already modeled,0,0
+J1_1_-1tie,F0#47,1939,78.0,158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J1_1_-1nut,F0#48,1940,78.0,158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J1_1_1tube,F0#49,1941,106.0,158.0,sleeve 12/8.7 x101.6,crush8,63-S66,S60,context,0.04278953149490207,already modeled,0,0
+J1_1_1tie,F0#50,1942,106.0,158.0,M8x115,M8x115,63-S66,F115,context,0.05317272280632421,already modeled,0,0
+J1_1_1nut,F0#51,1943,106.0,158.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+J1_1_tube,F0#52,1944,92.0,140.0,sleeve 10/6.7 x50.8,crush6,63-S66,S60,context,0.017260511496735843,already modeled,0,0
+J1_1_seat,F0#53,1945,92.0,140.0,seat OD20 x11.4,riser,63-S66,G75-1180,add index only,0.008551990742845555,already modeled,0,0
+J1_1_table,F0#54,1946,92.0,140.0,M6x75,M6x75,63-S66,T75,context,0.019935265322936692,already modeled,0,0
+J1_1_nut,F0#55,1947,92.0,140.0,nut AF10 H5,nut6,63-S66,N6,add index only,0.002289382104973326,already modeled,0,0
+liftsleeve01,DB#2,1951,-54.0,171.0,sleeve 12/8.7 x50.8,crushShort,63-S66,S60,context,0.02139476574745103,already modeled,0,0
+hbolt01,DB#3,1952,-54.0,171.0,M8x150,M8x150,63-S66,D150,context,0.06698316411150491,already modeled,0,0
+hnut01,DB#4,1953,-54.0,171.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478235,already modeled,0,0
+liftsleeve0-1,DB#6,1956,-54.0,-171.0,sleeve 12/8.7 x50.8,crushShort,63-S66,S60,context,0.02139476574745103,already modeled,0,0
+hbolt0-1,DB#7,1957,-54.0,-171.0,M8x150,M8x150,63-S66,D150,context,0.06698316411150491,already modeled,0,0
+hnut0-1,DB#8,1958,-54.0,-171.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478235,already modeled,0,0
+liftsleeve11,DB#11,1963,31.0,171.0,sleeve 12/8.7 x50.8,crushShort,63-S66,S60,context,0.021394765747451035,already modeled,0,0
+hbolt11,DB#12,1964,31.0,171.0,M8x150,M8x150,63-S66,D150,context,0.06698316411150491,already modeled,0,0
+hnut11,DB#13,1965,31.0,171.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0
+liftsleeve1-1,DB#15,1968,31.0,-171.0,sleeve 12/8.7 x50.8,crushShort,63-S66,S60,context,0.021394765747451035,already modeled,0,0
+hbolt1-1,DB#16,1969,31.0,-171.0,M8x150,M8x150,63-S66,D150,context,0.06698316411150491,already modeled,0,0
+hnut1-1,DB#17,1970,31.0,-171.0,nut AF13 H7,nut8,63-S66,N8,context,0.005280299952478233,already modeled,0,0

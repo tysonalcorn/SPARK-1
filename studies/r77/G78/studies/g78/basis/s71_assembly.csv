@@ -1,0 +1,392 @@
+id,native_index,STEP,ordinal,family,phase,review_after,change,release
+G9_L_cap0,1,PF,1,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_L_cap1,2,PF,2,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_L_spacer0,3,PF,3,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_L_spacer1,4,PF,4,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_R_cap0,5,PF,5,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_R_cap1,6,PF,6,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_R_spacer0,7,PF,7,CLOSURE,3,R0 WB WF WR WX,inherit,0
+G9_R_spacer1,8,PF,8,CLOSURE,3,R0 WB WF WR WX,inherit,0
+P9_L_back0,9,PN,1,CLOSURE,6,DB PR UP,inherit,0
+P9_L_back1,10,PN,2,CLOSURE,6,DB PR UP,inherit,0
+P9_L_back2,11,PN,3,CLOSURE,6,DB PR UP,inherit,0
+P9_L_back3,12,PN,4,CLOSURE,6,DB PR UP,inherit,0
+P9_L_lid0,13,PN,5,CLOSURE,6,DB PR UP,inherit,0
+P9_L_lid1,14,PN,6,CLOSURE,6,DB PR UP,inherit,0
+P9_L_lid2,15,PN,7,CLOSURE,6,DB PR UP,inherit,0
+P9_L_lid3,16,PN,8,CLOSURE,6,DB PR UP,inherit,0
+P9_L_mid00_captive,17,PM,1,CLOSURE,4,PR,inherit,0
+P9_L_mid00_keeper,18,PM,2,CLOSURE,4,PR,inherit,0
+P9_L_mid01_captive,19,PM,3,CLOSURE,4,PR,inherit,0
+P9_L_mid01_keeper,20,PM,4,CLOSURE,4,PR,inherit,0
+P9_L_mid10_captive,21,PM,5,CLOSURE,4,PR,inherit,0
+P9_L_mid10_keeper,22,PM,6,CLOSURE,4,PR,inherit,0
+P9_L_mid11_captive,23,PM,7,CLOSURE,4,PR,inherit,0
+P9_L_mid11_keeper,24,PM,8,CLOSURE,4,PR,inherit,0
+P9_L_nose00_keeper,25,PN,9,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose01_keeper,26,PN,10,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose10_captive,27,PN,11,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose10_keeper,28,PN,12,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose11_captive,29,PN,13,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose11_keeper,30,PN,14,CLOSURE,6,DB PR UP,inherit,0
+P9_L_stop0,31,PN,15,CLOSURE,6,DB PR UP,inherit,0
+P9_L_stop1,32,PN,16,CLOSURE,6,DB PR UP,inherit,0
+P9_L_stop2,33,PN,17,CLOSURE,6,DB PR UP,inherit,0
+P9_L_stop3,34,PN,18,CLOSURE,6,DB PR UP,inherit,0
+P9_L_tail00_keeper,35,PT,1,CLOSURE,4,PR,inherit,0
+P9_L_tail01_keeper,36,PT,2,CLOSURE,4,PR,inherit,0
+P9_L_tail10_captive,37,PT,3,CLOSURE,4,PR,inherit,0
+P9_L_tail10_keeper,38,PT,4,CLOSURE,4,PR,inherit,0
+P9_L_tail11_captive,39,PT,5,CLOSURE,4,PR,inherit,0
+P9_L_tail11_keeper,40,PT,6,CLOSURE,4,PR,inherit,0
+P9_R_back0,41,PN,19,CLOSURE,6,DB PR UP,inherit,0
+P9_R_back1,42,PN,20,CLOSURE,6,DB PR UP,inherit,0
+P9_R_back2,43,PN,21,CLOSURE,6,DB PR UP,inherit,0
+P9_R_back3,44,PN,22,CLOSURE,6,DB PR UP,inherit,0
+P9_R_lid0,45,PN,23,CLOSURE,6,DB PR UP,inherit,0
+P9_R_lid1,46,PN,24,CLOSURE,6,DB PR UP,inherit,0
+P9_R_lid2,47,PN,25,CLOSURE,6,DB PR UP,inherit,0
+P9_R_lid3,48,PN,26,CLOSURE,6,DB PR UP,inherit,0
+P9_R_mid00_captive,49,PM,9,CLOSURE,4,PR,inherit,0
+P9_R_mid00_keeper,50,PM,10,CLOSURE,4,PR,inherit,0
+P9_R_mid01_captive,51,PM,11,CLOSURE,4,PR,inherit,0
+P9_R_mid01_keeper,52,PM,12,CLOSURE,4,PR,inherit,0
+P9_R_mid10_captive,53,PM,13,CLOSURE,4,PR,inherit,0
+P9_R_mid10_keeper,54,PM,14,CLOSURE,4,PR,inherit,0
+P9_R_mid11_captive,55,PM,15,CLOSURE,4,PR,inherit,0
+P9_R_mid11_keeper,56,PM,16,CLOSURE,4,PR,inherit,0
+P9_R_nose00_keeper,57,PN,27,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose01_keeper,58,PN,28,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose10_captive,59,PN,29,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose10_keeper,60,PN,30,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose11_captive,61,PN,31,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose11_keeper,62,PN,32,CLOSURE,6,DB PR UP,inherit,0
+P9_R_stop0,63,PN,33,CLOSURE,6,DB PR UP,inherit,0
+P9_R_stop1,64,PN,34,CLOSURE,6,DB PR UP,inherit,0
+P9_R_stop2,65,PN,35,CLOSURE,6,DB PR UP,inherit,0
+P9_R_stop3,66,PN,36,CLOSURE,6,DB PR UP,inherit,0
+P9_R_tail00_keeper,67,PT,7,CLOSURE,4,PR,inherit,0
+P9_R_tail01_keeper,68,PT,8,CLOSURE,4,PR,inherit,0
+P9_R_tail10_captive,69,PT,9,CLOSURE,4,PR,inherit,0
+P9_R_tail10_keeper,70,PT,10,CLOSURE,4,PR,inherit,0
+P9_R_tail11_captive,71,PT,11,CLOSURE,4,PR,inherit,0
+P9_R_tail11_keeper,72,PT,12,CLOSURE,4,PR,inherit,0
+W9_L_cap,105,PN,37,CLOSURE,6,DB PR UP,inherit,0
+W9_L_halo,106,PN,38,CLOSURE,6,DB PR UP,inherit,0
+W9_L_heel_tab,107,PT,13,CLOSURE,4,PR,inherit,0
+W9_L_hub,108,PN,39,CLOSURE,6,DB PR UP,inherit,0
+W9_L_mid_door,109,PM,17,CLOSURE,4,PR,inherit,0
+W9_L_nose_flash,110,PN,40,CLOSURE,6,DB PR UP,inherit,0
+W9_L_socket,111,PN,41,CLOSURE,6,DB PR UP,inherit,0
+W9_L_tail_door,112,PT,14,CLOSURE,4,PR,inherit,0
+W9_L_vent_border,113,PM,18,CLOSURE,4,PR,inherit,0
+W9_R_cap,114,PN,42,CLOSURE,6,DB PR UP,inherit,0
+W9_R_halo,115,PN,43,CLOSURE,6,DB PR UP,inherit,0
+W9_R_heel_tab,116,PT,15,CLOSURE,4,PR,inherit,0
+W9_R_hub,117,PN,44,CLOSURE,6,DB PR UP,inherit,0
+W9_R_mid_door,118,PM,19,CLOSURE,4,PR,inherit,0
+W9_R_nose_flash,119,PN,45,CLOSURE,6,DB PR UP,inherit,0
+W9_R_socket,120,PN,46,CLOSURE,6,DB PR UP,inherit,0
+W9_R_tail_door,121,PT,16,CLOSURE,4,PR,inherit,0
+W9_R_vent_border,122,PM,20,CLOSURE,4,PR,inherit,0
+D14_L_accent,278,PF,9,CLOSURE,3,R0 WB WF WR WX,inherit,0
+D14_L_fascia,279,PF,10,CLOSURE,3,R0 WB WF WR WX,inherit,0
+D14_R_accent,280,PF,11,CLOSURE,3,R0 WB WF WR WX,inherit,0
+D14_R_fascia,281,PF,12,CLOSURE,3,R0 WB WF WR WX,inherit,0
+S9_bumper0,282,PF,13,CLOSURE,3,R0 WB WF WR WX,inherit,0
+S9_bumper1,283,PF,14,CLOSURE,3,R0 WB WF WR WX,inherit,0
+U_guide0,415,UG,6,POWER,4,F0,inherit,0
+U_guide1,421,UG,12,POWER,4,F0,inherit,0
+U_pad,440,UP,19,POWER,5,UG,inherit,0
+D_aft_lid,442,DD,1,CLOSURE,7,DC UP,inherit,0
+D_fore_lid,443,DD,2,CLOSURE,7,DC UP,inherit,0
+U_foam,459,UP,27,POWER,5,UG,inherit,0
+U_pan,461,UP,29,POWER,5,UG,inherit,0
+end_M4x25_0_266,1816,UG,20,POWER,4,F0,inherit,0
+EE61_bracket,1842,ED,48,POWER,4,F0,inherit,0
+G60_table,1860,F0,15,FRAME,3,R0 WB WF WR WX,inherit,0
+transfer,1887,UG,29,POWER,4,F0,inherit,0
+RF_tube0,1892,WR,1,CHASSIS,2,R0,inherit,0
+RF_tube1,1893,WR,2,CHASSIS,2,R0,inherit,0
+RF_tube2,1894,WR,3,CHASSIS,2,R0,inherit,0
+RF_tube3,1895,WR,4,CHASSIS,2,R0,inherit,0
+LF_tube0,1896,WF,1,CHASSIS,2,R0,inherit,0
+LF_tube1,1897,WF,2,CHASSIS,2,R0,inherit,0
+LF_tube2,1898,WF,3,CHASSIS,2,R0,inherit,0
+LF_tube3,1899,WF,4,CHASSIS,2,R0,inherit,0
+RB_tube0,1900,WX,1,CHASSIS,2,R0,inherit,0
+RB_tube1,1901,WX,2,CHASSIS,2,R0,inherit,0
+RB_tube2,1902,WX,3,CHASSIS,2,R0,inherit,0
+RB_tube3,1903,WX,4,CHASSIS,2,R0,inherit,0
+LB_tube0,1904,WB,1,CHASSIS,2,R0,inherit,0
+LB_tube1,1905,WB,2,CHASSIS,2,R0,inherit,0
+LB_tube2,1906,WB,3,CHASSIS,2,R0,inherit,0
+LB_tube3,1907,WB,4,CHASSIS,2,R0,inherit,0
+J-1_-1_-1tube,1908,F0,16,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_-1tie,1909,F0,17,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_-1nut,1910,F0,18,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_1tube,1911,F0,19,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_1tie,1912,F0,20,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_1nut,1913,F0,21,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_tube,1914,F0,22,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_seat,1915,F0,23,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_table,1916,F0,24,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_-1_nut,1917,F0,25,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_-1tube,1918,F0,26,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_-1tie,1919,F0,27,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_-1nut,1920,F0,28,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_1tube,1921,F0,29,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_1tie,1922,F0,30,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_1nut,1923,F0,31,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_tube,1924,F0,32,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_seat,1925,F0,33,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_table,1926,F0,34,FRAME,3,R0 WB WF WR WX,inherit,0
+J-1_1_nut,1927,F0,35,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_-1tube,1928,F0,36,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_-1tie,1929,F0,37,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_-1nut,1930,F0,38,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_1tube,1931,F0,39,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_1tie,1932,F0,40,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_1nut,1933,F0,41,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_tube,1934,F0,42,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_seat,1935,F0,43,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_table,1936,F0,44,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_-1_nut,1937,F0,45,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_-1tube,1938,F0,46,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_-1tie,1939,F0,47,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_-1nut,1940,F0,48,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_1tube,1941,F0,49,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_1tie,1942,F0,50,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_1nut,1943,F0,51,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_tube,1944,F0,52,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_seat,1945,F0,53,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_table,1946,F0,54,FRAME,3,R0 WB WF WR WX,inherit,0
+J1_1_nut,1947,F0,55,FRAME,3,R0 WB WF WR WX,inherit,0
+D58_pack,1948,DP,1,POWER,4,DB,inherit,0
+Pclip01,1949,DP,2,POWER,4,DB,inherit,0
+lift01,1950,DB,1,POWER,3,R0 WB WF WR WX,inherit,0
+liftsleeve01,1951,DB,2,POWER,3,R0 WB WF WR WX,inherit,0
+hbolt01,1952,DB,3,POWER,3,R0 WB WF WR WX,inherit,0
+hnut01,1953,DB,4,POWER,3,R0 WB WF WR WX,inherit,0
+Pclip0-1,1954,DP,3,POWER,4,DB,inherit,0
+lift0-1,1955,DB,5,POWER,3,R0 WB WF WR WX,inherit,0
+liftsleeve0-1,1956,DB,6,POWER,3,R0 WB WF WR WX,inherit,0
+hbolt0-1,1957,DB,7,POWER,3,R0 WB WF WR WX,inherit,0
+hnut0-1,1958,DB,8,POWER,3,R0 WB WF WR WX,inherit,0
+railP0,1959,DB,9,POWER,3,R0 WB WF WR WX,inherit,0
+strap0,1960,DP,4,POWER,4,DB,inherit,0
+Pclip11,1961,DP,5,POWER,4,DB,inherit,0
+lift11,1962,DB,10,POWER,3,R0 WB WF WR WX,inherit,0
+liftsleeve11,1963,DB,11,POWER,3,R0 WB WF WR WX,inherit,0
+hbolt11,1964,DB,12,POWER,3,R0 WB WF WR WX,inherit,0
+hnut11,1965,DB,13,POWER,3,R0 WB WF WR WX,inherit,0
+Pclip1-1,1966,DP,6,POWER,4,DB,inherit,0
+lift1-1,1967,DB,14,POWER,3,R0 WB WF WR WX,inherit,0
+liftsleeve1-1,1968,DB,15,POWER,3,R0 WB WF WR WX,inherit,0
+hbolt1-1,1969,DB,16,POWER,3,R0 WB WF WR WX,inherit,0
+hnut1-1,1970,DB,17,POWER,3,R0 WB WF WR WX,inherit,0
+railP1,1971,DB,18,POWER,3,R0 WB WF WR WX,inherit,0
+strap1,1972,DP,7,POWER,4,DB,inherit,0
+D58_base,1973,DP,8,POWER,4,DB,inherit,0
+C-1,1974,R0,1,CHASSIS,1,-,inherit,0
+C1,1975,R0,2,CHASSIS,1,-,inherit,0
+LF_up0,1976,WF,5,CHASSIS,2,R0,inherit,0
+LF_wn0,1977,WF,6,CHASSIS,2,R0,inherit,0
+LF_flat0,1978,WF,7,CHASSIS,2,R0,inherit,0
+LF_up1,1979,WF,8,CHASSIS,2,R0,inherit,0
+LF_wn1,1980,WF,9,CHASSIS,2,R0,inherit,0
+LF_flat1,1981,WF,10,CHASSIS,2,R0,inherit,0
+LF_up2,1982,WF,11,CHASSIS,2,R0,inherit,0
+LF_wn2,1983,WF,12,CHASSIS,2,R0,inherit,0
+LF_flat2,1984,WF,13,CHASSIS,2,R0,inherit,0
+LF_up3,1985,WF,14,CHASSIS,2,R0,inherit,0
+LF_wn3,1986,WF,15,CHASSIS,2,R0,inherit,0
+LF_flat3,1987,WF,16,CHASSIS,2,R0,inherit,0
+LB_up0,1988,WB,5,CHASSIS,2,R0,inherit,0
+LB_wn0,1989,WB,6,CHASSIS,2,R0,inherit,0
+LB_flat0,1990,WB,7,CHASSIS,2,R0,inherit,0
+LB_up1,1991,WB,8,CHASSIS,2,R0,inherit,0
+LB_wn1,1992,WB,9,CHASSIS,2,R0,inherit,0
+LB_flat1,1993,WB,10,CHASSIS,2,R0,inherit,0
+LB_up2,1994,WB,11,CHASSIS,2,R0,inherit,0
+LB_wn2,1995,WB,12,CHASSIS,2,R0,inherit,0
+LB_flat2,1996,WB,13,CHASSIS,2,R0,inherit,0
+LB_up3,1997,WB,14,CHASSIS,2,R0,inherit,0
+LB_wn3,1998,WB,15,CHASSIS,2,R0,inherit,0
+LB_flat3,1999,WB,16,CHASSIS,2,R0,inherit,0
+RF_up0,2000,WR,5,CHASSIS,2,R0,inherit,0
+RF_wn0,2001,WR,6,CHASSIS,2,R0,inherit,0
+RF_flat0,2002,WR,7,CHASSIS,2,R0,inherit,0
+RF_up1,2003,WR,8,CHASSIS,2,R0,inherit,0
+RF_wn1,2004,WR,9,CHASSIS,2,R0,inherit,0
+RF_flat1,2005,WR,10,CHASSIS,2,R0,inherit,0
+RF_up2,2006,WR,11,CHASSIS,2,R0,inherit,0
+RF_wn2,2007,WR,12,CHASSIS,2,R0,inherit,0
+RF_flat2,2008,WR,13,CHASSIS,2,R0,inherit,0
+RF_up3,2009,WR,14,CHASSIS,2,R0,inherit,0
+RF_wn3,2010,WR,15,CHASSIS,2,R0,inherit,0
+RF_flat3,2011,WR,16,CHASSIS,2,R0,inherit,0
+RB_up0,2012,WX,5,CHASSIS,2,R0,inherit,0
+RB_wn0,2013,WX,6,CHASSIS,2,R0,inherit,0
+RB_flat0,2014,WX,7,CHASSIS,2,R0,inherit,0
+RB_up1,2015,WX,8,CHASSIS,2,R0,inherit,0
+RB_wn1,2016,WX,9,CHASSIS,2,R0,inherit,0
+RB_flat1,2017,WX,10,CHASSIS,2,R0,inherit,0
+RB_up2,2018,WX,11,CHASSIS,2,R0,inherit,0
+RB_wn2,2019,WX,12,CHASSIS,2,R0,inherit,0
+RB_flat2,2020,WX,13,CHASSIS,2,R0,inherit,0
+RB_up3,2021,WX,14,CHASSIS,2,R0,inherit,0
+RB_wn3,2022,WX,15,CHASSIS,2,R0,inherit,0
+RB_flat3,2023,WX,16,CHASSIS,2,R0,inherit,0
+LF_wheel,2034,WF,17,CHASSIS,2,R0,inherit,0
+LF_housing,2035,WF,18,CHASSIS,2,R0,inherit,0
+LF_limiter0,2036,WF,19,CHASSIS,2,R0,inherit,0
+LF_tie0,2037,WF,20,CHASSIS,2,R0,inherit,0
+LF_flatplate0,2038,WF,21,CHASSIS,2,R0,inherit,0
+LF_jam0,2039,WF,22,CHASSIS,2,R0,inherit,0
+LF_limiter1,2040,WF,23,CHASSIS,2,R0,inherit,0
+LF_tie1,2041,WF,24,CHASSIS,2,R0,inherit,0
+LF_flatplate1,2042,WF,25,CHASSIS,2,R0,inherit,0
+LF_jam1,2043,WF,26,CHASSIS,2,R0,inherit,0
+LF_roof,2044,WF,27,CHASSIS,2,R0,inherit,0
+LF_shield,2045,WF,28,CHASSIS,2,R0,inherit,0
+RF_wheel,2046,WR,17,CHASSIS,2,R0,inherit,0
+RF_housing,2047,WR,18,CHASSIS,2,R0,inherit,0
+RF_limiter0,2048,WR,19,CHASSIS,2,R0,inherit,0
+RF_tie0,2049,WR,20,CHASSIS,2,R0,inherit,0
+RF_flatplate0,2050,WR,21,CHASSIS,2,R0,inherit,0
+RF_jam0,2051,WR,22,CHASSIS,2,R0,inherit,0
+RF_limiter1,2052,WR,23,CHASSIS,2,R0,inherit,0
+RF_tie1,2053,WR,24,CHASSIS,2,R0,inherit,0
+RF_flatplate1,2054,WR,25,CHASSIS,2,R0,inherit,0
+RF_jam1,2055,WR,26,CHASSIS,2,R0,inherit,0
+RF_roof,2056,WR,27,CHASSIS,2,R0,inherit,0
+RF_shield,2057,WR,28,CHASSIS,2,R0,inherit,0
+LB_wheel,2058,WB,17,CHASSIS,2,R0,inherit,0
+LB_housing,2059,WB,18,CHASSIS,2,R0,inherit,0
+LB_limiter0,2060,WB,19,CHASSIS,2,R0,inherit,0
+LB_tie0,2061,WB,20,CHASSIS,2,R0,inherit,0
+LB_flatplate0,2062,WB,21,CHASSIS,2,R0,inherit,0
+LB_jam0,2063,WB,22,CHASSIS,2,R0,inherit,0
+LB_limiter1,2064,WB,23,CHASSIS,2,R0,inherit,0
+LB_tie1,2065,WB,24,CHASSIS,2,R0,inherit,0
+LB_flatplate1,2066,WB,25,CHASSIS,2,R0,inherit,0
+LB_jam1,2067,WB,26,CHASSIS,2,R0,inherit,0
+LB_roof,2068,WB,27,CHASSIS,2,R0,inherit,0
+LB_shield,2069,WB,28,CHASSIS,2,R0,inherit,0
+RB_wheel,2070,WX,17,CHASSIS,2,R0,inherit,0
+RB_housing,2071,WX,18,CHASSIS,2,R0,inherit,0
+RB_limiter0,2072,WX,19,CHASSIS,2,R0,inherit,0
+RB_tie0,2073,WX,20,CHASSIS,2,R0,inherit,0
+RB_flatplate0,2074,WX,21,CHASSIS,2,R0,inherit,0
+RB_jam0,2075,WX,22,CHASSIS,2,R0,inherit,0
+RB_limiter1,2076,WX,23,CHASSIS,2,R0,inherit,0
+RB_tie1,2077,WX,24,CHASSIS,2,R0,inherit,0
+RB_flatplate1,2078,WX,25,CHASSIS,2,R0,inherit,0
+RB_jam1,2079,WX,26,CHASSIS,2,R0,inherit,0
+RB_roof,2080,WX,27,CHASSIS,2,R0,inherit,0
+RB_shield,2081,WX,28,CHASSIS,2,R0,inherit,0
+M69_LF_flange0_-22,2180,WF,29,CHASSIS,2,R0,inherit,0
+M69_LF_flange0_22,2181,WF,30,CHASSIS,2,R0,inherit,0
+M69_LF_pin0,2182,WF,31,CHASSIS,2,R0,inherit,0
+M69_LF_flange1_-22,2183,WF,32,CHASSIS,2,R0,inherit,0
+M69_LF_flange1_22,2184,WF,33,CHASSIS,2,R0,inherit,0
+M69_LF_pin1,2185,WF,34,CHASSIS,2,R0,inherit,0
+M69_RF_flange0_-22,2186,WR,29,CHASSIS,2,R0,inherit,0
+M69_RF_flange0_22,2187,WR,30,CHASSIS,2,R0,inherit,0
+M69_RF_pin0,2188,WR,31,CHASSIS,2,R0,inherit,0
+M69_RF_flange1_-22,2189,WR,32,CHASSIS,2,R0,inherit,0
+M69_RF_flange1_22,2190,WR,33,CHASSIS,2,R0,inherit,0
+M69_RF_pin1,2191,WR,34,CHASSIS,2,R0,inherit,0
+M69_LB_flange0_-22,2192,WB,29,CHASSIS,2,R0,inherit,0
+M69_LB_flange0_22,2193,WB,30,CHASSIS,2,R0,inherit,0
+M69_LB_pin0,2194,WB,31,CHASSIS,2,R0,inherit,0
+M69_LB_flange1_-22,2195,WB,32,CHASSIS,2,R0,inherit,0
+M69_LB_flange1_22,2196,WB,33,CHASSIS,2,R0,inherit,0
+M69_LB_pin1,2197,WB,34,CHASSIS,2,R0,inherit,0
+M69_RB_flange0_-22,2198,WX,29,CHASSIS,2,R0,inherit,0
+M69_RB_flange0_22,2199,WX,30,CHASSIS,2,R0,inherit,0
+M69_RB_pin0,2200,WX,31,CHASSIS,2,R0,inherit,0
+M69_RB_flange1_-22,2201,WX,32,CHASSIS,2,R0,inherit,0
+M69_RB_flange1_22,2202,WX,33,CHASSIS,2,R0,inherit,0
+M69_RB_pin1,2203,WX,34,CHASSIS,2,R0,inherit,0
+M69_LF_tube4,2204,WF,35,CHASSIS,2,R0,inherit,0
+M69_LF_flat4,2205,WF,36,CHASSIS,2,R0,inherit,0
+M69_LF_wn4,2206,WF,37,CHASSIS,2,R0,inherit,0
+M69_LF_up4,2207,WF,38,CHASSIS,2,R0,inherit,0
+M69_LF_tube5,2208,WF,39,CHASSIS,2,R0,inherit,0
+M69_LF_flat5,2209,WF,40,CHASSIS,2,R0,inherit,0
+M69_LF_wn5,2210,WF,41,CHASSIS,2,R0,inherit,0
+M69_LF_up5,2211,WF,42,CHASSIS,2,R0,inherit,0
+M69_RF_tube4,2212,WR,35,CHASSIS,2,R0,inherit,0
+M69_RF_flat4,2213,WR,36,CHASSIS,2,R0,inherit,0
+M69_RF_wn4,2214,WR,37,CHASSIS,2,R0,inherit,0
+M69_RF_up4,2215,WR,38,CHASSIS,2,R0,inherit,0
+M69_RF_tube5,2216,WR,39,CHASSIS,2,R0,inherit,0
+M69_RF_flat5,2217,WR,40,CHASSIS,2,R0,inherit,0
+M69_RF_wn5,2218,WR,41,CHASSIS,2,R0,inherit,0
+M69_RF_up5,2219,WR,42,CHASSIS,2,R0,inherit,0
+M69_LB_tube4,2220,WB,35,CHASSIS,2,R0,inherit,0
+M69_LB_flat4,2221,WB,36,CHASSIS,2,R0,inherit,0
+M69_LB_wn4,2222,WB,37,CHASSIS,2,R0,inherit,0
+M69_LB_up4,2223,WB,38,CHASSIS,2,R0,inherit,0
+M69_LB_tube5,2224,WB,39,CHASSIS,2,R0,inherit,0
+M69_LB_flat5,2225,WB,40,CHASSIS,2,R0,inherit,0
+M69_LB_wn5,2226,WB,41,CHASSIS,2,R0,inherit,0
+M69_LB_up5,2227,WB,42,CHASSIS,2,R0,inherit,0
+M69_RB_tube4,2228,WX,35,CHASSIS,2,R0,inherit,0
+M69_RB_flat4,2229,WX,36,CHASSIS,2,R0,inherit,0
+M69_RB_wn4,2230,WX,37,CHASSIS,2,R0,inherit,0
+M69_RB_up4,2231,WX,38,CHASSIS,2,R0,inherit,0
+M69_RB_tube5,2232,WX,39,CHASSIS,2,R0,inherit,0
+M69_RB_flat5,2233,WX,40,CHASSIS,2,R0,inherit,0
+M69_RB_wn5,2234,WX,41,CHASSIS,2,R0,inherit,0
+M69_RB_up5,2235,WX,42,CHASSIS,2,R0,inherit,0
+M69_LF_joined,2236,WF,43,CHASSIS,2,R0,inherit,0
+M69_RF_joined,2237,WR,43,CHASSIS,2,R0,inherit,0
+M69_LB_joined,2238,WB,43,CHASSIS,2,R0,inherit,0
+M69_RB_joined,2239,WX,43,CHASSIS,2,R0,inherit,0
+M69_R-1,2255,R0,3,CHASSIS,1,-,inherit,0
+M69_R1,2256,R0,4,CHASSIS,1,-,inherit,0
+P9_L_nose00_captive,2257,PN,47,CLOSURE,6,DB PR UP,inherit,0
+P9_L_nose01_captive,2258,PN,48,CLOSURE,6,DB PR UP,inherit,0
+P9_L_rail,2259,PR,1,CLOSURE,3,WB WF WR WX,inherit,0
+P9_L_tail00_captive,2260,PT,17,CLOSURE,4,PR,inherit,0
+P9_L_tail01_captive,2261,PT,18,CLOSURE,4,PR,inherit,0
+P9_R_nose00_captive,2262,PN,49,CLOSURE,6,DB PR UP,inherit,0
+P9_R_nose01_captive,2263,PN,50,CLOSURE,6,DB PR UP,inherit,0
+P9_R_rail,2264,PR,2,CLOSURE,3,WB WF WR WX,inherit,0
+P9_R_tail00_captive,2265,PT,19,CLOSURE,4,PR,inherit,0
+P9_R_tail01_captive,2266,PT,20,CLOSURE,4,PR,inherit,0
+W9_L_nose_door,2267,PN,51,CLOSURE,6,DB PR UP,inherit,0
+W9_R_nose_door,2268,PN,52,CLOSURE,6,DB PR UP,inherit,0
+G74_L0_boss,2269,PR,3,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L0_liner,2270,PR,4,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L0_seat,2271,PR,5,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L0_inner,2272,PR,6,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L0_flush,2273,PR,7,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L1_boss,2274,PR,8,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L1_liner,2275,PR,9,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L1_seat,2276,PR,10,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L1_inner,2277,PR,11,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L1_flush,2278,PR,12,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L2_boss,2279,PR,13,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L2_liner,2280,PR,14,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L2_seat,2281,PR,15,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L2_inner,2282,PR,16,CLOSURE,3,WB WF WR WX,inherit,0
+G74_L2_flush,2283,PR,17,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R0_boss,2284,PR,18,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R0_liner,2285,PR,19,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R0_seat,2286,PR,20,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R0_inner,2287,PR,21,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R0_flush,2288,PR,22,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R1_boss,2289,PR,23,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R1_liner,2290,PR,24,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R1_seat,2291,PR,25,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R1_inner,2292,PR,26,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R1_flush,2293,PR,27,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R2_boss,2294,PR,28,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R2_liner,2295,PR,29,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R2_seat,2296,PR,30,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R2_inner,2297,PR,31,CLOSURE,3,WB WF WR WX,inherit,0
+G74_R2_flush,2298,PR,32,CLOSURE,3,WB WF WR WX,inherit,0
