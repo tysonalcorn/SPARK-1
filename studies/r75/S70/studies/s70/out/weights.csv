@@ -1,0 +1,10 @@
+scope,kg,assumptions,release
+vehicle,127.6856787832045,S69 no test load or offboard equipment,0
+rail,0.13621464,G74 exact net over B44 joined six,0
+head,0.19503607907224826,L51 minus parked L50,0
+D70 hardware and print,0.09813479406271927,no lead mass inferred from solid jacket gauge,0
+tab cut,-0.026396115930114872,assume original material present at 1.27 g per cm3,0
+EE74 gross,0.7332884843,uncertain split of old 0.8 kg host burden,0
+allocated,128.08866818040937,only if host kit and all hub hardware fit previous 800 g and removed skin mass was present,0
+uncredited,128.8483527806395,retire no old mass and take no panel relief. Potential duplicate burden not a second device,0
+growth,131.0541327806395,"alternative including S69 relay/cuff/head allowances once. No independent restraint, final loom or service equipment",0

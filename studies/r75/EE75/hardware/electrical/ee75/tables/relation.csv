@@ -1,0 +1,110 @@
+code,stage,S70,decision,release
+P01,P,63-E-COMP-01 smaller bench variant,no vehicle total increment,0
+X01,alt,63-E-COMP-01 vehicle,no vehicle total increment,0
+P02,P,unallocated or shared need,no vehicle total increment,0
+payload/COMP-03,P,63-E-COMP-03,no vehicle total increment,0
+P03,P,unallocated or shared need,no vehicle total increment,0
+payload/COMP-05,S,63-E-COMP-05,no vehicle total increment,0
+payload/COMP-06,S,63-E-COMP-06,no vehicle total increment,0
+payload/SENS-01,S,63-E-SENS-01,no vehicle total increment,0
+payload/SENS-02,S,63-E-SENS-02,no vehicle total increment,0
+payload/SENS-04,S,63-E-SENS-04,no vehicle total increment,0
+payload/SENS-08,S,63-E-SENS-08,no vehicle total increment,0
+payload/SENS-09,S,63-E-SENS-09,no vehicle total increment,0
+U4,S,73-U4,no vehicle total increment,0
+U6,S,Pololu3415,no vehicle total increment,0
+U7,S,Pololu3415,no vehicle total increment,0
+L44/L44-062,H,50-L44-062,no vehicle total increment,0
+L44/L44-063,H,50-L44-063,no vehicle total increment,0
+L44/L44-064,H,Pico4864,no vehicle total increment,0
+L44/L44-065,H,50-L44-065,no vehicle total increment,0
+L44/L44-066,H,50-L44-066,no vehicle total increment,0
+L44/L44-067,H,50-L44-067,no vehicle total increment,0
+L44/L44-068,H,50-L44-068,no vehicle total increment,0
+L44/L44-069,H,50-L44-069,no vehicle total increment,0
+L44/L44-087,H,Pico4864,no vehicle total increment,0
+L44/L44-088,H,50-L44-088,no vehicle total increment,0
+L44/L44-089,H,50-L44-089,no vehicle total increment,0
+L44/L44-090,H,ISO7720FDR,no vehicle total increment,0
+L44/L44-091,H,50-L44-091,no vehicle total increment,0
+L44/L44-092,H,50-L44-092,no vehicle total increment,0
+L44/L44-093,H,50-L44-093,no vehicle total increment,0
+L44/L44-094,H,50-L44-094,no vehicle total increment,0
+L44/L44-095,H,50-L44-095,no vehicle total increment,0
+L44/L44-096,H,50-L44-096,no vehicle total increment,0
+L44/L44-097,H,50-L44-097,no vehicle total increment,0
+L44/L44-098,H,50-L44-098,no vehicle total increment,0
+L44/L44-099,H,50-L44-099,no vehicle total increment,0
+L44/L44-100,H,50-L44-100,no vehicle total increment,0
+L44/L44-101,H,50-L44-101,no vehicle total increment,0
+L44/L44-102,H,50-L44-102,no vehicle total increment,0
+L44/L44-103,H,50-L44-103,no vehicle total increment,0
+L44/L44-104,H,50-L44-104,no vehicle total increment,0
+L44/L44-105,H,50-L44-105,no vehicle total increment,0
+L44/L44-106,H,50-L44-106,no vehicle total increment,0
+L44/L44-107,H,50-L44-107,no vehicle total increment,0
+L44/L44-108,H,50-L44-108,no vehicle total increment,0
+L44/L44-109,H,50-L44-109,no vehicle total increment,0
+L44/L44-110,H,50-L44-110,no vehicle total increment,0
+L44/L44-111,H,50-L44-111,no vehicle total increment,0
+L44/L44-112,H,50-L44-112,no vehicle total increment,0
+L44/L44-113,retired,"unallocated retired, no vehicle addition",no vehicle total increment,0
+J01,H,EE74/J01,no vehicle total increment,0
+J02,H,EE74/J02,no vehicle total increment,0
+J03,H,EE74/J03,no vehicle total increment,0
+J04,H,EE74/J04,no vehicle total increment,0
+J05,fixture,unallocated or shared need,no vehicle total increment,0
+J06,H,50-L48-238,no vehicle total increment,0
+J07,H,L51-030,no vehicle total increment,0
+J08,P,unallocated or shared need,no vehicle total increment,0
+R1,R,EE74/R1,no vehicle total increment,0
+R2,R,EE74/R2,no vehicle total increment,0
+R3,R,EE74/R3,no vehicle total increment,0
+R4,R,73-R-integration,no vehicle total increment,0
+R5,R,EE74/R5,no vehicle total increment,0
+R6,R,EE74/R6,no vehicle total increment,0
+R7,R,EE74/R7,no vehicle total increment,0
+F1,fixture,unallocated or shared need,no vehicle total increment,0
+F0,fixture,unallocated or shared need,no vehicle total increment,0
+F2,fixture,unallocated or shared need,no vehicle total increment,0
+A1,A,73-U10 one variant,no vehicle total increment,0
+A2,A,73-U11 alternative for analog fixture,no vehicle total increment,0
+A3,A,unallocated or shared need,no vehicle total increment,0
+A4,A,unallocated or shared need,no vehicle total increment,0
+A11,A,unallocated or shared need,no vehicle total increment,0
+payload/USB-04,A,63-E-USB-04,no vehicle total increment,0
+U8,A,73-U8,no vehicle total increment,0
+U9,A,73-U9,no vehicle total increment,0
+U12,A,73-U12 replaces isolator for evaluation,no vehicle total increment,0
+A5,A,unallocated or shared need,no vehicle total increment,0
+A6,A,unallocated or shared need,no vehicle total increment,0
+A7,A,unallocated or shared need,no vehicle total increment,0
+A8,A,unallocated or shared need,no vehicle total increment,0
+A9,A,unallocated or shared need,no vehicle total increment,0
+A10,A,unallocated or shared need,no vehicle total increment,0
+power/S265,reserve,unallocated or shared need,no vehicle total increment,0
+power/S272,unrated,unallocated or shared need,no vehicle total increment,0
+power/S273,unrated,unallocated or shared need,no vehicle total increment,0
+power/S274,unrated,unallocated or shared need,no vehicle total increment,0
+power/S275,unrated,unallocated or shared need,no vehicle total increment,0
+power/R4,unrated,unallocated or shared need,no vehicle total increment,0
+B2,reserve,unallocated or shared need,no vehicle total increment,0
+B3,reserve,unallocated or shared need,no vehicle total increment,0
+U1,alternateDC,73-U1,no vehicle total increment,0
+U2,alternateDC,73-U2,no vehicle total increment,0
+U3,alternateDC,73-U3,no vehicle total increment,0
+X02,alt,unallocated or shared need,no vehicle total increment,0
+F3,fixture,unallocated or shared need,no vehicle total increment,0
+K1,desk,unallocated or shared need,no vehicle total increment,0
+K2,desk,unallocated or shared need,no vehicle total increment,0
+K3,desk,unallocated or shared need,no vehicle total increment,0
+K4,desk,unallocated or shared need,no vehicle total increment,0
+K5,desk,unallocated or shared need,no vehicle total increment,0
+A13,A,unallocated or shared need,no vehicle total increment,0
+A14,A,unallocated or shared need,no vehicle total increment,0
+J09,H,L51-030,no vehicle total increment,0
+J10,H,D70 physical support open,no vehicle total increment,0
+F4,fixture,unallocated or shared need,no vehicle total increment,0
+R8,R,unallocated or shared need,no vehicle total increment,0
+J11,fixture,unallocated or shared need,no vehicle total increment,0
+K6,desk,unallocated or shared need,no vehicle total increment,0

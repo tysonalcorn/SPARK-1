@@ -1,0 +1,10 @@
+frozen keeper overlaps at 4.2 mm 0 /8
+stock_old_rail keeper overlaps at 4.2 mm 8 /8
+stock_bore_compare keeper overlaps at 4.2 mm 8 /8
+G74 positive at +/-0.05 mm 64 /64, signed travel window 0.300 mm
+NBK_fresh positive at +/-0.05 mm 64 /64, signed travel window 0.350 mm
+NBK_unmodified positive at +/-0.05 mm 48 /64, signed travel window -0.200 mm
+Accu_6thread positive at +/-0.05 mm 0 /64, signed travel window -2.200 mm
+20 sets reproduced. Fresh backing at +/-0.10 mm has no robust travel setting (signed width -0.100 mm).
+Local section modulus 9041.69 to 8100.77 mm^3 (-10.41%).
+9/27 paired beam cases increased peak stress, maximum increase 6.81%. Verify local bore and keeper tolerances, preload and fatigue separately. No hardware release.

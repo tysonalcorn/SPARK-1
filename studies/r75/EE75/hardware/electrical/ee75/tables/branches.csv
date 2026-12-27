@@ -1,0 +1,7 @@
+grant,scope,local_pair,witness,physical_blank,required,energized,release
+C,eye USB and opaque shutter,CRa / CRb,CLp / CLn,P05,eye shutter,0,0
+D,depth USB and opaque shutter,DRa / DRb,DLp / DLn,P03,RGB-D shutter,0,0
+M,mic VDD clocks and data,MRa / MRb,MLp / MLn,P06 and M5,hardware microphone switch,0,0
+V,VGA with DDC,VRa / VRb,VLp / VLn,V1,owner mirror or extend,0,0
+H,host device USB,HRa / HRb,HLp / HLn,H1,each input session,0,0
+X,private Ethernet cable,XRa / XRb,XLp / XLn,X1,owner selected read-only snapshot,0,0

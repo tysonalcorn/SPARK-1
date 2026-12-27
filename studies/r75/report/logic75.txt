@@ -1,0 +1,6 @@
+Six requests, 24 distinct request/witness labels, seven blank labels.
+384 static rows. Six eligible edges, 36/36 single-low vetoes, zero actual permits.
+15/15 pairwise profile swaps leave all per-request results unchanged.
+No joint requests, proof misrouting, common-supply fault or timed reset tested.
+16 separate connector cases. H0 alone flags dock ID even with V1/H1/X1 absent.
+Each downstream risk appears in 4/16 cases. No measured exposure or isolation proof.

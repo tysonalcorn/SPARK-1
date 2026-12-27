@@ -1,0 +1,218 @@
+lot,kind,item,required,unit,order_units,cc,low,high,lines,linked_needs,release
+M6-head,stock_reference,M6x70 head only,4,ea,4,USD,2.12,2.12,50-L50-354,prior head tier retained,0
+M6-flat,requirement,M6 12 x 1.6 washer,24,ea,TBD,TBD,TBD,TBD,63-S9 72-flat,"Stock proxy now in G75. Fit, retention and actual material open only",0
+M6-tubes,requirement,"Vertical clamp tubes, confirm common specification",24,ea,TBD,TBD,TBD,TBD,63-S11 72-tube,"Stock proxy now in G75. Fit, retention and actual material open only",0
+63-S18,stock_reference,BOOANT 48V 30Ah 13S6P 50G pack bundle,2,ea,2,USD,1299.98,1299.98,63-S18,,0
+RSD200C24,stock_reference,MEAN WELL RSD-200C-24,2,ea,2,USD,298.02,298.02,63-S19 63-S20,,0
+63-S21,stock_reference,RSD-100C-5,1,ea,1,USD,97.89,97.89,63-S21,,0
+63-S22,stock_reference,RSD-200C-48,1,ea,1,USD,116.3,116.3,63-S22,,0
+63-S23,stock_reference,Murata MPQ700-50V14-D48NBMC for arm alone,1,ea,1,USD,96.73,96.73,63-S23,,0
+63-S25,stock_reference,ABB OTDC32F2,2,ea,2,USD,190.92,190.92,63-S25,,0
+63-S26,stock_reference,REC Precharge V3.1,2,ea,2,USD,198.0,198.0,63-S26,,0
+63-S27,stock_reference,KLKR030.T,2,ea,2,USD,65.72,65.72,63-S27,,0
+63-S28,stock_reference,USCC1,2,ea,2,USD,115.72,115.72,63-S28,,0
+63-S29,stock_reference,ODrive Regen Clamp,2,ea,2,USD,178.0,178.0,63-S29,,0
+63-S30,stock_reference,RSD-150C-24,1,ea,1,USD,98.8,98.8,63-S30,,0
+63-S31,requirement,two cassette anti-drop paths and monitored interlock,2,ea,TBD,TBD,TBD,TBD,63-S31,,0
+63-S33,requirement,branch wiring and independent motion isolation with feedback,1,ea,TBD,TBD,TBD,TBD,63-S33,73-R-contact,0
+63-S34,requirement,"harness strain relief, polarity and shield qualification",1,ea,TBD,TBD,TBD,TBD,63-S34,,0
+63-S35,requirement,latched undervoltage and hardware current supervisors,2,ea,TBD,TBD,TBD,TBD,63-S35,,0
+63-S36,requirement,"precharge inhibit, discharge and proved reset",2,ea,TBD,TBD,TBD,TBD,63-S36,,0
+63-S37,requirement,DC-rated fuse coordination/holder upgrade,2,ea,TBD,TBD,TBD,TBD,63-S37,73-R-coupling,0
+63-S38,requirement,reverse current isolation and absorber resistor qualification,2,ea,TBD,TBD,TBD,TBD,63-S38,,0
+63-S39,requirement,"24 V redundant brake cut, branch fuses and supervision",1,ea,TBD,TBD,TBD,TBD,63-S39,,0
+63-S40,requirement,"thermal seat, cooling, control sockets, cable exits",1,ea,TBD,TBD,TBD,TBD,63-S40,73-R-power 73-R-air,0
+63-S41,requirement,stow arrest and independent capture with proven release,1,ea,TBD,TBD,TBD,TBD,63-S41,73-R-stow,0
+63-S42,requirement,"auxiliary converters, charge cover interlock and service gauges",1,ea,TBD,TBD,TBD,TBD,63-S42,,0
+63-S45,stock_reference,Upper table PID14480,1,ea,1,USD,302.09,302.09,63-S45,,0
+63-S46,stock_reference,Web stock with stop,1,ea,1,USD,55.26,55.26,63-S46,,0
+63-S47,stock_reference,Foot stock,4,ea,4,USD,24.50,24.50,63-S47,,0
+63-S48,stock_reference,Fastener locks #6527,4,ea,TBD,USD,0.96,0.96,63-S48,,0
+63-S49,stock_reference,M5x60 cap,4,ea,4,USD,1.80,1.80,63-S49,,0
+63-S50,stock_reference,M5x16 countersunk,14,ea,14,USD,2.66,2.66,63-S50,,0
+63-S51,stock_reference,M4x25 cap,6,ea,6,USD,0.90,0.90,63-S51,,0
+63-S52,stock_reference,M3x10 DIN7991,2,ea,2,USD,4.66,4.66,63-S52,,0
+C-pair,machining,"C1 and C-1 only, retain 2 of 4 prior rail allowances",2,ea,TBD,USD,90,225,63-S53,Setups might not scale with count,0
+63-S54,machining,tray + hanger set,TBD,basis,TBD,USD,180,450,63-S54,,0
+63-S55,machining,"upper table, web, bars, post and foot setup",TBD,basis,TBD,USD,360,900,63-S55,,0
+63-S56,machining,"Upper inspection only, excludes G75 lower work",TBD,basis,TBD,USD,180,450,63-S56,,0
+63-S57,material,26 panel allowance,4,basis,TBD,USD,91.96,91.96,63-S57,L51/L51-384 G74/nose,0
+63-S64,requirement,"Gripper, custom arm mechanics, fall restraint and force feedback beyond payload drive indices",TBD,ea,TBD,TBD,TBD,TBD,63-S64,,0
+63-S65,requirement,Residual head UI beyond itemized stationary head BOM,TBD,ea,TBD,TBD,TBD,TBD,63-S65,73-R-eye,0
+63-S66,requirement,"Other body mounts, skin, tray and approved cable",TBD,ea,TBD,TBD,TBD,TBD,63-S66,,0
+63-S67,requirement,"Additional room capture, privacy and export items beyond USB and sensor lots",TBD,ea,TBD,TBD,TBD,TBD,63-S67,,0
+63-S122,requirement,Independent primary retention beyond offset sector guard,TBD,ea,TBD,TBD,TBD,TBD,63-S122,,0
+63-S123,requirement,Independent wheel-side modulation and braking with non-common torque path,TBD,ea,TBD,TBD,TBD,TBD,63-S123,73-R-coils,0
+63-S124,requirement,Positive locks on secondary and wheel joints,TBD,ea,TBD,TBD,TBD,TBD,63-S124,72-safety,0
+63-S127,requirement,Landed charges beyond line pricing,TBD,ea,TBD,TBD,TBD,TBD,63-S127,,0
+63-G-ears,requirement,14 mm seat washer and retention,8,ea,TBD,TBD,TBD,TBD,63-G-ears,,0
+63-E-R4,stock_reference,G9KB-1A DC24 PCB substitution,4,ea,4,USD,207.04,207.04,63-E-R4,,0
+63-E-I21,stock_reference,DDR-30L-24,1,ea,1,USD,27.6,27.6,63-E-I21,,0
+63-E-COMP-01,stock_reference,Raspberry Pi 5 8GB,1,ea,1,USD,175.0,175.0,63-E-COMP-01,,0
+63-E-COMP-03,stock_reference,Raspberry Pi Active Cooler,1,ea,1,USD,5.0,5.0,63-E-COMP-03,,0
+63-E-COMP-05,stock_reference,Raspberry Pi standard M.2 HAT+,1,ea,1,USD,12.0,12.0,63-E-COMP-05,,0
+63-E-COMP-06,stock_reference,Raspberry Pi 1TB NVMe,1,ea,1,USD,145.0,145.0,63-E-COMP-06,,0
+63-E-CLOCK,requirement,Sync and floor identity,TBD,ea,TBD,TBD,TBD,TBD,63-E-CLOCK,,0
+63-E-SENS-01,stock_reference,RealSense D455 RGB-D,1,ea,1,USD,499.0,499.0,63-E-SENS-01,,0
+63-E-SENS-02,stock_reference,SLAMTEC RPLIDAR C1,2,ea,2,USD,143.84,143.84,63-E-SENS-02,,0
+63-E-SENS-04,requirement,C1 interface and isolated power loom,1,ea,TBD,TBD,TBD,TBD,63-E-SENS-04,,0
+63-E-SENS-08,requirement,Perimeter contact edges and independent person protection,TBD,ea,TBD,TBD,TBD,TBD,63-E-SENS-08,,0
+63-E-SENS-09,requirement,RGB-D physical shutter state and active lamp,1,ea,TBD,TBD,TBD,TBD,63-E-SENS-09,,0
+63-E-USB-02,requirement,Self-plug cable and positive stow sensor,1,ea,TBD,TBD,TBD,TBD,63-E-USB-02,,0
+63-E-USB-04,stock_reference,HID microcontroller,1,ea,1,USD,9.95,9.95,63-E-USB-04,,0
+63-E-S,stock_reference,Leadshine HJ2-90F101D24-BK-EC,1,ea,1,USD,859,859,63-E-S,,0
+63-E-E,stock_reference,Leadshine HJ2-80F101D24-BK-EC,1,ea,1,USD,799,799,63-E-E,,0
+63-E-W,stock_reference,Leadshine HJ2-52H101D24-BK-EC,1,ea,1,USD,669,669,63-E-W,,0
+63-P6,requirement,"Interlock boards, switching and wire rating beyond R4 and I21",1,ea,TBD,TBD,TBD,TBD,63-P6,,0
+72-loc,requirement,5.995 x 10 gauge,8,ea,TBD,TBD,TBD,TBD,72-loc,,0
+50-L48-011,stock_reference,7/8 square 6061-T6511 x 36in,2,blank,1,USD,25.53,25.53,50-L48-011,,0
+50-L48-012,stock_reference,M5 x 16 12.9 6522,4,each,4,USD,0.56,0.56,50-L48-012,,0
+50-L47-013,requirement,5.3 x 12 x 1.6,4,required,TBD,TBD,TBD,TBD,50-L47-013,,0
+50-L44-014,requirement,Locking hardware and retained installation aid,1,required,TBD,TBD,TBD,TBD,50-L44-014,,0
+50-L44-062,stock_reference,Adafruit MEMS mic,4,ea,4,USD,27.80,27.80,50-L44-062,,0
+50-L44-063,stock_reference,Adafruit 40 mm speaker,1,ea,1,USD,4.95,4.95,50-L44-063,,0
+Pico4864,stock_reference,Pico #4864 for separate functions,2,ea,2,USD,8.00,8.00,50-L44-064 50-L44-087,,0
+50-L44-065,stock_reference,Physical mute,1,ea,1,USD,5.36,5.36,50-L44-065,,0
+50-L44-066,stock_reference,Clock buffer,1,ea,1,USD,1.534,1.534,50-L44-066,,0
+50-L44-067,stock_reference,Adafruit MAX98357A,1,ea,1,USD,5.95,5.95,50-L44-067,,0
+50-L44-068,stock_reference,Switched indicator,1,ea,1,USD,0.336,0.336,50-L44-068,,0
+50-L44-069,requirement,1 kΩ resistors for independent amber lamp branches,3,ea,TBD,TBD,TBD,TBD,50-L44-069,,0
+50-L48-070,requirement,"head watchdog, regulated yaw signal, privacy gap, protection and local isolation",TBD,set,TBD,TBD,TBD,TBD,50-L48-070,,0
+50-L48-072,requirement,"Gaze flex and rotor clamps, local control links",TBD,set,TBD,TBD,TBD,TBD,50-L48-072,,0
+ISO7720FDR,stock_reference,ISO7720FDR two positions,2,ea,2,USD,4.220,4.220,50-L44-073 50-L44-090,,0
+50-L44-074,stock_reference,TPS2553DBVR-1,2,ea,2,USD,2.726,2.726,50-L44-074,,0
+50-L44-075,stock_reference,TPS22917DBVR,2,ea,2,USD,1.074,1.074,50-L44-075,,0
+50-L44-076,stock_reference,TXU0101DBVR,2,ea,2,USD,1.384,1.384,50-L44-076,,0
+50-L44-077,stock_reference,TI ISO7731FDBQR,1,ea,1,USD,2.500,2.500,50-L44-077,,0
+50-L44-078,stock_reference,TI SN74AHCT1G126DBVR,2,ea,2,USD,0.260,0.260,50-L44-078,,0
+50-L44-079,stock_unpriced,WAGO 221-412 individual retained service splices candidate only,8,ea,TBD,TBD,TBD,TBD,50-L44-079,,0
+50-L44-088,stock_reference,"Adafruit 1374, AT42QT1010",1,ea,1,USD,5.95,5.95,50-L44-088,,0
+50-L44-089,stock_reference,Adafruit 1586 24 RGB NeoPixel Ring,1,ea,1,USD,16.95,16.95,50-L44-089,,0
+50-L44-091,stock_reference,"Arducam UB0234 OV2710 M12, require no microphone",1,ea,1,USD,34.99,34.99,50-L44-091,,0
+50-L44-092,stock_reference,Adafruit 4202 3 mm lamp pack,3,yellow lamp,1,USD,2.95,2.95,50-L44-092,,0
+50-L44-093,stock_reference,Adafruit 482 latching green button,1,ea,1,USD,4.95,4.95,50-L44-093,,0
+50-L44-094,stock_reference,FEETECH FS0403-FB,2,ea,2,USD,29.62,29.62,50-L44-094,,0
+50-L44-095,stock_reference,M0304BU,4,ea,4,USD,5.52,5.52,50-L44-095,,0
+50-L44-096,requirement,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,ea,TBD,TBD,TBD,TBD,50-L44-096,,0
+50-L44-097,requirement,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,ea,TBD,TBD,TBD,TBD,50-L44-097,,0
+50-L44-098,stock_reference,Worldsemi WS2812B-2020-V6,56,ea,12,USD,4.4580,4.4580,50-L44-098,,0
+50-L44-099,stock_reference,Samsung CL05B104KO5NNNC,56,ea,1,USD,0.2400,0.2400,50-L44-099,,0
+50-L44-100,stock_reference,UNI-ROYAL 0402WGF3300TCE,1,ea,1,USD,0.1000,0.1000,50-L44-100,,0
+50-L44-101,stock_reference,UNI-ROYAL 0402WGF4702TCE,1,ea,1,USD,0.1700,0.1700,50-L44-101,,0
+50-L44-102,stock_reference,Texas Instruments SN74HCS74PWR,1,ea,1,USD,0.3351,0.3351,50-L44-102,,0
+50-L44-103,stock_reference,Texas Instruments TLV803EA43DBZR,1,ea,1,USD,0.5633,0.5633,50-L44-103,,0
+50-L44-104,stock_reference,Texas Instruments TPS22918DBVR,1,ea,1,USD,1.7215,1.7215,50-L44-104,,0
+50-L44-105,stock_reference,Samsung CL10B104KO8NNNC,3,ea,1,USD,0.1280,0.1280,50-L44-105,,0
+50-L44-106,stock_reference,Samsung CL10B105KA8NNNC,1,ea,1,USD,0.0830,0.0830,50-L44-106,,0
+50-L44-107,stock_reference,TDK C1608C0G1H102J080AA,1,ea,1,USD,0.15,0.15,50-L44-107,,0
+50-L44-108,stock_reference,Yageo RC0603FR-0710KL,1,ea,1,USD,0.1700,0.1700,50-L44-108,,0
+50-L44-109,stock_reference,Yageo RC0603FR-0747KL,1,ea,1,USD,0.2200,0.2200,50-L44-109,,0
+50-L44-110,stock_reference,Yageo RC0603FR-07100KL,1,ea,1,USD,0.1800,0.1800,50-L44-110,,0
+50-L44-111,stock_reference,Yageo RC0603FR-07100RL,1,ea,1,USD,0.2100,0.2100,50-L44-111,,0
+50-L44-112,stock_reference,Yageo RC0603FR-072K2L,3,ea,1,USD,0.1600,0.1600,50-L44-112,,0
+50-L48-114,stock_reference,Pololu 5671 D42V110F5,2,ea,2,USD,139.90,139.90,50-L48-114,,0
+50-L48-115,stock_reference,Adafruit 1967 assembled pan/tilt kit,1,kit,1,USD,18.95,18.95,50-L48-115,,0
+50-L48-116,stock_reference,Flexible stem with integral tip,11.152,g,1,USD,38.03,38.03,50-L48-116,,0
+50-L48-123,requirement,"Post, gusset and foundation joint verification",4,ends,TBD,TBD,TBD,TBD,50-L48-123,,0
+50-L50-154,stock_unpriced,Nord-Lock NL6,4,pair,4,TBD,TBD,TBD,50-L50-154,,0
+50-L50-155,requirement,M6 full height AF10 matched proof nuts,4,ea,TBD,TBD,TBD,TBD,50-L50-155,,0
+50-L48-238,stock_unpriced,ISOW1412 x two stations,2,ea,2,TBD,TBD,TBD,50-L48-238,,0
+50-L48-239,stock_unpriced,TI TS3USBA225,1,ea,1,TBD,TBD,TBD,50-L48-239,,0
+50-L48-258,requirement,Main tube rail and deck terminations additional hardware lot,1,ea,TBD,TBD,TBD,TBD,50-L48-258,,0
+50-L48-259,requirement,Transport retention and second load path,1,ea,TBD,TBD,TBD,TBD,50-L48-259,,0
+50-L48-260,requirement,"Positive connector, rung lock and anti-rotation key retention set",1,ea,TBD,TBD,TBD,TBD,50-L48-260,,0
+50-L48-291,requirement,Bore seals and split conduit,1,ea,TBD,TBD,TBD,TBD,50-L48-291,,0
+50-L48-292,requirement,Guard and passive parked interlock,1,ea,TBD,TBD,TBD,TBD,50-L48-292,,0
+50-L48-300,requirement,Link card 66 x 57,1,ea,TBD,TBD,TBD,TBD,50-L48-300,,0
+50-L48-301,requirement,8mm standoff with M2.5x5 each side,4,ea,TBD,TBD,TBD,TBD,50-L48-301,,0
+50-L48-302,requirement,Stationary USB isolatable downstream port and protected RS485 board,1,ea,TBD,TBD,TBD,TBD,50-L48-302,,0
+50-L48-303,requirement,Rotor rails 24 V x2 with separate cutoff and current limits,1,ea,TBD,TBD,TBD,TBD,50-L48-303,,0
+50-L49-320,requirement,DIN 7349 6.4 x 17 x 3,4,ea,4,TBD,TBD,TBD,50-L49-320,,0
+50-L49-321,requirement,Steel bush 9.96 / 6.8 x 20,4,ea,TBD,TBD,TBD,TBD,50-L49-321,,0
+50-L50-351,requirement,Top stop OD42 ID25.2 x2,1,ea,TBD,TBD,TBD,TBD,50-L50-351,,0
+50-L50-353,requirement,Tube seats 14.5 x 6.8 x 21,4,ea,TBD,TBD,TBD,TBD,50-L50-353,,0
+50-L50-355,stock_reference,M6 x 16 socket cap 6539,6,ea,6,USD,0.96,0.96,50-L50-355,,0
+50-L50-356,requirement,M4 x 12 countersunk roof,6,ea,TBD,TBD,TBD,TBD,50-L50-356,,0
+50-L50-357,stock_reference,Vital Parts HFF-M4-90-S7-ALU,6,ea,6,GBP,15.12,15.12,50-L50-357,,0
+50-L50-358,stock_reference,M4 x 16 socket cap 6509,6,ea,6,USD,0.78,0.78,50-L50-358,,0
+50-bundle,material,L51 stationary material pool,1,basis,TBD,USD,600,1367,L51-material,L51/L51-382 L51/L51-383,0
+50-shop,machining,"L51 stationary operations, 20.5 or 43 hours",1,basis,TBD,USD,1230,3870,L51-shop,,0
+73-D1,stock_reference,Pilz 750104 PNOZ s4,2,ea,2,USD,1131.02,1131.02,73-D1,,0
+73-D2,stock_reference,Phoenix 2702375 SP,4,ea,4,USD,2077.08,2077.08,73-D2,,0
+73-D3,stock_unpriced,ifm IE5328 PNP NO,8,ea,8,TBD,TBD,TBD,73-D3,,0
+73-U1,stock_reference,Pololu D36V50F12 4095,1,ea,1,USD,44.95,44.95,73-U1,,0
+73-U2,stock_reference,Geekworm Pi5-5V5APD terminal model,1,ea,1,USD,16.5,16.5,73-U2,,0
+73-U3,stock_unpriced,20 cm USB-C C 5A E-marked lead,1,ea,1,TBD,TBD,TBD,73-U3,,0
+73-U4,stock_reference,Adafruit BNO085 4754,1,ea,1,USD,29.5,29.5,73-U4,63-E-SENS-05,0
+Pololu3415,stock_reference,Pololu 3415 VL53L1X,8,ea,8,USD,168.88,168.88,73-U6 73-U7,63-E-SENS-06 63-E-SENS-07,0
+73-U8,stock_reference,Coolgear CG-4MGDU3MLR2,1,ea,1,USD,137.99,137.99,73-U8,,0
+73-U9,stock_reference,Plugable USB3-E1000,1,ea,1,USD,19.95,19.95,73-U9,63-E-USB-06,0
+73-U10,stock_unpriced,Satechi ST-UCMBAK,1,ea,1,TBD,TBD,TBD,73-U10,63-E-USB-01,0
+73-U11,stock_unpriced,INOGENI VGA2USB3,1,ea,1,TBD,TBD,TBD,73-U11,63-E-USB-03,0
+73-U12,stock_unpriced,TI ISO6721F two-domain isolator,1,ea,1,TBD,TBD,TBD,73-U12,63-E-USB-05,0
+73-U13,stock_unpriced,PEM FHS-M3-10,4,ea,4,TBD,TBD,TBD,73-U13,,0
+73-R-panel,requirement,"2 mm subplate, four C24 holes",1,ea,TBD,TBD,TBD,TBD,73-R-panel,,0
+73-R-backer,requirement,"2.5 mm deck, spine and four restraints with returns",1,ea,TBD,TBD,TBD,TBD,73-R-backer,,0
+73-R-nut,requirement,M3 locking nuts,8,ea,TBD,TBD,TBD,TBD,73-R-nut,,0
+73-R-stud,requirement,M3x16 plus 7 mm standoff,4,ea,TBD,TBD,TBD,TBD,73-R-stud,,0
+73-R-integration,requirement,"Carrier drilling, pressing, insulating, guard and assembly",1,ea,TBD,TBD,TBD,TBD,73-R-integration,EE74/R4,0
+73-R-link,requirement,"Body timing, isolated CAN/EtherCAT master and 2 x head link monitors",1,ea,TBD,TBD,TBD,TBD,73-R-link,,0
+73-R-assist,requirement,"Video DDC and Ethernet all-pole separation, indicators, HID interlock and cable nest",1,ea,TBD,TBD,TBD,TBD,73-R-assist,,0
+73-R-sense,requirement,"8 phase targets, ToF carriers, hub, cables and calibration",1,ea,TBD,TBD,TBD,TBD,73-R-sense,,0
+69-plate,requirement,G28_P_output replacement,1,ea,TBD,TBD,TBD,TBD,69-plate,,0
+69-nose,requirement,button tip,1,ea,TBD,TBD,TBD,TBD,69-nose,,0
+69-L258,material,K metal and hardware,1,basis,TBD,USD,25,60,69-L258,69-beam 69-heel 69-link 69-trim,0
+69-L259,machining,K cut drill gauge and inspect,1,basis,TBD,USD,90,270,69-L259,,0
+69-L260,machining,C68 registered key differential,1,basis,TBD,USD,45,135,69-L260,,0
+L51-030,requirement,Shielded camera and separate 7 wire control and power harness,1,set,TBD,TBD,TBD,TBD,L51/L51-030,EE74/J07,0
+L51-231,stock_reference,SKF KM5,2,ea,2,USD,32.62,32.62,L51/L51-231,,0
+L51-232,stock_reference,SKF MB5,2,ea,2,USD,5.26,5.26,L51/L51-232,,0
+L51-250,requirement,Rework deck41 with two wire windows,1,ea,TBD,TBD,TBD,TBD,L51/L51-250,,0
+L51-340,requirement,"Two cable locks, protection and strain relief",1,ea,TBD,TBD,TBD,TBD,L51/L51-340,,0
+L51-350,requirement,Stepped post with mid shoulder and M25 end locks,1,ea,TBD,TBD,TBD,TBD,L51/L51-350,,0
+L51-352,requirement,76 x 270 x 14 relieved beam,1,ea,TBD,TBD,TBD,TBD,L51/L51-352,,0
+L51-359,requirement,Ø134 disk x6.7 with relief and loom windows,1,ea,TBD,TBD,TBD,TBD,L51/L51-359,,0
+L51-380,requirement,Tether pilot liner 30.2 OD with lower flange and two threaded draw lugs,1,ea,TBD,TBD,TBD,TBD,L51/L51-380,,0
+L51-381,requirement,Roof bars 205 x 15.875 x 12.7 mm from PID19562,2,cut from 24in,TBD,TBD,TBD,TBD,L51/L51-381,,0
+G74/seat,requirement,M5 washer OD10 x 1 bore 5.3,6,ea,TBD,TBD,TBD,TBD,G74/seat,"Stock proxy now in G75. Fit, retention and actual material open only",0
+G74/keys,requirement,M3 captive screw with AF2.05 recess target and ring per indexed panel site,8,ea,TBD,TBD,TBD,TBD,G74/keys,,0
+G74/quality,requirement,"Thread locking, seats, captive retention, tolerance, strength, finish, fatigue, strain and clearance checks",1,ea,TBD,TBD,TBD,TBD,G74/quality,,0
+EE74/J01,stock_reference,0430200800 Micro-Fit 3.0 head plug,1,ea,1,USD,0.93,0.93,EE74/J01,,0
+EE74/J02,stock_reference,0430250800 fixed source receptacle,1,ea,1,USD,0.99,0.99,EE74/J02,,0
+EE74/J03,stock_reference,0430300007 female,7,ea,7,USD,1.4,1.4,EE74/J03,,0
+EE74/J04,stock_reference,0430310007 male,7,ea,7,USD,1.61,1.61,EE74/J04,,0
+EE74/R1,stock_reference,PEM SO-3.5M3-12ZI,4,ea,4,USD,3.12,3.12,EE74/R1,,0
+EE74/R2,stock_reference,M3 A2 DIN9021 large washer,8,ea,1,USD,0.59,0.59,EE74/R2,,0
+EE74/R3,stock_reference,M3x10 socket head 12.9 zinc,12,ea,12,USD,2.28,2.28,EE74/R3,,0
+EE74/R5,requirement,Deck/shell and lids. One body and two caps,3,ea,TBD,TBD,TBD,TBD,EE74/R5,,0
+EE74/R6,requirement,Cushions and rim,3,ea,TBD,TBD,TBD,TBD,EE74/R6,,0
+EE74/R7,requirement,"Thread seats, captive retaining hardware, stop and service support",1,lot,TBD,TBD,TBD,TBD,EE74/R7,,0
+D70-pin,stock_reference,M3x50 A2 part thread DIN 912,4,ea,4,USD,1.04,1.04,D70_pin,verify geometry and material,0
+D70-capbolt,stock_reference,M3x25 button zinc ISO 7380,2,ea,2,USD,0.42,0.42,D70_capbolt,verify geometry and material,0
+D70-nut,stock_reference,M3 A2 DIN934 5.5 AF 2.4 high,6,ea,6,USD,1.14,1.14,D70_nut,verify geometry and material,0
+D70-print,material,D70 four plastic parts at full solid plus waste,4,parts,1,USD,2.1008081690420384,2.1008081690420384,D70_comb D70_spacer D70_strap D70_hatch,isolated marginal media before labor or spool rounding,0
+D70-verify,requirement,"D70 lock and axial relief, de-rate and check",1,system,TBD,TBD,TBD,TBD,qualified,"distinct scope only, avoid duplicate crimp and J51 prices",0
+G75-14952,stock_reference,6061-T6 square 2 x .125 in,4,rail,2,USD,90.94,90.94,G75-BOM 14952,"One stick per pair, see tube_cut. Confirm temper, wall, end allowance and actual supplier length.",0
+G75-1006,stock_reference,6061-T6 4 x 4 x .25 in angle,4,by cut list,1,USD,66.58,66.58,G75-BOM 1006,Requires R6.35 machined root. R9.525 rejected,0
+G75-1180,stock_reference,6061-T6511 .75 x 2.5 in,8,by cut list,1,USD,97.92,97.92,G75-BOM 1180,15.875 finished thickness,0
+G75-1168,stock_reference,6061-T6511 .5 x 2 in,2,by cut list,1,USD,61.24,61.24,G75-BOM 1168,Both hands 43 x 10.75 maximum section,0
+G75-7362,stock_reference,4130 normalized .4375 in,32,by cut list,1,USD,43.74,43.74,G75-BOM 7362,Turn drill face mark each. No full preload credit,0
+G75-4100-0608-0200,stock_reference,Al 8 OD 6 ID,6,by cut list,2,USD,8.98,8.98,G75-BOM 4100-0608-0200,Alloy strength OD tolerance TBD,0
+G75-boss,stock_reference,6061 12 mm round,6,by cut list,2,USD,17.8,17.8,G75-BOM boss,Check bar diameter and temper,0
+G75-K,stock_reference,3110700186 iWMC05710-01230-A150-MBDT,4,by cut list,4,CNY,9116,9116,G75-BOM K,"catalog. OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",0
+G75-6538,stock_reference,M6 x 14,16,by cut list,16,USD,2.4,2.4,G75-BOM 6538,catalog. Gauge fit only. Locking and corrosion protection TBD.,0
+G75-6550,stock_reference,M6 x 70,24,by cut list,24,USD,13.2,13.2,G75-BOM 6550,catalog. Gauge fit only. Locking and corrosion protection TBD.,0
+G75-6883,stock_reference,M6 nut,32,by cut list,32,USD,1.92,1.92,G75-BOM 6883,Nut height 4.70 to 5 conflicts with 6 CAD. Check proof.,0
+G75-M6120,stock_reference,DIN 912 M6 x 120 partial 12.9,8,by cut list,8,USD,14.16,14.16,G75-BOM M6120,"catalog. Head access, corrosion and locking open",0
+G75-inner,stock_reference,M5-0.8 x65 SHCS 12.9 dry black,6,by cut list,6,USD,2.82,2.82,G75-BOM inner,6 installed. Select compatible lengths and verify thread runout.,0
+G75-flush,stock_reference,M5-0.8 x16 DIN 7991 flat head A89.5.16,6,by cut list,6,USD,0.78,0.78,G75-BOM flush,"Special price per screw. Verify pack and stock, max dimensions and head strength.",0
+G75-7741,stock_reference,M6 12 OD washer,24,by cut list,24,USD,2.64,2.64,G75-BOM 7741,Hardness and thickness lot required,0
+G75-4526,stock_reference,M5 10 OD washer,6,by cut list,6,USD,0.3,0.3,G75-BOM 4526,Hardness and thickness lot required,0
+G75-W1,machining,program and first article,1,scope,TBD,USD,90,180,G75-labor,planning only,0
+G75-W2,machining,angles root and pilots,4,scope,TBD,USD,360,900.0,G75-labor,planning only,0
+G75-W3,machining,tube four faces,2,scope,TBD,USD,180,360,G75-labor,planning only,0
+G75-W4,machining,machined keeper halves,8,scope,TBD,USD,324.0,720,G75-labor,planning only,0
+G75-W5,machining,steel spacers,32,scope,TBD,USD,240.0,480.0,G75-labor,planning only,0
+G75-W6,machining,boss and liner pairs,6,scope,TBD,USD,81.0,189.0,G75-labor,planning only,0
+G75-W7,machining,P9 backing rail,2,scope,TBD,USD,360,720,G75-labor,planning only,0
+G75-W8,machining,deburr tag inspect,1,scope,TBD,USD,90,180,G75-labor,planning only,0

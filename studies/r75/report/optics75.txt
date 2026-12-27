@@ -1,0 +1,7 @@
+1323 target, 120 extra, 88 centered shutter poses. Off-axis shutter sampled only at 0/45/90 deg.
+New overlaps at +/-13 deg on either axis and -3/93 deg shutter. New-pair counts alone cannot clear corners.
+Minimum pin clearance case at 0.050 mm shift plus 0.005 mm gives -0.005 mm.
+Elevation cad at 0.020 deg with 0.010 + 0.005 mm offset. Gap +0.000627 mm, tangency 0.020647 deg.
+Elevation select_low at 0.020 deg with 0.010 + 0.005 mm offset. Gap -0.006873 mm, tangency 0.012904 deg.
+Blade hits per 2175 rays through radius 5.7 mm at 0/45/85/90 deg are 0/809/2175/2175.
+Separate 7 mm ring has 36/360 unblocked at 85 deg, zero at 90. No continuous sweep or optical privacy proof.

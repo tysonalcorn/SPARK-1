@@ -1,0 +1,31 @@
+scope,item,description,installed_or_used,reference_quantity,sale_unit,currency,unit_price,extended,evidence,limit,landed,release
+reference,14952,6061-T6 square 2 x .125 in,2,1,1219.2 mm stock,USD,45.47,45.47,https://www.onlinemetals.com/en/buy/aluminum/2-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/14952,Verify measured wall OD and corners,TBD,0
+reference,1006,6061-T6 4 x 4 x .25 in angle,4,1,609.6 mm stock,USD,66.58,66.58,https://www.onlinemetals.com/en/buy/aluminum/4-x-4-x-0-25-aluminum-angle-6061-t6-extruded-structural/pid/1006,Requires R6.35 machined root. R9.525 rejected,TBD,0
+reference,1180,6061-T6511 .75 x 2.5 in,8,1,914.4 mm stock,USD,97.92,97.92,https://www.onlinemetals.com/en/buy/aluminum/0-75-x-2-5-aluminum-rectangle-bar-6061-t6511-extruded/pid/1180,15.875 finished thickness,TBD,0
+reference,1168,6061-T6511 .5 x 2 in,2,1,1219.2 mm stock,USD,61.24,61.24,https://www.onlinemetals.com/en/buy/aluminum/0-5-x-2-aluminum-rectangle-bar-6061-t6511-extruded/pid/1168,Both hands 43 x 10.75 maximum section,TBD,0
+reference,7362,4130 normalized .4375 in,32,1,1828.8 mm stock,USD,43.74,43.74,https://www.onlinemetals.com/en/buy/alloy-steel/0-4375-alloy-steel-round-bar-4130-normalized-cold-finish/pid/7362,Turn drill face mark each. No full preload credit,TBD,0
+reference,4100-0608-0200,Al 8 OD 6 ID,6,2,200 mm stock,USD,4.49,8.98,https://www.gobilda.com/4100-series-aluminum-tube-6mm-id-x-8mm-od-200mm-length/,Alloy strength OD tolerance TBD,TBD,0
+reference,boss,6061 12 mm round,6,2,300 mm stock,USD,8.9,17.8,https://www.harfington.com/products/p-1432557,Check bar diameter and temper,TBD,0
+reference,K,3110700186 iWMC05710-01230-A150-MBDT,4,4,each,CNY,2279,9116,https://mall.kinco.cn/product/detail/350835567,"catalog. OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+reference,6538,M6 x 14,16,16,each,USD,0.15,2.4,https://boltdepot.com/Product-Details?product=6538,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+reference,6550,M6 x 70,24,24,each,USD,0.55,13.2,https://boltdepot.com/Product-Details?product=6550,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+reference,6883,M6 nut,32,32,each,USD,0.06,1.92,https://boltdepot.com/Product-Details?product=6883,Nut height 4.70 to 5 conflicts with 6 CAD. Check proof.,TBD,0
+reference,M6120,DIN 912 M6 x 120 partial 12.9,8,8,each,USD,1.77,14.16,https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,"catalog. Head access, corrosion and locking open",TBD,0
+reference,inner,M5-0.8 x65 SHCS 12.9 dry black,6,6,each,USD,0.47,2.82,https://boltdepot.com/Product-Details?product=6532,6 installed. Select compatible lengths and verify thread runout.,TBD,0
+reference,flush,M5-0.8 x16 DIN 7991 flat head A89.5.16,6,6,each,USD,0.13,0.78,https://onesourcesupplyco.com/products/m5-x-0-8-x-16-mm-coarse-black-oxide-class-10-9-din-7991-flat-head-socket-cap-screw,"Special price per screw. Verify pack and stock, max dimensions and head strength.",TBD,0
+tools,SHB03204,5 mm hex bit socket,1,1,each,USD,4,4,https://www.tekton.com/1-4-inch-drive-x-5-mm-hex-bit-socket-shb03204,Comparison only. No handle modeled.,TBD,0
+tools,2300MZ-10,Ko-ken Z 10 mm deep socket,1,1,each,USD,12.84,12.84,https://kokenusa.com/products/z-series-1-4-sq-dr-6-point-deep-socket-10mm,Confirm through diameter and depth. Comparison only.,TBD,0
+reference,7741,M6 12 OD washer,24,24,each,USD,0.11,2.64,https://boltdepot.com/Product-Details?product=7741,Hardness and thickness lot required,TBD,0
+reference,4526,M5 10 OD washer,6,6,each,USD,0.05,0.3,https://boltdepot.com/Product-Details?product=4526,Hardness and thickness lot required,TBD,0
+alternate,SSCHS-M3-10-SD,P9 low head 1.5 AF,8,8,each,USD,7.39,59.12,https://www.nbk1560.com/en-US/products/specialscrew/nedzicom/lowsmallheadscrew/SSCHS-SD/SSCHS-M3-SD/SSCHS-M3-10-SD/,Fresh relief only. Replaces lower row screws,TBD,0
+open,pin,nominal 6 x 10 ground pilot,8,TBD,each,USD,TBD,TBD,https://www.grainger.com/product/Dowel-Pin-1TY35,Reference only. Confirm size class projection and retention,TBD,0
+open,ears,OD14 x1.6 keeper washer,8,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,custom,M3 stepped captive screw lower,8,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,clip,keepers including panel groove,8,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,skin,fore and aft panel assemblies,4,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,remaining,other shell seats trim and hardware,TBD,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,motor,power and signal pairs with locks and independent strain relief,4,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,lock,locking proof thread and finishes,TBD,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,tools,hand tools gauges and validation,TBD,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,support,independent capture and isolation,TBD,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0
+open,whole,rest of vehicle including protected power and load side arrest,TBD,TBD,each,USD,TBD,TBD,open,Not priced,TBD,0

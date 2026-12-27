@@ -1,0 +1,35 @@
+# SPARK-1 · R75 stationary fit and service review
+
+**Digital research only. No approval to order, machine, print, assemble, lift, service, connect, charge, energize, capture or operate.** The parked vehicle, procurement register and main documentation remain unchanged. [Local CAD and replay guide](GEOMETRY.md) · [Independent replay](report/check.py) · [217-lot cost comparison](S70-G75/updated.csv) · [Prior R74](https://github.com/tysonalcorn/SPARK-1/tree/dea1febc563567845f5d63b73f789de64bf0d85e/studies/r74)
+
+The S70 reference preserves the sculpted 629.7 × 630 mm footprint and 1,219.2 mm height to the mast tip, one long arm, tray and camera eye. This review finds a plausible wheel exit path through an open workshop bay and better cable access. **The wheel still needs independent support. A cable guide can seat while its plug collides.** Neither operation has a qualified home-service procedure.
+
+## What changed
+
+| Area | Evidence | Decision |
+|---|---|---|
+| G74 wheel route and G75 production comparison | [392 sampled poses](report/passage75.txt) across four stations clear the local wheel scene. All six frame ties remain per station. The lead reaches 240.25 mm below the tire plane. | Keep the end-exit study. A flat table prevents that route. Disconnect forces, positive capture, hoist, hand access and recovery remain open. |
+| Structure | [540 static cases](report/load75.txt) under the separate 142.196 kg challenge, including detached-drive cases. Losing one post allows equilibrium in 288/288 but peak pad demand reaches 811 N with equal springs and lift-off. Whole-side loss fails 72/72, up to 348.34 N·m unbalanced. | Require an independent load path and qualified foundation. Static equilibrium cannot establish safe arrest. |
+| S70 and EE75 side bay | [Revised straight allowance](report/dock75.txt) rises from 2 to 20 mm. The modeled fork moves through the 16 mm stroke with the socket remaining seated. Even 0.01 mm sideways movement interferes. The [coil](report/helix75.txt) can escape both local guides. | Require positive grip, a measured latch stroke, alignment, cable restraint, bend life, strain relief and thermal checks. Maintain existing supports and isolation. |
+| L52 alternatives | [Sixteen originals retained](report/bay75.txt) and eight gauges replaced by 26. With 0.25 mm lateral offset the grips still clear, but control and USB plug overlaps reach 13.278 and 2.880 mm³. The [local key path](report/key75.txt) misses 33 obstructions reported by the host at 8.75 mm. | Keep only as a registration and release study. The modeled key clears 153 host samples at 7–8 mm, with release timing, support and tolerances still unproved. |
+| Eye and shutter | The [228-part face](report/eye75.txt) includes 14 revisions and 56 iris elements. The selected elevation pair has 0.004813 mm residual radial margin. Nominal shafts overlap at 0.025 mm per transverse axis. [At 85°](report/optics75.txt) the shutter intercepts 2,175 sampled inner rays but leaves 36/360 samples uncovered at radius 7 mm. | Preserve two-axis gaze and the physical shutter. Verify installed fits, wear, flex loading, camera view, full opacity and independent indicators. The stationary head cannot satisfy the continuous-yaw goal. |
+
+The S70 source reports 2,368 vehicle occurrences across 21 modules. This package checks [374 matching wheel records](S70-G75/match.csv) and local shapes only. It excludes the full vehicle, external supports and operating software. S70 and EE75 report obstructions at seven upper-pack withdrawal samples and the charging approach with supports retained. Independent arm, head and chassis restraint, common-failure recovery and battery isolation remain mandatory open questions.
+
+## Cost and mass
+
+The S70-G75 revision replaces the earlier lower-station allowances. **The 217 lots carry a partial USD 15,824.83–22,755.83 plus CNY 9,116 and GBP 15.12.** There are 87 unresolved or unpriced lots. The [reconciliation](report/lots75.txt) counts four integrated drives once. G75 adds USD 660.61–1,137.11 on this basis. D70 hardware and material are already counted. Keep currencies separate and allow for open costs, inspection, transport, qualification and owner time.
+
+* [Lower station alone](report/shop75.txt) includes USD 379.95 stock and USD 1,725–3,729 illustrative shop work at USD 90/hour, with another tube minimum of USD 45.47 in the integrated comparison. The 5.5–11 owner hours would follow qualification. Precision rail boring, 32 sleeves, housing-root relief, panel fit and inspection prevent a stock-only assembly claim.
+* [EE75](report/lines75.txt) compares a USD 148.99 Pi bench, USD 54.63 request panel and separate USD 678.29 plus EUR 261.97 Computer Assist scope. Of 109 lines, 34 are open. Many rows already map to vehicle lots. Do not add the subtotals. Of 73 wire groups, 42 lack stock lengths. All 146 end labels are dry references.
+* [L52](report/cost52audit.txt) has 44 unknowns across 98 head rows. Its USD 446.36 plus GBP 15.12 and AUD 7.16 includes 82 carryovers. Replacing the old connector kit and bushings once changes priced scope by only USD 0.81 plus AUD 7.16 if allowances hold. Reconcile USB, termination, machining and relief before revising the register.
+* [S70 mass](report/mass75.txt) is 128.089 kg with conditional credit, 128.848 kg without credit or 131.054 kg under growth assumptions. The 4.136 kg G75 subset is already present. The separate EE75 guide comparison adds 72.75 g. The 5.845 kg L52 head saves 1.178 g on the earlier head proxy before harness and rework. These comparisons cannot establish an installed weight or payload rating.
+
+## Remaining mission limits
+
+The [energy check](report/power75.txt) applies 1.05 times modeled demand. In mild conditions the three-hour propulsion rail falls short by 58.72 Wh and the upper rail has 44.00 Wh to spare. Even a hypothetical lossless transfer leaves a 14.72 Wh deficit. Four hours fails on both rails. The earlier 24-room survey model reaches reserve after 128.60 of 469.38 minutes. These are inherited duty assumptions, with no credit for human battery changes, autonomous charging or safe stopping.
+
+The [six-request check](report/logic75.txt) has zero actual permits in 384 rows. Identical per-channel tests miss every pairwise profile swap. H0 alone presents identification risk even with downstream links open. Keep host and battery connections physically open. Prove separate controls, honest status, common-fault behavior and revocation before considering authorized use. No protected-content bypass, capture or audio access is provided.
+
+The goal remains autonomous navigation across authorized floors, ordinary elevator use, unlocked doors with normal closing and latching, person and obstacle avoidance, and consent-controlled survey capture, quality checks, room coverage and missed-area reporting. The operator sets scope, can stop and approves export. Never infer passage, bypass restrictions, block egress or use emergency controls. Mobility, independent braking, door manipulation, continuous head rotation, endurance and survey operation all remain unqualified.
+

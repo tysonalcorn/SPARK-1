@@ -1,0 +1,11 @@
+id,mpn,item,basis,quantity,unit,unit_USD,extended_USD,solid_mass_g,observed,source,gate,release
+pin,MSH030CP050SS,M3x50 A2 part thread DIN 912,stock reference,4,ea,0.26,1.04,13.029782077199249,2026-12-27,https://macdonaldindustrial.com/product/m3-0-5x50mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-part-thread/,Confirm grip at 46 mm stack and locking method,0
+capbolt,M3C25BSHCS12Z/D,M3x25 button zinc ISO 7380,stock reference,2,ea,0.21,0.42,3.367433825673298,2026-12-27,https://boltsandnuts.com/products/m3-0-5x25-class-12-9-alloy-button-socket-head-cap-screws-zinc,"Price only. Verify 2 mm key, recess and corrosion pair",0
+nut,65299003,M3 A2 DIN934 5.5 AF 2.4 high,stock reference,6,ea,0.19,1.14,2.1615111506785945,2026-12-27,https://maedlernorthamerica.com/partshop/nut-din-934-a2-m3-rh-pn-65299003/,5 to 9 tier. Two lid and four comb. No locking credit,0
+comb,PETG,Single color study,assumption,1,ea,0.34316979686595395,0.34316979686595395,12.998855941892197,undated,,22 USD per kg with 20 percent extra. Shared filament lot,0
+spacer,PETG,Single color study,assumption,1,ea,0.7173270778639663,0.7173270778639663,27.17148022211994,undated,,22 USD per kg with 20 percent extra. Shared filament lot,0
+strap,PETG,Single color study,assumption,1,ea,0.3394551233125,0.3394551233125,12.85814861032197,undated,,22 USD per kg with 20 percent extra. Shared filament lot,0
+hatch,PETG,Single color study,assumption,1,ea,0.7008561709996181,0.7008561709996181,26.547582234834017,undated,,22 USD per kg with 20 percent extra. Shared filament lot,0
+J,terminal pair,J51 control or USB data,parent need,1,set,TBD,TBD,TBD,pending,,Gauge includes a 417.014 mm bend reservation and 70 mm local tail. Not a cut length,0
+U,terminal pair,J51 control or USB data,parent need,1,set,TBD,TBD,TBD,pending,,Gauge includes a 417.014 mm bend reservation and 70 mm local tail. Not a cut length,0
+qualified,lock,"Locking, axial strain relief and thermal validation",open,1,set,TBD,TBD,TBD,pending,,Design remains open,0

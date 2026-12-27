@@ -1,0 +1,62 @@
+case,row,spec,quantity,currency,extended_low,extended_high,evidence,scope,landed,release
+included_B44,K,3110700186 iWMC05710-01230-A150-MBDT,4.0,CNY,9116,9116,https://mall.kinco.cn/product/detail/350835567,"catalog. OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+included_B44,angle,6061 angle 4 x 4 x .25 x 36 in,1.0,USD,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"catalog. Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",TBD,0
+included_B44,6538,M6 x 14,16.0,USD,2.4,2.4,https://boltdepot.com/Product-Details?product=6538,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,6550,M6 x 70,16.0,USD,8.8,8.8,https://boltdepot.com/Product-Details?product=6550,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,6883,M6 nut,16.0,USD,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,shop,"Mill, trim, face and locate 1 to 2.5 hours",4.0,USD,360,900,S59 angle scenario,"allowance. Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",TBD,0
+included_B44,fluid,"Deburr, identification, cutting fluid",4.0,USD,20,60,S59 scenario,allowance. ,TBD,0
+included_B44,flat,M6 12 x 1.6 washer,16.0,USD,TBD,TBD,Required,open.  Single washer at nut end in model.,TBD,0
+included_B44,loc,"Nominal 6 x 10 pin, fit + blind pocket",8.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,tube,Vertical clamp tubes,16.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,primary,Positive primary hub arrest and torque interface,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,loss,Independent fault-rated bilateral stop and feedback,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,lock,Independent lock and inspection set,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,wire,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,land,"Stock availability, duty, tax, packing and shipping",4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,qual,Rated independent fixtures and qualification,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,bar,"Roof, 5/8 x 2 x 51.675 mm finished per wheel, one stock lot",1,USD,7.23,7.23,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,catalog. 12 in bar,TBD,0
+included_B44,ear,"Offset ear, 5/8 x 2 x 100 mm finished per wheel, one stock lot",1,USD,10.79,10.79,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,"catalog. 18 in batch, 12 in first",TBD,0
+included_B44,min,NOX $90 minimum adjustment,1,USD,71.98,71.98,same two rows,minimum. no unrelated stock credit,TBD,0
+included_B44,sleeve,"VOSS 400 211B Ø10/7 x 50.8 mm per wheel, one stock lot",1,USD,26.95,26.95,https://www.penntoolco.com/02080448/,"catalog. 1 m, verify grade, flatness and rated preload 8 lengths in vehicle, one metre before kerf. Bore and wall qualification open.",TBD,0
+included_B44,M6120,DIN 912 M6 x 120 partial 12.9,8.0,USD,14.16,14.16,https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,"catalog. Head access, corrosion and locking open",TBD,0
+included_B44,nut,M6 nut stock proxy,8.0,USD,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,catalog. no strength or lock credit,TBD,0
+included_B44,guard,"Keeper relief, cross drill, tap-free cap, sleeve facing and rail fixture",1,USD,405,900,$90/h scenario,"allowance. 4.5–10 h batch, 1.5–3.5 h first",TBD,0
+included_B44,inspect,"Deburr, check fit, profile and retention pockets",1,USD,15,40,shop assumption,allowance. ,TBD,0
+included_B44,ears,14 mm seat washer and retention,8.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+included_B44,brake,Dynamic energy and hold qualification or independently controlled wheel-side substitute,4.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+included_B44,tools,"Service support and containment, alignment gauge",4.0,USD,TBD,TBD,Unresolved additional scope,open.  Detail below in separate fixture and tools groups. No second charge.,TBD,0
+included_B44,harness,"Mates, cable armor, strain relief, revised control isolation and 24V branch after EE scope reconciliation",4.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+plus_either_six,6550,M6 x 70,8,USD,4.4,4.4,https://boltdepot.com/Product-Details?product=6550,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+plus_either_six,6883,M6 nut,8,USD,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+plus_either_six,flat,M6 12 x 1.6 washer,8,USD,TBD,TBD,Required,"Comparison only. Confirm preload, grade and tubes. Single washer at nut end in model.",TBD,0
+plus_either_six,tube,Vertical clamp tubes,8,USD,TBD,TBD,Required,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+add_one_only,joined6,"Additional batch drilling, facing and gauge. Split adds kerf and edge preparation.",1,USD,67.5,180,90 USD/h scenario,No quote. Original fabrication and keeper scope still carried.,TBD,0
+vehicle_reference,inner,M5-0.8 x65 SHCS 12.9 dry black,6,USD,2.82,2.82,https://boltdepot.com/Product-Details?product=6532,6 installed. Select compatible lengths and verify thread runout.,TBD,0
+vehicle_reference,flush,M5-0.8 x16 DIN 7991 flat head A89.5.16,6,USD,0.78,0.78,https://onesourcesupplyco.com/products/m5-x-0-8-x-16-mm-coarse-black-oxide-class-10-9-din-7991-flat-head-socket-cap-screw,"Special price per screw. Verify pack and stock, max dimensions and head strength.",TBD,0
+vehicle_reference,boss,6061 round 12 mm x 300 mm,2,USD,17.80,17.80,https://www.harfington.com/products/p-1432557,Two blanks for six 65.7 spacers. Four fit one bar with 2 mm cuts. Temper and quality TBD.,TBD,0
+vehicle_reference,liner,6063 OD8 ID6 x 300 mm pack of three,1,USD,14.30,14.30,https://www.ebay.com/itm/197837737070,Marketplace reference. Six 50.8 mm pieces require two lengths. Verify OD ID flatness and compression.,TBD,0
+vehicle_allowance,machining,"Additional batch on fresh rails. Index six holes, drill and tap six bosses, cut sleeves, four keeper reliefs and two pilot moves",1,USD,135.00,315,Assumed $90/h times 1.5 to 3.5 h,"Planning only. No retrofit, plating, locking, structural test or QC coverage.",TBD,0
+vehicle_open,seat,M5 washer OD10 x 1 bore 5.3,6,USD,TBD,TBD,Open,,TBD,0
+vehicle_open,frame,Existing 463 mm 2 x 2 x 1/8 inch tube. Use revised R1 and R-1 fresh drawings,2,USD,TBD,TBD,results/rail.csv,Account for stock once in upper structure scope. No inventory or mount substitution credit.,TBD,0
+vehicle_open,rail,One P9 backing with two reliefs and relocated pilot per side,2,USD,TBD,TBD,results/rail.csv,Replacement stock only if existing stock unsuitable. Retire six unsupported outer bolts without credit.,TBD,0
+vehicle_open,nose,W9 revised nose panel with second pilot opening,2,USD,TBD,TBD,results/rail.csv,"Two front units. Carry shell supports, trim and tail from host. Recompute slicing for changed skin.",TBD,0
+vehicle_open,keys,M3 captive screw with AF2.05 recess target and ring per indexed panel site,8,USD,TBD,TBD,results/skin.csv,All eight replacements. Recess gauge is not a stock recommendation. Retain keeper only if verified.,TBD,0
+vehicle_open,quality,"Thread locking, seats, captive retention, tolerance, strength, finish, fatigue, strain and clearance checks",1,USD,TBD,TBD,Open,,TBD,0
+fixture_reference,posts,6061-T6 rectangular 3/4 x 5 x 48 in,3,USD,420.21,420.21,https://www.ebay.com/itm/205259703765,"Marketplace proxy, 3 per 1219 mm after 385 mm blank cuts. Eight required, not 24. Inspect stock.",TBD,0
+fixture_reference,ties,M6 x50 socket price proxy,16,USD,6.72,6.72,https://boltdepot.com/Product-Details?product=23107,No material or locking credit. Proof case must govern selection.,TBD,0
+fixture_reference,nuts,M6 nut price proxy,16,USD,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,"Correct class, thickness, positive locking and pitch required.",TBD,0
+fixture_reference,lash,C5106FE-WP-BLK 1 x 6 ft lashing with pad,1,USD,6.49,6.49,https://www.uscargocontrol.com/products/1-x-6-endless-cam-strap-w-wear-pad,400 lb WLL listing. Never a lifting device. Buckle and routing unresolved.,TBD,0
+fixture_open,bed,125 x60 x12.7 drilled faces,4,USD,TBD,TBD,Open,,TBD,0
+fixture_open,flat,OD12 x1.6 x6.6 washer,32,USD,TBD,TBD,Open,,TBD,0
+fixture_open,stand,Qualified anchored base and independent secondary capture with interlocks,1,USD,TBD,TBD,Open,,TBD,0
+fixture_open,transfer,"Guarded transfer hoist, positive keyed slides, stops, fall restraint and lockout",1,USD,TBD,TBD,Open,,TBD,0
+fixture_open,nest,Reversible nest plus orientations and keeper support. Prove or provide handed adapters,1,USD,TBD,TBD,Open,,TBD,0
+fixture_open,jaw,Lower 2-piece cable saddle,1,USD,TBD,TBD,Open,,TBD,0
+fixture_open,rubber,Matched split liner pair per loom,2,USD,TBD,TBD,Open,,TBD,0
+fixture_open,M4x20,Seat jaw screws,3,USD,TBD,TBD,Open,,TBD,0
+fixture_open,M4x25,Nest attachment,2,USD,TBD,TBD,Open,,TBD,0
+fixture_open,shop,"Receiver and nest machining, finishing, inspection and load qualification",1,USD,TBD,TBD,Open,,TBD,0
+tools_only,SHB03204,5 mm hex bit socket,1,USD,4.00,4.00,https://www.tekton.com/1-4-inch-drive-x-5-mm-hex-bit-socket-shb03204,Comparison only. No handle modeled.,TBD,0
+tools_only,2300MZ-10,Ko-ken Z 10 mm deep socket,1,USD,12.84,12.84,https://kokenusa.com/products/z-series-1-4-sq-dr-6-point-deep-socket-10mm,Confirm through diameter and depth. Comparison only.,TBD,0
+tools_only,other,"2,3,4 mm bits, restrained drivers, torque checks, jig plates and gauges",1,USD,TBD,TBD,Open,,TBD,0

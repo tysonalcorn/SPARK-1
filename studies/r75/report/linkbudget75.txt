@@ -1,0 +1,6 @@
+16/64 L52 contact cases overspend the assumed loop resistance even without wire.
+Two 40 milliohm contacts leave 40 milliohms of the 0.12 ohm case. EE75 wire alone at 20 C uses 66.62 milliohms.
+Largest modeled motion current across the different sets, L52 3.1735 A and EE75 3.0579 A. No current or thermal rating.
+Face-up, crown and two coupons only 54.71 g and 19233 s. Choosing face down instead adds 3.35 g and 684 s.
+Reported slicer outputs, no slicing replay, material already covered. No price addition.
+USB proxy 7/60 reach 4.75 V. At 2 m the best is 4.7218 V. No camera or link credit.

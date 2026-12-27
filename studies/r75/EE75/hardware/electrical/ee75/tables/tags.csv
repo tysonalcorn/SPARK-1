@@ -1,0 +1,147 @@
+marker,terminal,stock_mm,state,release
+D00-A,D OEM load +/−,TBD,OPEN dry,0
+D00-B,D00 cover,TBD,OPEN dry,0
+D01-A,D OEM charge socket,TBD,OPEN dry,0
+D01-B,D01 blank,TBD,OPEN dry,0
+D02-A,D fuse and two-pole lockout,TBD,OPEN dry,0
+D02-B,D supervised precharge and series contact pair,TBD,OPEN dry,0
+U00-A,U OEM load +/−,TBD,OPEN dry,0
+U00-B,U00 cover,TBD,OPEN dry,0
+U01-A,U OEM charge socket,TBD,OPEN dry,0
+U01-B,U01 blank,TBD,OPEN dry,0
+U02-A,U fuse and two-pole lockout,TBD,OPEN dry,0
+U02-B,U supervised precharge and series contact pair,TBD,OPEN dry,0
+P01-A,US 27W brick,1200,OPEN dry,0
+P01-B,Pi5 USB-C,1200,OPEN dry,0
+P02-A,Pi5 PCIe FPC,TBD,OPEN dry,0
+P02-B,SC1166 to SC1984,TBD,OPEN dry,0
+P03-A,Pi5 USB3-A1,TBD,OPEN dry,0
+P03-B,D455 USB-C,TBD,OPEN dry,0
+P04-A,Pi5 USB3-A2,TBD,OPEN dry,0
+P04-B,powered hub UP,TBD,OPEN dry,0
+P05-A,Pi5 USB2-A1 via camera lamp and physical open,1000,OPEN dry,0
+P05-B,UB0234 ZHR-4,1000,OPEN dry,0
+P06-A,Pi5 USB2-A2,TBD,OPEN dry,0
+P06-B,AD_Pico USB,TBD,OPEN dry,0
+P07-A,Pi5 40-way pin 8 TX / 10 RX / GND6,TBD,OPEN dry,0
+P07-B,local transceiver D / R and local return,TBD,OPEN dry,0
+P08-A,Pi5 RJ45,TBD,OPEN dry,0
+P08-B,blank,TBD,OPEN dry,0
+P09-A,independent fixture supply,TBD,OPEN dry,0
+P09-B,hub DC jack,TBD,OPEN dry,0
+J51.1-A,body 43025 cavity 1,TBD,OPEN dry,0
+J51.1-B,head 43020 cavity 1,TBD,OPEN dry,0
+J51.2-A,body 43025 cavity 2,TBD,OPEN dry,0
+J51.2-B,head 43020 cavity 2,TBD,OPEN dry,0
+J51.3-A,body 43025 cavity 3,TBD,OPEN dry,0
+J51.3-B,head 43020 cavity 3,TBD,OPEN dry,0
+J51.4-A,body 43025 cavity 4,TBD,OPEN dry,0
+J51.4-B,head 43020 cavity 4,TBD,OPEN dry,0
+J51.5-A,body 43025 cavity 5,TBD,OPEN dry,0
+J51.5-B,head 43020 cavity 5,TBD,OPEN dry,0
+J51.6-A,body 43025 cavity 6,TBD,OPEN dry,0
+J51.6-B,head 43020 cavity 6,TBD,OPEN dry,0
+J51.7-A,body 43025 cavity 7,TBD,OPEN dry,0
+J51.7-B,head 43020 cavity 7,TBD,OPEN dry,0
+J51.8-A,body 43025 cavity 8,TBD,OPEN dry,0
+J51.8-B,head 43020 cavity 8,TBD,OPEN dry,0
+J52-A,head RS485 D / R and DIR,TBD,OPEN dry,0
+J52-B,RP2040 GP0 TX / GP1 RX / GP2 DIR,TBD,OPEN dry,0
+E1-A,Pico GP3 via buffer,TBD,OPEN dry,0
+E1-B,iris D1 DIN,TBD,OPEN dry,0
+E2-A,Pico GP4 via buffer,TBD,OPEN dry,0
+E2-B,1586 DIN,TBD,OPEN dry,0
+E3-A,1374 OUT,TBD,OPEN dry,0
+E3-B,Pico GP5,TBD,OPEN dry,0
+E4-A,Pico GP6/7,TBD,OPEN dry,0
+E4-B,Gaze pair PWM,TBD,OPEN dry,0
+E5-A,Pico GP8/9,TBD,OPEN dry,0
+E5-B,"mast signal reservation, pitch transport lock",TBD,OPEN dry,0
+M1-A,audio Pico GP10/11 buffered,TBD,OPEN dry,0
+M1-B,mics BCLK / WS,TBD,OPEN dry,0
+M2-A,mic pair 1 SD / pair 2 SD,TBD,OPEN dry,0
+M2-B,audio GP12 / GP13,TBD,OPEN dry,0
+M3-A,audio GP14/15/16,TBD,OPEN dry,0
+M3-B,MAX98357A BCLK / LRC / DIN,TBD,OPEN dry,0
+M4-A,amp OUT+ / OUT−,TBD,OPEN dry,0
+M4-B,AD3968 terminals,TBD,OPEN dry,0
+M5-A,1825264-2 four poles,TBD,OPEN dry,0
+M5-B,power / clock / data enables and witness,TBD,OPEN dry,0
+H0-A,authorized computer DP Alt port,1000,OPEN dry,0
+H0-B,Satechi upstream,1000,OPEN dry,0
+V1-A,Satechi VGA,TBD,OPEN dry,0
+V1-B,32080 supplied VGA-to-DVI adapter,TBD,OPEN dry,0
+V2-A,32080,630,OPEN dry,0
+V2-B,ALLDAQ isolated A,630,OPEN dry,0
+V3-A,ALLDAQ B,1500,OPEN dry,0
+V3-B,hub A1,1500,OPEN dry,0
+V4-A,separate 24 V bench source,TBD,OPEN dry,0
+V4-B,DDR-15G-24 VIN pair,TBD,OPEN dry,0
+V5-A,DDR output +/−,TBD,OPEN dry,0
+V5-B,ALLDAQ two pole,TBD,OPEN dry,0
+H1-A,Satechi A1,152,OPEN dry,0
+H1-B,QT Py native C,152,OPEN dry,0
+H2-A,"Hub A3 to 954 UART, red insulated",TBD,OPEN dry,0
+H2-B,U12 barrier to QT RX/TX. Logical group only,TBD,OPEN dry,0
+X1-A,Satechi RJ45,304.8,OPEN dry,0
+X1-B,USB3-E1000 RJ45,304.8,OPEN dry,0
+X2-A,USB3-E1000,TBD,OPEN dry,0
+X2-B,hub A2,TBD,OPEN dry,0
+S1-A,scan gateway,TBD,OPEN dry,0
+S1-B,C1 pair,TBD,OPEN dry,0
+H3-A,954 green TX and white RX,TBD,OPEN dry,0
+H3-B,"U12 3 VIB / 2 VOA, pin 4 return, 1 local 3.3 V",TBD,OPEN dry,0
+H4-A,"U12 6 VOB / 7 VIA, pin 5 return, 8 QT 3.3 V",TBD,OPEN dry,0
+H4-B,QT Py RX and TX,TBD,OPEN dry,0
+CRa-A,monitored C REQ+,200,OPEN dry,0
+CRa-B,C PB COM,200,OPEN dry,0
+CRb-A,monitored C REQ_SENSE,200,OPEN dry,0
+CRb-B,C PB NO,200,OPEN dry,0
+CLp-A,monitored C PROVED +5,152.4,OPEN dry,0
+CLp-B,C LED anode,152.4,OPEN dry,0
+CLn-A,monitored C SENSE −,152.4,OPEN dry,0
+CLn-B,C LED cathode,152.4,OPEN dry,0
+DRa-A,monitored D REQ+,200,OPEN dry,0
+DRa-B,D PB COM,200,OPEN dry,0
+DRb-A,monitored D REQ_SENSE,200,OPEN dry,0
+DRb-B,D PB NO,200,OPEN dry,0
+DLp-A,monitored D PROVED +5,152.4,OPEN dry,0
+DLp-B,D LED anode,152.4,OPEN dry,0
+DLn-A,monitored D SENSE −,152.4,OPEN dry,0
+DLn-B,D LED cathode,152.4,OPEN dry,0
+MRa-A,monitored M REQ+,200,OPEN dry,0
+MRa-B,M PB COM,200,OPEN dry,0
+MRb-A,monitored M REQ_SENSE,200,OPEN dry,0
+MRb-B,M PB NO,200,OPEN dry,0
+MLp-A,monitored M PROVED +5,152.4,OPEN dry,0
+MLp-B,M LED anode,152.4,OPEN dry,0
+MLn-A,monitored M SENSE −,152.4,OPEN dry,0
+MLn-B,M LED cathode,152.4,OPEN dry,0
+VRa-A,monitored V REQ+,200,OPEN dry,0
+VRa-B,V PB COM,200,OPEN dry,0
+VRb-A,monitored V REQ_SENSE,200,OPEN dry,0
+VRb-B,V PB NO,200,OPEN dry,0
+VLp-A,monitored V PROVED +5,152.4,OPEN dry,0
+VLp-B,V LED anode,152.4,OPEN dry,0
+VLn-A,monitored V SENSE −,152.4,OPEN dry,0
+VLn-B,V LED cathode,152.4,OPEN dry,0
+HRa-A,monitored H REQ+,200,OPEN dry,0
+HRa-B,H PB COM,200,OPEN dry,0
+HRb-A,monitored H REQ_SENSE,200,OPEN dry,0
+HRb-B,H PB NO,200,OPEN dry,0
+HLp-A,monitored H PROVED +5,152.4,OPEN dry,0
+HLp-B,H LED anode,152.4,OPEN dry,0
+HLn-A,monitored H SENSE −,152.4,OPEN dry,0
+HLn-B,H LED cathode,152.4,OPEN dry,0
+XRa-A,monitored X REQ+,200,OPEN dry,0
+XRa-B,X PB COM,200,OPEN dry,0
+XRb-A,monitored X REQ_SENSE,200,OPEN dry,0
+XRb-B,X PB NO,200,OPEN dry,0
+XLp-A,monitored X PROVED +5,152.4,OPEN dry,0
+XLp-B,X LED anode,152.4,OPEN dry,0
+XLn-A,monitored X SENSE −,152.4,OPEN dry,0
+XLn-B,X LED cathode,152.4,OPEN dry,0
+H5-A,isolated R3V3 local branch,TBD,OPEN dry,0
+H5-B,U12 VDD1 1 and GND1 4,TBD,OPEN dry,0
+H6-A,QT Py 3V3 local branch,TBD,OPEN dry,0
+H6-B,U12 VDD2 8 and GND2 5,TBD,OPEN dry,0

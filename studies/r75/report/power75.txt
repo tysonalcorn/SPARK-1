@@ -1,0 +1,8 @@
+12 route cases with 1.05 demand factor. Only warm mixed3 has two positive margins.
+mixed3 mild D/U -58.72/+44.00 Wh, net -14.72 Wh. Inherited first reserve D at 163.96 min.
+mixed4 mild D/U -300.57/-160.87 Wh, net -461.44 Wh. Inherited first reserve D at 142.35 min.
+survey mild D/U -1273.42/-1249.74 Wh, net -2523.17 Wh. Inherited first reserve U at 128.60 min.
+Demand, export overhead and first-reserve timing inherited. No phase trajectory replay.
+32 steady bench cases. 21.6 V, 85 C, 75%, 40 mOhm/contact. Motion 3.0579 A vs 3.0502 A at 20 C.
+Coincident logic and motion would draw 4.2275 A, 91.31 W. No startup or thermal rating.
+Six indicators alone 90 mA, 0.45 W at 5 V. Proof supply and monitor draw unknown. No privacy or isolation credit.
