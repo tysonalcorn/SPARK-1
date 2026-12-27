@@ -1,0 +1,6 @@
+Cases 64 with 12 rail points. Modeled contact deadlines after stop, nearest 0.001 s, 5.984 to 7.395 s.
+Least push shortfall, source chord 34.492 mm, component bound 42.041 mm.
+Least required translation speed 65.402 mm/s or additional interval 0.701 s beyond closer time at 60 mm/s.
+Pull from staged release, best-case closure-plane deficit 913.720 mm.
+Necessary conditions only. Faster motion cannot protect a stopped robot.
+Stops inside closing sector on all 40 aligned courses. Needed ideal open interval 32.917 to 34.610 s including setup.

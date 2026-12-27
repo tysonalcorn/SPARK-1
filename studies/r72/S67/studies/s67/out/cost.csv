@@ -1,0 +1,13 @@
+branch,id,qty,disposition,basis,shop_h_low,shop_h_high,unit,extended,currency,open,release
+common,plate,1,shop,"12 holes, one bore, pattern and face",0.5,1.5,TBD,TBD,USD,"includes setup, excludes stock and finish",0
+common,fork,1,shop,"ear machining, line bore and tap",1.5,3.5,TBD,TBD,USD,no strength or tolerance credit,0
+common,SSCF-M4-16-A2,2,buy,tip_bom.csv,-,-,TBD,TBD,USD,no volume discount,0
+common,SSH-M6-40-12.9,1,buy,tip_bom.csv,-,-,TBD,TBD,USD,tolerances and property class open,0
+common,HNN-M6-A2,1,buy,tip_bom.csv,-,-,TBD,TBD,USD,prevailing torque open,0
+common,12 output screws,12,retained,existing wrist,-,-,shared,shared,-,"no new purchase assumed, seat and locking unqualified",0
+UMJ30,UMJ30-30,1,buy,tip_bom.csv,-,-,TBD,TBD,USD,"two 698ZZ included, no second pair",0
+FPU30,FPU 30x11/8-7K,1,buy,Conrad 2165720 2026-12-27,-,-,8.99,8.99,EUR,"one listing inc 608 bearing, geography, tax and freight to verify",0
+FPU30,sleeves,2,shop,11.7 long inboard rings,0.5,1.0,TBD,TBD,USD,"one setup, real inner race alignment and float to qualify",0
+both,common omissions,1,open,no award,-,-,TBD,TBD,-,"material, safe yield, surface marking, independent restraint, force sensing, fixtures, tools, owner time, inspection, controller validation and delivery",0
+both,site systems,0 onboard,separate,existing operator or closer comparison only,-,-,excluded,excluded,-,no changes to doors or building,0
+both,S66 hardware,0 installed,exclude,not added,-,-,retired,retired,-,no secondary contacts or panel changes,0

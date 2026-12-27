@@ -1,0 +1,56 @@
+group,item,required,unit,USD,source,scope,release
+carry,RobStride 03,4,ea,900,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,COD 03 revision and cooling open,0
+carry,Blickle BTH 150x50/100 462044,4,ea,EUR 319.96,https://www.conrad.com/en/p/blickle-462044-bth-150x50-100-coating-wheel-diameter-150-mm-load-capacity-max-780-kg-1-pc-s-2165286.html,European reference before US delivery,0
+carry,Kendrion 86 61109H00-0012 stator and armature,4,ea,open,https://www.kendrion.com/en/productfinder/group/product/brakes/86-61109h00-0012,Quote absent. No dynamic minimum,0
+installed,SKF 6004-2RSH,6,ea,69.36,https://www.qualitybearingsonline.com/6004-2rs-skf-deep-groove-bearing-20-x-42-x-12mm/,Four inboard and two pivot. Remove four G70 outer.,0
+carry,4 inch x 12 inch 7075 T651 rod #7165,1,ea,319.38,https://www.onlinemetals.com/en/buy/aluminum/4-aluminum-round-bar-7075-t651-cold-finish/pid/7165,"4 rim blanks of length 55 each and cut loss, check cleanup before substitution",0
+carry,2 inch x 12 inch square 7075 plate #13027,1,ea,431.28,https://www.onlinemetals.com/en/buy/aluminum/2-aluminum-plate-7075-t651/pid/13027,4 bearing bodies 76 x 94,0
+carry,3/4 inch x 12 inch square 7075 12871,1,ea,176.17,https://www.onlinemetals.com/en/buy/aluminum/0-75-aluminum-plate-7075-t651/pid/12871,"2 x 2 pockets 114 x 114, resaw 6+6+3 caps per station conditionally or source thinner separate plates",0
+carry,2 inch x 12 inch 4140 annealed 10587,2,ea,150.96,https://www.onlinemetals.com/en/buy/alloy-steel/2-alloy-steel-round-bar-4140-annealed-cold-finish/pid/10587,2 spindles per length before heat treat and grind,0
+carry,casing M4x12,32,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,output M4x10,24,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,bridge M5x60,16,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,cap M4x12,16,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,field M3x9 gauge,24,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,disc M5x12 gauge,12,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,M8x22 gauge and clamp,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,key 6x6 section blank,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,pillar 17.8,16,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,ground spacer set,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,cover and connector set,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,independent electrical stop supply and speed pickup,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,regenerative protection and isolation,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,thermal support,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,secondary restraint for common loss,4,ea,open,G70,"Size, availability, lock, finish, equipment scope or geometry held",0
+carry,Shop tooling and loading jig,1,ea,open,G70,No quote,0
+carry,Shipping and import,1,ea,open,G70,No quote,0
+carry,Taxes,1,ea,open,G70,No quote,0
+carry,Additional material and scrap,1,ea,open,G70,No quote,0
+installed,SKF 61804-2RS1,4,ea,154.96,https://www.qualitybearingsonline.com/61804-2rs1-skf-deep-groove-bearings-20x32x7/,G70 nose at every corner,0
+delta,Long register OD42x43.9 + catcher,4,ea,open,study,7075 fit and grooves held,0
+delta,Long inner spacer 50,4,ea,open,study,steel,0
+delta,Outer spacer 7.05,4,ea,open,study,steel,0
+delta,Retaining ring nose,4,ea,open,study,catalog match required,0
+delta,Pocketed rocker 386x72x76 finish envelope,1,ea,open,study,7075 billet and bearing bores,0
+delta,End plates 144x66x10,2,ea,open,study,7075,0
+delta,Hook plates 175x28x65.2,2,ea,open,study,7075,0
+delta,Pivot journal 20x96 plus flange,1,ea,open,study,steel shoulder and axial thread,0
+delta,Central spacer 26x42,1,ea,open,study,steel,0
+delta,Ring gauge OD44x1.5,2,ea,open,study,retention and exact groove open,0
+delta,Shim inner 26x5,2,ea,open,study,steel,0
+delta,Shim outer 41.6x0.5,2,ea,open,study,steel,0
+delta,M10x105 catch with nut,2,ea,open,study,body and retention open,0
+delta,M8x20 axial with washer,1,ea,open,study,8.8 geometry,0
+delta,M8x75 anchor and nut,4,ea,open,study,8.8 plus separate support sleeves,0
+delta,Sleeve OD12x50.8,4,ea,open,study,steel,0
+delta,Top M6x20,8,ea,open,study,8.8,0
+delta,Front M6x65,12,ea,open,study,8.8,0
+delta,Front sleeve OD9x50.8,12,ea,open,study,steel,0
+delta,Rear M6x55,12,ea,open,study,8.8,0
+delta,Modification rail aft and front bores,2,ea,open,study,R1 and R-1 replaced in place,0
+delta,C-1 through bores,1,ea,open,study,drilling and crush test,0
+delta,Tray outside wall relief,1,ea,open,study,conditioned on pack restraint,0
+delta,Through keyway in wheel,4,ea,open,study,replaces closed slot in web alternative,0
+alternative,COMBISTOP S1 08,4,ea,open,https://www.keb-automation.com/products/brakes-clutches/spring-applied-brakes/high-perfomance-holding-brake-combistop-s1,announced. excludes field and rotor only,0
+alternative,Powerbox 9098210-CE04,4,ea,760,https://www.radwell.com/Buy/KEB%20AUTOMATION/KEB%20AUTOMATION/90.98.210-CE04,inventory and S1 approval unknown. Four channel example only,0
+alternative,ROSTA 01011008,4,ea,298.56,https://www.mrosupply.com/chains-sprockets/2779435_01011008_rosta-usa/,independent 45 mm links and retainers excluded,0

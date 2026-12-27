@@ -1,0 +1,347 @@
+study,input,bytes,sha256,exact_copy,prior_path,reason
+EE72,hardware/electrical/ee72/README.md,9534,184735a1f649015323845f0eea8813c49f9826ddb6dbe4b5fc6df3ea620f3333,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/base.py,2786,b94ffe4eb1a2339fb9a86baee22f57db3e4a13e117c29bf4d9ca2762253af84d,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis.csv,3109,dfc011446c4c95c9cdb40b7d1ebe288e76ba2fd33b6dfe78dea3bd107cf24b5d,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/G71_gross.csv,613,9e758efdbe8269d921473390f5806e5da69df4bec218d42e8bceabea11a40103,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/G71_power.csv,64606,b753919ccc644c40f8e292e42e9405e76f47a2e9d4ad73820c50cc6158a04804,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/G71_score.csv,750,8a54da7f43cb3528ad1ce75212517b3b7fd0d394fa345c8dffa74635f54cd6ed,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/S65_summary.csv,487,4026e792b7e8a411d4d6e5f5074a5c4c20327c4aa7e741c2bd5115b46c3656bc,,studies/r70/S65/studies/s65/out/summary.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/S67_tip_bar.csv,2819,c2ccb20fe936dcedb693fabf933d75eb6bd5cdd50a67154c5b87735b1227863d,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/S67_tip_limits.csv,1610,98a2d526bb2f92268646391493847628dce832eb222c1e14477ee4a5198d1fcf,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/S67_tip_parts.csv,1293,d7e047fb57a4ff307e9b3c2c3985b535e347eb91d908d88b22760f323c71687e,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/budget.csv,667,1fd7639510e8103a10cbd5f303b7a2d3cd7e8dce95dfcf5be343959e38747598,,studies/r71/EE71/hardware/electrical/ee71/tables/budget.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/chassis_parts.csv,597,deb34b551d7e933e89a77e1f99828b0d384ac22405fe4db26bb3d85a209b4b31,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/cost48.csv,989,4d07874513dddc8e460373e2b4d0e70c819897849e1dbe65af1598589419d226,,studies/r71/L48/studies/l48/cost48.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/energy.csv,54271,670fdac07fd566872c000706ca69b2f0ce58cf8938fdcea9212c902732e43fcf,,studies/r71/EE71/hardware/electrical/ee71/tables/energy.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/excluded.csv,713,1c90fac0b5a8ec773fabf7aa2bd4936b8cb2c5a91b2a2047c87da4b2b7f5b267,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/hours.csv,690,d7021a737cf6f02581c945191b98fd2f390f0acb1d81f4ebf6c1c0b4d5ad4b3c,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/ledger.csv,46658,b7980ff3393c0325ca9c07d8c8043841e69ca208df3ccae3765171b85d35e96b,,studies/r71/EE71/hardware/electrical/ee71/tables/ledger.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/line.csv,731,bc7ecca1f77fa6bb22b258f4ceb1697a26f113b0e43cddb885be6dbba82d6326,,studies/r69/EE69/hardware/electrical/ee69/tables/line.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/mass48.csv,562,e166fd48db7de1dd6cb7c64f4859e0bc05ab7f00d3fe47b2a4c7d3ffebb9563b,,studies/r71/L48/studies/l48/mass48.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/parts.csv,1963,ca2b53c1c5046ce5c864fbc87ae7c214fd48eecc99515c55653d1c1c6f739244,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/power48.csv,81976,8295a73a705b9466faa3d8736c4b15fcea00bedc383e9eec63500409faec9766,,studies/r71/L48/studies/l48/power48.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/rotary48.csv,33171,5d951c9685eae73fb4f15757be9c9bee123639537f29a170c938d0eb96de5c15,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/basis/stages.csv,77939,e6a0514a4c5189e91fd12752e5af861b3b3794e66da223fd7601a6584a05deb5,,studies/r70/EE70/hardware/electrical/ee70/tables/stages.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/stagger_moment.csv,559,bb659a157ca03e7fb2a3b4588756409a7e1e0f7a8330b227246ec20b0005dac5,,studies/r71/EE71/hardware/electrical/ee71/tables/stagger_moment.csv,Prior public identity. Omitted
+EE72,hardware/electrical/ee72/basis/upper.csv,18065,8a4a6c9e441a1dd8a5b2d7b1705aba8a42e7f840a4f6ca5756ea4fe5dc43578a,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/bom.py,5219,360cd3c60268b490950ba95848044d065925897f6420dd5a23d6d7d6c3e61612,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/bounds.py,2173,bc32b84a9e4482fa1d181e9989c81dd44a663067588f177f4a863e0b4846aaa0,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/cold.step,368578,59528c3729cae8c568f1d98508040e48eb58bdbe674c8b2366955c50389acee0,EE72/hardware/electrical/ee72/cold.step,,Direct replay input
+EE72,hardware/electrical/ee72/cost.md,3975,3194a5aa90cc0fe1076efb906b9acd1c0e8a544e5c9df4a80af13f72f7a7df99,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/electrical.py,1289,2b127178866340f2af58a6bea5cf1aac3f4a1ba9ed79fda42f16dbd280335f9f,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/fit.py,7125,e68515c028895fa223e11e46dbe930777fe2ac03bf3325ae020ba552df7ef10a,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/lid.py,759,80d7cf607cd315f625eadd42b2ef03f77fe2451a0b0798f8146d1b820b667487,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/power.py,7725,417058e8dc71cd7e1927754791bb8f810cba6963f1bbe3c044e15a5453fe2ae9,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/received.step,368033,59392c8d6c5734f10e238c49d0a90781dd9dd7d80d2ecbaf24a4cc5526c74c4e,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/replay.md,2739,9762766443f0ef8844b0a33d736470783d85c3e732037f6ff024d4482240aa2c,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/service.md,9421,63bdad89cca14e0c4e7bcd6414e0c56955cf269f2f0e3045e80e8e25ceb3ce66,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/sources.md,10958,69aa970fda7b804857e0b52c9d0566f840524295aa6f487694fa7bc723695b14,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/station.step,870220,56360c57909c6c8c2af02bfe18cc0787c4f53a376549fcf707d642c850b24d72,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/support.py,3886,f298d74bf32286373f9f36a0d645bfb693ebeb3c4c5f2cdfaac41e2d8927e628,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/support.step,437370,c65c2e92efa924819227a636ceac298aff6e3d90827f4dcb0ffadd136c9f7b7e,EE72/hardware/electrical/ee72/support.step,,Direct replay input
+EE72,hardware/electrical/ee72/tables/bill.csv,135477,70eb32e5c411419151ad81174d59ee5524c7ddc7d84156a962f81de4452fc23b,EE72/hardware/electrical/ee72/tables/bill.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/brake_boundary.csv,28265,d049fdf2a6cbc29d19e56e19ea2c5b6363d4f71e8d4ed56d2484adba5fefebc0,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/budget.csv,542,63ffc58a12d5cd8c3b7ef832334044c0289f6a6186f809f9b06ee95c81e5d32a,EE72/hardware/electrical/ee72/tables/budget.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/clamp.csv,3338,329a5f53a6738d7e57fc82d645597344266b75072b6a7e6803d6e86df154e5ec,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/cold.csv,838,75e9487f4a21d03300df2ed8591d3a088c9e93b187062fbda3ed14502f919737,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/cold_boundary.csv,1286,0f35504a75c393de35b674542ae2322db26d4fd74326555ca549600886b52f33,EE72/hardware/electrical/ee72/tables/cold_boundary.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/cover.csv,269,fa3a78aa9b38e3b350d61d55766980b2beb6734848a87c4f7aeba4c59cdcce36,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/delta.csv,3968,cb189fe273d52f5145db42ca335ec9c7d2333d63f6bdc45a9f88091e161065b7,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/duty.csv,126397,15d2e88369ec4e666911122bd8360819cbbce87a5f2380218177630349049351,EE72/hardware/electrical/ee72/tables/duty.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/energy.csv,41707,6f4ec7b25c8a1278719a7ced947fde521a8b88899547708ec9d81d7b8405d52c,EE72/hardware/electrical/ee72/tables/energy.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/faults.csv,677,bffe27fd5cc5197ca649274e9677dd32d62f539c538aca94175a12238859c210,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/fit.csv,8329,72e3852669ddf722b22403263f829da083f7229bfa192f0e045693d4fe90d415,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/heat.csv,1793,83a6efe431379a9304d4b1513d9170eed0698ceb80de764e8304cd1520e9fbc1,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/host.csv,3535,56d147bdc5eed8960279531f90eb5181169a55ce0abda2cf98e962fb8b0e1b08,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/impact.csv,5928,17f113c0c3b2e6caea4aef956711845d837c8db7ebbc7bc89b86097850272f50,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/leg.csv,6519,0f6dff3a5b5b2f0d51d5ed9ae11b394dcdc412cbc23cdf4a6ab608c3510fd68c,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/life.csv,2137,51f27e4c7ccb5112cd014b6e54963859c0941758d16eae6294ea2809e68a8eda,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/loss.csv,39816,b5187442a48e977f61c1a7a85ba766481efe167e7440a951e9c2b7447a240449,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/matrix.csv,2213,b9db8b68a937999605ded871e695a3b4be7d8d80559e4d04c884a4ab5a910215,EE72/hardware/electrical/ee72/tables/matrix.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/misalignment.csv,117714,30da177c755d6a54ae5dcf69f52446976dfdec06646e38b6ea47b059e354a371,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/precharge.csv,1754,a798aad62e1266f4b95a679ce0cc2ce5010d275fce4978ee3fbb8e5aca8dd779,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/provisions.csv,244,a9f069a1a36eb7d76b79a319913571d49b8dde3c74097fec927ad5481d33ded9,EE72/hardware/electrical/ee72/tables/provisions.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/received.csv,838,ab48788db4e33caca2e3dad1972a8924d5ae674988f0696f0df8fb682d83b8fc,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/scale.csv,6189,9c1770f95f53a59243550a1783870f87632f705e4f4b08bd96f95fbe2b6838b3,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/schedule.csv,39301,6ee16098c78ec171f14b55213a08434cf5efc49a4f3129b8c99209cf1f6477ba,EE72/hardware/electrical/ee72/tables/schedule.csv,,Direct replay input
+EE72,hardware/electrical/ee72/tables/scope.csv,5249,f1e01227e1f44777d26de8e4e6b4d20150eda2f9b5ce907b9eb448f5ccc43010,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/sensor_duty.csv,5486,a44ad6e979b625b1637ee7998128272994ed4cae5dfc63e5e716560ca7f1e277,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/separate.csv,937,10dae0caccfc0a563b06e7f3b34d98f4f3cebae0074526a62053f2963200191e,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/split.csv,2642,11e84efc744906c164d60c4547fbefc66cbf6219ce47903e4418bef9cf4637a0,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/station.csv,4135,b13518a96722d640c90336b492c9e705ea8b5b5aac753dc7ad0875e714e606e8,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/support.csv,1703,841ea719cef40b3bd1623ac3c79eea9bc101ba2bc3a2fccd0da7254aa6cc8557,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/support_loss.csv,124135,b943179b353b98166d380e7f293ead12c54f41e9a5e36a24b45ef110edb50631,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/tray.csv,500,1ed065f3f20b71a4d4fa2cc8f8c528be1dfc2510e4e0ebad623ee37a8d990929,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/usb_supply.csv,1659,c030eba7765a5cd8c441b38f78a82c70e23173b4c69e4a351ad7f09e67e77a93,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/video.csv,733,466fe623a6d3e46be7f573a34e2d80bc674ad5c7a616163a42339ef886329319,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/tables/voltage.csv,51229,28384b2b4cc5518dc9fb153283509701edabff292180111eda90b88dc6c2ef85,EE72/hardware/electrical/ee72/tables/voltage.csv,,Direct replay input
+EE72,hardware/electrical/ee72/trip.py,6440,d7513a033fbdc46f96ca6b87a91e65fad27eec6b254cb878a6f9c01503a1b355,,,Outside selected replay inputs
+EE72,hardware/electrical/ee72/verify.py,2805,092f7fe89c933428ea7bd698fa688bec4f78f0c8f0b75e0d774397d246d188bc,,,Outside selected replay inputs
+G71,studies/g71/COMPONENTS.md,9274,cddc6ca83cc3473912b3fab73436d5765ab2a0cd32e45b76e3e3352099c6c50a,,,Outside selected replay inputs
+G71,studies/g71/INPUTS.sha256,2244,0608edcc07295bb4fd859b343884e1a1a5e85e1876763ad28223905e1c3216a6,,,Outside selected replay inputs
+G71,studies/g71/METHOD.md,9424,fc6fce140b690f5d8e5d6d4f788c8cf4d04966093dc0859bc5ed624f54ca384d,,,Outside selected replay inputs
+G71,studies/g71/ORIGIN.csv,5531,8bba4439c896da56b3ce232a7101c9a6fc7510a7c75032844e3c030f2df8ede6,,,Outside selected replay inputs
+G71,studies/g71/README.md,5991,739957f5f10fa331e9bedfe10376a83ee1c826b885ebc0d4ebbad2f5a9abea64,,,Outside selected replay inputs
+G71,studies/g71/RIGHTS.md,2709,0f6b114b5eefc0f0a5871cea4a711ed239009184a5c55ee9329f4ce058348f18,,,Outside selected replay inputs
+G71,studies/g71/SERVICE.md,7932,47110de733690592c211b724b42e6b925a006ed7947092298fac0510bcc42038,,,Outside selected replay inputs
+G71,studies/g71/basis/BOM.csv,4023,aebe51f7753754c9b32febc4f78ff5a27cffd601435b90087aa7b032a3785735,,studies/r71/G70/studies/g70/results/BOM.csv,Prior public identity. Omitted
+G71,studies/g71/basis/alternate.csv,265,e82d4464939b6050cd5eb2b02c3edbb7f07d41d8788f432e68405a5e755a32d5,,,Outside selected replay inputs
+G71,studies/g71/basis/brake.csv,26708,62f64161e8479da254433c42ebf94f0a25484d4018c4db04609ea91445e0cd03,,studies/r71/EE71/hardware/electrical/ee71/tables/brake.csv,Prior public identity. Omitted
+G71,studies/g71/basis/budget.csv,667,1fd7639510e8103a10cbd5f303b7a2d3cd7e8dce95dfcf5be343959e38747598,,studies/r71/EE71/hardware/electrical/ee71/tables/budget.csv,Prior public identity. Omitted
+G71,studies/g71/basis/coil_budget.csv,500,d5b4011b177562f8a667b1b40b5d9adc290c79b0735db9e046feb66389b99f20,,studies/r71/G70/studies/g70/results/coil_budget.csv,Prior public identity. Omitted
+G71,studies/g71/basis/common.py,1051,1eb5461e096070783523ffb5eaeef3497da760d59433beee3fe9f9dd821b5f76,,studies/r71/G70/studies/g70/common.py,Prior public identity. Omitted
+G71,studies/g71/basis/comparable.csv,786,b851aedd357f087ed6b743832beaa73c4966c3b9135b49e86a4083e3a348d937,,studies/r71/G70/studies/g70/results/comparable.csv,Prior public identity. Omitted
+G71,studies/g71/basis/cross.py,5904,f3e0bd8e491a2c9d8d4ca19e43ccdf1dda503828906265ead242fb1d6c6692dc,,,Outside selected replay inputs
+G71,studies/g71/basis/energy.csv,54271,670fdac07fd566872c000706ca69b2f0ce58cf8938fdcea9212c902732e43fcf,,studies/r71/EE71/hardware/electrical/ee71/tables/energy.csv,Prior public identity. Omitted
+G71,studies/g71/basis/geom.py,1518,9b4060a8079b1303035f00ccf8860b574fdd4bfd60f11fa2b8f2c8e2ecb284bd,,studies/r71/G70/studies/g70/geom.py,Prior public identity. Omitted
+G71,studies/g71/basis/installed.csv,3565,1a00e874453df3dbfd93100df56bc288943fa345d23416c750dd30092dc4a0c0,,studies/r71/EE71/hardware/electrical/ee71/tables/installed.csv,Prior public identity. Omitted
+G71,studies/g71/basis/installed.step,719086,4daca30c0d0f659f269a7957aabf7e6a81c963a8e146f66ab255a959e5abcb74,,studies/r71/EE71/hardware/electrical/ee71/installed.step,Prior public identity. Omitted
+G71,studies/g71/basis/low.brep,2033455,004db291c0a0ff296d74d87613b6e9cbce2e20cfdaab7f04219311e3e7754d92,,,Outside selected replay inputs
+G71,studies/g71/basis/low.csv,12228,64728ca787d4575b5821a1ef2a8255f5595bb85546c6882857872aa98701f71b,,,Outside selected replay inputs
+G71,studies/g71/basis/mass.csv,3481,e5789ab02278193c2a01abdd1a3ea9be27469ac19b8c5022e2dfb38c7db3cd2d,,studies/r71/G70/studies/g70/results/mass.csv,Prior public identity. Omitted
+G71,studies/g71/basis/nose.brep,305347,b4eb936de7deb941ba20b0e8e867a398fe50638185eb83a668bcb8a1118b1b00,,,Outside selected replay inputs
+G71,studies/g71/basis/nose.csv,5425,8bea56eea6004640b76f76d7311af31158e9d8ed4a588dc1283b7ae476ce152c,,,Outside selected replay inputs
+G71,studies/g71/basis/nose_tilt.csv,1351,607928e826b396efb33b95559eb00531c3f80e591f532f9bd010080a6a6f863e,,studies/r71/G70/studies/g70/results/nose_tilt.csv,Prior public identity. Omitted
+G71,studies/g71/basis/rail.brep,103683,0dc4f3851188d622b01a0600b44798ec9cacb7b4f214bbc94c8e8e2b54314d49,,,Outside selected replay inputs
+G71,studies/g71/basis/rail.csv,141,8f5a48684497d1530bfef0df4595b3a5458205fea709d7c9b6c2dc055e7e7fe5,,,Outside selected replay inputs
+G71,studies/g71/basis/raster.cpp,1329,08fea6761b7ce3eca18eab8e9ad87429a3dc1acd4761caa51331d4ea8e06b0d3,,,Outside selected replay inputs
+G71,studies/g71/basis/scope.csv,6153,773bf358dc1d63fb3abed9b838304f363642a925d35eb3c9ee997dd6202e738f,,,Outside selected replay inputs
+G71,studies/g71/basis/score.csv,1642,0312c7001900b4eed4b26c443c34a22d44ac50a1c63f22e67c3ca1a4018e3098,,,Outside selected replay inputs
+G71,studies/g71/basis/second_load.csv,3739,40153d9762e9568940d63e77b7b24b82f71133db75f3e10c5d26b86662ee7026,,,Outside selected replay inputs
+G71,studies/g71/basis/stagger.csv,526,52da27fac1a92bc3644a480525895936f8d5641c9919e90235501666e252e2ec,,studies/r71/EE71/hardware/electrical/ee71/tables/stagger.csv,Prior public identity. Omitted
+G71,studies/g71/basis/stagger.step,108626,2018ec2111def3ce118e71b89429f8d1f4c608e8502156ba2ade3bd201eee62c,,studies/r71/EE71/hardware/electrical/ee71/stagger.step,Prior public identity. Omitted
+G71,studies/g71/basis/wheel.py,5592,b7fa7e91195232db038ef8178c8eb77405a011ba8276deee060b4ac41085e225,,studies/r71/G70/studies/g70/wheel.py,Prior public identity. Omitted
+G71,studies/g71/common.py,877,b8d6079ec4688575fdbc2bbb0d1d79853a3e87d08b7e66b972aeba0cc82545ed,,,Outside selected replay inputs
+G71,studies/g71/cradle.py,7001,62ed717a4448136545ff112797dc7bbcdcb3c788be75ecb48383ba9c8267859a,,,Outside selected replay inputs
+G71,studies/g71/economy.py,4452,f5aaa39a2ef9c7404f1c06cd0a32a73e14abfd61d8d16f4d591ec45b129e7d87,,,Outside selected replay inputs
+G71,studies/g71/events.py,1267,c4d218894d11fe63c8bd64f5da9ca1410fcffac74f874e3c3ffff639b053136b,,,Outside selected replay inputs
+G71,studies/g71/geom.py,1518,9b4060a8079b1303035f00ccf8860b574fdd4bfd60f11fa2b8f2c8e2ecb284bd,,studies/r71/G70/studies/g70/geom.py,Prior public identity. Omitted
+G71,studies/g71/mechanics.py,4531,1c790c5d0ba54f3ecffd0d741b4328fdb1bb0e8791bdbff2620aac1e643f780e,,,Outside selected replay inputs
+G71,studies/g71/plate.py,2983,3c4842cef0af27c639e2e32804096a309cf1cea17c1fc1ed74f4541b669da43f,,,Outside selected replay inputs
+G71,studies/g71/replay.sh,214,1142fee8eb12581e5e6abad0dc0ac57a8fca14765a7f9860956ae50cd5d9692d,,,Outside selected replay inputs
+G71,studies/g71/results/BOM.csv,5727,bf2db497275df03cd6d3a91f7b26d1b8e2ba0a47d77eaff13b6b9c80679bc618,G71/studies/g71/results/BOM.csv,,Direct replay input
+G71,studies/g71/results/access.csv,3882,d67d67dea7849bc1c275666d927fbd7c81ea369fa660199eb8ccab1cfd67a7d9,G71/studies/g71/results/access.csv,,Direct replay input
+G71,studies/g71/results/bogie.brep,1331595,a02028129f6407e473769283c24f8452d507b6d813e71a4f040d6b0bf7e329b6,,,Outside selected replay inputs
+G71,studies/g71/results/bogie.csv,29172,008608f657e58ec0e4e9a23e79890a633c2b8f370f46165ba8fddd82b030f996,,,Outside selected replay inputs
+G71,studies/g71/results/bogie.step,7371783,3a72966d26c818078ed2dddbad1c772124c6f8acd107b4046c408d55e810f5c3,,,Outside selected replay inputs
+G71,studies/g71/results/brakes.brep,5295,977f50b325496e732acd9c5954c62995291fa34a6204ec7d3cadc68881a543bc,,,Outside selected replay inputs
+G71,studies/g71/results/brakes.csv,295,a307ea9874c1d4276d43e9f7baa74529d872eaaf4427320818c9ebdf8f52e7d8,,,Outside selected replay inputs
+G71,studies/g71/results/brakes.step,29808,4b1b71dbe03af60e472f7c180ed028a41c0210773918ea8f385166fb3927f246,,,Outside selected replay inputs
+G71,studies/g71/results/clock.csv,555,547ac5d6a346094f2eae7464908c67800941f093c602d600f5357edfa103fef8,,,Outside selected replay inputs
+G71,studies/g71/results/comparison.csv,336,730beedd89042003e6a80678d92d512bf83e14ba9621633b759e6d92aacfbb34,,,Outside selected replay inputs
+G71,studies/g71/results/costs.csv,439,5e88d538b95922d6170499196e01a46294746b6e2eed980f85271ee67fb9ae01,G71/studies/g71/results/costs.csv,,Direct replay input
+G71,studies/g71/results/cradle.png,310804,7276fd8a80673c8927f8cdb549d5869130c17f71333cab0a0b7657a3f706ab16,,,"Excluded document, picture or archive"
+G71,studies/g71/results/direction.csv,510,e37189922aed1f76ad12dca4b3bfe6e050fe69d1eb629c2221fd056379a1efd6,,,Outside selected replay inputs
+G71,studies/g71/results/distance.csv,913,00ae0d017ef1ecb7a1f1fa2907f090c40e47f651fd780270287e4a1811c95ccc,,,Outside selected replay inputs
+G71,studies/g71/results/extraction.csv,831,e58f37b9ff227f4a463bb6bfd7c99955b877c3f4d8717a92afdc6dc3cb263390,,,Outside selected replay inputs
+G71,studies/g71/results/failure.csv,6645,70ebf37f5980c1f6f0567441fb2b43e9f3f517defb823f2c3aecf5b9f773fa8f,G71/studies/g71/results/failure.csv,,Direct replay input
+G71,studies/g71/results/gap.csv,3813,f51fe83674e7ed8b1a16dc23c807784c0d9f3be06dd5d92f20f0ba07e619f5e5,G71/studies/g71/results/gap.csv,,Direct replay input
+G71,studies/g71/results/gross.csv,613,9e758efdbe8269d921473390f5806e5da69df4bec218d42e8bceabea11a40103,G71/studies/g71/results/gross.csv,,Direct replay input
+G71,studies/g71/results/key.csv,253,1947c80d4a86834c3bd1b4a0c91f749bdd440d93cca2da1c224683779abe25e0,G71/studies/g71/results/key.csv,,Direct replay input
+G71,studies/g71/results/labor.csv,209,862a3f12e06d51ccc30bc2964f731327f0e8b826c3e3a419449c8ba7c8c0e1aa,G71/studies/g71/results/labor.csv,,Direct replay input
+G71,studies/g71/results/maxima.csv,169,4a51b02a1d246997753ba13384558e7c722bcfb47f22ec52b6cbe0f10f7aa5ad,,,Outside selected replay inputs
+G71,studies/g71/results/pad.csv,49468,68bdd77c5db5d5793ce82f20c935910080427ab97e16f3eaf036380ceeadf013,,,Outside selected replay inputs
+G71,studies/g71/results/pairs.csv,70908,a446eb58ada43da3c4253315c9ec7111351fb502276f2e1defdf6f018a0619ac,,,Outside selected replay inputs
+G71,studies/g71/results/pivots.csv,2638,f17bb840752e95beee2b726a266325295767ad421d9bfbb743698e9137dfbc97,,,Outside selected replay inputs
+G71,studies/g71/results/power.csv,64606,b753919ccc644c40f8e292e42e9405e76f47a2e9d4ad73820c50cc6158a04804,G71/studies/g71/results/power.csv,,Direct replay input
+G71,studies/g71/results/readback.csv,189,71514ba42aed222cdad8ae829b8dca7c248518ae1c6c17d5bf4e7d110d38caa5,,,Outside selected replay inputs
+G71,studies/g71/results/receiver.brep,405164,30d02b4caa043ebe31425fc4f015c4e7ccacd8902de885e3689081cfcb937d32,,,Outside selected replay inputs
+G71,studies/g71/results/receiver.csv,7484,dfbcbb46cf65a191d1f026f1d98e25bb9bf9d4323ef911b3953a83e661802d1f,G71/studies/g71/results/receiver.csv,,Direct replay input
+G71,studies/g71/results/receiver.step,1898011,02c9d09b46202720ec2216da0d501f7485bdeb80c43bc335679bff0f7f4e3fdb,G71/studies/g71/results/receiver.step,,Direct replay input
+G71,studies/g71/results/rimService.csv,1223,7d8de1cc1fa897a3ea69aeaf1ef731d6e80ef8fd82d186111559b22e9c28b8bd,G71/studies/g71/results/rimService.csv,,Direct replay input
+G71,studies/g71/results/roots.csv,2523,88358f61db08746d287c33d85d5958d764cf0ce91aaaa9297c7d48e2cde2ac1e,G71/studies/g71/results/roots.csv,,Direct replay input
+G71,studies/g71/results/rosta.csv,801,b1707e8d93b0af277011997be0b6c167316360ab5f796e8418967331531b98fd,,,Outside selected replay inputs
+G71,studies/g71/results/routes.csv,11834,d4e2a570f63050df8d67f911702d80e533857339cf444d61092c4391eb795393,G71/studies/g71/results/routes.csv,,Direct replay input
+G71,studies/g71/results/runout.csv,1184,1b2bd9b6cbbfb7b1510f248fb5bb47eb7be26c7e56be87e9221b6e810dd3c4fe,,,Outside selected replay inputs
+G71,studies/g71/results/score.csv,750,8a54da7f43cb3528ad1ce75212517b3b7fd0d394fa345c8dffa74635f54cd6ed,,,Outside selected replay inputs
+G71,studies/g71/results/slot.csv,211,5c0ebe9432ce52c240105c337d2b30c461757273fe6338ac9b98920e9060fb7e,,,Outside selected replay inputs
+G71,studies/g71/results/substitutions.csv,723,f11fc87ca887a16e5cee44ef839c5c225c30dd3c284c02e473eb12242e9c96e3,G71/studies/g71/results/substitutions.csv,,Direct replay input
+G71,studies/g71/results/ties.csv,46297,6a36c14a753506c308e589f84842f40b08d7f40a15d2de009be3c366b737fbb3,G71/studies/g71/results/ties.csv,,Direct replay input
+G71,studies/g71/results/tilt.csv,553,6ad4e08dbf0bfe84817d1195a1be911539c6133a47e959b6826571f03e2f17bc,,,Outside selected replay inputs
+G71,studies/g71/results/trial.csv,180245,fa3d8f76afbc5b38df7019c2584f16c6e349d2c5bf0051d11b29a9bef5331599,,,Outside selected replay inputs
+G71,studies/g71/results/uncertainty.csv,10812,79fd0a0a7d1ff0c4e75d83ea7bbbd9ac8e2306cab9cd4f54adf705dd4702d392,,,Outside selected replay inputs
+G71,studies/g71/results/web.brep,28959,89e2fe6e94d84aaed7c4b3b46bf3d21b7bd8df5b7116aaf1a2f24c6b73872639,,,Outside selected replay inputs
+G71,studies/g71/results/web.csv,280,f476f091824a7c7a470960fdb32829b1d5cc76fe8bda721f2b65d4cfd06166c8,,,Outside selected replay inputs
+G71,studies/g71/results/web.step,128211,aeb425b7fe52dc2d04eb6c792664f1bb196c33e8ae6d50426be08524897069ac,G71/studies/g71/results/web.step,,Direct replay input
+G71,studies/g71/results/weights.csv,5716,b2d3bb8edd59325d021b755d0dbd4727653fc621e713ac3b824838fbc3c2dfa0,G71/studies/g71/results/weights.csv,,Direct replay input
+G71,studies/g71/results/witness.csv,342358,e69d5304f8fdc806b4ac7bdb8b90225f2889528b35dba721b83a85530104ffea,,,Outside selected replay inputs
+G71,studies/g71/results/yaw.csv,21861,2d00a4beefdaab2e384edae6c030d785ae251639611345c8b27f44b8a046238b,,,Outside selected replay inputs
+G71,studies/g71/service.py,2985,6e38de4c93bede7472a9b84e8f62eec5bad632777777f28f3d4a4af1e8dfc656,,,Outside selected replay inputs
+G71,studies/g71/transfer.py,5882,6b0ae83180a744ed2687a23281d9a8ece718283fa0949d972b00c98cb41e5ca7,,,Outside selected replay inputs
+G71,studies/g71/validate.py,3610,aa7b3084409caee11979b35bab5c1769a564ef262db00b4b30bc301f971cb9a0,,,Outside selected replay inputs
+G71,studies/g71/views.py,1267,e953a33f6c2da53a9d749148b196c76b0ba27031589a81789d1972cc3a2451f6,,,Outside selected replay inputs
+G71,studies/g71/web.py,2742,5cf556ac2370ae3ac49a113e3c1597a9b19e3202d71b44fae386f868e92d1a03,,,Outside selected replay inputs
+L49,studies/l49/ASSEMBLY.md,6105,0fa25fb99ca1f8a6b8b5fdef4284ab55df2c2d006ea0e3bfd3a902a2b3e154a4,,,Outside selected replay inputs
+L49,studies/l49/BOM48.csv,25701,0146e0632851447ba92aa95977cb74911c81671bea668e10ae18fdafe5cd9164,,studies/r71/L48/studies/l48/BOM48.csv,Prior public identity. Omitted
+L49,studies/l49/BOM49.csv,29765,a3d6ded02032f8e8a2631432aa5375353a290be70052301c98aaa39869221583,L49/studies/l49/BOM49.csv,,Direct replay input
+L49,studies/l49/COST.md,3601,203942c14f061af797a16154da8a3c0645b2216dd0b02e591da5a96ea1162583,,,Outside selected replay inputs
+L49,studies/l49/ELECTRICAL.md,7221,072f43cce2117b2753b2792b8270f1bd8fa1b91538aa48f88be965b86e27c4de,,,Outside selected replay inputs
+L49,studies/l49/INTEGRATION.md,3239,7c7f60cffdc13bf8f738fab545df2ba451cc2cfae36a65f74170c32d1d215a05,,,Outside selected replay inputs
+L49,studies/l49/MOTION.md,5832,4469096710e46b2e8a3a0aa09d16d5b64e2f3919c5f21609953238fa554a5027,,,Outside selected replay inputs
+L49,studies/l49/README.md,3024,efd0c7b4a0c53c144d143b82bf9eadc82658eddfdd1798bb34f01b1e12d0732a,,,Outside selected replay inputs
+L49,studies/l49/REPLAY.md,1898,823b51553c365e171825f168eb265dcb2efb16174cfc27b8b232d6e646fdac06,,,Outside selected replay inputs
+L49,studies/l49/RIGHTS.md,1452,8fb4682e1697e5eee3fe0aa4f14806859c6667e926a87e51069c651f8c70e832,,,Outside selected replay inputs
+L49,studies/l49/SPARK-1-L49-section.png,324384,6736cd0f29c785389bc70c2e47d562012e35464fbba39a1adfcc6c5f9bd12bc2,,,"Excluded document, picture or archive"
+L49,studies/l49/SPARK-1-L49-section.svg,45697,71b3e79d09a80bc3844584bcff12de5c7d3918c8f7456240d33f194bbbe67342,,,"Excluded document, picture or archive"
+L49,studies/l49/STRUCTURE.md,6373,b2fa5b162b293aa5d8777503c6cd2260711f8f362f5c7d5f190f95530f027efa,,,Outside selected replay inputs
+L49,studies/l49/audit49.py,3593,2a0a8a2260ba607bc190a404ca69bfa82a1050a8e9ae55f7e9c0724e5757bc06,,,Outside selected replay inputs
+L49,studies/l49/buffer49.csv,12118,9ffee8540c28e6b71fa57167c9629a72bf81e20da57f8347e0d8551db4c206e0,,,Outside selected replay inputs
+L49,studies/l49/capture49.py,5716,737a7bacf7e681c2e43b3c9dd31edb5eec3a52d342c7f4c84cf79c3a8634a7a1,,,Outside selected replay inputs
+L49,studies/l49/changes49.csv,2089,9980d33cef81fcdef923455a5d2eb5b23fd0ba6f65cf06a0499b72ade3b09c61,,,Outside selected replay inputs
+L49,studies/l49/channel49-split.stl,61084,e0fd276a722508e00de97e60062d34db9835e98e5ca34df2b9b907dae10e0024,,,Outside selected replay inputs
+L49,studies/l49/comparison49.py,5948,2402ca9a440e1882d7e4350b2210a4186f7ff96aa85d12b92646cafa3665d485,,,Outside selected replay inputs
+L49,studies/l49/core.py,2523,4a89ccec864adb154e94616700997e85778080b18112a3153bee53ffe1f5fe0f,,studies/r69/L46/studies/l46/core.py,Prior public identity. Omitted
+L49,studies/l49/cost49.csv,1022,e896439b2309b9a196c18b63ee140b101890bcd85db9ac8fea658c82f5181cc6,L49/studies/l49/cost49.csv,,Direct replay input
+L49,studies/l49/current49.csv,57238,2ade19d30167f3a2bd2116660bfb891408d71f70086f683f34a5337b4618f9b0,,,Outside selected replay inputs
+L49,studies/l49/cut49.py,2717,66ed5d7080b1d2bc6610a28330e68935f987ca3967ad82e67ba3163e2e7285a5,,,Outside selected replay inputs
+L49,studies/l49/delta49.csv,5454,664086ec1ba419a7b0ff4eed302e9b61a0d2dea5812ee394094939521a43f575,L49/studies/l49/delta49.csv,,Direct replay input
+L49,studies/l49/dynamics46.py,4229,d5a89eec644b5ab25b0c3648abe13f9e9c82aa7963aefecc6653a7f49f227c9b,,studies/r69/L46/studies/l46/dynamics46.py,Prior public identity. Omitted
+L49,studies/l49/e72delta49.csv,8958,c7073828a7512fa343e379eb2feae0eea1728752a0d977e4bf6ec87ab5d073ee,,,Outside selected replay inputs
+L49,studies/l49/ee72_duty.csv,7218,fd56fc8faf79bfea408cac83c907e44b37b53373a8c86c0ef2589c2ca21d11d6,,,Outside selected replay inputs
+L49,studies/l49/ee72_energy.csv,2164,73e2ab11b6529fc25f84377b39705af91ca9c642b3fccc8441ed575bde21a6b1,,,Outside selected replay inputs
+L49,studies/l49/ee72_usb_supply.csv,1659,c030eba7765a5cd8c441b38f78a82c70e23173b4c69e4a351ad7f09e67e77a93,,,Outside selected replay inputs
+L49,studies/l49/inputs_load44.csv,1376,3254d40e5a2d678c686223b9194a0b7f9c8c27a32381955d43cae2f5953b6fe9,,studies/r67/L44/inputs_load44.csv,Prior public identity. Omitted
+L49,studies/l49/joints49.csv,17892,6642c30872b292f8c939431a6d17718b97d991a348846653e71139c78916cc69,,,Outside selected replay inputs
+L49,studies/l49/key49.csv,2755,382797a9b35feeebef00da70bb7768f23e05fca6ff23e0ea4d81f14d4979f0ba,,,Outside selected replay inputs
+L49,studies/l49/ledger49.py,7478,d1193668f56b79d70495040c0ad673294bea77e20eb420fa413c58f4e193ddb8,,,Outside selected replay inputs
+L49,studies/l49/length49.csv,1467,6075239ae12f870275fcde0d0d20f950c736182ae5bc393d61b1b433d3280bb5,,,Outside selected replay inputs
+L49,studies/l49/lid49-split.stl,58684,6bfc26af97542017be2d04d326b91020d8fb6deaeb4a0c10c61a8ac1c09c54cc,,,Outside selected replay inputs
+L49,studies/l49/limits49.py,2251,50bf800a50d3f3baf85f81da7333832cc826e4d2cebb96d6b8c87445348c4faa,,,Outside selected replay inputs
+L49,studies/l49/load49.csv,7681,437f978a821da11ed8e5b62bf1aef2917589fbc433d3a6781de4c28abc9cb0b9,,,Outside selected replay inputs
+L49,studies/l49/lock49.csv,4286,9b85f5f3f2d869c29713a5d6ae9dcec941c12025c31d9a2211f6061d24c26216,,,Outside selected replay inputs
+L49,studies/l49/loom48.csv,2046,945ea0db69b1001b9909c33b6692a52cb13c82fdbb2331ab94764c96ead3376a,,studies/r71/L48/studies/l48/loom48.csv,Prior public identity. Omitted
+L49,studies/l49/mass48.csv,562,e166fd48db7de1dd6cb7c64f4859e0bc05ab7f00d3fe47b2a4c7d3ffebb9563b,,studies/r71/L48/studies/l48/mass48.csv,Prior public identity. Omitted
+L49,studies/l49/mass49.csv,359,55ba6a18697aed789cf1e8df64dcabf6dd0c217a7cd1d93527560e04548b3247,L49/studies/l49/mass49.csv,,Direct replay input
+L49,studies/l49/meshes49.csv,324,45c42a0f9b46a735f254d0769d0622d2751854a442665495ccace0f8f71c5633,,,Outside selected replay inputs
+L49,studies/l49/native49.py,981,0b55100017d120065aec2607a3266c1ad63ceb2c822f8216604052cbe371ba98,,,Outside selected replay inputs
+L49,studies/l49/nominal49.csv,1825,1080e32032ed641c30c37558e664c6229844f964f042ae475ad3b796ec60ed94,,,Outside selected replay inputs
+L49,studies/l49/optics49.csv,348,e827dc11fef577973342488fef53edb8e276c0fd5bde165416120a3ea49384e0,,,Outside selected replay inputs
+L49,studies/l49/outer49.csv,88,2ae1dbcd9451cb0142aeb11653f1ed57a3254a38b60a47ee37b73258249f2407,,,Outside selected replay inputs
+L49,studies/l49/pin49.csv,20199,f79d4ee6108417d21604e4c047640839ff91ebba146ef27318c7e61acb9448a9,,,Outside selected replay inputs
+L49,studies/l49/pins49.csv,4524,f1534c91d0aff29c34c73342f1e95a669372afbf2223e66ecd8e46ef55c08a2d,,,Outside selected replay inputs
+L49,studies/l49/plug49.csv,1451,99f7423321f9868d70ab8c7f2903de272195569973fee64c17b6e88bfb34b407,,,Outside selected replay inputs
+L49,studies/l49/power49.csv,142569,0dd2cf4b2790aa0e9728b59e7b996d74c58a168743c9045ab6e6dc2d77dfbabd,L49/studies/l49/power49.csv,,Direct replay input
+L49,studies/l49/press49.csv,2180,3e6b30382dc3b5b0caa863a9d3da7b647e5d644f4f51c5e45faa4f8f79e1f742,,,Outside selected replay inputs
+L49,studies/l49/ref49.csv,1013,2986317c15fa54fed9b3e88b28bf2d9efbf486ad682eb0489afe011ff5fe801e,,,Outside selected replay inputs
+L49,studies/l49/replay.log,245,40f8b6e62081f304cc070b865f3739a306b975300c104829e2ae94f2c314399a,,,Outside selected replay inputs
+L49,studies/l49/replay49.py,1561,27113738b274fcd79f51ede4230322d5ea9fc9a8e4611ef9aa32ebdb33dc9d0f,,,Outside selected replay inputs
+L49,studies/l49/rest49.brep,25056,a33e38c19da5e60869069003858fe5f88d817ade02f5d9fbf635873f99924c5f,,,Outside selected replay inputs
+L49,studies/l49/rest49.csv,790,3a339aa837651062771dc2659a5c10c34dc0451e5e068cdfb3c6198e18a5b719,,,Outside selected replay inputs
+L49,studies/l49/rest49.step,107233,0ddd21a6af7a152b186f8fa40de241b7960fc9cc8c7730ee193d5317d9bf08b3,,,Outside selected replay inputs
+L49,studies/l49/rest49.txt,67,d93e946974382e0f97b8fa5490a4c249d099207023680b59a4a3a7e3a095d3d6,,,Outside selected replay inputs
+L49,studies/l49/rest49.zip,3784,5eef9eb494476690b854b5b0a83408d37d0550e8dba8c9921206b75d2a40e48e,,,"Excluded document, picture or archive"
+L49,studies/l49/retired49.csv,1903,276784ec2acf7597b5f061981ba609881351e5396e15fe30fb683d57168e1829,,,Outside selected replay inputs
+L49,studies/l49/revolve49.csv,479,b217634695723fd4f6dcd84d75967d897c61acc453d4415823cd79927c15d6e1,,,Outside selected replay inputs
+L49,studies/l49/roof49.csv,56,1cc883bbcd1e2536dbacc9bf9b0ddec4be342d69f5cd77a2e352710940638ef7,,,Outside selected replay inputs
+L49,studies/l49/routes49.csv,4025,e7cb426615ecd1a7cb3249d25de25992702408c76648aaafdcb30807100ec3ca,,,Outside selected replay inputs
+L49,studies/l49/routesBase49.csv,1353,2380cd9fa740cb8437d2a909b7a6367990d82600e333ffbfc9a00cbfb8047bd7,,,Outside selected replay inputs
+L49,studies/l49/routesTop49.csv,959,411b88d4db48fe49ec1ca2ac3c79cc52c7be5dfd34952201c2ae904a923088a1,,,Outside selected replay inputs
+L49,studies/l49/seat49-split.stl,85284,b12a85014350fc0510c3b6f7f59a4a071bace32fc974e999a7608fe1b67eeea1,,,Outside selected replay inputs
+L49,studies/l49/seat49.csv,454,dd6d34d2588d6131c99bf10283524f2f43d9f4dde8092612c68def68b500d00c,,,Outside selected replay inputs
+L49,studies/l49/seed49.zip,55331,cde58db7d8114bbcced5b62dd9f82f5ce7bd202cd506290e3e3ff173c5fa571a,,,"Excluded document, picture or archive"
+L49,studies/l49/sequence49.csv,6727,3717a1755960f7d8e634a634ecd9cfe91f38b91e412a1c353f80f4c5d939976b,,,Outside selected replay inputs
+L49,studies/l49/service49.brep,161613,e7aa453d0998a36dc400ea46f538c6539b9fb12223d4b3429794c6c242e65e08,,,Outside selected replay inputs
+L49,studies/l49/service49.csv,2603,0df6c4be527a54e7c10741f13747c00c85262cdba9c7a25f98f2bed6199546be,,,Outside selected replay inputs
+L49,studies/l49/service49.step,683382,42772fe0d14fc50cf92dd810645f7a93f006ffc4e156e67745c022b19ff07aeb,,,Outside selected replay inputs
+L49,studies/l49/service49.txt,217,987900da8e583dcde608af5c59fda5cb580b4b18563d65a3f661d5aab9a66194,,,Outside selected replay inputs
+L49,studies/l49/service49.zip,23671,83baa79f66dfb13bedc22c3a4d57ae478c0c02249c3eb6379d235a2324567f1f,,,"Excluded document, picture or archive"
+L49,studies/l49/shared49.csv,54008,c6f9d2682f20c23a324b01928aeb7246016cd7cbbb8b90b6b6aa1793e31d2b43,,,Outside selected replay inputs
+L49,studies/l49/sheet49.py,5193,3b77043b7a8800d33e4bb7d87c2b5f0bb42fffb47ce147e294e1e12506717e3b,,,Outside selected replay inputs
+L49,studies/l49/shift49.py,2667,e1440be48c0adee3b89a2986d3aeb69043800f232a61e300108c6ac86f0e79d9,,,Outside selected replay inputs
+L49,studies/l49/shop48.csv,2690,316a4a88bc31811f0a2bc911333622efd7f5921654f810b82bc6e1ed0411a75f,,studies/r71/L48/studies/l48/shop48.csv,Prior public identity. Omitted
+L49,studies/l49/shop49.csv,2803,5d9c09ef145196014246d41993e541df2a927e5aa4556a290155e86a2affd1b8,,,Outside selected replay inputs
+L49,studies/l49/side49.brep,834498,966ae325686bf4c42ff9aaba637db29e85253746e4cb5359c802384f8a80f887,,,Outside selected replay inputs
+L49,studies/l49/side49.csv,6475,aee2e08cd93113b16e0deb0874b14ba18d01ebee6364e373b6132899a8f6536c,L49/studies/l49/side49.csv,,Direct replay input
+L49,studies/l49/side49.step,3024706,60b15025fa5c25f1ee48067740b6b9c65c057300f1f7c6f6ef01db90a8c5488e,L49/studies/l49/side49.step,,Direct replay input
+L49,studies/l49/side49.txt,463,f5942140a78faef9e1a58a54d6abc2b09cd5c9d73780ed84dd71aa88f4aaa7bb,,,Outside selected replay inputs
+L49,studies/l49/side49.zip,142234,014898f16ad79d080ca8f9a5d4b2eb672028704c294985279f32636e6dc0d1e5,,,"Excluded document, picture or archive"
+L49,studies/l49/slack49.csv,43617,1320968044280d37d03edea7d2498c00938309c1ecf7dc834678527658dbe23c,L49/studies/l49/slack49.csv,,Direct replay input
+L49,studies/l49/sleeve49.csv,411,950b88a0ced6c369673347a29fe0573672d34649ac40573c0a750e18d670c3f9,,,Outside selected replay inputs
+L49,studies/l49/slices49.csv,301,4193f181a6c721529e6d835ef93894edbcf30b72c96d2e35e58894e4588b63d9,,,Outside selected replay inputs
+L49,studies/l49/step49.csv,5073,48381d4db8e342234ebc872d31a40d369e454a80e18592f367b7d46137cc08d7,,,Outside selected replay inputs
+L49,studies/l49/stock47.py,4102,0c9dc4a82f2e9a829db530d221b4d08ec614b1a5f95f280748c72c8fb11c7d22,,,Outside selected replay inputs
+L49,studies/l49/stop49.csv,1063978,6028366955986345c3dfe8a65a9024d43e734b6bc0b8c1a27ab483550820015b,,,Outside selected replay inputs
+L49,studies/l49/supports49.csv,917,26c5178837dca2ade29d779f010cb7dc855e8daf41e9f11143aa014463eb45c6,,,Outside selected replay inputs
+L49,studies/l49/thermal49.csv,2596,d18b9b50a70faf93f58c057be099f3e3d010eb552bc972739ee11c677c1f4b4a,,,Outside selected replay inputs
+L49,studies/l49/threshold49.csv,37077,1448755bb8999d4771a8a10cce044082cf4f219f94716b949fa99679d33990ff,,,Outside selected replay inputs
+L49,studies/l49/touch49.csv,10672,785fd6f93510504669a386380e2e68b84deba1b89cb04757f8a2d9b29937f418,,,Outside selected replay inputs
+L49,studies/l49/tube48.csv,8466,1f368a9538e7bd69f523aa9eb5003e7c36f65ec7dea1bfb1165ac936bdf63b58,,studies/r71/L48/studies/l48/tube48.csv,Prior public identity. Omitted
+L49,studies/l49/turn49.py,2306,92fb47fa7f4272792c2d596a764281b8209de5efffaf17f9c437c7ef2e254d2f,,,Outside selected replay inputs
+L49,studies/l49/unmate49.csv,539,f9cbb75fcd0f3c1e52a1f79ab18335b4386b72aee90a5c83a3bb0a10fc7d1403,,,Outside selected replay inputs
+L49,studies/l49/usb49.csv,6068,22d9bdfb5de9249bbe352b576c4765f74e2939b0188009eba81a3a7d1e3f7878,,,Outside selected replay inputs
+L49,studies/l49/vehicle49.csv,1999,db3c509189cd875871370fcfc6e4684741a874fb26ff94bf454103d8df3e5dd3,,,Outside selected replay inputs
+L49,studies/l49/wire49.py,2759,a361572f30f91cf5c16db206fc21d7f4f4dba7a1b4e6e32be24643905346b02d,,,Outside selected replay inputs
+S67,studies/s67/ASSEMBLY.md,7623,d1f55c9be861bfb1d8e7f15a8aa845259e0a11aa14d140ed00a4434052acdd36,,,Outside selected replay inputs
+S67,studies/s67/CONTEXT.md,2357,eaccceb7f2337aeda3dcf344c7fb6e21909793bc462c212fc3852f2dae06203a,,,Outside selected replay inputs
+S67,studies/s67/PROOF.md,6575,647f347247bb939927f7676b0dc1c94551775dc3906efd10e2aef2ba634c646c,,,Outside selected replay inputs
+S67,studies/s67/README.md,10029,2cb2d1dad41e8b0cf8f547a8eb42a731fed003d79427190a87285fa8e4974c51,,,Outside selected replay inputs
+S67,studies/s67/REPLAY.md,4156,0db4714f9f8b032b2f7993f041ea2108f88a3013a4ec387f3e4eefebcc6fcdbd,,,Outside selected replay inputs
+S67,studies/s67/approach.py,3319,61560388d84ddf493e1b48567409813c7d2882ac1a9f64a2c4fcd8dc79edba25,,,Outside selected replay inputs
+S67,studies/s67/audit.py,4146,2a3f4d23636016f73c6be86c80b9f0c2000d63f4762122feae8fc4d44b2246f5,,,Outside selected replay inputs
+S67,studies/s67/context.csv,3736,08467b15fc5b4b831949c62f504901f33dc10f264eeceb2de667e60e0fb32877,,,Outside selected replay inputs
+S67,studies/s67/cross.py,5000,4fda3c7634ce70e10d9da9c14a1eb372c0bfcf2f1f99d0d0680edceee4a1f5f9,,,Outside selected replay inputs
+S67,studies/s67/exchange/tip_contact.step,344000,a11671af91f68929fe46ee51ebe2e5f4b4326cac4c2929717adf8e95c96278dc,S67/studies/s67/exchange/tip_contact.step,,Direct replay input
+S67,studies/s67/exchange/tip_contact.zip,14616,dbb5bfa567103e3aaad7b56f3e3bf5b32065c7289a6e6d32601d694ace92e435,,,"Excluded document, picture or archive"
+S67,studies/s67/exchange/tip_fpu.step,326754,06317eb93de3a135bce09da5d9d22d9c82593253a02044d4909cb78035280318,,,Outside selected replay inputs
+S67,studies/s67/exchange/tip_fpu.zip,14116,2a0ec14d205e25545aedc29bd07f05dd51b4b8195a359035df2b27352784b46e,,,"Excluded document, picture or archive"
+S67,studies/s67/exchange/tip_roller.step,324957,08937dc7fa4c26ff01abae5689160850a1bb73ffe0e03a40240e8735a7d6081c,S67/studies/s67/exchange/tip_roller.step,,Direct replay input
+S67,studies/s67/exchange/tip_roller.zip,13231,f49d58bd2f932dff677fc0079211f7b87d64be0047971ea32d907628b8e38a06,,,"Excluded document, picture or archive"
+S67,studies/s67/images/course.png,67426,61cbf2fd6f976459ced308ef1942c68df99a74197283c77e349cfbc9dd4ba519,,,"Excluded document, picture or archive"
+S67,studies/s67/images/rollers.png,123669,4c2fad9ed5814a69274886687f00f59ce77c53a3d572cf4c1e57263df21bd1b6,,,"Excluded document, picture or archive"
+S67,studies/s67/in/arm.csv,4821,72d894f0d22218d085b681d0328f0cb375fcffaa59c6429810bdad1f7c9ebe05,,,Outside selected replay inputs
+S67,studies/s67/out/attach.csv,638,886ff3e1aa9792aa82e3940aff3fd78d5bf4712256600952b1b490c6578e8f12,,,Outside selected replay inputs
+S67,studies/s67/out/attested.csv,9810,7a8c677da946d58352eed8b5010840e006e58dd49ae7f2798ed5eab11680f9d3,S67/studies/s67/out/attested.csv,,Direct replay input
+S67,studies/s67/out/attitude.csv,5727,69dde962d1fb2a332b0967a8145de100aac5972c25bb17f7bd4212545532c2a5,,,Outside selected replay inputs
+S67,studies/s67/out/axial.csv,3220,d8909b25664d9e0984ff23626dc2c77f51d7c1c10c863e75567798f96bf59e54,,,Outside selected replay inputs
+S67,studies/s67/out/axle_load.csv,1309,4e330ddd242b5ca6c1ca94175cd92a2e161af583de6ab27a71f0f59f1a120688,,,Outside selected replay inputs
+S67,studies/s67/out/body.csv,4933,0583745901568e4eace5f9d684e3ee4c9b2f5de4ef153e7a6fdccbb2fdc4edfd,,,Outside selected replay inputs
+S67,studies/s67/out/cost.csv,1513,f9383a11bbea63c6ad9d60e533abe416da4497822fd311d94491297647028ab2,S67/studies/s67/out/cost.csv,,Direct replay input
+S67,studies/s67/out/course.csv,218861,3eecc95233ce3250f1a91631f0b0d3f740fda8ac619f6e93f58b530c2a562a5c,S67/studies/s67/out/course.csv,,Direct replay input
+S67,studies/s67/out/course_cases.csv,400,5c412dda7910818995034ccbd856f4d6061f3cea3e6ec968911b499fa347647f,,,Outside selected replay inputs
+S67,studies/s67/out/course_grid.csv,1678,f186e0eebab64f31b665764cae7dce5802a0e1177711e4c0fba405293806fc8d,,,Outside selected replay inputs
+S67,studies/s67/out/course_hits.csv,2048,957644aa64e3672da3baad1f6c6834421591d7179a36b79d49cb8ca1aa0fdcce,,,Outside selected replay inputs
+S67,studies/s67/out/cuff.csv,3970,846f84fe319d314d4fee8759479c7309eb9ab001e4087f99bbb7e55b5ec237f7,S67/studies/s67/out/cuff.csv,,Direct replay input
+S67,studies/s67/out/cuff_checks.csv,74266,18bc0b745126ceab17b40d766ed4bae788ee89b0d182e0d4b4483d9c8f3d6c31,,,Outside selected replay inputs
+S67,studies/s67/out/fpu_bar.csv,193,34ad7912483054a6b6d8b09a32bc3a218b885f2274d1e4052a53c17d8e278a6d,,,Outside selected replay inputs
+S67,studies/s67/out/fpu_common.csv,907,d3662f4e7dc3b3a1dcf2f7e69936ca3c61df373ad8c7f27fd81c8ad84be64c6d,,,Outside selected replay inputs
+S67,studies/s67/out/fpu_native.csv,146,c06796eb733917f3459111df6465b61665f6e70bab201e936c3053f5d88e282f,,,Outside selected replay inputs
+S67,studies/s67/out/gates.csv,1869,d321db417ec7edff0daa23f741bc7836562a7c8a191c7797ba7845bc95d32fba,,,Outside selected replay inputs
+S67,studies/s67/out/grid.csv,2366,2a64aca089d23ad96baab1ebd3d7ad3f5275c21d00a453dc666e6855af322418,,,Outside selected replay inputs
+S67,studies/s67/out/halts.csv,50373,3f0a538dd68cb26d4bbb7ba980b63802c42c4f8bf18f3635580ea6ebc7d94093,S67/studies/s67/out/halts.csv,,Direct replay input
+S67,studies/s67/out/inside.csv,7254,e69d2bb90429fc5f2920941a6645ecf97c6ede351aa67e5b074f7a7ade1496bb,,,Outside selected replay inputs
+S67,studies/s67/out/intrusion.csv,8113,06d08347e18402b01e2bf50c1d41b770aef6046d77f186c54d05260b18a9e072,,,Outside selected replay inputs
+S67,studies/s67/out/lanes.csv,6785,46142d715fe1c1d688d4ddc6b761fb230c1a9b23ffd63972a066ebda00b011c7,S67/studies/s67/out/lanes.csv,,Direct replay input
+S67,studies/s67/out/loads.csv,89669,711a9518d4e6a460a2dfe6ebeaf4098ffaeff1f3b18240f9a1610f3b7ac40d8a,,,Outside selected replay inputs
+S67,studies/s67/out/moments.csv,784,f500b19a73c8799fc5b683d7fe940047a8f136d9cbdd2f2be925f45131b8d7cf,S67/studies/s67/out/moments.csv,,Direct replay input
+S67,studies/s67/out/motion.csv,1439337,47a2205010714b461ca4f224b5cf8eb82e9dc7cf9b179651d15c5f932e72c8a7,,,Outside selected replay inputs
+S67,studies/s67/out/native_hits.csv,34430,7cfddc5c4022807e65357709066e048ecf3cd39d8eb9298e8b4dc059dd32e14d,S67/studies/s67/out/native_hits.csv,,Direct replay input
+S67,studies/s67/out/proof_points.csv,413,aebf25a4979cd469e40e0bb5c965d8074fd12e32ee15956cb13e232ec95edc13,S67/studies/s67/out/proof_points.csv,,Direct replay input
+S67,studies/s67/out/proof_return.csv,10364,3125a1c7e7b292f8b989388c00982e3636f6b502a83be19c0597d32019f1eebd,S67/studies/s67/out/proof_return.csv,,Direct replay input
+S67,studies/s67/out/recoil.csv,1242,dff6c0dd1513d5953ee660e623281765320a8cbed847239ad386d34b3ffb2135,,,Outside selected replay inputs
+S67,studies/s67/out/refine.csv,553,09bbf73bf817f413fa7cce0f902f6aaa610356705549bdc24658b9eead2e209a,,,Outside selected replay inputs
+S67,studies/s67/out/refine_hits.csv,3686,2692e6d110ca4a1019dea61a175c61b25de7e3a9e6ff9cc70acd089764d121a9,,,Outside selected replay inputs
+S67,studies/s67/out/refine_trace.csv,366094,a02ec9bdd21b2014e52d9fdea23047126601f8a79ffbbf64722939165a774d80,,,Outside selected replay inputs
+S67,studies/s67/out/retract.csv,566,5fcdd7a603dfbf4277b4e258bba339d39cd8be4bc9c8116ae20e907a64dce8ae,S67/studies/s67/out/retract.csv,,Direct replay input
+S67,studies/s67/out/return_frames.csv,239443,569b34e5804508cfe6b9a849c873ba0a8500bae074efe06bb3de92edc26a6850,,,Outside selected replay inputs
+S67,studies/s67/out/returns.csv,12663,43816e58449425691f8c090b7e9ba28fdf8f145f3cbe0663b3993f1fc0139c56,,,Outside selected replay inputs
+S67,studies/s67/out/separation.csv,6886,a371017d81f4a34a8d8f7640890c9e1312ecf4a410af8a1c331050ebbb0110a2,S67/studies/s67/out/separation.csv,,Direct replay input
+S67,studies/s67/out/shortlist.csv,69393,391bf3f50468fe0e2216530f809bf57ae22df18161cb1cc64b223f8e3515490e,,,Outside selected replay inputs
+S67,studies/s67/out/swap.csv,363,2ec7453f7eda42986b031b451ca7979089ab92f942102bc62eeed081ce107aae,,,Outside selected replay inputs
+S67,studies/s67/out/tip_bar.csv,2819,c2ccb20fe936dcedb693fabf933d75eb6bd5cdd50a67154c5b87735b1227863d,,,Outside selected replay inputs
+S67,studies/s67/out/tip_bom.csv,1499,7f83f3cd473ef45276eb9b24e47c875027b86f5cb880a27254025fe62e9e9222,,,Outside selected replay inputs
+S67,studies/s67/out/tip_fit.csv,1259,c0184b54dbb6544d892167b3e21cab60af42df18f2724c9b1d0620f45333e1e0,,,Outside selected replay inputs
+S67,studies/s67/out/tip_lever.csv,4656,225fa541a4a54ea75738d797e92ab6f5146f0ea93de40d5107e00bedfad55a85,,,Outside selected replay inputs
+S67,studies/s67/out/tip_limits.csv,1610,98a2d526bb2f92268646391493847628dce832eb222c1e14477ee4a5198d1fcf,,,Outside selected replay inputs
+S67,studies/s67/out/tip_native.csv,164,72b3cc06d74b6f4a8bd8e85be52a6d088012a7fa2f8d811bb5d308397faec578,,,Outside selected replay inputs
+S67,studies/s67/out/tip_parts.csv,1293,d7e047fb57a4ff307e9b3c2c3985b535e347eb91d908d88b22760f323c71687e,,,Outside selected replay inputs
+S67,studies/s67/out/tip_release.csv,1200,05fc2e60f23b76f2e19cf547cac723069a19bb58d1088c79361ac65cb89a3ff6,,,Outside selected replay inputs
+S67,studies/s67/out/tip_stages.csv,450,63676165b01bd29bcbcdca06c3ef6ad6b2510c8667c09d6f24a09090f6e48677,,,Outside selected replay inputs
+S67,studies/s67/out/tool_mass.csv,303,8af32dc74bdd52cf931cc5749b8d51862b99f08fc9dd1e11e122a350ab1de181,S67/studies/s67/out/tool_mass.csv,,Direct replay input
+S67,studies/s67/out/tool_rows.csv,2051,d4603a1752ac06f3d8fe518423fe9640d0e4c204384b0a71f0518eda834875db,S67/studies/s67/out/tool_rows.csv,,Direct replay input
+S67,studies/s67/out/work.csv,1932,f5ddd5a38ae935158a14aaa3f1fae860b2b3aec93c3aa7f31de952f4826161f4,S67/studies/s67/out/work.csv,,Direct replay input
+S67,studies/s67/proof67.py,4216,102a1bd9baa9e6e2c49b58cd46bc3f5d8d076881748e9512d55ff1c3c1c8412d,,,Outside selected replay inputs
+S67,studies/s67/separate.py,2226,e13789b950536a3a5ab6bd2cbb90c95c394af33d280116755fcb1586375d5c8a,,,Outside selected replay inputs
+S67,studies/s67/stock.py,2795,208a4dc38c422b58f86348341af74d994e7811c495a857b7d61a4280ecd2a0be,,,Outside selected replay inputs
+S67,studies/s67/tip.py,14334,986817bd83be4dafc55a66e38c0ef2f88eac648c04196363bc7459299c505932,,,Outside selected replay inputs
+S67,studies/s67/visual.py,5822,61073d9be091ca47e8347f35cff6e3dbe36248d773531b4b8e13ebda73d6a9c5,,,Outside selected replay inputs
+S67,studies/s67/work.py,5640,5979b318d42e483803b1d951bc56adc0f95be1bb6fc1b0394532e25141467a4a,,,Outside selected replay inputs

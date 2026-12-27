@@ -1,0 +1,10 @@
+B44 purchase USD 7686.31 + CNY 9116, shop USD 5085 to 10800 included in USD partial 13685.25 to 20475.25. Open/cross-ref 85.
+A24 purchase USD 8410.47 + CNY 9116, shop USD 5625 to 11970 included in USD partial 15019.41 to 22524.41. Open/cross-ref 96.
+T51 purchase USD 8528.88 + CNY 9116, shop USD 5625 to 11970 included in USD partial 15137.82 to 22642.82. Open/cross-ref 92.
+T51 minus A24 at same shop assumptions USD 118.41.
+G71 lo USD 17277.03 plus EUR 319.96. G71-specific work 6.5 h, plus nose labor USD 270.0. Replace CNY drive.
+G71 hi USD 28052.03 plus EUR 319.96. G71-specific work 13.0 h, plus nose labor USD 810.0. Replace CNY drive.
+G71 unpriced carry/delta lines 44
+UMJ30 205.24 g, one-off work 2.0 to 5.0 h. Using only G71 rate scenarios adds USD 180.00 to 675.00 before stock and open costs.
+FPU30 194.36 g, one-off work 2.5 to 6.0 h. Using only G71 rate scenarios adds USD 225.00 to 810.00 before stock and open costs.
+No complete vehicle total. Unknown prices stay open.

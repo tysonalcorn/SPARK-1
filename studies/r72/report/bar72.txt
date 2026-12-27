@@ -1,0 +1,10 @@
+Forced contact 98/100 including 60 finite acceleration trials.
+0.25 deg/s and a 1 s bar return require 14.915 mm/s initial axial speed.
+  Bar 0.02 s requires at least 12.806 mm extra travel in first second at 300 mm/s2.
+  Bar 0.50 s requires at least 1.282 mm extra travel in first second at 300 mm/s2.
+  Bar 1.00 s requires at least 0.371 mm extra travel in first second at 300 mm/s2.
+15.60 deg/s and a 1 s bar return require 143.227 mm/s initial axial speed.
+  Bar 0.02 s requires at least 70.316 mm extra travel in first second at 300 mm/s2.
+  Bar 0.50 s requires at least 70.316 mm extra travel in first second at 300 mm/s2.
+  Bar 1.00 s requires at least 70.316 mm extra travel in first second at 300 mm/s2.
+Contact implication only. No force, force limit or actuator command derived.

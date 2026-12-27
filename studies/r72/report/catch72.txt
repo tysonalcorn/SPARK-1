@@ -1,0 +1,8 @@
+longshaft vs yoke (0, 0, -1) first overlap bracketed 0.999 to 1.001 mm
+thrust vs yoke (0, 0, 1) first overlap bracketed 0.999 to 1.001 mm
+longshaft vs yoke (0, -1, 0) first overlap bracketed 0.999 to 1.001 mm
+longshaft vs yoke (1, 0, 0) first overlap bracketed 0.999 to 1.001 mm
+58 valid bodies. Belt centers 88.3113 mm, bearing centers 7.0 mm, overhang 22.0 mm
+2 Nm, pitch radius 9.5493 mm. Top bearing at zero slack tension 867.68 N, at 110 N pretension 906.92 N vs 710 N reference
+Optimistic brake torque at 710 N without residual tension or factor 1.6366 Nm
+1 mm center approach frees 1.89057 mm belt path. Lost motion also depends on pretension and stiffness.

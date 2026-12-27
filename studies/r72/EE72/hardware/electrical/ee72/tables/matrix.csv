@@ -1,0 +1,20 @@
+id,kg,host,body_W,qa,stop,pack,D_to_A_W,coil,logic,D_eta,A_eta,hard,yaw,tool,note,release
+B44,129.74526796,pi4,0,0,0,0,0,20,24,0.89,0.82,0,0,0,historical 21 W already reassigned to U,0
+D60,129.74526796,pi4,0,0,0,0,-21,20,24,0.89,0.82,0,0,0,no transfer proved. D gets all 60 back and U refunds the old 25 once,0
+idle4,129.74526796,idle,0,1,0,0,0,20,24,0.89,0.82,0,0,0,lower idle. Never sleep the localization or capture host,0
+zero,129.74526796,zero,1,1,0,0,0,20,24,0.89,0.82,0,0,0,Zero 2 W stand-in with 1 W link burden. Interface unverified,0
+wired,129.74526796,wired,2,1,0,0,0,20,24,0.89,0.82,0,0,0,L48 host swap alone. No other hardware credit,0
+wiredHigh,129.74526796,wired,5,1,0,0,0,20,24,0.89,0.82,0,0,0,compute and interface burden adverse,0
+coldPark,129.74526796,idle,0,1,1,0,0,20,24,0.89,0.82,0,0,0,stationary isolatable logic. Only after verified arrest,0
+A24,134.10399918,idle,0,1,0,240,21,20,24,0.89,0.82,0,0,0,additional 21 W nominal nonsafety ceiling unverified,0
+A24park,134.10399918,idle,0,1,1,240,21,20,24,0.89,0.82,0,0,0,A24 and parked controllers,0
+A24floor,134.10399918,pi4,0,0,0,240,0,20,24,0.89,0.82,0,0,0,no new transferable load. Return old 21 W from U to A,0
+T51,135.21363465,pi4,0,0,0,480,39,20,24,0.89,0.82,0,0,0,"reproduce larger earlier auxiliary allocation, 39+12 W",0
+A48D,135.21363465,idle,0,1,0,480,39,20,24,0.89,0.82,0,0,0,39 W D only. Keep the remaining 21 W on U,0
+A48park,135.21363465,idle,0,1,1,480,39,20,24,0.89,0.82,0,0,0,39 W D plus unproven stationary isolation,0
+A48hot,142.61363465,pi4,0,0,0,480,39,20,96,0.76,0.76,1,0,0,"7.4 kg growth, high control, no station/capture or host credit",0
+L48,130.22012965,wired,2,1,0,0,0,20,24,0.89,0.82,0,1,0,replace L44 once. Retain original 25 W envelope and add excess,0
+L48tool,130.42537217,wired,5,1,0,0,0,20,24,0.89,0.82,0,2,1,S67 roller extra mass without mount credit. No assured pull,0
+B12,129.74526796,idle,0,1,1,0,0,12,24,0.89,0.82,0,0,0,12 W hypothetical release is not a brake selection,0
+G70mass,141.55529596,pi4,0,0,0,0,0,20,24,0.89,0.82,0,0,0,"rejected alternate gross mass only, same drive load law",0
+G71mass,145.3372408,pi4,0,0,0,0,0,20,24,0.89,0.82,0,0,0,"rejected alternate gross mass only, same drive load law",0
