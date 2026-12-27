@@ -1,0 +1,841 @@
+case,failed,accel_g,positions,nonpositive,margin_mm,where,release
+linked,,0,504,0,36,0,0
+linked,,0.2,504,0,17.4,0,0
+linked,,0.35,504,0,3.45,0,0
+sole_destroyed,,0,504,504,-76,0,0
+sole_destroyed,,0.2,504,504,-94.6,0,0
+sole_destroyed,,0.35,504,504,-108.55,0,0
+both_racks_lost,,0,504,504,-1000.0,0,0
+both_racks_lost,,0.2,504,504,-1000.0,0,0
+both_racks_lost,,0.35,504,504,-1000.0,0,0
+minus_one,,0,504,0,36,0,0
+minus_one,,0.2,504,0,17.4,0,0
+minus_one,,0.35,504,0,3.45,0,0
+plus_one,,0,504,0,36,0,0
+plus_one,,0.2,504,0,17.4,0,0
+plus_one,,0.35,504,0,3.45,0,0
+minus_one_and_tooth,cross_west_0,0,504,0,26.5,503,0
+minus_one_and_tooth,cross_west_0,0.2,504,0,7.9,503,0
+minus_one_and_tooth,cross_west_0,0.35,504,7,-6.05,503,0
+minus_one_and_tooth,cross_west_1,0,504,26,-25.5,471,0
+minus_one_and_tooth,cross_west_1,0.2,504,45,-44.1,471,0
+minus_one_and_tooth,cross_west_1,0.35,504,59,-58.05,471,0
+minus_one_and_tooth,cross_west_10,0,504,0,36,0,0
+minus_one_and_tooth,cross_west_10,0.2,504,0,17.4,0,0
+minus_one_and_tooth,cross_west_10,0.35,504,0,3.45,0,0
+minus_one_and_tooth,cross_west_2,0,504,26,-25.5,387,0
+minus_one_and_tooth,cross_west_2,0.2,504,45,-44.1,387,0
+minus_one_and_tooth,cross_west_2,0.35,504,59,-58.05,387,0
+minus_one_and_tooth,cross_west_3,0,504,52,-25.5,303,0
+minus_one_and_tooth,cross_west_3,0.2,504,90,-44.1,303,0
+minus_one_and_tooth,cross_west_3,0.35,504,115,-58.05,303,0
+minus_one_and_tooth,cross_west_4,0,504,52,-25.5,219,0
+minus_one_and_tooth,cross_west_4,0.2,504,90,-44.1,219,0
+minus_one_and_tooth,cross_west_4,0.35,504,118,-58.05,219,0
+minus_one_and_tooth,cross_west_5,0,504,52,-25.5,135,0
+minus_one_and_tooth,cross_west_5,0.2,504,90,-44.1,135,0
+minus_one_and_tooth,cross_west_5,0.35,504,118,-58.05,135,0
+minus_one_and_tooth,cross_west_6,0,504,0,24.5,51,0
+minus_one_and_tooth,cross_west_6,0.2,504,0,5.9,51,0
+minus_one_and_tooth,cross_west_6,0.35,504,18,-8.05,51,0
+minus_one_and_tooth,cross_west_7,0,504,0,27.5,165,0
+minus_one_and_tooth,cross_west_7,0.2,504,0,8.9,165,0
+minus_one_and_tooth,cross_west_7,0.35,504,6,-5.05,165,0
+minus_one_and_tooth,cross_west_8,0,504,26,-25.5,78,0
+minus_one_and_tooth,cross_west_8,0.2,504,45,-44.1,78,0
+minus_one_and_tooth,cross_west_8,0.35,504,59,-58.05,78,0
+minus_one_and_tooth,cross_west_9,0,504,0,14.5,37,0
+minus_one_and_tooth,cross_west_9,0.2,504,5,-4.1,37,0
+minus_one_and_tooth,cross_west_9,0.35,504,19,-18.05,37,0
+plus_one_and_tooth,cross_east_0,0,504,5,-4.5,503,0
+plus_one_and_tooth,cross_east_0,0.2,504,24,-23.1,503,0
+plus_one_and_tooth,cross_east_0,0.35,504,38,-37.05,503,0
+plus_one_and_tooth,cross_east_1,0,504,26,-25.5,440,0
+plus_one_and_tooth,cross_east_1,0.2,504,45,-44.1,440,0
+plus_one_and_tooth,cross_east_1,0.35,504,59,-58.05,440,0
+plus_one_and_tooth,cross_east_10,0,504,0,36,0,0
+plus_one_and_tooth,cross_east_10,0.2,504,0,17.4,0,0
+plus_one_and_tooth,cross_east_10,0.35,504,0,3.45,0,0
+plus_one_and_tooth,cross_east_2,0,504,29,-25.5,356,0
+plus_one_and_tooth,cross_east_2,0.2,504,48,-44.1,356,0
+plus_one_and_tooth,cross_east_2,0.35,504,62,-58.05,356,0
+plus_one_and_tooth,cross_east_3,0,504,52,-25.5,272,0
+plus_one_and_tooth,cross_east_3,0.2,504,90,-44.1,272,0
+plus_one_and_tooth,cross_east_3,0.35,504,118,-58.05,272,0
+plus_one_and_tooth,cross_east_4,0,504,70,-34.5,188,0
+plus_one_and_tooth,cross_east_4,0.2,504,108,-53.1,188,0
+plus_one_and_tooth,cross_east_4,0.35,504,136,-67.05,188,0
+plus_one_and_tooth,cross_east_5,0,504,0,25.5,104,0
+plus_one_and_tooth,cross_east_5,0.2,504,0,6.9,104,0
+plus_one_and_tooth,cross_east_5,0.35,504,16,-7.05,104,0
+plus_one_and_tooth,cross_east_6,0,504,0,36,0,0
+plus_one_and_tooth,cross_east_6,0.2,504,0,17.4,0,0
+plus_one_and_tooth,cross_east_6,0.35,504,0,3.45,0,0
+plus_one_and_tooth,cross_east_7,0,504,11,-10.5,147,0
+plus_one_and_tooth,cross_east_7,0.2,504,30,-29.1,147,0
+plus_one_and_tooth,cross_east_7,0.35,504,44,-43.05,147,0
+plus_one_and_tooth,cross_east_8,0,504,24,-23.5,61,0
+plus_one_and_tooth,cross_east_8,0.2,504,43,-42.1,61,0
+plus_one_and_tooth,cross_east_8,0.35,504,57,-56.05,61,0
+plus_one_and_tooth,cross_east_9,0,504,0,12.5,17,0
+plus_one_and_tooth,cross_east_9,0.2,504,7,-6.1,17,0
+plus_one_and_tooth,cross_east_9,0.35,504,21,-20.05,17,0
+missing_pair,cross_east_0 cross_east_1,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_10,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_2,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_3,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_4,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_0,0,504,0,26.5,503,0
+missing_pair,cross_east_0 cross_west_0,0.2,504,0,7.9,503,0
+missing_pair,cross_east_0 cross_west_0,0.35,504,7,-6.05,503,0
+missing_pair,cross_east_0 cross_west_1,0,504,0,27.5,471,0
+missing_pair,cross_east_0 cross_west_1,0.2,504,0,8.9,471,0
+missing_pair,cross_east_0 cross_west_1,0.35,504,6,-5.05,471,0
+missing_pair,cross_east_0 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_0 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_0 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_0 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_10,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_2,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_3,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_4,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_1,0,504,0,5.5,440,0
+missing_pair,cross_east_1 cross_west_1,0.2,504,14,-13.1,440,0
+missing_pair,cross_east_1 cross_west_1,0.35,504,28,-27.05,440,0
+missing_pair,cross_east_1 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_2,0,504,0,27.5,387,0
+missing_pair,cross_east_1 cross_west_2,0.2,504,0,8.9,387,0
+missing_pair,cross_east_1 cross_west_2,0.35,504,6,-5.05,387,0
+missing_pair,cross_east_1 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_1 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_1 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_1 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_2,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_3,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_4,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_10 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_10 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_10 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_3,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_4,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_2,0,504,0,5.5,356,0
+missing_pair,cross_east_2 cross_west_2,0.2,504,14,-13.1,356,0
+missing_pair,cross_east_2 cross_west_2,0.35,504,28,-27.05,356,0
+missing_pair,cross_east_2 cross_west_3,0,504,0,27.5,303,0
+missing_pair,cross_east_2 cross_west_3,0.2,504,0,8.9,303,0
+missing_pair,cross_east_2 cross_west_3,0.35,504,9,-5.05,303,0
+missing_pair,cross_east_2 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_2 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_2 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_2 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_4,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_3,0,504,0,5.5,272,0
+missing_pair,cross_east_3 cross_west_3,0.2,504,28,-13.1,272,0
+missing_pair,cross_east_3 cross_west_3,0.35,504,56,-27.05,272,0
+missing_pair,cross_east_3 cross_west_4,0,504,0,27.5,219,0
+missing_pair,cross_east_3 cross_west_4,0.2,504,0,8.9,219,0
+missing_pair,cross_east_3 cross_west_4,0.35,504,12,-5.05,219,0
+missing_pair,cross_east_3 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_3 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_3 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_3 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_east_5,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_east_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_east_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_4,0,504,0,5.5,188,0
+missing_pair,cross_east_4 cross_west_4,0.2,504,28,-13.1,188,0
+missing_pair,cross_east_4 cross_west_4,0.35,504,56,-27.05,188,0
+missing_pair,cross_east_4 cross_west_5,0,504,0,18.5,135,0
+missing_pair,cross_east_4 cross_west_5,0.2,504,2,-0.1,135,0
+missing_pair,cross_east_4 cross_west_5,0.35,504,30,-14.05,135,0
+missing_pair,cross_east_4 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_4 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_4 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_4 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_east_6,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_east_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_east_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_5,0,504,0,25.5,104,0
+missing_pair,cross_east_5 cross_west_5,0.2,504,0,6.9,104,0
+missing_pair,cross_east_5 cross_west_5,0.35,504,16,-7.05,104,0
+missing_pair,cross_east_5 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_5 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_5 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_5 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_east_7,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_east_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_east_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_6 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_6 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_6 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_east_8,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_east_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_east_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_7,0,504,0,27.5,165,0
+missing_pair,cross_east_7 cross_west_7,0.2,504,0,8.9,165,0
+missing_pair,cross_east_7 cross_west_7,0.35,504,6,-5.05,165,0
+missing_pair,cross_east_7 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_7 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_7 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_7 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_east_9,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_east_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_east_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_8 cross_west_8,0,504,7,-6.5,78,0
+missing_pair,cross_east_8 cross_west_8,0.2,504,26,-25.1,78,0
+missing_pair,cross_east_8 cross_west_8,0.35,504,40,-39.05,78,0
+missing_pair,cross_east_8 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_east_8 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_east_8 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_0,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_0,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_0,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_east_9 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_east_9 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_east_9 cross_west_9,0,504,0,32.5,37,0
+missing_pair,cross_east_9 cross_west_9,0.2,504,0,13.9,37,0
+missing_pair,cross_east_9 cross_west_9,0.35,504,1,-0.05,37,0
+missing_pair,cross_west_0 cross_west_1,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_1,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_1,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_0 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_0 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_0 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_10,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_10,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_10,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_1 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_1 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_1 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_2,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_2,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_2,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_10 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_10 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_10 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_3,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_3,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_3,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_2 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_2 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_2 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_4,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_4,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_4,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_3 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_3 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_3 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_4 cross_west_5,0,504,0,36,0,0
+missing_pair,cross_west_4 cross_west_5,0.2,504,0,17.4,0,0
+missing_pair,cross_west_4 cross_west_5,0.35,504,0,3.45,0,0
+missing_pair,cross_west_4 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_4 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_4 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_4 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_4 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_4 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_4 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_4 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_4 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_4 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_4 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_4 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_5 cross_west_6,0,504,0,36,0,0
+missing_pair,cross_west_5 cross_west_6,0.2,504,0,17.4,0,0
+missing_pair,cross_west_5 cross_west_6,0.35,504,0,3.45,0,0
+missing_pair,cross_west_5 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_5 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_5 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_5 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_5 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_5 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_5 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_5 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_5 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_6 cross_west_7,0,504,0,36,0,0
+missing_pair,cross_west_6 cross_west_7,0.2,504,0,17.4,0,0
+missing_pair,cross_west_6 cross_west_7,0.35,504,0,3.45,0,0
+missing_pair,cross_west_6 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_6 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_6 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_6 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_6 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_6 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_7 cross_west_8,0,504,0,36,0,0
+missing_pair,cross_west_7 cross_west_8,0.2,504,0,17.4,0,0
+missing_pair,cross_west_7 cross_west_8,0.35,504,0,3.45,0,0
+missing_pair,cross_west_7 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_7 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_7 cross_west_9,0.35,504,0,3.45,0,0
+missing_pair,cross_west_8 cross_west_9,0,504,0,36,0,0
+missing_pair,cross_west_8 cross_west_9,0.2,504,0,17.4,0,0
+missing_pair,cross_west_8 cross_west_9,0.35,504,0,3.45,0,0
+one_blade,cross_east_0,0,504,0,36,0,0
+one_blade,cross_east_0,0.2,504,0,17.4,0,0
+one_blade,cross_east_0,0.35,504,0,3.45,0,0
+one_blade,cross_east_1,0,504,0,36,0,0
+one_blade,cross_east_1,0.2,504,0,17.4,0,0
+one_blade,cross_east_1,0.35,504,0,3.45,0,0
+one_blade,cross_east_10,0,504,0,36,0,0
+one_blade,cross_east_10,0.2,504,0,17.4,0,0
+one_blade,cross_east_10,0.35,504,0,3.45,0,0
+one_blade,cross_east_2,0,504,0,36,0,0
+one_blade,cross_east_2,0.2,504,0,17.4,0,0
+one_blade,cross_east_2,0.35,504,0,3.45,0,0
+one_blade,cross_east_3,0,504,0,36,0,0
+one_blade,cross_east_3,0.2,504,0,17.4,0,0
+one_blade,cross_east_3,0.35,504,0,3.45,0,0
+one_blade,cross_east_4,0,504,0,36,0,0
+one_blade,cross_east_4,0.2,504,0,17.4,0,0
+one_blade,cross_east_4,0.35,504,0,3.45,0,0
+one_blade,cross_east_5,0,504,0,36,0,0
+one_blade,cross_east_5,0.2,504,0,17.4,0,0
+one_blade,cross_east_5,0.35,504,0,3.45,0,0
+one_blade,cross_east_6,0,504,0,36,0,0
+one_blade,cross_east_6,0.2,504,0,17.4,0,0
+one_blade,cross_east_6,0.35,504,0,3.45,0,0
+one_blade,cross_east_7,0,504,0,36,0,0
+one_blade,cross_east_7,0.2,504,0,17.4,0,0
+one_blade,cross_east_7,0.35,504,0,3.45,0,0
+one_blade,cross_east_8,0,504,0,36,0,0
+one_blade,cross_east_8,0.2,504,0,17.4,0,0
+one_blade,cross_east_8,0.35,504,0,3.45,0,0
+one_blade,cross_east_9,0,504,0,36,0,0
+one_blade,cross_east_9,0.2,504,0,17.4,0,0
+one_blade,cross_east_9,0.35,504,0,3.45,0,0
+one_blade,cross_west_0,0,504,0,36,0,0
+one_blade,cross_west_0,0.2,504,0,17.4,0,0
+one_blade,cross_west_0,0.35,504,0,3.45,0,0
+one_blade,cross_west_1,0,504,0,36,0,0
+one_blade,cross_west_1,0.2,504,0,17.4,0,0
+one_blade,cross_west_1,0.35,504,0,3.45,0,0
+one_blade,cross_west_10,0,504,0,36,0,0
+one_blade,cross_west_10,0.2,504,0,17.4,0,0
+one_blade,cross_west_10,0.35,504,0,3.45,0,0
+one_blade,cross_west_2,0,504,0,36,0,0
+one_blade,cross_west_2,0.2,504,0,17.4,0,0
+one_blade,cross_west_2,0.35,504,0,3.45,0,0
+one_blade,cross_west_3,0,504,0,36,0,0
+one_blade,cross_west_3,0.2,504,0,17.4,0,0
+one_blade,cross_west_3,0.35,504,0,3.45,0,0
+one_blade,cross_west_4,0,504,0,36,0,0
+one_blade,cross_west_4,0.2,504,0,17.4,0,0
+one_blade,cross_west_4,0.35,504,0,3.45,0,0
+one_blade,cross_west_5,0,504,0,36,0,0
+one_blade,cross_west_5,0.2,504,0,17.4,0,0
+one_blade,cross_west_5,0.35,504,0,3.45,0,0
+one_blade,cross_west_6,0,504,0,36,0,0
+one_blade,cross_west_6,0.2,504,0,17.4,0,0
+one_blade,cross_west_6,0.35,504,0,3.45,0,0
+one_blade,cross_west_7,0,504,0,36,0,0
+one_blade,cross_west_7,0.2,504,0,17.4,0,0
+one_blade,cross_west_7,0.35,504,0,3.45,0,0
+one_blade,cross_west_8,0,504,0,36,0,0
+one_blade,cross_west_8,0.2,504,0,17.4,0,0
+one_blade,cross_west_8,0.35,504,0,3.45,0,0
+one_blade,cross_west_9,0,504,0,36,0,0
+one_blade,cross_west_9,0.2,504,0,17.4,0,0
+one_blade,cross_west_9,0.35,504,0,3.45,0,0

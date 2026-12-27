@@ -1,0 +1,15 @@
+key,rail,count,part,map,note,release
+B30,both,2,BOOANT 13S6P 48 V 30 Ah PVC with five amp charger,S265,"Existing bundle, no second charger cost. Match polarity and supervision. Cold curve and charge lead unknown.",0
+N40,both,2,Aegis ABL048040P and CRG04810M,alternate,929.98 USD each bundle. 1859.96 replaces 1299.98. Does not fit.,0
+Li35,both,2,LiTech LP13S10P5A25AL01,alternate,"No price, no verified charger. Does not fit.",0
+D1,D,1,Murata MPQ700-50V14-D48NBMC,add 96.73 in C44,"Motor branch only, separate from S270. Auxiliary board, protection and thermal assembly TBD.",0
+D2,D,1,Overvoltage and reverse blocking independent of trim,S285 and G67-TBD5,TBD. Additional hard inhibit and post-isolation sink must remain functional.,0
+D3,D,4,Mayr 7066765 028.600.2 comparison,G67-TBD1,"TBD. Tolerance, loss, pulse timing, brake compatibility unconfirmed.",0
+D4,D,4,Mayr 80/8982.00001 20 mm,G67-brake,"TBD. Fails arrest, do not procure.",0
+D5,D,4,AMASS XT30(2+2)-F 300 mm loom,G67-TBD5,TBD. Verify included quantity and pin drawing with exact revision. CAD end gauge only.,0
+D6,D,1,"Independent fans, seat, plate, carrier filter, studs x4",S287 and G67-TBD5,TBD. E54 clone gauges only. No thermal or vibration credit.,0
+D7,D,1,One-hot verified pickup and source interruption,S286 and G67-TBD1,TBD. Pickup exclusivity and independent restraint are mandatory.,0
+D8,D/U,2,ODrive regeneration clamp,S276,"Two shared-cost references once. Not in stock at check, resistor and fail-safe sink additional.",0
+D9,D,1,Independent external service bed and captured shoes,S278 and S279,TBD. No credit for common-side support.,0
+D10,D,1,Optional second diagonal regulator,alternate,"96.73 USD additional bare plus unique protection, mounting, absorber path and conductors. No capacity pooling.",0
+D11,both,1,Additional qualified removable battery pair,alternate,"1299.98 USD per pair offboard before handles, controls, qualified facility and carriage. No hot swap.",0

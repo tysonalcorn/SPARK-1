@@ -1,0 +1,35 @@
+studies/g67/results/station.step 61 valid; bounds and volumes match
+studies/g67/results/RF.step 62 valid; bounds and volumes match
+studies/g67/results/candidate.brep 246 valid; bounds and volumes match
+hardware/electrical/ee68/final_B.step 16 valid; bounds and volumes match
+LFm LF_brakebolt2 93.401814
+LFm LF_inboard 48.329631
+LFio LF_motor 83.50382
+RFm RF_brakebolt2 93.401812
+RFm RF_inboard 48.32963
+RFio RF_motor 83.50382
+LBio LB_motor 83.503723
+LBioplug R1 13.689458
+RBm RB_inboard 42.129569
+RBio RB_motor 83.503723
+RBioplug R-1 13.689458
+92 candidates 11 hits
+point (-178, 168.25, 36.5) face distances [0.25, 0.25] cube, mm3 [0.007999999999999204, 0.007999999999999204]
+reversed 0.0 1 micron x-shift 0.0
+point (-178, -168.25, 36.5) face distances [0.25, 0.25] cube, mm3 [0.007999999999999204, 0.007999999999999204]
+reversed 42.129569118800305 1 micron x-shift 42.12919842640288
+hardware/electrical/ee68/egress_B.step 16 valid; bounds and volumes match
+LFm LF_brakebolt2 93.401814
+LFm LF_inboard 48.329631
+LFio LF_motor 83.50382
+RFm RF_brakebolt2 93.401812
+RFm RF_inboard 48.32963
+RFio RF_motor 83.50382
+LBio LB_motor 83.503723
+RBm RB_inboard 42.129569
+RBio RB_motor 83.503723
+90 candidates 9 hits
+point (-178, 168.25, 36.5) face distances [0.25, 0.25] cube, mm3 [0.007999999999999204, 0.007999999999999204]
+reversed 0.0 1 micron x-shift 0.0
+point (-178, -168.25, 36.5) face distances [0.25, 0.25] cube, mm3 [0.007999999999999204, 0.007999999999999204]
+reversed 42.129569118800305 1 micron x-shift 42.12919842640288

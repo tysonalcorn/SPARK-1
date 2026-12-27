@@ -1,0 +1,14 @@
+source grade convention {'flat': 16, 'joint': 13, 'smooth': 0, 'smaller': 0, 'gap': 4, 'reference': 0, 'stress': 0}
+signed downhill hold {'flat': 16, 'joint': 11, 'smooth': 0, 'smaller': 0, 'gap': 0, 'reference': 0, 'stress': 0}
+deceleration, right grip, feasible of 48 open / nominal / hot / jam 0.02 0.6 48 48 48 0
+deceleration, right grip, feasible of 48 open / nominal / hot / jam 0.02 0.2 48 48 48 0
+deceleration, right grip, feasible of 48 open / nominal / hot / jam 0.05 0.6 48 24 0 0
+deceleration, right grip, feasible of 48 open / nominal / hot / jam 0.05 0.2 33 24 0 0
+all 96 absolute yaw moment Nm 0.645 40.762
+freeRF 96 absolute yaw moment Nm 0.645 40.762
+openRF 96 absolute yaw moment Nm 9.138 56.475
+jamRF 87 absolute yaw moment Nm 0.645 73.947
+right_off 96 absolute yaw moment Nm 26.411 72.187
+lag_right 96 absolute yaw moment Nm 26.411 72.187
+coil pickup headroom W, 4 vs 2 together 0 -101.15838523 26.02139005
+coil pickup headroom W, 4 vs 2 together 20 -15.80965578 111.3701195

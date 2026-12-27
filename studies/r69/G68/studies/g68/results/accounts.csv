@@ -1,0 +1,25 @@
+start,scenario,level,ref_partial_USD,ref_open,remove_USD,remove_CNY,base_USD,add_currency,add_four,partial_USD,additional_currency,extra,landed,overall,release
+B44,Kinco,low,13685.2529,85,1085.33,9116,12599.9229,CNY,9116,12599.9229,CNY,9116,open,open,0
+B44,SWD125,low,13685.2529,85,1085.33,9116,12599.9229,USD,14052.36,26652.2829,see separate gaps,open,open,open,0
+B44,SWD150,low,13685.2529,85,1085.33,9116,12599.9229,USD,open,12599.9229,see separate gaps,open,open,open,0
+B44,ASPINA,low,13685.2529,85,1085.33,9116,12599.9229,USD,open,12599.9229,see separate gaps,open,open,open,0
+B44,UUgeared,low,13685.2529,85,1085.33,9116,12599.9229,USD,420,13019.9229,see separate gaps,open,open,open,0
+B44,UUdirect,low,13685.2529,85,1085.33,9116,12599.9229,USD,540,13139.9229,see separate gaps,open,open,open,0
+B44,Cyclone,low,13685.2529,85,1085.33,9116,12599.9229,USD,open,12599.9229,see separate gaps,open,open,open,0
+B44,Kinco,high,20475.2529,85,2185.33,9116,18289.9229,CNY,9116,18289.9229,CNY,9116,open,open,0
+B44,SWD125,high,20475.2529,85,2185.33,9116,18289.9229,USD,14052.36,32342.2829,see separate gaps,open,open,open,0
+B44,SWD150,high,20475.2529,85,2185.33,9116,18289.9229,USD,open,18289.9229,see separate gaps,open,open,open,0
+B44,ASPINA,high,20475.2529,85,2185.33,9116,18289.9229,USD,open,18289.9229,see separate gaps,open,open,open,0
+B44,UUgeared,high,20475.2529,85,2185.33,9116,18289.9229,USD,420,18709.9229,see separate gaps,open,open,open,0
+B44,UUdirect,high,20475.2529,85,2185.33,9116,18289.9229,USD,540,18829.9229,see separate gaps,open,open,open,0
+B44,Cyclone,high,20475.2529,85,2185.33,9116,18289.9229,USD,open,18289.9229,see separate gaps,open,open,open,0
+C44,lean80,low,17462.0529,80,0,0,17462.0529,EUR,open,17462.0529,EUR,open,open,open,0
+C44,keb03,low,17462.0529,80,0,0,17462.0529,EUR,open,17462.0529,EUR,open,open,open,0
+C44,hfc08,low,17462.0529,80,0,0,17462.0529,EUR,open,17462.0529,EUR,open,open,open,0
+C44,bfk10,low,17462.0529,80,0,0,17462.0529,EUR,1587.04,17462.0529,EUR,1587.04,open,open,0
+C44,bfk12,low,17462.0529,80,0,0,17462.0529,EUR,2055.68,17462.0529,EUR,2055.68,open,open,0
+C44,lean80,high,26072.0529,80,0,0,26072.0529,EUR,open,26072.0529,EUR,open,open,open,0
+C44,keb03,high,26072.0529,80,0,0,26072.0529,EUR,open,26072.0529,EUR,open,open,open,0
+C44,hfc08,high,26072.0529,80,0,0,26072.0529,EUR,open,26072.0529,EUR,open,open,open,0
+C44,bfk10,high,26072.0529,80,0,0,26072.0529,EUR,1587.04,26072.0529,EUR,1587.04,open,open,0
+C44,bfk12,high,26072.0529,80,0,0,26072.0529,EUR,2055.68,26072.0529,EUR,2055.68,open,open,0

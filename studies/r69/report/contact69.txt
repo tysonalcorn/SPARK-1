@@ -1,0 +1,26 @@
+even powered possible, <=5.5, <=24, total: 23 0 21 24
+even hold_4 possible, <=5.5, <=24, total: 24 0 24 24
+even stop_4 possible, <=5.5, <=24, total: 12 0 12 24
+even hold_3 possible, <=5.5, <=24, total: 64 0 61 96
+even stop_3 possible, <=5.5, <=24, total: 23 0 18 96
+split powered possible, <=5.5, <=24, total: 0 0 0 12
+split hold_4 possible, <=5.5, <=24, total: 2 0 2 12
+split stop_4 possible, <=5.5, <=24, total: 0 0 0 12
+split hold_3 possible, <=5.5, <=24, total: 0 0 0 48
+split stop_3 possible, <=5.5, <=24, total: 0 0 0 48
+missing none necessary Nm ignoring side balance 9.9962 tabulated with sides 10.71641887
+missing LF necessary Nm ignoring side balance 13.5124 tabulated with sides 13.62118567
+missing RF necessary Nm ignoring side balance 13.5124 tabulated with sides 18.14656037
+missing LB necessary Nm ignoring side balance 13.1492 tabulated with sides infeasible
+missing RB necessary Nm ignoring side balance 13.1492 tabulated with sides infeasible
+conditional runout mm 0.06 0.047 15.251
+conditional runout mm 0.06 0.25 51.436
+conditional runout mm 0.15 0.047 71.892
+conditional runout mm 0.15 0.25 144.617
+bfk10 radial, axial mm -21.0 -31.2 positive barrel hits 2
+bfk12 radial, axial mm -31.0 -42.8 positive barrel hits 2
+hfc08 radial, axial mm -7.5 -18.1 positive barrel hits 2
+keb03 radial, axial mm -6.0 -17.0 positive barrel hits 2
+lean80 radial, axial mm 1.0 1.4 positive barrel hits 0
+low Kinco apparent USD reduction = retired station scope 1085.33
+high Kinco apparent USD reduction = retired station scope 2185.33

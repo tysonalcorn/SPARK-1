@@ -1,0 +1,24 @@
+id,item,qty_corner,first_low,first_high,four_low,four_high,currency,source,category,limit,landed,release
+wheel,Technica P4835,1,103.98,103.98,415.92,415.92,USD,https://www.technicawheels.co.uk/p4835-150-35-45-125-20-vulkollan-drive-wheel-with-plain-bore-keyway-6.html,index,"G64 reference, three shown previously, stock, currency and landed price open",unknown,0
+motor,AK60-39 V3 KV80 including driver,1,448.9,448.9,1795.6,1795.6,USD,https://store.cubemars.com/products/ak60-39-v3-0,index,Sale/sold out page. No US availability assurance or crawl rating.,unknown,0
+bearing,SKF 61904-2RS1,2,66.46,66.46,265.84,265.84,USD,https://www.qualitybearingsonline.com/61904-2rs1-skf-deep-groove-bearings-20x37x9/,index,"US-facing index $33.23 each, authentication and availability open",unknown,0
+ties,DIN912 M8 x120,2,3.68,3.68,14.72,14.72,USD,https://boltdepot.com/Product-Details?product=6577,index,Grade and lock qualification open,unknown,0
+brake,Mayr ROBA servostop Lean 80 8982.00001 20 mm bore DIN 6885/1,1,open,open,open,open,USD,https://www.mayr.com/en/products/safety-brakes/industrial-brakes/roba-servostop-lean~40644,required,Includes hub. Require matched order drawing and quote.,unknown,0
+turn,63.5x304.8 mm 4140 annealed round bar,1 bar first / 2 batch,83.53,83.53,167.06,167.06,USD,https://www.speedymetals.com/p-3807-2-12-rd-4140-hot-rolled-annealed.aspx,stock,110 spindle plus 12 adapter and kerfs. Two stations per bar. Heat treatment extra.,unknown,0
+plates,0.75 × 12 × 12 inch 7075-T651 plate,1 plate for up to 4,176.17,176.17,176.17,176.17,USD,https://www.onlinemetals.com/en/buy/aluminum/0-75-aluminum-plate-7075-t651/pid/12871,stock,Brake face Rm at least 300 MPa. Lot certification required.,unknown,0
+motorstock,1/4 × 12 × 12 inch 6061-T651 plate,1 plate for up to 4,45.09,45.09,45.09,45.09,USD,https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-6061-t651/pid/1248,stock,Machine to 5.5 mm. Stock cost includes offcut.,unknown,0
+shaft,"Machine integral flange, grind, key and groove",1,135.0,315.0,450,1080,USD,G64 operation rates / G67 geometry,labor,Provisional $90/hour shop hours. No quote or duplication with owner time.,unknown,0
+bearers,"Match bearing seats, roof recesses, step, reaction bores",3,180.0,450.0,540,1440,USD,G64 operation rates / G67 geometry,labor,Provisional $90/hour shop hours. No quote or duplication with owner time.,unknown,0
+adapter,"Drive disk, pin seats, mount register and standoffs",1,90,225.0,315.0,720,USD,G64 operation rates / G67 geometry,labor,Provisional $90/hour shop hours. No quote or duplication with owner time.,unknown,0
+rail,"Rail, sleeve, fit checks and setup",1,76.5,225.0,225.0,630,USD,G64 operation rates / G67 geometry,labor,Provisional $90/hour shop hours. No quote or duplication with owner time.,unknown,0
+check,"Gauge and select shims, index and inspect assembly",1,67.5,180,225.0,540,USD,G64 operation rates / G67 geometry,labor,Provisional $90/hour shop hours. No quote or duplication with owner time.,unknown,0
+misc,"stock for keys, collars, ring, tube and shims",lot,24,62,50,150,USD,S61 placeholder only,allowance,"G64 batch allowance carried conditionally, see occurrence map for actual quantities",unknown,0
+hardware,remaining fasteners and locks,lot,14,40,56,160,USD,S61 placeholder only,allowance,"G64 batch allowance carried conditionally, see occurrence map for actual quantities",unknown,0
+consumables,cutting and inspection consumables,lot,12,30,24,85,USD,S61 placeholder only,allowance,"G64 batch allowance carried conditionally, see occurrence map for actual quantities",unknown,0
+TBD0,"Thread grades, positive locks and exact fastener quantities beyond allowance",scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD1,Controlled brake supply and independent monitoring extra to EE67,scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD2,"Final shaft temper, stress and fatigue substantiation",scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD3,"Brake and independent capture redesign after failed key, shaft or rail",scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD4,Machine gauge inspection and protective validation rig outside shop allowance,scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD5,"Isolation, harness, seals and energy provisions beyond EE67 common scope",scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0
+TBD6,"Freight, tax, duties, spares and commissioning",scope,open,open,open,open,USD,specification pending,required,"Excluded subtotal, cost unresolved",unknown,0

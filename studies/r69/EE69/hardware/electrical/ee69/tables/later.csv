@@ -1,0 +1,30 @@
+case,h,test,objects,tested,hits,names,mm3,release
+bed,15,frame,86,0,0,,0,0
+bed_wire,15,combined,86,22,0,,0,0
+lift_0_0,15,combined,1,4,0,,0,0
+lift_0.2_1,15,combined,1,4,0,,0,0
+lift_0.5_1,15,combined,1,4,0,,0,0
+lift_0.5_2,15,combined,1,6,2,tray/LBplug tray/RBplug,99.07543461,0
+bed,16,frame,86,0,0,,0,0
+bed_wire,16,combined,86,22,0,,0,0
+internal,16,all,98,41,0,,0.0,0
+bed0,16,frame,86,0,0,,0,0
+bed0_wire,16,combined,86,22,0,,0,0
+bed100,16,frame,86,0,0,,0,0
+bed100_wire,16,combined,86,26,0,,0,0
+bed250,16,frame,86,0,0,,0,0
+bed250_wire,16,combined,86,20,0,,0,0
+bed400,16,frame,86,0,0,,0,0
+bed400_wire,16,combined,86,16,0,,0,0
+bed500,16,frame,86,0,0,,0,0
+bed500_wire,16,combined,86,12,0,,0,0
+lift_0_0,16,combined,1,4,0,,0,0
+lift_0.2_1,16,combined,1,4,0,,0,0
+lift_0.5_1,16,combined,1,4,0,,0,0
+lift_0.5_2,16,combined,1,4,0,,0,0
+bed,17,frame,86,0,0,,0,0
+bed_wire,17,combined,86,22,0,,0,0
+lift_0_0,17,combined,1,4,0,,0,0
+lift_0.2_1,17,combined,1,4,0,,0,0
+lift_0.5_1,17,combined,1,4,0,,0,0
+lift_0.5_2,17,combined,1,6,2,tray/C-1 tray/C1,5124.66666857,0

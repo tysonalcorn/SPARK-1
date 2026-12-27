@@ -1,0 +1,22 @@
+arch,category,currency,lines,low,high,release
+B44,PCBA preparation,USD,1,90.0,270.0,0
+B44,consumables,USD,2,35.0,100.0,0
+B44,home,USD,1,91.96,91.96,0
+B44,material,USD,17,715.0,1725.0,0
+B44,no paid hours,USD,4,0.0,0.0,0
+B44,purchase,CNY,1,9116.0,9116.0,0
+B44,purchase,USD,105,7686.3129,7686.3129,0
+B44,shared machining,USD,1,900.0,2250.0,0
+B44,shop,USD,14,4095.0,8280.0,0
+B44,stock minimum,USD,1,71.98,71.98,0
+B44,"partial USD, unresolved rows in lines",USD,85,13685.2529,20475.2529,0
+C44,PCBA preparation,USD,1,90.0,270.0,0
+C44,consumables,USD,3,130.0,395.0,0
+C44,home,USD,1,91.96,91.96,0
+C44,material,USD,17,715.0,1725.0,0
+C44,purchase,USD,97,7569.6929,7569.6929,0
+C44,purchase index,USD,4,2492.08,2492.08,0
+C44,shared machining,USD,1,900.0,2250.0,0
+C44,shop,USD,21,5085.0,10890.0,0
+C44,stock minimum,USD,3,388.32,388.32,0
+C44,"partial USD, unresolved rows in lines",USD,80,17462.0529,26072.0529,0

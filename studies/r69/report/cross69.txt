@@ -1,0 +1,10 @@
+L46 low moving head alone, $90/h normalized ex freight/tax 4909.26 USD. Ledger scenario incl selected extra costs 3974.26
+B44 low partial USD 13685.25 + CNY 9116 unresolved 85 replace L44 once with L46 at matched rate, USD 13758.29 + CNY 9116
+C44 low partial USD 17462.05 + CNY 0 unresolved 80 replace L44 once with L46 at matched rate, USD 17535.09 + CNY 0
+L46 high moving head alone, $90/h normalized ex freight/tax 8931.26 USD. Ledger scenario incl selected extra costs 9311.11
+B44 high partial USD 20475.25 + CNY 9116 unresolved 85 replace L44 once with L46 at matched rate, USD 20230.29 + CNY 9116
+C44 high partial USD 26072.05 + CNY 0 unresolved 80 replace L44 once with L46 at matched rate, USD 25827.09 + CNY 0
+S63P conditional L46 high 131.489 kg without ancillary redesign
+G67 conditional L46 high 134.159 kg without ancillary redesign
+Extra W 0.00 upper remaining Wh at 105% demand 4.92 and alternative 95% capacity 3.10
+Extra W 7.25 upper remaining Wh at 105% demand -17.91 and alternative 95% capacity -18.64

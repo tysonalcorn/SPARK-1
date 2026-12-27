@@ -1,0 +1,10 @@
+0.24 Nm cut -1 ms, grid extra delay boundary 17.665 ms
+0.26 Nm cut -1 ms, grid extra delay boundary 13.792 ms
+2.68 Nm cut 10 ms, grid extra delay boundary 3.561 ms
+0.24 Nm reached at 48.687 us
+0.26 Nm reached at 52.817 us
+Buffered margin 0.974 W, extra loss at motor 0.798 W
+Separate electronics before motor 27.067 W
+Combined single rail loss gaps [1.2571703374174825, -0.8705178337099815, -5.182852969789182], model first contact 3.24528 to 3.52824 times load
+2.68 Nm longest ideal fault duration across the sampled speed grid, no added delay 10.6334 ms
+2.68 Nm ideal fault duration limit at 1 rpm 10.5606 ms
