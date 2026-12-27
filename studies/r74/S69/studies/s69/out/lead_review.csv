@@ -1,0 +1,7 @@
+id,source,sink,ref_L1,ref_stock,bound_L1,cut_approved,release
+LB4,D24,MM20_2,439.7,650,447.7,0,0
+LB5,LB_housing,MM20_2,944.1,1250,952.1,0,0
+LB6,MM20_2,D_trip,,,TBD,0,0
+RB4,D24,MM20_3,463.7,700,471.7,0,0
+RB5,RB_housing,MM20_3,1041.6,1350,1049.6,0,0
+RB6,MM20_3,D_trip,,,TBD,0,0

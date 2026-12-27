@@ -1,0 +1,10 @@
+tray 143 samples, 10.2287 s, peak acceleration at least 3.590 m/s^2 (set to lift_empty) on the recorded clock
+Retired=0, 500 g shoulder screen 20.683 Nm, increment 6.690 Nm/kg. No payload certification.
+Retired=1, 500 g shoulder screen 16.322 Nm, increment 6.690 Nm/kg. No payload certification.
+cable 107 samples, 6.3872 s, peak acceleration at least 5.885 m/s^2 (seat to withdraw) on the recorded clock
+button_865 105 samples, 11.3058 s, peak acceleration at least 25.632 m/s^2 (touch to unload) on the recorded clock
+button_1016 105 samples, 14.1280 s, peak acceleration at least 25.593 m/s^2 (touch to unload) on the recorded clock
+button_1219.2 105 samples, 18.7852 s, peak acceleration at least 23.518 m/s^2 (touch to unload) on the recorded clock
+Fixed 34 mm opening. Tray pin changes take zero time between stages.
+Opposite full-speed tray chords require retiming for smooth reversal. Cable remains fixed.
+5 to 10 N button moment increments match. No measured pressure, payload or motion rating.

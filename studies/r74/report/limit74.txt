@@ -1,0 +1,10 @@
+57 parts x 24 poses = 1368 sampled records. Four fork paths clear early, both late sets blocked.
+Y maximum unsampled step 58.0 mm
+down maximum unsampled step 35.0 mm
+All four journal samples at +0.01 mm X report 0.1200 mm3 interference.
+216 latency rows verified using work and energy. 4.95 Nm case, 1.204 rpm, no drive, J=0.037506465.
+10 ms 5.2127 Nm
+20 ms 6.0692 Nm
+40 ms 16.7442 Nm
+60 ms already beyond 9 deg
+9 deg remaining budget at fault onset. Installed step torque is a requirement only.

@@ -1,0 +1,5 @@
+15 x 4 cross checks. Retaining the L51 boot with EE74 arc39 overlaps 1466.0723 mm3.
+With the boot excluded the cable and arc meet at (-45, 0, 783) mm. No other positive volumes detected.
+Six M4 tool positions blocked by two relay boxes. Even without those boxes,
+the S69 monitor envelopes block handles at +90 deg (MM20_2) and +270 deg (MM20_0).
+These are lower bounds. The L51 cleared-bay row does not prove access with the new monitors installed.

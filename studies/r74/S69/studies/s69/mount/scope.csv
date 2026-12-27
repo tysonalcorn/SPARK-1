@@ -1,0 +1,10 @@
+scope,quantity_before,quantity_after,delta,unit,limitation,release
+nominal_host,2361,2385,24,bodies,P68 with M69 in isolation,0
+four_corner_geometry_with_rails,150,174,24,bodies,no new motor or brake,0
+retired,38,0,-38,bodies,2 rails 4 angles 8 saddles 8 pins 16 flange screws,0
+added,0,62,62,bodies,2 rails 4 angles 8 pins 16 flange screws 8 vertical sets of four,0
+retained_station,112,112,0,bodies,model and material comparisons only,0
+changed_subset,2.616224033,2.685319558,0.069095525,kg,exclude duplicate hand motor and head,0
+low_partial,1307.15,1157.71,-149.44,USD,shop and listed references before open items,0
+high_partial,2587.15,2370.21,-216.94,USD,matched high scenario only,0
+drive_package,9116,9116,0,CNY,shared historical price no approved substitution,0

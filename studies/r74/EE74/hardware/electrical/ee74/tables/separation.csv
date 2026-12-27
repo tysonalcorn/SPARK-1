@@ -1,0 +1,2561 @@
+key,cable,workstation_on,consent,V,H,X,monitor,fault,drive_permission,display,input_permission,export_permission,unsafe_cable,release
+off,0,0,0,0,0,0,0,none,0,0,0,0,0,0
+off,0,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,0,0,1,none,0,0,0,0,0,0
+off,0,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,0,1,0,none,0,0,0,0,0,0
+off,0,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,0,1,1,none,0,0,0,0,0,0
+off,0,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,1,0,0,none,0,0,0,0,0,0
+off,0,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,1,0,1,none,0,0,0,0,0,0
+off,0,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,1,1,0,none,0,0,0,0,0,0
+off,0,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,0,1,1,1,none,0,0,0,0,0,0
+off,0,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,0,0,0,none,0,0,0,0,0,0
+off,0,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,0,0,1,none,0,0,0,0,0,0
+off,0,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,0,1,0,none,0,0,0,0,0,0
+off,0,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,0,1,1,none,0,0,0,0,0,0
+off,0,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,1,0,0,none,0,0,0,0,0,0
+off,0,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,1,0,1,none,0,0,0,0,0,0
+off,0,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,1,1,0,none,0,0,0,0,0,0
+off,0,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,0,1,1,1,1,none,0,0,0,0,0,0
+off,0,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,0,0,0,none,0,0,0,0,0,0
+off,0,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,0,0,1,none,0,0,0,0,0,0
+off,0,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,0,1,0,none,0,0,0,0,0,0
+off,0,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,0,1,1,none,0,0,0,0,0,0
+off,0,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,1,0,0,none,0,0,0,0,0,0
+off,0,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,1,0,1,none,0,0,0,0,0,0
+off,0,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,1,1,0,none,0,0,0,0,0,0
+off,0,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,0,1,1,1,none,0,0,0,0,0,0
+off,0,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,0,0,0,none,0,0,0,0,0,0
+off,0,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,0,0,1,none,0,0,0,0,0,0
+off,0,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,0,1,0,none,0,0,0,0,0,0
+off,0,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,0,1,1,none,0,0,0,0,0,0
+off,0,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,1,0,0,none,0,0,0,0,0,0
+off,0,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,1,0,1,none,0,0,0,0,0,0
+off,0,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,1,1,0,none,0,0,0,0,0,0
+off,0,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,0,1,1,1,1,1,none,0,0,0,0,0,0
+off,0,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,0,0,0,none,0,0,0,0,0,0
+off,0,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,0,0,1,none,0,0,0,0,0,0
+off,0,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,0,1,0,none,0,0,0,0,0,0
+off,0,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,0,1,1,none,0,0,0,0,0,0
+off,0,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,1,0,0,none,0,0,0,0,0,0
+off,0,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,1,0,1,none,0,0,0,0,0,0
+off,0,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,1,1,0,none,0,0,0,0,0,0
+off,0,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,0,1,1,1,none,0,0,0,0,0,0
+off,0,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,0,0,0,none,0,0,0,0,0,0
+off,0,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,0,0,1,none,0,0,0,0,0,0
+off,0,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,0,1,0,none,0,0,0,0,0,0
+off,0,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,0,1,1,none,0,0,0,0,0,0
+off,0,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,1,0,0,none,0,0,0,0,0,0
+off,0,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,1,0,1,none,0,0,0,0,0,0
+off,0,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,1,1,0,none,0,0,0,0,0,0
+off,0,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,0,1,1,1,1,none,0,0,0,0,0,0
+off,0,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,0,0,0,none,0,0,0,0,0,0
+off,0,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,0,0,1,none,0,0,0,0,0,0
+off,0,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,0,1,0,none,0,0,0,0,0,0
+off,0,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,0,1,1,none,0,0,0,0,0,0
+off,0,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,1,0,0,none,0,0,0,0,0,0
+off,0,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,1,0,1,none,0,0,0,0,0,0
+off,0,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,1,1,0,none,0,0,0,0,0,0
+off,0,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,0,1,1,1,none,0,0,0,0,0,0
+off,0,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,0,0,0,none,0,0,0,0,0,0
+off,0,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,0,0,1,none,0,0,0,0,0,0
+off,0,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,0,1,0,none,0,0,0,0,0,0
+off,0,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,0,1,1,none,0,0,0,0,0,0
+off,0,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,1,0,0,none,0,0,0,0,0,0
+off,0,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,1,0,1,none,0,0,0,0,0,0
+off,0,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,1,1,0,none,0,0,0,0,0,0
+off,0,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,0,1,1,1,1,1,1,none,0,0,0,0,0,0
+off,0,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,0,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,0,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,0,0,0,none,0,0,0,0,0,0
+off,1,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,0,0,1,none,0,0,0,0,0,0
+off,1,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,0,1,0,none,0,0,0,0,0,0
+off,1,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,0,1,1,none,0,0,0,0,0,0
+off,1,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,1,0,0,none,0,0,0,0,0,0
+off,1,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,1,0,1,none,0,0,0,0,0,0
+off,1,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,1,1,0,none,0,0,0,0,0,0
+off,1,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,0,1,1,1,none,0,0,0,0,0,0
+off,1,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,0,0,0,none,0,0,0,0,0,0
+off,1,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,0,0,1,none,0,0,0,0,0,0
+off,1,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,0,1,0,none,0,0,0,0,0,0
+off,1,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,0,1,1,none,0,0,0,0,0,0
+off,1,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,1,0,0,none,0,0,0,0,0,0
+off,1,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,1,0,1,none,0,0,0,0,0,0
+off,1,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,1,1,0,none,0,0,0,0,0,0
+off,1,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,0,1,1,1,1,none,0,0,0,0,0,0
+off,1,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,0,0,0,none,0,0,0,0,0,0
+off,1,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,0,0,1,none,0,0,0,0,0,0
+off,1,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,0,1,0,none,0,0,0,0,0,0
+off,1,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,0,1,1,none,0,0,0,0,0,0
+off,1,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,1,0,0,none,0,0,0,0,0,0
+off,1,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,1,0,1,none,0,0,0,0,0,0
+off,1,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,1,1,0,none,0,0,0,0,0,0
+off,1,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,0,1,1,1,none,0,0,0,0,0,0
+off,1,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,0,0,0,none,0,0,0,0,0,0
+off,1,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,0,0,1,none,0,0,0,0,0,0
+off,1,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,0,1,0,none,0,0,0,0,0,0
+off,1,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,0,1,1,none,0,0,0,0,0,0
+off,1,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,1,0,0,none,0,0,0,0,0,0
+off,1,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,1,0,1,none,0,0,0,0,0,0
+off,1,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,1,1,0,none,0,0,0,0,0,0
+off,1,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,0,1,1,1,1,1,none,0,0,0,0,0,0
+off,1,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,0,0,0,none,0,0,0,0,0,0
+off,1,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,0,0,1,none,0,0,0,0,0,0
+off,1,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,0,1,0,none,0,0,0,0,0,0
+off,1,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,0,1,1,none,0,0,0,0,0,0
+off,1,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,1,0,0,none,0,0,0,0,0,0
+off,1,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,1,0,1,none,0,0,0,0,0,0
+off,1,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,1,1,0,none,0,0,0,0,0,0
+off,1,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,0,1,1,1,none,0,0,0,0,0,0
+off,1,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,0,0,0,none,0,0,0,0,0,0
+off,1,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,0,0,1,none,0,0,0,0,0,0
+off,1,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,0,1,0,none,0,0,0,0,0,0
+off,1,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,0,1,1,none,0,0,0,0,0,0
+off,1,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,1,0,0,none,0,0,0,0,0,0
+off,1,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,1,0,1,none,0,0,0,0,0,0
+off,1,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,1,1,0,none,0,0,0,0,0,0
+off,1,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,0,1,1,1,1,none,0,0,0,0,0,0
+off,1,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,0,0,0,none,0,0,0,0,0,0
+off,1,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,0,0,1,none,0,0,0,0,0,0
+off,1,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,0,1,0,none,0,0,0,0,0,0
+off,1,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,0,1,1,none,0,0,0,0,0,0
+off,1,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,1,0,0,none,0,0,0,0,0,0
+off,1,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,1,0,1,none,0,0,0,0,0,0
+off,1,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,1,1,0,none,0,0,0,0,0,0
+off,1,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,0,1,1,1,none,0,0,0,0,0,0
+off,1,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,0,0,0,none,0,0,0,0,0,0
+off,1,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,0,0,1,none,0,0,0,0,0,0
+off,1,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,0,1,0,none,0,0,0,0,0,0
+off,1,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,0,1,1,none,0,0,0,0,0,0
+off,1,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,1,0,0,none,0,0,0,0,0,0
+off,1,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,1,0,1,none,0,0,0,0,0,0
+off,1,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,1,1,0,none,0,0,0,0,0,0
+off,1,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+off,1,1,1,1,1,1,1,none,0,0,0,0,0,0
+off,1,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+off,1,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+off,1,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+run,0,0,0,0,0,0,0,none,0,0,0,0,0,0
+run,0,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,0,0,0,1,none,1,0,0,0,0,0
+run,0,0,0,0,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,0,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,0,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,0,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,0,0,1,0,none,0,0,0,0,0,0
+run,0,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,0,0,1,1,none,1,0,0,0,0,0
+run,0,0,0,0,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,0,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,0,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,0,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,0,1,0,0,none,0,0,0,0,0,0
+run,0,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,0,1,0,1,none,1,0,0,0,0,0
+run,0,0,0,0,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,0,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,0,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,0,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,0,1,1,0,none,0,0,0,0,0,0
+run,0,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,0,1,1,1,none,1,0,0,0,0,0
+run,0,0,0,0,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,0,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,0,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,0,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,1,0,0,0,none,0,0,0,0,0,0
+run,0,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,1,0,0,1,none,1,0,0,0,0,0
+run,0,0,0,1,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,1,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,1,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,1,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,1,0,1,0,none,0,0,0,0,0,0
+run,0,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,1,0,1,1,none,1,0,0,0,0,0
+run,0,0,0,1,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,1,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,1,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,1,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,1,1,0,0,none,0,0,0,0,0,0
+run,0,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,1,1,0,1,none,1,0,0,0,0,0
+run,0,0,0,1,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,1,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,1,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,1,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,0,1,1,1,0,none,0,0,0,0,0,0
+run,0,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,0,1,1,1,1,none,1,0,0,0,0,0
+run,0,0,0,1,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,0,1,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,0,1,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,0,1,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,0,0,0,0,none,0,0,0,0,0,0
+run,0,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,0,0,0,1,none,1,0,0,0,0,0
+run,0,0,1,0,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,0,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,0,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,0,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,0,0,1,0,none,0,0,0,0,0,0
+run,0,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,0,0,1,1,none,1,0,0,0,0,0
+run,0,0,1,0,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,0,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,0,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,0,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,0,1,0,0,none,0,0,0,0,0,0
+run,0,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,0,1,0,1,none,1,0,0,0,0,0
+run,0,0,1,0,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,0,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,0,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,0,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,0,1,1,0,none,0,0,0,0,0,0
+run,0,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,0,1,1,1,none,1,0,0,0,0,0
+run,0,0,1,0,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,0,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,0,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,0,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,1,0,0,0,none,0,0,0,0,0,0
+run,0,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,1,0,0,1,none,1,0,0,0,0,0
+run,0,0,1,1,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,1,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,1,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,1,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,1,0,1,0,none,0,0,0,0,0,0
+run,0,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,1,0,1,1,none,1,0,0,0,0,0
+run,0,0,1,1,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,1,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,1,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,1,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,1,1,0,0,none,0,0,0,0,0,0
+run,0,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,1,1,0,1,none,1,0,0,0,0,0
+run,0,0,1,1,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,1,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,1,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,1,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,0,1,1,1,1,0,none,0,0,0,0,0,0
+run,0,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,0,1,1,1,1,1,none,1,0,0,0,0,0
+run,0,0,1,1,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,0,1,1,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,0,1,1,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,0,1,1,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,0,0,0,0,none,0,0,0,0,0,0
+run,0,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,0,0,0,1,none,1,0,0,0,0,0
+run,0,1,0,0,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,0,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,0,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,0,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,0,0,1,0,none,0,0,0,0,0,0
+run,0,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,0,0,1,1,none,1,0,0,0,0,0
+run,0,1,0,0,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,0,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,0,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,0,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,0,1,0,0,none,0,0,0,0,0,0
+run,0,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,0,1,0,1,none,1,0,0,0,0,0
+run,0,1,0,0,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,0,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,0,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,0,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,0,1,1,0,none,0,0,0,0,0,0
+run,0,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,0,1,1,1,none,1,0,0,0,0,0
+run,0,1,0,0,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,0,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,0,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,0,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,1,0,0,0,none,0,0,0,0,0,0
+run,0,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,1,0,0,1,none,1,0,0,0,0,0
+run,0,1,0,1,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,1,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,1,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,1,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,1,0,1,0,none,0,0,0,0,0,0
+run,0,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,1,0,1,1,none,1,0,0,0,0,0
+run,0,1,0,1,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,1,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,1,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,1,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,1,1,0,0,none,0,0,0,0,0,0
+run,0,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,1,1,0,1,none,1,0,0,0,0,0
+run,0,1,0,1,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,1,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,1,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,1,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,0,1,1,1,0,none,0,0,0,0,0,0
+run,0,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,0,1,1,1,1,none,1,0,0,0,0,0
+run,0,1,0,1,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,0,1,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,0,1,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,0,1,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,0,0,0,0,none,0,0,0,0,0,0
+run,0,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,0,0,0,1,none,1,0,0,0,0,0
+run,0,1,1,0,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,0,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,0,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,0,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,0,0,1,0,none,0,0,0,0,0,0
+run,0,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,0,0,1,1,none,1,0,0,0,0,0
+run,0,1,1,0,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,0,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,0,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,0,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,0,1,0,0,none,0,0,0,0,0,0
+run,0,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,0,1,0,1,none,1,0,0,0,0,0
+run,0,1,1,0,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,0,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,0,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,0,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,0,1,1,0,none,0,0,0,0,0,0
+run,0,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,0,1,1,1,none,1,0,0,0,0,0
+run,0,1,1,0,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,0,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,0,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,0,1,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,1,0,0,0,none,0,0,0,0,0,0
+run,0,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,1,0,0,1,none,1,0,0,0,0,0
+run,0,1,1,1,0,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,1,0,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,1,0,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,1,0,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,1,0,1,0,none,0,0,0,0,0,0
+run,0,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,1,0,1,1,none,1,0,0,0,0,0
+run,0,1,1,1,0,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,1,0,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,1,0,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,1,0,1,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,1,1,0,0,none,0,0,0,0,0,0
+run,0,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,1,1,0,1,none,1,0,0,0,0,0
+run,0,1,1,1,1,0,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,1,1,0,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,1,1,0,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,1,1,0,1,no VBUS,1,0,0,0,0,0
+run,0,1,1,1,1,1,0,none,0,0,0,0,0,0
+run,0,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,0,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,0,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,0,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,0,1,1,1,1,1,1,none,1,0,0,0,0,0
+run,0,1,1,1,1,1,1,A stuck in run,1,0,0,0,0,0
+run,0,1,1,1,1,1,1,B stuck in run,1,0,0,0,0,0
+run,0,1,1,1,1,1,1,both proofs stuck,1,0,0,0,0,0
+run,0,1,1,1,1,1,1,no VBUS,1,0,0,0,0,0
+run,1,0,0,0,0,0,0,none,0,0,0,0,0,0
+run,1,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,0,0,1,none,0,0,0,0,0,0
+run,1,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,0,1,0,none,0,0,0,0,0,0
+run,1,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,0,1,1,none,0,0,0,0,0,0
+run,1,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,0,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,1,0,0,none,0,0,0,0,0,0
+run,1,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,1,0,1,none,0,0,0,0,0,0
+run,1,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,1,1,0,none,0,0,0,0,0,0
+run,1,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,0,1,1,1,none,0,0,0,0,0,0
+run,1,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,0,1,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,0,0,0,none,0,0,0,0,0,0
+run,1,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,0,0,1,none,0,0,0,0,0,0
+run,1,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,0,1,0,none,0,0,0,0,0,0
+run,1,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,0,1,1,none,0,0,0,0,0,0
+run,1,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,0,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,1,0,0,none,0,0,0,0,0,0
+run,1,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,1,0,1,none,0,0,0,0,0,0
+run,1,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,1,1,0,none,0,0,0,0,0,0
+run,1,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,0,1,1,1,1,none,0,0,0,0,0,0
+run,1,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,0,1,1,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,0,0,0,none,0,0,0,0,0,0
+run,1,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,0,0,1,none,0,0,0,0,0,0
+run,1,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,0,1,0,none,0,0,0,0,0,0
+run,1,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,0,1,1,none,0,0,0,0,0,0
+run,1,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,0,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,1,0,0,none,0,0,0,0,0,0
+run,1,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,1,0,1,none,0,0,0,0,0,0
+run,1,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,1,1,0,none,0,0,0,0,0,0
+run,1,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,0,1,1,1,none,0,0,0,0,0,0
+run,1,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,0,1,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,0,0,0,none,0,0,0,0,0,0
+run,1,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,0,0,1,none,0,0,0,0,0,0
+run,1,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,0,1,0,none,0,0,0,0,0,0
+run,1,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,0,1,1,none,0,0,0,0,0,0
+run,1,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,0,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,1,0,0,none,0,0,0,0,0,0
+run,1,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,1,0,1,none,0,0,0,0,0,0
+run,1,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,0,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,1,1,0,none,0,0,0,0,0,0
+run,1,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,0,1,1,1,1,1,none,0,0,0,0,0,0
+run,1,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,0,1,1,1,1,1,both proofs stuck,1,0,0,0,1,0
+run,1,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,0,0,0,none,0,0,0,0,0,0
+run,1,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,0,0,1,none,0,0,0,0,0,0
+run,1,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,0,1,0,none,0,0,0,0,0,0
+run,1,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,0,1,1,none,0,0,0,0,0,0
+run,1,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,1,0,0,none,0,0,0,0,0,0
+run,1,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,1,0,1,none,0,0,0,0,0,0
+run,1,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,1,1,0,none,0,0,0,0,0,0
+run,1,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,0,1,1,1,none,0,0,0,0,0,0
+run,1,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,0,0,0,none,0,0,0,0,0,0
+run,1,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,0,0,1,none,0,0,0,0,0,0
+run,1,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,0,1,0,none,0,0,0,0,0,0
+run,1,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,0,1,1,none,0,0,0,0,0,0
+run,1,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,1,0,0,none,0,0,0,0,0,0
+run,1,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,1,0,1,none,0,0,0,0,0,0
+run,1,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,1,1,0,none,0,0,0,0,0,0
+run,1,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,0,1,1,1,1,none,0,0,0,0,0,0
+run,1,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,0,0,0,none,0,0,0,0,0,0
+run,1,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,0,0,1,none,0,0,0,0,0,0
+run,1,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,0,1,0,none,0,0,0,0,0,0
+run,1,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,0,1,1,none,0,0,0,0,0,0
+run,1,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,1,0,0,none,0,0,0,0,0,0
+run,1,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,1,0,1,none,0,0,0,0,0,0
+run,1,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,1,1,0,none,0,0,0,0,0,0
+run,1,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,0,1,1,1,none,0,0,0,0,0,0
+run,1,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,0,0,0,none,0,0,0,0,0,0
+run,1,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,0,0,1,none,0,0,0,0,0,0
+run,1,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,0,1,0,none,0,0,0,0,0,0
+run,1,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,0,1,1,none,0,0,0,0,0,0
+run,1,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,1,0,0,none,0,0,0,0,0,0
+run,1,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,1,0,1,none,0,0,0,0,0,0
+run,1,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,1,1,0,none,0,0,0,0,0,0
+run,1,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+run,1,1,1,1,1,1,1,none,0,0,0,0,0,0
+run,1,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+run,1,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+run,1,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,0,0,0,none,0,0,0,0,0,0
+assist,0,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,0,0,1,none,0,0,0,0,0,0
+assist,0,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,0,1,0,none,0,0,0,0,0,0
+assist,0,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,0,1,1,none,0,0,0,0,0,0
+assist,0,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,1,0,0,none,0,0,0,0,0,0
+assist,0,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,1,0,1,none,0,0,0,0,0,0
+assist,0,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,1,1,0,none,0,0,0,0,0,0
+assist,0,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,0,1,1,1,none,0,0,0,0,0,0
+assist,0,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,0,0,0,none,0,0,0,0,0,0
+assist,0,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,0,0,1,none,0,0,0,0,0,0
+assist,0,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,0,1,0,none,0,0,0,0,0,0
+assist,0,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,0,1,1,none,0,0,0,0,0,0
+assist,0,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,1,0,0,none,0,0,0,0,0,0
+assist,0,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,1,0,1,none,0,0,0,0,0,0
+assist,0,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,1,1,0,none,0,0,0,0,0,0
+assist,0,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,0,1,1,1,1,none,0,0,0,0,0,0
+assist,0,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,0,0,0,none,0,0,0,0,0,0
+assist,0,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,0,0,1,none,0,0,0,0,0,0
+assist,0,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,0,1,0,none,0,0,0,0,0,0
+assist,0,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,0,1,1,none,0,0,0,0,0,0
+assist,0,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,1,0,0,none,0,0,0,0,0,0
+assist,0,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,1,0,1,none,0,0,0,0,0,0
+assist,0,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,1,1,0,none,0,0,0,0,0,0
+assist,0,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,0,1,1,1,none,0,0,0,0,0,0
+assist,0,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,0,0,0,none,0,0,0,0,0,0
+assist,0,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,0,0,1,none,0,0,0,0,0,0
+assist,0,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,0,1,0,none,0,0,0,0,0,0
+assist,0,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,0,1,1,none,0,0,0,0,0,0
+assist,0,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,1,0,0,none,0,0,0,0,0,0
+assist,0,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,1,0,1,none,0,0,0,0,0,0
+assist,0,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,1,1,0,none,0,0,0,0,0,0
+assist,0,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,0,1,1,1,1,1,none,0,0,0,0,0,0
+assist,0,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,0,0,0,none,0,0,0,0,0,0
+assist,0,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,0,0,1,none,0,0,0,0,0,0
+assist,0,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,0,1,0,none,0,0,0,0,0,0
+assist,0,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,0,1,1,none,0,0,0,0,0,0
+assist,0,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,1,0,0,none,0,0,0,0,0,0
+assist,0,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,1,0,1,none,0,0,0,0,0,0
+assist,0,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,1,1,0,none,0,0,0,0,0,0
+assist,0,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,0,1,1,1,none,0,0,0,0,0,0
+assist,0,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,0,0,0,none,0,0,0,0,0,0
+assist,0,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,0,0,1,none,0,0,0,0,0,0
+assist,0,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,0,1,0,none,0,0,0,0,0,0
+assist,0,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,0,1,1,none,0,0,0,0,0,0
+assist,0,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,1,0,0,none,0,0,0,0,0,0
+assist,0,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,1,0,1,none,0,0,0,0,0,0
+assist,0,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,1,1,0,none,0,0,0,0,0,0
+assist,0,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,0,1,1,1,1,none,0,0,0,0,0,0
+assist,0,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,0,0,0,none,0,0,0,0,0,0
+assist,0,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,0,0,1,none,0,0,0,0,0,0
+assist,0,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,0,1,0,none,0,0,0,0,0,0
+assist,0,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,0,1,1,none,0,0,0,0,0,0
+assist,0,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,1,0,0,none,0,0,0,0,0,0
+assist,0,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,1,0,1,none,0,0,0,0,0,0
+assist,0,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,1,1,0,none,0,0,0,0,0,0
+assist,0,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,0,1,1,1,none,0,0,0,0,0,0
+assist,0,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,0,0,0,none,0,0,0,0,0,0
+assist,0,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,0,0,1,none,0,0,0,0,0,0
+assist,0,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,0,1,0,none,0,0,0,0,0,0
+assist,0,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,0,1,1,none,0,0,0,0,0,0
+assist,0,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,1,0,0,none,0,0,0,0,0,0
+assist,0,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,1,0,1,none,0,0,0,0,0,0
+assist,0,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,1,1,0,none,0,0,0,0,0,0
+assist,0,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,0,1,1,1,1,1,1,none,0,0,0,0,0,0
+assist,0,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,0,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,0,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,0,0,0,none,0,0,0,0,0,0
+assist,1,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,0,0,1,none,0,0,0,0,0,0
+assist,1,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,0,1,0,none,0,0,0,0,0,0
+assist,1,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,0,1,1,none,0,0,0,0,0,0
+assist,1,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,1,0,0,none,0,0,0,0,0,0
+assist,1,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,1,0,1,none,0,0,0,0,0,0
+assist,1,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,1,1,0,none,0,0,0,0,0,0
+assist,1,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,0,1,1,1,none,0,0,0,0,0,0
+assist,1,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,0,0,0,none,0,0,0,0,0,0
+assist,1,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,0,0,1,none,0,0,0,0,0,0
+assist,1,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,0,1,0,none,0,0,0,0,0,0
+assist,1,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,0,1,1,none,0,0,0,0,0,0
+assist,1,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,1,0,0,none,0,0,0,0,0,0
+assist,1,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,1,0,1,none,0,0,0,0,0,0
+assist,1,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,1,1,0,none,0,0,0,0,0,0
+assist,1,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,0,1,1,1,1,none,0,0,0,0,0,0
+assist,1,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,0,0,0,none,0,0,0,0,0,0
+assist,1,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,0,0,1,none,0,0,0,0,0,0
+assist,1,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,0,1,0,none,0,0,0,0,0,0
+assist,1,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,0,1,1,none,0,0,0,0,0,0
+assist,1,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,1,0,0,none,0,0,0,0,0,0
+assist,1,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,1,0,1,none,0,0,0,0,0,0
+assist,1,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,1,1,0,none,0,0,0,0,0,0
+assist,1,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,0,1,1,1,none,0,0,0,0,0,0
+assist,1,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,0,0,0,none,0,0,0,0,0,0
+assist,1,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,0,0,1,none,0,0,0,0,0,0
+assist,1,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,0,1,0,none,0,0,0,0,0,0
+assist,1,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,0,1,1,none,0,0,0,0,0,0
+assist,1,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,1,0,0,none,0,0,0,0,0,0
+assist,1,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,1,0,1,none,0,0,0,0,0,0
+assist,1,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,1,1,0,none,0,0,0,0,0,0
+assist,1,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,0,1,1,1,1,1,none,0,0,0,0,0,0
+assist,1,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,0,0,0,none,0,0,0,0,0,0
+assist,1,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,0,0,1,none,0,0,0,0,0,0
+assist,1,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,0,1,0,none,0,0,0,0,0,0
+assist,1,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,0,1,1,none,0,0,0,0,0,0
+assist,1,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,1,0,0,none,0,0,0,0,0,0
+assist,1,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,1,0,1,none,0,0,0,0,0,0
+assist,1,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,1,1,0,none,0,0,0,0,0,0
+assist,1,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,0,1,1,1,none,0,0,0,0,0,0
+assist,1,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,0,0,0,none,0,0,0,0,0,0
+assist,1,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,0,0,1,none,0,0,0,0,0,0
+assist,1,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,0,1,0,none,0,0,0,0,0,0
+assist,1,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,0,1,1,none,0,0,0,0,0,0
+assist,1,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,1,0,0,none,0,0,0,0,0,0
+assist,1,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,1,0,1,none,0,0,0,0,0,0
+assist,1,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,1,1,0,none,0,0,0,0,0,0
+assist,1,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,0,1,1,1,1,none,0,0,0,0,0,0
+assist,1,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,0,0,0,none,0,0,0,0,0,0
+assist,1,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,0,0,1,none,0,0,0,0,0,0
+assist,1,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,0,1,0,none,0,0,0,0,0,0
+assist,1,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,0,1,1,none,0,0,0,1,0,0
+assist,1,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,1,0,0,none,0,0,0,0,0,0
+assist,1,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,1,0,1,none,0,0,1,0,0,0
+assist,1,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,1,1,0,none,0,0,0,0,0,0
+assist,1,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,0,1,1,1,none,0,0,1,1,0,0
+assist,1,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,0,0,0,none,0,0,0,0,0,0
+assist,1,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,0,0,1,none,0,1,0,0,0,0
+assist,1,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,0,1,0,none,0,0,0,0,0,0
+assist,1,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,0,1,1,none,0,1,0,1,0,0
+assist,1,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,1,0,0,none,0,0,0,0,0,0
+assist,1,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,1,0,1,none,0,1,1,0,0,0
+assist,1,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,1,1,0,none,0,0,0,0,0,0
+assist,1,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+assist,1,1,1,1,1,1,1,none,0,1,1,1,0,0
+assist,1,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+assist,1,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+assist,1,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,0,none,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,1,none,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,0,none,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,1,none,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,0,none,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,1,none,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,0,none,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,1,none,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,0,none,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,1,none,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,0,none,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,1,none,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,0,none,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,1,none,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,0,none,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,1,none,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,0,none,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,1,none,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,0,none,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,1,none,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,0,none,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,1,none,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,0,none,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,1,none,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,0,none,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,1,none,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,0,none,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,1,none,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,0,none,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,1,none,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,0,none,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,1,none,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,0,none,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,1,none,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,0,none,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,1,none,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,0,none,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,1,none,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,0,none,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,1,none,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,0,none,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,1,none,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,0,none,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,1,none,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,0,none,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,1,none,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,0,none,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,1,none,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,0,none,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,1,none,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,0,none,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,1,none,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,0,none,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,1,none,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,0,none,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,1,none,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,0,none,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,1,none,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,0,none,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,1,none,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,0,none,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,1,none,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,0,none,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,1,none,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,0,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,0,none,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,1,none,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,0,none,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,1,none,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,0,none,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,1,none,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,0,none,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,1,none,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,0,none,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,1,none,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,0,none,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,1,none,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,0,none,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,1,none,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,0,none,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,1,none,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,0,none,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,1,none,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,0,none,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,1,none,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,0,none,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,1,none,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,0,none,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,1,none,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,0,none,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,1,none,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,0,none,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,1,none,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,0,none,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,1,none,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,0,none,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,1,none,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,0,1,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,0,none,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,1,none,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,0,none,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,1,none,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,0,none,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,1,none,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,0,none,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,1,none,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,0,none,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,1,none,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,0,none,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,1,none,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,0,none,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,1,none,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,0,none,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,1,none,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,0,1,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,0,none,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,1,none,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,0,none,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,1,none,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,0,none,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,1,none,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,0,none,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,1,none,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,0,1,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,0,none,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,1,none,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,0,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,0,none,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,1,none,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,0,1,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,0,none,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,1,none,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,1,0,1,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,0,none,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,0,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,0,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,0,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,0,no VBUS,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,1,none,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,1,A stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,1,B stuck in run,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,1,both proofs stuck,0,0,0,0,0,0
+exchange,1,1,1,1,1,1,1,no VBUS,0,0,0,0,0,0

@@ -1,0 +1,17 @@
+check,cases,hit_cases,total_hits,release
+new,16,0,0,0
+up,529,0,0,0
+usb_closed,10,7,14,0
+driver_closed,6,6,8,0
+lock_closed,5,5,10,0
+usb_clear_electronics,10,0,0,0
+driver_clear_electronics,6,0,0,0
+lock_clear_electronics,5,0,0,0
+cowl_tool,2,0,0,0
+cowl_button,12,0,0,0
+fairing,9,0,0,0
+AD_3421_MEMS_0,6,2,2,0
+AD_3421_MEMS_1,6,2,2,0
+AD_3421_MEMS_2,6,2,2,0
+AD_3421_MEMS_3,6,2,2,0
+speaker,25,10,14,0

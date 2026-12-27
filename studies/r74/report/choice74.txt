@@ -1,0 +1,11 @@
+tube: 24 x 50.8 = 1219.2 mm net, inferred 10/6.7 mm
+limiter: 8 x 50.8 = 406.4 mm net, inferred 10/7.0 mm
+low: USD 218.23 stock + 71.98 minimum + 867.50 scenarios = 1157.71 plus CNY 9116; includes USD 72.38 six-tie increment
+high: USD 218.23 stock + 71.98 minimum + 2080.00 scenarios = 2370.21 plus CNY 9116; includes USD 184.88 six-tie increment
+15 TBD rows (13 distinct line IDs). 11 alternatives excluded.
+E-BB 60 mm/s: 8.185 rpm (1.996% of rating), 5.349 W shaft at 6.24 Nm.
+E-BB shield 0.20 mm, +0.25 outward leaves -0.05 mm. Inner Y 151.0 mm; top seat 33.5 mm above rail underside.
+External controller required. 12 Nm is holding torque. Crawl and emergency duty open.
+K1 roof -16.74 mm; 240 events: break-even 88.721%; at 89% +0.194 Wh, at 88% -0.508 Wh
+K2 roof -16.74 mm; 240 events: break-even 88.884%; at 89% +0.081 Wh, at 88% -0.622 Wh
+No replacement drive credit. The MTA 12 W illustration is not a rated coil draw.

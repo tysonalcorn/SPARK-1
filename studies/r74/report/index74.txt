@@ -1,0 +1,13 @@
+7.2 mm indexed 681/729, limiting gap -0.0287 mm
+7.2 mm loose 9/729, limiting gap -1.3283 mm
+7.2 mm yaw_loss 465/729, limiting gap -0.1139 mm
+7.2 mm centered sleeve yaw limit +/-5.732 deg
+7.6 mm indexed 729/729, limiting gap +0.1713 mm
+7.6 mm loose 39/729, limiting gap -1.3283 mm
+7.6 mm yaw_loss 729/729, limiting gap +0.0861 mm
+7.6 mm centered sleeve yaw limit +/-7.645 deg
+7.6 mm coupon clears at +/-7 deg, end at X+34 shifts +/-4.144 mm
+Both sleeves interfere at 8 deg. Fit counts are deterministic grid cases only.
+Sleeves are 0.40 mm longer than the fork depth. No washer preload across the fork assumed.
+7.6 mm article, pin groups floating 0.28 mm each, 10 deg pose clears. End shifts 5.904 mm.
+Clear static witness only. Load transfer, deformation, retention and insertion sequence are separate.

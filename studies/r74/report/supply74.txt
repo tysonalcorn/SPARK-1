@@ -1,0 +1,11 @@
+bench core PD +17.990 W, USB +1.50 A, separate video minimum 0 W
+stationary instrument PD +8.695 W, USB +1.05 A, separate video minimum 0 W
+assist PD +8.695 W, USB +1.05 A, separate video minimum 7 W
+high current PD -1.660 W, USB +0.00 A, separate video minimum 7 W
+Camera below 4.75 V screen in 9/18 rows, lowest 4.2935 V. 5 V across 0.913 ohm allows up to 0.274 A.
+0 deg C paired, 30 s. 456.229 W against 445.436 W at 41.5 V. Bus 41.4141 V.
+300.000 W stays within source floor in 11/12 comparisons
+456.229 W stays within source floor in 6/12 comparisons
+674.000 W stays within source floor in 1/12 comparisons
+Peak modeled motion pair 3.174 A, two 40 milliohm contacts 0.806 W. No installed thermal limit verified.
+RGB-D plus compressed eye if both continuous 4104.43 GB before overhead. No Assist stream counted.

@@ -1,0 +1,5 @@
+case,usbA,piW,ssdW,PD_W,usb_margin_A,PD_reserveW,separate_video_W_min,release
+bench core,0.1,7,0,25.5,1.5,17.99,0,0
+stationary instrument,0.55,11,3,25.5,1.05,8.695,0,0
+assist,0.55,11,3,25.5,1.05,8.695,7,0
+high current,1.6,15,4,25.5,0.0,-1.66,7,0

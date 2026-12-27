@@ -1,0 +1,7 @@
+90 gap and overlap pairs checked. Before shift, 551.0718 mm3 per case.
+At -8 mm, lead and PD12 clear by 3.2 and 4.2 mm. Clear interval -12.2 to -4.8 mm, endpoints touch.
++3.5 mm error gives 10.7215 mm3 per case at lead.
+-4.5 mm error at PD12 gives 47.25 29.7 mm3.
+Same fixed clip on one straight horizontal rail: at least 4.0 mm registration error.
+Face contact cannot show all four latched. Check actual back datum, orientation and separate offsets.
+Four Manhattan bounds increase by 8 mm. LB6 and RB6 unknown. No approved cable lengths.

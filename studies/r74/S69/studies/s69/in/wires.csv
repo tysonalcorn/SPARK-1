@@ -1,0 +1,62 @@
+tag,source,sink,lead,interface,gate,L1centres,stock_screen_mm,cut_length_released,release
+D00,D58_pack,D_service,OEM paired guarded tails,charge and load use distinct trapped shells,polarity certificate and continuous pilot supervision,,,0,0
+D01,D_service,D_protected,two copper poles / branch overcurrent / precharge K1 K2,independent isolated source return,"contact feedback, welded path, bleed and two-pole check",,,0,0
+D02,factory_charge_D,D58_pack,matched 54.6 V 5 A OEM only,"attended, pack removed",compartment key and motion supply physically open,,,0,0
+U00,U_foam,U_service,OEM paired guarded tails,charge and load use distinct trapped shells,polarity certificate and continuous pilot supervision,,,0,0
+U01,U_service,U_protected,two copper poles / branch overcurrent / precharge K1 K2,independent isolated source return,"contact feedback, welded path, bleed and two-pole check",,,0,0
+U02,factory_charge_U,U_foam,matched 54.6 V 5 A OEM only,"attended, pack removed",compartment key and motion supply physically open,,,0,0
+F_D24,D_protected,D24,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+F_RB,D_protected,RB,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+F_U24,U_protected,U24,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+F_U5,U_protected,U5,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+F_Y48,U_protected,Y48,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+F_E54_UPCB,U_protected,E54_UPCB,individual protection and isolated return,"DC input pair, no D-U common","supply table, transient and interruption evidence",,,0,0
+LF1,D_protected,LF_housing,factory power pigtail,"1 positive, 2 NC, 3 return, separate hard cut",verify exact mating view and phase data,,,0,0
+LF2,D24,LF_housing,factory logic harness,"1 +24, 10 logic return, isolated CAN","24 V 1 A allocation, no STO assumption",592.3,850,0,0
+LF3,RB,LF_housing,independent stopped-release experiment,"reserved spring brake feed, not internal brake tap","shaft capture, torque and pickup test",595.15,850,0,0
+LF4,D24,MM20_0,dedicated channel fuse,A1 A2 and 2 PNP sensors,overspeed monitor auxiliary only,439.7,650,0,0
+LF5,LF_housing,MM20_0,two separate prox looms,IN1 and IN2 on independent pulse targets,"spindle targets, missing drive, duty and low-speed limits unresolved",965.1,1300,0,0
+LF6,MM20_0,D_trip,two NO plus feedback per verified manual,hardware stop supervision,no deactivation by A1/A2,,,0,0
+RF1,D_protected,RF_housing,factory power pigtail,"1 positive, 2 NC, 3 return, separate hard cut",verify exact mating view and phase data,,,0,0
+RF2,D24,RF_housing,factory logic harness,"1 +24, 10 logic return, isolated CAN","24 V 1 A allocation, no STO assumption",592.3,850,0,0
+RF3,RB,RF_housing,independent stopped-release experiment,"reserved spring brake feed, not internal brake tap","shaft capture, torque and pickup test",905.35,1200,0,0
+RF4,D24,MM20_1,dedicated channel fuse,A1 A2 and 2 PNP sensors,overspeed monitor auxiliary only,463.7,700,0,0
+RF5,RF_housing,MM20_1,two separate prox looms,IN1 and IN2 on independent pulse targets,"spindle targets, missing drive, duty and low-speed limits unresolved",867.6,1150,0,0
+RF6,MM20_1,D_trip,two NO plus feedback per verified manual,hardware stop supervision,no deactivation by A1/A2,,,0,0
+LB1,D_protected,LB_housing,factory power pigtail,"1 positive, 2 NC, 3 return, separate hard cut",verify exact mating view and phase data,,,0,0
+LB2,D24,LB_housing,factory logic harness,"1 +24, 10 logic return, isolated CAN","24 V 1 A allocation, no STO assumption",577.9,800,0,0
+LB3,RB,LB_housing,independent stopped-release experiment,"reserved spring brake feed, not internal brake tap","shaft capture, torque and pickup test",674.15,950,0,0
+LB4,D24,MM20_2,dedicated channel fuse,A1 A2 and 2 PNP sensors,overspeed monitor auxiliary only,439.7,650,0,0
+LB5,LB_housing,MM20_2,two separate prox looms,IN1 and IN2 on independent pulse targets,"spindle targets, missing drive, duty and low-speed limits unresolved",944.1,1250,0,0
+LB6,MM20_2,D_trip,two NO plus feedback per verified manual,hardware stop supervision,no deactivation by A1/A2,,,0,0
+RB1,D_protected,RB_housing,factory power pigtail,"1 positive, 2 NC, 3 return, separate hard cut",verify exact mating view and phase data,,,0,0
+RB2,D24,RB_housing,factory logic harness,"1 +24, 10 logic return, isolated CAN","24 V 1 A allocation, no STO assumption",577.9,800,0,0
+RB3,RB,RB_housing,independent stopped-release experiment,"reserved spring brake feed, not internal brake tap","shaft capture, torque and pickup test",984.35,1300,0,0
+RB4,D24,MM20_3,dedicated channel fuse,A1 A2 and 2 PNP sensors,overspeed monitor auxiliary only,463.7,700,0,0
+RB5,RB_housing,MM20_3,two separate prox looms,IN1 and IN2 on independent pulse targets,"spindle targets, missing drive, duty and low-speed limits unresolved",1041.6,1350,0,0
+RB6,MM20_3,D_trip,two NO plus feedback per verified manual,hardware stop supervision,no deactivation by A1/A2,,,0,0
+SAFE1,U24,E25_SR1,PNOZ s4 supply,24 V / isolated contacts to inhibit each drive and release path,"feedback positive test and manual reset, no host permit alone",568.5,800,0,0
+SAFE2,U24,E25_SR2,PNOZ s4 supply,24 V / isolated contacts to inhibit each drive and release path,"feedback positive test and manual reset, no host permit alone",544.0,800,0,0
+P1,U24,D36,fused 24 V pair,12 V first stage,"input clamp, current and thermal latch",440.0,650,0,0
+P2,D36,PD12,12 V terminal type,3.81 mm two-position,"fan mandatory, boost absent",88.35,250,0,0
+P3,PD12,C24_Pi5,5 A e-marked C to C,device input only,bends + measured CC and voltage check,107.9,200,0,0
+P4,C24_Pi5,C24_SC1984,SC1166 short FPC + M.2,PCIe storage,remain powered to verified shutdown,40.0,150,0,0
+P5,C24_Pi5,IO14_D455,USB3-A0 to C,RGB-D direct host,sensor shutter and current lamp,226.2,400,0,0
+P6,C24_Pi5,powered_hub,USB3-A1 upstream,robot-side powered hub,no downstream phantom power,,,0,0
+P7,C24_Pi5,H9_Pico_USB_audio_board,USB2-A0,4-channel MEMS and playback reference,"clock, VDD cutoff, mute and witness",412.6,600,0,0
+P8,C24_Pi5,H9_CP_Pi_RJ45,factory Gigabit swivel candidate,"head local host Ethernet, no generic power-ring data",no proven combined DC and Ethernet rating,534.7,750,0,0
+P9,C24_Pi5,L49_USB221,USB2-A1 alternative only,camera USB plus six contacts screened separately,not added to P8,,,0,0
+U1,U24,H9_CP_Pi4B_2GB,rated rotary DC pair to head regulator,logic domain only,fault cutoff and independent thermal proof,871.75,1150,0,0
+U2,Y48,stationary_yaw,48 V after dedicated cutoff,brake and motor demand separately,not a slip ring path,,,0,0
+U3,U24,gimbal_pair,separate coil and servo gate,bounded flex and service loop,no eye actuation without retained head,,,0,0
+U4,U5,IO14_C1,fused 5 V and isolated UART,fore C1 data to controller,do not parallel USB bus power,909.9,1200,0,0
+U5A,U5,C1_rear,same branch split separately fused,aft C1 to controller,2nd housing and visibility unresolved,,,0,0
+U6,U5,fixed_sense,local regulator and bus repeaters,"IMU, 4 perimeter and 4 downward",hold until ranging and fault coverage verified,,,0,0
+U7,U24,powered_hub,separately switched 24 V,"auxiliary supply, no upstream injection",quantify bus-only mode,,,0,0
+A1,E54_UPCB,arm_trunk,independent arm isolation,regulated drive supply plus isolated EtherCAT,mechanical arrest and hard limits,,,0,0
+H0,G44_USB_grip,dock,unaltered vendor host cable,authorized workstation only,DP capability and parked cable,899.61,1000,0,0
+H1,dock,VGA,"removable HD15, all pins and shell",screen consent incl DDC,isolate chassis and auxiliaries,18.84,150,0,0
+H2,VGA,powered_hub,USB3 UVC on robot only,active lamp and independent consent,"line in blocked, no HDMI branch",,,0,0
+H3,dock,QT_Py,USB device cable,host VBUS to peripheral only,"manual keys and mouse enable, isolated logic",,,0,0
+H4,dock,USB3_E1000,removable unshielded CAT6 UTP,owner approved read-only export,"physically unpatch by default, no bridge or shared USB",,,0,0
+H5,USB3_E1000,powered_hub,robot USB3 downstream,Ethernet only,independent permissive and indicator,,,0,0

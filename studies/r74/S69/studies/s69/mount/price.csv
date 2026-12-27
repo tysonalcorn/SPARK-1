@@ -1,0 +1,15 @@
+reference,action,qty,item,unit,low_USD,high_USD,basis,release
+P1,retire,16,M6 x 25,bolt,-3.04,-3.04,https://boltdepot.com/Product-Details?product=6541,0
+P2,retire,1,MBS-9091 bar for eight saddles,stock,-41.18,-41.18,https://kmac-distribution.com/aluminum/6061-bar-metric.htm,0
+P3,retire,8,headed pins,pin,TBD,TBD,no price credit for turned heads,0
+P4,retire,1,saddles and inboard seats,lot,-180,-360,retire 2 and 4 hours in matched scenarios,0
+P5,retire,1,headed pin finishing,lot,TBD,TBD,retain joint proof as requirement,0
+6538,add,16,M6 x 14,bolt,2.40,2.40,https://boltdepot.com/Product-Details?product=6538,0
+6550,add,8,M6 x 70,bolt,4.40,4.40,https://boltdepot.com/Product-Details?product=6550,0
+6883,add,8,M6,nut,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,0
+shop,add,1,new vertical drill pattern,lot,67.50,180.00,G72 additional 0.75 to 2 batch hours at 90 per hour,0
+flat,add,8,12 x 1.6,washer,TBD,TBD,vertical joint,0
+tube,add,8,10 OD 6.7 ID 50.8 long,spacer,TBD,TBD,vertical compression sleeve,0
+loc,add,8,5.995 x 10 gauge,pin,TBD,TBD,fit pocket inspection and matched ground stock open,0
+stock,reuse allocation,1,angle blank and two rails,lot,shared,shared,same stock allowance with different bores before machining,0
+safety,open,1,independent positive restraint and qualification,system,TBD,TBD,shared program obligations remain,0

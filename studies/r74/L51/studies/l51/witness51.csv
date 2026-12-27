@@ -1,0 +1,8 @@
+stage,az,el,shutter,first,second,mm3,release
+target,-10,-10,0,H9_IR_limit_pin_2x4_1,H9_IR_privacy_disc,0,0
+negative,12,0,0,H9_GV_AZ_lever,H9_GV_AZ_limit_1,0.4351020496257878,0
+negative,-12,0,0,H9_GV_AZ_lever,H9_GV_AZ_limit_-1,0.4351020496258643,0
+negative,0,12,0,H9_GV_EL_lever,H9_GV_EL_limit_-1,0.4351020496294249,0
+negative,0,-12,0,H9_GV_EL_lever,H9_GV_EL_limit_1,0.4351020496257213,0
+negative,0,0,-3,H9_IR_limit_pin_2x4_1,H9_IR_privacy_disc,0.04657776191882531,0
+negative,0,0,93,H9_IR_limit_pin_2x4_0,H9_IR_privacy_disc,0.0084103699437556,0

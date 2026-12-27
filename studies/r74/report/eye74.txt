@@ -1,0 +1,8 @@
+1323 target + 88 center-only poses, zero reported new overlaps.
+Full one-degree product 40131, 38720 unsampled. Off-center shutter step 45 deg.
+Horn range -31.4584 to 31.3343 deg. Per gaze degree 3.0012 to 3.4312 deg.
+Overlap at +/-12 deg on either axis 0.435102 mm^3. Shutter -3 and 93 deg 0.046578 and 0.008410 mm^3.
+Failures 2 and 3 deg past targets respectively are upper bounds on overtravel, not safe tolerances.
+Opal to guard minimum 2.831230 mm among 12 pairs at nine gaze points, shutter 0 only.
+Independent XYZ translations up to 0.817 mm per axis per part preserve positive gaps at these samples alone.
+Table replay only. No continuous sweep, measured tolerances, optical privacy or motion approval.

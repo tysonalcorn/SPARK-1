@@ -1,0 +1,51 @@
+tag,from_point,to_point,wire,review,stock_mm,cut_release,release
+D00,D OEM load +/−,D00 cover,keyed factory tails only,"live source absent, separate guarded end cap and disconnect",TBD,0,0
+D01,D OEM charge socket,D01 blank,factory 54.6V charger isolated,physical charge/run exclusion. No in-place charge,TBD,0,0
+D02,D fuse and two-pole lockout,D supervised precharge and series contact pair,keyed load path and independent pilot TBD,rated interruption and voltage proof unresolved. Omitted in stationary build,TBD,0,0
+U00,U OEM load +/−,U00 cover,keyed factory tails only,"live source absent, separate guarded end cap and disconnect",TBD,0,0
+U01,U OEM charge socket,U01 blank,factory 54.6V charger isolated,physical charge/run exclusion. No in-place charge,TBD,0,0
+U02,U fuse and two-pole lockout,U supervised precharge and series contact pair,keyed load path and independent pilot TBD,rated interruption and voltage proof unresolved. Omitted in stationary build,TBD,0,0
+P01,US 27W brick,Pi5 USB-C,captive 18AWG,one supply. No GPIO feed or upstream hub backpower,1200,0,0
+P02,Pi5 PCIe FPC,SC1166 to SC1984,supplied cable,fit cooler before HAT. Boot SD first for P stage,TBD,0,0
+P03,Pi5 USB3-A1,D455 USB-C,OEM data cable,opaque shutter and unplug. Limit root current,TBD,0,0
+P04,Pi5 USB3-A2,powered hub UP,OEM SS cable,test upstream VBUS isolation on all ports,TBD,0,0
+P05,Pi5 USB2-A1 via camera lamp and physical open,UB0234 ZHR-4,shielded original USB. Never assume ZH order,"verify microphone-free, shutter, no backfeed, D pair",1000,0,0
+P06,Pi5 USB2-A2,AD_Pico USB,shielded USB,fixed mic array only. Physical clock and data gating,TBD,0,0
+P07,Pi5 40-way pin 8 TX / 10 RX / GND6,local transceiver D / R and local return,3V3 logic,"direction pin reserved GPIO17 pin11 receive default, no power over signal",TBD,0,0
+P08,Pi5 RJ45,blank,future modular 1Gb link,no shared workstation LAN. No generic rotary Ethernet,TBD,0,0
+P09,independent fixture supply,hub DC jack,factory harness,qualified once exact hub variant known,TBD,0,0
+J51.1,body 43025 cavity 1,head 43020 cavity 1,logic +24,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.2,body 43025 cavity 2,head 43020 cavity 2,motion +24,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.3,body 43025 cavity 3,head 43020 cavity 3,vacant,empty,TBD,0,0
+J51.4,body 43025 cavity 4,head 43020 cavity 4,A,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.5,body 43025 cavity 5,head 43020 cavity 5,logic return,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.6,body 43025 cavity 6,head 43020 cavity 6,motion return,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.7,body 43025 cavity 7,head 43020 cavity 7,isolated bus COM,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J51.8,body 43025 cavity 8,head 43020 cavity 8,B,20 AWG candidate. Pins 4 and 8 twisted 120 ohm. No returns shared,TBD,0,0
+J52,head RS485 D / R and DIR,RP2040 GP0 TX / GP1 RX / GP2 DIR,3V3 local in opposite signal directions,"Pico pins 1/2/4. Receivers default, never carries stop",TBD,0,0
+E1,Pico GP3 via buffer,iris D1 DIN,proposed signal map,56 LED separate 5V return. Dark with fault,TBD,0,0
+E2,Pico GP4 via buffer,1586 DIN,proposed signal map,24 LED base. No RF in whip,TBD,0,0
+E3,1374 OUT,Pico GP5,proposed signal map,tap indication only. No safety/consent role,TBD,0,0
+E4,Pico GP6/7,Gaze pair PWM,proposed signal map,motion V physically absent,TBD,0,0
+E5,Pico GP8/9,mast and pitch PWM,proposed signal map,"secured, no motion feed. Driver and final devices TBD",TBD,0,0
+M1,audio Pico GP10/11 buffered,mics BCLK / WS,proposed signal map,clock switches leave mic side dead,TBD,0,0
+M2,mic pair 1 SD / pair 2 SD,audio GP12 / GP13,proposed signal map,"two stereo pairs, gate both SD",TBD,0,0
+M3,audio GP14/15/16,MAX98357A BCLK / LRC / DIN,proposed signal map,separate reference with deliberate playback,TBD,0,0
+M4,amp OUT+ / OUT−,AD3968 terminals,proposed signal map,"differential, no ground short, limit speaker power",TBD,0,0
+M5,1825264-2 four poles,power / clock / data enables and witness,proposed signal map,shorting transfer. unused throws open. lamp senses actual VDD,TBD,0,0
+H0,authorized computer DP Alt port,Satechi upstream,supplied 1m full-feature USB-C,user access key before connection,1000,0,0
+V1,Satechi VGA,32080 supplied VGA-to-DVI adapter,fully wired DE15,physical open includes DDC and shell,TBD,0,0
+V2,32080,ALLDAQ isolated A,custom OEM USB lead only,block both audio ports. Remove unused breakout,630,0,0
+V3,ALLDAQ B,hub A1,supplied 1.5m A-B,no cross-barrier shields,1500,0,0
+V4,separate 24 V bench source,DDR-15G-24 VIN pair,fused DC,no workstation supply,TBD,0,0
+V5,DDR output +/−,ALLDAQ two pole,supplied locking clamp,floating downstream. Verify exact polarity,TBD,0,0
+H1,Satechi A1,QT Py native C,stock USB data cord,host power only. Remove to physically stop,TBD,0,0
+H2,"Hub A3 to 954 UART, red insulated",ISO6721F to QT RX/TX,isolated logic plus physical enable,"no USB bus or VBUS bridge, default inactive",TBD,0,0
+X1,Satechi RJ45,USB3-E1000 RJ45,UTP patch,unshielded and unplugged until share. No PoE,TBD,0,0
+X2,USB3-E1000,hub A2,captive Type A,isolated private link. No default route,TBD,0,0
+S1,scan gateway,C1 pair,two dedicated OEM cables,no passive Y or USB port sharing. Host interface unresolved,TBD,0,0
+H3,954 green TX and white RX,U12 IN-A and OUT-B,robot side GND1 black only,isolation required. USB red insulated,TBD,0,0
+H4,U12 OUT-A and IN-B,QT Py RX and TX,QT side ground and local 3V3 only,"fail silent on either supply loss, no host signal generation in this study",TBD,0,0
+VKEY,482 isolated request contacts,isolated video DC proof,dry contact sense only,lamp on verified active side. Rising edge latch and key reset. Independent monitors TBD,TBD,0,0
+HKEY,482 isolated request contacts,HID data gate proof,dry contact sense only,lamp on verified active side. Rising edge latch and key reset. Independent monitors TBD,TBD,0,0
+XKEY,482 isolated request contacts,NIC physical patch proof,dry contact sense only,lamp on verified active side. Rising edge latch and key reset. Independent monitors TBD,TBD,0,0

@@ -1,0 +1,13 @@
+term,allocation,kg,release
+S63-P,includes two reserved packs and old L42,128.2858402792154,0
+load,remove old single payload,-0.5,0
+mount,net versus P68,0.06909552494841201,0
+head,stationary F50 minus L42,-2.538668536394395,0
+cuff,assume old elbow skins were carried,0.033831,0
+open,K tool nominal,0.18466542543508416,0
+EE73,tray,0.06907509,0
+EE73,MM20x4,0.54184,0
+EE73,s4x2,0.37,0
+EE73,PD plus converter harness and hardware,0.15,0
+EE73,hub and assistance interface,0.8,0
+EE73,sensor carriers and junctions,0.22,0

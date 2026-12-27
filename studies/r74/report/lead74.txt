@@ -1,0 +1,13 @@
+end: overlap 1375.00 mm3
+inline: overlap 0.00 mm3
+unmate -12: overlap 1875.00 mm3
+arc39 R39 to nearest of six cases 10.1634 mm
+housing R39 to nearest of six cases 3.2000 mm
+stroke R39 to nearest of six cases 24.7081 mm
+latch R39 to nearest of six cases 25.2000 mm
+R35: housing to S69 cases 7.200 mm, overlap 0.000 mm3
+R39: housing to S69 cases 3.200 mm, overlap 0.000 mm3
+R43.5: housing to S69 cases 0.000 mm, overlap 159.250 mm3
+R50: housing to S69 cases 0.000 mm, overlap 955.500 mm3
+Moving MM20_3 back to the original row adds 588.000 mm3 overlap at R39.
+Only case envelopes. Recheck the rail, terminal exits, true connector, strain relief and external latch access.

@@ -1,0 +1,98 @@
+stage,code,item,installed,per_pack,packs,pack_price,currency,partial,kind,source,qualification,release
+P,P01,Pi 5 4 GB SC1431 form factor,1,1,1,110,USD,110,buy,https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-5/raspberry-pi-5-boards/,stationary link and IO study only. Shared tray. Confirm clearance and stock,0
+alt,X01,Pi 5 8 GB SC1432 instead of P01,1,1,1,175,USD,175,buy,https://www.pishop.us/product/raspberry-pi-5-8gb/,increment 65. Baseline comparison for survey,0
+P,P02,Adafruit 5814 US 27W Pi supply,1,1,1,14.04,USD,14.04,buy,https://www.adafruit.com/product/5814,stationary only. No other Pi feed,0
+P,payload/COMP-03,Raspberry Pi Active Cooler,1,1,1,5.0,USD,5.0,buy,https://www.digikey.com/en/products/detail/raspberry-pi/SC1148/21658255,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+P,P03,small removable boot SD for link rig,1,1,1,,,,open,P01,no SD quote. HAT and storage below are separate survey additions,0
+S,payload/COMP-05,Raspberry Pi standard M.2 HAT+,1,1,1,12.0,USD,12.0,buy,https://www.digikey.com/en/products/detail/raspberry-pi/SC1166/23350779,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+S,payload/COMP-06,Raspberry Pi 1TB NVMe,1,1,1,145.0,USD,145.0,buy,https://www.pishop.us/product/raspberry-pi-nvme-ssd-1tb/,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+S,payload/SENS-01,RealSense D455 RGB-D,1,1,1,499.0,USD,499.0,buy,https://store.realsenseai.com/buy-intel-realsense-depth-camera-d455.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+S,payload/SENS-02,SLAMTEC RPLIDAR C1,2,2,1,143.84,USD,143.84,buy,https://www.robotshop.com/products/slamtec-rplidar-c1-360-dtof-laser-scanner,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+S,payload/SENS-04,C1 interface and isolated power loom,1,1,,,,,open,head interface,"unpriced, compare actual lot",0
+S,payload/SENS-08,Perimeter contact edges and independent person protection,TBD,1,,,,,open,head interface,"unpriced, compare actual lot",0
+S,payload/SENS-09,RGB-D physical shutter state and active lamp,1,1,,,,,open,head interface,"unpriced, compare actual lot",0
+S,U4,Adafruit BNO085 4754,1,1,1,29.5,USD,29.5,buy,https://www.adafruit.com/product/4754,"EE73 reference, verify SKU and tier",0
+S,U6,Pololu 3415 VL53L1X,4,1,4,21.11,USD,84.44,buy,https://www.pololu.com/product/3415,"EE73 reference, verify SKU and tier",0
+S,U7,Pololu 3415 VL53L1X,4,1,4,21.11,USD,84.44,buy,https://www.pololu.com/product/3415,"EE73 reference, verify SKU and tier",0
+H,L44/L44-062,Adafruit MEMS mic,4,4,1,27.8,USD,27.8,buy,https://www.adafruit.com/product/3421,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-063,Adafruit 40 mm speaker,1,1,1,4.95,USD,4.95,buy,https://www.adafruit.com/product/3968,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-064,Raspberry Pi Pico for fixed audio,1,1,1,4.0,USD,4.0,buy,https://www.adafruit.com/product/4864,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-065,Physical mute,1,1,1,5.36,USD,5.36,buy,https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825264-2/1202298,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-066,Clock buffer,1,1,1,1.534,USD,1.534,buy,https://www.ti.com/product/SN74LVC2G17/part-details/SN74LVC2G17DBVR,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-067,Adafruit MAX98357A,1,1,1,5.95,USD,5.95,buy,https://www.adafruit.com/product/3006,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-068,Switched indicator,1,1,1,0.336,USD,0.336,buy,https://www.newark.com/kingbright/l-934lid/led-3mm-red-3mcd-625nm/dp/96K2564,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-069,1 kΩ resistors for independent amber lamp branches,3,1,,,,,open,head interface,"unpriced, compare actual lot",0
+H,L44/L44-087,Raspberry Pi Pico RP2040,1,1,1,4.0,USD,4.0,buy,https://www.adafruit.com/product/4864,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-088,"Adafruit 1374, AT42QT1010",1,1,1,5.95,USD,5.95,buy,https://www.adafruit.com/product/1374,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-089,Adafruit 1586 24 RGB NeoPixel Ring,1,1,1,16.95,USD,16.95,buy,https://www.adafruit.com/product/1586,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-090,TI ISO7720FDR,1,1,1,2.11,USD,2.11,buy,https://www.digikey.com/en/products/detail/texas-instruments/ISO7720FDR/7173735,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-091,"Arducam UB0234 OV2710 M12, require no microphone",1,1,1,34.99,USD,34.99,buy,https://www.arducam.com/arducam-2mp-wide-angle-usb2-0-camera-board-with-m12-lens-1-2-7-cmos-ov2710-uvc-usb-webcam-without-microphone-for-computer-laptop-android-device-and-raspberry-pi.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-092,Adafruit 4202 3 mm lamp pack,3,3,1,2.95,USD,2.95,buy,https://www.adafruit.com/product/4202,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-093,Adafruit 482 latching green button,1,1,1,4.95,USD,4.95,buy,https://www.adafruit.com/product/482,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-094,FEETECH FS0403-FB,2,2,1,29.62,USD,29.62,buy,https://www.pololu.com/product/3438,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-095,M0304BU,4,4,1,5.52,USD,5.52,buy,https://www.bronzebushings.com/m0304bu-steel-backed-metric-sleeve-3-id-x-5-od-x-4-oal,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-096,"D1 iris FR4, OD77.30 ID52.30 × 1 mm",1,1,,,,,open,head interface,"unpriced, compare actual lot",0
+H,L44/L44-097,"Privacy13 FR4, 36 × 33 × 1.6 mm",1,1,,,,,open,head interface,"unpriced, compare actual lot",0
+H,L44/L44-098,Worldsemi WS2812B-2020-V6,56,56,1,4.458,USD,4.458,buy,https://www.lcsc.com/product-image/C52917434.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-099,Samsung CL05B104KO5NNNC,56,56,1,0.24,USD,0.24,buy,https://www.lcsc.com/product-image/C1525.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-100,UNI-ROYAL 0402WGF3300TCE,1,1,1,0.1,USD,0.1,buy,https://www.lcsc.com/product-image/C25104.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-101,UNI-ROYAL 0402WGF4702TCE,1,1,1,0.17,USD,0.17,buy,https://www.lcsc.com/product-image/C25792.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-102,Texas Instruments SN74HCS74PWR,1,1,1,0.3351,USD,0.3351,buy,https://www.lcsc.com/product-image/C2866652.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-103,Texas Instruments TLV803EA43DBZR,1,1,1,0.5633,USD,0.5633,buy,https://www.lcsc.com/product-image/C2864501.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-104,Texas Instruments TPS22918DBVR,1,1,1,1.7215,USD,1.7215,buy,https://www.lcsc.com/product-image/C131941.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-105,Samsung CL10B104KO8NNNC,3,3,1,0.128,USD,0.128,buy,https://www.lcsc.com/product-image/C66501.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-106,Samsung CL10B105KA8NNNC,1,1,1,0.083,USD,0.083,buy,https://www.lcsc.com/product-image/C29936.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-107,TDK C1608C0G1H102J080AA,1,1,1,0.15,USD,0.15,buy,https://www.digikey.com/en/products/detail/tdk-corporation/C1608C0G1H102J080AA/513735,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-108,Yageo RC0603FR-0710KL,1,1,1,0.17,USD,0.17,buy,https://www.lcsc.com/product-image/C98220.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-109,Yageo RC0603FR-0747KL,1,1,1,0.22,USD,0.22,buy,https://www.lcsc.com/product-image/C105579.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-110,Yageo RC0603FR-07100KL,1,1,1,0.18,USD,0.18,buy,https://www.lcsc.com/product-image/C14675.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-111,Yageo RC0603FR-07100RL,1,1,1,0.21,USD,0.21,buy,https://www.lcsc.com/product-image/C105588.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-112,Yageo RC0603FR-072K2L,3,3,1,0.16,USD,0.16,buy,https://www.lcsc.com/product-image/C114662.html,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,L44/L44-113,FEETECH ST-3215-C018,1,1,1,31.71,USD,31.71,buy,https://www.robotshop.com/products/feetech-12v-30kgcm-magnetic-encoding-servo-sts3215,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+H,J01,0430200800 Micro-Fit 3.0 head plug,1,1,1,0.93,USD,0.93,buy,https://www.digikey.com/en/products/detail/molex/0430200800/252493,listed comparison only,0
+H,J02,0430250800 fixed source receptacle,1,1,1,0.99,USD,0.99,buy,https://www.digikey.com/en/products/detail/molex/0430250800/252499,listed comparison only,0
+H,J03,0430300007 female,7,1,7,0.2,USD,1.4,buy,https://www.mouser.com/en/ProductDetail/Molex/43030-0007?qs=MuwpYaHj75276x2HQaDYIw%3D%3D,listed comparison only,0
+H,J04,0430310007 male,7,1,7,0.23,USD,1.61,buy,https://www.mouser.com/en/ProductDetail/Molex/43031-0007?qs=yVuyZxZd%2FtzHzM29gpyDhg%3D%3D,listed comparison only,0
+fixture,J05,TI ISOW1412DFMEVM,2,1,2,70.6,USD,141.2,buy,https://www.digikey.com/en/products/detail/texas-instruments/ISOW1412DFMEVM/15856685,"discrete lab evaluation pair, no installed placement credit",0
+H,J06,ISOW1412 isolated transceiver channels on retained board design,2,1,2,,,,open,https://www.ti.com/lit/ds/symlink/isow1412.pdf,Price populated board after pinout and thermal review. Bench EVMs separate,0
+H,J07,"qualified 7-conductor service loom, two 120 ohm ends, guides, crimp service",1,1,1,,,,open,J51,outsource crimps if no calibrated tooling,0
+P,J08,"independent current-protected auxiliary source, latching dropout, alarm and privacy disconnects",1,1,1,,,,open,power.md,listed comparison only,0
+R,R1,PEM SO-3.5M3-12ZI,4,1,4,0.78,USD,3.12,buy,https://www.mouser.com/ProductDetail/PEM/SO-3.5M3-12ZI?qs=l4Gc20tDgJLpVN5ztOah7A%3D%3D,listed comparison only,0
+R,R2,M3 A2 DIN9021 large washer,8,10,1,0.59,USD,0.59,buy,https://monsterbolts.com/products/washers-din9021-a2,"10-pack recorded. Validate OD, thickness and bearing",0
+R,R3,M3x10 socket head 12.9 zinc,12,1,12,0.19,USD,2.28,buy,https://boltsandnuts.com/products/m3-0-5x10-class-12-9-alloy-socket-head-cap-screws-zinc-plated,4 mount and 8 dry lids at single tier. Polymer joint life unproven,0
+R,R4,Roof hole change and supplier pressing,1,1,1,,,,open,module.step,"new work, no supplier quote or production drawing",0
+R,R5,Deck/shell and lids. One body and two caps,3,1,3,,,,open,module.step,"new work, no supplier quote or production drawing",0
+R,R6,Cushions and rim,3,1,3,,,,open,module.step,"new work, no supplier quote or production drawing",0
+R,R7,"Thread seats, captive retaining hardware, stop and service support",1,1,1,,,,open,module.step,"new work, no supplier quote or production drawing",0
+fixture,F1,M3 DIN985 Class 8 locknuts,2,10,1,0.73,USD,0.73,buy,https://monsterbolts.com/products/nuts-din985-zn10-9,Relief fixture only,0
+fixture,F0,M3x35 socket head 12.9 zinc,2,1,2,0.42,USD,0.84,buy,https://boltsandnuts.com/products/m3-0-5x35-class-12-9-alloy-socket-head-cap-screws-zinc-plated,"Fixture only, verify length range",0
+fixture,F2,"two divided seats, two liners, foot and insulated anchorage",1,1,1,,,,open,relief.step,listed comparison only,0
+A,A1,Satechi ST-UCMBAM or black ST-UCMBAK kit with OEM long lead,1,1,1,,,,open,https://support.satechi.com/hc/en-us/articles/53784976267803-User-Manual-USB-C-On-the-Go-Multiport-Adapter-ST-UCMBAM-ST-UCMBAK,"Other retailer redirected to MX variant, no price. Bare plug dimensions unverified",0
+A,A2,Magewell USB Capture DVI Plus 32080,1,1,1,469,USD,469,buy,https://www.bhphotovideo.com/c/product/1335718-REG/magewell_32080_usb_3_0_dongle_1_channel.html,sole analog video path replaces discontinued VGA2USB3. OEM adapter and cable included,0
+A,A3,ALLDAQ ADQ-USB 3.0-ISO-W 141117,1,1,1,258.82,EUR,258.82,buy,https://shop.alldaq.com/ALLDAQ-ADQ-USB-3.0-ISO-W-USB-3.0-SuperSpeed-Isolator-bis-1kV-ext.-Supply-10..36VDC/141117,"External power version only. No tax, freight or currency conversion",0
+A,A4,Mean Well DDR-15G-24,1,1,1,20.51,USD,20.51,buy,https://www.mouser.com/en/ProductDetail/MEAN-WELL/DDR-15G-24?qs=r5DSvlrkXmJZT7T6yYjVjg%3D%3D,feeds isolated downstream domain only. No DIN or protection cost,0
+A,A11,Adafruit 954 UART USB cable,1,1,1,9.95,USD,9.95,buy,https://www.adafruit.com/product/954,3.3 V RX/TX only. Insulate 5V source individually,0
+A,A12,Adafruit 482 request switch with indication,3,1,3,4.95,USD,14.85,buy,https://www.adafruit.com/product/482,V H X each low-current request only. Requires independent lamp proof and monitored rising edge. Separate from camera switch,0
+A,payload/USB-04,HID microcontroller,1,1,1,9.95,USD,9.95,buy,https://www.adafruit.com/product/4900,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+A,U8,Coolgear CG-4MGDU3MLR2,1,1,1,137.99,USD,137.99,buy,https://www.coolgear.com/product/4-port-managed-usb-3-2-gen-1-hub-small-footprint-15kv-esd-surge-protection,"EE73 reference, verify SKU and tier",0
+A,U9,Plugable USB3-E1000,1,1,1,19.95,USD,19.95,buy,https://plugable.com/products/usb3-e1000,"EE73 reference, verify SKU and tier",0
+A,U12,TI ISO6721F two-domain isolator,1,1,1,,,,open,https://www.ti.com/product/ISO6721,"EE73 reference, verify SKU and tier",0
+A,A5,lockable source selection and isolated supervised cable interlock,1,1,1,,,,open,consent.md,listed comparison only,0
+A,A6,"three separate normally open keys, latches, indicator proof and alarms",1,1,1,,,,open,consent.md,listed comparison only,0
+A,A7,"UTP jumper, isolated magnetics proof and shield segregation",1,1,1,,,,open,consent.md,listed comparison only,0
+A,A8,"all pole physical video disconnector, DE15 lead, blank caps, DDC visibility lamp",1,1,1,,,,open,consent.md,listed comparison only,0
+A,A9,isolated HID daughter board supporting U12,1,1,1,,,,open,consent.md,listed comparison only,0
+A,A10,"insulated appliance plinth, ESD, fuses, return segregation and forced cooling as required",1,1,1,,,,open,consent.md,listed comparison only,0
+reserve,power/S265,E62_B30,2,2,1,1299.98,USD,1299.98,buy,https://booant.com/products/48v-30ah-ebike-battery-pvc,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+unrated,power/S272,E62_QS,2,2,1,190.92,USD,190.92,buy,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+unrated,power/S273,E62_PC,2,2,1,198.0,USD,198.0,buy,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+unrated,power/S274,E62_FU,2,2,1,65.72,USD,65.72,buy,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+unrated,power/S275,E62_HL,2,2,1,115.72,USD,115.72,buy,https://us.rs-online.com/product/mersen/uscc1/70978838/,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+unrated,power/R4,G9KB-1A DC24 PCB substitution,4,4,1,207.04,USD,207.04,buy,https://www.digikey.com/en/products/detail/aratas-america-llc/G9KB-1A-DC24/16370102,EE73 inherited allowance for one complete line. Verify exact order multiple and revision.,0
+reserve,B2,D and U protection and interruption including parked terminal covers,2,1,2,,,,open,power.md,disconnect and cover ratings unverified,0
+reserve,B3,independent capture cradle and guard transfer tool,2,1,2,,,,open,power.md,listed comparison only,0
+alternateDC,U1,Pololu D36V50F12 4095,1,1,1,44.95,USD,44.95,buy,https://www.pololu.com/product/4095,"EE73 reference, verify SKU and tier",0
+alternateDC,U2,Geekworm Pi5-5V5APD terminal model,1,1,1,16.5,USD,16.5,buy,https://geekworm.com/products/rpi5-5v5a-pd,"EE73 reference, verify SKU and tier",0
+alternateDC,U3,20 cm USB-C C 5A E-marked lead,1,1,1,,,,open,https://ugourd.com/product/usb-c-to-c-cable-20gbps-240w-4k/,"EE73 reference, verify SKU and tier",0
+alt,X02,"future Thor removable carrier with separate converter, rails and cooling",1,1,1,,,,open,power.md,listed comparison only,0
+fixture,F3,"Qualified differential instrumentation, USB analyzer, pull, thermal and fault fixtures",1,1,1,,,,open,power.md,listed comparison only,0

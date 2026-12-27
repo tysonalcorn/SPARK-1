@@ -1,0 +1,45 @@
+case,row,spec,quantity,currency,extended_low,extended_high,evidence,scope,landed,release
+included_B44,K,3110700186 iWMC05710-01230-A150-MBDT,4.0,CNY,9116,9116,https://mall.kinco.cn/product/detail/350835567,"catalog. OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+included_B44,angle,6061 angle 4 x 4 x .25 x 36 in,1.0,USD,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"catalog. Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",TBD,0
+included_B44,6538,M6 x 14,16.0,USD,2.4,2.4,https://boltdepot.com/Product-Details?product=6538,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,6550,M6 x 70,16.0,USD,8.8,8.8,https://boltdepot.com/Product-Details?product=6550,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,6883,M6 nut,16.0,USD,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,catalog. Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+included_B44,shop,"Mill, trim, face and locate 1 to 2.5 hours",4.0,USD,360,900,S59 angle scenario,"allowance. Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",TBD,0
+included_B44,fluid,"Deburr, identification, cutting fluid",4.0,USD,20,60,S59 scenario,allowance. ,TBD,0
+included_B44,flat,M6 12 x 1.6 washer,16.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,loc,"Nominal 6 x 10 pin, fit + blind pocket",8.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,tube,Vertical clamp tubes,16.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,primary,Positive primary hub arrest and torque interface,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,loss,Independent fault-rated bilateral stop and feedback,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,lock,Independent lock and inspection set,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,wire,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,land,"Stock availability, duty, tax, packing and shipping",4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,qual,Rated independent fixtures and qualification,4.0,USD,TBD,TBD,Required,open. ,TBD,0
+included_B44,bar,"Roof, 5/8 x 2 x 51.675 mm finished per wheel, one stock lot",1,USD,7.23,7.23,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,catalog. 12 in bar,TBD,0
+included_B44,ear,"Offset ear, 5/8 x 2 x 100 mm finished per wheel, one stock lot",1,USD,10.79,10.79,https://noxmetals.co/products/6061-t6511-flat-bar-0-625x2x12-inch,"catalog. 18 in batch, 12 in first",TBD,0
+included_B44,min,NOX $90 minimum adjustment,1,USD,71.98,71.98,same two rows,minimum. no unrelated stock credit,TBD,0
+included_B44,sleeve,"VOSS 400 211B Ø10/7 x 50.8 mm per wheel, one stock lot",1,USD,26.95,26.95,https://www.penntoolco.com/02080448/,"catalog. 1 m, verify grade, flatness and rated preload",TBD,0
+included_B44,M6120,DIN 912 M6 x 120 partial 12.9,8.0,USD,14.16,14.16,https://macdonaldindustrial.com/product/m6-1x120mm-metric-socket-head-cap-screw-grade-12-9-alloy-steel-din-912-part-thread/,"catalog. Head access, corrosion and locking open",TBD,0
+included_B44,nut,M6 nut stock proxy,8.0,USD,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,catalog. no strength or lock credit,TBD,0
+included_B44,guard,"Keeper relief, cross drill, tap-free cap, sleeve facing and rail fixture",1,USD,405,900,$90/h scenario,"allowance. 4.5–10 h batch, 1.5–3.5 h first",TBD,0
+included_B44,inspect,"Deburr, check fit, profile and retention pockets",1,USD,15,40,shop assumption,allowance. ,TBD,0
+included_B44,ears,14 mm seat washer and retention,8.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+included_B44,brake,Dynamic energy and hold qualification or independently controlled wheel-side substitute,4.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+included_B44,tools,"Service support and containment, alignment gauge",4.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+included_B44,harness,"Mates, cable armor, strain relief, revised control isolation and 24V branch after EE scope reconciliation",4.0,USD,TBD,TBD,Unresolved additional scope,open. ,TBD,0
+plus_either_six,6550,M6 x 70,8,USD,4.4,4.4,https://boltdepot.com/Product-Details?product=6550,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+plus_either_six,6883,M6 nut,8,USD,0.48,0.48,https://boltdepot.com/Product-Details?product=6883,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+plus_either_six,flat,M6 12 x 1.6 washer,8,USD,TBD,TBD,Required,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+plus_either_six,tube,Vertical clamp tubes,8,USD,TBD,TBD,Required,"Comparison only. Confirm preload, grade and tubes.",TBD,0
+add_one_only,joined6,"Additional batch drilling, facing and gauge. Split adds kerf and edge preparation.",1,USD,67.5,180,90 USD/h scenario,No quote. Original fabrication and keeper scope still carried.,TBD,0
+excluded alternative only,MTA WDD140E-BB,24 V 12 Nm spring hold,4,TBD,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDD140x-BA_BB-katalogV45-EN.pdf,"Top attachment differs. Requires external drive and released-state sensing. Passive stop and rotor retention unproved. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,MTA WDD140I-BB,10 Nm internal hold,4,TBD,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDD140x-BA_BB-katalogV45-EN.pdf,"Top attachment differs. Brake switching internal. Passive stop and rotor retention unproved. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,MTA WDD140E-BA,24 V 12 Nm spring hold,4,TBD,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDD140x-BA_BB-katalogV45-EN.pdf,"Top attachment differs. Requires external drive and released-state sensing. Passive stop and rotor retention unproved. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,MTA WDD140I-BA,10 Nm internal hold,4,TBD,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2026/10/2026-10-22-mta-wheel-drives-WDD140x-BA_BB-katalogV45-EN.pdf,"Top attachment differs. Brake switching internal. Passive stop and rotor retention unproved. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,MTA 2023 gearless 140 comparison,24 V 12 Nm holding/emergency in older family,4,TBD,TBD,TBD,https://www.mta-innovation.com/wp-content/uploads/2023/06/2023-06-28-Folder_Wheel_Drives_getriebeloser_Direktantrieb_EN_final-web.pdf,"Different mounting, width and duty. No emergency rating transfer to BB. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,Ketterer 3213.00-1XX1,5 Nm 24 V 17.6 W PWM 7 W,4,TBD,TBD,TBD,https://www.ketterer-drives.com/media/brushless-wheel-hub-motor-i-wheel-3213.00-1xxx.pdf,"Roof interference. No post-failure emergency credit. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,Ketterer 3213.00-2XX1,16 Nm 24 V 19.4 W PWM 7 W,4,TBD,TBD,TBD,https://www.ketterer-drives.com/media/brushless-wheel-hub-motor-i-wheel-3213.00-2xxx.pdf,"Roof interference. No post-failure emergency credit. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,UUMOTOR YC6GL,"drum, release and spring action TBD",4,USD,540,540,https://www.uumotor.com/6-inch-gearless-hub-motor-drum-brake.html,"Roof interference and no quantified brake path. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,UUMOTOR WCH6D,8.5 to 24 V EMB,4,USD,660,660,https://www.uumotor.com/6-inch-mobility-scooter-motor.html,"Dual shaft, geared. No exact tire, location of brake or residual rating. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,Blickle B-GEV 160K-TM-SG,"spring drum. 10 to 12 mm release, under 250 N actuation",4,TBD,TBD,TBD,https://rollen-raeder-shop.de/G16/Produktseite_EN/Blickle_Gesamtkatalog_G16_EN_595.pdf,"Roof interference, no powered input or documented controlled stop curve. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0
+excluded alternative only,Blickle ErgoMove 1000,parking,4,TBD,TBD,TBD,https://www.ergomove.com/en/ergomove-systems/ergomove-1000,"Roof interference. Brake reaction after loss of drive unknown. No credit for controller, machining, harness, mounting, proof or exchange.",TBD,0

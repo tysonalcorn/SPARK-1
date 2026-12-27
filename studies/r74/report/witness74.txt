@@ -1,0 +1,16 @@
+2640 graded decisions. Paths, uncapped drive, rated drive, max drive, rated intact, max intact, rated with each fault, any torque with each fault.
+flat 16 16 16 16 16 16 12 12
+seam 32 18 8 18 6 10 2 5
+up 96 33 0 32 0 0 0 0
+down 96 40 0 39 0 12 0 0
+840 ungraded decisions. Sharp sill by task, lost output (-1 none, 1 RF), paths, feasible before torque limit, within limit.
+hold -1 96 48 26
+hold 1 96 6 0
+net -1 96 49 23
+net 1 96 0 0
+stop -1 96 20 5
+stop 1 96 0 0
+travel -1 96 37 0
+Overlay at fixed CG audit 0 of 288 sharp task rows within limit.
+Overlay at fixed CG growth 0 of 288 sharp task rows within limit.
+No travel required after a fault. Signed tire effort in net mode is not passive braking. No release.
