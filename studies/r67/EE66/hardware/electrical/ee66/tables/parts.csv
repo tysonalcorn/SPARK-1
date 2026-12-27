@@ -1,0 +1,18 @@
+scope,item,qty,currency,unit,extended,source,basis,release
+B30,13S6P 50G + charger,1,USD,649.99,649.99,https://booant.com/products/48v-30ah-ebike-battery-pvc,5A bundle reference. Already counted in S61 x2.,0
+N40,ABL-048040P,1,USD,839.99,839.99,https://www.aegisbattery.com/products/aegis-48v-40ah-lithium-ion-battery-pack-nmc-48v-lithium-battery,PP45 match and actual charge current unresolved,0
+B50,13S10P 50G metal,1,USD,1020,1020,https://booant.com/products/48v-50ah-ebike-battery-metal,Starting bundle. Exact BMS and bundle configuration unverified,0
+V,56654799092,1,EUR,895,895,https://catalogue.texim-europe.com/product/battery-and-power-supplies/batteries/rechargeable-batteries/lithium/varta-easy-blade/detail/56654799092-var,48 V. Two or four conditional,0
+DNK,LTB13S10P48V40AHP04,1,USD,TBD,TBD,https://www.dnkpower.com/products/dnk-ltb13s10p48v40ahp04-48v-40ah-lithium-ion-li-ion-battery/,No matched charging record,0
+N40,54.6 V 10 A,1,USD,89.99,89.99,https://www.aegisbattery.com/products/54-6v-10a-li-ion-battery-charger-for-48v-batteries,Pending exact code and revision match,0
+V,MOOVair 01 Rx,2,USD,TBD,TBD,https://psu.deltaww.com/en/products/download/Datasheet/MOOVair%2001%2048V,One per domain. Tx and integration additional,0
+shift,DDR-30L-24,1,USD,27.6,27.6,https://www.bravoelectro.com/ddr-30l-24.html,Price comparison. No delivery or qualification,0
+shift,"3 mm web and foot, DIN, fasteners x4, terminals, fuse, feedback and loom",1,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+all,"emergency mechanical stopping, catch and separate monitored circuit",4,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+all,"contact drop supervision, hardware current limit, independent latch, wiring and thermal",2,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+all,"precharge and discharge verification, branch dump load",2,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+transfer,new 12 mm OD drive joints,2,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+transfer,side supports with three blades per side and depth-specific crossheads,2,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+transfer,rated separate foundations and restraints,2,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+transfer,common-mode independent pan catch and anti-runback,1,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0
+enlarged,"seat, anchors, service jig, charge and BMS approval",1,USD,TBD,TBD,design requirement,No paid or zero cost assumption,0

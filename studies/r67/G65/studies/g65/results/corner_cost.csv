@@ -1,0 +1,50 @@
+modules,part,status,qty,unit,unit_min,unit_max,USD_min,USD_max,source,condition,release
+1,GTHN75/20H7,index,1,each,72.22,72.22,72.22,72.22,https://www.accesscasters.com/GTHN-75/20H7-blickle-3-GTHN-extrathane-drive-wheel.aspx,"75 x 40 hub, independent of P4835",0
+1,SKF 61804-2RS1,index,2,each,38.74,38.74,77.48,77.48,https://www.qualitybearingsonline.com/61804-2rs1-skf-deep-groove-bearings-20x32x7/,"standard steel, no W or generic substitution",0
+1,Mayr 60/8982.00001/20/6885/1,open,1,incl rotor,TBD,TBD,TBD,TBD,https://www.mayr.com/produkte/dokumentationen/bremsen/roba-servostop-lean/b.8982.en_23-11-2023.pdf,No guaranteed minimum established,0
+1,saddle 7075,index,1,1 x 3 x 12 in,118.56,118.56,118.56,118.56,https://www.onlinemetals.com/en/buy/aluminum/1-x-3-aluminum-rectangle-bar-7075-t651-cold-finish/pid/13336,"4 x 71.25 blanks plus 3 mm cuts. Nominal thickness used, no excess to reface.",0
+1,cheeks 7075,index,1,0.5 x 3 x 6 in,45.22,45.22,45.22,45.22,https://www.onlinemetals.com/en/buy/aluminum-precision-blanks-7075,"mp-00000347, 89.1 + 45.25 length, crosscut 3 allowance",0
+1,shaft rough,index,1,4140 1.125 in diameter x 12 in,20.15,20.15,20.15,20.15,https://www.speedymetals.com/p-50-40r1125.aspx,one 102 saw blank per station,0
+1,M6 x 35,index,4,12.9,0.24,0.24,0.96,0.96,https://boltdepot.com/Product-Details?product=6543,"axial orientation, material clamp unverified",0
+1,M3 x 16,index,3,12.9,0.21,0.21,0.63,0.63,https://boltdepot.com/Product-Details?product=23067,"plating, exact head, OEM approval open",0
+1,DSH20,open,2,each,TBD,TBD,TBD,TBD,https://www.rotorclip.com/product/dsh-20/,Compatibility open,0
+1,two 6 mm keys,open,1,pair,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+1,5 spacers and shims,open,1,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+1,"release driver, fuse and cable",open,1,set,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+1,positive independent containment,open,1,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+1,turn and finish journals,scenario,1,per spindle,90,225,90,225,basis/corner_cost.csv,1 to 2.5 hours per spindle at $90/h. Keyways and grooves,0
+1,bridge milling and paired cheek seats,scenario,1,per station,162,360,162,360,planning,"1.8 to 4 hours per, CNC and reaming, excludes new fixture",0
+1,set up lot,scenario,1,lot,45,135,45,135,planning,0.5 to 1.5 hours. No inspection release,0
+2,GTHN75/20H7,index,2,each,72.22,72.22,144.44,144.44,https://www.accesscasters.com/GTHN-75/20H7-blickle-3-GTHN-extrathane-drive-wheel.aspx,"75 x 40 hub, independent of P4835",0
+2,SKF 61804-2RS1,index,4,each,38.74,38.74,154.96,154.96,https://www.qualitybearingsonline.com/61804-2rs1-skf-deep-groove-bearings-20x32x7/,"standard steel, no W or generic substitution",0
+2,Mayr 60/8982.00001/20/6885/1,open,2,incl rotor,TBD,TBD,TBD,TBD,https://www.mayr.com/produkte/dokumentationen/bremsen/roba-servostop-lean/b.8982.en_23-11-2023.pdf,No guaranteed minimum established,0
+2,saddle 7075,index,1,1 x 3 x 12 in,118.56,118.56,118.56,118.56,https://www.onlinemetals.com/en/buy/aluminum/1-x-3-aluminum-rectangle-bar-7075-t651-cold-finish/pid/13336,"4 x 71.25 blanks plus 3 mm cuts. Nominal thickness used, no excess to reface.",0
+2,cheeks 7075,index,2,0.5 x 3 x 6 in,45.22,45.22,90.44,90.44,https://www.onlinemetals.com/en/buy/aluminum-precision-blanks-7075,"mp-00000347, 89.1 + 45.25 length, crosscut 3 allowance",0
+2,shaft rough,index,1,4140 1.125 in diameter x 12 in,20.15,20.15,20.15,20.15,https://www.speedymetals.com/p-50-40r1125.aspx,one 102 saw blank per station,0
+2,M6 x 35,index,8,12.9,0.24,0.24,1.92,1.92,https://boltdepot.com/Product-Details?product=6543,"axial orientation, material clamp unverified",0
+2,M3 x 16,index,6,12.9,0.21,0.21,1.26,1.26,https://boltdepot.com/Product-Details?product=23067,"plating, exact head, OEM approval open",0
+2,DSH20,open,4,each,TBD,TBD,TBD,TBD,https://www.rotorclip.com/product/dsh-20/,Compatibility open,0
+2,two 6 mm keys,open,2,pair,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+2,5 spacers and shims,open,2,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+2,"release driver, fuse and cable",open,2,set,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+2,positive independent containment,open,2,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+2,turn and finish journals,scenario,2,per spindle,90,225,180,450,basis/corner_cost.csv,1 to 2.5 hours per spindle at $90/h. Keyways and grooves,0
+2,bridge milling and paired cheek seats,scenario,2,per station,162,360,324,720,planning,"1.8 to 4 hours per, CNC and reaming, excludes new fixture",0
+2,set up lot,scenario,1,lot,45,135,45,135,planning,0.5 to 1.5 hours. No inspection release,0
+4,GTHN75/20H7,index,4,each,72.22,72.22,288.88,288.88,https://www.accesscasters.com/GTHN-75/20H7-blickle-3-GTHN-extrathane-drive-wheel.aspx,"75 x 40 hub, independent of P4835",0
+4,SKF 61804-2RS1,index,8,each,38.74,38.74,309.92,309.92,https://www.qualitybearingsonline.com/61804-2rs1-skf-deep-groove-bearings-20x32x7/,"standard steel, no W or generic substitution",0
+4,Mayr 60/8982.00001/20/6885/1,open,4,incl rotor,TBD,TBD,TBD,TBD,https://www.mayr.com/produkte/dokumentationen/bremsen/roba-servostop-lean/b.8982.en_23-11-2023.pdf,No guaranteed minimum established,0
+4,saddle 7075,index,1,1 x 3 x 12 in,118.56,118.56,118.56,118.56,https://www.onlinemetals.com/en/buy/aluminum/1-x-3-aluminum-rectangle-bar-7075-t651-cold-finish/pid/13336,"4 x 71.25 blanks plus 3 mm cuts. Nominal thickness used, no excess to reface.",0
+4,cheeks 7075,index,4,0.5 x 3 x 6 in,45.22,45.22,180.88,180.88,https://www.onlinemetals.com/en/buy/aluminum-precision-blanks-7075,"mp-00000347, 89.1 + 45.25 length, crosscut 3 allowance",0
+4,shaft rough,index,1,4140 1.125 in diameter x 24 in,37.43,37.43,37.43,37.43,https://www.speedymetals.com/p-50-40r1125.aspx,one 102 saw blank per station,0
+4,M6 x 35,index,16,12.9,0.24,0.24,3.84,3.84,https://boltdepot.com/Product-Details?product=6543,"axial orientation, material clamp unverified",0
+4,M3 x 16,index,12,12.9,0.21,0.21,2.52,2.52,https://boltdepot.com/Product-Details?product=23067,"plating, exact head, OEM approval open",0
+4,DSH20,open,8,each,TBD,TBD,TBD,TBD,https://www.rotorclip.com/product/dsh-20/,Compatibility open,0
+4,two 6 mm keys,open,4,pair,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+4,5 spacers and shims,open,4,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+4,"release driver, fuse and cable",open,4,set,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility open,0
+4,positive independent containment,open,4,set,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility open,0
+4,turn and finish journals,scenario,4,per spindle,90,225,360,900,basis/corner_cost.csv,1 to 2.5 hours per spindle at $90/h. Keyways and grooves,0
+4,bridge milling and paired cheek seats,scenario,4,per station,162,360,648,1440,planning,"1.8 to 4 hours per, CNC and reaming, excludes new fixture",0
+4,set up lot,scenario,1,lot,45,135,45,135,planning,0.5 to 1.5 hours. No inspection release,0
+0,WDS 778-406550,alternate,4,each incl nut,13.62,13.62,54.48,54.48,https://www.wdscomponents.com/en-us/m12-x-125-x-50mm-base-steel-nickel-plated-leveling-foot,"W4 uses retained receivers, no installed tandem, no mobile credit",0

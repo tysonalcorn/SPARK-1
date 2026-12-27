@@ -1,0 +1,28 @@
+path,id,qty,item,unit,ccy,ext,basis,source,approved_orders,release
+shared,E62_B30,2.0,13S6P 50G / 5A bundle,649.99,USD,1299.98,EE63 reference,https://booant.com/products/48v-30ah-ebike-battery-pvc,0,0
+shared,E62_D24,1.0,MEAN WELL RSD-200C-24,149.01,USD,149.01,EE63 reference,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,0,0
+shared,E62_U24,1.0,MEAN WELL RSD-200C-24,149.01,USD,149.01,EE63 reference,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,0,0
+shared,E62_U5,1.0,RSD-100C-5,97.89,USD,97.89,EE63 reference,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,0,0
+shared,E62_Y48,1.0,RSD-200C-48,116.3,USD,116.3,EE63 reference,https://www.bravoelectro.com/rsd-200c-48.html,0,0
+shared,E62_MPQ,1.0,Murata MPQ700-50V14-D48NBMC for arm alone,96.73,USD,96.73,EE63 reference,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,0,0
+shared,E62_K,4.0,G9EA-1-B DC24,168.35,USD,673.4,EE63 reference,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,0,0
+shared,E62_QS,2.0,ABB OTDC32F2,95.46,USD,190.92,EE63 reference,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,0,0
+shared,E62_PC,2.0,REC Precharge V3.1,99.0,USD,198.0,EE63 reference,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,0,0
+shared,E62_FU,2.0,KLKR030.T,32.86,USD,65.72,EE63 reference,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,0,0
+shared,E62_HL,2.0,USCC1,57.86,USD,115.72,EE63 reference,https://us.rs-online.com/product/mersen/uscc1/70978838/,0,0
+shared,CL_both,2.0,ODrive Regen Clamp,89.0,USD,178.0,EE63 reference,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,0,0
+K,RB,1.0,RSD-150C-24,98.8,USD,98.8,Jameco single,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,0,0
+exchange,FOOT,2,Independent locked foundations with preloaded metered shoes,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,SUP,12,14 mm wide service contacts for G63 or U. S60-B needs eight,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,DRV,2,"Tr10x2 steel lead screw, length 800 mm model",TBD,USD,TBD,pattern only,https://www.igus.com/product/drylin_SD_TR_EG_R_C15?articleid=28633,0,0
+exchange,NUT,2,A180SRM-172220TR10X2 alternative,30.44,GBP,60.88,"UK reference, quantity break and fit open",https://www.igus.co.uk/product/drylin_SD_TR_A180SRM_SF,0,0
+exchange,CPL,2,Thrust coupling and keeper interlock,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,NLOCK,2,Captive nut housing and positive travel lock,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,STOP,2,Independent rear stop and absorber,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,GATE,1,Independent anti-drop capture at transfer,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,SYNC,1,"Mechanical synchronization, jam trip and escape brake",TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,PAN,1,Qualified two-hole rear pan substitution,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,STUD,2,Shouldered keeper and collar assembly,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,DEAD,2,Captive shroud with isolation and external voltage witness,TBD,USD,TBD,unpriced,unresolved,0,0
+exchange,JIG,1,"Registration gauge for keeper, follower and bolt depth",TBD,USD,TBD,unpriced,unresolved,0,0
+alt,G9KB,4,G9KB-1A DC24 PCB substitution,51.76,USD,207.04,PCB plus feedback unpriced,https://www.digikey.com/en/products/detail/aratas-america-llc/G9KB-1A-DC24/16370102,0,0

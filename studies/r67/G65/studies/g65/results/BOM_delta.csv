@@ -1,0 +1,15 @@
+lot,n_T1,n_T2F,n_T4,kg_T1,kg_T2F,kg_T4,mat,installed,buy,release
+bearing,2,4,8,0.036,0.072,0.144,SKF,T_LF_bearing0 T_LF_bearing1 T_RF_bearing0 T_RF_bearing1 T_LB_bearing0 T_LB_bearing1 T_RB_bearing0 T_RB_bearing1,0,0
+M6_,4,8,16,0.04383092,0.08766184,0.17532368,steel envelope,T_LF_M6_0 T_LF_M6_1 T_LF_M6_2 T_LF_M6_3 T_RF_M6_0 T_RF_M6_1 T_RF_M6_2 T_RF_M6_3 T_LB_M6_0 T_LB_M6_1 T_LB_M6_2 T_LB_M6_3 T_RB_M6_0 T_RB_M6_1 T_RB_M6_2 T_RB_M6_3,0,0
+cheek,2,4,8,0.28010293,0.56020586,1.12041172,7075,T_LF_cheek0 T_LF_cheek1 T_RF_cheek0 T_RF_cheek1 T_LB_cheek0 T_LB_cheek1 T_RB_cheek0 T_RB_cheek1,0,0
+M3_,3,6,12,0.00412527,0.00825054,0.01650108,steel envelope,T_LF_M3_0 T_LF_M3_1 T_LF_M3_2 T_RF_M3_0 T_RF_M3_1 T_RF_M3_2 T_LB_M3_0 T_LB_M3_1 T_LB_M3_2 T_RB_M3_0 T_RB_M3_1 T_RB_M3_2,0,0
+brake,1,2,4,0.29,0.58,1.16,Mayr incl rotor,T_LF_brake T_RF_brake T_LB_brake T_RB_brake,0,0
+bridge,1,2,4,0.29847135,0.5969427,1.1938854,7075,T_LF_bridge T_RF_bridge T_LB_bridge T_RB_bridge,0,0
+wheel,1,2,4,0.685,1.37,2.74,Blickle,T_LF_wheel T_RF_wheel T_LB_wheel T_RB_wheel,0,0
+rotor,1,2,4,0.0,0.0,0.0,in brake group,T_LF_rotor T_RF_rotor T_LB_rotor T_RB_rotor,0,0
+wheelKey,1,2,4,0.0090432,0.0180864,0.0361728,steel envelope,T_LF_wheelKey T_RF_wheelKey T_LB_wheelKey T_RB_wheelKey,0,0
+rotorKey,1,2,4,0.0022608,0.0045216,0.0090432,steel envelope,T_LF_rotorKey T_RF_rotorKey T_LB_rotorKey T_RB_rotorKey,0,0
+snap,2,4,8,0.00555582,0.01111164,0.02222328,steel envelope,T_LF_snap0 T_LF_snap1 T_RF_snap0 T_RF_snap1 T_LB_snap0 T_LB_snap1 T_RB_snap0 T_RB_snap1,0,0
+axle,1,2,4,0.2333633,0.4667266,0.9334532,steel envelope,T_LF_axle T_RF_axle T_LB_axle T_RB_axle,0,0
+shim,5,10,20,0.01560052,0.03120104,0.06240208,steel envelope,T_LF_shim0 T_LF_shim1 T_LF_shim2 T_LF_shim3 T_LF_shim4 T_RF_shim0 T_RF_shim1 T_RF_shim2 T_RF_shim3 T_RF_shim4 T_LB_shim0 T_LB_shim1 T_LB_shim2 T_LB_shim3 T_LB_shim4 T_RB_shim0 T_RB_shim1 T_RB_shim2 T_RB_shim3 T_RB_shim4,0,0
+retire,1,2,4,-0.08289756,-0.16579512,-0.33159024,retired lug,F63_LB_receiver F63_LF_receiver F63_RB_receiver F63_RF_receiver,0,0

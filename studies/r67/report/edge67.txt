@@ -1,0 +1,26 @@
+Lower bound in Nm including 1.5 multiplier. Unrestricted force sharing, no extra catch, specified static edge poses.
+CK park 6.35 RF_free n 32 bound 7.322..13.512 above 5/7/11.5 32 32 4 5 Nm feasible in full input 0
+CK park 6.35 intact n 32 bound 5.566..9.984 above 5/7/11.5 32 18 0 5 Nm feasible in full input 0
+CK park 12.7 RF_free n 32 bound 10.209..20.379 above 5/7/11.5 32 32 26 5 Nm feasible in full input 0
+CK park 12.7 intact n 32 bound 7.867..14.813 above 5/7/11.5 32 32 12 5 Nm feasible in full input 0
+CK sizing 6.35 RF_free n 32 bound 7.429..15.453 above 5/7/11.5 32 32 12 5 Nm feasible in full input 0
+CK sizing 6.35 intact n 32 bound 5.648..11.418 above 5/7/11.5 32 20 0 5 Nm feasible in full input 0
+CK sizing 12.7 RF_free n 32 bound 10.351..23.337 above 5/7/11.5 32 32 26 5 Nm feasible in full input 0
+CK sizing 12.7 intact n 32 bound 7.977..16.963 above 5/7/11.5 32 32 18 5 Nm feasible in full input 0
+UK park 6.35 RF_free n 32 bound 6.784..12.728 above 5/7/11.5 32 28 4 5 Nm feasible in full input 0
+UK park 6.35 intact n 32 bound 5.157..9.405 above 5/7/11.5 32 16 0 5 Nm feasible in full input 0
+UK park 12.7 RF_free n 32 bound 9.443..19.222 above 5/7/11.5 32 32 24 5 Nm feasible in full input 0
+UK park 12.7 intact n 32 bound 7.277..13.972 above 5/7/11.5 32 32 8 5 Nm feasible in full input 0
+UK sizing 6.35 RF_free n 32 bound 6.891..14.669 above 5/7/11.5 32 30 10 5 Nm feasible in full input 0
+UK sizing 6.35 intact n 32 bound 5.239..10.840 above 5/7/11.5 32 20 0 5 Nm feasible in full input 0
+UK sizing 12.7 RF_free n 32 bound 9.585..22.179 above 5/7/11.5 32 32 24 5 Nm feasible in full input 0
+UK sizing 12.7 intact n 32 bound 7.387..16.122 above 5/7/11.5 32 32 12 5 Nm feasible in full input 0
+First-phase UK park, forward +2% grade, friction 0.60 flat / 0.65 edge
+RF_free 6.35 relaxed 10.100 full 12.040
+RF_free -6.35 relaxed 10.071 full 12.654
+intact 6.35 relaxed 7.472 full 7.472
+intact -6.35 relaxed 7.442 full 7.466
+RF_free 12.7 relaxed 13.924 full 18.983
+RF_free -12.7 relaxed 15.776 full no equilibrium
+intact 12.7 relaxed 10.156 full 10.234
+intact -12.7 relaxed 11.467 full 12.471

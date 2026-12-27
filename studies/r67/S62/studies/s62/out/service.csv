@@ -1,0 +1,301 @@
+plan,station,action,step,n,blocked,blocked_early,IDs,release
+UK,LF,driver,0,1,0,0,,0
+UK,LF,cap_out_0,1,5,0,0,,0
+UK,LF,cap_out_0,25,4,0,0,,0
+UK,LF,cap_out_0,80,1,0,0,,0
+UK,LF,driver,1,1,0,0,,0
+UK,LF,cap_out_1,1,7,0,0,,0
+UK,LF,cap_out_1,25,6,0,0,,0
+UK,LF,cap_out_1,80,1,0,0,,0
+UK,LF,drop,0,5,0,0,,0
+UK,LF,drop,1,5,0,0,,0
+UK,LF,drop,5,5,0,0,,0
+UK,LF,drop,25,3,0,0,,0
+UK,LF,drop,60,3,0,0,,0
+UK,LF,drop,120,0,0,0,,0
+UK,LF,drop,200,0,0,0,,0
+UK,LF,roll_shift,-0.75,5,0,0,,0
+UK,LF,roll_shift,0.75,5,0,0,,0
+UK,RF,driver,0,7,6,0,G60_table U_M3base10_-8 U_foam U_pad U_pan U_strap10,0
+UK,RF,cap_out_0,1,4,0,0,,0
+UK,RF,cap_out_0,25,4,0,0,,0
+UK,RF,cap_out_0,80,7,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UK,RF,driver,1,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UK,RF,cap_out_1,1,6,0,0,,0
+UK,RF,cap_out_1,25,6,0,0,,0
+UK,RF,cap_out_1,80,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UK,RF,drop,0,5,0,0,,0
+UK,RF,drop,1,5,0,0,,0
+UK,RF,drop,5,5,0,0,,0
+UK,RF,drop,25,3,0,0,,0
+UK,RF,drop,60,3,0,0,,0
+UK,RF,drop,120,0,0,0,,0
+UK,RF,drop,200,0,0,0,,0
+UK,RF,roll_shift,-0.75,5,0,0,,0
+UK,RF,roll_shift,0.75,5,0,0,,0
+UK,LB,driver,0,1,0,0,,0
+UK,LB,cap_out_0,1,6,0,0,,0
+UK,LB,cap_out_0,25,5,0,0,,0
+UK,LB,cap_out_0,80,1,0,0,,0
+UK,LB,driver,1,1,0,0,,0
+UK,LB,cap_out_1,1,5,0,0,,0
+UK,LB,cap_out_1,25,4,0,0,,0
+UK,LB,cap_out_1,80,1,0,0,,0
+UK,LB,drop,0,5,0,0,,0
+UK,LB,drop,1,5,0,0,,0
+UK,LB,drop,5,5,0,0,,0
+UK,LB,drop,25,3,0,0,,0
+UK,LB,drop,60,3,0,0,,0
+UK,LB,drop,120,0,0,0,,0
+UK,LB,drop,200,0,0,0,,0
+UK,LB,roll_shift,-0.75,5,0,0,,0
+UK,LB,roll_shift,0.75,5,0,0,,0
+UK,RB,driver,0,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+UK,RB,cap_out_0,1,5,0,0,,0
+UK,RB,cap_out_0,25,5,0,0,,0
+UK,RB,cap_out_0,80,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+UK,RB,driver,1,5,4,0,G60_table U_foam U_pad U_pan,0
+UK,RB,cap_out_1,1,4,0,0,,0
+UK,RB,cap_out_1,25,4,0,0,,0
+UK,RB,cap_out_1,80,5,4,0,G60_table U_foam U_pad U_pan,0
+UK,RB,drop,0,5,0,0,,0
+UK,RB,drop,1,5,0,0,,0
+UK,RB,drop,5,5,0,0,,0
+UK,RB,drop,25,3,0,0,,0
+UK,RB,drop,60,3,0,0,,0
+UK,RB,drop,120,0,0,0,,0
+UK,RB,drop,200,0,0,0,,0
+UK,RB,roll_shift,-0.75,5,0,0,,0
+UK,RB,roll_shift,0.75,5,0,0,,0
+UR,LF,driver,0,1,0,0,,0
+UR,LF,cap_out_0,1,5,0,0,,0
+UR,LF,cap_out_0,25,4,0,0,,0
+UR,LF,cap_out_0,80,1,0,0,,0
+UR,LF,driver,1,1,0,0,,0
+UR,LF,cap_out_1,1,7,0,0,,0
+UR,LF,cap_out_1,25,6,0,0,,0
+UR,LF,cap_out_1,80,1,0,0,,0
+UR,LF,drop,0,3,0,0,,0
+UR,LF,drop,1,3,0,0,,0
+UR,LF,drop,5,3,0,0,,0
+UR,LF,drop,25,2,0,0,,0
+UR,LF,drop,60,2,0,0,,0
+UR,LF,drop,120,0,0,0,,0
+UR,LF,drop,200,0,0,0,,0
+UR,LF,roll_shift,-0.75,3,0,0,,0
+UR,LF,roll_shift,0.75,3,0,0,,0
+UR,LF,AF30_socket,0,0,0,0,,0
+UR,LF,radial_hex,0,0,0,0,,0
+UR,RF,driver,0,7,6,0,G60_table U_M3base10_-8 U_foam U_pad U_pan U_strap10,0
+UR,RF,cap_out_0,1,4,0,0,,0
+UR,RF,cap_out_0,25,4,0,0,,0
+UR,RF,cap_out_0,80,7,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UR,RF,driver,1,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UR,RF,cap_out_1,1,6,0,0,,0
+UR,RF,cap_out_1,25,6,0,0,,0
+UR,RF,cap_out_1,80,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+UR,RF,drop,0,3,0,0,,0
+UR,RF,drop,1,3,0,0,,0
+UR,RF,drop,5,3,0,0,,0
+UR,RF,drop,25,2,0,0,,0
+UR,RF,drop,60,2,0,0,,0
+UR,RF,drop,120,0,0,0,,0
+UR,RF,drop,200,0,0,0,,0
+UR,RF,roll_shift,-0.75,3,0,0,,0
+UR,RF,roll_shift,0.75,3,0,0,,0
+UR,RF,AF30_socket,0,0,0,0,,0
+UR,RF,radial_hex,0,0,0,0,,0
+UR,LB,driver,0,1,0,0,,0
+UR,LB,cap_out_0,1,6,0,0,,0
+UR,LB,cap_out_0,25,5,0,0,,0
+UR,LB,cap_out_0,80,1,0,0,,0
+UR,LB,driver,1,1,0,0,,0
+UR,LB,cap_out_1,1,5,0,0,,0
+UR,LB,cap_out_1,25,4,0,0,,0
+UR,LB,cap_out_1,80,1,0,0,,0
+UR,LB,drop,0,2,0,0,,0
+UR,LB,drop,1,2,0,0,,0
+UR,LB,drop,5,2,0,0,,0
+UR,LB,drop,25,1,0,0,,0
+UR,LB,drop,60,1,0,0,,0
+UR,LB,drop,120,0,0,0,,0
+UR,LB,drop,200,0,0,0,,0
+UR,LB,roll_shift,-0.75,2,0,0,,0
+UR,LB,roll_shift,0.75,2,0,0,,0
+UR,LB,AF30_socket,0,0,0,0,,0
+UR,LB,radial_hex,0,0,0,0,,0
+UR,RB,driver,0,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+UR,RB,cap_out_0,1,5,0,0,,0
+UR,RB,cap_out_0,25,5,0,0,,0
+UR,RB,cap_out_0,80,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+UR,RB,driver,1,5,4,0,G60_table U_foam U_pad U_pan,0
+UR,RB,cap_out_1,1,4,0,0,,0
+UR,RB,cap_out_1,25,4,0,0,,0
+UR,RB,cap_out_1,80,5,4,0,G60_table U_foam U_pad U_pan,0
+UR,RB,drop,0,2,0,0,,0
+UR,RB,drop,1,2,0,0,,0
+UR,RB,drop,5,2,0,0,,0
+UR,RB,drop,25,1,0,0,,0
+UR,RB,drop,60,1,0,0,,0
+UR,RB,drop,120,0,0,0,,0
+UR,RB,drop,200,0,0,0,,0
+UR,RB,roll_shift,-0.75,2,0,0,,0
+UR,RB,roll_shift,0.75,2,0,0,,0
+UR,RB,AF30_socket,0,0,0,0,,0
+UR,RB,radial_hex,0,0,0,0,,0
+CK,LF,driver,0,1,0,0,,0
+CK,LF,cap_out_0,1,5,0,0,,0
+CK,LF,cap_out_0,25,4,0,0,,0
+CK,LF,cap_out_0,80,1,0,0,,0
+CK,LF,driver,1,1,0,0,,0
+CK,LF,cap_out_1,1,6,0,0,,0
+CK,LF,cap_out_1,25,5,0,0,,0
+CK,LF,cap_out_1,80,1,0,0,,0
+CK,LF,drop,0,11,0,0,,0
+CK,LF,drop,1,11,0,0,,0
+CK,LF,drop,5,11,0,0,,0
+CK,LF,drop,25,9,0,0,,0
+CK,LF,drop,60,5,0,0,,0
+CK,LF,drop,120,0,0,0,,0
+CK,LF,drop,200,0,0,0,,0
+CK,LF,roll_shift,-0.75,11,0,0,,0
+CK,LF,roll_shift,0.75,12,0,0,,0
+CK,RF,driver,0,7,6,0,G60_table U_M3base10_-8 U_foam U_pad U_pan U_strap10,0
+CK,RF,cap_out_0,1,4,0,0,,0
+CK,RF,cap_out_0,25,4,0,0,,0
+CK,RF,cap_out_0,80,7,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CK,RF,driver,1,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CK,RF,cap_out_1,1,5,0,0,,0
+CK,RF,cap_out_1,25,5,0,0,,0
+CK,RF,cap_out_1,80,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CK,RF,drop,0,11,0,0,,0
+CK,RF,drop,1,11,0,0,,0
+CK,RF,drop,5,11,0,0,,0
+CK,RF,drop,25,9,0,0,,0
+CK,RF,drop,60,5,0,0,,0
+CK,RF,drop,120,0,0,0,,0
+CK,RF,drop,200,0,0,0,,0
+CK,RF,roll_shift,-0.75,12,0,0,,0
+CK,RF,roll_shift,0.75,11,0,0,,0
+CK,LB,driver,0,1,0,0,,0
+CK,LB,cap_out_0,1,6,0,0,,0
+CK,LB,cap_out_0,25,5,0,0,,0
+CK,LB,cap_out_0,80,1,0,0,,0
+CK,LB,driver,1,1,0,0,,0
+CK,LB,cap_out_1,1,5,0,0,,0
+CK,LB,cap_out_1,25,4,0,0,,0
+CK,LB,cap_out_1,80,1,0,0,,0
+CK,LB,drop,0,11,0,0,,0
+CK,LB,drop,1,11,0,0,,0
+CK,LB,drop,5,11,0,0,,0
+CK,LB,drop,25,9,0,0,,0
+CK,LB,drop,60,5,0,0,,0
+CK,LB,drop,120,0,0,0,,0
+CK,LB,drop,200,0,0,0,,0
+CK,LB,roll_shift,-0.75,11,0,0,,0
+CK,LB,roll_shift,0.75,12,0,0,,0
+CK,RB,driver,0,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+CK,RB,cap_out_0,1,5,0,0,,0
+CK,RB,cap_out_0,25,5,0,0,,0
+CK,RB,cap_out_0,80,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+CK,RB,driver,1,5,4,0,G60_table U_foam U_pad U_pan,0
+CK,RB,cap_out_1,1,4,0,0,,0
+CK,RB,cap_out_1,25,4,0,0,,0
+CK,RB,cap_out_1,80,5,4,0,G60_table U_foam U_pad U_pan,0
+CK,RB,drop,0,11,0,0,,0
+CK,RB,drop,1,11,0,0,,0
+CK,RB,drop,5,11,0,0,,0
+CK,RB,drop,25,9,0,0,,0
+CK,RB,drop,60,5,0,0,,0
+CK,RB,drop,120,0,0,0,,0
+CK,RB,drop,200,0,0,0,,0
+CK,RB,roll_shift,-0.75,12,0,0,,0
+CK,RB,roll_shift,0.75,11,0,0,,0
+CK,LF,Classic80,0,21,15,15,LF_dog LF_drive0 LF_drive1 LF_drive10 LF_drive2 LF_drive4 LF_drive5 LF_drive6 LF_drive8 LF_drive9 LF_groove LF_inner LF_motor LF_plate LF_shim,0
+CK,LF,Lean100,0,8,6,6,LF_dog LF_groove LF_inner LF_shim QLF_web R1,0
+CK,LF,Miki_hub,0,2,1,1,LF_groove,0
+CK,RF,Classic80,0,21,15,15,RF_dog RF_drive0 RF_drive1 RF_drive10 RF_drive2 RF_drive4 RF_drive5 RF_drive6 RF_drive8 RF_drive9 RF_groove RF_inner RF_motor RF_plate RF_shim,0
+CK,RF,Lean100,0,8,6,6,QRF_web R-1 RF_dog RF_groove RF_inner RF_shim,0
+CK,RF,Miki_hub,0,2,1,1,RF_groove,0
+CK,LB,Classic80,0,21,15,15,LB_dog LB_drive0 LB_drive1 LB_drive10 LB_drive2 LB_drive4 LB_drive5 LB_drive6 LB_drive8 LB_drive9 LB_groove LB_inner LB_motor LB_plate LB_shim,0
+CK,LB,Lean100,0,8,6,6,LB_dog LB_groove LB_inner LB_shim QLB_web R1,0
+CK,LB,Miki_hub,0,2,1,1,LB_groove,0
+CK,RB,Classic80,0,21,15,15,RB_dog RB_drive0 RB_drive1 RB_drive10 RB_drive2 RB_drive4 RB_drive5 RB_drive6 RB_drive8 RB_drive9 RB_groove RB_inner RB_motor RB_plate RB_shim,0
+CK,RB,Lean100,0,8,6,6,QRB_web R-1 RB_dog RB_groove RB_inner RB_shim,0
+CK,RB,Miki_hub,0,2,1,1,RB_groove,0
+CR,LF,driver,0,1,0,0,,0
+CR,LF,cap_out_0,1,5,0,0,,0
+CR,LF,cap_out_0,25,4,0,0,,0
+CR,LF,cap_out_0,80,1,0,0,,0
+CR,LF,driver,1,1,0,0,,0
+CR,LF,cap_out_1,1,6,0,0,,0
+CR,LF,cap_out_1,25,5,0,0,,0
+CR,LF,cap_out_1,80,1,0,0,,0
+CR,LF,drop,0,2,0,0,,0
+CR,LF,drop,1,2,0,0,,0
+CR,LF,drop,5,2,0,0,,0
+CR,LF,drop,25,1,0,0,,0
+CR,LF,drop,60,1,0,0,,0
+CR,LF,drop,120,0,0,0,,0
+CR,LF,drop,200,0,0,0,,0
+CR,LF,roll_shift,-0.75,2,0,0,,0
+CR,LF,roll_shift,0.75,2,0,0,,0
+CR,LF,AF30_socket,0,0,0,0,,0
+CR,LF,radial_hex,0,0,0,0,,0
+CR,RF,driver,0,7,6,0,G60_table U_M3base10_-8 U_foam U_pad U_pan U_strap10,0
+CR,RF,cap_out_0,1,4,0,0,,0
+CR,RF,cap_out_0,25,4,0,0,,0
+CR,RF,cap_out_0,80,7,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CR,RF,driver,1,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CR,RF,cap_out_1,1,5,0,0,,0
+CR,RF,cap_out_1,25,5,0,0,,0
+CR,RF,cap_out_1,80,6,5,0,G60_table U_foam U_pad U_pan U_strap10,0
+CR,RF,drop,0,2,0,0,,0
+CR,RF,drop,1,2,0,0,,0
+CR,RF,drop,5,2,0,0,,0
+CR,RF,drop,25,1,0,0,,0
+CR,RF,drop,60,1,0,0,,0
+CR,RF,drop,120,0,0,0,,0
+CR,RF,drop,200,0,0,0,,0
+CR,RF,roll_shift,-0.75,2,0,0,,0
+CR,RF,roll_shift,0.75,2,0,0,,0
+CR,RF,AF30_socket,0,0,0,0,,0
+CR,RF,radial_hex,0,0,0,0,,0
+CR,LB,driver,0,1,0,0,,0
+CR,LB,cap_out_0,1,6,0,0,,0
+CR,LB,cap_out_0,25,5,0,0,,0
+CR,LB,cap_out_0,80,1,0,0,,0
+CR,LB,driver,1,1,0,0,,0
+CR,LB,cap_out_1,1,5,0,0,,0
+CR,LB,cap_out_1,25,4,0,0,,0
+CR,LB,cap_out_1,80,1,0,0,,0
+CR,LB,drop,0,2,0,0,,0
+CR,LB,drop,1,2,0,0,,0
+CR,LB,drop,5,2,0,0,,0
+CR,LB,drop,25,1,0,0,,0
+CR,LB,drop,60,1,0,0,,0
+CR,LB,drop,120,0,0,0,,0
+CR,LB,drop,200,0,0,0,,0
+CR,LB,roll_shift,-0.75,2,0,0,,0
+CR,LB,roll_shift,0.75,2,0,0,,0
+CR,LB,AF30_socket,0,0,0,0,,0
+CR,LB,radial_hex,0,0,0,0,,0
+CR,RB,driver,0,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+CR,RB,cap_out_0,1,5,0,0,,0
+CR,RB,cap_out_0,25,5,0,0,,0
+CR,RB,cap_out_0,80,7,6,0,G60_table U_M3base00_8 U_foam U_pad U_pan U_strap00,0
+CR,RB,driver,1,5,4,0,G60_table U_foam U_pad U_pan,0
+CR,RB,cap_out_1,1,4,0,0,,0
+CR,RB,cap_out_1,25,4,0,0,,0
+CR,RB,cap_out_1,80,5,4,0,G60_table U_foam U_pad U_pan,0
+CR,RB,drop,0,2,0,0,,0
+CR,RB,drop,1,2,0,0,,0
+CR,RB,drop,5,2,0,0,,0
+CR,RB,drop,25,1,0,0,,0
+CR,RB,drop,60,1,0,0,,0
+CR,RB,drop,120,0,0,0,,0
+CR,RB,drop,200,0,0,0,,0
+CR,RB,roll_shift,-0.75,2,0,0,,0
+CR,RB,roll_shift,0.75,2,0,0,,0
+CR,RB,AF30_socket,0,0,0,0,,0
+CR,RB,radial_hex,0,0,0,0,,0

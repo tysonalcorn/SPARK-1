@@ -1,0 +1,18 @@
+Axles 176/-198 mm, primary radius 75 mm. Low tire plane contact 23.25 mm from gap.
+positive clearance above higher floor, negative nominal overlap. millimetres.
+UR QLB_CF20     inset 102.000 radius 26.00 first touch 8.264 at 6.35/12.7 1.388 -3.212
+UR QLF_CF20     inset 101.000 radius 26.00 first touch 8.234 at 6.35/12.7 1.371 -3.246
+UR QRB_CF20     inset 102.000 radius 26.00 first touch 8.264 at 6.35/12.7 1.388 -3.212
+UR QRF_CF20     inset 101.000 radius 26.00 first touch 8.234 at 6.35/12.7 1.371 -3.246
+CR QLB_CF20     inset 102.000 radius 26.00 first touch 8.264 at 6.35/12.7 1.388 -3.212
+CR QLF_CF20     inset 101.000 radius 26.00 first touch 8.234 at 6.35/12.7 1.371 -3.246
+CR QRB_CF20     inset 102.000 radius 26.00 first touch 8.264 at 6.35/12.7 1.388 -3.212
+CR QRF_CF20     inset 101.000 radius 26.00 first touch 8.234 at 6.35/12.7 1.371 -3.246
+T4 T_LB_wheel   inset 111.000 radius 37.50 first touch 5.694 at 6.35/12.7 -0.461 -4.911
+  flat gap for zero overlap at 12.7, without tolerances 8.914
+T4 T_LF_wheel   inset 111.000 radius 37.50 first touch 5.694 at 6.35/12.7 -0.461 -4.911
+  flat gap for zero overlap at 12.7, without tolerances 8.914
+T4 T_RB_wheel   inset 111.000 radius 37.50 first touch 5.694 at 6.35/12.7 -0.461 -4.911
+  flat gap for zero overlap at 12.7, without tolerances 8.914
+T4 T_RF_wheel   inset 111.000 radius 37.50 first touch 5.694 at 6.35/12.7 -0.461 -4.911
+  flat gap for zero overlap at 12.7, without tolerances 8.914

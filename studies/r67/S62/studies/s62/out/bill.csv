@@ -1,0 +1,327 @@
+plan,group,id,qty,basis,currency,fourL,fourH,firstL,firstH,source,note,landed,release
+UK,corner,K,4.0,exclusive alternate,CNY,9116,9116,2279,2279,https://mall.kinco.cn/product/detail/350835567,"3110700186 iWMC05710-01230-A150-MBDT | OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+UK,corner,K_US,4.0,proxy,USD,1604,1708,401,427,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Kinco family range replacing CNY entry | USD planning comparison only. Not an exact delivered quote.,TBD,0
+UK,corner,angle,1.0,catalog,USD,141.58,141.58,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"6061 angle 4 x 4 x .25 x 36 in | Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",TBD,0
+UK,corner,6538,16.0,catalog,USD,2.4,2.4,0.6,0.6,https://boltdepot.com/Product-Details?product=6538,M6 x 14 | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UK,corner,6550,16.0,catalog,USD,8.8,8.8,2.2,2.2,https://boltdepot.com/Product-Details?product=6550,M6 x 70 | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UK,corner,6883,16.0,catalog,USD,0.96,0.96,0.24,0.24,https://boltdepot.com/Product-Details?product=6883,M6 nut | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UK,corner,shop,4.0,allowance,USD,360,900,90,225,S59 angle scenario,"Mill, trim, face and locate 1 to 2.5 hours | Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",TBD,0
+UK,corner,fluid,4.0,allowance,USD,20,60,5,15,S59 scenario,"Deburr, identification, cutting fluid | ",TBD,0
+UK,corner,flat,16.0,open,USD,TBD,TBD,TBD,TBD,Required,M6 12 x 1.6 washer | ,TBD,0
+UK,corner,loc,8.0,open,USD,TBD,TBD,TBD,TBD,Required,Fitted pins nominal 6 x 12 | ,TBD,0
+UK,corner,tube,16.0,open,USD,TBD,TBD,TBD,TBD,Required,Vertical clamp tubes | ,TBD,0
+UK,corner,primary,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Positive primary hub arrest and torque interface | ,TBD,0
+UK,corner,loss,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Independent fault-rated bilateral stop and feedback | ,TBD,0
+UK,corner,lock,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Independent lock and inspection set | ,TBD,0
+UK,corner,wire,4.0,open,USD,TBD,TBD,TBD,TBD,Required,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once | ",TBD,0
+UK,corner,land,4.0,open,USD,TBD,TBD,TBD,TBD,Required,"Stock availability, duty, tax, packing and shipping | ",TBD,0
+UK,corner,qual,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Rated independent fixtures and qualification | ,TBD,0
+UK,power,E62_B30,2.0,reference,USD,1299.98,1299.98,TBD,TBD,https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,TBD,0
+UK,power,E62_D24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+UK,power,E62_U24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+UK,power,E62_U5,1.0,reference,USD,97.89,97.89,TBD,TBD,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,TBD,0
+UK,power,E62_Y48,1.0,reference,USD,116.3,116.3,TBD,TBD,https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,TBD,0
+UK,power,E62_MPQ,1.0,reference,USD,96.73,96.73,TBD,TBD,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,TBD,0
+UK,power,E62_K,4.0,reference,USD,673.4,673.4,TBD,TBD,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,G9EA-1-B DC24,TBD,0
+UK,power,E62_QS,2.0,reference,USD,190.92,190.92,TBD,TBD,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,TBD,0
+UK,power,E62_PC,2.0,reference,USD,198.0,198.0,TBD,TBD,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,TBD,0
+UK,power,E62_FU,2.0,reference,USD,65.72,65.72,TBD,TBD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,TBD,0
+UK,power,E62_HL,2.0,reference,USD,115.72,115.72,TBD,TBD,https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,TBD,0
+UK,power,CL_both,2.0,reference,USD,178.0,178.0,TBD,TBD,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,TBD,0
+UK,power,RB,1.0,reference,USD,98.8,98.8,TBD,TBD,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,TBD,0
+UK,power,X20,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,two cassette anti-drop paths and monitored interlock,TBD,0
+UK,power,X21,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,platen and independent articulated support,TBD,0
+UK,power,X22,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,branch wiring and independent motion isolation with feedback,TBD,0
+UK,power,X23,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"harness strain relief, polarity and shield qualification",TBD,0
+UK,power,X24,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,latched undervoltage and hardware current supervisors,TBD,0
+UK,power,X25,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,"precharge inhibit, discharge and proved reset",TBD,0
+UK,power,X26,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,DC-rated fuse coordination/holder upgrade,TBD,0
+UK,power,X27,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,reverse current isolation and absorber resistor qualification,TBD,0
+UK,power,X28,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"24 V redundant brake cut, branch fuses and supervision",TBD,0
+UK,power,X29,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"thermal seat, cooling, control sockets, cable exits",TBD,0
+UK,power,X30,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,stow arrest and independent capture with proven release,TBD,0
+UK,power,X31,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"auxiliary converters, charge cover interlock and service gauges",TBD,0
+UK,power,X32,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"proof, sales tax, freight and custom parts",TBD,0
+UK,common,R,4,reference,USD,71.40,71.40,TBD,TBD,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,TBD,0
+UK,common,A,1,reference,USD,302.09,302.09,TBD,TBD,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,TBD,0
+UK,common,X,1,reference,USD,55.26,55.26,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,TBD,0
+UK,common,F,4,reference,USD,24.50,24.50,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,TBD,0
+UK,common,L,4,reference,USD,0.96,0.96,TBD,TBD,https://boltdepot.com/Product-Details?product=6527,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+UK,common,P,4,reference,USD,1.80,1.80,TBD,TBD,https://boltdepot.com/Product-Details?product=6531,M5x60 cap,TBD,0
+UK,common,T,14,reference,USD,2.66,2.66,TBD,TBD,https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,TBD,0
+UK,common,V,6,reference,USD,0.90,0.90,TBD,TBD,https://boltdepot.com/Product-Details?product=6511,M4x25 cap,TBD,0
+UK,common,I,2,reference,USD,4.66,4.66,TBD,TBD,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,TBD,0
+UK,common,shared-shop,1,allowance,USD,900,2250,TBD,TBD,in/operation.csv,Last four entries only. Machining and checks. Reconcile frame setup with shop.,TBD,0
+UK,print,26 panel allowance,4,reference,USD,91.96,91.96,TBD,TBD,print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,TBD,0
+UK,catch,6572,8.0,reference,USD,7.52,7.52,1.88,1.88,https://boltdepot.com/Product-Details?product=6572,"M8 x 75 socket 12.9 black | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UK,catch,PS,8.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"18 x 8.6 x 2 head seat | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UK,catch,CR,8,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"12 x 8.6 x 50.8 steel compression sleeve | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UK,catch,L,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+UK,catch,W,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Independent bench anchorage and catch tooling lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UK,catch,R,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Reissue both R long rails and both modified C members as blanks before hole operations | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UK,whole,"Arm, gripper, fall restraint and force feedback",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,whole,"Compute, LED eye, shutter, camera, audio, sensors and UI",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,whole,"Other body mounts, skin, tray and approved cable",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,whole,"Room capture, privacy and host isolation/consent hardware",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,whole,"Site validation, training and tools",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,whole,"Emergency stop, service cradles and independent anchor test",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UK,catch,K blanks,1,reference,USD,154.38,154.38,77.38,77.38,https://www.shapirosupply.com/aluminum?cat=176&p=5,6061 T6511 1 x 6 x 24. One front from 1 x 5 x 12.,TBD,0
+UK,catch,K profile,4,allowance,USD,360,720,112.5,225,90/h,"4 to 8 h total. Finish thickness, radius, tap, deburr, inspect.",TBD,0
+UK,catch,rail prep,2,allowance,USD,90,180,45,90,90/h and materials allowance,Fresh blank rails included in common. Only incremental operations for eight seats.,TBD,0
+UK,catch,consumables,1,allowance,USD,12,25,5,12,90/h and materials allowance,"Incremental fixture setup, finish and marking.",TBD,0
+UK,catch,shrouded loose wheel retention,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UK,catch,"independent support hub, torque reaction and arrest",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UK,catch,damping and verified mounting,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UK,catch,safe recovery restraint and isolator,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UK,catch,"ground, wear and impact qualification",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UK,L42,stationary planning,1,scenario,USD,3913.71,3913.71,,,in/cost42.csv,Other shop scenarios replace this one. Powered yaw excluded.,TBD,0
+UK,L42,euro reference,1,index,EUR,3.7,3.7,,,in/cost42.csv,No conversion,TBD,0
+UR,corner,K,4.0,exclusive alternate,CNY,9116,9116,2279,2279,https://mall.kinco.cn/product/detail/350835567,"3110700186 iWMC05710-01230-A150-MBDT | OEM domestic index. Single package includes wheel, motor, controller, brake and encoder.",TBD,0
+UR,corner,K_US,4.0,proxy,USD,1604,1708,401,427,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Kinco family range replacing CNY entry | USD planning comparison only. Not an exact delivered quote.,TBD,0
+UR,corner,angle,1.0,catalog,USD,141.58,141.58,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,"6061 angle 4 x 4 x .25 x 36 in | Four 106 mm cuts, 3 mm kerfs. Reallocate entire bar once. No charge for retired center supports.",TBD,0
+UR,corner,6538,16.0,catalog,USD,2.4,2.4,0.6,0.6,https://boltdepot.com/Product-Details?product=6538,M6 x 14 | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UR,corner,6550,16.0,catalog,USD,8.8,8.8,2.2,2.2,https://boltdepot.com/Product-Details?product=6550,M6 x 70 | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UR,corner,6883,16.0,catalog,USD,0.96,0.96,0.24,0.24,https://boltdepot.com/Product-Details?product=6883,M6 nut | Gauge fit only. Locking and corrosion protection TBD.,TBD,0
+UR,corner,shop,4.0,allowance,USD,360,900,90,225,S59 angle scenario,"Mill, trim, face and locate 1 to 2.5 hours | Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",TBD,0
+UR,corner,fluid,4.0,allowance,USD,20,60,5,15,S59 scenario,"Deburr, identification, cutting fluid | ",TBD,0
+UR,corner,flat,16.0,open,USD,TBD,TBD,TBD,TBD,Required,M6 12 x 1.6 washer | ,TBD,0
+UR,corner,loc,8.0,open,USD,TBD,TBD,TBD,TBD,Required,Fitted pins nominal 6 x 12 | ,TBD,0
+UR,corner,tube,16.0,open,USD,TBD,TBD,TBD,TBD,Required,Vertical clamp tubes | ,TBD,0
+UR,corner,primary,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Positive primary hub arrest and torque interface | ,TBD,0
+UR,corner,loss,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Independent fault-rated bilateral stop and feedback | ,TBD,0
+UR,corner,lock,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Independent lock and inspection set | ,TBD,0
+UR,corner,wire,4.0,open,USD,TBD,TBD,TBD,TBD,Required,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once | ",TBD,0
+UR,corner,land,4.0,open,USD,TBD,TBD,TBD,TBD,Required,"Stock availability, duty, tax, packing and shipping | ",TBD,0
+UR,corner,qual,4.0,open,USD,TBD,TBD,TBD,TBD,Required,Rated independent fixtures and qualification | ,TBD,0
+UR,power,E62_B30,2.0,reference,USD,1299.98,1299.98,TBD,TBD,https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,TBD,0
+UR,power,E62_D24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+UR,power,E62_U24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+UR,power,E62_U5,1.0,reference,USD,97.89,97.89,TBD,TBD,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,TBD,0
+UR,power,E62_Y48,1.0,reference,USD,116.3,116.3,TBD,TBD,https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,TBD,0
+UR,power,E62_MPQ,1.0,reference,USD,96.73,96.73,TBD,TBD,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,TBD,0
+UR,power,E62_K,4.0,reference,USD,673.4,673.4,TBD,TBD,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,G9EA-1-B DC24,TBD,0
+UR,power,E62_QS,2.0,reference,USD,190.92,190.92,TBD,TBD,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,TBD,0
+UR,power,E62_PC,2.0,reference,USD,198.0,198.0,TBD,TBD,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,TBD,0
+UR,power,E62_FU,2.0,reference,USD,65.72,65.72,TBD,TBD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,TBD,0
+UR,power,E62_HL,2.0,reference,USD,115.72,115.72,TBD,TBD,https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,TBD,0
+UR,power,CL_both,2.0,reference,USD,178.0,178.0,TBD,TBD,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,TBD,0
+UR,power,RB,1.0,reference,USD,98.8,98.8,TBD,TBD,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,TBD,0
+UR,power,X20,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,two cassette anti-drop paths and monitored interlock,TBD,0
+UR,power,X21,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,platen and independent articulated support,TBD,0
+UR,power,X22,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,branch wiring and independent motion isolation with feedback,TBD,0
+UR,power,X23,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"harness strain relief, polarity and shield qualification",TBD,0
+UR,power,X24,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,latched undervoltage and hardware current supervisors,TBD,0
+UR,power,X25,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,"precharge inhibit, discharge and proved reset",TBD,0
+UR,power,X26,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,DC-rated fuse coordination/holder upgrade,TBD,0
+UR,power,X27,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,reverse current isolation and absorber resistor qualification,TBD,0
+UR,power,X28,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"24 V redundant brake cut, branch fuses and supervision",TBD,0
+UR,power,X29,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"thermal seat, cooling, control sockets, cable exits",TBD,0
+UR,power,X30,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,stow arrest and independent capture with proven release,TBD,0
+UR,power,X31,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"auxiliary converters, charge cover interlock and service gauges",TBD,0
+UR,power,X32,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"proof, sales tax, freight and custom parts",TBD,0
+UR,common,R,4,reference,USD,71.40,71.40,TBD,TBD,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,TBD,0
+UR,common,A,1,reference,USD,302.09,302.09,TBD,TBD,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,TBD,0
+UR,common,X,1,reference,USD,55.26,55.26,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,TBD,0
+UR,common,F,4,reference,USD,24.50,24.50,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,TBD,0
+UR,common,L,4,reference,USD,0.96,0.96,TBD,TBD,https://boltdepot.com/Product-Details?product=6527,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+UR,common,P,4,reference,USD,1.80,1.80,TBD,TBD,https://boltdepot.com/Product-Details?product=6531,M5x60 cap,TBD,0
+UR,common,T,14,reference,USD,2.66,2.66,TBD,TBD,https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,TBD,0
+UR,common,V,6,reference,USD,0.90,0.90,TBD,TBD,https://boltdepot.com/Product-Details?product=6511,M4x25 cap,TBD,0
+UR,common,I,2,reference,USD,4.66,4.66,TBD,TBD,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,TBD,0
+UR,common,shared-shop,1,allowance,USD,900,2250,TBD,TBD,in/operation.csv,Last four entries only. Machining and checks. Reconcile frame setup with shop.,TBD,0
+UR,print,26 panel allowance,4,reference,USD,91.96,91.96,TBD,TBD,print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,TBD,0
+UR,catch,6572,8.0,reference,USD,7.52,7.52,1.88,1.88,https://boltdepot.com/Product-Details?product=6572,"M8 x 75 socket 12.9 black | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UR,catch,PS,8.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"18 x 8.6 x 2 head seat | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UR,catch,CR,8,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"12 x 8.6 x 50.8 steel compression sleeve | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UR,catch,L,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+UR,catch,W,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Independent bench anchorage and catch tooling lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UR,catch,R,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Reissue both R long rails and both modified C members as blanks before hole operations | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+UR,whole,"Arm, gripper, fall restraint and force feedback",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,whole,"Compute, LED eye, shutter, camera, audio, sensors and UI",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,whole,"Other body mounts, skin, tray and approved cable",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,whole,"Room capture, privacy and host isolation/consent hardware",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,whole,"Site validation, training and tools",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,whole,"Emergency stop, service cradles and independent anchor test",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+UR,catch,R blanks,1,reference,USD,77.38,77.38,61.5,61.5,https://www.shapirosupply.com/aluminum?cat=176&p=5,6061 T6511 1 x 5 x 12. One front from 1 x 3.5 x 12.,TBD,0
+UR,catch,R profile,4,allowance,USD,270,540,90,180,90/h,"3 to 6 h total. Face, bore H7, tap, deburr, inspect.",TBD,0
+UR,catch,IKO CF20BUU,4,reference,USD,661.04,661.04,165.26,165.26,https://www.motion.com/products/sku/03231921,Stock reference only. Direct floor contact unsupported.,TBD,0
+UR,catch,M20 fine nut and seat,4,open,USD,TBD,TBD,TBD,TBD,hardware gauge,Verify if nuts supplied. No second purchase when bundled.,TBD,0
+UR,catch,rail prep,2,allowance,USD,90,180,45,90,90/h and materials allowance,Fresh blank rails included in common. Only incremental operations for eight seats.,TBD,0
+UR,catch,consumables,1,allowance,USD,12,25,5,12,90/h and materials allowance,"Incremental fixture setup, finish and marking.",TBD,0
+UR,catch,shrouded loose wheel retention,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UR,catch,"independent support hub, torque reaction and arrest",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UR,catch,damping and verified mounting,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UR,catch,safe recovery restraint and isolator,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UR,catch,"ground, wear and impact qualification",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+UR,L42,stationary planning,1,scenario,USD,3913.71,3913.71,,,in/cost42.csv,Other shop scenarios replace this one. Powered yaw excluded.,TBD,0
+UR,L42,euro reference,1,index,EUR,3.7,3.7,,,in/cost42.csv,No conversion,TBD,0
+CK,corner,P4835,4,index,USD,415.92,415.92,103.98,103.98,https://www.technicawheels.co.uk/p4835-150-35-45-125-20-vulkollan-drive-wheel-with-plain-bore-keyway-6.html,Only three shown available. Ex VAT. No landed reference or drive test.,TBD,0
+CK,corner,RS03,4,index,USD,900,900,225,225,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,"Integrated control, exact connector and firmware behavior open.",TBD,0
+CK,corner,BXR06,4,index,JPY,79920,79920,19980,19980,https://www.monotaro.com/p/3343/1738/,BXR-06-20-005-24V-20DIN. Japanese listing excl VAT. Holding only.,TBD,0
+CK,corner,6004,8,index,USD,39.99,39.99,39.99,39.99,https://vxb.com/products/6004-2rs-20x42x12-rubber-sealed-bearing-pack-of-10,One 10-pack covers eight plus two spare. Ref 1111-3019.,TBD,0
+CK,corner,M8x120,8,index,USD,14.72,14.72,3.68,3.68,https://boltdepot.com/Product-Details?product=6577,"12.9 socket. Confirm thread runout, proof and locking.",TBD,0
+CK,corner,M4x25,12,index,USD,1.8,1.8,0.45,0.45,https://boltdepot.com/Product-Details?product=6511,Three additional per brake. Inherited table lot retained separately.,TBD,0
+CK,corner,spindle,4,stock,USD,37.43,37.43,20.15,20.15,https://www.speedymetals.com/p-50-40r1125.aspx,1-1/8 in annealed 4140 stock 12/24 in. Four 123 mm saw blanks with 3 mm kerf. Heat treatment open.,TBD,0
+CK,corner,adapter + backup,4+4,stock,USD,83.53,83.53,83.53,83.53,https://www.speedymetals.com/p-3807-2-12-rd-4140-hot-rolled-annealed.aspx,2.5 inch x12 inch hot rolled. Four 12 mm and four 9 mm blanks plus kerf.,TBD,0
+CK,corner,inner + outer,4+4,stock,USD,92.6,92.6,23.15,23.15,https://noxmetals.co/products/6061-t6511-flat-bar-1x4x12-inch,"One 1x4x12 per corner. Saw 93 and 134 lengths, 3 kerf.",TBD,0
+CK,corner,motorPlate,4,stock,USD,25.73,25.73,8.68,8.68,https://noxmetals.co/products/6061-t6511-flat-bar-0-25x6x12-inch,1/4 x 6 x 12 or 36 in. Four 158 mm blanks along 36 in. Face to 6 mm.,TBD,0
+CK,corner,minimum,1 lot,minimum,USD,0,0,58.169999999999995,58.169999999999995,NOX two bar rows,USD90 minimum. No consolidation with unrelated stock assumed.,TBD,0
+CK,corner,spindle shop,1,allowance,USD,360,900.0,90,225.0,"in/operation.csv, $90/h planning only","Turn, finish two lands and shoulder, ring groove, two keyways, flats, end tap",TBD,0
+CK,corner,housing shop,1,allowance,USD,576.0,1440,144.0,360,"in/operation.csv, $90/h planning only","Two plates x inherited 0.8 to 2 h per. Bores and pilot, hole pattern. No bearing fit qualification",TBD,0
+CK,corner,plate and adapter shop,1,allowance,USD,270.0,720,67.5,180,"in/operation.csv, $90/h planning only","Turn, register, counterbore, opposed flat profile, motor screws",TBD,0
+CK,corner,tube and finish shop,1,allowance,USD,180.0,540.0,45.0,135.0,"in/operation.csv, $90/h planning only","Sleeve and shim register, keeper machining, edge finish",TBD,0
+CK,corner,"stock for keys, collars, ring, tube and shims",lot,allowance,USD,50,150,24,62,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CK,corner,remaining fasteners and locks,lot,allowance,USD,56,160,14,40,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CK,corner,cutting and inspection consumables,lot,allowance,USD,24,85,12,30,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CK,corner,"Rotor capture, anti-rotation and dynamic arrest alternative",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,corner,Wheel continuity after shaft failure,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,corner,Brake supervision and isolation circuit,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,corner,Service gauges and independent anchorage,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,corner,"Heat treatment, traceability and fatigue inspection",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,corner,"Freight, tax, import and hazardous handling",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CK,power,E62_B30,2.0,reference,USD,1299.98,1299.98,TBD,TBD,https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,TBD,0
+CK,power,E62_D24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+CK,power,E62_U24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+CK,power,E62_U5,1.0,reference,USD,97.89,97.89,TBD,TBD,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,TBD,0
+CK,power,E62_Y48,1.0,reference,USD,116.3,116.3,TBD,TBD,https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,TBD,0
+CK,power,E62_MPQ,1.0,reference,USD,96.73,96.73,TBD,TBD,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,TBD,0
+CK,power,E62_K,4.0,reference,USD,673.4,673.4,TBD,TBD,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,G9EA-1-B DC24,TBD,0
+CK,power,E62_QS,2.0,reference,USD,190.92,190.92,TBD,TBD,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,TBD,0
+CK,power,E62_PC,2.0,reference,USD,198.0,198.0,TBD,TBD,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,TBD,0
+CK,power,E62_FU,2.0,reference,USD,65.72,65.72,TBD,TBD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,TBD,0
+CK,power,E62_HL,2.0,reference,USD,115.72,115.72,TBD,TBD,https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,TBD,0
+CK,power,CL_both,2.0,reference,USD,178.0,178.0,TBD,TBD,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,TBD,0
+CK,power,RB,1.0,reference,USD,98.8,98.8,TBD,TBD,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,TBD,0
+CK,power,X20,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,two cassette anti-drop paths and monitored interlock,TBD,0
+CK,power,X21,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,platen and independent articulated support,TBD,0
+CK,power,X22,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,branch wiring and independent motion isolation with feedback,TBD,0
+CK,power,X23,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"harness strain relief, polarity and shield qualification",TBD,0
+CK,power,X24,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,latched undervoltage and hardware current supervisors,TBD,0
+CK,power,X25,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,"precharge inhibit, discharge and proved reset",TBD,0
+CK,power,X26,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,DC-rated fuse coordination/holder upgrade,TBD,0
+CK,power,X27,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,reverse current isolation and absorber resistor qualification,TBD,0
+CK,power,X28,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"24 V redundant brake cut, branch fuses and supervision",TBD,0
+CK,power,X29,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"thermal seat, cooling, control sockets, cable exits",TBD,0
+CK,power,X30,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,stow arrest and independent capture with proven release,TBD,0
+CK,power,X31,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"auxiliary converters, charge cover interlock and service gauges",TBD,0
+CK,power,X32,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"proof, sales tax, freight and custom parts",TBD,0
+CK,common,R,4,reference,USD,71.40,71.40,TBD,TBD,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,TBD,0
+CK,common,A,1,reference,USD,302.09,302.09,TBD,TBD,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,TBD,0
+CK,common,X,1,reference,USD,55.26,55.26,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,TBD,0
+CK,common,F,4,reference,USD,24.50,24.50,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,TBD,0
+CK,common,L,4,reference,USD,0.96,0.96,TBD,TBD,https://boltdepot.com/Product-Details?product=6527,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+CK,common,P,4,reference,USD,1.80,1.80,TBD,TBD,https://boltdepot.com/Product-Details?product=6531,M5x60 cap,TBD,0
+CK,common,T,14,reference,USD,2.66,2.66,TBD,TBD,https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,TBD,0
+CK,common,V,6,reference,USD,0.90,0.90,TBD,TBD,https://boltdepot.com/Product-Details?product=6511,M4x25 cap,TBD,0
+CK,common,I,2,reference,USD,4.66,4.66,TBD,TBD,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,TBD,0
+CK,common,shared-shop,1,allowance,USD,900,2250,TBD,TBD,in/operation.csv,Last four entries only. Machining and checks. Reconcile frame setup with shop.,TBD,0
+CK,print,26 panel allowance,4,reference,USD,91.96,91.96,TBD,TBD,print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,TBD,0
+CK,catch,6572,8.0,reference,USD,7.52,7.52,1.88,1.88,https://boltdepot.com/Product-Details?product=6572,"M8 x 75 socket 12.9 black | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CK,catch,PS,8.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"18 x 8.6 x 2 head seat | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CK,catch,CR,8,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"12 x 8.6 x 50.8 steel compression sleeve | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CK,catch,L,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+CK,catch,W,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Independent bench anchorage and catch tooling lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CK,catch,R,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Reissue both R long rails and both modified C members as blanks before hole operations | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CK,whole,"Arm, gripper, fall restraint and force feedback",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,whole,"Compute, LED eye, shutter, camera, audio, sensors and UI",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,whole,"Other body mounts, skin, tray and approved cable",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,whole,"Room capture, privacy and host isolation/consent hardware",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,whole,"Site validation, training and tools",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,whole,"Emergency stop, service cradles and independent anchor test",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CK,catch,K blanks,1,reference,USD,154.38,154.38,77.38,77.38,https://www.shapirosupply.com/aluminum?cat=176&p=5,6061 T6511 1 x 6 x 24. One front from 1 x 5 x 12.,TBD,0
+CK,catch,K profile,4,allowance,USD,360,720,112.5,225,90/h,"4 to 8 h total. Finish thickness, radius, tap, deburr, inspect.",TBD,0
+CK,catch,rail prep,2,allowance,USD,90,180,45,90,90/h and materials allowance,Fresh blank rails included in common. Only incremental operations for eight seats.,TBD,0
+CK,catch,consumables,1,allowance,USD,12,25,5,12,90/h and materials allowance,"Incremental fixture setup, finish and marking.",TBD,0
+CK,catch,shrouded loose wheel retention,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CK,catch,"independent support hub, torque reaction and arrest",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CK,catch,damping and verified mounting,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CK,catch,safe recovery restraint and isolator,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CK,catch,"ground, wear and impact qualification",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CK,L42,stationary planning,1,scenario,USD,3913.71,3913.71,,,in/cost42.csv,Other shop scenarios replace this one. Powered yaw excluded.,TBD,0
+CK,L42,euro reference,1,index,EUR,3.7,3.7,,,in/cost42.csv,No conversion,TBD,0
+CR,corner,P4835,4,index,USD,415.92,415.92,103.98,103.98,https://www.technicawheels.co.uk/p4835-150-35-45-125-20-vulkollan-drive-wheel-with-plain-bore-keyway-6.html,Only three shown available. Ex VAT. No landed reference or drive test.,TBD,0
+CR,corner,RS03,4,index,USD,900,900,225,225,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,"Integrated control, exact connector and firmware behavior open.",TBD,0
+CR,corner,BXR06,4,index,JPY,79920,79920,19980,19980,https://www.monotaro.com/p/3343/1738/,BXR-06-20-005-24V-20DIN. Japanese listing excl VAT. Holding only.,TBD,0
+CR,corner,6004,8,index,USD,39.99,39.99,39.99,39.99,https://vxb.com/products/6004-2rs-20x42x12-rubber-sealed-bearing-pack-of-10,One 10-pack covers eight plus two spare. Ref 1111-3019.,TBD,0
+CR,corner,M8x120,8,index,USD,14.72,14.72,3.68,3.68,https://boltdepot.com/Product-Details?product=6577,"12.9 socket. Confirm thread runout, proof and locking.",TBD,0
+CR,corner,M4x25,12,index,USD,1.8,1.8,0.45,0.45,https://boltdepot.com/Product-Details?product=6511,Three additional per brake. Inherited table lot retained separately.,TBD,0
+CR,corner,spindle,4,stock,USD,37.43,37.43,20.15,20.15,https://www.speedymetals.com/p-50-40r1125.aspx,1-1/8 in annealed 4140 stock 12/24 in. Four 123 mm saw blanks with 3 mm kerf. Heat treatment open.,TBD,0
+CR,corner,adapter + backup,4+4,stock,USD,83.53,83.53,83.53,83.53,https://www.speedymetals.com/p-3807-2-12-rd-4140-hot-rolled-annealed.aspx,2.5 inch x12 inch hot rolled. Four 12 mm and four 9 mm blanks plus kerf.,TBD,0
+CR,corner,inner + outer,4+4,stock,USD,92.6,92.6,23.15,23.15,https://noxmetals.co/products/6061-t6511-flat-bar-1x4x12-inch,"One 1x4x12 per corner. Saw 93 and 134 lengths, 3 kerf.",TBD,0
+CR,corner,motorPlate,4,stock,USD,25.73,25.73,8.68,8.68,https://noxmetals.co/products/6061-t6511-flat-bar-0-25x6x12-inch,1/4 x 6 x 12 or 36 in. Four 158 mm blanks along 36 in. Face to 6 mm.,TBD,0
+CR,corner,minimum,1 lot,minimum,USD,0,0,58.169999999999995,58.169999999999995,NOX two bar rows,USD90 minimum. No consolidation with unrelated stock assumed.,TBD,0
+CR,corner,spindle shop,1,allowance,USD,360,900.0,90,225.0,"in/operation.csv, $90/h planning only","Turn, finish two lands and shoulder, ring groove, two keyways, flats, end tap",TBD,0
+CR,corner,housing shop,1,allowance,USD,576.0,1440,144.0,360,"in/operation.csv, $90/h planning only","Two plates x inherited 0.8 to 2 h per. Bores and pilot, hole pattern. No bearing fit qualification",TBD,0
+CR,corner,plate and adapter shop,1,allowance,USD,270.0,720,67.5,180,"in/operation.csv, $90/h planning only","Turn, register, counterbore, opposed flat profile, motor screws",TBD,0
+CR,corner,tube and finish shop,1,allowance,USD,180.0,540.0,45.0,135.0,"in/operation.csv, $90/h planning only","Sleeve and shim register, keeper machining, edge finish",TBD,0
+CR,corner,"stock for keys, collars, ring, tube and shims",lot,allowance,USD,50,150,24,62,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CR,corner,remaining fasteners and locks,lot,allowance,USD,56,160,14,40,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CR,corner,cutting and inspection consumables,lot,allowance,USD,24,85,12,30,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+CR,corner,"Rotor capture, anti-rotation and dynamic arrest alternative",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,corner,Wheel continuity after shaft failure,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,corner,Brake supervision and isolation circuit,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,corner,Service gauges and independent anchorage,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,corner,"Heat treatment, traceability and fatigue inspection",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,corner,"Freight, tax, import and hazardous handling",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+CR,power,E62_B30,2.0,reference,USD,1299.98,1299.98,TBD,TBD,https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,TBD,0
+CR,power,E62_D24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+CR,power,E62_U24,1.0,reference,USD,149.01,149.01,TBD,TBD,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,TBD,0
+CR,power,E62_U5,1.0,reference,USD,97.89,97.89,TBD,TBD,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,TBD,0
+CR,power,E62_Y48,1.0,reference,USD,116.3,116.3,TBD,TBD,https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,TBD,0
+CR,power,E62_MPQ,1.0,reference,USD,96.73,96.73,TBD,TBD,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,TBD,0
+CR,power,E62_K,4.0,reference,USD,673.4,673.4,TBD,TBD,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,G9EA-1-B DC24,TBD,0
+CR,power,E62_QS,2.0,reference,USD,190.92,190.92,TBD,TBD,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,TBD,0
+CR,power,E62_PC,2.0,reference,USD,198.0,198.0,TBD,TBD,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,TBD,0
+CR,power,E62_FU,2.0,reference,USD,65.72,65.72,TBD,TBD,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,TBD,0
+CR,power,E62_HL,2.0,reference,USD,115.72,115.72,TBD,TBD,https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,TBD,0
+CR,power,CL_both,2.0,reference,USD,178.0,178.0,TBD,TBD,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,TBD,0
+CR,power,RB,1.0,reference,USD,98.8,98.8,TBD,TBD,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,TBD,0
+CR,power,X20,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,two cassette anti-drop paths and monitored interlock,TBD,0
+CR,power,X21,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,platen and independent articulated support,TBD,0
+CR,power,X22,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,branch wiring and independent motion isolation with feedback,TBD,0
+CR,power,X23,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"harness strain relief, polarity and shield qualification",TBD,0
+CR,power,X24,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,latched undervoltage and hardware current supervisors,TBD,0
+CR,power,X25,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,"precharge inhibit, discharge and proved reset",TBD,0
+CR,power,X26,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,DC-rated fuse coordination/holder upgrade,TBD,0
+CR,power,X27,2.0,open,USD,TBD,TBD,TBD,TBD,README.md,reverse current isolation and absorber resistor qualification,TBD,0
+CR,power,X28,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"24 V redundant brake cut, branch fuses and supervision",TBD,0
+CR,power,X29,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"thermal seat, cooling, control sockets, cable exits",TBD,0
+CR,power,X30,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,stow arrest and independent capture with proven release,TBD,0
+CR,power,X31,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"auxiliary converters, charge cover interlock and service gauges",TBD,0
+CR,power,X32,1.0,open,USD,TBD,TBD,TBD,TBD,README.md,"proof, sales tax, freight and custom parts",TBD,0
+CR,common,R,4,reference,USD,71.40,71.40,TBD,TBD,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,TBD,0
+CR,common,A,1,reference,USD,302.09,302.09,TBD,TBD,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,TBD,0
+CR,common,X,1,reference,USD,55.26,55.26,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,TBD,0
+CR,common,F,4,reference,USD,24.50,24.50,TBD,TBD,https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,TBD,0
+CR,common,L,4,reference,USD,0.96,0.96,TBD,TBD,https://boltdepot.com/Product-Details?product=6527,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+CR,common,P,4,reference,USD,1.80,1.80,TBD,TBD,https://boltdepot.com/Product-Details?product=6531,M5x60 cap,TBD,0
+CR,common,T,14,reference,USD,2.66,2.66,TBD,TBD,https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,TBD,0
+CR,common,V,6,reference,USD,0.90,0.90,TBD,TBD,https://boltdepot.com/Product-Details?product=6511,M4x25 cap,TBD,0
+CR,common,I,2,reference,USD,4.66,4.66,TBD,TBD,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,TBD,0
+CR,common,shared-shop,1,allowance,USD,900,2250,TBD,TBD,in/operation.csv,Last four entries only. Machining and checks. Reconcile frame setup with shop.,TBD,0
+CR,print,26 panel allowance,4,reference,USD,91.96,91.96,TBD,TBD,print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,TBD,0
+CR,catch,6572,8.0,reference,USD,7.52,7.52,1.88,1.88,https://boltdepot.com/Product-Details?product=6572,"M8 x 75 socket 12.9 black | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CR,catch,PS,8.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"18 x 8.6 x 2 head seat | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CR,catch,CR,8,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"12 x 8.6 x 50.8 steel compression sleeve | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CR,catch,L,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,Eight independent fastener locks and witness provisions. No M12 stem in travel.,TBD,0
+CR,catch,W,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Independent bench anchorage and catch tooling lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CR,catch,R,1.0,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,"Reissue both R long rails and both modified C members as blanks before hole operations | +Y seat mirrored. CR eight, not four. Shared rails in common.",TBD,0
+CR,whole,"Arm, gripper, fall restraint and force feedback",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,whole,"Compute, LED eye, shutter, camera, audio, sensors and UI",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,whole,"Other body mounts, skin, tray and approved cable",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,whole,"Room capture, privacy and host isolation/consent hardware",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,whole,"Site validation, training and tools",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,whole,"Emergency stop, service cradles and independent anchor test",TBD,open,USD,TBD,TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,TBD,0
+CR,catch,R blanks,1,reference,USD,77.38,77.38,61.5,61.5,https://www.shapirosupply.com/aluminum?cat=176&p=5,6061 T6511 1 x 5 x 12. One front from 1 x 3.5 x 12.,TBD,0
+CR,catch,R profile,4,allowance,USD,270,540,90,180,90/h,"3 to 6 h total. Face, bore H7, tap, deburr, inspect.",TBD,0
+CR,catch,IKO CF20BUU,4,reference,USD,661.04,661.04,165.26,165.26,https://www.motion.com/products/sku/03231921,Stock reference only. Direct floor contact unsupported.,TBD,0
+CR,catch,M20 fine nut and seat,4,open,USD,TBD,TBD,TBD,TBD,hardware gauge,Verify if nuts supplied. No second purchase when bundled.,TBD,0
+CR,catch,rail prep,2,allowance,USD,90,180,45,90,90/h and materials allowance,Fresh blank rails included in common. Only incremental operations for eight seats.,TBD,0
+CR,catch,consumables,1,allowance,USD,12,25,5,12,90/h and materials allowance,"Incremental fixture setup, finish and marking.",TBD,0
+CR,catch,shrouded loose wheel retention,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CR,catch,"independent support hub, torque reaction and arrest",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CR,catch,damping and verified mounting,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CR,catch,safe recovery restraint and isolator,1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CR,catch,"ground, wear and impact qualification",1,open,USD,TBD,TBD,TBD,TBD,requirements crosswalk,Allocate once with overlapping open rows.,TBD,0
+CR,L42,stationary planning,1,scenario,USD,3913.71,3913.71,,,in/cost42.csv,Other shop scenarios replace this one. Powered yaw excluded.,TBD,0
+CR,L42,euro reference,1,index,EUR,3.7,3.7,,,in/cost42.csv,No conversion,TBD,0

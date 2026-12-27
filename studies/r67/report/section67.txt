@@ -1,0 +1,10 @@
+UK park gap6mm +0.07 peak RF 3310.8 N, section max MPa or twist Nm 326.9 all cases peak N 6321.5
+UR park gap6mm +0.07 peak RF 4517.9 N, section max MPa or twist Nm 103.0 all cases peak N 8604.9
+CK park gap6mm +0.07 peak RF 3399.7 N, section max MPa or twist Nm 335.7 all cases peak N 6390.0
+CR park gap6mm +0.07 peak RF 4513.6 N, section max MPa or twist Nm 102.9 all cases peak N 8465.2
+R122 wheel_3ms legacy heel MPa at 114.9,116.2,117.4 149.46 100.58 65.36
+R122 wheel_3ms gap_1p82_stroke_p4 heel MPa at 114.9,116.2,117.4 345.63 232.59 151.14
+R122 combined legacy heel MPa at 114.9,116.2,117.4 521.07 350.66 227.86
+R122 combined gap_1p82_stroke_p4 heel MPa at 114.9,116.2,117.4 1204.98 810.9 526.92
+R122 total g added 7.965 cotter radius mm/hits [('1', '0'), ('2', '1'), ('5', '1')]
+2880 load cases, 324 heel trials. No impact allowable or physical validation.

@@ -1,0 +1,20 @@
+Reintegrated 216 mixed/survey traces and energy-only reserve times
+Each rail plan 666.835 Wh, cold 509.933 Wh. T4 conditional no new mass or pickup energy.
+  Two extra coils add 19.54 Wh. D margin -66.92 Wh, first reserve 160.16 min
+pair: ideal two-rail headroom incl lossless extra coils, credit for transfer loss -4.34 Wh
+pair mixed3 U/D 589.01/714.22 Wh, reserve 166.15 min. Moving 111.00 min. T4 +39.08 Wh, D margin -86.46 Wh, reach 150.62 min
+pair mixed4 U/D 781.83/952.29 Wh, reserve 146.25 min. Moving 148.00 min. T4 +52.10 Wh, D margin -337.56 Wh, reach 138.13 min
+pair survey U/D 1802.12/1911.03 Wh, reserve 131.89 min. Moving 271.28 min. T4 +95.51 Wh, D margin -1339.70 Wh, reach 131.89 min
+  Two extra coils add 19.54 Wh. D margin -6.73 Wh, first reserve 175.64 min
+shift: ideal two-rail headroom incl lossless extra coils, credit for transfer loss -4.82 Wh
+shift mixed3 U/D 649.69/654.03 Wh, reserve 180.00 min. Moving 111.00 min. T4 +39.08 Wh, D margin -26.27 Wh, reach 169.92 min
+shift mixed4 U/D 862.73/872.04 Wh, reserve 168.97 min. Moving 148.00 min. T4 +52.10 Wh, D margin -257.31 Wh, reach 148.07 min
+shift survey U/D 1960.33/1754.21 Wh, reserve 124.50 min. Moving 271.28 min. T4 +95.51 Wh, D margin -1182.88 Wh, reach 124.50 min
+  Two extra coils add 19.54 Wh. D margin -17.75 Wh, first reserve 171.61 min
+guard: ideal two-rail headroom incl lossless extra coils, credit for transfer loss -18.76 Wh
+guard mixed3 U/D 656.22/665.04 Wh, reserve 180.00 min. Moving 111.00 min. T4 +39.08 Wh, D margin -37.29 Wh, reach 167.82 min
+guard mixed4 U/D 871.43/886.73 Wh, reserve 167.47 min. Moving 148.00 min. T4 +52.10 Wh, D margin -272.00 Wh, reach 145.25 min
+guard survey U/D 1977.36/1785.36 Wh, reserve 123.75 min. Moving 271.28 min. T4 +95.51 Wh, D margin -1214.03 Wh, reach 123.75 min
+Guard car sill 0 C 20% proxy 773.93/445.44 W; load-line 38.684 V 20.01 A, max R at 41.5V 174.8 mOhm
+Guard restart 0 C 20% proxy 450.14/445.44 W; load-line 41.463 V 10.86 A, max R at 41.5V 300.5 mOhm
+Guard D margin alone buys 5.1 minutes of additional four-coil travel.

@@ -1,0 +1,12 @@
+Checks 2916, within modeled screen 1654, no rest by 10 s 915
+Of those, 909 have no positive holding margin and 6 stop after 10.873 to 12.026 s
+70 hot off3 jamB: 5.702, onset limit 61.808 ms, ideal torque at 28 ms 0.754 Nm
+70 hot push100 break: 19.76, onset limit 1.944 ms, ideal torque at 28 ms 2.668 Nm
+70 hot legacy break: no rest, onset limit no delay passes, ideal torque at 28 ms 4.698 Nm
+Four capacitors, 120 ms corner margin -0.538 J
+corner pickup 10.775 J, spare 4.581 J, net 0.759 W, minimum cycle while holding 14.323 s
+10 s cycle deficit 3.280 J, full pulses before shortfall 2
+1000 ohm continuous bleed: equilibrium 27.54 V before regulation, minimum 33 V cycle inf s
+2200 ohm continuous bleed: equilibrium 40.85 V before regulation, minimum 33 V cycle 34.322 s
+winter pickup 12.628 J, spare 0.391 J, net -0.825 W, minimum cycle while holding inf s
+Pulse rows replayed 160. Digital comparison only.

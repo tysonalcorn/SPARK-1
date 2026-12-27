@@ -1,0 +1,12 @@
+All 1024 equilibrium and minimum static torque comparisons matched within 1e-6 Nm.
+Counts across both travel directions, phases, signed steps, grades and friction assumptions.
+UK park RF_absent 6.35 32 poses, no balance at any torque 32 feasible at 5/7/11.5 0 0 0 peak finite Nm -
+UK park RF_absent 12.7 32 poses, no balance at any torque 32 feasible at 5/7/11.5 0 0 0 peak finite Nm -
+UK park RF_free 6.35 32 poses, no balance at any torque 10 feasible at 5/7/11.5 0 2 10 peak finite Nm 18.373
+UK park RF_free 12.7 32 poses, no balance at any torque 27 feasible at 5/7/11.5 0 0 0 peak finite Nm 18.983
+UK park RF_slip 6.35 32 poses, no balance at any torque 10 feasible at 5/7/11.5 0 2 10 peak finite Nm 18.373
+UK park RF_slip 12.7 32 poses, no balance at any torque 27 feasible at 5/7/11.5 0 0 0 peak finite Nm 18.983
+UK park intact 6.35 32 poses, no balance at any torque 0 feasible at 5/7/11.5 0 16 32 peak finite Nm 10.149
+UK park intact 12.7 32 poses, no balance at any torque 4 feasible at 5/7/11.5 0 0 20 peak finite Nm 18.876
+RF_free and RF_slip are identical in this model. A contact with zero applied braking already has zero tangent force.
+This is static force balance. It does not model a jam, tread damage, detachment impulse or arrest trajectory.

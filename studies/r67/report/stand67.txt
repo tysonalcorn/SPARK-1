@@ -1,0 +1,16 @@
+G64 inert cradle
+full             void   0  unstable   0  worst nonvoid  18.40 mm
+inner            void   0  unstable   0  worst nonvoid  18.40 mm
+outer            void   0  unstable   0  worst nonvoid   4.40 mm
+end_segment_loss void   0  unstable  12  worst nonvoid -11.90 mm
+  front projection needs x >= 25.1 mm with zero tolerance, first failing interval 0..11 mm
+rear             void 373  unstable 131  worst nonvoid -187.90 mm
+Inner 10 mm pad, inward-edge-only vs midline at 0.2g: -0.60 vs 4.40 mm. No service approval.
+S61 inert cradle
+full             void   0  unstable   0  worst nonvoid  18.40 mm
+inner            void   0  unstable   0  worst nonvoid  18.40 mm
+outer            void   0  unstable   0  worst nonvoid   4.40 mm
+end_segment_loss void   0  unstable  15  worst nonvoid -14.10 mm
+  front projection needs x >= 25.1 mm with zero tolerance, first failing interval 0..14 mm
+rear             void 333  unstable 171  worst nonvoid -188.10 mm
+Inner 10 mm pad, inward-edge-only vs midline at 0.2g: -0.60 vs 4.40 mm. No service approval.

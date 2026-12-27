@@ -1,0 +1,21 @@
+fit 204 recorded nominal comparison rows clear
+fits 370 recorded nominal comparison rows clear
+UK driver routes blocked of 8 early/late 0 4
+UR driver routes blocked of 8 early/late 0 4
+CK driver routes blocked of 8 early/late 0 4
+CR driver routes blocked of 8 early/late 0 4
+S62 CK brake-gauge interference by size [('Classic80', 60), ('Lean100', 24), ('Miki_hub', 4)]
+upper_early blocked 0/16
+upper_late blocked 8/16
+brake_first blocked 0/12
+brake_closed blocked 12/12
+lead_6.0 blocked 4/4
+lead_10.0 blocked 4/4
+early blocked 0/9
+late blocked 9/9
+lead blocked 1/3
+T2F ideal / plus clearance / fixed with clearance, of 48 48 33 13
+  trim with clearance, ideal / fixed 46 13
+T4 ideal / plus clearance / fixed with clearance, of 48 48 40 5
+  trim with clearance, ideal / fixed 48 5
+No dynamic, passive hold, clipping under load or withdrawal authorization.

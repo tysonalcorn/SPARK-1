@@ -1,0 +1,31 @@
+UK count 194 sha256 992c529de737e02d1af64d522595868a8dbe1c40befe0dc526cb9b6ce0d20efc
+UK lower axle -198 rise 6.35 hits mm3 []
+UK lower axle -198 rise 12.7 hits mm3 []
+UK lower axle 176 rise 6.35 hits mm3 []
+UK lower axle 176 rise 12.7 hits mm3 []
+CK count 330 sha256 549578b658840ffd25bfe6e7f01a9b379a2d44df186616e698593a3d8068084c
+CK lower axle -198 rise 6.35 hits mm3 []
+CK lower axle -198 rise 12.7 hits mm3 []
+CK lower axle 176 rise 6.35 hits mm3 []
+CK lower axle 176 rise 12.7 hits mm3 []
+UR count 206 sha256 bb9e681d7f7614c66d93dd4f03d5234aa54596e373090272c9712f20220c547a
+UR lower axle -198 rise 6.35 hits mm3 []
+UR lower axle -198 rise 12.7 hits mm3 [('QLB_CF20', 'high', 1390.082), ('QRB_CF20', 'high', 1390.082)]
+UR lower axle 176 rise 6.35 hits mm3 []
+UR lower axle 176 rise 12.7 hits mm3 [('QLF_CF20', 'high', 1411.899), ('QRF_CF20', 'high', 1411.899)]
+CR count 342 sha256 99ca0b3f8e81d9875082a5d1ba5f5831853f05a4e6f8bf5dd4d8b1386e6021c9
+CR lower axle -198 rise 6.35 hits mm3 []
+CR lower axle -198 rise 12.7 hits mm3 [('QLB_CF20', 'high', 1390.082), ('QRB_CF20', 'high', 1390.082)]
+CR lower axle 176 rise 6.35 hits mm3 []
+CR lower axle 176 rise 12.7 hits mm3 [('QLF_CF20', 'high', 1411.899), ('QRF_CF20', 'high', 1411.899)]
+T4 count 2652 sha256 4a829032b76a53ea8f905d439d1368af6f357e135dfdff3ed48e7851c49e507a
+T4 lower axle -198 rise 6.35 hits mm3 [('T_LB_wheel', 'high', 144.091), ('T_RB_wheel', 'high', 144.091)]
+T4 lower axle -198 rise 12.7 hits mm3 [('T_LB_brake', 'high', 387.498), ('T_LB_cheek1', 'high', 3016.042), ('T_LB_wheel', 'high', 4927.422), ('T_RB_brake', 'high', 387.498), ('T_RB_cheek1', 'high', 3016.042), ('T_RB_wheel', 'high', 4927.422)]
+T4 lower axle 176 rise 6.35 hits mm3 [('T_LF_wheel', 'high', 144.091), ('T_RF_wheel', 'high', 144.091)]
+T4 lower axle 176 rise 12.7 hits mm3 [('T_LF_brake', 'high', 387.498), ('T_LF_cheek1', 'high', 3016.042), ('T_LF_wheel', 'high', 4927.422), ('T_RF_brake', 'high', 387.498), ('T_RF_cheek1', 'high', 3016.042), ('T_RF_wheel', 'high', 4927.422)]
+trim replacement 4 sha256 6f482344872955b92c8f37f3300dc504150ae63d191f34cc5e733bf72ee1035b
+T4trim count 2652 sha256 4a829032b76a53ea8f905d439d1368af6f357e135dfdff3ed48e7851c49e507a
+T4trim lower axle -198 rise 6.35 hits mm3 [('T_LB_wheel', 'high', 144.091), ('T_RB_wheel', 'high', 144.091)]
+T4trim lower axle -198 rise 12.7 hits mm3 [('T_LB_brake', 'high', 387.498), ('T_LB_wheel', 'high', 4927.422), ('T_RB_brake', 'high', 387.498), ('T_RB_wheel', 'high', 4927.422)]
+T4trim lower axle 176 rise 6.35 hits mm3 [('T_LF_wheel', 'high', 144.091), ('T_RF_wheel', 'high', 144.091)]
+T4trim lower axle 176 rise 12.7 hits mm3 [('T_LF_brake', 'high', 387.498), ('T_LF_wheel', 'high', 4927.422), ('T_RF_brake', 'high', 387.498), ('T_RF_wheel', 'high', 4927.422)]

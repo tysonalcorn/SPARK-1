@@ -1,0 +1,25 @@
+S62 independently matched summaries / underlying demands 160 11520
+park zero count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 204 154 204 204 6.315
+park lost count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 273 120 273 273 6.457
+park secondary count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 288 238 288 288 6.315
+park drag count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 244 195 244 244 6.315
+park jam count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 12 12 12 12 2.398
+sizing zero count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 204 120 204 204 6.913
+sizing lost count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 266 69 260 266 7.074
+sizing secondary count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 288 173 288 288 6.913
+sizing drag count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 231 131 231 231 6.913
+sizing jam count / equilibrium / 5 / 7 / 11.5 Nm / max feasible Nm 288 12 12 12 12 2.597
+arm-side front, sizing only zero 0.0 UK/UR/CK/CR feasible of 18 with 7 Nm 18 18 18 18
+arm-side front, sizing only zero 0.05 UK/UR/CK/CR feasible of 18 with 7 Nm 3 3 3 3
+arm-side front, sizing only lost 0.0 UK/UR/CK/CR feasible of 18 with 7 Nm 18 18 18 18
+arm-side front, sizing only lost 0.05 UK/UR/CK/CR feasible of 18 with 7 Nm 15 10 15 8
+arm-side front, sizing only secondary 0.0 UK/UR/CK/CR feasible of 18 with 7 Nm 18 18 18 18
+arm-side front, sizing only secondary 0.05 UK/UR/CK/CR feasible of 18 with 7 Nm 18 18 18 18
+Distinct load states with alternate supporting tripod 102 of 1152 max branches 2
+5 Nm changes to fail / changes to pass if another equilibrium reached 32 66
+('UK', 'park', -1, -24, 0, 0.05, 1) ('secondary', 0.2) alternative reactions need Nm [4.9139, 5.2799]
+7 Nm changes to fail / changes to pass if another equilibrium reached 2 4
+('UR', 'park', 1, 0, 0, 0.0, 0) ('drag', 0.2) alternative reactions need Nm [inf, 1.4985]
+11.5 Nm changes to fail / changes to pass if another equilibrium reached 0 4
+('UR', 'park', 1, 0, 0, 0.0, 0) ('drag', 0.2) alternative reactions need Nm [inf, 1.4985]
+UK reverse, RF drop, projected distance inside old edge mm 0.004318

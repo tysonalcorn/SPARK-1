@@ -1,0 +1,38 @@
+Stationary kit 0.987744 kg. Delta vs L42 -0.801532, vs L43 -1.050124 kg
+G64 travel parked estimate 126.045 kg
+S62 UR parked estimate 120.394 kg
+S62 CR parked estimate 128.782 kg
+Combined x4.8 pin 5498.8 N vs sampled 5498.6 N
+Optimistic lever 3951.8 N vs reference 3537.0 N, crossing at 4.296x
+Assumed pin point bending stress 583.4 MPa
+Fork indexing  0 deg: projected land 14.000 mm2, held toe load 206.4 MPa
+Fork indexing  5 deg: projected land 13.810 mm2, held toe load 209.3 MPa
+Fork indexing 10 deg: projected land 12.899 mm2, held toe load 224.0 MPa
+Fork indexing 15 deg: projected land 10.548 mm2, held toe load 274.0 MPa
+Fork indexing 30 deg: projected land 3.929 mm2, held toe load 735.6 MPa
+Fork indexing 35 deg: projected land 1.771 mm2, held toe load 1631.5 MPa
+Heel contact 1.4160 deg, outer shelf take-up 1.5037 mm
+Linear impact at 1 mm stroke 5.007x, ideal stroke for reference 1.310 mm
+main_early blocked 0/14
+main_closed blocked 14/14
+foot_early blocked 0/8
+foot_closed blocked 8/8
+fork_screw blocked 0/4
+pin_closed blocked 0/4
+cotter_pre_1 blocked 0/4
+cotter_pre_-1 blocked 4/4
+cotter_late_1 blocked 4/4
+cotter_late_-1 blocked 4/4
+claw_in_ blocked 0/64
+offset_0.05 blocked 0/4
+offset_0.1 blocked 4/4
+Size 60, clear OD gauges 4, disk datum hits 9, 2520.8 mm3
+Size 70, clear OD gauges 4, disk datum hits 9, 4111.1 mm3
+0.00 Nm motor for 10 ms, 24 ms plateau: 4.173 Nm ideal minimum
+0.00 Nm motor for 10 ms, 34 ms plateau: 5.448 Nm ideal minimum
+0.00 Nm motor for 10 ms, 44 ms plateau: 8.953 Nm ideal minimum
+0.00 Nm motor for 10 ms, 54 ms plateau: 41.493 Nm ideal minimum
+4.95 Nm motor for 10 ms, 24 ms plateau: 5.958 Nm ideal minimum
+4.95 Nm motor for 10 ms, 34 ms plateau: 10.216 Nm ideal minimum
+4.95 Nm motor for 10 ms, 44 ms plateau: 70.173 Nm ideal minimum
+4.95 Nm motor for 10 ms, 54 ms plateau: inf Nm ideal minimum
