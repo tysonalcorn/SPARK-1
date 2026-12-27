@@ -1,0 +1,17 @@
+none /216 controllable 4,3.8,3.6,3.2 Nm 216 216 202 198 passive retained, max abs yaw Nm 199 18.9109
+RF /216 controllable 4,3.8,3.6,3.2 Nm 0 0 0 0 passive retained, max abs yaw Nm 216 27.5029
+LB /216 controllable 4,3.8,3.6,3.2 Nm 72 36 34 0 passive retained, max abs yaw Nm 215 14.8465
+RF_LB /216 controllable 4,3.8,3.6,3.2 Nm 0 0 0 0 passive retained, max abs yaw Nm 216 11.1375
+D 150 mm speed at 60mm/s rpm, necessary 1 live right wheel Nm, 2 share equally 7.639 5.1642 2.5821
+D 180 mm speed at 60mm/s rpm, necessary 1 live right wheel Nm, 2 share equally 6.366 6.1971 3.0985
+D 200 mm speed at 60mm/s rpm, necessary 1 live right wheel Nm, 2 share equally 5.73 6.8857 3.4428
+catalog release W x4 and three-hour Wh if always released 49.6 148.8
+gross shaft C0 limit at 1.5 factor N 2401.67
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (112.26, 'RF') 0 7.013 13.975 14.191 0.835 124.958
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (112.26, 'RF+LB') 0 7.013 3.637 3.637 0.071 140.924
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (112.26, 'RF+RB') 0 7.013 20.677 20.677 0.165 140.924
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (112.26, 'none') 54 7.013 7.273 8.224 1.619 108.992
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (125.0, 'RF') 0 7.809 13.975 13.975 0.667 144.574
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (125.0, 'RF+LB') 0 7.809 3.637 3.637 0.166 160.54
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (125.0, 'RF+RB') 0 7.809 20.677 20.677 0.271 160.54
+D200 kg lost /54 stop, required right Nm before splitting, peak abs yaw source and corrected Nm, max change Nm, min N (125.0, 'none') 54 7.809 7.273 7.321 1.453 128.609

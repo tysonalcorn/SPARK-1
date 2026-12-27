@@ -1,0 +1,63 @@
+M56 0552898658ef4fa5175ab374f69cb5e093f478a2cd32c8ab5ced1724f12395f9 2001
+arm0 mm [-62, -325, 233, -32, -151, 235] volume mm3 10440.0
+overlap 0 []
+contacts within 10 microns U_floor X100M_box bridge flange0
+arm1 mm [32, -325, 233, 62, -151, 235] volume mm3 10440.0
+overlap 0 []
+contacts within 10 microns U_floor X100M_box bridge flange1
+bridge mm [-126, -151, 233, 126, 151, 239] volume mm3 267024.0
+overlap 0 []
+contacts within 10 microns T8_L1_front_L T8_L1_front_R T8_L1_rear_L T8_L1_rear_R U24_web_L U24_web_R C30_post_L0 C30_post_L1 C30_post_R0 C30_post_R1 X100M_box arm0 arm1
+flange0 mm [-62, -307, 215, -60, -249, 233] volume mm3 2088.0
+overlap 0 []
+contacts within 10 microns arm0
+flange1 mm [32, -307, 215, 34, -249, 233] volume mm3 2088.0
+overlap 0 []
+contacts within 10 microns arm1
+X100M_box mm [-239, -235, 0, 231, 235, 233] volume mm3 51469700.0
+overlap 0 []
+contacts within 10 microns bridge arm0 arm1
+C30_post_L0 footprint 0.01 overlap mm2 183.667 of bottom 183.667
+C30_post_L1 footprint 0.01 overlap mm2 183.667 of bottom 183.667
+C30_post_R0 footprint 0.01 overlap mm2 476.466 of bottom 476.466
+C30_post_R1 footprint 0.01 overlap mm2 476.466 of bottom 476.466
+Al assumption kg 0.788616
+('bottom insertion, each side +, top +', 0, 0) 0 []
+('bottom insertion, each side +, top +', 1, 0) 0 []
+('bottom insertion, each side +, top +', 1.9, 0) 4 [('G9_L_cap0', 17.6715), ('G9_L_cap1', 17.6715), ('G9_R_cap0', 17.6715), ('G9_R_cap1', 17.6715)]
+('bottom insertion, each side +, top +', 2.1, 0) 4 [('G9_L_cap0', 21.5984), ('G9_L_cap1', 21.5984), ('G9_R_cap0', 21.5984), ('G9_R_cap1', 21.5984)]
+('bottom insertion, each side +, top +', 3.1, 0) 7 [('G9_L_cap0', 41.2334), ('G9_L_cap1', 41.2334), ('G9_R_cap0', 41.2334), ('G9_R_cap1', 41.2334), ('D_aft_lid', 9.2357), ('U_aft_S53', 2.2157)]
+('bottom insertion, each side +, top +', 0, 0.1) 3 [('bridge', 4450.4), ('arm0', 252.0), ('arm1', 252.0)]
+('bottom insertion, each side +, top +', 0, 2) 3 [('bridge', 89008.0), ('arm0', 5040.0), ('arm1', 5040.0)]
+('bottom insertion, each side +, top +', 0, 25) 66 [('T8_L1_front_L', 4267.2763), ('T8_L1_front_R', 4267.2763), ('T8_L1_rear_L', 10162.9919), ('T8_L1_rear_R', 10162.9919), ('U24_web_L', 6998.0309), ('T9_rear_R', 2776.0863)]
+('module width, end clearance', 80, 0) 20 [('S25_103_-278_M3', 109.6196), ('S25_103_-278_nut', 55.6354), ('S25_103_-248_M3', 109.6196), ('S25_103_-248_nut', 55.6354), ('S25_135_-278_M3', 109.6196), ('S25_135_-278_nut', 55.6354)]
+('module width, end clearance', 80, 50) 24 [('TR_pan', 3860.0421), ('S25_103_-278_M3', 109.6196), ('S25_103_-278_nut', 55.6354), ('S25_103_-248_M3', 109.6196), ('S25_103_-248_nut', 55.6354), ('S25_135_-278_M3', 109.6196)]
+('module width, end clearance', 230, 0) 21 [('T8_L1_front_R', 27295.2557), ('T8_L1_rear_R', 28108.1517), ('U24_RA_M5x8_275', 326.3854), ('U24_RA_14122_275', 184.0951), ('U24_RF_M5x8_275', 326.3854), ('U24_RF_14122_275', 184.0951)]
+('module width, end clearance', 230, 50) 21 [('T8_L1_front_R', 27295.3847), ('T8_L1_rear_R', 28108.1517), ('U24_RA_M5x8_275', 326.3854), ('U24_RA_14122_275', 184.0951), ('U24_RF_M5x8_275', 326.3854), ('U24_RF_14122_275', 184.0951)]
+OEM56 1f2d13d92d20b28bf1d160e19f17764721eb74b1e7791bf2b5be06571ad4ff4d 1980
+restored 21 ['D_deck_M4_0_180', 'D_deck_M4_0_214.5', 'D_deck_M4_0_249', 'D_deck_M4_1_180', 'D_deck_M4_1_214.5', 'D_deck_M4_1_249', 'D_isolator', 'D_rack0', 'D_rack1', 'D_rackbase0_185', 'D_rackbase0_248', 'D_rackbase1_185', 'D_rackbase1_248', 'D_racktop0_185', 'D_racktop0_248', 'D_racktop1_185', 'D_racktop1_248', 'D_roof', 'S48_housing', 'S48_output_face', 'shield']
+restored overlap D_deck_M4_0_180 0 []
+restored overlap D_deck_M4_0_214.5 0 []
+restored overlap D_deck_M4_0_249 0 []
+restored overlap D_deck_M4_1_180 0 []
+restored overlap D_deck_M4_1_214.5 0 []
+restored overlap D_deck_M4_1_249 0 []
+restored overlap D_isolator 0 []
+restored overlap D_rack0 0 []
+restored overlap D_rack1 0 []
+restored overlap D_rackbase0_185 0 []
+restored overlap D_rackbase0_248 0 []
+restored overlap D_rackbase1_185 0 []
+restored overlap D_rackbase1_248 0 []
+restored overlap D_racktop0_185 0 []
+restored overlap D_racktop0_248 0 []
+restored overlap D_racktop1_185 0 []
+restored overlap D_racktop1_248 0 []
+restored overlap D_roof 0 []
+restored overlap S48_housing 0 []
+restored overlap S48_output_face 0 []
+restored overlap shield 0 []
+S48_housing bbox -57.6 -299.0 885.0 32.4 -216.6 975.0
+S48_output_face bbox -47.6 -311.0 895.0 22.4 -299.0 965.0
+D_isolator bbox -120.0 173.0 378.0 117.0 273.0 381.0
+shield bbox 199.0 -108.0 223.0 287.0 108.0 410.0

@@ -1,0 +1,47 @@
+X1 T8_L1_front_L overlap mm3 1021.9318 vertex 146.7648 111.716 202.0
+X1 T8_L1_front_R overlap mm3 6810.5203 vertex 143.9838 -111.716 202.0
+X1 T8_L1_rear_R overlap mm3 3131.536 vertex -86.0 -154.9967 202.0
+X1 C30_post_L0 overlap mm3 2503.6377 vertex -70.5 115.0 208.0
+X1 C30_post_L1 overlap mm3 2503.6377 vertex 53.5 115.0 208.0
+X1 C30_post_R0 overlap mm3 12169.1288 vertex -43.5 -115.0 208.0
+X1 C30_post_R1 overlap mm3 12169.1288 vertex 43.5 -115.0 208.0
+X1 U24_web_R overlap mm3 3863.7 vertex 81.0 -135.0 232.95
+X1 U_foam overlap mm3 24741.6549 vertex 134.5 -179.5 220.0
+X1 9 of 16 necessarily intersect the assumed full reservation at every yaw and translation
+W1 T8_L1_front_L overlap mm3 2828.1113 vertex 145.0722 111.716 245.95
+W1 T8_L1_front_R overlap mm3 9713.0892 vertex 143.9838 -111.716 202.0
+W1 T8_L1_rear_R overlap mm3 5932.6108 vertex -86.0 -154.9967 202.0
+W1 C30_post_L0 overlap mm3 7466.7697 vertex -70.5 115.0 208.0
+W1 C30_post_L1 overlap mm3 7466.7697 vertex 53.5 115.0 208.0
+W1 C30_post_R0 overlap mm3 18363.7299 vertex -43.5 -115.0 208.0
+W1 C30_post_R1 overlap mm3 18363.7299 vertex 43.5 -115.0 208.0
+W1 U24_web_R overlap mm3 10181.7 vertex 81.0 -135.0 245.95
+W1 U_foam overlap mm3 120655.8874 vertex 134.5 -179.5 220.0
+W1 9 of 16 necessarily intersect the assumed full reservation at every yaw and translation
+W2 T8_L1_front_L overlap mm3 41540.923 vertex 149.6354 111.716 331.95
+W2 T8_L1_front_R overlap mm3 41540.9193 vertex 143.9838 -111.716 202.0
+W2 T8_L1_rear_L overlap mm3 81825.3022 vertex -148.787 0.4 202.0
+W2 T8_L1_rear_R overlap mm3 81825.5126 vertex -86.0 -154.9967 202.0
+W2 C30_post_L0 overlap mm3 23866.5158 vertex -70.5 115.0 208.0
+W2 C30_post_L1 overlap mm3 23866.5158 vertex 53.5 115.0 208.0
+W2 C30_post_R0 overlap mm3 55753.1037 vertex -43.5 -115.0 208.0
+W2 C30_post_R1 overlap mm3 55753.1037 vertex 43.5 -115.0 208.0
+W2 U24_web_L overlap mm3 36974.5585 vertex -72.0 135.0 225.0
+W2 U24_web_R overlap mm3 42749.8585 vertex -40.0 -135.0 331.95
+W2 pack_in_foam overlap mm3 800302.5625 vertex -166.5 179.5 220.0
+W2 U_foam overlap mm3 2132118.45 vertex 134.5 -179.5 301.0
+W2 U_fore_lid overlap mm3 60101.8353 vertex 32.2 -170.0 326.0
+W2 U_aft_S53 overlap mm3 53585.3762 vertex 30.8 -170.0 326.0
+W2 14 of 16 necessarily intersect the assumed full reservation at every yaw and translation
+Hermes T8_L1_front_L overlap mm3 2827.6076 vertex 150.1401 111.716 356.95
+Hermes T8_L1_front_R overlap mm3 53198.7666 vertex 143.9838 -111.716 202.0
+Hermes T8_L1_rear_R overlap mm3 31070.0135 vertex -86.0 -154.9967 202.0
+Hermes C30_post_L0 overlap mm3 5739.1162 vertex -70.5 115.0 208.0
+Hermes C30_post_L1 overlap mm3 5739.1162 vertex 53.5 115.0 208.0
+Hermes C30_post_R0 overlap mm3 64664.7596 vertex -43.5 -115.0 208.0
+Hermes C30_post_R1 overlap mm3 64664.7596 vertex 43.5 -115.0 208.0
+Hermes U24_web_R overlap mm3 51405.2191 vertex -40.0 -135.0 356.95
+Hermes U_foam overlap mm3 49900.2525 vertex 134.5 -179.5 220.0
+Hermes U_fore_lid overlap mm3 4683.8025 vertex 32.2 -170.0 326.0
+Hermes U_aft_S53 overlap mm3 4479.3679 vertex 30.8 -170.0 326.0
+Hermes 11 of 16 necessarily intersect the assumed full reservation at every yaw and translation

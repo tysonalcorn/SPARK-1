@@ -1,0 +1,113 @@
+case,key,n,hits,total,objects,release
+tire only,LF_GA05,1,0,0,,0
+tire only,LF_VK,1,0,0,,0
+tire only,LF_CWDtrial,1,0,0,,0
+tire only,LF_Kinco,1,0,0,,0
+tire only,LF_200trial,3,1,2138.10153215,W9_L_nose_door,0
+root driver late,LF_root0,1,1,580.50201065,Lwall,0
+root driver early,LF_root0,0,0,0,,0
+post driver with wheel,LF_tie0,2,1,3926.99081699,LF_wheel,0
+post driver off pod and wheel,LF_tie0,1,0,0,,0
+root driver late,LF_root1,3,2,3041.45752935,Lwall E56_signal_FL,0
+root driver early,LF_root1,0,0,0,,0
+post driver with wheel,LF_tie1,6,5,4305.33279208,W9_L_cap W9_L_halo W9_L_nose_door W9_L_socket LF_wheel,0
+post driver off pod and wheel,LF_tie1,1,0,0,,0
+root driver late,LF_root2,1,1,580.50201065,Lwall,0
+root driver early,LF_root2,0,0,0,,0
+post driver with wheel,LF_tie2,2,1,3926.99081699,LF_wheel,0
+post driver off pod and wheel,LF_tie2,1,0,0,,0
+root driver late,LF_root3,2,1,292.56395746,Lwall,0
+root driver early,LF_root3,0,0,0,,0
+post driver with wheel,LF_tie3,8,3,4437.4996232,W9_L_cap W9_L_hub LF_wheel,0
+post driver off pod and wheel,LF_tie3,1,0,0,,0
+outboard axle socket,LF,5,3,1815.36432822,W9_L_cap W9_L_halo W9_L_hub,0
+wheel withdrawal after retainer and pods,LF,0,0,0,,0
+axial cable R10,LF,1,1,51.63931622,F56_fork,0
+axial cable R18,LF,4,4,780.60195946,F56_fork F56_pin F56_disc F56_M6,0
+brake boss backing,LF0,1,1,106.81415022,LF_plate,0
+brake boss backing,LF1,1,1,106.81415022,LF_plate,0
+brake boss backing,LF2,1,1,106.81415022,LF_plate,0
+tire only,LB_GA05,1,0,0,,0
+tire only,LB_VK,1,0,0,,0
+tire only,LB_CWDtrial,1,0,0,,0
+tire only,LB_Kinco,1,1,1481.42921822,W9_L_tail_door,0
+tire only,LB_200trial,3,1,11684.72852758,W9_L_tail_door,0
+root driver late,LB_root0,1,1,673.22015019,Lwall,0
+root driver early,LB_root0,0,0,0,,0
+post driver with wheel,LB_tie0,2,1,3926.99081699,LB_wheel,0
+post driver off pod and wheel,LB_tie0,1,0,0,,0
+root driver late,LB_root1,2,1,507.27809774,Lwall,0
+root driver early,LB_root1,0,0,0,,0
+post driver with wheel,LB_tie1,4,2,4162.61026601,W9_L_tail_door LB_wheel,0
+post driver off pod and wheel,LB_tie1,1,0,0,,0
+root driver late,LB_root2,1,1,673.22015019,Lwall,0
+root driver early,LB_root2,0,0,0,,0
+post driver with wheel,LB_tie2,2,1,3926.99081699,LB_wheel,0
+post driver off pod and wheel,LB_tie2,1,0,0,,0
+root driver late,LB_root3,3,1,507.27809774,Lwall,0
+root driver early,LB_root3,0,0,0,,0
+post driver with wheel,LB_tie3,3,2,4145.53883277,W9_L_tail_door LB_wheel,0
+post driver off pod and wheel,LB_tie3,1,0,0,,0
+outboard axle socket,LB,2,2,1084.33564146,W9_L_heel_tab W9_L_tail_door,0
+wheel withdrawal after retainer and pods,LB,0,0,0,,0
+axial cable R10,LB,1,1,8.98036203,R52_fork,0
+axial cable R18,LB,4,4,566.51347789,R52_fork R52_pin R52_disc R52_M6,0
+brake boss backing,LB0,1,1,106.81415022,LB_plate,0
+brake boss backing,LB1,1,1,106.81415022,LB_plate,0
+brake boss backing,LB2,1,1,106.81415022,LB_plate,0
+tire only,RF_GA05,1,0,0,,0
+tire only,RF_VK,1,0,0,,0
+tire only,RF_CWDtrial,1,0,0,,0
+tire only,RF_Kinco,1,0,0,,0
+tire only,RF_200trial,3,1,2138.10153215,W9_R_nose_door,0
+root driver late,RF_root0,2,1,471.23889804,F56_fork,0
+root driver early,RF_root0,0,0,0,,0
+post driver with wheel,RF_tie0,2,1,3926.99081699,RF_wheel,0
+post driver off pod and wheel,RF_tie0,1,0,0,,0
+root driver late,RF_root1,3,1,3141.59265359,E56_signal_FR,0
+root driver early,RF_root1,0,0,0,,0
+post driver with wheel,RF_tie1,6,5,4305.33279208,W9_R_cap W9_R_halo W9_R_nose_door W9_R_socket RF_wheel,0
+post driver off pod and wheel,RF_tie1,1,0,0,,0
+root driver late,RF_root2,1,0,0,,0
+root driver early,RF_root2,0,0,0,,0
+post driver with wheel,RF_tie2,2,1,3926.99081699,RF_wheel,0
+post driver off pod and wheel,RF_tie2,1,0,0,,0
+root driver late,RF_root3,2,0,0,,0
+root driver early,RF_root3,0,0,0,,0
+post driver with wheel,RF_tie3,8,3,4437.4996232,W9_R_cap W9_R_hub RF_wheel,0
+post driver off pod and wheel,RF_tie3,1,0,0,,0
+outboard axle socket,RF,5,3,1815.36432822,W9_R_cap W9_R_halo W9_R_hub,0
+wheel withdrawal after retainer and pods,RF,0,0,0,,0
+axial cable R10,RF,2,2,1136.1252319,F56_fork F56_TR622102,0
+axial cable R18,RF,4,4,5265.78309239,F56_fork F56_TR622102 F56_spacer0 F56_pin,0
+brake boss backing,RF0,1,1,8.79645943,RF_plate,0
+brake boss backing,RF1,1,1,8.79645943,RF_plate,0
+brake boss backing,RF2,1,1,8.79645943,RF_plate,0
+tire only,RB_GA05,1,0,0,,0
+tire only,RB_VK,1,0,0,,0
+tire only,RB_CWDtrial,1,0,0,,0
+tire only,RB_Kinco,1,1,1481.42921823,W9_R_tail_door,0
+tire only,RB_200trial,3,1,11684.72852758,W9_R_tail_door,0
+root driver late,RB_root0,1,0,0,,0
+root driver early,RB_root0,0,0,0,,0
+post driver with wheel,RB_tie0,2,1,3926.99081699,RB_wheel,0
+post driver off pod and wheel,RB_tie0,1,0,0,,0
+root driver late,RB_root1,3,1,706.85834706,E56_signal_BR,0
+root driver early,RB_root1,0,0,0,,0
+post driver with wheel,RB_tie1,4,2,4162.61026601,W9_R_tail_door RB_wheel,0
+post driver off pod and wheel,RB_tie1,1,0,0,,0
+root driver late,RB_root2,2,1,471.23889804,R52_fork,0
+root driver early,RB_root2,0,0,0,,0
+post driver with wheel,RB_tie2,2,1,3926.99081699,RB_wheel,0
+post driver off pod and wheel,RB_tie2,1,0,0,,0
+root driver late,RB_root3,3,0,0,,0
+root driver early,RB_root3,0,0,0,,0
+post driver with wheel,RB_tie3,3,2,4145.53883277,W9_R_tail_door RB_wheel,0
+post driver off pod and wheel,RB_tie3,1,0,0,,0
+outboard axle socket,RB,2,2,1084.33564146,W9_R_heel_tab W9_R_tail_door,0
+wheel withdrawal after retainer and pods,RB,0,0,0,,0
+axial cable R10,RB,2,2,976.15415369,R52_fork R52_TR622102,0
+axial cable R18,RB,4,4,4744.03981852,R52_fork R52_TR622102 R52_spacer0 R52_pin,0
+brake boss backing,RB0,1,1,8.79645943,RB_plate,0
+brake boss backing,RB1,1,1,8.79645943,RB_plate,0
+brake boss backing,RB2,1,1,8.79645943,RB_plate,0

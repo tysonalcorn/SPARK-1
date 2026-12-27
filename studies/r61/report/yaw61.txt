@@ -1,0 +1,34 @@
+C37 increment g, added modeled pieces 172.9856 20
+C37 head, S54 host and EE58 alternative kg 6.98035 111.28321 111.63439
+axis 40 rows with blocks 0
+seat 24 rows with blocks 0
+braking 5 rows with blocks 4
+sampled exits 204 4 min nominal gap mm 0.8
+backing collisions by d mm {'0.1': 4, '0.5': 4, '1': 4, '2': 4, '5': 4, '10': 3} of 164
+engagement mm minimum 3.5
+ideal 6Nm build drive Nm 0.5 total Nm 1.2054 latest onset ms 90.2838
+ideal 6Nm build drive Nm 4.95 total Nm 5.6554 latest onset ms 11.0319
+ideal 6Nm challenge drive Nm 0.5 total Nm 3.5971 latest onset ms 37.1138
+ideal 6Nm challenge drive Nm 4.95 total Nm 8.0471 latest onset ms impossible
+ramp 0.3 uncut deg 6.89029
+ramp 0.3 13 deg 6.02992
+ramp 0.5 uncut deg 7.89437
+ramp 0.5 13 deg 6.29204
+ramp 1.96133 uncut deg 28.1759
+ramp 1.96133 13 deg 8.31832
+ramp 4.95 uncut deg no stop
+ramp 4.95 13 deg 13.07074
+additional ring stress cases exceeding 10 deg 312 of 384
+KEB770 minimum pickup W 42.391 run cases over 25 1 of 6
+Cobot90 minimum pickup W 81.087 run cases over 25 2 of 6
+BXR minimum pickup W 24.348 run cases over 25 5 of 6
+RSV minimum pickup W 99.783 run cases over 25 2 of 6
+all-azimuth upper N, share, model, max sample difference 2731.6694 1.0 challenge 0.002973
+trip 0.013 drive 0.5 rpm 0.5 deg, base and translated point inertia 8.2141 6.8961
+trip 0.013 drive 0.5 rpm 5.4 deg, base and translated point inertia 10.7032 9.4078
+trip 0.013 drive 1.96133 rpm 0.5 deg, base and translated point inertia 10.5489 8.848
+trip 0.013 drive 1.96133 rpm 5.4 deg, base and translated point inertia 13.2304 11.5521
+trip none drive 0.5 rpm 0.5 deg, base and translated point inertia 10.4371 8.7585
+trip none drive 0.5 rpm 5.4 deg, base and translated point inertia 13.3646 11.7133
+trip none drive 1.96133 rpm 0.5 deg, base and translated point inertia 37.2626 31.2214
+trip none drive 1.96133 rpm 5.4 deg, base and translated point inertia 44.7338 38.7622

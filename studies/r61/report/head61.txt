@@ -1,0 +1,19 @@
+Solid density sensitivity, rotating 10.8935 g, fixed 140.5735 g, net 151.4671 g
+One inherited gaze pose, calculated first moment estimate 2.9045 -> 2.5731 kg mm
+At this pose, challenge horizontal inertial torque 3.0971 Nm
+Driver radius 1.75 mm, 0/8 blocked
+Driver radius 3.4 mm, 8/8 blocked
+Driver radius 8 mm, 8/8 blocked
+Unreleased panel trials stop at 0 mm: 16/16. A mesh contact need not penetrate.
+Guided sample L, contacts on 15 of 224 rows, affected: ['AD_Guard_bond', 'AD_Seal_0', 'AD_Seal_2']
+Guided sample R, contacts on 0 of 196 rows, affected: []
+Recorded B36 successor L37 CAD witnesses. Optional source verification only.
+rail vs keeper_0 yaw 96 y -2 z 0 gap 0.00000 volume 17.06703
+rail vs keeper_2 yaw 96 y -2 z 0 gap 0.00000 volume 9.25248
+rail vs cushion_0_1 yaw 96 y -2 z 0 gap 0.70000 volume 0.00000
+rail vs cushion_0_1 yaw 96 y 0 z 0.75 gap 0.00000 volume 4.06097
+S5_cap_175 vs R9_fore_cap yaw 96 y -2 z 0 gap 1.75415 volume 0.00000
+S5_cap_175 vs R9_fore_cap yaw 96 y -3 z 1.5 gap 0.73141 volume 0.00000
+S5_cap_175 vs R9_fore_cap yaw 96 y -4 z 1.5 gap 0.00000 volume 1.80593
+At 1 mm out, 0.1 mm transverse bias into each left seal: front 45.41313, rear 11.53828 mm3 overlap
+Keep motion, support, panel service and printing on hold.

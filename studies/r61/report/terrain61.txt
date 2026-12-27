@@ -1,0 +1,9 @@
+short D200 6.35 nose 0.53968 Nm at .60 19.3093 kg ceiling at 24.5824 same CG 142.45
+short D200 6.35 tail 0.57976 Nm at .60 23.1759 kg ceiling at 24.5824 same CG 118.68
+short D200 -6.35 nose 0.53277 Nm at .60 20.2964 kg ceiling at 24.5824 same CG 135.52
+short D200 -6.35 tail 0.49374 Nm at .60 16.4283 kg ceiling at 24.5824 same CG 167.43
+short D200 12.7 nose 0.77217 Nm at .60 inf kg ceiling at 24.5824 same CG grip fails
+short D200 12.7 tail 0.84098 Nm at .60 inf kg ceiling at 24.5824 same CG grip fails
+short D200 -12.7 nose 0.78026 Nm at .60 inf kg ceiling at 24.5824 same CG grip fails
+short D200 -12.7 tail 0.71455 Nm at .60 inf kg ceiling at 24.5824 same CG grip fails
+256 rows, six CG / axle cases each

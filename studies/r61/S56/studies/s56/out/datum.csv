@@ -1,0 +1,13 @@
+model,axis,mm,reference,release
+M,X,-282.0,W9_L_tail_door,0
+M,Y,-346.7,V25_M25_65_m,0
+M,Z,0.0,X100M_box,0
+M,x,348.0,TR_pan,0
+M,y,283.0,W9_L_hub,0
+M,z,1219.2,H9_Integral_antenna_cap,0
+D,X,-282.0,W9_L_tail_door,0
+D,Y,-346.7,V25_M25_65_m,0
+D,Z,0.0,LF_wheel,0
+D,x,348.0,TR_pan,0
+D,y,283.0,W9_L_hub,0
+D,z,1219.2,H9_Integral_antenna_cap,0

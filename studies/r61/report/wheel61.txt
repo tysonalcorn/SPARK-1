@@ -1,0 +1,30 @@
+eb4a4c2b8d682a8db668c5b86a129a65da012d676cb0ed520157300d5bc779b5 base_states.csv
+b6a43734ba5db08d0cf56447d031bf9f2ef90eddb07d85bcf2cdb5febc93093c bridge.csv
+9127bd4c15f3b1615a36449c66f03c8a62a7a85e7a5dd9fbea06ee42f88f4a77 bridge_checks.csv
+85189c4cfe33569dfbb8f25d07879a503a4ed6a181b4a54d2639939a28ce14c7 mount.csv
+36371a807c549eb853c8317fa8bb145448bb50f1576988a7455cd2c7a1cfde45 systems.csv
+0a7d26adb112ea97403e521794491b4985796ff5f664c721552a931de3a22e87 brakes.csv
+bearing span/overhang, conservative outer N, C0 ratio, tread torque Nm 40.0 36.0 3538.29 1.8512 45.0
+shaft into coupling, end washer clamp stand-proud 4.0 0.0
+signal volume conflicts [('LF_drive', '-1.09', 43491.76), ('LF_drive', '0.0', 33441.18), ('LF_drive', '1.09', 23908.47), ('RF_drive', '0.0', 33441.18)]
+root driver late gauge intersections 12 of 16
+outboard axle socket gauge intersections 4 of 4
+axial cable R10 gauge intersections 4 of 4
+brake boss backing gauge intersections 12 of 12
+31.75 gap at equal levels, geometric wheel drop mm 1.6994
+frozen kg 115.250, 6.35 dry_low source 6/27, 12.7 adverse rear 0.695, shortfall 61.95 N, lip mu required >= 0.7927, drag limit 0.03845
+core70 kg 115.958, 6.35 dry_low source 8/27, 12.7 adverse rear 0.695, shortfall 62.12 N, lip mu required >= 0.7923, drag limit 0.03849
+bank_trim_plus2 kg 124.679, 6.35 dry_low source 6/27, 12.7 adverse rear 0.695, shortfall 67.02 N, lip mu required >= 0.7927, drag limit 0.03845
+core70_V2 kg 125.387, 6.35 dry_low source 6/27, 12.7 adverse rear 0.710, shortfall 80.36 N, lip mu required >= 0.8180, drag limit 0.03194
+ideal V2 diameter crossing with CG fixed 219.92
+tire-only pod hits [('LF_200trial', 2138.1), ('LB_Kinco', 1481.4), ('LB_200trial', 11684.7), ('RF_200trial', 2138.1), ('RB_Kinco', 1481.4), ('RB_200trial', 11684.7)]
+core120_V2 kg 134.266, 6.35 dry_low source 10/27, 12.7 adverse rear 0.706, shortfall 82.46 N, lip mu required >= 0.8115, drag limit 0.03269
+core70 RF lost, rear grip sufficient at mu 0.2/0.6 [0, 19] worst mu,normal,required force,dx,dy,j (3.587, 14.367, 34.355, 24, 24, -2)
+core70 passive valid 130/432, least yaw 7.242 Nm, RF controlled target interval 2.650..2.952 Nm, right loss yaw floor at target 18.181 Nm
+core70_V2 RF lost, rear grip sufficient at mu 0.2/0.6 [0, 21] worst mu,normal,required force,dx,dy,j (1.392, 37.925, 35.184, 24, 24, -2)
+core70_V2 passive valid 208/432, least yaw 4.876 Nm, RF controlled target interval 2.659..3.169 Nm, right loss yaw floor at target 19.521 Nm
+494c11b756c4afb93316560545fe05762be8d147398e5bb9d4646390d18a697f bridge.brep
+LF brake face to first solid at R40, inboard/outboard [7.5, 7.5, 7.5] [1.7, 1.7, 1.7]
+LB brake face to first solid at R40, inboard/outboard [7.5, 7.5, 7.5] [1.7, 1.7, 1.7]
+RF brake face to first solid at R40, inboard/outboard [28.3, 28.3, 28.3] [1.7, 1.7, 1.7]
+RB brake face to first solid at R40, inboard/outboard [28.3, 28.3, 28.3] [1.7, 1.7, 1.7]

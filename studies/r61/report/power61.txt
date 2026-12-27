@@ -1,0 +1,30 @@
+A36 EE59 pair mass kg 121.6328
+mixed3 Wh total, spare per unit, minimum mean V equal, max heavy share at nominal 1500.90643 66.74358 47.5693 0.54447
+Hermes 80% scenario spare Wh, implied available mean base W -10.56 58.48
+mixed4 Wh total, spare per unit, minimum mean V equal, max heavy share at nominal 2000.83554 -183.22097 63.41391 0.40843
+Hermes 80% scenario spare Wh, implied available mean base W -292.6 -11.15
+survey Wh total, spare per unit, minimum mean V equal, max heavy share at nominal 4235.61438 -1300.61039 134.24234 0.19293
+Hermes 80% scenario spare Wh, implied available mean base W -1701.38 -155.49
+overlap W upper drive sum, A per module or survivor at 42 V, single-pack minimum V at 31A 717.1269 815.0863 1532.2133 18.2406 36.4813 49.4262
+8-8-8 active min, worst delayed Wh, worst recharge min, trips 524.0452 1845.436 782.9647 4
+7-7-6-4 active min, worst delayed Wh, worst recharge min, trips 583.0452 1464.5588 931.7948 7
+6-6-6-6 active min, worst delayed Wh, worst recharge min, trips 583.0452 1556.0689 906.6478 7
+5-5-5-5-4 active min, worst delayed Wh, worst recharge min, trips 628.3786 1266.7019 1009.345 9
+3 legs 253 best attainable worst-leg Wh 1700.752 requires mean V at 55pct 59.293
+51.8 0.5 none
+51.8 0.55 none
+48 0.55 none
+42 0.5 none
+42 0.55 none
+4 legs 1771 best attainable worst-leg Wh 1404.098 requires mean V at 55pct 48.951
+51.8 0.5 count 56 quickest 8-8-2-6 minutes 885.66 spare Wh 12.576 rides 6
+51.8 0.55 count 10 quickest 7-6-6-5 minutes 953.34 spare Wh 40.935 rides 7
+48 0.55 none
+42 0.5 none
+42 0.55 none
+5 legs 8855 best attainable worst-leg Wh 1175.192 requires mean V at 55pct 40.971
+51.8 0.5 count 1330 quickest 1-7-8-2-6 minutes 921.24 spare Wh 12.576 rides 6
+51.8 0.55 count 518 quickest 1-7-5-6-5 minutes 990.15 spare Wh 40.935 rides 7
+48 0.55 count 61 quickest 4-6-6-4-4 minutes 1025.85 spare Wh 31.317 rides 8
+42 0.5 count 61 quickest 6-5-5-4-4 minutes 988.36 spare Wh 29.241 rides 8
+42 0.55 count 1 quickest 6-5-5-5-3 minutes 1039.77 spare Wh 16.237 rides 8

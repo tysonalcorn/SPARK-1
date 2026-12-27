@@ -1,0 +1,22 @@
+D empty L 5.9184 tower seated, pull, added unique 25 31 6
+  added tower_M4-135_396, tower_M4-135_416, tower_M4198_396, tower_M4198_416, tower_aft_lid, tower_fore_lid
+U empty L 5.77044 tower seated, pull, added unique 20 20 2
+  added S46_apron, T26_keeper_M3x20_0_0
+V092_and_RRC grid centers and unresolved 172512 120
+V092_air grid centers and unresolved 95088 0
+nominal station offsets within scalar limits 12 of 36
+strict interior 4
+primary contact gap mm 0.5
+reported clear tools 8 panel routes blocked 4
+lower columns blocked ['column_socket-1_-178.5', 'column_socket1_-178.5']
+No physical fit, mounting or charging release.
+Separate receiver IDs from chassis ['foot-1', 'foot1', 'post-1', 'post1']
+whole bodies omitted by vertex bounds, retained witnesses 128 42492
+(430, 80, 230) cells, minimum witnesses 19992 45
+(430, 230, 80) cells, minimum witnesses 27552 68
+(80, 430, 230) cells, minimum witnesses 19992 2
+(230, 430, 80) cells, minimum witnesses 27552 58
+rear witness Xmin and width -282 330 S55 [] mobile kit ['WSB', 'WSP', 'post-1', 'post1', 'spreader']
+rear witness Xmin and width -532 330 S55 [] mobile kit ['WSB', 'WSP', 'post-1', 'post1', 'spreader']
+rear witness Xmin and width -282 430 S55 ['D_aft_lid', 'S25_line', 'S46_rear', 'U_aft_S53'] mobile kit ['WSB', 'WSP', 'post-1', 'post1', 'spreader']
+Seven receiver seats and four pilot witnesses agree

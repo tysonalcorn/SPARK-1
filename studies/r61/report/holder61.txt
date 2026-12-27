@@ -1,0 +1,35 @@
+X100M 8a97b1507021af856f9e810a9ab056a7e1643f696c908b4db47287588a5fb8e0 1980
+bridge fixed X100M_box D_aft_lid 6003.22184
+bridge fixed bridge E54_tie127_-42 13.00577
+bridge fixed bridge E54_tie127_42 13.00577
+bridge lifted U_fore_lid S25_saddle 3400.32
+bridge lifted U_fore_lid S46_return 509.23784
+bridge lifted U_aft_S53 S25_saddle 1304.32
+bridge lifted U_aft_S53 S46_return 291.99362
+bridge lifted U_aft_S53 X100M_box 595.04455
+D200 071c68b000ad5007bd8e11a5474ba58ba9ea51b4bf968ab63e484d0f6fe22cf3 2317
+takeoff 521e31926083473431dc260c0340231ec83d576704e65ed9bc52194ac7a66450 12
+drive LB_motor T8_L0_rear_L 1867.28
+drive LB_belts T8_L0_rear_L 71.04
+drive RB_motor T8_L0_rear_R 1867.28
+drive RB_belts T8_L0_rear_R 71.04
+LF axial seam and shaft extension 0.0 0.0
+LF continuous 4.1 mm outward translation of annular lip intersecting []
+LF lip outward 1 shaft gap, conflicts 0.0 []
+LF lip outward 4.1 shaft gap, conflicts 0.1 []
+RF axial seam and shaft extension 0.0 0.0
+RF continuous 4.1 mm outward translation of annular lip intersecting []
+RF lip outward 1 shaft gap, conflicts 0.0 []
+RF lip outward 4.1 shaft gap, conflicts 0.1 []
+LB axial seam and shaft extension 0.0 0.0
+LB continuous 4.1 mm outward translation of annular lip intersecting []
+LB lip outward 1 shaft gap, conflicts 0.0 []
+LB lip outward 4.1 shaft gap, conflicts 0.1 []
+RB axial seam and shaft extension 0.0 0.0
+RB continuous 4.1 mm outward translation of annular lip intersecting []
+RB lip outward 1 shaft gap, conflicts 0.0 []
+RB lip outward 4.1 shaft gap, conflicts 0.1 []
+LF rise 0 D_floor gap, overlap 2.0 0
+LF rise 2 D_floor gap, overlap 0.0 0
+LF rise 2.05 D_floor gap, overlap 0.0 7.5889
+LF rise 4 D_floor gap, overlap 0.0 1885.04359

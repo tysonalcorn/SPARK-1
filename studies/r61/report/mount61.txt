@@ -1,0 +1,28 @@
+X100M27 82fff7c6ee09c7e9df6a2661cef8a8498c3c14a93722d952601ee3c51ef2fc86 1980
+raised lifted U_fore_lid flange1 50.30379
+raised lifted U_aft_S53 flange0 55.89311
+X100M_box bounds -239.0 -235.0 0.0 231.0 235.0 233.0 volume mm3 51469700.0
+bridge bounds -126.0 -151.0 233.0 126.0 151.0 239.0 volume mm3 267024.0
+arm0 bounds -62.0 -325.0 233.0 -32.0 -151.0 235.0 volume mm3 10440.0
+arm1 bounds 32.0 -325.0 233.0 62.0 -151.0 235.0 volume mm3 10440.0
+flange0 bounds -62.0 -325.0 211.0 -60.0 -239.0 233.0 volume mm3 3784.0
+flange1 bounds 32.0 -325.0 211.0 34.0 -239.0 233.0 volume mm3 3784.0
+U_foam bounds -166.5 -320.5 247.0 134.5 -179.5 328.0 volume mm3 3437721.0
+U_floor bounds -194.0 -329.0 235.0 257.0 -158.0 248.0 volume mm3 202322.789
+C30_post_L1 bounds 52.0 115.0 239.0 72.0 135.0 865.0 volume mm3 113669.798
+C30_post_R0 bounds -82.0 -135.0 239.0 -42.0 -115.0 865.0 volume mm3 251390.079
+arm0 contact or collision within .01 mm U_floor X100M_box bridge flange0
+arm1 contact or collision within .01 mm U_floor X100M_box bridge flange1
+bridge contact or collision within .01 mm T8_L1_front_L T8_L1_front_R T8_L1_rear_L T8_L1_rear_R U24_web_L U24_web_R C30_post_L0 C30_post_L1 C30_post_R0 C30_post_R1 X100M_box arm0 arm1
+flange0 contact or collision within .01 mm U_aft_S53 arm0
+flange1 contact or collision within .01 mm U_fore_lid arm1
+X100M_box contact or collision within .01 mm bridge arm0 arm1
+arm0 support overlap proxy 10 micron up mm2 4602.287
+arm0 distance from base 0.0 under support region Y=-151…-235
+arm1 support overlap proxy 10 micron up mm2 4818.287
+arm1 distance from base 0.0 under support region Y=-151…-235
+plate area, outer box area at fixed nominal thickness 44504.0 76104
+C30_post_L0 footprint 0.01 overlap mm2 183.667 of bottom 183.667
+C30_post_L1 footprint 0.01 overlap mm2 183.667 of bottom 183.667
+C30_post_R0 footprint 0.01 overlap mm2 476.466 of bottom 476.466
+C30_post_R1 footprint 0.01 overlap mm2 476.466 of bottom 476.466
