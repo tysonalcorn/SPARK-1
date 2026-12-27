@@ -1,0 +1,5 @@
+option,runs,starts,grams,USD_consumed,seconds,tool_changes,tower_included_g,screen,release
+six,D14_L_accent D14_R_accent W9_L_cap W9_L_halo W9_R_cap W9_R_halo,6,68.2,1.568,24755,0,0,review,0
+same,orange W9_L_cap W9_R_cap,3,67.72,1.557,24612,0,0.0,review,0
+mixed,spacedL spacedR accents,3,68.69,1.579,24964,24,0.96,review,0
+other,accentL accentR halos,3,68.88,1.584,24997,30,1.14,hold,0

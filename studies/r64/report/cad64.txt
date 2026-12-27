@@ -1,0 +1,24 @@
+G61.zip 2379 46ac6bb6d4f8a6d202854f1e5f3e0bc3742b4705016449bbf844613922d0b4b5
+G61L40.zip 2422 eca0bd00e95a99b34c9a182aaf34fe504876a0e58a5dc282a38b098c778d7544
+Delta body identifiers in head trial vs G61 110 67
+Corner STEP 23 extents, volumes and validity checks
+Key tops by station vs 90.8 mm roof [('LB_key', 91.5), ('LF_key', 91.5), ('RB_key', 91.5), ('RF_key', 91.5)]
+Key tops by station vs 90.8 mm roof [('LB_key', 91.5), ('LF_key', 91.5), ('RB_key', 91.5), ('RF_key', 91.5)]
+Key tops by station vs 90.8 mm roof [('RF_key', 90.5)]
+Retraction space between opposed front motor bodies mm 17.8
+Inward motor travel mm and opposed motor volume mm3 17 0
+Inward motor travel mm and opposed motor volume mm3 18 632.81
+Inward motor travel mm and opposed motor volume mm3 31 41765.478
+Corner key contact mm3 stub, tire 0 0
+S59-K.zip 2306 df2f7fd4a68095ec44cf35eb17e3fda9152e730f226b3ba09d2fe93785ed687c
+guard_only.zip 30 91575e7d15815017508598597dc195d919f9df5a4db27cc9a0f3c2aef2a81b42
+Socket x4 conflict mm3 RF [4384.163, 4384.163, 4384.163, 4384.163]
+RF catch first sampled interference at 3.1 mm verified
+Socket x4 conflict mm3 LF [4384.163, 4384.163, 4384.163, 4384.163]
+LF catch first sampled interference at 3.1 mm verified
+Socket x4 conflict mm3 RB [4384.163, 4384.163, 4384.163, 4384.163]
+RB catch first sampled interference at 3.1 mm verified
+Socket x4 conflict mm3 LB [4384.163, 4384.163, 4384.163, 4384.163]
+LB catch first sampled interference at 3.1 mm verified
+Lower anti-rotation reservation 17 x 43 x 6, drop mm, pairs, conflicts 0 8 0 []
+Lower anti-rotation reservation 17 x 43 x 6, drop mm, pairs, conflicts 0.5 8 0 []

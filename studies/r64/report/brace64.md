@@ -1,0 +1,20 @@
+# L41 stationary support and independent yaw challenges
+
+The [stationary replacement](../L41/head41.csv) removes 1.323 kg relative to the L40 solid version. It adds 0.451 kg relative to the same rounded K39 origin, reaching 7.752 kg. The resulting G61 thin and rejected-catch comparison vehicles are 120.177 and 122.467 kg. The separate S59-K candidate with its bus reaches 124.465 kg. No retirement credit for equipment that remains. The optional yaw ledger has a known net increase of 0.624 kg, two bundled envelope records, six unresolved rotary changes and seven unplaced lines. A powered total cannot be calculated from it.
+
+## Load path and assembly
+
+The L41 solution uses two machined crossmembers and two connecting plates. The [frame extrema](../L41/beam41.csv) use a 4.8× comparison with one seat inactive, four imposed stiffnesses and 14,400 cases per configuration. The M5 end-opening peaks across stiffnesses are 4.785 kN with both plates coupled and 6.409 kN with both at 10% effective stiffness. They increase to **9.663 kN with one plate disconnected** and 10.977 kN with neither coupled. The disconnected-plate result exceeds the [conditional 8.23 kN M5 8.8 reference](https://media.bossard.com/global-en/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf#page=3) by 17.4%. This combines an inactive seat with a disconnected plate. It does not describe the effect of a single plate fault on an otherwise intact four-seat assembly. The stronger fastener pricing example does not establish thread, gusset, seat or post capacity.
+
+The 0.38 mm clearance remaining in the unloaded 0.72 mm sweep is less than the 0.419 mm peak coupled-plate seat movement. These are separate envelopes, without a common force direction or timing. A coupled runout and deformation check is required. A separate undamped drop bound with 220 N, 1.10 mm free travel and 15 kN/mm stiffness yields a peak load factor of 13.29 from spring energy. Positive capture cannot rely on the 4.8× screen alone.
+
+A 10.03 mm bore and 9.98 mm sleeve allow 0.025 mm radial offset for a fixed sleeve. The [two types of gauge](../L41/machine41.csv) bind at the first tested 0.03 mm fixed offset and 0.06 mm centered mismatch. The [service records](../L41/service41.csv) clear 14/14 cartridge fasteners on the bench, with 14/14 blocked after enclosure. Eight foot and eight plate tools plus two rail tools are also obstructed late. Treat matched reaming, gauged lands and locks as shop work. The practical home-build target is a replaceable prealigned cassette with independent support before releasing any fastener. The fixture, anti-drop retention, load ratings and service path remain open.
+
+## Motion and cost
+
+The [replay](brace64.txt) uses the full moving share and the P1 fast-case end step from the supplied [response inputs](../L41/response41.csv). Integrate assist throughout, drive until isolation, then brake against all remaining torque. A 5.4 rpm jam with isolation at 17 ms and an ideal brake step at 24 ms stops at 9.08° including lost motion against a provisional 10° screen. Retaining the drive until rest reduces net torque to 0.340 N·m and gives **50.60°**. The larger sustained fault leaves negative arrest torque. Actual torque, timing, wear, runout, holding, actuator isolation and electrical independence require evidence.
+
+At 0°C the provisional 10 W controller and 22.15 V coil option give 23.25 W pickup, 24.72 W normal running including motion and 26.58 W under the simultaneous surge. These are different states. The last exceeds 25 W, so the first two cannot justify release.
+
+[Stationary references](../L41/BOM41.csv) cost $449.86 plus €3.70, with 15 lines unpriced. The [planning scenario](../L41/shop41.csv) adds $415 and 29 h × $90, reaching $3,474.86 plus €3.70, $262.86 below the comparable L40 scenario. The other two fabrication assumptions span $1,594.86 to $7,269.86 plus the euro lot. Pricing and availability of the powered version remain open. No purchasing, fabrication, service, lift or motion is authorized.
+

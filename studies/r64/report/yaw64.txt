@@ -1,0 +1,20 @@
+R64 L40 | Six local inputs and one R63 inherited row. Digital screens only.
+4.8x, distinct azimuths: upper 4675.3 N vs 5450 N, lower 8152.0 N
+  Weak land / one wall 124.2/544.6 MPa. Land needed at 120 MPa: 6.807 mm
+7x, distinct azimuths: upper 6732.0 N vs 5450 N, lower 11888.3 N
+  Weak land / one wall 181.1/794.1 MPa. Land needed at 120 MPa: 9.927 mm
+48 mm matched lower bores, 0.01 mm position error: remaining skew 0.0179 deg
+4 Nm at 21+19 ms: 26.717 deg jam, 14.200 deg slow, inf deg isolation lost
+Isolation lost False: 10 deg torque with fixed / scaled shaft twist 6.662/6.810 Nm
+Isolation lost True: 10 deg torque with fixed / scaled shaft twist 10.132/10.685 Nm
+Cold 22.7 V staged pickup 26.258 W. At 25 W: coil max 21.804 V, span above 21.6 V 0.204 V
+Driver conflicts bench group: 0/30
+Driver conflicts closed group: 30/30
+Sweep nom overlaps 0/24
+Sweep R63 overlaps 8/24
+Parked solid 123.790 kg, delta +1.773 kg
+Parked pocket 123.203 kg, delta +1.186 kg
+Stock USD 532.72 plus EUR 3.70, 16 open lines
+lean stationary USD 1797.72 plus EUR lot, 17 shop hours
+mid stationary USD 3737.72 plus EUR lot, 31 shop hours
+high stationary USD 7712.72 plus EUR lot, 54 shop hours

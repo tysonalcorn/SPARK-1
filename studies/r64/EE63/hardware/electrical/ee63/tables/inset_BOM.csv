@@ -1,0 +1,94 @@
+line,qty,currency,count,partial,source,limitation,order,release
+G_M,4,USD,1,261.84,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,0,0
+G_D,4,USD,1,224.44,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",0,0
+G_W,4,EUR,1,575.96,https://www.voelkner.de/products/5908303/Blickle-459719-GTHN-150-25H7-Antriebsrad-Rad-Durchmesser-150mm-Tragfaehigkeit-max.-700kg-1St..html,European listing only. US landed price TBD,0,0
+G_B,8,USD,1,116.8,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,0,0
+G_H,1,USD,1,226.29,https://www.speedymetals.com/showproduct.aspx?productid=2354,"4 x 78 x 44 x 80 mm nested along 78. Verify stock, grade and bore seats",0,0
+G_S,1,USD,1,65.17,https://www.speedymetals.com/p-62-42gr1375.aspx,4 x 101 mm blanks plus turning and keyway work separate,0,0
+G_A,1,USD,1,302.09,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,"Replaces RX01. One, revised seats",0,0
+G_X,1,USD,1,55.26,https://www.speedymetals.com/showproduct.aspx?productid=2294,"RX02, G60 stop. Verify extrusion dimensions and flatness. Instead of PID1172",0,0
+G_F,1,USD,1,24.5,https://www.speedymetals.com/showproduct.aspx?productid=2336,"RX03L/R, 4 x 64 plus kerf, verify end tolerance",0,0
+G_L,4,USD,1,0.96,https://boltdepot.com/Product-Details?product=6527,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",0,0
+G_P,4,USD,1,1.8,https://boltdepot.com/Product-Details?product=6531,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",0,0
+G_T,14,USD,1,2.66,https://boltdepot.com/Product-Details?product=13269,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",0,0
+G_V,6,USD,1,0.9,https://boltdepot.com/Product-Details?product=6511,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",0,0
+G_I,1,USD,1,4.66,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,Table stop only,0,0
+G_K,1,EUR,1,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,Provision for jaws only. Does not cover failed tiefoot,0,0
+G_BP,2,USD,1,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,0,0
+G_U5,1,USD,0,retired,https://www.trcelectronics.com/collections/ruggedized-railway-dc-dc-converters/products/traco-power-tep-100-4811-cmf,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,0,0
+G_COL,8,USD,1,TBD,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2326_001.pdf,RX12 replacement. Verify configurability and load. Delete RX13 and RX14. Custom machining fallback • residuals only after named child items,0,0
+G_BAR,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_CL,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_MK,1,USD,1,TBD,https://files.omc-stepperonline.com/57BLR70-24-02-HG100.pdf,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_BR,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_BA,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_TR,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_PC,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_SHOP,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_SUP,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_U,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_K39,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_PRINT,1,USD,1,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,0,0
+G_R,1,USD,1,30.78,https://www.onlinemetals.com/en/buy/aluminum/2-x-0-062-aluminum-square-tube-6061-t6-extruded/pid/21701,463 + 463 + 389 + 389. 124.8 before kerfs and trimming,0,0
+G_U1,1,USD,1,20.93,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,368 + 368 mm. Remaining cut U2. Inspect bow after machining,0,0
+G_U2,1,USD,1,15.32,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,"368 mm, quantity already in U1",0,0
+G_CH,1,USD,1,53.78,https://www.onlinemetals.com/en/buy/aluminum/0-19-aluminum-sheet-6061-t6/pid/1247,Rotate one pair. 2 x 110 plus trim in X. Two x 150.5 mm Y leaves 3.8 mm total. Nest interleaved by reversing every other part. If unavailable quote extra sheet,0,0
+G_VST,2,USD,1,219.36,https://castercentral.com/products/blickle-casters-vsth-65-15k,Catch only. No shock rating,0,0
+G_SC,1,USD,1,TBD,https://eshop.wuerth.de/Hexagon-Socket-Head-Cap-Screw-ISO-4762-DIN-912-steel-88-plain-SCR-CYL-ISO4762-88-HS5-M6X120/00826%20%20120.sku/en/US/EUR/,Open specification and price,0,0
+G_STD,8,USD,1,TBD,https://belmetric.com/content/A-PDF_Drawings/WFHV-ISO7089-6-CLZ.pdf,Open specification and price,0,0
+G_N,8,USD,1,TBD,https://www.aspenfasteners.com/m6-1-0-din-982-metric-high-hex-nylon-insert-stop-lock-nuts-class-8-steel-zinc-plated/,Pack size unresolved. Does not establish positive locking,0,0
+G_A6,26,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_A8,22,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_KB,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_DI,8,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_CI,8,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_AX,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_TH,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_WA,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_B8,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_D8,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_SK,6,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_SK5,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_CS,6,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_DR,6,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_F8,6,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_N8,14,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_XT,8,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_JA,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_JN,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_MU,16,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_AB,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_ABT,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_HT,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_VS,8,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_VS6,20,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_CL5,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_ST,2,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_PAN,1,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_FT,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_RR,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_MR,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_K8,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_E8,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_E2,4,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_PK,1,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_HW,1,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_FA,1,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_DP,1,USD,1,TBD,results/G61.csv,Open specification and price,0,0
+G_PRL,2,USD,1,22.4,https://8020.net/20-2020.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,0,0
+G_PRR,2,USD,1,33.54,https://8020.net/20-2040.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,0,0
+E62_B30,2.0,USD,0,retired,https://booant.com/products/48v-30ah-ebike-battery-pvc,require 2 complete matched kits. Approval for vehicle pending,0,0
+E62_D24,1.0,USD,1,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,"one converter for all four S110 coils and 60 W controls, 24 V coil version",0,0
+E62_U24,1.0,USD,1,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,single-stock reference. 24 V cold pickup limit,0,0
+E62_U5,1.0,USD,1,97.89,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,order-only. Independent overvoltage cut,0,0
+E62_Y48,1.0,USD,1,116.3,https://www.bravoelectro.com/rsd-200c-48.html,48 V brake pulse requires real trip check,0,0
+E62_MPQ,1.0,USD,1,96.73,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,48 V trim and hold qualification,0,0
+E62_K,4.0,USD,1,673.4,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,line shutoff reference. Missing feedback,0,0
+E62_QS,2.0,USD,1,190.92,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,"pole use, orientation, handle, enclosure and US sourcing TBD",0,0
+E62_PC,2.0,USD,1,198.0,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,43 V minimum mode conflict. Timed closure alone rejected,0,0
+E62_FU,2.0,USD,1,65.72,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,30 A stress reference only. Stock pack and interrupt coordination open,0,0
+E62_HL,2.0,USD,1,115.72,https://us.rs-online.com/product/mersen/uscc1/70978838/,30 A Class CC holder. No load break,0,0
+CL_both,2,USD,1,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,0,0
+CL_split,2,USD,1,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,0,0
+CF_split,2,USD,1,490.54,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S24/9684479,"component only, mounting derating and lead time open",0,0
+HS_split,2,USD,1,15.24,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK/9684744,forced air not included,0,0

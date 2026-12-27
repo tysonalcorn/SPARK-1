@@ -1,0 +1,27 @@
+G61 catch / reach 122.017 kg, conditional rigid support model
+Gap mm | right-front lower X, right-back upper X mm | permitted grid stations
+ 0.00 |  34.2687  37.8606 | 14
+ 0.50 |  35.5113  35.4691 | 0
+ 2.00 |  39.1220  28.8392 | 0
+ 7.05 |  50.1718  10.5893 | 0
+10.00 |  55.9745   1.8196 | 0
+Vanishing interval 0.49409 mm at X 35.4968 mm
+Installed X=10, gap 2, RF loss, smaller diagonal reaction N (stop, combined): -10.85 -120.78
+Step 6.35, best rigid gap >= 3.169, X10 >= 3.526, worst sampled X10 clearance -1.531 mm
+Step 12.70, best rigid gap >= 6.329, X10 >= 7.043, worst sampled X10 clearance -5.040 mm
+Straight 2% downhill, RF physically absent, X10 passive roller, 2 mm gap
+a m/s2 | push N | right rear N | required Nm | required grip | right-loss yaw Nm | split-mu assist Nm
+0.00000 |  0.0 |  272.96 | 1.569 | 0.077 | 6.387 | 0.000
+0.00000 | 22.2 |  163.69 | 4.252 | 0.346 | 17.310 | 0.786
+0.30000 |  0.0 |  215.92 | 3.969 | 0.245 | 16.159 | 0.320
+0.30000 | 22.2 |  106.64 | 6.652 | 0.832 | 27.082 | 2.211
+0.49033 |  0.0 |  179.72 | 5.492 | 0.407 | 22.359 | 1.223
+0.49033 | 22.2 |   70.45 | 8.175 | 1.547 | 33.281 | 3.114
+Right-front unbraked at wheel line S58R min/max N and required rear mu 404.86 354.23 0.2297
+Right-front unbraked at wheel line extended min/max N and required rear mu 406.51 355.48 0.2298
+Right-front unbraked at wheel line thin min/max N and required rear mu 404.1 351.86 0.231
+Right-front unbraked at wheel line catch min/max N and required rear mu 408.46 357.75 0.2294
+Right-front unbraked at wheel line reserve min/max N and required rear mu 434.28 385.9 0.2256
+Right-front unbraked at wheel line nocredit min/max N and required rear mu 409.17 388.72 0.21
+RF torque ok feasible force rows, also nonnegative helper clearance, total 277 0 480
+RF torque RF feasible force rows, also nonnegative helper clearance, total 0 0 480

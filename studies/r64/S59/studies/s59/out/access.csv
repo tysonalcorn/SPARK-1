@@ -1,0 +1,49 @@
+id,mode,hits,parts,release
+RF_Knut_tool0,mount_nut,1,RF_Kunit,0
+RF_Knut_tool1,mount_nut,1,RF_Kunit,0
+RF_Knut_tool2,mount_nut,1,RF_Kunit,0
+RF_Knut_tool3,mount_nut,1,RF_Kunit,0
+RF_Kdriver0_-22,flange,0,,0
+RF_Kdriver0_22,flange,1,D58_pack,0
+RF_Kdriver1_-22,flange,0,,0
+RF_Kdriver1_22,flange,0,,0
+RB_Knut_tool0,mount_nut,1,RB_Kunit,0
+RB_Knut_tool1,mount_nut,1,RB_Kunit,0
+RB_Knut_tool2,mount_nut,1,RB_Kunit,0
+RB_Knut_tool3,mount_nut,1,RB_Kunit,0
+RB_Kdriver0_-22,flange,0,,0
+RB_Kdriver0_22,flange,0,,0
+RB_Kdriver1_-22,flange,0,,0
+RB_Kdriver1_22,flange,1,D58_pack,0
+LF_Knut_tool0,mount_nut,1,LF_Kunit,0
+LF_Knut_tool1,mount_nut,1,LF_Kunit,0
+LF_Knut_tool2,mount_nut,1,LF_Kunit,0
+LF_Knut_tool3,mount_nut,1,LF_Kunit,0
+LF_Kdriver0_-22,flange,0,,0
+LF_Kdriver0_22,flange,1,D58_pack,0
+LF_Kdriver1_-22,flange,0,,0
+LF_Kdriver1_22,flange,0,,0
+LB_Knut_tool0,mount_nut,1,LB_Kunit,0
+LB_Knut_tool1,mount_nut,1,LB_Kunit,0
+LB_Knut_tool2,mount_nut,1,LB_Kunit,0
+LB_Knut_tool3,mount_nut,1,LB_Kunit,0
+LB_Kdriver0_-22,flange,0,,0
+LB_Kdriver0_22,flange,0,,0
+LB_Kdriver1_-22,flange,0,,0
+LB_Kdriver1_22,flange,1,D58_pack,0
+AL_driver0,aux,0,,0
+AL_top0,aux_top,1,G60_table,0
+AL_driver1,aux,0,,0
+AL_top1,aux_top,0,,0
+AL_driver2,aux,0,,0
+AL_top2,aux_top,3,S58_sole_M5_L1_-1 G60_table pedestal_L1,0
+AL_driver3,aux,0,,0
+AL_top3,aux_top,0,,0
+AR_driver0,aux,0,,0
+AR_top0,aux_top,1,G60_table,0
+AR_driver1,aux,0,,0
+AR_top1,aux_top,4,U_pad U_foam U_pan G60_table,0
+AR_driver2,aux,0,,0
+AR_top2,aux_top,4,G60_stop S58_sole_M5_R1_-1 G60_table pedestal_R1,0
+AR_driver3,aux,0,,0
+AR_top3,aux_top,5,U_pad U_foam U_pan G60_stop G60_table,0

@@ -1,0 +1,92 @@
+line,scope,item,installed,stock_unit,stock_count,currency,unit_price,extended,evidence,limit,asof,order,grouped_occurrences,release
+M,active,57BLR70-24-02-HG100,4,ea,4,USD,65.46,261.84,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,2026-12-26 reference,0,4,0
+D,active,BLD-515C,4,ea,4,USD,56.11,224.44,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",2026-12-26 reference,0,0,0
+W,active,GTHN 150/25H7 459719,4,ea,4,EUR,143.99,575.96,https://www.voelkner.de/products/5908303/Blickle-459719-GTHN-150-25H7-Antriebsrad-Rad-Durchmesser-150mm-Tragfaehigkeit-max.-700kg-1St..html,European listing only. US landed price TBD,2026-12-26 reference,0,4,0
+B,active,6205-2RSH,8,ea,8,USD,14.60,116.80,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,2026-12-26 reference,0,8,0
+H,active,Housing 6061 stock,4,2.5 x 3.5 x 18 inch bar,1,USD,226.29,226.29,https://www.speedymetals.com/showproduct.aspx?productid=2354,"4 x 78 x 44 x 80 mm nested along 78. Verify stock, grade and bore seats",2026-12-26 reference,0,4,0
+S,active,Spindles 4140,4,1.375 x 24 inch bar,1,USD,65.17,65.17,https://www.speedymetals.com/p-62-42gr1375.aspx,4 x 101 mm blanks plus turning and keyway work separate,2026-12-26 reference,0,4,0
+A,active,Upper table PID14480,1,5/16 x 24 x 24 inch sheet,1,USD,302.09,302.09,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,"Replaces RX01. One, revised seats",2026-12-26 reference,0,1,0
+X,active,Web stock with stop,1,5/8 x 3 x 24 inch,1,USD,55.26,55.26,https://www.speedymetals.com/showproduct.aspx?productid=2294,"RX02, G60 stop. Verify extrusion dimensions and flatness. Instead of PID1172",2026-12-26 reference,0,1,0
+F,active,Foot stock,4,1 x 1.25 x 12 inch,1,USD,24.50,24.50,https://www.speedymetals.com/showproduct.aspx?productid=2336,"RX03L/R, 4 x 64 plus kerf, verify end tolerance",2026-12-26 reference,0,4,0
+L,active,M5x40 cap,4,ea,4,USD,0.24,0.96,https://boltdepot.com/Product-Details?product=6527,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",2026-12-26 reference,0,4,0
+P,active,M5x60 cap,4,ea,4,USD,0.45,1.80,https://boltdepot.com/Product-Details?product=6531,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",2026-12-26 reference,0,4,0
+T,active,M5x16 countersunk,14,ea,14,USD,0.19,2.66,https://boltdepot.com/Product-Details?product=13269,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",2026-12-26 reference,0,14,0
+V,active,M4x25 cap,6,ea,6,USD,0.15,0.90,https://boltdepot.com/Product-Details?product=6511,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",2026-12-26 reference,0,6,0
+I,active,M3x10 DIN7991,2,pack 100,1,USD,4.66,4.66,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,Table stop only,2026-12-26 reference,0,2,0
+K,active,K39 ISO4762 M5x20,8,pack 10,1,EUR,3.70,3.70,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,Provision for jaws only. Does not cover failed tiefoot,2026-12-26 reference,0,8,0
+BP,active,13S6P 50G / 5A bundle,2,ea,2,USD,649.99,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,2026-12-26 reference,0,2,0
+U5,active,TEP 100-4811-CMF,1,ea,1,USD,297.27,297.27,https://www.trcelectronics.com/collections/ruggedized-railway-dc-dc-converters/products/traco-power-tep-100-4811-cmf,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,2026-12-26 reference,0,1,0
+COL,active,D8g6 d5.5H7 x 26.8 configurable sleeve,8,ea,8,USD,TBD,TBD,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2326_001.pdf,RX12 replacement. Verify configurability and load. Delete RX13 and RX14. Custom machining fallback • residuals only after named child items,2026-12-26 reference,0,8,0
+BAR,active,Steel backing bar 14 x 12 x 46 tapped M5,4,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,4,0
+CL,active,Inner + outer bearing ring retention,4,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+MK,active,Motor fastener pattern per wheel,4,lot,1,USD,TBD,TBD,https://files.omc-stepperonline.com/57BLR70-24-02-HG100.pdf,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+BR,active,Independent wheel brakes + braking supervision,4,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+BA,active,Suspension / reaction sharing / anti-tip capture,1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+TR,active,"Tray, bands, drops, seat keys and independent capture",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+PC,active,"48 to 24 bus, protection, cooling, charge isolation, cabling and overspeed",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+SHOP,active,"CNC, jig boring, hardening, finishing and inspection",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+SUP,active,"External restraints, handling, interlocks and foundation",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+U,active,"Remaining inherited upper including RX04–07, tray, scan, consent, arm, fall arrest and head",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,2029,0
+K39,active,"Rail, jaws, covers and independent anchor",1,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,9,0
+PRINT,active,Review meshes only. Count material once in parent skin lot,26,lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,2026-12-26 reference,0,0,0
+R,active,6061 T6 square tube 2 x .062 #21701,4,72 in,1,USD,30.78,30.78,https://www.onlinemetals.com/en/buy/aluminum/2-x-0-062-aluminum-square-tube-6061-t6-extruded/pid/21701,463 + 463 + 389 + 389. 124.8 before kerfs and trimming,2026-12-26 reference,0,4,0
+U1,active,6061 T6 open three 1 inch square x .125 tubes #18014,3,36 in,1,USD,20.93,20.93,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,368 + 368 mm. Remaining cut U2. Inspect bow after machining,2026-12-26 reference,0,3,0
+U2,active,Makeup for third U1,0,24 in,1,USD,15.32,15.32,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,"368 mm, quantity already in U1",2026-12-26 reference,0,0,0
+CH,active,6061 T6 0.19 sheet #1247,4,12x12 inch,1,USD,53.78,53.78,https://www.onlinemetals.com/en/buy/aluminum/0-19-aluminum-sheet-6061-t6/pid/1247,Rotate one pair. 2 x 110 plus trim in X. Two x 150.5 mm Y leaves 3.8 mm total. Nest interleaved by reversing every other part. If unavailable quote extra sheet,2026-12-26 reference,0,4,0
+VST,active,Blickle 753004 VSTH 65/15K,2,ea,2,USD,109.68,219.36,https://castercentral.com/products/blickle-casters-vsth-65-15k,Catch only. No shock rating,2026-12-26 reference,0,2,0
+SC,active,Würth 00826 120 M6 x 120 8.8,8,100 pack,1,USD,TBD,TBD,https://eshop.wuerth.de/Hexagon-Socket-Head-Cap-Screw-ISO-4762-DIN-912-steel-88-plain-SCR-CYL-ISO4762-88-HS5-M6X120/00826%20%20120.sku/en/US/EUR/,Open specification and price,2026-12-26 reference,0,8,0
+STD,active,M6 ISO7089 HV300 12 OD x1.6,8,ea,8,USD,TBD,TBD,https://belmetric.com/content/A-PDF_Drawings/WFHV-ISO7089-6-CLZ.pdf,Open specification and price,2026-12-26 reference,0,8,0
+N,active,M6 DIN982 class 8 10 AF x8 ME220-610-00800,8,ea,8,USD,TBD,TBD,https://www.aspenfasteners.com/m6-1-0-din-982-metric-high-hex-nylon-insert-stop-lock-nuts-class-8-steel-zinc-plated/,Pack size unresolved. Does not establish positive locking,2026-12-26 reference,0,8,0
+A6,active,M6 18 x 6.4 x 1.6 steel load washer,26,ea,26,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,26,0
+A8,active,18 x 8.4 x 2 steel annular seat on M8,22,ea,22,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,22,0
+KB,active,20 x 20 x 3.175 steel eccentric rectangular seat Ø6.6,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+DI,active,6061 spacer 14/6.7 x44,8,ea,8,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,8,0
+CI,active,steel sleeve 10/6.7 x50.8 nominal transverse,8,ea,8,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,8,0
+AX,active,steel wheel support bushing 14.9/8.6 x53.652,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,2,0
+TH,active,steel annular 19/15.1 x2 thrust spacer,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+WA,active,steel annular 22/8.4 x2,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+B8,active,M8 x70 socket 8.8 target,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,2,0
+D8,active,M8 13 AF tall stop nut 10 high,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,2,0
+SK,active,aluminum support 17/8.7 x16.825,6,ea,6,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,6,0
+SK5,active,aluminum support 12/5.4 x16.825,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+CS,active,sleeve vertical 12 OD x 50.8 under B30,6,ea,6,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,6,0
+DR,active,hanger drop 63,6,ea,6,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,6,0
+F8,active,M8 x150 tie,6,ea,6,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,6,0
+N8,active,M8 rail and hanger 13 AF x7 nuts,14,ea,14,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,14,0
+XT,active,M8 x115 rail through ties,8,ea,8,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,8,0
+JA,active,M6 x85 table ties - replaces M6x80,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+JN,active,M6 table nut,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+MU,active,M6 x65 housing tie,16,ea,16,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,16,0
+AB,active,Ø16 machined 12.4 blind tap abutment pad,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+ABT,active,M6 x60 abutment clamp,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,2,0
+HT,active,abutment compression sleeve D10,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+VS,active,vertical through sleeve D12 x101.6,8,ea,8,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,8,0
+VS6,active,vertical sleeve D10 x50.8,20,ea,20,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,20,0
+CL5,active,M5 upward straps,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+ST,active,24 mm formed strap,2,ea,2,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,2,0
+PAN,active,battery pan,1,ea,1,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,1,0
+FT,active,receiver riser Ø20,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+RR,active,wheel 40 mm keeper,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+MR,active,axle keeper low M8,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+K8,active,wheel key 8 x46 length,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+E8,active,8 mm axial separator,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+E2,active,2 mm axial separator,4,ea,4,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,4,0
+PK,active,positive stops for shafts sleeves nuts and battery ejection,1,ea,1,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+HW,active,controller support and heat path. Power conversion under PC,1,ea,1,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+FA,active,independent anti-fall restraint for loaded arm and wrist,1,ea,1,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+DP,active,"drive and brake harness transitions, interlocks, regeneration",1,ea,1,USD,TBD,TBD,results/G61.csv,Open specification and price,2026-12-26 reference,0,0,0
+PRL,active,20-2020 cut to 626 mm,2,one cut,2,USD,11.20,22.40,https://8020.net/20-2020.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,2026-12-26 reference,0,2,0
+PRR,active,20-2040 cut to 626 mm,2,one cut,2,USD,16.77,33.54,https://8020.net/20-2040.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,2026-12-26 reference,0,2,0
+X78,excluded,14122,38,piece,38,USD,0.37,14.06,https://8020.net/14122.html,38 modeled name matches including 4 S25. map to bundles before costing. direct slide-in hold,2026-12-26 reference,0,0,0
+X79,excluded,EN1-SL005-12-1,1,sling,1,USD,26.99,26.99,https://www.uscargocontrol.com/products/1-2-x-1-endless-sentry-lift-hmpe-web-slings-vertical-1-600-lbs-1-ply,taut axial comparison. no arrest credit,2026-12-26 reference,0,0,0
+X80,excluded,Crosby 1032518,1,jaw-to-jaw,1,USD,74.6,74.60,https://www.hanessupply.com/crosby-1032518,separate comparison only. locks and eyes extra,2026-12-26 reference,0,0,0
+OB,excluded,SNB 0.4G-N 14 mm option,4,ea,4,USD,TBD,TBD,https://www.oguraclutch.co.jp/wp-content/themes/oguraclutch/pdf/catalog/mureiji/mureiji_2020.pdf#page=17,Envelope rejected. No price transfer from unsuffixed part,2026-12-26 reference,0,0,0
+V50,excluded,VSTH 50/8K,2,ea,2,USD,45.13,90.26,https://castercentral.com/products/blickle-casters-vsth-50-8k,No axle equivalence or shock rating,2026-12-26 reference,0,0,0
+FL,excluded,AMI KFL005,8,ea,8,USD,40.84,326.72,https://www.mrosupply.com/bearings/17142_kfl005_ami-bearings/,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+MC,excluded,MJC-55CSK-RD-14-25,4,ea,4,USD,189.09,756.36,https://www.nbk1560.com/en-US/products/coupling/couplicon/jaw_type/MJC-CSK-RD/MJC-55CSK-RD/MJC-55CSK-RD-14-25/?SelectedLanguage=en-US,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+SFT,excluded,827GD3 keyed stock 25 x300,4,ea,4,USD,58.92,235.68,https://www.grainger.com/product/Partial-Keyed-Rotary-Shaft-827GD3,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+MS,excluded,E-LBACA6905ZZ 4 hole holder,8,ea,8,USD,TBD,TBD,https://sg.misumi-ec.com/vona2/detail/110311056059/,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+MSC,excluded,"Compact T carrier, 3 axial spacers and 8 experimental M6x12 per wheel",4,ea,4,USD,TBD,TBD,results/compact.csv,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+CA,excluded,SISIKU SAJ TS6 50R swivel,2,ea,2,USD,43.74,87.48,https://us.misumi-ec.com/vona2/detail/221000601530/?HissuCode=SAJ-TS6-50R,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+RT,excluded,DSH-25 groove option,4,ea,4,USD,TBD,TBD,https://www.rotorclip.com/product/dsh-25/,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0
+SL,excluded,ENCL45-25MM-A collar,4,ea,4,USD,21.95,87.80,https://www.grainger.com/product/RULAND-MANUFACTURING-Shaft-Collar-1-Piece-45WR43,Comparison only. Cannot substitute in installed stack,2026-12-26 reference,0,0,0

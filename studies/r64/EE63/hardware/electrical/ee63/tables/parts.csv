@@ -1,0 +1,138 @@
+segment,code,item,units,currency,price,subtotal,source,status,meaning,order,release
+whole_G61,G_M,57BLR70-24-02-HG100,4,USD,65.46,261.84,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,native compare only,0,0
+whole_G61,G_D,BLD-515C,4,USD,56.11,224.44,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",native compare only,0,0
+whole_G61,G_W,GTHN 150/25H7 459719,4,EUR,143.99,575.96,https://www.voelkner.de/products/5908303/Blickle-459719-GTHN-150-25H7-Antriebsrad-Rad-Durchmesser-150mm-Tragfaehigkeit-max.-700kg-1St..html,European listing only. US landed price TBD,native compare only,0,0
+whole_G61,G_B,6205-2RSH,8,USD,14.6,116.8,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,native compare only,0,0
+whole_G61,G_H,Housing 6061 stock,1,USD,226.29,226.29,https://www.speedymetals.com/showproduct.aspx?productid=2354,"4 x 78 x 44 x 80 mm nested along 78. Verify stock, grade and bore seats",native compare only,0,0
+whole_G61,G_S,Spindles 4140,1,USD,65.17,65.17,https://www.speedymetals.com/p-62-42gr1375.aspx,4 x 101 mm blanks plus turning and keyway work separate,native compare only,0,0
+whole_G61,G_A,Upper table PID14480,1,USD,302.09,302.09,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,"Replaces RX01. One, revised seats",native compare only,0,0
+whole_G61,G_X,Web stock with stop,1,USD,55.26,55.26,https://www.speedymetals.com/showproduct.aspx?productid=2294,"RX02, G60 stop. Verify extrusion dimensions and flatness. Instead of PID1172",native compare only,0,0
+whole_G61,G_F,Foot stock,1,USD,24.5,24.5,https://www.speedymetals.com/showproduct.aspx?productid=2336,"RX03L/R, 4 x 64 plus kerf, verify end tolerance",native compare only,0,0
+whole_G61,G_L,M5x40 cap,4,USD,0.24,0.96,https://boltdepot.com/Product-Details?product=6527,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",native compare only,0,0
+whole_G61,G_P,M5x60 cap,4,USD,0.45,1.8,https://boltdepot.com/Product-Details?product=6531,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",native compare only,0,0
+whole_G61,G_T,M5x16 countersunk,14,USD,0.19,2.66,https://boltdepot.com/Product-Details?product=13269,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",native compare only,0,0
+whole_G61,G_V,M4x25 cap,6,USD,0.15,0.9,https://boltdepot.com/Product-Details?product=6511,"Confirm drawing, grade, head, key and threads. V retains RX08, L/P/T replace RX09/10/11",native compare only,0,0
+whole_G61,G_I,M3x10 DIN7991,1,USD,4.66,4.66,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,Table stop only,native compare only,0,0
+whole_G61,G_K,K39 ISO4762 M5x20,1,EUR,3.7,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,Provision for jaws only. Does not cover failed tiefoot,native compare only,0,0
+whole_G61,G_BP,13S6P 50G / 5A bundle,2,USD,649.99,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,native compare only,0,0
+whole_G61,G_U5,TEP 100-4811-CMF,1,USD,297.27,297.27,https://www.trcelectronics.com/collections/ruggedized-railway-dc-dc-converters/products/traco-power-tep-100-4811-cmf,Two independent BOOANT study packs total. Single U5 upper only. Charger and integration unresolved,native compare only,0,0
+whole_G61,G_COL,D8g6 d5.5H7 x 26.8 configurable sleeve,8,USD,TBD,TBD,https://us.misumi-ec.com/pdf/fa/2019/2019_US_2326_001.pdf,RX12 replacement. Verify configurability and load. Delete RX13 and RX14. Custom machining fallback • residuals only after named child items,native compare only,0,0
+whole_G61,G_BAR,Steel backing bar 14 x 12 x 46 tapped M5,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_CL,Inner + outer bearing ring retention,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_MK,Motor fastener pattern per wheel,1,USD,TBD,TBD,https://files.omc-stepperonline.com/57BLR70-24-02-HG100.pdf,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_BR,Independent wheel brakes + braking supervision,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_BA,Suspension / reaction sharing / anti-tip capture,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_TR,"Tray, bands, drops, seat keys and independent capture",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_PC,"48 to 24 bus, protection, cooling, charge isolation, cabling and overspeed",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_SHOP,"CNC, jig boring, hardening, finishing and inspection",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_SUP,"External restraints, handling, interlocks and foundation",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_U,"Remaining inherited upper including RX04–07, tray, scan, consent, arm, fall arrest and head",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_K39,"Rail, jaws, covers and independent anchor",1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_PRINT,Review meshes only. Count material once in parent skin lot,1,USD,TBD,TBD,basis/lots.csv,Open requirement. Overlap with parent or hardware children must be removed before quoting • residuals only after named child items,native compare only,0,0
+whole_G61,G_R,6061 T6 square tube 2 x .062 #21701,1,USD,30.78,30.78,https://www.onlinemetals.com/en/buy/aluminum/2-x-0-062-aluminum-square-tube-6061-t6-extruded/pid/21701,463 + 463 + 389 + 389. 124.8 before kerfs and trimming,native compare only,0,0
+whole_G61,G_U1,6061 T6 open three 1 inch square x .125 tubes #18014,1,USD,20.93,20.93,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,368 + 368 mm. Remaining cut U2. Inspect bow after machining,native compare only,0,0
+whole_G61,G_U2,Makeup for third U1,1,USD,15.32,15.32,https://www.onlinemetals.com/en/buy/aluminum/1-x-0-125-aluminum-square-tube-6061-t6-extruded/pid/18014,"368 mm, quantity already in U1",native compare only,0,0
+whole_G61,G_CH,6061 T6 0.19 sheet #1247,1,USD,53.78,53.78,https://www.onlinemetals.com/en/buy/aluminum/0-19-aluminum-sheet-6061-t6/pid/1247,Rotate one pair. 2 x 110 plus trim in X. Two x 150.5 mm Y leaves 3.8 mm total. Nest interleaved by reversing every other part. If unavailable quote extra sheet,native compare only,0,0
+whole_G61,G_VST,Blickle 753004 VSTH 65/15K,2,USD,109.68,219.36,https://castercentral.com/products/blickle-casters-vsth-65-15k,Catch only. No shock rating,native compare only,0,0
+whole_G61,G_SC,Würth 00826 120 M6 x 120 8.8,1,USD,TBD,TBD,https://eshop.wuerth.de/Hexagon-Socket-Head-Cap-Screw-ISO-4762-DIN-912-steel-88-plain-SCR-CYL-ISO4762-88-HS5-M6X120/00826%20%20120.sku/en/US/EUR/,Open specification and price,native compare only,0,0
+whole_G61,G_STD,M6 ISO7089 HV300 12 OD x1.6,8,USD,TBD,TBD,https://belmetric.com/content/A-PDF_Drawings/WFHV-ISO7089-6-CLZ.pdf,Open specification and price,native compare only,0,0
+whole_G61,G_N,M6 DIN982 class 8 10 AF x8 ME220-610-00800,8,USD,TBD,TBD,https://www.aspenfasteners.com/m6-1-0-din-982-metric-high-hex-nylon-insert-stop-lock-nuts-class-8-steel-zinc-plated/,Pack size unresolved. Does not establish positive locking,native compare only,0,0
+whole_G61,G_A6,M6 18 x 6.4 x 1.6 steel load washer,26,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_A8,18 x 8.4 x 2 steel annular seat on M8,22,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_KB,20 x 20 x 3.175 steel eccentric rectangular seat Ø6.6,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_DI,6061 spacer 14/6.7 x44,8,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_CI,steel sleeve 10/6.7 x50.8 nominal transverse,8,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_AX,steel wheel support bushing 14.9/8.6 x53.652,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_TH,steel annular 19/15.1 x2 thrust spacer,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_WA,steel annular 22/8.4 x2,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_B8,M8 x70 socket 8.8 target,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_D8,M8 13 AF tall stop nut 10 high,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_SK,aluminum support 17/8.7 x16.825,6,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_SK5,aluminum support 12/5.4 x16.825,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_CS,sleeve vertical 12 OD x 50.8 under B30,6,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_DR,hanger drop 63,6,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_F8,M8 x150 tie,6,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_N8,M8 rail and hanger 13 AF x7 nuts,14,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_XT,M8 x115 rail through ties,8,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_JA,M6 x85 table ties - replaces M6x80,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_JN,M6 table nut,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_MU,M6 x65 housing tie,16,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_AB,Ø16 machined 12.4 blind tap abutment pad,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_ABT,M6 x60 abutment clamp,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_HT,abutment compression sleeve D10,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_VS,vertical through sleeve D12 x101.6,8,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_VS6,vertical sleeve D10 x50.8,20,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_CL5,M5 upward straps,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_ST,24 mm formed strap,2,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_PAN,battery pan,1,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_FT,receiver riser Ø20,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_RR,wheel 40 mm keeper,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_MR,axle keeper low M8,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_K8,wheel key 8 x46 length,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_E8,8 mm axial separator,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_E2,2 mm axial separator,4,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_PK,positive stops for shafts sleeves nuts and battery ejection,1,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_HW,controller support and heat path. Power conversion under PC,1,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_FA,independent anti-fall restraint for loaded arm and wrist,1,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_DP,"drive and brake harness transitions, interlocks, regeneration",1,USD,TBD,TBD,results/G61.csv,Open specification and price,native compare only,0,0
+whole_G61,G_PRL,20-2020 cut to 626 mm,2,USD,11.2,22.4,https://8020.net/20-2020.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,native compare only,0,0
+whole_G61,G_PRR,20-2040 cut to 626 mm,2,USD,16.77,33.54,https://8020.net/20-2040.html,Once in place of inherited stock only. G60 reference. Bore and wall evidence open.,native compare only,0,0
+HG,G_M,57BLR70-24-02-HG100,4,USD,65.46,261.84,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,comparison only,0,0
+HG,G_D,BLD-515C,4,USD,56.11,224.44,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",comparison only,0,0
+HG,G_B,6205-2RSH,8,USD,14.6,116.8,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,comparison only,0,0
+RS,E62_M13,RobStride 03,4.0,USD,225.0,900.0,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,allocation toward cheaper comparison. quoted stock and exits unknown,carried reference,0,0
+RS,E62_M16,SKF 6005-2Z envelope,8.0,USD,11.74,93.92,https://www.qualitybearingsonline.com/6005-zz-skf-deep-groove-bearing-25-x-47-x-12mm/,static only. Mass gross steel. Proper seats and seals TBD,carried reference,0,0
+both,E62_B30,13S6P 50G / 5A bundle,2.0,USD,649.99,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,require 2 complete matched kits. Approval for vehicle pending,carried reference,0,0
+both,E62_D24,MEAN WELL RSD-200C-24,1.0,USD,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,"one converter for all four S110 coils and 60 W controls, 24 V coil version",carried reference,0,0
+both,E62_U24,MEAN WELL RSD-200C-24,1.0,USD,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,single-stock reference. 24 V cold pickup limit,carried reference,0,0
+both,E62_U5,RSD-100C-5,1.0,USD,97.89,97.89,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,order-only. Independent overvoltage cut,carried reference,0,0
+both,E62_Y48,RSD-200C-48,1.0,USD,116.3,116.3,https://www.bravoelectro.com/rsd-200c-48.html,48 V brake pulse requires real trip check,carried reference,0,0
+both,E62_MPQ,Murata MPQ700-50V14-D48NBMC for arm alone,1.0,USD,96.73,96.73,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,48 V trim and hold qualification,carried reference,0,0
+both,E62_K,G9EA-1-B DC24,4.0,USD,168.35,673.4,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,line shutoff reference. Missing feedback,carried reference,0,0
+both,E62_QS,ABB OTDC32F2,2.0,USD,95.46,190.92,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,"pole use, orientation, handle, enclosure and US sourcing TBD",carried reference,0,0
+both,E62_PC,REC Precharge V3.1,2.0,USD,99.0,198.0,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,43 V minimum mode conflict. Timed closure alone rejected,carried reference,0,0
+both,E62_FU,KLKR030.T,2.0,USD,32.86,65.72,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,30 A stress reference only. Stock pack and interrupt coordination open,carried reference,0,0
+both,E62_HL,USCC1,2.0,USD,57.86,115.72,https://us.rs-online.com/product/mersen/uscc1/70978838/,30 A Class CC holder. No load break,carried reference,0,0
+both,CL_both,ODrive Regen Clamp,2,USD,89.0,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,sink resistor and cutoff missing,0,0
+direct,CL_direct,ODrive Regen Clamp,1,USD,89.0,89.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,sink resistor and cutoff missing,0,0
+one,CL_one,ODrive Regen Clamp,1,USD,89.0,89.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,sink resistor and cutoff missing,0,0
+split,CL_split,ODrive Regen Clamp,2,USD,89.0,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,DC thermal and reverse protection open,sink resistor and cutoff missing,0,0
+one,CF_one,Cincon CFB600-48S24,1,USD,245.27,245.27,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S24/9684479,"component only, mounting derating and lead time open",,0,0
+one,HS_one,M-B012,1,USD,7.62,7.62,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK/9684744,forced air not included,,0,0
+split,CF_split,Cincon CFB600-48S24,2,USD,245.27,490.54,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/CFB600-48S24/9684479,"component only, mounting derating and lead time open",,0,0
+split,HS_split,M-B012,2,USD,7.62,15.24,https://www.digikey.com/en/products/detail/cincon-electronics-co-ltd/M-B012-HEAT-SINK/9684744,forced air not included,,0,0
+central,SD,SD-1000L-24,1,USD,324.76,324.76,https://www.trcelectronics.com/products/mean-well-sd-1000l-24,rejected envelope and demand,,0,0
+central,CSD,ODrive Regen Clamp,1,USD,89.0,89.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,40 A cooling and induced peaks not proved,,0,0
+BFK,B10,"BFK458-10E, pilot kit",4,GBP,380.57,1522.28,https://www.transdrive.co.uk/shop/products/clutches-and-brakes/lenze/lenze-brake-assemblies/type-e-variable-torque/size-10-16nm/intorq-bfk458-type-e-size-10-16nm-24v,"pre VAT, wrong hub, not ordered",,0,0
+park,E62_M14,ATO-POB-S110,4.0,USD,148.76,595.04,https://www.ato.com/8-nm-electromagnetic-power-off-brake,"static only, no dynamic stop rating assigned",carried reference,0,0
+MB1,C,Tolomatic MB1 floating bracket assembly,4,USD,TBD,TBD,https://www.tolomatic.com/wp-content/uploads/2022/05/3999-4106_01_mb1-cdb_bro.pdf,"rotor, hub, spring, wear sensing, independent release hardware missing",,0,0
+gaps,E62_P00,"Handle, insulating shield, lock, touch safe verification and plug shroud",2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P01,"Matched keyed factory docks, lead proof, battery trays, dual restraint, independent supported transfer",2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P02,Non-resetting short protection and fault containment per source,2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P03,"Voltage-match precharge proof, failed-contact proof and bleeder",2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P04,Protected always-on interlock supply with hold-up,2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P05,"E-stop, brake feedback, safe stop coordination, independent current and speed detection",1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P06,Rated service and loss-of-power arrest meeting thermal and split grip stop,4.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P07,"Cut and proof on D24 U24 ARM U5 Y48 with coordinated fusing, OVP/UVP",5.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P08,"Protected direct output for each RS03 including individual fault isolation, CAN isolation, overload sensing and matched loom",4.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P09,"Trim carrier, EMI filter, input capacitors, PCB and cold plate",1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P10,"Dump resistor, trip, backup containment and guards",3.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P11,"Independent thermal sensing, airflow and fan sets",2.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P12,"Low voltage point of load, privacy and PD supply protection",1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P13,"Controller enclosure, shields, busbars, conduits, glands, grounds and tools",1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P14,Rated stationary or rotary head restraint and current limiting,1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P15,Yaw clamp or sink and retained harness update,1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P16,Dual interlocked motion inhibit including charger or tether,1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P17,Backup battery travel restraint and anchoring interface qualification,1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P18,Converter support brackets with service fastening kits,1.0,USD,TBD,TBD,evidence.md,allowance group only. No functional specification or individual quote,carried reference,0,0
+gaps,E62_P19,"Rotary passage, rated link and strain relief",1.0,USD,TBD,TBD,evidence.md,count once after head reconciliation,carried reference,0,0
+gaps,EE63_0,"Actual service + parking wheel brakes including mount, independent spring and proof sensing",4,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_1,Approved resistors and nonbackfeed paths for split traction and upper clamps,4,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_2,"Additional Cincon carrier, branch fuse, wiring, output contact and 24 V transient protection",2,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_3,"BLD terminal hardware and Hall, paired DC phase, shields, variant plug",4,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_4,"Interlocked cold exchange support, captive straps and matched connectors",2,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_5,"Cooling ducts, thermal trip chain, fan loss and torsion-proof mounting",1,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_6,"Independent monitored cutoffs, isolated state verification and safe restart",2,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_7,"Roller and bearing support proof, emergency engagement and kinetic validation",4,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_8,Certified arm and yaw containment including brake-loss response,1,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0
+gaps,EE63_9,Tax freight fabrication assembly plating and inspection,1,USD,TBD,TBD,architecture.md,functional scope may overlap G61 or EE62. No price addition,,0,0

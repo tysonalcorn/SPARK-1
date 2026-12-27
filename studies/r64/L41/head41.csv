@@ -1,0 +1,235 @@
+part,group,kg,note,release
+L39 K39,parked,7.301,"Inherited planning allocation from L39 README, rounded, includes K39 once",0
+join_M3_0,parked,-0.002702562175416778,removed,0
+join_M3_1,parked,-0.0027025621754167787,removed,0
+join_M3_2,parked,-0.0027025621754167796,removed,0
+join_M3_3,parked,-0.0027025621754167796,removed,0
+join_M3_4,parked,-0.002702562175416779,removed,0
+join_M3_5,parked,-0.0027025621754167787,removed,0
+join_M3_6,parked,-0.0027025621754167787,removed,0
+join_M3_7,parked,-0.0027025621754167796,removed,0
+join_M3_8,parked,-0.0027025621754167796,removed,0
+join_M3_9,parked,-0.0027025621754167796,removed,0
+join_M3_10,parked,-0.0027025621754167787,removed,0
+join_M3_11,parked,-0.002702562175416778,removed,0
+seat_M3_0,parked,-0.0010379107680958863,removed,0
+seat_M3_1,parked,-0.0010379107680958863,removed,0
+seat_M3_2,parked,-0.0010379107680958863,removed,0
+seat_M3_3,parked,-0.0010379107680958863,removed,0
+seat_M3_4,parked,-0.0010379107680958863,removed,0
+seat_M3_5,parked,-0.0010379107680958863,removed,0
+fixed_M4_0,parked,-0.0028371985145465794,removed,0
+fixed_M4_1,parked,-0.0028371985145465785,removed,0
+fixed_M4_2,parked,-0.0028371985145465794,removed,0
+fixed_M4_3,parked,-0.0028371985145465794,removed,0
+fixed_M4_4,parked,-0.0028371985145465794,removed,0
+fixed_M4_5,parked,-0.002837198514546578,removed,0
+fixed_M4_6,parked,-0.0028371985145465785,removed,0
+fixed_M4_7,parked,-0.0028371985145465794,removed,0
+shaft_M3_0,parked,-0.0024251202741966305,removed,0
+shaft_M3_1,parked,-0.0024251202741966305,removed,0
+shaft_M3_2,parked,-0.002425120274196631,removed,0
+shaft_M3_3,parked,-0.002425120274196631,removed,0
+shaft_M3_4,parked,-0.0024251202741966305,removed,0
+shaft_M3_5,parked,-0.0024251202741966305,removed,0
+spin_M4_0,parked,-0.002837198514546578,removed,0
+spin_M4_1,parked,-0.0028371985145465794,removed,0
+spin_M4_2,parked,-0.002837198514546579,removed,0
+spin_M4_3,parked,-0.0028371985145465785,removed,0
+spin_M4_4,parked,-0.002837198514546579,removed,0
+spin_M4_5,parked,-0.00283719851454658,removed,0
+spin_M4_6,parked,-0.0028371985145465794,removed,0
+spin_M4_7,parked,-0.0028371985145465785,removed,0
+case,parked,-0.22437801146775674,removed,0
+land,parked,-0.28278532486141905,removed,0
+seat,parked,-0.1406659559247094,removed,0
+shaft,parked,-0.13945796353421752,removed,0
+carrier,parked,-0.1073387330491899,removed,0
+RU66i,parked,-0.62,removed,0
+RU66o,parked,-0.0,removed,0
+RI_stator,parked,-0.5,removed,0
+RI_rotor,parked,-0.0,removed,0
+Cobot90,parked,-0.67,removed,0
+retainer_0,parked,0.002639906495901138,added,0
+retainer_1,parked,0.0026399064959011375,added,0
+retainer_2,parked,0.002639906495901138,added,0
+retainer_3,parked,0.002639906495901138,added,0
+retainer_4,parked,0.0026399064959011388,added,0
+retainer_5,parked,0.002639906495901137,added,0
+retainer_6,parked,0.0026399064959011375,added,0
+retainer_7,parked,0.002639906495901138,added,0
+shell39,parked,0.6057847144234232,added,0
+fixed_cap39,parked,0.07785316345999807,added,0
+axle39,parked,0.7490896170476448,added,0
+bottom39,parked,0.191,added,0
+top39,parked,0.191,added,0
+sleeve39,parked,0.08946191172038472,added,0
+abutment39,parked,0.008799532300365714,added,0
+KM8,parked,0.091,added,0
+MB8,parked,0.01,added,0
+rib-20,parked,-0.10549452041474996,drop,0
+rib-21,parked,-0.10549452041474998,drop,0
+rib-20_R_rail_M5,parked,-0.0022257485573684743,drop,0
+rib-20_R_rail_nut,parked,-0.0014451468312997517,drop,0
+rib-20_L_rail_M5,parked,-0.0022257485573684748,drop,0
+rib-20_L_rail_nut,parked,-0.0014451468312997517,drop,0
+rib-21_R_rail_M5,parked,-0.0022257485573684743,drop,0
+rib-21_R_rail_nut,parked,-0.0014451468312997517,drop,0
+rib-21_L_rail_M5,parked,-0.0022257485573684748,drop,0
+rib-21_L_rail_nut,parked,-0.0014451468312997517,drop,0
+J24_sound-1_nut,parked,-0.0014451468312997515,drop,0
+J24_sound1_nut,parked,-0.0014451468312997515,drop,0
+tiefoot_0_0,parked,-0.004197143708351991,drop,0
+tiefoot_0_1,parked,-0.004197143708351992,drop,0
+tiefoot_1_0,parked,-0.004197143708351991,drop,0
+tiefoot_1_1,parked,-0.004197143708351991,drop,0
+tiefoot_2_0,parked,-0.004197143708351991,drop,0
+tiefoot_2_1,parked,-0.004197143708351991,drop,0
+tiefoot_3_0,parked,-0.004197143708351992,drop,0
+tiefoot_3_1,parked,-0.004197143708351992,drop,0
+fixed_drilled,parked,-0.44400595363978973,drop,0
+M5lid_0_0,parked,-0.004983611348428538,drop,0
+M5lid_0_1,parked,-0.004983611348428538,drop,0
+jaw_0,parked,-0.10691456946205691,drop,0
+lid_0,parked,-0.019222936006285808,drop,0
+M5lid_1_0,parked,-0.00498361134842854,drop,0
+M5lid_1_1,parked,-0.00498361134842854,drop,0
+jaw_1,parked,-0.10691456946205691,drop,0
+lid_1,parked,-0.019222936006285808,drop,0
+M5lid_2_0,parked,-0.00498361134842854,drop,0
+M5lid_2_1,parked,-0.004983611348428541,drop,0
+jaw_2,parked,-0.10691456946205687,drop,0
+lid_2,parked,-0.019222936006285805,drop,0
+M5lid_3_0,parked,-0.00498361134842854,drop,0
+M5lid_3_1,parked,-0.004983611348428541,drop,0
+jaw_3,parked,-0.10691456946205687,drop,0
+lid_3,parked,-0.0192229360062858,drop,0
+backing_-1_0,parked,0.001143405894059658,add,0
+railbolt_-1_0,parked,0.004367073790161537,add,0
+backing_-1_1,parked,0.001143405894059658,add,0
+railbolt_-1_1,parked,0.004367073790161537,add,0
+M5lid_0_0,parked,0.00498361134842853,add,0
+M5lid_1_0,parked,0.00498361134842853,add,0
+key55_0,parked,0.006910202276061162,add,0
+foot55_0,parked,0.014185054450634216,add,0
+seat55_0,parked,0.0010164484800613157,add,0
+key79_0,parked,0.006910202276061161,add,0
+foot79_0,parked,0.014185054450634216,add,0
+seat79_0,parked,0.0010164484800613157,add,0
+webkey902_0,parked,0.0041461213656367015,add,0
+webseat902_0,parked,0.0026516047305946977,add,0
+webcap902_0,parked,0.008636216426231245,add,0
+webkey929_0,parked,0.0041461213656367015,add,0
+webseat929_0,parked,0.0026516047305946977,add,0
+webcap929_0,parked,0.008636216426231245,add,0
+jaw_0,parked,0.23034688789401422,add,0
+lid_0,parked,0.017903994648014815,add,0
+M5lid_0_1,parked,0.00498361134842853,add,0
+M5lid_1_1,parked,0.00498361134842853,add,0
+key55_1,parked,0.006910202276061162,add,0
+foot55_1,parked,0.014185054450634216,add,0
+seat55_1,parked,0.0010164484800613157,add,0
+key79_1,parked,0.006910202276061161,add,0
+foot79_1,parked,0.014185054450634216,add,0
+seat79_1,parked,0.0010164484800613157,add,0
+webkey902_1,parked,0.0041461213656367015,add,0
+webseat902_1,parked,0.0026516047305946977,add,0
+webcap902_1,parked,0.008636216426231245,add,0
+webkey929_1,parked,0.0041461213656367015,add,0
+webseat929_1,parked,0.0026516047305946977,add,0
+webcap929_1,parked,0.008636216426231245,add,0
+jaw_1,parked,0.23034688789401422,add,0
+lid_1,parked,0.017903994648014815,add,0
+cross_-1,parked,0.23232719858024958,add,0
+backing_1_0,parked,0.0011434058940596578,add,0
+railbolt_1_0,parked,0.004367073790161537,add,0
+backing_1_1,parked,0.0011434058940596578,add,0
+railbolt_1_1,parked,0.004367073790161537,add,0
+M5lid_0_2,parked,0.00498361134842853,add,0
+M5lid_1_2,parked,0.00498361134842853,add,0
+key55_2,parked,0.006910202276061162,add,0
+foot55_2,parked,0.014185054450634216,add,0
+seat55_2,parked,0.0010164484800613157,add,0
+key79_2,parked,0.006910202276061161,add,0
+foot79_2,parked,0.014185054450634216,add,0
+seat79_2,parked,0.0010164484800613157,add,0
+webkey902_2,parked,0.0041461213656367015,add,0
+webseat902_2,parked,0.0026516047305946977,add,0
+webcap902_2,parked,0.008636216426231245,add,0
+webkey929_2,parked,0.0041461213656367015,add,0
+webseat929_2,parked,0.0026516047305946977,add,0
+webcap929_2,parked,0.008636216426231245,add,0
+jaw_2,parked,0.23034688789401422,add,0
+lid_2,parked,0.017903994648014815,add,0
+M5lid_0_3,parked,0.00498361134842853,add,0
+M5lid_1_3,parked,0.00498361134842853,add,0
+key55_3,parked,0.006910202276061162,add,0
+foot55_3,parked,0.014185054450634216,add,0
+seat55_3,parked,0.0010164484800613157,add,0
+key79_3,parked,0.006910202276061161,add,0
+foot79_3,parked,0.014185054450634216,add,0
+seat79_3,parked,0.0010164484800613157,add,0
+webkey902_3,parked,0.0041461213656367015,add,0
+webseat902_3,parked,0.0026516047305946977,add,0
+webcap902_3,parked,0.008636216426231245,add,0
+webkey929_3,parked,0.0041461213656367015,add,0
+webseat929_3,parked,0.0026516047305946977,add,0
+webcap929_3,parked,0.008636216426231245,add,0
+jaw_3,parked,0.23034688789401422,add,0
+lid_3,parked,0.017903994648014815,add,0
+cross_1,parked,0.23073676729936957,add,0
+web_-1,parked,0.09752323781617077,add,0
+web_1,parked,0.09752323781617077,add,0
+deck41,parked,0.4358771364419268,add,0
+attach0,yaw comparison,0.0011488875285839448,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+attach1,yaw comparison,0.0011488875285839452,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+attach2,yaw comparison,0.0011488875285839448,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+attach3,yaw comparison,0.0011488875285839452,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+attach4,yaw comparison,0.0011488875285839448,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+attach5,yaw comparison,0.0011488875285839452,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+dowel0,yaw comparison,0.0006658605629283567,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+dowel1,yaw comparison,0.0006658605629283565,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+disk,yaw comparison,0.08746920312016696,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+axle41,yaw comparison,0.8657483876726926,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+PM_body_gauge,yaw comparison,bundle,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+PM_armature_gauge,yaw comparison,bundle,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+standoff0_0,yaw comparison,0.0011838110167348888,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+standoff0_1,yaw comparison,0.007102866100409334,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+standoff1_0,yaw comparison,0.0011838110167348888,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+standoff1_1,yaw comparison,0.007102866100409331,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+bridge,yaw comparison,0.06254442466762163,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut0,yaw comparison,0.0011723533112148227,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+washer0,yaw comparison,0.0003083181021381861,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt14_0,yaw comparison,0.0024426144772556994,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut1,yaw comparison,0.0011723533112148231,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+washer1,yaw comparison,0.00030831810213818617,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt14_1,yaw comparison,0.002442614477255701,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut2,yaw comparison,0.0011723533112148225,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+washer2,yaw comparison,0.0003083181021381861,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt14_2,yaw comparison,0.0024426144772556994,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+union39,yaw comparison,TBD,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+eth,yaw comparison,TBD,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+RJ45,yaw comparison,TBD,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+power,yaw comparison,TBD,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+body_ME1221,yaw comparison,TBD,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+rotor,yaw comparison,TBD,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+axle39,yaw comparison,-0.7490896170476447,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+spacer0,yaw comparison,-0.009195237493534852,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+spacer1,yaw comparison,-0.00919523749353485,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt0,yaw comparison,-0.00224532245861026,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt1,yaw comparison,-0.0022453224586102623,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+bolt2,yaw comparison,-0.0022453224586102606,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+washer0,yaw comparison,-0.00030831810213818606,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+washer1,yaw comparison,-0.0003083181021381861,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+washer2,yaw comparison,-0.00030831810213818606,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut0,yaw comparison,-0.0011723533112148227,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut1,yaw comparison,-0.0011723533112148231,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+locknut2,yaw comparison,-0.0011723533112148225,"retire | union and leads remain unknown, deduplicate any earlier allowance",0
+05P1,yaw comparison,0.35,"add | union and leads remain unknown, deduplicate any earlier allowance",0
+P1 hardware and locking,unplaced,TBD,Excludes any old motor or brake credit,0
+coil lead and cable gland,unplaced,TBD,Excludes any old motor or brake credit,0
+physical limiter,unplaced,TBD,Excludes any old motor or brake credit,0
+motor and chain or gear,unplaced,TBD,Excludes any old motor or brake credit,0
+yaw stop sensing and switching,unplaced,TBD,Excludes any old motor or brake credit,0
+controller and regulated supply,unplaced,TBD,Excludes any old motor or brake credit,0
+guards and support tooling,unplaced,TBD,Excludes any old motor or brake credit,0

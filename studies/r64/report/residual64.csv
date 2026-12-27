@@ -1,0 +1,11 @@
+line,charge,low,planning,high,USD_cost_basis_before_labor_and_shipping
+BR,each,200,350,650,Dynamic and parking brake hardware plus hub and release sensing. Sensitivity anchored to EE62 separate static reference and service allowance rounded to $350. Neither is a selected brake.
+SE,each,8,15,30,Two spacer blanks only. Turning in workshop.
+RP,each,10,25,55,End keeper stock and secondary capture material.
+AR,each,15,40,80,Outer seat end plates and shaft lock materials. Machining in workshop.
+SR,each,8,16,32,Four matched crush sleeves. Material only.
+EL,each,30,65,130,Controller mount and heat spreader plus loom fusing and clamps beyond DP1 to DP3. No vehicle bus.
+IS,each,75,150,300,Local load transfer hardware. Does not value an existing roller twice. Actual geometry unqualified.
+FI,once,80,240,600,One common fixture setup and inspection gauges. Excludes test equipment freight tax and validation.
+PC,separate,,,,Shared conversion priced separately from EE63. Isolation and cooling remain open.
+QUAL,separate,,,,Destructive evidence environmental validation fixtures logistics and test labor remain unpriced.

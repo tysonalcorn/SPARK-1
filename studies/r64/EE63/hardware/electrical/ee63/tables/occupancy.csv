@@ -1,0 +1,197 @@
+test,part,path,BB,obstacles,lids,ids,release
+pair,CF0,seat,1,0,0,,0
+pair,CF0,sweep +Y to exterior,1,0,1,,0
+pair,CF0,dYdZ -2,1,0,0,,0
+pair,CF0,dYdZ 2,1,0,0,,0
+pair,CF1,seat,1,0,0,,0
+pair,CF1,sweep +Y to exterior,1,0,1,,0
+pair,CF1,dYdZ -2,1,0,0,,0
+pair,CF1,dYdZ 2,1,0,0,,0
+single,SD,seat,7,5,0,EE61_M3stud0 EE61_nut3_0 EE61_TEP5 EE61_bracket EE61_input,0
+single,SD,sweep +Y to exterior,9,7,2,P9_L_rail EE61_M3stud0 EE61_nut3_0 EE61_TEP5 EE61_bracket EE61_input EE61_air,0
+single,SD,dYdZ -2,7,5,0,EE61_M3stud0 EE61_nut3_0 EE61_TEP5 EE61_bracket EE61_input,0
+single,SD,dYdZ 2,7,5,0,EE61_M3stud0 EE61_nut3_0 EE61_TEP5 EE61_bracket EE61_input,0
+drive,D00,seat,1,0,0,,0
+drive,D00,sweep +Y to exterior,2,1,1,D01,0
+drive,D00,dYdZ -2,1,0,0,,0
+drive,D00,dYdZ 2,1,0,0,,0
+drive,D01,seat,1,0,0,,0
+drive,D01,sweep +Y to exterior,1,0,1,,0
+drive,D01,dYdZ -2,1,0,0,,0
+drive,D01,dYdZ 2,1,0,0,,0
+drive,D10,seat,9,7,0,EE61_M3stud0 EE61_nut3_0 EE61_M3stud1 EE61_nut3_1 EE61_TEP5 EE61_bracket EE61_input,0
+drive,D10,sweep +Y to exterior,11,9,2,EE61_M3stud0 EE61_nut3_0 EE61_M3stud1 EE61_nut3_1 EE61_TEP5 EE61_bracket EE61_input EE61_air D11,0
+drive,D10,dYdZ -2,9,7,0,EE61_M3stud0 EE61_nut3_0 EE61_M3stud1 EE61_nut3_1 EE61_TEP5 EE61_bracket EE61_input,0
+drive,D10,dYdZ 2,9,7,0,EE61_M3stud0 EE61_nut3_0 EE61_M3stud1 EE61_nut3_1 EE61_TEP5 EE61_bracket EE61_input,0
+drive,D11,seat,8,5,0,EE61_M3stud0 EE61_M3stud1 EE61_TEP5 EE61_input EE61_air,0
+drive,D11,sweep +Y to exterior,8,5,2,EE61_M3stud0 EE61_M3stud1 EE61_TEP5 EE61_input EE61_air,0
+drive,D11,dYdZ -2,8,5,0,EE61_M3stud0 EE61_M3stud1 EE61_TEP5 EE61_input EE61_air,0
+drive,D11,dYdZ 2,8,5,0,EE61_M3stud0 EE61_M3stud1 EE61_TEP5 EE61_input EE61_air,0
+G61 rail,D24,seat,2,0,0,,0
+G61 rail,supportD24,seat,2,0,0,,0
+G61 rail,U24,seat,2,0,0,,0
+G61 rail,supportU24,seat,2,0,0,,0
+G61 rail,U5,seat,0,0,0,,0
+G61 rail,supportU5,seat,0,0,0,,0
+G61 rail,Y48,seat,2,0,0,,0
+G61 rail,ear-61,seat,1,0,0,,0
+G61 rail,ear120,seat,1,0,0,,0
+G61 rail,D24-1,seat,1,0,0,,0
+G61 rail,D241,seat,1,0,0,,0
+G61 rail,U24-1,seat,1,0,0,,0
+G61 rail,U241,seat,1,0,0,,0
+G61 rail,U5-1,seat,0,0,0,,0
+G61 rail,U51,seat,0,0,0,,0
+G61 rail,Y48-101,seat,1,0,0,,0
+G61 rail,Y48125,seat,1,0,0,,0
+G61 rail,clamp0,seat,1,0,0,,0
+G61 rail,exit0,seat,1,0,0,,0
+G61 rail,standoff0-22-30,seat,1,0,0,,0
+G61 rail,standoff0-2230,seat,1,0,0,,0
+G61 rail,standoff022-30,seat,1,0,0,,0
+G61 rail,standoff02230,seat,1,0,0,,0
+G61 rail,clamp1,seat,1,0,0,,0
+G61 rail,exit1,seat,1,0,0,,0
+G61 rail,standoff1-22-30,seat,1,0,0,,0
+G61 rail,standoff1-2230,seat,1,0,0,,0
+G61 rail,standoff122-30,seat,1,0,0,,0
+G61 rail,standoff12230,seat,1,0,0,,0
+G61 rail,EE62_rail,seat,2,0,0,,0
+both,D00,seat,1,0,0,,0
+both,D00,sweep +Y to exterior,2,1,1,D01,0
+both,D00,dYdZ -2,1,0,0,,0
+both,D00,dYdZ 2,1,0,0,,0
+both,D01,seat,1,0,0,,0
+both,D01,sweep +Y to exterior,1,0,1,,0
+both,D01,dYdZ -2,1,0,0,,0
+both,D01,dYdZ 2,1,0,0,,0
+both,D10,seat,2,0,0,,0
+both,D10,sweep +Y to exterior,3,1,2,D11,0
+both,D10,dYdZ -2,2,0,0,,0
+both,D10,dYdZ 2,2,0,0,,0
+both,D11,seat,2,0,0,,0
+both,D11,sweep +Y to exterior,2,0,2,,0
+both,D11,dYdZ -2,2,0,0,,0
+both,D11,dYdZ 2,2,0,0,,0
+both,CF0,seat,1,0,0,,0
+both,CF0,sweep +Y to exterior,2,1,1,CF1,0
+both,CF0,dYdZ -2,1,0,0,,0
+both,CF0,dYdZ 2,2,1,0,CF1,0
+both,CF1,seat,1,0,1,,0
+both,CF1,sweep +Y to exterior,1,0,1,,0
+both,CF1,dYdZ -2,2,1,0,CF0,0
+both,CF1,dYdZ 2,1,0,1,,0
+repack,D00,seat,1,0,0,,0
+repack,D00,sweep +Y to exterior,2,1,1,D01,0
+repack,D00,dYdZ -2,1,0,0,,0
+repack,D00,dYdZ 2,1,0,0,,0
+repack,D01,seat,1,0,0,,0
+repack,D01,sweep +Y to exterior,1,0,1,,0
+repack,D01,dYdZ -2,1,0,0,,0
+repack,D01,dYdZ 2,1,0,0,,0
+repack,D10,seat,2,0,0,,0
+repack,D10,sweep +Y to exterior,3,1,2,D11,0
+repack,D10,dYdZ -2,2,0,0,,0
+repack,D10,dYdZ 2,2,0,0,,0
+repack,D11,seat,2,0,0,,0
+repack,D11,sweep +Y to exterior,2,0,2,,0
+repack,D11,dYdZ -2,2,0,0,,0
+repack,D11,dYdZ 2,2,0,0,,0
+repack,CF0,seat,1,0,0,,0
+repack,CF0,sweep +Y to exterior,2,1,1,CF1,0
+repack,CF0,dYdZ -2,1,0,0,,0
+repack,CF0,dYdZ 2,1,0,0,,0
+repack,CF1,seat,1,0,0,,0
+repack,CF1,sweep +Y to exterior,1,0,1,,0
+repack,CF1,dYdZ -2,1,0,0,,0
+repack,CF1,dYdZ 2,1,0,0,,0
+repack,D00,dYdZ and roll -1,1,0,0,,0
+repack,D00,dYdZ and roll 1,1,0,0,,0
+repack,D01,dYdZ and roll -1,1,0,0,,0
+repack,D01,dYdZ and roll 1,1,0,1,,0
+repack,D10,dYdZ and roll -1,2,0,0,,0
+repack,D10,dYdZ and roll 1,2,0,0,,0
+repack,D11,dYdZ and roll -1,2,0,0,,0
+repack,D11,dYdZ and roll 1,2,0,2,,0
+repack,CF0,dYdZ and roll -1,1,0,0,,0
+repack,CF0,dYdZ and roll 1,1,0,0,,0
+repack,CF1,dYdZ and roll -1,1,0,0,,0
+repack,CF1,dYdZ and roll 1,1,0,0,,0
+inset,D00,seat,1,0,0,,0
+inset,D00,sweep +Y to exterior,2,1,1,D01,0
+inset,D00,dYdZ -2,1,0,0,,0
+inset,D00,dYdZ 2,1,0,0,,0
+inset,D01,seat,1,0,0,,0
+inset,D01,sweep +Y to exterior,1,0,1,,0
+inset,D01,dYdZ -2,1,0,0,,0
+inset,D01,dYdZ 2,1,0,0,,0
+inset,D10,seat,2,0,0,,0
+inset,D10,sweep +Y to exterior,3,1,2,D11,0
+inset,D10,dYdZ -2,2,0,0,,0
+inset,D10,dYdZ 2,2,0,0,,0
+inset,D11,seat,2,0,0,,0
+inset,D11,sweep +Y to exterior,2,0,2,,0
+inset,D11,dYdZ -2,2,0,0,,0
+inset,D11,dYdZ 2,2,0,0,,0
+inset,CF0,seat,1,0,0,,0
+inset,CF0,sweep +Y to exterior,2,1,1,CF1,0
+inset,CF0,dYdZ -2,1,0,0,,0
+inset,CF0,dYdZ 2,1,0,0,,0
+inset,CF1,seat,1,0,0,,0
+inset,CF1,sweep +Y to exterior,1,0,1,,0
+inset,CF1,dYdZ -2,1,0,0,,0
+inset,CF1,dYdZ 2,1,0,0,,0
+inset,D00,dYdZ -2 roll -1,1,0,0,,0
+inset,D00,dYdZ -2 roll 1,1,0,0,,0
+inset,D00,dYdZ 2 roll -1,1,0,0,,0
+inset,D00,dYdZ 2 roll 1,1,0,0,,0
+inset,D01,dYdZ -2 roll -1,1,0,0,,0
+inset,D01,dYdZ -2 roll 1,1,0,0,,0
+inset,D01,dYdZ 2 roll -1,1,0,0,,0
+inset,D01,dYdZ 2 roll 1,1,0,0,,0
+inset,D10,dYdZ -2 roll -1,2,0,0,,0
+inset,D10,dYdZ -2 roll 1,2,0,0,,0
+inset,D10,dYdZ 2 roll -1,2,0,0,,0
+inset,D10,dYdZ 2 roll 1,2,0,0,,0
+inset,D11,dYdZ -2 roll -1,2,0,0,,0
+inset,D11,dYdZ -2 roll 1,2,0,0,,0
+inset,D11,dYdZ 2 roll -1,2,0,0,,0
+inset,D11,dYdZ 2 roll 1,2,0,0,,0
+inset,CF0,dYdZ -2 roll -1,1,0,0,,0
+inset,CF0,dYdZ -2 roll 1,1,0,0,,0
+inset,CF0,dYdZ 2 roll -1,1,0,0,,0
+inset,CF0,dYdZ 2 roll 1,1,0,0,,0
+inset,CF1,dYdZ -2 roll -1,1,0,0,,0
+inset,CF1,dYdZ -2 roll 1,1,0,0,,0
+inset,CF1,dYdZ 2 roll -1,1,0,0,,0
+inset,CF1,dYdZ 2 roll 1,1,0,0,,0
+S59 rail,D24,seat,2,0,0,,0
+S59 rail,supportD24,seat,2,0,0,,0
+S59 rail,U24,seat,2,0,0,,0
+S59 rail,supportU24,seat,2,0,0,,0
+S59 rail,U5,seat,0,0,0,,0
+S59 rail,supportU5,seat,0,0,0,,0
+S59 rail,Y48,seat,2,0,0,,0
+S59 rail,ear-61,seat,1,0,0,,0
+S59 rail,ear120,seat,1,0,0,,0
+S59 rail,D24-1,seat,1,0,0,,0
+S59 rail,D241,seat,1,0,0,,0
+S59 rail,U24-1,seat,1,0,0,,0
+S59 rail,U241,seat,1,0,0,,0
+S59 rail,U5-1,seat,0,0,0,,0
+S59 rail,U51,seat,0,0,0,,0
+S59 rail,Y48-101,seat,1,0,0,,0
+S59 rail,Y48125,seat,1,0,0,,0
+S59 rail,clamp0,seat,1,0,0,,0
+S59 rail,exit0,seat,1,0,0,,0
+S59 rail,standoff0-22-30,seat,1,0,0,,0
+S59 rail,standoff0-2230,seat,1,0,0,,0
+S59 rail,standoff022-30,seat,1,0,0,,0
+S59 rail,standoff02230,seat,1,0,0,,0
+S59 rail,clamp1,seat,1,0,0,,0
+S59 rail,exit1,seat,1,0,0,,0
+S59 rail,standoff1-22-30,seat,1,0,0,,0
+S59 rail,standoff1-2230,seat,1,0,0,,0
+S59 rail,standoff122-30,seat,1,0,0,,0
+S59 rail,standoff12230,seat,1,0,0,,0
+S59 rail,EE62_rail,seat,2,0,0,,0

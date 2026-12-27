@@ -1,0 +1,10 @@
+path,ccy,known,unpriced_in_scope,reference_sum,complete,order,release
+HG G61 partial,EUR,2,0,579.66,0,0,0
+HG G61 partial,USD,22,54,3280.73,0,0,0
+RS direct,USD,15,0,4413.6,0,0,0
+HG one,USD,18,0,4275.65,0,0,0
+HG split,USD,18,0,4617.54,0,0,0
+HG central,USD,17,0,4347.52,0,0,0
+MB1 option,USD,0,1,TBD,0,0,0
+BFK option,GBP,1,0,1522.28,0,0,0
+S110 option,USD,1,0,595.04,0,0,0

@@ -1,0 +1,25 @@
+scope,case,task,hours,rate,allowance,labor,release
+base,lean,"Turning blanks, finish, deck raw, R39, washers, hardware and sleeves",0,60,245,0,0
+base,planning,"Turning blanks, finish, deck raw, R39, washers, hardware and sleeves",0,90,415,0,0
+base,high,"Turning blanks, finish, deck raw, R39, washers, hardware and sleeves",0,120,700,0,0
+base,lean,P39 turning and fit inspection,5,60,0,300,0
+base,planning,P39 turning and fit inspection,9,90,0,810,0
+base,high,P39 turning and fit inspection,15,120,0,1800,0
+base,lean,Deck and ring machining,2,60,0,120,0
+base,planning,Deck and ring machining,4,90,0,360,0
+base,high,Deck and ring machining,7,120,0,840,0
+base,lean,Four jaw stations and four lids,3,60,0,180,0
+base,planning,Four jaw stations and four lids,6,90,0,540,0
+base,high,Four jaw stations and four lids,10,120,0,1200,0
+base,lean,Two slotted rails and two webs,1,60,0,60,0
+base,planning,Two slotted rails and two webs,2,90,0,180,0
+base,high,Two slotted rails and two webs,4,120,0,480,0
+base,lean,"16 matched shear sleeves, bores and fixture",2,60,0,120,0
+base,planning,"16 matched shear sleeves, bores and fixture",4,90,0,360,0
+base,high,"16 matched shear sleeves, bores and fixture",7,120,0,840,0
+base,lean,"Assembly, alignment and tool sequence",2,60,0,120,0
+base,planning,"Assembly, alignment and tool sequence",4,90,0,360,0
+base,high,"Assembly, alignment and tool sequence",8,120,0,960,0
+yaw,lean,"Axle change, plate, spacer seats, bridge and disk, mounting labor",4,60,50,240,0
+yaw,planning,"Axle change, plate, spacer seats, bridge and disk, mounting labor",8,90,110,720,0
+yaw,high,"Axle change, plate, spacer seats, bridge and disk, mounting labor",16,120,200,1920,0

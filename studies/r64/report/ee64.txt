@@ -1,0 +1,33 @@
+144 cases, 3168 intervals, 720 pack screens. Power inputs remain conditional.
+HG 3h margins Wh per independent rail and minutes available
+stock aged0 130 60.9 16.81 180.0
+stock aged0 131.41664191 60.9 14.04 180.0
+stock aged0 133.18964191 60.9 10.58 180.0
+stock aged0 139.83193068 60.9 -2.42 178.85
+stock sample 130 14.88 -29.21 170.26
+stock sample 131.41664191 14.88 -31.98 169.75
+stock sample 133.18964191 14.88 -35.45 169.12
+stock sample 139.83193068 14.88 -48.44 166.82
+bfk aged0 130 100.66 -118.55 142.47
+bfk aged0 131.41664191 100.66 -121.32 141.24
+bfk aged0 133.18964191 100.66 -124.79 139.7
+bfk aged0 139.83193068 100.66 -137.78 134.77
+cold cold 130 -232.41 -420.09 87.8
+cold cold 131.41664191 -232.41 -423.28 87.52
+cold cold 133.18964191 -232.41 -427.28 87.18
+cold cold 139.83193068 -232.41 -442.24 85.91
+Mixed 3h secant Wh/kg and exhaustion mass kg 1.9561 138.596
+L40 substitution, brake kg / reserve retired kg / kg / Wh / extra continuous W at pack 4.4 0.0 138.287 0.604 0.201
+L40 substitution, brake kg / reserve retired kg / kg / Wh / extra continuous W at pack 4.4 3.0 135.287 6.472 2.157
+L40 substitution, brake kg / reserve retired kg / kg / Wh / extra continuous W at pack 8.4 3.0 139.287 -1.353 -0.451
+133.19 kg mixed4 Wh required, minutes to first rail limit 960.97 1030.38 169.33
+133.19 kg survey Wh required, minutes to first rail limit 2183.46 2070.64 133.31
+Assumed aggregate W, largest allowable share of one 600W branch, hot loss per half at 85% 998.4 0.601 88.09
+Assumed aggregate W, largest allowable share of one 600W branch, hot loss per half at 85% 1098.24 0.5463 96.9
+Assumed aggregate W, largest allowable share of one 600W branch, hot loss per half at 85% 1200 0.5 105.88
+L40 coincidence voltages and power balanced 360
+Envelope exclusions per type/position; shaft seat never established
+BFK inboard 4 / 4 positive conflicts 0 seated
+BFK outboard 4 / 4 positive conflicts 0 seated
+rotor inboard 4 / 4 positive conflicts 0 seated
+rotor outboard 4 / 4 positive conflicts 0 seated

@@ -1,0 +1,26 @@
+line,component,per_corner,price,price_unit,shared_yield,currency,allocated,kind,source,scope,purchase,release
+M,57BLR70-24-02-HG100,1,65.46,ea,1,USD,65.46,reference,https://www.omc-stepperonline.com/24v-172w-35rpm-geared-brushless-dc-motor-100-1-high-precision-gearbox-57blr70-24-02-hg100,Fit envelope only. Verify 76 vs 61.65 and full motor brake mounting. 24 V 25 Nm 35 rpm,0,0
+D,BLD-515C,1,56.11,ea,1,USD,56.11,reference,https://www.omc-stepperonline.com/digital-brushless-dc-motor-driver-24-48vdc-max-15a-400w-bld-515c,"Unplaced. Hall/inductance, cold bus, regen and fail-safe inhibit open",0,0
+B,6205-2RSH,2,14.60,ea,1,USD,29.20,reference,https://www.qualitybearingsonline.com/6205-2rs-skf-deep-groove-bearing-25-x-52-x-15mm/,Check 2RSH exact suffix and availability,0,0
+H,Housing 6061 stock,1,226.29,2.5 x 3.5 x 18 inch bar,4,USD,56.5725,reference,https://www.speedymetals.com/showproduct.aspx?productid=2354,"4 x 78 x 44 x 80 mm nested along 78. Verify stock, grade and bore seats",0,0
+S,Spindles 4140,1,65.17,1.375 x 24 inch bar,4,USD,16.2925,reference,https://www.speedymetals.com/p-62-42gr1375.aspx,4 x 101 mm blanks plus turning and keyway work separate,0,0
+W,GTHN 150/25H7 459719,1,143.99,ea,1,EUR,143.99,reference,https://www.voelkner.de/products/5908303/Blickle-459719-GTHN-150-25H7-Antriebsrad-Rad-Durchmesser-150mm-Tragfaehigkeit-max.-700kg-1St..html,European listing only. US landed price TBD,0,0
+K8,Mädler 61815300 DIN6885A 8 x 7 x 45,1,1.49,each,1,USD,1.49,reference,https://maedlernorthamerica.com/partshop/feather-key-din-6885-1-version-a-8-x-7-x-45-mm-material-c45-pn-61815300/,Replaces conflicting key in corner.step only,0,0
+K5,Mädler 61810100 DIN6885A 5 x 5 x 25,1,1.16,each,1,USD,1.16,spare,https://maedlernorthamerica.com/partshop/feather-key-din-6885-1-version-a-5-x-5-x-25-mm-material-c45-pn-61810100/,Confirm motor inclusion,0,0
+MU,Hillco 912665129 DIN912 12.9 M6 x65,4,0.35,each,1,USD,1.40,reference,https://m.hillcofasteners.com/details/item?itemid=912665129,"8.8 original proof comparator retained, check socket and thread",0,0
+A6,Bolt Depot 17831 18 OD x1.4–1.8,4,0.17,each,1,USD,0.68,analog,https://boltdepot.com/Product-Details?product=17831,No hardness qualification,0,0
+MK,Bolt Depot 6520 M5x12,4,0.13,each,1,USD,0.52,analog,https://boltdepot.com/Product-Details?product=6520,"Mount screw orientation, head and engagement not established in CAD",0,0
+MR,Olander .8C20LHCS low M8x20,1,0.819,each,1,USD,0.819,analog,https://www.olander.com/items/.8C20LHCS,"Height up to 5 vs 4 proxy, strength unresolved",0,0
+DP1,AMASS MT30 M/F pair,1,0.89,each,1,USD,0.89,reference,https://www.racedayquads.com/products/amass-mt30-connector-male-female-set,"Confirm thermal, secondary latch, solder and strain relief",0,0
+DP2,Adafruit 1664 5 wire Hall pair,1,1.5,each,1,USD,1.5,reference,https://www.adafruit.com/product/1664,Pinout and lead extension unconfirmed,0,0
+DP3,Essentra SRCC-2,4,0.27,each,1,USD,1.08,reference,https://www.digikey.com/en/products/detail/essentra-components/SRCC-2/3815183,Check clamp and anchor,0,0
+P,ATO-POB-S110 price placeholder only,1,148.76,each,1,USD,148.76,analog,https://www.ato.com/8-nm-electromagnetic-power-off-brake,"Prior no fit and no verified dynamic stop. Use alternate allocation only, do not include alongside qualified brake",0,0
+BR,"Compatible dynamic and parking wheel brake plus key, positive retainer and independent stop supervision",1,TBD,each,1,USD,TBD,required,EVIDENCE.md,,0,0
+SE,Precision inner-ring spacers 8 and 2,2,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+RP,40x3 keeper plus independent secondary retention,1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+AR,Both bearing outer seats and shaft axial lock,1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+SR,Compression sleeves 10 OD 6.7 ID matched length,4,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+EL,"Controller mount, mating motor hardware, wires, insulation, clips, fasteners, guards, state sensing",1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+IS,Wheel load sharing and independent catch per corner,1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+PC,"Shared conversion, protection, bus and independent shutdown allocate once at system level",1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0
+FI,"Fixture, freight, inspection, taxes, fault qualification",1,TBD,each,1,USD,TBD,required,ASSEMBLY.md,,0,0

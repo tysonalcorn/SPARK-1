@@ -1,0 +1,41 @@
+parked 182 records known signed kg 7.75158
+yaw comparison 45 records known signed kg 0.623672
+unplaced 7 unresolved records
+G61_S58R reach kg 121.2543
+G61_extended reach kg 121.526
+G61_thin reach kg 120.177
+G61_catch reach kg 122.4672
+G61_reserve reach kg 131.8672
+G61_nocredit reach kg 140.2825
+S59-K reach kg 119.8547
+S59-K reach_bus kg 124.4652
+blocked bench 0 of 14
+blocked closed 14 of 14
+blocked rail_closed 2 of 4
+blocked foot_closed 8 of 8
+blocked web_closed 8 of 8
+10.03 - 9.98, fixed first bind sampled mm 0.03
+10.03 - 9.98, centered first bind sampled mm 0.06
+web 1 M5 peak N / proof ratio / max seat movement mm 4785.15 0.5814 0.4189
+web 0.1 M5 peak N / proof ratio / max seat movement mm 6409.38 0.7788 0.526
+web -1 M5 peak N / proof ratio / max seat movement mm 9663.2 1.1741 1.9116
+web 0 M5 peak N / proof ratio / max seat movement mm 10977.33 1.3338 23.1782
+unloaded R63 residual minus independent movement envelope (not a collision count) mm -0.0389
+slow degree 4.5902 net Nm 2.3011 angle within 10 degrees True
+power degree 5.7533 net Nm 2.3011 angle within 10 degrees True
+limited degree 6.5302 net Nm 2.3011 angle within 10 degrees True
+jam degree 9.076 net Nm 2.3011 angle within 10 degrees True
+wired degree 6.7438 net Nm 2.3011 angle within 10 degrees True
+limit_only degree 7.9099 net Nm 1.8011 angle within 10 degrees True
+isolation_lost degree 50.5983 net Nm 0.3398 angle within 10 degrees False
+double no arrest, net Nm -2.649
+pick W 23.2536 remaining vs 25 W 1.7464
+run W 24.7213 remaining vs 25 W 0.2787
+surge W 26.5834 remaining vs 25 W -1.5834
+priced lots USD 449.86
+priced lots EUR 3.7
+unpriced support lines 15
+parked lean hours 15 USD before EUR line 1594.86
+parked planning hours 29 USD before EUR line 3474.86
+parked high hours 51 USD before EUR line 7269.86
+linear undamped impact factor at 220 N, 1.1 mm and 15 kN/mm 13.2882

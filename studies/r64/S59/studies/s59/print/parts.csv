@@ -1,0 +1,27 @@
+stl,CAD_id,sha256,render_tag,base_color,finish_required,X_rotation_deg,width,depth,height,deposited_edge_less035,grams,seconds,USD_one,USD_one_plus15pct,release
+Cowl37_front_L-K38.stl,Cowl37_front_L,120d63889a54eb44157a6b2cf86cd48d6def8fb5de64e0939942ffc462ed71a3,brow37,ivory,navy bands and orange ring,0,172.599,172.581,51.15,29.722,92.39,24131,2.124,2.443,0
+Cowl37_front_R-K38.stl,Cowl37_front_R,6367bca78920a49e53514c94066ab71f7b10f68c5ef27ca58d7c6245120c2777,brow37,ivory,navy bands and orange ring,0,141.999,170.348,51.15,31.288,80.28,21276,1.846,2.122,0
+Cowl37_rear_L-K38.stl,Cowl37_rear_L,d35e35203a3f8050d4907b310fe0332c5bbf14312547168e63d3cadd90d1c5c4,brow37,ivory,navy bands and orange ring,0,172.599,172.581,51.15,29.722,94.28,24590,2.167,2.493,0
+Cowl37_rear_R-K38.stl,Cowl37_rear_R,90cd4596089469c4022452c506e453105810dda772d730975369343bf93ee7a0,brow37,ivory,navy bands and orange ring,0,117.999,170.65,51.15,30.887,79.51,20891,1.828,2.102,0
+D14_L_accent.stl,D14_L_accent,5f4fe0516c9bf4c459c7078ff39021eb1b55d3c23685c629c8e6d0ccdb5d6cc0,FA6919,orange,solid,0,21.0,140.0,12.0,50.493,6.99,2467,0.161,0.185,0
+D14_L_fascia.stl,D14_L_fascia,37339ee000c46e8e44839e57fcafba2d51c431073551519a4c81c67e23712745,grill,navy,ivory sill and dark slats,0,22.0,157.4,135.0,44.03,86.4,22436,1.986,2.284,0
+D14_R_accent.stl,D14_R_accent,13c26fee5f2a9a0a5177555de21aba618a5a0a5d816501a48040861d0891f19d,FA6919,orange,solid,0,21.0,140.0,12.0,50.493,6.99,2455,0.161,0.185,0
+D14_R_fascia.stl,D14_R_fascia,22797c87544e9849e5c705d5b86fd58b8592cf7daf11759f626360dd4488cf15,grill,navy,ivory sill and dark slats,0,22.0,157.4,135.0,44.03,85.75,22693,1.971,2.267,0
+T8_L1_front_R.stl,T8_L1_front_R,4be37aad5e6548db23d42b9ba9ca157751df8b969636f0ad7c426650821ccb00,F4E9D5,ivory,solid,0,150.65,55.764,164.0,40.911,81.88,16977,1.882,2.165,0
+T8_L1_rear_R.stl,T8_L1_rear_R,08ecc3dfb09fd4195f0fa6f6560688fdbf5b894ac833bf7edc84b9c28d882948,F4E9D5,ivory,solid,0,156.02,167.08,164.0,32.931,144.78,29968,3.328,3.828,0
+T8_U2_front_L-K38.stl,T8_U2_front_L,69d8ce170fa327a7586e8af538cf538b867c3f378c93702786808070c266de74,brow37,ivory,navy band only,0,151.28,168.66,134.875,32.141,131.5,31250,3.023,3.477,0
+T8_U2_front_R-K38.stl,T8_U2_front_R,6a500a8060f665218445e4402fcb4ece67a3b86275aa95a1b182ab13443a71a8,brow37,ivory,navy band only,0,151.28,168.66,134.875,32.141,102.94,25347,2.367,2.722,0
+T8_U2_rear_L-K38.stl,T8_U2_rear_L,66f08b2313f926b39e716f75769a4f9b4c59ec324a101260c2b1bdac63b09575,brow37,ivory,navy band only,0,156.02,168.66,134.875,32.141,133.85,30843,3.077,3.539,0
+T8_U2_rear_R-K38.stl,T8_U2_rear_R,0714fff63148b7647c562e14e9bd3f67b0ce86260d901b483fea9bfdf92c940e,brow37,ivory,navy band only,0,156.02,168.66,134.875,32.141,99.09,23429,2.278,2.62,0
+W9_L_cap.stl,W9_L_cap,325daaf40ea2c4780c198704d8ef9114e8ece946759189c617054d4ddf3c2c3b,203e5e,navy,solid,-90,116.0,116.0,3.0,58.471,22.51,8355,0.518,0.595,0
+W9_L_halo.stl,W9_L_halo,32c8119ad7684172504a10337bd0e2d84a843271c71ade980997e588ab773969,E5671D,orange,solid,-90,84.0,84.0,2.5,74.471,4.6,1558,0.106,0.122,0
+W9_L_mid_door.stl,W9_L_mid_door,fd9c165a372dba432c39d71f976433c161be32cd2e6241bc5faa7672010e9f7f,F4E9D5,ivory,solid,-90,196.0,118.0,3.0,18.471,42.07,15097,0.967,1.112,0
+W9_L_nose_door.stl,W9_L_nose_door,d217aeb22473493f30e601bda76edb3eaafff943da3270bc3dba4a202ab18101,shroud46,ivory,navy recess and heel plus orange stripe,0,203.059,95.0,126.0,15.46,126.76,37863,2.914,3.351,0
+W9_L_socket.stl,W9_L_socket,1aed87edecebb6219c1f842962894763c9c27bf7efa17d611e916b670026bab0,203e5e,navy,solid,-90,116.0,116.0,9.5,58.471,12.67,4782,0.291,0.335,0
+W9_L_tail_door.stl,W9_L_tail_door,2717d6e8708060cdd245c215cdea1039299ce7b8111b5b8c791c5893cc50a101,shroud46,ivory,navy recess and heel plus orange stripe,0,182.0,95.0,131.0,26.888,174.17,42622,4.004,4.605,0
+W9_R_cap.stl,W9_R_cap,fe3b14e30719dbe9086b98d531591a5479e9933251811e8970b75c49461d288f,203e5e,navy,solid,90,116.0,116.0,3.0,58.471,22.51,8359,0.518,0.595,0
+W9_R_halo.stl,W9_R_halo,561f2d7b797ba28d97a7b9a564295f9024b2aa12bfd9790af25250206f78db7a,E5671D,orange,solid,90,84.0,84.0,2.5,74.471,4.6,1561,0.106,0.122,0
+W9_R_mid_door.stl,W9_R_mid_door,77f012b99f7973759bcba430ba6143aa8b79f2bb5000fbf6a301ccb1b4fab62e,F4E9D5,ivory,solid,90,196.0,118.0,3.0,18.471,42.05,15092,0.967,1.112,0
+W9_R_nose_door.stl,W9_R_nose_door,7bbf5a48c8d99c8f0c039ca6de850ca4edaaa4bed5e2be03efaff023ef7406be,shroud46,ivory,navy recess and heel plus orange stripe,0,203.059,95.0,126.0,15.46,127.0,38009,2.92,3.358,0
+W9_R_socket.stl,W9_R_socket,71a546c5c4f91c42d0cfcaa12f9522abe0c92a5db6540e29567a9bbe2134de3b,203e5e,navy,solid,90,116.0,116.0,9.5,58.471,12.68,4766,0.292,0.335,0
+W9_R_tail_door.stl,W9_R_tail_door,8b5779096cd81e3d7216cb4ed45ac3fc48174aba6d8ec763fe861e0773bbee72,shroud46,ivory,navy recess and heel plus orange stripe,0,182.0,95.0,131.0,26.888,174.2,42764,4.005,4.606,0

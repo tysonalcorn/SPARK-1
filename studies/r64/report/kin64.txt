@@ -1,0 +1,39 @@
+S59 ideal roller clearance, mm. 31.75 mm gap. Rows both directions, 1081 positions each.
+-12.7 -4.87 -3.7833
+-6.35 -1.4479 -0.9035
+0 1.0783 1.0783
+6.35 -0.9035 -1.4479
+12.7 -3.7833 -4.87
+Torque envelopes and positive helper clearance at peak reach 0 288 78 159 0
+Torque envelopes and positive helper clearance at peak reach 1 288 0 0 0
+Torque envelopes and positive helper clearance at peak sizing 0 288 58 159 0
+Torque envelopes and positive helper clearance at peak sizing 1 288 0 0 0
+Reach +24,-24 and 0.10g RF missing, min right roller N / upper bound RB N / factored brake N / Nm 866.4385 -93.1339 109.4439 8.2083
+muR, static, ideal feasibility 0.6 0 0
+muR, static, ideal feasibility 0.25 0 0
+muR, static, ideal feasibility 0.08 0 0
+mount_nut late blocked 16 / 16
+flange late blocked 4 / 16
+aux late blocked 0 / 8
+aux_top late blocked 6 / 8
+reversal nut blocked 0 / 16
+reversal hex blocked 16 / 16
+Shift mm, poses, early and late hit poses -1.0 56 0 32
+Shift mm, poses, early and late hit poses 0.0 56 0 32
+Shift mm, poses, early and late hit poses 1.0 56 48 56
+K400 reference + proxies + shop USD low allocated corner, first cash, four + passive pair 516.21 640.42 2640.06
+K400 reference + proxies + shop USD high allocated corner, first cash, four + passive pair 687.21 811.42 3684.06
+Unpriced corner and shared groups 12
+Independent brake volume conflicts and stations 28 4
+Capture straps kg 0.646
+Right grip or geometry alone 1.0 helper X lower RF loss / upper RB loss mm 6.49 91.272
+Right grip or geometry alone 0.6 helper X lower RF loss / upper RB loss mm 31.242 82.488
+Right grip or geometry alone 0.25 helper X lower RF loss / upper RB loss mm 215.331 17.163
+Right grip or geometry alone 0.2 helper X lower RF loss / upper RB loss mm 452.018 -66.827
+Right grip 0.08 fails even before helper unloading
+Right grip or geometry alone 0 helper X lower RF loss / upper RB loss mm -21.355 101.153
+M6 length, washer, available protrusion before tolerance mm 65 0 1.85
+M6 length, washer, available protrusion before tolerance mm 70 0 6.85
+M6 length, washer, available protrusion before tolerance mm 65 1.6 0.25
+M6 length, washer, available protrusion before tolerance mm 70 1.6 5.25
+Reversed bolts and washers mass delta kg 0.0324

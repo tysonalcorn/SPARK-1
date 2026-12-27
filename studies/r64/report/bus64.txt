@@ -1,0 +1,12 @@
+HG mixed3 U,D Wh and minutes 682.7 769.32 180.0
+HG mixed4 U,D Wh and minutes 908.22 1025.76 169.78
+HG survey U,D Wh and minutes 2041.94 2060.56 143.07
+HG 44 V, 200 milliohm trace W / V / A, maximum R satisfying both 829.84175 39.83344 20.83279 0.1254
+RS mixed3 U,D Wh and minutes 682.7 746.25 180.0
+RS mixed4 U,D Wh and minutes 908.22 995.0 172.88
+RS survey U,D Wh and minutes 2041.94 1994.28 143.07
+RS 44 V, 200 milliohm trace W / V / A, maximum R satisfying both 778.52343 40.11892 19.40539 0.18208
+Attended 24 room example metered, 2 pairs, one charger per rail, minutes incl one delay, minimum remaining above reserve Wh 897.1 31.67
+3h HG L40 arithmetic with loss floor, share, D margin Wh 0.5 0.495
+3h HG L40 arithmetic with loss floor, share, D margin Wh 0.55 0.495
+3h HG L40 arithmetic with loss floor, share, D margin Wh 0.66 -1.376

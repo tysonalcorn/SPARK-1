@@ -1,0 +1,42 @@
+scope,item,installed,unit,order_qty,currency,unit_or_lot,extended,source,note,as_of,release
+inherited,SKF 6008-2Z,2,each,2,USD,53.30,106.6,https://us.rs-online.com/product/skf/6008-2z/73219805/,Only one available at retrieval. Two required. No substitutions. ,2026-12-26 MT,0
+inherited,SKF KM 8 slotted locknut,1,each,1,USD,137.55,137.55,https://us.rs-online.com/product/skf/km-8/73231779/,27.51 each. Five minimum. Backorder. ,2026-12-26 MT,0
+inherited,SKF MB 8 tab washer,1,each,1,USD,35.9,35.9,https://us.rs-online.com/product/skf/mb-8/73231823/,7.18 each. Five minimum. Backorder. Replacement policy open. ,2026-12-26 MT,0
+inherited,axle39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,shell39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,fixed_cap39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,sleeve39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,abutment39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining ",2026-12-26 MT,0
+inherited,M4x16 ISO 4762 3 AF retainer,8,each,TBD,TBD,TBD,TBD,P39.step,"Nominal screw envelope. Grade, length, clamp and backing still open ",2026-12-26 MT,0
+inherited,M6x16 lower mounting screws,6,each,TBD,TBD,TBD,TBD,service41.csv,Carry. Check deck engagement and tool reach ,2026-12-26 MT,0
+inherited,R39 underside rib rail,1,each,TBD,TBD,TBD,TBD,K39.zip,Replaces annular rail. Structural alloy and finish TBD ,2026-12-26 MT,0
+inherited,M5x20 ISO 4762 12.9,8,each,1,EUR,3.7,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,"Inherited eight lid screws, verify shoulder and locking",2026-12-26 MT,0
+support,61s.875 6061-T6511 7/8 square x 24in,2,blank,1,USD,19.15,19.15,https://www.speedymetals.com/showproduct.aspx?productid=2497,"229.4 mm bars, nominal finished 20 square",2026-12-26 MT,0
+support,61f2x2.5 6061-T6511 2 x 2.5 x 18in,4,blank,1,USD,129.86,129.86,https://www.speedymetals.com/showproduct.aspx?productid=2363,Four jaws and one additional common slice for four lids. Retain machining allowance.,2026-12-26 MT,0
+support,61f.3125x2 6061-T6511 5/16 x 2 x 18in,2,blank,1,USD,15.76,15.76,https://www.speedymetals.com/showproduct.aspx?productid=2258,144 x 44 x 6 plates with four fitted holes each,2026-12-26 MT,0
+support,M6 x 50 12.9 6546,8,screw,8,USD,0.37,2.96,https://boltdepot.com/Product-Details?product=6546,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,M6 x 25 12.9 6541,8,screw,8,USD,0.19,1.52,https://boltdepot.com/Product-Details?product=6541,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,M5 x 16 12.9 6522,4,screw,4,USD,0.14,0.56,https://boltdepot.com/Product-Details?product=6522,"Price only. Confirm actual thread runout, full-strength engagement and retention.",2026-12-26 MT,0
+support,Deck41,1,required,TBD,TBD,TBD,TBD,brace41.step,"new windows, recheck ligaments and machining",2026-12-26 MT,0
+support,9.98 x 6.60 x 20 sleeve,8,required,TBD,TBD,TBD,TBD,brace41.step,foot seat,2026-12-26 MT,0
+support,9.98 x 6.60 x 12 sleeve,8,required,TBD,TBD,TBD,TBD,brace41.step,web seat,2026-12-26 MT,0
+support,6.4 x 12 x 1.6,8,required,TBD,TBD,TBD,TBD,brace41.step,hardened M6 seat,2026-12-26 MT,0
+support,6.4 x 16 x 2,8,required,TBD,TBD,TBD,TBD,brace41.step,hardened web seat,2026-12-26 MT,0
+support,5.3 x 12 x 1.6,4,required,TBD,TBD,TBD,TBD,brace41.step,hardened gusset backing,2026-12-26 MT,0
+support,Locking hardware and retained installation aid,1,required,TBD,TBD,TBD,TBD,brace41.step,specify jointly with opening and loosening proof,2026-12-26 MT,0
+yaw only,Pololu 5121 298:1 LP 6V,1,motor,1,USD,29.95,29.95,https://www.pololu.com/product/5121,"10 to 1 side reduction target, encoder does not sense load after separation",2026-12-26 MT,0
+yaw only,TOK TLEU1-618-30W,1,limiter,TBD,TBD,TBD,TBD,https://torquelimiter-tok-inc.com/products/tleu1-618-30w/,"nominal only, no certified cap",2026-12-26 MT,0
+yaw only,KEB 05.P1.110-xxxx,1,set,TBD,TBD,TBD,TBD,https://www.keb-automation.com/en-uk/products/brakes-clutches/permanent-magnet-brakes-and-clutches/standard-permanent-magnet-brake-combiperm-p1,"one 24 V assembly incl armature and magnet, GEN unknown",2026-12-26 MT,0
+yaw only,Brake body M3 and locks,4,screw,TBD,TBD,TBD,TBD,concept41.step,"PCD58 required, final hardware absent",2026-12-26 MT,0
+yaw only,Brake armature M3 and locks,3,screw,TBD,TBD,TBD,TBD,concept41.step,"PCD40 required, final hardware absent",2026-12-26 MT,0
+yaw only,MOFLON ME1221-P0604-S03,1,union,TBD,TBD,TBD,TBD,https://www.moflon.com/pdf/me1221.pdf,"replaces host union family comparison only, custom cable",2026-12-26 MT,0
+yaw only,M4 x 14 link,3,screw,TBD,TBD,TBD,TBD,link39.zip,plus 3 locknuts and 3 washers carried,2026-12-26 MT,0
+yaw only,M3 x 12 disk screws,6,screw,TBD,TBD,TBD,TBD,concept41.step,check floor strength and locking,2026-12-26 MT,0
+yaw only,3 mm x 12 dowels,2,pin,TBD,TBD,TBD,TBD,concept41.step,require matched fit,2026-12-26 MT,0
+yaw only,Axle41,1,turn,TBD,TBD,TBD,TBD,concept41.step,replaces axle39,2026-12-26 MT,0
+yaw only,Drive disk,1,turn,TBD,TBD,TBD,TBD,concept41.step,pilot interrupted by six clearances,2026-12-26 MT,0
+yaw only,Bridge,1,plate,TBD,TBD,TBD,TBD,concept41.step,requires independent reaction supports,2026-12-26 MT,0
+yaw only,Split spacer,4,piece,TBD,TBD,TBD,TBD,concept41.step,two 7 and two 42 replace two 55,2026-12-26 MT,0
+yaw only,"Motor bracket, side reduction and guard",1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,absent,2026-12-26 MT,0
+yaw only,"Independent speed measurement, isolation, suppressor and regulation",1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,absent,2026-12-26 MT,0
+yaw only,Power and data termination,1,set,TBD,TBD,TBD,TBD,ELECTRICAL.md,include strain relief and disconnect,2026-12-26 MT,0

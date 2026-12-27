@@ -1,0 +1,169 @@
+wheel,out,dz,early_hits,early_ids,complete_hits,complete_ids,release
+LF_K,145,-1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,145,0.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,145,1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,125,-1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,125,0.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,125,1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,100,-1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,100,0.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,100,1.0,2,LF_mount1 LF_mount3,10,LF_mount1 LF_mount3 P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,75,-1.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,75,0.0,0,,8,P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,75,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,12,LF_mount0 LF_mount1 LF_mount2 LF_mount3 P9_L_back3 P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,52,-1.0,0,,12,P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,52,0.0,0,,12,P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,52,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,17,LF_mount0 LF_mount1 LF_mount2 LF_mount3 P9_L_back2 P9_L_back3 P9_L_lid0 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,30,-1.0,0,,14,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop1 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,30,0.0,0,,14,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop1 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,30,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,20,LF_mount0 LF_mount1 LF_mount2 LF_mount3 P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid0 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop0 P9_L_stop1 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_K,15,-1.0,0,,8,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,15,0.0,0,,8,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,15,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,12,LF_mount0 LF_mount1 LF_mount2 LF_mount3 P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,10,-1.0,0,,8,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,10,0.0,0,,8,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,10,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,12,LF_mount0 LF_mount1 LF_mount2 LF_mount3 P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 W9_L_nose_door W9_L_socket,0
+LF_K,5,-1.0,0,,0,,0
+LF_K,5,0.0,0,,0,,0
+LF_K,5,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LF_K,2,-1.0,0,,0,,0
+LF_K,2,0.0,0,,0,,0
+LF_K,2,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LF_K,1,-1.0,0,,0,,0
+LF_K,1,0.0,0,,0,,0
+LF_K,1,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LF_K,0.5,-1.0,0,,0,,0
+LF_K,0.5,0.0,0,,0,,0
+LF_K,0.5,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LF_K,0.1,-1.0,0,,0,,0
+LF_K,0.1,0.0,0,,0,,0
+LF_K,0.1,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LF_K,0,-1.0,0,,0,,0
+LF_K,0,0.0,0,,0,,0
+LF_K,0,1.0,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,4,LF_mount0 LF_mount1 LF_mount2 LF_mount3,0
+LB_K,145,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,145,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,145,1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,125,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,125,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,125,1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,100,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,100,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,100,1.0,2,LB_mount1 LB_mount3,4,LB_mount1 LB_mount3 W9_L_heel_tab W9_L_tail_door,0
+LB_K,75,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,75,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,75,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,6,LB_mount0 LB_mount1 LB_mount2 LB_mount3 W9_L_heel_tab W9_L_tail_door,0
+LB_K,52,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,52,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,52,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,6,LB_mount0 LB_mount1 LB_mount2 LB_mount3 W9_L_heel_tab W9_L_tail_door,0
+LB_K,30,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,30,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,30,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,6,LB_mount0 LB_mount1 LB_mount2 LB_mount3 W9_L_heel_tab W9_L_tail_door,0
+LB_K,15,-1.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,15,0.0,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_K,15,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,6,LB_mount0 LB_mount1 LB_mount2 LB_mount3 W9_L_heel_tab W9_L_tail_door,0
+LB_K,10,-1.0,0,,1,W9_L_tail_door,0
+LB_K,10,0.0,0,,1,W9_L_tail_door,0
+LB_K,10,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,5,LB_mount0 LB_mount1 LB_mount2 LB_mount3 W9_L_tail_door,0
+LB_K,5,-1.0,0,,0,,0
+LB_K,5,0.0,0,,0,,0
+LB_K,5,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+LB_K,2,-1.0,0,,0,,0
+LB_K,2,0.0,0,,0,,0
+LB_K,2,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+LB_K,1,-1.0,0,,0,,0
+LB_K,1,0.0,0,,0,,0
+LB_K,1,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+LB_K,0.5,-1.0,0,,0,,0
+LB_K,0.5,0.0,0,,0,,0
+LB_K,0.5,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+LB_K,0.1,-1.0,0,,0,,0
+LB_K,0.1,0.0,0,,0,,0
+LB_K,0.1,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+LB_K,0,-1.0,0,,0,,0
+LB_K,0,0.0,0,,0,,0
+LB_K,0,1.0,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,4,LB_mount0 LB_mount1 LB_mount2 LB_mount3,0
+RF_K,145,-1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,145,0.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,145,1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,125,-1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,125,0.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,125,1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,100,-1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,100,0.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,100,1.0,2,RF_mount1 RF_mount3,10,P9_R_back3 P9_R_lid2 P9_R_stop2 RF_mount1 RF_mount3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,75,-1.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,75,0.0,0,,8,P9_R_back3 P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,75,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,12,P9_R_back3 P9_R_lid2 P9_R_stop2 RF_mount0 RF_mount1 RF_mount2 RF_mount3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,52,-1.0,0,,12,P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,52,0.0,0,,12,P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,52,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,17,P9_R_back2 P9_R_back3 P9_R_lid0 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop2 P9_R_stop3 RF_mount0 RF_mount1 RF_mount2 RF_mount3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,30,-1.0,0,,14,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop1 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,30,0.0,0,,14,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop1 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,30,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,20,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid0 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop0 P9_R_stop1 P9_R_stop2 P9_R_stop3 RF_mount0 RF_mount1 RF_mount2 RF_mount3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_K,15,-1.0,0,,8,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 W9_R_nose_door W9_R_socket,0
+RF_K,15,0.0,0,,8,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 W9_R_nose_door W9_R_socket,0
+RF_K,15,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,12,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 RF_mount0 RF_mount1 RF_mount2 RF_mount3 W9_R_nose_door W9_R_socket,0
+RF_K,10,-1.0,0,,8,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 W9_R_nose_door W9_R_socket,0
+RF_K,10,0.0,0,,8,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 W9_R_nose_door W9_R_socket,0
+RF_K,10,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,12,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 RF_mount0 RF_mount1 RF_mount2 RF_mount3 W9_R_nose_door W9_R_socket,0
+RF_K,5,-1.0,0,,0,,0
+RF_K,5,0.0,0,,0,,0
+RF_K,5,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RF_K,2,-1.0,0,,0,,0
+RF_K,2,0.0,0,,0,,0
+RF_K,2,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RF_K,1,-1.0,0,,0,,0
+RF_K,1,0.0,0,,0,,0
+RF_K,1,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RF_K,0.5,-1.0,0,,0,,0
+RF_K,0.5,0.0,0,,0,,0
+RF_K,0.5,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RF_K,0.1,-1.0,0,,0,,0
+RF_K,0.1,0.0,0,,0,,0
+RF_K,0.1,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RF_K,0,-1.0,0,,0,,0
+RF_K,0,0.0,0,,0,,0
+RF_K,0,1.0,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,4,RF_mount0 RF_mount1 RF_mount2 RF_mount3,0
+RB_K,145,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,145,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,145,1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,125,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,125,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,125,1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,100,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,100,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,100,1.0,2,RB_mount1 RB_mount3,4,RB_mount1 RB_mount3 W9_R_heel_tab W9_R_tail_door,0
+RB_K,75,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,75,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,75,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,6,RB_mount0 RB_mount1 RB_mount2 RB_mount3 W9_R_heel_tab W9_R_tail_door,0
+RB_K,52,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,52,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,52,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,6,RB_mount0 RB_mount1 RB_mount2 RB_mount3 W9_R_heel_tab W9_R_tail_door,0
+RB_K,30,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,30,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,30,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,6,RB_mount0 RB_mount1 RB_mount2 RB_mount3 W9_R_heel_tab W9_R_tail_door,0
+RB_K,15,-1.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,15,0.0,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_K,15,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,6,RB_mount0 RB_mount1 RB_mount2 RB_mount3 W9_R_heel_tab W9_R_tail_door,0
+RB_K,10,-1.0,0,,1,W9_R_tail_door,0
+RB_K,10,0.0,0,,1,W9_R_tail_door,0
+RB_K,10,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,5,RB_mount0 RB_mount1 RB_mount2 RB_mount3 W9_R_tail_door,0
+RB_K,5,-1.0,0,,0,,0
+RB_K,5,0.0,0,,0,,0
+RB_K,5,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0
+RB_K,2,-1.0,0,,0,,0
+RB_K,2,0.0,0,,0,,0
+RB_K,2,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0
+RB_K,1,-1.0,0,,0,,0
+RB_K,1,0.0,0,,0,,0
+RB_K,1,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0
+RB_K,0.5,-1.0,0,,0,,0
+RB_K,0.5,0.0,0,,0,,0
+RB_K,0.5,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0
+RB_K,0.1,-1.0,0,,0,,0
+RB_K,0.1,0.0,0,,0,,0
+RB_K,0.1,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0
+RB_K,0,-1.0,0,,0,,0
+RB_K,0,0.0,0,,0,,0
+RB_K,0,1.0,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,4,RB_mount0 RB_mount1 RB_mount2 RB_mount3,0

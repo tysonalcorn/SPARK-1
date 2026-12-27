@@ -1,0 +1,31 @@
+scope,item,installed,unit,order_qty,currency,unit_or_lot,extended,source,note,as_of,release
+inherited,SKF 6008-2Z,2,each,1,USD,106.6,106.6,https://us.rs-online.com/product/skf/6008-2z/73219805/,Only one available at retrieval. Two required. No substitutions. Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+inherited,SKF KM 8 slotted locknut,1,each,1,USD,137.55,137.55,https://us.rs-online.com/product/skf/km-8/73231779/,27.51 each. Five minimum. Backorder. Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+inherited,SKF MB 8 tab washer,1,each,1,USD,35.9,35.9,https://us.rs-online.com/product/skf/mb-8/73231823/,7.18 each. Five minimum. Backorder. Replacement policy open. Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+inherited,axle39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,shell39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,fixed_cap39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,sleeve39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,abutment39,1,each,TBD,TBD,TBD,TBD,pairmass39.csv,"Needs controlled fits, keyway, shoulders and machining Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,M4x16 ISO 4762 3 AF retainer,8,each,TBD,TBD,TBD,TBD,P39.step,"Nominal screw envelope. Grade, length, clamp and backing still open Refer to BOM39 for stock minimum and quantities.",2026-12-26 MT,0
+inherited,M6x16 lower mounting screws,6,each,TBD,TBD,TBD,TBD,pairtools39.csv,Carry. Check deck engagement and tool reach Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+inherited,R39 underside rib rail,1,each,TBD,TBD,TBD,TBD,K39.step,Replaces annular rail. Structural alloy and finish TBD Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+inherited,M5x20 ISO 4762 12.9,8,each,1,EUR,3.7,3.7,https://www.screw-express.com/machine-screw-socket-head-full-thread-class-129-din-912-iso-4762/22418-565240-machine-screw-socket-head-hexagon-socket-4-m5x20-full-thread-class-129-steel-3663072204881.html,Lid screws only. VAT included. Does not fix lower bolts. Refer to BOM39 for stock minimum and quantities.,2026-12-26 MT,0
+brace,13491 6061-T6511 1 x 2.5 x 48 in,4,blanks,1,USD,150.81,150.81,https://www.onlinemetals.com/en/buy/aluminum/1-x-2-5-aluminum-rectangle-bar-6061-t6511-extruded/pid/13491,4 x 240 mm pitch. 960 of 1219.2 mm. 24 x 60 x 234.5 finished.,2026-12-26 MT,0
+brace,1120 6061-T6511 2 x 2 x 12 in,4,blanks,1,USD,71.24,71.24,https://www.onlinemetals.com/en/buy/aluminum/2-aluminum-square-bar-6061-t6511-extruded/pid/1120,4 x 65 mm pitch. Includes kerf. Jaws have 904.5 to 963.1 range.,2026-12-26 MT,0
+brace,61f1x1.25 6061-T6511 1 x 1.25 x 12 in,4,blanks,1,USD,24.5,24.5,https://www.speedymetals.com/pc-2336-8351-1-x-1-14-6061-t6511-aluminum-extruded.aspx,"Lids. Four x 30 mm pitch. 14.1 x 22 x 26, radial local.",2026-12-26 MT,0
+brace,M6x35 12.9 black cap 6543,8,screw,8,USD,0.26,2.08,https://boltdepot.com/Product-Details?product=6543,"Price only. Full strength, shoulder, grip and thread position not proven. Use class 10.9 reference in load comparison.",2026-12-26 MT,0
+brace,M6x55 12.9 black cap 6547,4,screw,4,USD,0.38,1.52,https://boltdepot.com/Product-Details?product=6547,"Price only. Full strength, shoulder, grip and thread position not proven. Use class 10.9 reference in load comparison.",2026-12-26 MT,0
+brace,M6x75 12.9 black cap 6551,4,screw,4,USD,0.63,2.52,https://boltdepot.com/Product-Details?product=6551,"Price only. Full strength, shoulder, grip and thread position not proven. Use class 10.9 reference in load comparison.",2026-12-26 MT,0
+brace,BUSH 6 x 20 BK DB100,8,bushing,TBD,USD,TBD,TBD,https://www.spirol.com/assets/files/bush-alignment-dowel-and-bushing-catalog-us.pdf,"Plain envelope replaces seam, chamfers and oversize free OD. Fit not proven.",2026-12-26 MT,0
+brace,Replacement deck40,1,target,TBD,USD,TBD,TBD,brace40.step,"Single new billet, no retrofit to old drilled plate",2026-12-26 MT,0
+brace,Pierced C30 extrusions,4,target,TBD,USD,TBD,TBD,brace40.step,Modify original four with eight matched holes. Replace if bores already cut otherwise.,2026-12-26 MT,0
+brace,Lower sleeve OD9.98 ID6.6 L29.9,4,target,TBD,USD,TBD,TBD,brace40.step,"Custom, structural steel TBD",2026-12-26 MT,0
+brace,Lower sleeve OD9.98 ID6.6 L49.9,4,target,TBD,USD,TBD,TBD,brace40.step,"Custom, structural steel TBD",2026-12-26 MT,0
+brace,M6 hardened 6.4 x 12 x 1.6 washer,32,target,TBD,USD,TBD,TBD,brace40.step,verify support over partial 10 mm sleeve and frame slot,2026-12-26 MT,0
+brace,M6 locknut 10 AF x 6,16,target,TBD,USD,TBD,TBD,brace40.step,Required full-strength locking method TBD. Nominal 1.8 mm protrusion.,2026-12-26 MT,0
+brace,"Mating, positive lock and assembly tooling",1,target,TBD,USD,TBD,TBD,brace40.step,"Dowel seating, press, controlled support, handling, anti-backout",2026-12-26 MT,0
+excluded,BFK551-05 33008169,1,comparison,TBD,USD,TBD,TBD,https://www.kendrion.com/en/productfinder/group/product/brakes/33008169,Excluded from P39. Incomplete and rejected.,2026-12-26 MT,0
+excluded,ME2121-P0610-S03-VC,1,comparison,TBD,USD,TBD,TBD,https://www.moflon.com/pdf/me2121.pdf,Excluded from P39. Incomplete and rejected.,2026-12-26 MT,0
+excluded,"Physical drive limiter, dual isolation and output monitor",1,comparison,TBD,USD,TBD,TBD,ELECTRICAL.md,Excluded from P39. Incomplete and rejected.,2026-12-26 MT,0
+excluded,"Torque shaft, independent backplate, motor and termination",1,comparison,TBD,USD,TBD,TBD,brake40.step,Excluded from P39. Incomplete and rejected.,2026-12-26 MT,0

@@ -1,0 +1,31 @@
+scope,id,description,qty_per_scope,basis,each_low_USD,each_high_USD,scope_USD_low,scope_USD_high,vehicle_USD_low,vehicle_USD_high,source,caveat,release
+corner,K,Kinco 3110700186 combined unit,1,proxy,401,427,401,427,1604,1708,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Family DDP language only. SKU and variant conflict. Correct MBDT landed US price TBD.,0
+corner,incl,Motor and gear,1,within-K,TBD,TBD,TBD,TBD,TBD,TBD,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Bundled. No second purchase. No credit for independent wheel brake.,0
+corner,incl,Encoder and control,1,within-K,TBD,TBD,TBD,TBD,TBD,TBD,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Bundled. No second purchase. No credit for independent wheel brake.,0
+corner,incl,Tread and internal hub bearings,1,within-K,TBD,TBD,TBD,TBD,TBD,TBD,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Bundled. No second purchase. No credit for independent wheel brake.,0
+corner,incl,24 V motor parking brake,1,within-K,TBD,TBD,TBD,TBD,TBD,TBD,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,Bundled. No second purchase. No credit for independent wheel brake.,0
+corner,A,106 mm angle share,0.12268518518518519,ref,141.58,141.58,17.369769,17.369769,69.479074,69.479074,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,864 mm yield plus 24 mm kerfs from one 914.4 mm blank. Shared with catch plates.,0
+corner,F,M6x14,4,ref,0.15,0.15,0.6,0.6,2.4,2.4,https://boltdepot.com/Product-Details?product=6538,M6x65 retained identity. Locking scheme not supplied by plain hardware.,0
+corner,V,M6x65,4,ref,0.5,0.5,2.0,2.0,8.0,8.0,https://boltdepot.com/Product-Details?product=6549,M6x65 retained identity. Locking scheme not supplied by plain hardware.,0
+corner,N,M6 nut AF10,4,ref,0.06,0.06,0.24,0.24,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,M6x65 retained identity. Locking scheme not supplied by plain hardware.,0
+corner,S,Plate machining and verification hours x assumed rate,1,allowance,90,225,90,225,360,900,in/operation.csv,"One to 2.5 hours per corner at 90 USD per hour. Saw, trim, mill throat, drill, ream and inspect.",0
+corner,F1,Consumables,1,allowance,5,15,5,15,20,60,assumption,"Cutting fluid, deburr, identification only. No locking credit.",0
+corner,P,6 mm locator pins,2,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Fit class, slot and positive retention",0
+corner,LS,Crush tubes,4,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Carry existing rail inserts, quote after length stack",0
+corner,RET,Independent hub capture and locking kit,1,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,Separate guard fails. Independent support also open,0
+corner,B,Independent shaft-loss service and stop brake,1,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"No suitable device selected, includes torque arm and attachment",0
+corner,C,"Branch protection, harness, feedback and strain relief",1,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"EE62 P05 P06 P08 P13 P18, integrate once",0
+corner,L,Destination adders and availability,1,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"US single unit confirmation, tax, freight, duty, MOQ",0
+corner,T,Fixtures and qualification,1,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Proof, tire, friction, shock, braking, cable and fault capture",0
+shared,Ax,Four 110 mm catch bracket shares,0.5092592592592593,ref,141.58,141.58,72.100926,72.100926,72.100926,72.100926,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,Together with four corner shares exactly one 36 inch stock cut,0
+shared,R,Blickle VSTH 65/15K,2,ref,109.68,109.68,219.36,219.36,219.36,219.36,https://castercentral.com/products/blickle-casters-vsth-65-15k,Bearing wheel only. Not arrest-rated.,0
+shared,J,M8x80,8,ref,0.98,0.98,7.84,7.84,7.84,7.84,https://boltdepot.com/Product-Details?product=6573,"Check grade, clamp range, retention and full min engagement",0
+shared,H,M8x75,2,ref,0.94,0.94,1.88,1.88,1.88,1.88,https://boltdepot.com/Product-Details?product=6572,"Check grade, clamp range, retention and full min engagement",0
+shared,L,M8 plain nuts,10,ref,0.1,0.1,1.0,1.0,1.0,1.0,https://boltdepot.com/Product-Details?product=6884,"Check grade, clamp range, retention and full min engagement",0
+shared,W,M8 16 OD x 1.6 washer,16,ref,0.19,0.19,3.04,3.04,3.04,3.04,https://maedlernorthamerica.com/partshop/washer-din-en-iso-7089-din-125-a-for-m8-84x160x16mm-material-steel-zinc-plated-pn-65315800/,"Check grade, clamp range, retention and full min engagement",0
+shared,SA,Sleeve axle,2,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Grade, fatigue and fits TBD",0
+shared,SW,22 OD end plates,4,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Grade, fatigue and fits TBD",0
+shared,SC,12 OD sleeve,8,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Grade, fatigue and fits TBD",0
+shared,SS,19 OD shim,4,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Grade, fatigue and fits TBD",0
+shared,LOCK,"Stakes or secondary positive axle locks, mount locks",2,open,TBD,TBD,TBD,TBD,TBD,TBD,S59,"Grade, fatigue and fits TBD",0
+shared,OP,Pair of supports,1,allowance,270,630,270,630,270,630,assumption,"3 to 7 hours incl profiles, reliefs, axle tubes, hole alignment at USD90/h",0

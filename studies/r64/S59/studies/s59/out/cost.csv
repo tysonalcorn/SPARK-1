@@ -1,0 +1,13 @@
+scope,one_low,one_high,system_low,system_high,exclusions,release
+corner ref,20.21,20.21,80.84,80.84,"allocation. Omits shared supports, independent stop and all open rows",0
+"corner ref,proxy",421.21,447.21,1684.84,1788.84,"allocation. Omits shared supports, independent stop and all open rows",0
+"corner ref,proxy,allowance",516.21,687.21,2064.84,2748.84,"allocation. Omits shared supports, independent stop and all open rows",0
+first unit full stock,640.42,811.42,NA,NA,Do not multiply stock minimum. Four-unit value inapplicable,0
+drive plus passive pair ref,NA,NA,386.06,386.06,includes one bar and both passive assemblies,0
+"drive plus passive pair ref,proxy",NA,NA,1990.06,2094.06,includes one bar and both passive assemblies,0
+"drive plus passive pair ref,proxy,allowance",NA,NA,2640.06,3684.06,includes one bar and both passive assemblies,0
+retain,NA,NA,1764.21,1764.21,excludes EUR 3.7,0
+bus_scenario,NA,NA,2119.7,2119.7,excludes EUR 0,0
+additional inherited operations,NA,NA,900.0,2250.0,"selected other shop hours, excludes retired bearing and spindle",0
+USD price references only,NA,NA,4269.97,4269.97,"includes conditional EE62 stud, no wheel motor price. EUR3.70 separate",0
+incomplete illustration with proxies and shop,NA,NA,7515.93,9909.93,"includes four spool minimum only, not duplicated consumed filament. EUR3.70 separate. No open rows included",0
