@@ -1,0 +1,17 @@
+LB_motor nominal joint gap 0.5
+lift 0 both 18/30 axial reservations with joint, mm3 1940.7085
+lift 5 both 18/30 axial reservations with joint, mm3 336.1683
+pre-jig pull+drop reservation at extra XZ margin 0 []
+pre-jig pull+drop reservation at extra XZ margin 16 []
+pre-jig pull+drop reservation at extra XZ margin 20 ['D58_base']
+RB_motor nominal joint gap 0.5
+lift 0 both 18/30 axial reservations with joint, mm3 1940.7085
+lift 5 both 18/30 axial reservations with joint, mm3 336.1683
+pre-jig pull+drop reservation at extra XZ margin 0 []
+pre-jig pull+drop reservation at extra XZ margin 16 []
+pre-jig pull+drop reservation at extra XZ margin 20 ['D58_base']
+motor lower withdrawal samples obstructed 32 of 36
+outer pair lost projected mm 0.1 2.7
+outer pair lost projected mm 0.2 -6.6
+registration mm, limiting yaw deg, lag mm 0 0.186 0.5
+registration mm, limiting yaw deg, lag mm 0.1 0.1116 0.3

@@ -1,0 +1,145 @@
+corner,group,travel,lower,hits1,closed,hits2,release
+LF_,keeper,1,0,,0,,0
+LF_,keeper,3,0,,1,W9_L_socket,0
+LF_,keeper,6,0,,4,P9_L_back3 P9_L_lid2 W9_L_nose_door W9_L_socket,0
+LF_,keeper,10,0,,4,P9_L_back3 P9_L_lid2 W9_L_nose_door W9_L_socket,0
+LF_,keeper,16,0,,6,P9_L_lid2 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_socket,0
+LF_,keeper,25,0,,0,,0
+LF_,keeper,40,0,,0,,0
+LF_,keeper,65,0,,0,,0
+LF_,keeper,90,0,,0,,0
+LF_,outer,1,0,,0,,0
+LF_,outer,3,0,,0,,0
+LF_,outer,6,0,,0,,0
+LF_,outer,10,0,,5,P9_L_back2 P9_L_back3 P9_L_lid2 W9_L_nose_door W9_L_socket,0
+LF_,outer,16,0,,7,P9_L_back2 P9_L_back3 P9_L_lid2 P9_L_rail P9_L_stop2 W9_L_nose_door W9_L_socket,0
+LF_,outer,25,0,,14,P9_L_back1 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_rail P9_L_stop1 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_nose_flash W9_L_socket,0
+LF_,outer,40,0,,0,,0
+LF_,outer,65,0,,0,,0
+LF_,outer,90,0,,0,,0
+LF_,tire,1,0,,0,,0
+LF_,tire,3,0,,0,,0
+LF_,tire,6,0,,0,,0
+LF_,tire,10,0,,0,,0
+LF_,tire,16,0,,0,,0
+LF_,tire,25,0,,0,,0
+LF_,tire,40,0,,12,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop2 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_,tire,65,0,,14,P9_L_back0 P9_L_back2 P9_L_back3 P9_L_lid1 P9_L_lid2 P9_L_lid3 P9_L_stop1 P9_L_stop2 P9_L_stop3 W9_L_cap W9_L_halo W9_L_hub W9_L_nose_door W9_L_socket,0
+LF_,tire,90,0,,0,,0
+LF_,motor,1,0,,0,,0
+LF_,motor,3,1,D58_base,1,D58_base,0
+LF_,motor,6,1,D58_base,1,D58_base,0
+LF_,motor,10,1,D58_base,1,D58_base,0
+LF_,motor,16,2,D58_pack D58_base,2,D58_pack D58_base,0
+LF_,motor,25,2,D58_pack D58_base,2,D58_pack D58_base,0
+LF_,motor,40,2,D58_pack D58_base,3,G9_L_cap0 D58_pack D58_base,0
+LF_,motor,65,2,D58_pack D58_base,3,G9_L_cap0 D58_pack D58_base,0
+LF_,motor,90,2,D58_pack D58_base,2,D58_pack D58_base,0
+LB_,keeper,1,0,,0,,0
+LB_,keeper,3,0,,0,,0
+LB_,keeper,6,0,,1,W9_L_tail_door,0
+LB_,keeper,10,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_,keeper,16,0,,0,,0
+LB_,keeper,25,0,,0,,0
+LB_,keeper,40,0,,0,,0
+LB_,keeper,65,0,,0,,0
+LB_,keeper,90,0,,0,,0
+LB_,outer,1,0,,0,,0
+LB_,outer,3,0,,0,,0
+LB_,outer,6,0,,0,,0
+LB_,outer,10,0,,3,P9_L_rail P9_L_tail00_captive W9_L_tail_door,0
+LB_,outer,16,0,,4,P9_L_rail P9_L_tail00_captive W9_L_heel_tab W9_L_tail_door,0
+LB_,outer,25,0,,5,P9_L_rail P9_L_tail00_captive P9_L_tail00_keeper W9_L_heel_tab W9_L_tail_door,0
+LB_,outer,40,0,,0,,0
+LB_,outer,65,0,,0,,0
+LB_,outer,90,0,,0,,0
+LB_,tire,1,0,,0,,0
+LB_,tire,3,0,,0,,0
+LB_,tire,6,0,,0,,0
+LB_,tire,10,0,,0,,0
+LB_,tire,16,0,,0,,0
+LB_,tire,25,0,,0,,0
+LB_,tire,40,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_,tire,65,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_,tire,90,0,,0,,0
+LB_,motor,1,0,,0,,0
+LB_,motor,3,1,D58_base,1,D58_base,0
+LB_,motor,6,1,D58_base,1,D58_base,0
+LB_,motor,10,1,D58_base,1,D58_base,0
+LB_,motor,16,2,D58_pack D58_base,2,D58_pack D58_base,0
+LB_,motor,25,2,D58_pack D58_base,2,D58_pack D58_base,0
+LB_,motor,40,2,D58_pack D58_base,2,D58_pack D58_base,0
+LB_,motor,65,2,D58_pack D58_base,2,D58_pack D58_base,0
+LB_,motor,90,2,D58_pack D58_base,2,D58_pack D58_base,0
+RF_,keeper,1,0,,0,,0
+RF_,keeper,3,0,,1,W9_R_socket,0
+RF_,keeper,6,0,,4,P9_R_back3 P9_R_lid2 W9_R_nose_door W9_R_socket,0
+RF_,keeper,10,0,,4,P9_R_back3 P9_R_lid2 W9_R_nose_door W9_R_socket,0
+RF_,keeper,16,0,,6,P9_R_lid2 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_socket,0
+RF_,keeper,25,0,,0,,0
+RF_,keeper,40,0,,0,,0
+RF_,keeper,65,0,,0,,0
+RF_,keeper,90,0,,0,,0
+RF_,outer,1,0,,0,,0
+RF_,outer,3,0,,0,,0
+RF_,outer,6,0,,0,,0
+RF_,outer,10,0,,5,P9_R_back2 P9_R_back3 P9_R_lid2 W9_R_nose_door W9_R_socket,0
+RF_,outer,16,0,,7,P9_R_back2 P9_R_back3 P9_R_lid2 P9_R_rail P9_R_stop2 W9_R_nose_door W9_R_socket,0
+RF_,outer,25,0,,14,P9_R_back1 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_rail P9_R_stop1 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_nose_flash W9_R_socket,0
+RF_,outer,40,0,,0,,0
+RF_,outer,65,0,,0,,0
+RF_,outer,90,0,,0,,0
+RF_,tire,1,0,,0,,0
+RF_,tire,3,0,,0,,0
+RF_,tire,6,0,,0,,0
+RF_,tire,10,0,,0,,0
+RF_,tire,16,0,,0,,0
+RF_,tire,25,0,,0,,0
+RF_,tire,40,0,,12,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop2 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_,tire,65,0,,14,P9_R_back0 P9_R_back2 P9_R_back3 P9_R_lid1 P9_R_lid2 P9_R_lid3 P9_R_stop1 P9_R_stop2 P9_R_stop3 W9_R_cap W9_R_halo W9_R_hub W9_R_nose_door W9_R_socket,0
+RF_,tire,90,0,,0,,0
+RF_,motor,1,0,,0,,0
+RF_,motor,3,1,D58_base,1,D58_base,0
+RF_,motor,6,1,D58_base,1,D58_base,0
+RF_,motor,10,1,D58_base,1,D58_base,0
+RF_,motor,16,2,D58_pack D58_base,2,D58_pack D58_base,0
+RF_,motor,25,2,D58_pack D58_base,2,D58_pack D58_base,0
+RF_,motor,40,2,D58_pack D58_base,3,G9_R_cap0 D58_pack D58_base,0
+RF_,motor,65,2,D58_pack D58_base,3,G9_R_cap0 D58_pack D58_base,0
+RF_,motor,90,2,D58_pack D58_base,2,D58_pack D58_base,0
+RB_,keeper,1,0,,0,,0
+RB_,keeper,3,0,,0,,0
+RB_,keeper,6,0,,1,W9_R_tail_door,0
+RB_,keeper,10,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_,keeper,16,0,,0,,0
+RB_,keeper,25,0,,0,,0
+RB_,keeper,40,0,,0,,0
+RB_,keeper,65,0,,0,,0
+RB_,keeper,90,0,,0,,0
+RB_,outer,1,0,,0,,0
+RB_,outer,3,0,,0,,0
+RB_,outer,6,0,,0,,0
+RB_,outer,10,0,,3,P9_R_rail P9_R_tail00_captive W9_R_tail_door,0
+RB_,outer,16,0,,4,P9_R_rail P9_R_tail00_captive W9_R_heel_tab W9_R_tail_door,0
+RB_,outer,25,0,,5,P9_R_rail P9_R_tail00_captive P9_R_tail00_keeper W9_R_heel_tab W9_R_tail_door,0
+RB_,outer,40,0,,0,,0
+RB_,outer,65,0,,0,,0
+RB_,outer,90,0,,0,,0
+RB_,tire,1,0,,0,,0
+RB_,tire,3,0,,0,,0
+RB_,tire,6,0,,0,,0
+RB_,tire,10,0,,0,,0
+RB_,tire,16,0,,0,,0
+RB_,tire,25,0,,0,,0
+RB_,tire,40,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_,tire,65,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_,tire,90,0,,0,,0
+RB_,motor,1,0,,0,,0
+RB_,motor,3,1,D58_base,1,D58_base,0
+RB_,motor,6,1,D58_base,1,D58_base,0
+RB_,motor,10,1,D58_base,1,D58_base,0
+RB_,motor,16,2,D58_pack D58_base,2,D58_pack D58_base,0
+RB_,motor,25,2,D58_pack D58_base,2,D58_pack D58_base,0
+RB_,motor,40,2,D58_pack D58_base,2,D58_pack D58_base,0
+RB_,motor,65,2,D58_pack D58_base,2,D58_pack D58_base,0
+RB_,motor,90,2,D58_pack D58_base,2,D58_pack D58_base,0

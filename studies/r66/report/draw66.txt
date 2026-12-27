@@ -1,0 +1,18 @@
+input SHA256 789b88f0d11e5a2e8caac88382ca51079aeb2ee7f350acf923bea2f1aa76b935
+input SHA256 740952d54d27880afb5b9a65cd1ea9a4fc780345e86d81b1e68c29a3679facab
+native and transfer counts 2475 30
+transfer 0 narrow pairs 0 overlaps 0 []
+transfer 250 narrow pairs 0 overlaps 0 []
+transfer 500 narrow pairs 0 overlaps 0 []
+offset outward LB_motor 0 intersection 0
+offset outward LB_motor 0.5 intersection 0
+offset outward LB_motor 0.6 intersection 3.9113
+offset outward LB_motor 1.0 intersection 43.377
+axial plug on LB_motor depth 18 overlap seated / lifted mm3 1940.7085 336.1683
+axial plug on LB_motor depth 30 overlap seated / lifted mm3 1940.7085 336.1683
+offset outward RB_motor 0 intersection 0
+offset outward RB_motor 0.5 intersection 0
+offset outward RB_motor 0.6 intersection 3.9113
+offset outward RB_motor 1.0 intersection 43.377
+axial plug on RB_motor depth 18 overlap seated / lifted mm3 1940.7085 336.1683
+axial plug on RB_motor depth 30 overlap seated / lifted mm3 1940.7085 336.1683

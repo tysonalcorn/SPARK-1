@@ -1,0 +1,36 @@
+option,scope,low,high,currency,comment,full,release
+minimal,hold corner without motor,239.62,384.62,USD,"First stock and operations, excludes inert gauge and fixture",TBD,0
+minimal,one conditional corner,640.62,811.62,USD,Includes incompatible variant proxy,TBD,0
+four,U mechanisms,2137.74,2821.74,USD,Alternative to single stock purchase,TBD,0
+four,original EE64 shared electrical only,3330.68,3330.68,USD,,TBD,0
+four,old crosswalk retire,3419.68,3419.68,USD,,TBD,0
+fixtures,two trial nuts,60.88,60.88,GBP,Not in vehicle,TBD,0
+G63,receivers,253.71,478.71,USD,"Only add to G63, feet offboard",TBD,0
+G63,feet,51.88,51.88,USD,"Only add to G63, feet offboard",TBD,0
+L42,lean,2109.82,2109.82,USD,"plus EUR 3.70 inherited once, 34 unknowns",TBD,0
+L42,planning,5093.88,5093.88,USD,"plus EUR 3.70 inherited once, 34 unknowns",TBD,0
+L42,high,11372.71,11372.71,USD,"plus EUR 3.70 inherited once, 34 unknowns",TBD,0
+pair150_G9EA,U,7023.41,9057.41,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+pair150_G9EA,U incl L42 planning overlay,12117.29,14151.29,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+pair150_G9EA,G63,7277.12,9536.12,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+pair150_G9EA,G63 incl L42 planning overlay,12371.0,14630.0,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+pair150_G9KB,U,6557.05,8591.05,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+pair150_G9KB,U incl L42 planning overlay,11650.93,13684.93,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+pair150_G9KB,G63,6810.76,9069.76,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+pair150_G9KB,G63 incl L42 planning overlay,11904.64,14163.64,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+twin200_G9EA,U,7073.62,9107.62,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+twin200_G9EA,U incl L42 planning overlay,12167.5,14201.5,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+twin200_G9EA,G63,7327.33,9586.33,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+twin200_G9EA,G63 incl L42 planning overlay,12421.21,14680.21,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+twin200_G9KB,U,6607.26,8641.26,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+twin200_G9KB,U incl L42 planning overlay,11701.14,13735.14,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+twin200_G9KB,G63,6860.97,9119.97,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+twin200_G9KB,G63 incl L42 planning overlay,11954.85,14213.85,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+one200_G9EA,U,6924.61,8958.61,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+one200_G9EA,U incl L42 planning overlay,12018.49,14052.49,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+one200_G9EA,G63,7178.32,9437.32,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+one200_G9EA,G63 incl L42 planning overlay,12272.2,14531.2,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+one200_G9KB,U,6458.25,8492.25,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+one200_G9KB,U incl L42 planning overlay,11552.13,13586.13,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0
+one200_G9KB,G63,6711.96,8970.96,USD,"Retained crosswalk with replaced electrical group. Incomplete head, vehicle and arrest excluded",TBD,0
+one200_G9KB,G63 incl L42 planning overlay,11805.84,14064.84,USD,Cross-scope planning only plus EUR3.70 once. Controller overlap and labor open,TBD,0

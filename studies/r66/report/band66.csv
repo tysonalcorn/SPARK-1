@@ -1,0 +1,12 @@
+degree,right_min,left_max,right_id,left_id,arm_slice,other_slice,arm_part,other_part
+-90,-348.0,282.0,TR_pan,W9_L_tail_door,-172.99855,172.99855,Cowl37_front_L,Cowl37_rear_L
+-45,-477.29708,392.09071,S46_apron,W9_L_tail_door,-265.44789,205.1119,R9_fore_cap,Cowl37_rear_L
+-10,-387.13697,317.3289,TR_pan,W9_L_tail_door,-342.94412,185.58851,V25_prox_shell,Cowl37_rear_L
+-5,-363.84602,298.24597,U_M4shell1_240,D_aft_lid,-345.37719,178.96844,V25_prox_shell,Cowl37_rear_L
+-2,-351.60096,288.64313,U_M4shell1_240,D_aft_lid,-345.60664,174.59049,V25_prox_target,Cowl37_rear_L
+0,-346.7,283.0,V25_M25_151_m,W9_L_hub,-345.29,172.98055,V25_prox_center,Cowl37_front_L
+2,-351.20736,290.8069,V25_M25_250_m,D_fore_lid,-348.4924,174.42506,V25_prox_shell,Cowl37_front_L
+5,-358.75369,303.64963,U53_button240,D_fore_lid,-352.90249,178.55532,G46_channel,Cowl37_front_L
+10,-371.51057,323.31401,U_aft_S53,D_fore_lid,-361.11918,184.76542,G46_channel,Cowl37_front_L
+45,-392.09071,406.98155,W9_R_tail_door,W9_L_nose_door,-350.85246,201.76022,G46_channel,Cowl37_front_L
+90,-282.0,348.0,W9_L_tail_door,TR_pan,-172.99855,172.99855,Cowl37_rear_L,Cowl37_front_L

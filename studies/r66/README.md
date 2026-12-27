@@ -1,0 +1,38 @@
+# SPARK-1 · R66 · Can the same wheel set travel and work safely?
+
+**Decision for engineering review.** Keep the 629.7 mm exterior, one folding arm, tray, expressive gaze, continuous head objective and full authorized multi-floor survey. Retain the lower-cost integrated drive as a comparison. Reject the current custom spindle for installation and the long head catches. Neither wheel design demonstrates a safe fault stop. No vehicle, home assembly, purchase, lift, connection, charging, powered operation or fabrication release.
+
+**New [G64 width comparison](report/width66.md).** Widening to 28 inches loses about 40 mm per side in the angled opening comparison while improving the worst front-loss deficit by only 2.15 mm. It does not restore support. This newer pod movement model and the separate G63 door leaf model use different geometries and allowances.
+
+## Separate the jobs
+
+| Mode | What the evidence permits us to conclude | What would change the decision |
+|---|---|---|
+| Travel with everything stowed | Removing the 12 work-foot pieces saves 1.915 kg. Losing the front right support puts the nominal center of mass 38.53 mm outside the remaining triangle on G63 and 36.24 mm outside on S61-C. A stronger motor cannot restore that contact. | Establish retained contact and its load path after tire, bearing, spindle and fastener failures. Show stopping and holding on split grip and interrupted power with any single torque path unavailable. |
+| Arm work at rest | Modeled tire loss with feet present passes G63 252/252, S61-C 216/216. Losing the adjacent foot too gives no solution in 84 distinct G63 moment cases and 18/216 on S61-C. The best case is a separately supported station for a tray, authorized dummy cable or mock button. | Independent station capture, arm support and tested seat before any wheel or arm is unloaded. An offboard stand does not enable an elevator call or a door at another location. |
+| Ordinary unlocked doors | For a hypothetical 32-inch opening, 100 mm handle projection, ±2° heading and ±20 mm tracking, the folded right-arm case has only 8.43 mm best allowance at 90° opening and a 5.08 mm shortfall at 88°. A 28-inch symmetrical lower body would already miss at 90°. | Demonstrate one continuous approach, ordinary unlocked lever or bar actuation, opening, release, stow, passage, full closure and latch in a contained mock-up. No wedging, defeating closers, blocking egress or assuming a person holds the door. Do not drive with an unrestrained arm or tether. |
+| Lift, sill and recovery | No right-front drive torque gives no solution on the matched paired crossing screens. **The requirement after a fault is a controlled stop, secure hold and recovery.** The static hold alone can exceed the candidate 5 N·m at the other contact. | Separately qualify ordinary controls and both travel directions at measured gaps, offsets and grades. Verify escape clearance, door timing, power loss and retained braking against loaded tire data. Stop before an unavailable route. |
+| Survey and authorized export | The modeled 24-room route reaches reserve at 132 of 469 minutes. Even removing all door stages and the extra contacts still needs 1,128/1,596 Wh against 667 Wh usable per rail. | Preserve map continuity, room attribution, re-entry checks, missed areas and explicit export consent. Demonstrate safe return and authorized energy replenishment, with reserve for interruptions. Staffed continuation does not qualify autonomous coverage. |
+
+The door examples are G63 geometry sensitivities. See [door passage](report/door66.md), [station reactions](report/anchor66.md), [sill and connector checks](report/brake66.md) and [alternate wheel sources](report/source66.md). These are independent studies. Results do not transfer automatically between geometry, controls, payloads or sites.
+
+## Architecture and cost
+
+| Partial scope | G63 integrated Kinco comparison | S61-C custom spindle comparison |
+|---|---:|---:|
+| Folded before all open hardware | 117.282 kg | 126.599 kg |
+| Four wheel assemblies, USD | 2,137.74–2,821.74 | 3,127.72–5,606.72 plus JPY 79,920 |
+| Before head and offboard feet, with shared electrical and common frame comparisons, USD | 7,277.12–9,536.12 | 8,263.50–12,317.50 plus JPY 79,920 |
+
+S61-C first corner costs USD 963.28–1,598.78 plus JPY 19,980 on partial assumptions. One bearing pack covers eight installed bearings, two spares. The four-corner USD comparison includes 1,611.72 reference or proxy stock plus 1,516–3,995 in allowances. Do not multiply all first-unit packs by four. G63 uses the dollar proxy, excluding the mutually exclusive CNY source. Both columns include one USD 3,429.48 shared EE65 comparison and USD 1,456.19–2,806.19 frame and print scenarios. Detached foot stock would add USD 51.88. No landed or complete price is known. Do not add the columns, currencies, head options, different relay scenarios or the parked main bill.
+
+EE65 adds bus, retention, rack replacement and 4.5 kg provisional growth to G63 for 126.738 kg. S61-C has a separate reach-with-bus case at 131.210 kg. These are sensitivity rows with unequal scope. The small difference between EE65 and bare S61-C does not imply equal ready-to-run mass. The G63 + EE65 + L42 planning overlap of USD 12,371–14,630 plus EUR 3.70 is a comparator only. The [L43 study](report/head66.md) adds 249 g to either parked host and is rejected on impact and fault response. Its direct scenario consumes 67 paid shop hours before open items. Keep head service on a separately supported bench with power isolated. Avoid long blind holes through thin post walls. A short, independently held reaction near the bearing ledge would need new loaded contact and fastener evidence.
+
+## Highest-value next proof
+
+1. Establish whether an independently supported brake can act on a retained contact at the original tire line. A shaft brake upstream of a failed drive coupling, dislodged tire or broken bearing seat can lose its reaction. Distinguish loss of torque with an intact tire from contact loss. Prove constrained recovery before attempting a crossing. Do not select by nominal torque or nominal clearances alone.
+2. Resolve the spindle clip, hub and brake section before any machining. The plain hub comparison occupies the clip by 176 mm³. S61-C clears all 128 staged tool checks after corrections but blocks 125 once closed. The optional EE65 transfer conflicts with both rear plug reservations before withdrawal. Provide captive independent support, isolation, latch access and dead lead parking before rigging. Verify reversal without disturbing the other supports.
+3. Close the load-duration and pulse budgets independently. The EE65 three-hour trace uses 589/805 Wh and four hours 782/1,073 Wh. At the three-hour target, traction needs a 46 W average reduction. The 1.6 h cruise allocation allows only 31.09 W aggregate motor DC input versus 117.33 W in the trace with all other loads retained. Even the favorable alternative is short 41 Wh. In the cold low-charge challenge the 30-second drive budget is 445 W versus approximately 486 W restart and 785 W threshold, with even the 2-second envelope below the threshold demand. Five precharged pairs cost an additional USD 5,199.92 for four extra pairs before handling hardware and take about 715 minutes in the attended model. The colder seven-set sensitivity leaves only 0.22 Wh minimum calculated margin. Neither justifies a live swap, unattended charge or automatic field trial.
+
+[Replay and boundaries](report/REPLAY.md) · [Archive identities](sources.csv) · [Exact input and exclusion ledger](scope.csv) · [Previous R65 study](https://github.com/tysonalcorn/SPARK-1/tree/327029fda46a03231e8daf0ed57dfb06313a2597/studies/r65)
+

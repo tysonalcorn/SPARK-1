@@ -1,0 +1,34 @@
+R66 digital support review, parts43 SHA256 088f0e73c203110a60c44a5c54ec5452aeb6a5ca9409f9eaecbd6f47c68ddf82
+K39 delta raw +0.900266, old mass adjustment -0.019751, corrected +0.880515 kg
+S60 core and option parked 117.391831 / 132.728065 kg
+G63 delta +0.248591 kg, parked travel/work 117.530309/119.444846 kg
+Leg envelope 19.05 x 66.00 x 255.50 mm. M5 pitch 9.45 mm
+M6 available nominal overlap 11.10 mm, blind depth spare 1.10 mm
+Blind cheek after hypothetical 118 degree, 5 mm pilot point 0.048 mm
+R95.5 station-center model, opposite jaw 836.3 N before impact
+Gap/stroke 1.1/0.8 mm. Axial 3972.4 N, equal M5 share 1986.2 N before prying
+Gap/stroke 1.82/0.4 mm. Axial 9282.8 N, equal M5 share 4641.4 N before prying
+5.49 Nm at 24 ms, zero/10 ms jam 5.753/7.723 deg, 10 ms cap 3.965 Nm
+5.49 Nm at 33 ms, zero/10 ms jam 9.431/12.044 deg, 10 ms cap 0.444 Nm
+4.0 Nm at 24 ms, zero/10 ms jam 11.579/16.123 deg, 10 ms cap no feasible nonnegative drive
+4.0 Nm at 33 ms, zero/10 ms jam 19.181/25.055 deg, 10 ms cap no feasible nonnegative drive
+Drive 3.4 V 0.15 A at 0.82, branch 24.823 W, 48 V extra idle budget 3.70 mA
+Drive 3.56 V 0.15 A at 0.70, branch 24.963 W, 48 V extra idle budget 0.76 mA
+Drive 3.56 V 0.18 A at 0.70, branch 25.116 W, 48 V extra idle budget -2.42 mA
+M5 cap, centerline shelf outer limit y 93.667 mm, axial multiplier 2.477
+At least one screw takes 4921 N nominal and 11499 N adverse in point model
+Both under 8.23 kN requires ratio below 7.945, stroke at least 0.612 mm at 1.82 mm gap
+Common P39 reference USD 65.34, separate inherited yaw reference USD 72.37, incomplete
+cap_before: 8 clear, all blocked at cap_late
+screw_pre: 8 clear, all blocked at screw_closed
+driver_pre: 8 clear, all blocked at driver_closed
+bearing_early: 14 clear, all blocked at bearing_closed
+4.95 Nm for 10 ms, KEB 05 room at ms 24 angle 11.216
+4.95 Nm for 10 ms, KEB 05 hot_proxy at ms 24 angle 24.438
+4.95 Nm for 10 ms, KEB 06 room at ms 34 angle 9.732
+4.95 Nm for 10 ms, KEB 06 hot_proxy at ms 34 angle 11.607
+response screens 1215 no finite angle 306 within 10 degrees 696 max absolute difference deg 3e-06
+L43 one station lost, factor 1 V_N 2538.8 liner_MPa 466.5 M5_N 2698.9
+L43 one station lost, factor 4.8 V_N 12186.3 liner_MPa 2239.0 M5_N 12954.8
+L43 one station lost, factor 7 V_N 17771.7 liner_MPa 3265.2 M5_N 18892.4
+L43 one station lost, factor 11.1 V_N 28180.9 liner_MPa 5177.6 M5_N 29957.9

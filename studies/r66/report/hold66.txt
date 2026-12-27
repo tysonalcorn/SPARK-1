@@ -1,0 +1,13 @@
+Reference S61-C folded kg 126.5992
+rise/grade, zero flat restraint grip demand SF=1,1.5 6.35 0 0.4405 0.6608
+edge grip 0.5 right total N 717.2 5 Nm max edge vertical N 475.41 Nm needed if 300 N on edge 3.155
+edge grip 0.65 right total N 717.2 5 Nm max edge vertical N 717.2 Nm needed if 300 N on edge 0.204
+rise/grade, zero flat restraint grip demand SF=1,1.5 6.35 0.02 0.4646 0.697
+edge grip 0.5 right total N 717.06 5 Nm max edge vertical N 322.01 Nm needed if 300 N on edge 4.769
+edge grip 0.65 right total N 717.06 5 Nm max edge vertical N 717.06 Nm needed if 300 N on edge 1.818
+rise/grade, zero flat restraint grip demand SF=1,1.5 12.7 0 0.6703 1.0054
+edge grip 0.5 right total N 717.2 5 Nm max edge vertical N 161.38 Nm needed if 300 N on edge 9.295
+edge grip 0.65 right total N 717.2 5 Nm max edge vertical N 242.06 Nm needed if 300 N on edge 6.197
+rise/grade, zero flat restraint grip demand SF=1,1.5 12.7 0.02 0.6996 1.0495
+edge grip 0.5 right total N 717.06 5 Nm max edge vertical N 109.31 Nm needed if 300 N on edge 10.908
+edge grip 0.65 right total N 717.06 5 Nm max edge vertical N 163.95 Nm needed if 300 N on edge 7.81

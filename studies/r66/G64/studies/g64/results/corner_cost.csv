@@ -1,0 +1,31 @@
+line,qty_first_four,type,ccy,first_low,first_high,four_low,four_high,source,boundary,landed,release
+P4835,1/4,index,USD,103.98,103.98,415.92,415.92,https://www.technicawheels.co.uk/p4835-150-35-45-125-20-vulkollan-drive-wheel-with-plain-bore-keyway-6.html,Only three shown available. Ex VAT. No landed reference or drive test.,TBD,0
+RS03,1/4,index,USD,225,225,900,900,https://www.seeedstudio.com/Robostride-03-Actuator-p-6774.html,"Integrated control, exact connector and firmware behavior open.",TBD,0
+BXR06,1/4,index,JPY,19980,19980,79920,79920,https://www.monotaro.com/p/3343/1738/,BXR-06-20-005-24V-20DIN. Japanese listing excl VAT. Holding only.,TBD,0
+6004,2/8,index,USD,39.99,39.99,39.99,39.99,https://vxb.com/products/6004-2rs-20x42x12-rubber-sealed-bearing-pack-of-10,One 10-pack covers eight plus two spare. Ref 1111-3019.,TBD,0
+M8x120,2/8,index,USD,3.68,3.68,14.72,14.72,https://boltdepot.com/Product-Details?product=6577,"12.9 socket. Confirm thread runout, proof and locking.",TBD,0
+M4x25,3/12,index,USD,0.45,0.45,1.8,1.8,https://boltdepot.com/Product-Details?product=6511,Three additional per brake. Inherited table lot retained separately.,TBD,0
+spindle,1/4,stock,USD,20.15,20.15,37.43,37.43,https://www.speedymetals.com/p-50-40r1125.aspx,1-1/8 in annealed 4140 stock 12/24 in. Four 123 mm saw blanks with 3 mm kerf. Heat treatment open.,TBD,0
+adapter + backup,1+1/4+4,stock,USD,83.53,83.53,83.53,83.53,https://www.speedymetals.com/p-3807-2-12-rd-4140-hot-rolled-annealed.aspx,2.5 inch x12 inch hot rolled. Four 12 mm and four 9 mm blanks plus kerf.,TBD,0
+inner + outer,1+1/4+4,stock,USD,23.15,23.15,92.6,92.6,https://noxmetals.co/products/6061-t6511-flat-bar-1x4x12-inch,"One 1x4x12 per corner. Saw 93 and 134 lengths, 3 kerf.",TBD,0
+motorPlate,1/4,stock,USD,8.68,8.68,25.73,25.73,https://noxmetals.co/products/6061-t6511-flat-bar-0-25x6x12-inch,1/4 x 6 x 12 or 36 in. Four 158 mm blanks along 36 in. Face to 6 mm.,TBD,0
+minimum,1 lot,minimum,USD,58.169999999999995,58.169999999999995,0,0,NOX two bar rows,USD90 minimum. No consolidation with unrelated stock assumed.,TBD,0
+spindle shop,1,allowance,USD,90,225.0,360,900.0,"in/operation.csv, $90/h planning only",Second external groove replaces axial tap. Original time carried pending quote.,TBD,0
+housing shop,1,allowance,USD,144.0,360,576.0,1440,"in/operation.csv, $90/h planning only","Two plates x inherited 0.8 to 2 h per. Bores and pilot, hole pattern. No bearing fit qualification",TBD,0
+plate and adapter shop,1,allowance,USD,67.5,180,270.0,720,"in/operation.csv, $90/h planning only","Turn, register, counterbore, opposed flat profile, motor screws",TBD,0
+tube and finish shop,1,allowance,USD,45.0,135.0,180.0,540.0,"in/operation.csv, $90/h planning only",One flat round keeper per end. No removal savings claimed.,TBD,0
+"stock for keys, collars, ring, tube and shims",lot,allowance,USD,24,62,50,150,S61 placeholder only,Covers extra 0.5 shim and extra DSH20 too. Unpriced differences.,TBD,0
+remaining fasteners and locks,lot,allowance,USD,14,40,56,160,S61 placeholder only,Covers inherited fastener group except separately priced new shoe fasteners,TBD,0
+cutting and inspection consumables,lot,allowance,USD,12,30,24,85,S61 placeholder only,Small shop planning sensitivity. No actual price or strength credit.,TBD,0
+"Rotor capture, anti-rotation and dynamic arrest alternative",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+Wheel continuity after shaft failure,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+Brake supervision and isolation circuit,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+Service gauges and independent anchorage,TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+"Heat treatment, traceability and fatigue inspection",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+"Freight, tax, import and hazardous handling",TBD,open,USD,TBD,TBD,TBD,TBD,No qualified vendor price,Omitted from numeric subtotals. Not zero.,TBD,0
+two shoes per wheel,2/8,stock,USD,68.83,68.83,68.83,68.83,https://www.shapirosupply.com/a36-hot-roll-flat-bar-br-1-4-x-6-x-8.html,"6 in wide, 90 in nominal A36 SKU9608. Eight 92 mm blanks before radial finish. Flatness and thickness control open.",TBD,0
+M5x16 DIN7991 price proxy,8/32,index,USD,6.7,6.7,6.7,6.7,https://www.nutty.com/m5-x-8-x-16-flat-head-socket-cap-screw-a2-stainless-steel-din-7991/,"50 at $0.134 A2. Grade, full engagement, anti-loosening and actual head shape unqualified.",TBD,0
+shoes machining,1 set,allowance,USD,90.0,225.0,270.0,720.0,1–2.5 h first or 3–8 h batch at $90/h,"Profile 8 rings, bore, finish faces, countersink 32 holes, tap cheek holes and register. Assumes fixtures shared.",TBD,0
+additional DSH20 groove fit and load,1/4,open,USD,TBD,TBD,TBD,TBD,https://www.rotorclip.com/product/dsh-20/,Compatibility and qualification open. Do not add counted stock twice.,TBD,0
+separate hub torque path and electronic controls,1/4,open,USD,TBD,TBD,TBD,TBD,SOURCES.md,Compatibility and qualification open. Do not add counted stock twice.,TBD,0
+revised R rails and alignment fixtures,2 full,open,USD,TBD,TBD,TBD,TBD,ASSEMBLY.md,Compatibility and qualification open. Do not add counted stock twice.,TBD,0

@@ -1,0 +1,40 @@
+source mixed3 upper / drive Wh, first reserve min 648.22 1140.64 96.7
+source mixed4 upper / drive Wh, first reserve min 862.24 1520.85 99.64
+source survey upper / drive Wh, first reserve min 1952.04 3014.55 109.58
+rack mixed3 upper / drive Wh, first reserve min 589.01 804.81 134.49
+rack mixed4 upper / drive Wh, first reserve min 781.83 1073.08 132.25
+rack survey upper / drive Wh, first reserve min 1802.12 2140.92 131.89
+smooth mixed3 upper / drive Wh, first reserve min 589.01 707.72 167.74
+smooth mixed4 upper / drive Wh, first reserve min 781.83 943.63 158.48
+smooth survey upper / drive Wh, first reserve min 1802.12 1903.82 131.89
+126 energy traces reproduced
+rack 3h drive deficit Wh, mean W cut vs 666.84, maximum 3h average per pack W 137.97 45.99 222.28
+moving minutes, 18 full windows at 360s, min overrun min 111.0 108 3.0
+6+4 clock minimum span min 183.0
+rack upper survey peak model door path 340.36
+0C 20% max short 2 s V, allowed W, reserve W 42.828 556.66 216.3
+0C 20% max short 30 s V, allowed W, reserve W 42.317 445.44 105.08
+0C 20% max short 180 s V, allowed W, reserve W 41.143 309.42 -30.93
+rack traction survey peak model door sill 784.67
+0C 20% max short 2 s V, allowed W, reserve W 39.992 556.66 -228.02
+0C 20% max short 30 s V, allowed W, reserve W 38.584 445.44 -339.24
+0C 20% max short 180 s V, allowed W, reserve W 34.944 309.42 -475.25
+smooth 3h drive deficit Wh, mean W cut vs 666.84, maximum 3h average per pack W 40.88 13.63 222.28
+moving minutes, 18 full windows at 360s, min overrun min 111.0 108 3.0
+6+4 clock minimum span min 183.0
+smooth upper survey peak model door path 340.36
+0C 20% max short 2 s V, allowed W, reserve W 42.828 556.66 216.3
+0C 20% max short 30 s V, allowed W, reserve W 42.317 445.44 105.08
+0C 20% max short 180 s V, allowed W, reserve W 41.143 309.42 -30.93
+smooth traction survey peak model door sill 822.8
+0C 20% max short 2 s V, allowed W, reserve W 39.727 556.66 -266.15
+0C 20% max short 30 s V, allowed W, reserve W 38.223 445.44 -377.37
+0C 20% max short 180 s V, allowed W, reserve W 34.262 309.42 -513.38
+curve staffed example rooms, sets, extra USD, at-risk min margin Wh 5/5/6/5/3 5 5199.92 10.19
+cold staffed example rooms, sets, extra USD, at-risk min margin Wh 3/5/4/4/4/3/1 7 7799.88 0.22
+survey after removing even all door and extra-contact time, U / D Wh 1128.32 1596.0
+door path moving seconds already budgeted 4606.852
+rack 3h aggregate motor cruise W in trace / maximum for unchanged other loads 117.33 31.09
+rack restart W / excess at low-charge 30s envelope 485.59 40.15
+smooth 3h aggregate motor cruise W in trace / maximum for unchanged other loads 117.5 91.95
+smooth restart W / excess at low-charge 30s envelope 523.23 77.79

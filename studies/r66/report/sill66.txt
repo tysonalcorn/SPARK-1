@@ -1,0 +1,20 @@
+mm, grade, min edge grip RF-free, optimistic required diameter mm 6.35 0 0.7902 223.12
+mm, grade, min edge grip RF-free, optimistic required diameter mm 6.35 0.02 0.8287 251.5
+mm, grade, min edge grip RF-free, optimistic required diameter mm 12.7 0 1.1651 446.24
+mm, grade, min edge grip RF-free, optimistic required diameter mm 12.7 0.02 1.2136 503.0
+mm, grade, min edge grip RF-free, optimistic required diameter mm -6.35 0 0.7524 199.27
+mm, grade, min edge grip RF-free, optimistic required diameter mm -6.35 0.02 0.7902 223.13
+mm, grade, min edge grip RF-free, optimistic required diameter mm -12.7 0 1.1179 398.53
+mm, grade, min edge grip RF-free, optimistic required diameter mm -12.7 0.02 1.1651 446.27
+independently eliminated G63 / S61-C full crossings 96 864
+S61-C folded 6.35 0.5 feasible of 36 at 5,12,19.52,20,60 Nm 0 9 21 21 21
+S61-C folded 6.35 0.65 feasible of 36 at 5,12,19.52,20,60 Nm 0 13 35 35 36
+S61-C folded 12.7 0.5 feasible of 36 at 5,12,19.52,20,60 Nm 0 0 0 0 0
+S61-C folded 12.7 0.65 feasible of 36 at 5,12,19.52,20,60 Nm 0 0 11 13 15
+S61-C folded -6.35 0.5 feasible of 36 at 5,12,19.52,20,60 Nm 0 18 30 30 30
+S61-C folded -6.35 0.65 feasible of 36 at 5,12,19.52,20,60 Nm 0 23 36 36 36
+S61-C folded -12.7 0.5 feasible of 36 at 5,12,19.52,20,60 Nm 0 0 3 3 3
+S61-C folded -12.7 0.65 feasible of 36 at 5,12,19.52,20,60 Nm 0 2 23 23 27
+intact G63 uphill phases / grip infeasible 96 40
+best intact uphill G63 factored phase 6.35 7.4781
+best intact uphill G63 factored phase 12.7 11.135

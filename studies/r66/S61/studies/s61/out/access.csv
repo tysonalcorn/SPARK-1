@@ -1,0 +1,129 @@
+id,family,probe,early,names1,late,names2,release
+LF_case0,case,5,0,,3,LF_tire LF_outer R1,0
+LF_case1,case,5,0,,4,LF_tire LF_inner LF_outer R1,0
+LF_case2,case,5,0,,1,LF_tire,0
+LF_case3,case,5,0,,1,LF_tire,0
+LF_case4,case,5,0,,2,LF_tire LF_inner,0
+LF_case5,case,5,0,,1,LF_tire,0
+LF_case6,case,5,0,,2,LF_tire LF_inner,0
+LF_case7,case,5,0,,1,LF_tire,0
+LF_case8,case,5,0,,1,LF_tire,0
+LF_case9,case,5,0,,4,LF_tire LF_inner LF_outer R1,0
+LF_drive0,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive1,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive2,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive4,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive5,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive6,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive8,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive9,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_drive10,drive,6,0,,6,LF_brake LF_tire LF_bearing0 LF_bearing1 LF_inner LF_outer,0
+LF_brTie0,brTie,5,0,,2,LF_motor LF_plate,0
+LF_brTie1,brTie,5,0,,2,LF_motor LF_plate,0
+LF_brTie2,brTie,5,0,,2,LF_motor LF_plate,0
+LF_end,end,7,1,LF_keeper,3,W9_L_cap W9_L_hub LF_keeper,0
+LF_cap0,cap,5,0,,2,W9_L_cap W9_L_hub,0
+LF_cap1,cap,5,0,,3,W9_L_cap W9_L_nose_door W9_L_socket,0
+LF_cap2,cap,5,0,,2,W9_L_cap W9_L_halo,0
+LF_vTie0,vTie,7,0,,0,,0
+LF_cross0,cross,8,0,,2,P9_L_rail W9_L_nose_door,0
+LF_nut0,nut,19,1,LF_cross0,1,LF_cross0,0
+LF_vTie1,vTie,7,0,,0,,0
+LF_cross1,cross,8,0,,4,P9_L_rail W9_L_cap W9_L_nose_door W9_L_socket,0
+LF_nut1,nut,19,1,LF_cross1,1,LF_cross1,0
+LB_case0,case,5,0,,3,LB_tire LB_outer R1,0
+LB_case1,case,5,0,,4,LB_tire LB_inner LB_outer R1,0
+LB_case2,case,5,0,,1,LB_tire,0
+LB_case3,case,5,0,,1,LB_tire,0
+LB_case4,case,5,0,,2,LB_tire LB_inner,0
+LB_case5,case,5,0,,1,LB_tire,0
+LB_case6,case,5,0,,2,LB_tire LB_inner,0
+LB_case7,case,5,0,,1,LB_tire,0
+LB_case8,case,5,0,,1,LB_tire,0
+LB_case9,case,5,0,,4,LB_tire LB_inner LB_outer R1,0
+LB_drive0,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive1,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive2,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive4,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive5,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive6,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive8,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive9,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_drive10,drive,6,0,,6,LB_brake LB_tire LB_bearing0 LB_bearing1 LB_inner LB_outer,0
+LB_brTie0,brTie,5,0,,2,LB_motor LB_plate,0
+LB_brTie1,brTie,5,0,,3,D58_pack LB_motor LB_plate,0
+LB_brTie2,brTie,5,0,,2,LB_motor LB_plate,0
+LB_end,end,7,1,LB_keeper,3,W9_L_heel_tab W9_L_tail_door LB_keeper,0
+LB_cap0,cap,5,0,,2,W9_L_heel_tab W9_L_tail_door,0
+LB_cap1,cap,5,0,,1,W9_L_tail_door,0
+LB_cap2,cap,5,0,,1,W9_L_tail_door,0
+LB_vTie0,vTie,7,0,,1,D_aft_lid,0
+LB_cross0,cross,8,0,,1,W9_L_tail_door,0
+LB_nut0,nut,19,1,LB_cross0,1,LB_cross0,0
+LB_vTie1,vTie,7,0,,0,,0
+LB_cross1,cross,8,0,,2,P9_L_rail W9_L_tail_door,0
+LB_nut1,nut,19,1,LB_cross1,1,LB_cross1,0
+RF_case0,case,5,0,,3,RF_tire RF_outer R-1,0
+RF_case1,case,5,0,,4,RF_tire RF_inner RF_outer R-1,0
+RF_case2,case,5,0,,1,RF_tire,0
+RF_case3,case,5,0,,1,RF_tire,0
+RF_case4,case,5,0,,2,RF_tire RF_inner,0
+RF_case5,case,5,0,,1,RF_tire,0
+RF_case6,case,5,0,,2,RF_tire RF_inner,0
+RF_case7,case,5,0,,1,RF_tire,0
+RF_case8,case,5,0,,1,RF_tire,0
+RF_case9,case,5,0,,4,RF_tire RF_inner RF_outer R-1,0
+RF_drive0,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive1,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive2,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive4,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive5,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive6,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive8,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive9,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_drive10,drive,6,0,,6,RF_brake RF_tire RF_bearing0 RF_bearing1 RF_inner RF_outer,0
+RF_brTie0,brTie,5,0,,2,RF_motor RF_plate,0
+RF_brTie1,brTie,5,0,,2,RF_motor RF_plate,0
+RF_brTie2,brTie,5,0,,2,RF_motor RF_plate,0
+RF_end,end,7,1,RF_keeper,3,W9_R_cap W9_R_hub RF_keeper,0
+RF_cap0,cap,5,0,,2,W9_R_cap W9_R_hub,0
+RF_cap1,cap,5,0,,3,W9_R_cap W9_R_nose_door W9_R_socket,0
+RF_cap2,cap,5,0,,2,W9_R_cap W9_R_halo,0
+RF_vTie0,vTie,7,0,,2,U_pan G60_table,0
+RF_cross0,cross,8,0,,2,P9_R_rail W9_R_nose_door,0
+RF_nut0,nut,19,1,RF_cross0,1,RF_cross0,0
+RF_vTie1,vTie,7,0,,2,U_pan G60_table,0
+RF_cross1,cross,8,0,,4,P9_R_rail W9_R_cap W9_R_nose_door W9_R_socket,0
+RF_nut1,nut,19,1,RF_cross1,1,RF_cross1,0
+RB_case0,case,5,0,,3,RB_tire RB_outer R-1,0
+RB_case1,case,5,0,,4,RB_tire RB_inner RB_outer R-1,0
+RB_case2,case,5,0,,1,RB_tire,0
+RB_case3,case,5,0,,1,RB_tire,0
+RB_case4,case,5,0,,2,RB_tire RB_inner,0
+RB_case5,case,5,0,,1,RB_tire,0
+RB_case6,case,5,0,,2,RB_tire RB_inner,0
+RB_case7,case,5,0,,1,RB_tire,0
+RB_case8,case,5,0,,1,RB_tire,0
+RB_case9,case,5,0,,4,RB_tire RB_inner RB_outer R-1,0
+RB_drive0,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive1,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive2,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive4,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive5,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive6,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive8,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive9,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_drive10,drive,6,0,,6,RB_brake RB_tire RB_bearing0 RB_bearing1 RB_inner RB_outer,0
+RB_brTie0,brTie,5,0,,2,RB_motor RB_plate,0
+RB_brTie1,brTie,5,0,,3,D58_pack RB_motor RB_plate,0
+RB_brTie2,brTie,5,0,,2,RB_motor RB_plate,0
+RB_end,end,7,1,RB_keeper,3,W9_R_heel_tab W9_R_tail_door RB_keeper,0
+RB_cap0,cap,5,0,,2,W9_R_heel_tab W9_R_tail_door,0
+RB_cap1,cap,5,0,,1,W9_R_tail_door,0
+RB_cap2,cap,5,0,,1,W9_R_tail_door,0
+RB_vTie0,vTie,7,0,,1,U_aft_S53,0
+RB_cross0,cross,8,0,,1,W9_R_tail_door,0
+RB_nut0,nut,19,1,RB_cross0,1,RB_cross0,0
+RB_vTie1,vTie,7,0,,3,U_guide0 U_pan G60_table,0
+RB_cross1,cross,8,0,,2,P9_R_rail W9_R_tail_door,0
+RB_nut1,nut,19,1,RB_cross1,1,RB_cross1,0

@@ -1,0 +1,54 @@
+group,line,qty,USD_low,USD_high,source,caveat,release
+wheel,four complete design studies,4,3127.72,5606.72,out/one_corner.csv,"Includes allowances, excludes mandatory JPY 79920 and unpriced lines",0
+power,E62_B30,2.0,1299.98,1299.98,https://booant.com/products/48v-30ah-ebike-battery-pvc,13S6P 50G / 5A bundle,0
+power,E62_D24,1.0,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,0
+power,E62_U24,1.0,149.01,149.01,https://www.trcelectronics.com/collections/dc-dc-converters-chassis-open-frame/products/mean-well-rsd-200c-24,MEAN WELL RSD-200C-24,0
+power,E62_U5,1.0,97.89,97.89,https://www.trcelectronics.com/collections/mean-well-dc-dc-converters/products/mean-well-rsd-100c-5,RSD-100C-5,0
+power,E62_Y48,1.0,116.3,116.3,https://www.bravoelectro.com/rsd-200c-48.html,RSD-200C-48,0
+power,E62_MPQ,1.0,96.73,96.73,https://www.digikey.com/en/products/detail/murata-power-solutions-inc/MPQ700-50V14-D48NBMC/26005880,Murata MPQ700-50V14-D48NBMC for arm alone,0
+power,E62_K,4.0,673.4,673.4,https://www.digikey.com/en/products/detail/aratas-america-llc/G9EA-1-B-DC24/585481,G9EA-1-B DC24,0
+power,E62_QS,2.0,190.92,190.92,https://tameson.com/products/abb-otdc32f2-dc-switch-disconnector-32a-660v-2p-1sca121456r1001,ABB OTDC32F2,0
+power,E62_PC,2.0,198.0,198.0,https://ogm-energy.com/products/rec-precharge-module-v3-1-for-dual-latching-relay-systems,REC Precharge V3.1,0
+power,E62_FU,2.0,65.72,65.72,https://www.digikey.com/en/products/detail/littelfuse-ibu/KLKR030-T/2518134,KLKR030.T,0
+power,E62_HL,2.0,115.72,115.72,https://us.rs-online.com/product/mersen/uscc1/70978838/,USCC1,0
+power,CL_both,2.0,178.0,178.0,https://shop.odriverobotics.com/collections/accessories/products/odrive-regeneration-clamp,ODrive Regen Clamp,0
+power,RB,1.0,98.8,98.8,https://www.jameco.com/z/RSD-150C-24-MEAN-WELL-150-Watt-Railway-Single-Output-DC-DC-Converter-24VDC-6-3A-33-6-62-4VDCin_2157044.html,RSD-150C-24,0
+power,X20,2.0,TBD,TBD,README.md,two cassette anti-drop paths and monitored interlock,0
+power,X21,1.0,TBD,TBD,README.md,platen and independent articulated support,0
+power,X22,1.0,TBD,TBD,README.md,branch wiring and independent motion isolation with feedback,0
+power,X23,1.0,TBD,TBD,README.md,"harness strain relief, polarity and shield qualification",0
+power,X24,2.0,TBD,TBD,README.md,latched undervoltage and hardware current supervisors,0
+power,X25,2.0,TBD,TBD,README.md,"precharge inhibit, discharge and proved reset",0
+power,X26,2.0,TBD,TBD,README.md,DC-rated fuse coordination/holder upgrade,0
+power,X27,2.0,TBD,TBD,README.md,reverse current isolation and absorber resistor qualification,0
+power,X28,1.0,TBD,TBD,README.md,"24 V redundant brake cut, branch fuses and supervision",0
+power,X29,1.0,TBD,TBD,README.md,"thermal seat, cooling, control sockets, cable exits",0
+power,X30,1.0,TBD,TBD,README.md,stow arrest and independent capture with proven release,0
+power,X31,1.0,TBD,TBD,README.md,"auxiliary converters, charge cover interlock and service gauges",0
+power,X32,1.0,TBD,TBD,README.md,"proof, sales tax, freight and custom parts",0
+common,R,4,71.40,71.40,https://www.aircraftspruce.com/catalog/pnpages/03-00141.php,6061-T6 square 2 x 2 x .125 inch,0
+common,A,1,302.09,302.09,https://www.onlinemetals.com/en/buy/aluminum/0-3125-aluminum-plate-6061-t651/pid/14480,Upper table PID14480,0
+common,X,1,55.26,55.26,https://www.speedymetals.com/showproduct.aspx?productid=2294,Web stock with stop,0
+common,F,4,24.50,24.50,https://www.speedymetals.com/showproduct.aspx?productid=2336,Foot stock,0
+common,L,4,0.96,0.96,https://boltdepot.com/Product-Details?product=6527,M5x40 cap,0
+common,P,4,1.80,1.80,https://boltdepot.com/Product-Details?product=6531,M5x60 cap,0
+common,T,14,2.66,2.66,https://boltdepot.com/Product-Details?product=13269,M5x16 countersunk,0
+common,V,6,0.90,0.90,https://boltdepot.com/Product-Details?product=6511,M4x25 cap,0
+common,I,2,4.66,4.66,https://imsbolt.com/m3-0-50-x-10-mm-din-7991-10-9-flat-head-socket-cap-screws-coarse-din-7991-thermal-black-oxide-fully-threaded-qty-100/,M3x10 DIN7991,0
+common,shared-shop,1,900,2250,in/operation.csv,Last four entries only. Machining and checks. Reconcile frame setup with shop.,0
+print,26 panel allowance,4,91.96,91.96,print/colors.csv,Four 1 kg spools. No duplicate consumed-gram figure.,0
+station,6572,8.0,7.52,7.52,https://boltdepot.com/Product-Details?product=6572,"M8 x 75 socket 12.9 black | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,1116,1.0,17.59,17.59,https://www.onlinemetals.com/en/buy/aluminum/1-aluminum-square-bar-6061-t6511-extruded/pid/1116,"1 in square 6061-T6511 bar, 12 in | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,M,1.0,225.0,450.0,2.5 to 5 shop hours at $90,"Saw, register, drill, tap, ream and inspect whole receiver set | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,PS,8.0,TBD,TBD,ASSEMBLY.md,"18 x 8.6 x 2 head seat | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,CR,8,TBD,TBD,ASSEMBLY.md,"12 x 8.6 x 50.8 steel compression sleeve | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,L,1.0,TBD,TBD,ASSEMBLY.md,"Stem plus eight M8 locks and positive retention lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,W,1.0,TBD,TBD,ASSEMBLY.md,"Independent bench anchorage and catch tooling lot | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,R,1.0,TBD,TBD,ASSEMBLY.md,"Reissue both R long rails and both modified C members as blanks before hole operations | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+station,778-406550,4.0,51.88,51.88,https://www.wdscomponents.com/en-us/m12-x-125-x-50mm-base-steel-nickel-plated-leveling-foot,"M12 x 125 Ø50 foot with leveling nut | +Y seat mirrored. CR eight, not four. Shared rails in common.",0
+whole,"Arm, gripper, fall restraint and force feedback",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+whole,"Compute, LED eye, shutter, camera, audio, sensors and UI",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+whole,"Other body mounts, skin, tray and approved cable",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+whole,"Room capture, privacy and host isolation/consent hardware",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+whole,"Site validation, training and tools",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0
+whole,"Emergency stop, service cradles and independent anchor test",TBD,TBD,TBD,Engineering open,Cross-reference inherited register. No estimate or omission credit.,0

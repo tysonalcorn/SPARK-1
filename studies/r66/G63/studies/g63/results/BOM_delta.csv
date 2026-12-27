@@ -1,0 +1,32 @@
+id,scope,item,qty4,basis,ccy,low,high,source,limit,order,release
+K,wheel,3110700186 iWMC05710-01230-A150-MBDT,4.0,catalog,CNY,9116,9116,https://mall.kinco.cn/product/detail/350835567,"Domestic OEM reference only, mutually exclusive with K_US. Controller, brake and hub inside model reference, exact variant unresolved.",0,0
+K_US,wheel,Kinco family range replacing CNY entry,4.0,proxy,USD,1604,1708,https://kincorobotics.com/product/iwmc-series-dc-robot-motor-and-wheel-hub-for-agvs-amrs-industrial-robots-400w12nm300rpm400kg-est-payload/,"Family index only, not an offer. Excludes unresolved independent wheel retention and stop.",0,0
+angle,wheel,6061 angle 4 x 4 x .25 x 36 in,1.0,catalog,USD,141.58,141.58,https://store.buymetal.com/aluminum-angle-6061-t6-structural-4-4-0-25.html,One 914.4 mm stock charged once for four 106 mm sections. Remnant 478.4 after 4 cuts of 3 mm.,0,0
+6538,wheel,M6 x 14,16.0,catalog,USD,2.4,2.4,https://boltdepot.com/Product-Details?product=6538,Gauge fit only. Locking and corrosion protection TBD.,0,0
+6550,wheel,M6 x 70,16.0,catalog,USD,8.8,8.8,https://boltdepot.com/Product-Details?product=6550,Gauge fit only. Locking and corrosion protection TBD.,0,0
+6883,wheel,M6 nut,16.0,catalog,USD,0.96,0.96,https://boltdepot.com/Product-Details?product=6883,Gauge fit only. Locking and corrosion protection TBD.,0,0
+shop,wheel,"Mill, trim, face and locate 1 to 2.5 hours",4.0,allowance,USD,360,900,Planning estimate at $90/h,"Assumed USD 90/h. Curved root, relief cuts and fits need drawing.",0,0
+fluid,wheel,"Deburr, identification, cutting fluid",4.0,allowance,USD,20,60,S59 scenario,Unquoted approval hold,0,0
+flat,wheel,G61 seat washer 18 x 6.6 x 1.6 mm,16.0,open,USD,TBD,TBD,Required,"Replaces S60 12 mm washer, not stacked",0,0
+loc,wheel,Fitted pins nominal 6 x 12,8.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+tube,wheel,Vertical clamp tubes,16.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+primary,wheel,Positive primary hub arrest and torque interface,4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+loss,wheel,Independent fault-rated bilateral stop and feedback,4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+lock,wheel,Independent lock and inspection set,4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+wire,wheel,"Connectors, anchors, branch and inhibit. Count against EE crosswalk once",4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+land,wheel,"Stock availability, duty, tax, packing and shipping",4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+qual,wheel,Rated independent fixtures and qualification,4.0,open,USD,TBD,TBD,Required,Unquoted approval hold,0,0
+6572,receiver,M8 x 75 socket 12.9 black,4,index,USD,3.76,3.76,https://boltdepot.com/Product-Details?product=6572,"M8x1.25. Verify finish, exact grip and locking",0,0
+6577,receiver,M8 x 120 socket 12.9 black,4,index,USD,7.36,7.36,https://boltdepot.com/Product-Details?product=6577,"M8x1.25. Verify finish, exact grip and locking",0,0
+1116,receiver,"1 in square 6061-T6511 bar, 12 in",1,index,USD,17.59,17.59,https://www.onlinemetals.com/en/buy/aluminum/1-aluminum-square-bar-6061-t6511-extruded/pid/1116,Four 56 mm blocks and four 3 mm kerfs leave 68.8 mm,0,0
+778-406550,stationary only,M12 x 125 Ø50 foot with leveling nut,4,conditional index,USD,51.88,51.88,https://www.wdscomponents.com/en-us/m12-x-125-x-50mm-base-steel-nickel-plated-leveling-foot,"Archived search only. $12.97 each, variant, dimensional datum and rating need written confirmation",0,0
+PS,receiver,18 x 8.6 x 2 head seat,8,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+CR,receiver,12 x 8.6 x 50.8 steel compression sleeve,4,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+CL,receiver,12 x 8.6 x 101.6 steel compression sleeve,4,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+L,receiver,Stem plus eight M8 locks and positive retention lot,1,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+W,receiver,Independent bench anchorage and catch tooling lot,1,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+R,receiver,Reissue both R long rails and both modified C members as blanks before hole operations,1,open,USD,TBD,TBD,ASSEMBLY.md,"Material and seating requirements pending. New rails replace, not additive in mass.",0,0
+M,receiver,"Saw, register, drill, tap, ream and inspect whole receiver set",1,allowance,USD,225,450,2.5 to 5 shop hours at $90,Excludes tooling and rejected parts. Sleeves pre-cut,0,0
+ZL,rejected alternative,ZLLG65ASM500 V1.0 48 V,4,motor only reference,USD,800,800,https://zltech-hubmotor.en.made-in-china.com/product/bQLUPqJHsehg/China-Zltech-6-5inch-24V-48V-500W-200kg-Load-Single-Shaft-Double-BLDC-Gearless-Electric-Drive-Wheel-Hub-Servo-Motor-for-Handling-Robot.html,"No controllers, protection, locks, brackets, independent brakes, custom machining, tax or freight. Mutually exclusive.",0,0
+ZB,rejected alternative,ZLLG65ASM250-L-B 24 V EMB,4,motor only reference,USD,1200,1200,https://zltech-hubmotor.en.made-in-china.com/product/zFvmOVYcnQWk/China-Zltech-6-5-24V-150W-6-5nm-200rpm-4A-BLDC-Waterproof-120kg-Load-Robot-Wheel-Hub-Motor-Engine-with-Emb-Brake-Encoder-for-Automatic-Conveyor.html,"No controllers, protection, locks, brackets, independent brakes, custom machining, tax or freight. Mutually exclusive.",0,0
+UU,rejected alternative,SVH6D,4,motor only reference,USD,580,580,https://www.uumotor.com/6-inch-brushless-dc-robots-hub-motor-with-encoder.html,"No controllers, protection, locks, brackets, independent brakes, custom machining, tax or freight. Mutually exclusive.",0,0
